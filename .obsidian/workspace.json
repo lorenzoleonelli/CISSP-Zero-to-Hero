@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DOMAIN2 - Asset Security/2.L.2 Privacy Engineering.md",
+                "file": "DOMAIN3 - Security Architecture and Engineering/3.1 Research, implement, and manage engineering processes using secure design principles.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2.L.2 Privacy Engineering"
+              "title": "3.1 Research, implement, and manage engineering processes using secure design principles"
             }
           }
         ]
@@ -110,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "DOMAIN2 - Asset Security/2.L.2 Privacy Engineering.md",
+                "file": "DOMAIN3 - Security Architecture and Engineering/3.1 Research, implement, and manage engineering processes using secure design principles.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -172,7 +172,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "DOMAIN2 - Asset Security/2.L.2 Privacy Engineering.md",
+                "file": "DOMAIN3 - Security Architecture and Engineering/3.1 Research, implement, and manage engineering processes using secure design principles.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -203,10 +203,12 @@
   },
   "active": "2429fc5219c2396b",
   "lastOpenFiles": [
+    "DOMAIN1 - Security Governance and Risk Management/1.1 Understand, adhere to, and promote professional ethics.md",
+    "DOMAIN3 - Security Architecture and Engineering/3.1 Research, implement, and manage engineering processes using secure design principles.md",
+    "DOMAIN2 - Asset Security/2.L.2 Privacy Engineering.md",
     "DOMAIN1 - Security Governance and Risk Management/1.L.2 Risk Matrix and Risk Register.md",
     "DOMAIN1 - Security Governance and Risk Management/1.L.1 Github as a learning tool.md",
     "DOMAIN2 - Asset Security/2.L.1 Media Sanitization, Crypto-Shredding & Legal Hold Lab.md",
-    "DOMAIN2 - Asset Security/2.L.2 Privacy Engineering.md",
     "DOMAIN2 - Asset Security/Senza nome",
     "DOMAIN2 - Asset Security/2.6 Determine data security controls and compliance requirements.md",
     "DOMAIN2 - Asset Security/2.3 Provision information and assets securely.md",
@@ -223,7 +225,6 @@
     "DOMAIN1 - Security Governance and Risk Management/1.9 Understand and apply risk management concepts.md",
     "Images/Pasted image 20260207081852.png",
     "Images/Gemini_Generated_Image_nwij1ynwij1ynwij.png",
-    "DOMAIN1 - Security Governance and Risk Management/1.1 Understand, adhere to, and promote professional ethics.md",
     "Images/Gemini_Generated_Image_51x6ec51x6ec51x6.png",
     "Images/ChatGPT Image Feb 6, 2026, 10_58_05 PM.png",
     "DOMAIN1 - Security Governance and Risk Management/1.4 Understand legal,regulatory,compliance issues that pertain to infosec in a holistic context.md",
@@ -239,7 +240,6 @@
     "DOMAIN1 - Security Governance and Risk Management/1.2 Understand and apply security concepts.md",
     "DOMAIN7 - Security Operations/7.10 Implement Recovery Strategies.md",
     "Senza nome.md",
-    "ISSUE_TEMPLATE/feedback.yml.md",
     "ISSUE_TEMPLATE",
     "DOMAIN1 - Security Governance and Risk Management/1.S.1 Scenario 1.html",
     "DOMAIN1 - Security Governance and Risk Management/D1 1.html",
