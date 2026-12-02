@@ -17,7 +17,7 @@
 
 </div>
 
-## ⚡ Practice What You Learn: The Interactive Exam Simulator 
+## Practice What You Learn: The Exam Simulator 
 Looking to test your managerial mindset under realistic exam conditions? 
 While this repository serves as your comprehensive study guide and core knowledge base, you can test your knowledge on **[TheInfoSecVault.com](https://www.theinfosecvault.com)**—the official interactive simulator built for this curriculum. 
 
@@ -25,7 +25,7 @@ While this repository serves as your comprehensive study guide and core knowledg
 * **The Mastermind Challenge:** 15 high-intensity questions, 90 seconds per question—test your speed and decision authority. 
 * **Analytics:** Automatically track your domain accuracy and pinpoint exactly where to focus your study time. 
 * **100% Free & Open Access:** Designed to complement this repository with zero paywalls. 👉 **[Launch TheInfoSecVault Simulator](https://www.theinfosecvault.com)**
-## 🎯 The Mission
+## The Outcome
 The CISSP is not a technical vocabulary test; it is an evaluation of your ability to manage risk. **Zero to Hero** is a living curriculum designed to transition professionals from a technical "fixer" role to a strategic security leader. 
 
 * **Theory to Application:** Bridging the gap between book knowledge and real-world scenarios.
@@ -41,6 +41,7 @@ To provide a comprehensive learning experience, each domain is divided into four
 * **1.L | Laboratory:** Practical activities and hands-on scenarios.
 * **1.D | Documents:** Templates, policies, and architectural artifacts.
 * **1.Q | Questions:** Cross-domain logic training and exam simulation.
+* **1.S | Scenarios:** Learn through interactive live scenarios.
 
 ---
 

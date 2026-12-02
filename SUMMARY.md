@@ -42,6 +42,8 @@
 
 - [1.Q.2 Hard Questions](DOMAIN1%20-%20Security%20Governance%20and%20Risk%20Management/1.Q.2%20Hard%20Questions.md)
 
+- [](DOMAIN1%20-%20Security%20Governance%20and%20Risk%20Management/1.S.1%20Scenario%201.html)
+
 - [DICTIONARY](DOMAIN1%20-%20Security%20Governance%20and%20Risk%20Management/DICTIONARY.md)
 
 - [FLASHCARDS](DOMAIN1%20-%20Security%20Governance%20and%20Risk%20Management/FLASHCARDS.md)

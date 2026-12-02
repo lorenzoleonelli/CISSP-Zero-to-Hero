@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DOMAIN3 - Security Architecture and Engineering/3.1 Research, implement, and manage engineering processes using secure design principles.md",
+                "file": "SUMMARY.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "3.1 Research, implement, and manage engineering processes using secure design principles"
+              "title": "SUMMARY"
             }
           }
         ]
@@ -110,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "DOMAIN3 - Security Architecture and Engineering/3.1 Research, implement, and manage engineering processes using secure design principles.md",
+                "file": "SUMMARY.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -172,7 +172,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "DOMAIN3 - Security Architecture and Engineering/3.1 Research, implement, and manage engineering processes using secure design principles.md",
+                "file": "SUMMARY.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -203,8 +203,9 @@
   },
   "active": "2429fc5219c2396b",
   "lastOpenFiles": [
-    "DOMAIN1 - Security Governance and Risk Management/1.1 Understand, adhere to, and promote professional ethics.md",
+    "README.md",
     "DOMAIN3 - Security Architecture and Engineering/3.1 Research, implement, and manage engineering processes using secure design principles.md",
+    "DOMAIN1 - Security Governance and Risk Management/1.1 Understand, adhere to, and promote professional ethics.md",
     "DOMAIN2 - Asset Security/2.L.2 Privacy Engineering.md",
     "DOMAIN1 - Security Governance and Risk Management/1.L.2 Risk Matrix and Risk Register.md",
     "DOMAIN1 - Security Governance and Risk Management/1.L.1 Github as a learning tool.md",
@@ -239,7 +240,6 @@
     "DOMAIN1 - Security Governance and Risk Management/1.3 Evaluate, apply, and sustain security governance principles.md",
     "DOMAIN1 - Security Governance and Risk Management/1.2 Understand and apply security concepts.md",
     "DOMAIN7 - Security Operations/7.10 Implement Recovery Strategies.md",
-    "Senza nome.md",
     "ISSUE_TEMPLATE",
     "DOMAIN1 - Security Governance and Risk Management/1.S.1 Scenario 1.html",
     "DOMAIN1 - Security Governance and Risk Management/D1 1.html",
