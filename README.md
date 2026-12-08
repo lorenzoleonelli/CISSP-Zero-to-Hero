@@ -38,7 +38,7 @@ The CISSP is not a technical vocabulary test; it is an evaluation of your abilit
 To provide a comprehensive learning experience, each domain is divided into four distinct tracks:
 
 * **1.X | Standard Theory:** Core knowledge and conceptual deep-dives.
-* **1.L | Laboratory:** Practical activities and hands-on scenarios.
+* **1.L | Laboratories:** Practical activities and hands-on scenarios.
 * **1.D | Documents:** Templates, policies, and architectural artifacts.
 * **1.Q | Questions:** Cross-domain logic training and exam simulation.
 * **1.S | Scenarios:** Learn through interactive live scenarios.
