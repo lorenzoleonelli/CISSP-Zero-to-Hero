@@ -20,16 +20,9 @@
 Looking to test your managerial mindset under realistic exam conditions? 
 While this repository serves as your comprehensive study guide and core knowledge base, you can test your knowledge on **[TheInfoSecVault.com](https://www.theinfosecvault.com)**—the official interactive simulator built for this curriculum. 
 
-* **1,200+ Scenario-Based Questions:** Built specifically to mirror the 2024/2026 (ISC)² Computerized Adaptive Testing (CAT) exam logic. 
-* **The Mastermind Challenge:** 15 high-intensity questions, 90 seconds per question—test your speed and decision authority. 
+* **1,250+ Scenario-Based Questions:** Built specifically to mirror the 2027 (ISC)² Computerized Adaptive Testing (CAT) exam logic. 
 * **Analytics:** Automatically track your domain accuracy and pinpoint exactly where to focus your study time. 
-* **100% Free & Open Access:** Designed to complement this repository with zero paywalls. 👉 **[Launch TheInfoSecVault Simulator](https://www.theinfosecvault.com)**
-## The Outcome
-The CISSP is not a technical vocabulary test; it is an evaluation of your ability to manage risk. **Zero to Hero** is a living curriculum designed to transition professionals from a technical "fixer" role to a strategic security leader. 
-
-* **Theory to Application:** Bridging the gap between book knowledge and real-world scenarios.
-* **Cognitive Mapping:** High-retention Mermaid diagrams for complex logic.
-* **The Managerial Filter:** Nuanced guidance to identify the "Best" answer, not just the "Correct" one.
+* **100% Free & Open Access:** Designed to complement this repository with zero paywalls. 👉 **[Launch TheInfoSecVault](https://www.theinfosecvault.com)**
 
 ---
 
