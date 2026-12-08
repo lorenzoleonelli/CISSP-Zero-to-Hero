@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "SUMMARY.md",
+                "file": "DOMAIN1 - Security Governance and Risk Management/1.L.2 Risk Matrix and Risk Register.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "SUMMARY"
+              "title": "1.L.2 Risk Matrix and Risk Register"
             }
           }
         ]
@@ -172,7 +172,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "SUMMARY.md",
+                "file": "DOMAIN1 - Security Governance and Risk Management/1.L.2 Risk Matrix and Risk Register.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -203,6 +203,8 @@
   },
   "active": "2429fc5219c2396b",
   "lastOpenFiles": [
+    "DOMAIN1 - Security Governance and Risk Management/1.L.1 Github as a learning tool.md",
+    "SUMMARY.md",
     "DOMAIN6 - Security Assessment and Testing/6.4 Analyze test output and generate report.md",
     "scripts/output/backups/20261208_164716/files/DOMAIN3 - Security Architecture and Engineering/3.2 Understand the fundamental concepts of security models (e.g. Biba, Star Model, Bell Lapadula).md",
     "scripts/output/backups/20261208_164716/files/DOMAIN3 - Security Architecture and Engineering/3.3 Select Controls based upon system security requirements.md",
@@ -230,8 +232,6 @@
     "DOMAIN1 - Security Governance and Risk Management/1.4 Understand legal,regulatory,compliance issues that pertain to infosec in a holistic context.md",
     "DOMAIN1 - Security Governance and Risk Management/1.3 Evaluate, apply, and sustain security governance principles.md",
     "DOMAIN1 - Security Governance and Risk Management/1.2 Understand and apply security concepts.md",
-    "scripts/output/backups/20261208_165252/blobs/302377fbac5c0556.md",
-    "scripts/output/backups/20261208_165252/blobs/0a5b67dbf2e92100.md",
     "scripts/output/backups/20261208_165252/blobs",
     "scripts/output/backups/20261208_165252",
     "scripts/output/backups/20261208_164716/files/DOMAIN1 - Security Governance and Risk Management",
