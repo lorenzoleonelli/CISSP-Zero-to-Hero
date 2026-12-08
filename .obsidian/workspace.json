@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DOMAIN1 - Security Governance and Risk Management/1.2 Understand and apply security concepts.md",
+                "file": "DOMAIN1 - Security Governance and Risk Management/1.1 Understand, adhere to, and promote professional ethics.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "1.2 Understand and apply security concepts"
+              "title": "1.1 Understand, adhere to, and promote professional ethics"
             }
           }
         ]
@@ -172,7 +172,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "DOMAIN1 - Security Governance and Risk Management/1.2 Understand and apply security concepts.md",
+                "file": "DOMAIN1 - Security Governance and Risk Management/1.1 Understand, adhere to, and promote professional ethics.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -203,8 +203,13 @@
   },
   "active": "2429fc5219c2396b",
   "lastOpenFiles": [
-    "terms/unique-identifier-uid.md",
     "DOMAIN1 - Security Governance and Risk Management/1.2 Understand and apply security concepts.md",
+    "scripts/output/backups/20261208_163351/files/DOMAIN1 - Security Governance and Risk Management/1.1 Understand, adhere to, and promote professional ethics.md",
+    "scripts/output/backups/20261208_163351/files/DOMAIN1 - Security Governance and Risk Management",
+    "scripts/output/backups/20261208_163351/manifest.json",
+    "scripts/output/backups/20261208_163351/files",
+    "scripts/output/backups/20261208_163351",
+    "terms/unique-identifier-uid.md",
     "terms/authorized-entity.md",
     "terms/confidentiality-integrity-availability.md",
     "scripts/output/backups/20261208_162746/files/DOMAIN1 - Security Governance and Risk Management/1.2 Understand and apply security concepts.md",
@@ -219,14 +224,10 @@
     "scripts/output/backups/20261208_161313/files/DOMAIN1 - Security Governance and Risk Management/1.2 Understand and apply security concepts.md",
     "scripts/output/backups/20261208_161313/files/DOMAIN1 - Security Governance and Risk Management",
     "scripts/output/backups/20261208_161313/manifest.json",
-    "scripts/output/backups/20261208_161313/files",
-    "scripts/output/backups/20261208_161313",
     "terms/tampering.md",
     "terms/information-security-infosec.md",
     "terms/plaintext.md",
     "scripts/output/backups/20261208_154432/files/DOMAIN1 - Security Governance and Risk Management/1.2 Understand and apply security concepts.md",
-    "scripts/output/backups/20261208_154432/files/DOMAIN1 - Security Governance and Risk Management",
-    "scripts/output/backups/20261208_154432/manifest.json",
     "terms/pip.md",
     "terms/pki-card-authentication-pki-cak.md",
     "terms/addressable.md",
@@ -238,7 +239,6 @@
     "terms/actual-residual-risk.md",
     "terms/threat-actor.md",
     "terms/actor.md",
-    "terms/acceptable.md",
     "Images/SIEM.jpg",
     "Images/Screenshot 2026-02-06 184352.png",
     "Images/personnel_security.png",
