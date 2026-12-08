@@ -12,6 +12,7 @@ related_terms:
 - knowledge
 - owner
 - individual
+- possession
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -34,3 +35,4 @@ Per NIST CSRC (NIST SP 800-98), the unauthorized use of a reader to read tags wi
 - [knowledge](knowledge.md)
 - [owner](owner.md)
 - [individual](individual.md)
+- [possession](possession.md)

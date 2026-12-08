@@ -14,6 +14,7 @@ related_terms:
 - software
 - backup
 - negative-control-security
+- patch
 - upgrade
 review_status: needs_review
 review_reasons:
@@ -59,4 +60,5 @@ Per NIST CSRC (NIST SP 1800-15B), new, improved, or fixed software, which replac
 - [software](software.md)
 - [backup](backup.md)
 - [negative-control-security](negative-control-security.md)
+- [patch](patch.md)
 - [upgrade](upgrade.md)

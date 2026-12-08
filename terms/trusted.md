@@ -11,8 +11,9 @@ related_terms:
 - critical
 - reference
 - trust
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8320A, NISTIR 8320B)

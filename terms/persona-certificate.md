@@ -24,9 +24,9 @@ related_terms:
 - x-509-certificate
 - system-entity
 - identity
+- internet
 - support
 - certificate
-- policy
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -49,6 +49,6 @@ Per IETF RFC 4949 (Informational / Cross-reference), an X.509 certificate issued
 - [x-509-certificate](x-509-certificate.md)
 - [system-entity](system-entity.md)
 - [identity](identity.md)
+- [internet](internet.md)
 - [support](support.md)
 - [certificate](certificate.md)
-- [policy](policy.md)

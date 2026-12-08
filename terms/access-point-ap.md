@@ -18,17 +18,10 @@ related_terms:
 - network
 - filter
 - inter-process-communications-ipc
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-121 Rev. 2, NIST SP 800-48 Rev. 1, NIST SP 800-121 Rev.
-    1)
-  url: https://csrc.nist.gov/glossary/term/access_point
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-121 Rev. 2, NIST SP 800-48 Rev. 1, NIST SP 800-121 Rev.
-    1)
-  url: https://csrc.nist.gov/glossary/term/access_point
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-121 Rev. 2, NIST SP 800-48 Rev. 1, NIST SP 800-121 Rev.
     1)
@@ -42,14 +35,6 @@ sources:
 Per NIST CSRC (NIST SP 800-121 Rev. 2, NIST SP 800-48 Rev. 1, NIST SP 800-121 Rev. 1), a device that logically connects wireless client devices operating in infrastructure to one another and provides access to a distribution system, if connected, which is typically an organization’s enterprise wired network.
 
 ## Authoritative Sources
-### NIST CSRC — NIST CSRC (NIST SP 800-121 Rev. 2, NIST SP 800-48 Rev. 1, NIST SP 800-121 Rev. 1)
-> "A device that logically connects wireless client devices operating in infrastructure to one another and provides access to a distribution system, if connected, which is typically an organization’s enterprise wired network."
-> Link: https://csrc.nist.gov/glossary/term/access_point
-
-### NIST CSRC — NIST CSRC (NIST SP 800-121 Rev. 2, NIST SP 800-48 Rev. 1, NIST SP 800-121 Rev. 1)
-> "A device that logically connects wireless client devices operating in infrastructure to one another and provides access to a distribution system, if connected, which is typically an organization’s enterprise wired network."
-> Link: https://csrc.nist.gov/glossary/term/access_point
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-121 Rev. 2, NIST SP 800-48 Rev. 1, NIST SP 800-121 Rev. 1)
 > "A device that logically connects wireless client devices operating in infrastructure to one another and provides access to a distribution system, if connected, which is typically an organization’s enterprise wired network."
 > Link: https://csrc.nist.gov/glossary/term/access_point

@@ -12,7 +12,7 @@ related_terms:
 - information
 - process
 - authentication-code
-- mac
+- mandatory-access-control-mac
 - digital-signature
 - integrity
 review_status: needs_review
@@ -80,6 +80,6 @@ Per NIST CSRC (NIST SP 800-152), a physical or cryptographic means of providing 
 - [information](information.md)
 - [process](process.md)
 - [authentication-code](authentication-code.md)
-- [mac](mac.md)
+- [mandatory-access-control-mac](mandatory-access-control-mac.md)
 - [digital-signature](digital-signature.md)
 - [integrity](integrity.md)

@@ -13,8 +13,9 @@ related_terms:
 - cybersecurity
 - key-transport-automated
 - security-controls
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -22,15 +23,6 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8011 Vol. 1)
   url: https://csrc.nist.gov/glossary/term/cmaas
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: NIST CSRC
-  ref: NIST CSRC (NISTIR 8011 Vol. 1)
-  url: https://csrc.nist.gov/glossary/term/continuous_monitoring_as_a_service
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
@@ -44,18 +36,6 @@ Per CISA, continuous Monitoring as a Service (CMaaS) is a cloud-based, outsource
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
 > "See Continuous Monitoring as a Service"
 > Link: https://csrc.nist.gov/glossary/term/cmaas
-
-### CISA — CISA Glossary
-> "Continuous Monitoring as a Service (CMaaS) is a cloud-based, outsourced cybersecurity solution that provides real-time, automated oversight of an organization's IT infrastructure, security controls, and compliance status."
-> Link: https://www.cisa.gov/
-
-### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
-> "See Continuous Monitoring as a Service"
-> Link: https://csrc.nist.gov/glossary/term/continuous_monitoring_as_a_service
-
-### CISA — CISA Glossary
-> "Continuous Monitoring as a Service (CMaaS) is a cloud-based, outsourced cybersecurity solution that provides real-time, automated oversight of an organization's IT infrastructure, security controls, and compliance status."
-> Link: https://www.cisa.gov/
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)

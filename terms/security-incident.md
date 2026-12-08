@@ -23,7 +23,7 @@ summary: 'Per CISA, any event that actually or potentially compromises the confi
   (see: threat action), not just a threat.'
 aliases: []
 related_terms:
-- cert
+- computer-emergency-response-team-cert
 - security-event
 - security-intrusion
 - security-violation
@@ -129,7 +129,7 @@ Per CISA, any event that actually or potentially compromises the confidentiality
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [cert](cert.md)
+- [computer-emergency-response-team-cert](computer-emergency-response-team-cert.md)
 - [security-event](security-event.md)
 - [security-intrusion](security-intrusion.md)
 - [security-violation](security-violation.md)

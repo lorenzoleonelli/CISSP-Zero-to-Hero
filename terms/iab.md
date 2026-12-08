@@ -10,6 +10,7 @@ aliases:
 related_terms:
 - reference
 - group
+- internet
 - architecture
 - context
 review_status: needs_review
@@ -39,5 +40,6 @@ Per IETF RFC 4949 (Informational / Cross-reference), see: Internet Architecture 
 ## Related Terms
 - [reference](reference.md)
 - [group](group.md)
+- [internet](internet.md)
 - [architecture](architecture.md)
 - [context](context.md)

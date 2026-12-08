@@ -31,9 +31,6 @@ sources:
   ref: NIST CSRC (NIST SP 800-53 Rev. 4)
   url: https://csrc.nist.gov/glossary/term/ics
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-53 Rev. 4)
-  url: https://csrc.nist.gov/glossary/term/ics
-- name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-53 Rev. 5)
   url: https://csrc.nist.gov/glossary/term/ics
 - name: NIST CSRC
@@ -55,10 +52,6 @@ Per NIST CSRC (NIST SP 1800-10B), an information system used to control industri
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2, NIST SP 800-82r3)
 > "General term that encompasses several types of control systems, including supervisory control and data acquisition (SCADA) systems, distributed control systems (DCS), and other control system configurations that are often found in the industrial sectors and critical infrastructures, such as programmable logic controllers (PLC). An ICS consists of combinations of control components (e.g., electrical, mechanical, hydraulic, pneumatic) that act together to achieve an industrial objective (e.g., manufacturing, transportation of matter or energy)."
-> Link: https://csrc.nist.gov/glossary/term/ics
-
-### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
-> "An information system used to control industrial processes such as manufacturing, product handling, production, and distribution. Industrial control systems include supervisory control and data acquisition (SCADA) systems used to control geographically dispersed assets, as well as distributed control systems (DCSs) and smaller control systems using programmable logic controllers to control localized processes."
 > Link: https://csrc.nist.gov/glossary/term/ics
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)

@@ -7,6 +7,7 @@ summary: Per NIST CSRC (NIST TN 2060), regional Internet Registry for Europe, th
   number resources to Internet service providers (ISPs) and other organizations.
 aliases: []
 related_terms:
+- internet
 - registry
 - service
 review_status: sourced_draft
@@ -26,5 +27,6 @@ Per NIST CSRC (NIST TN 2060), regional Internet Registry for Europe, the Middle 
 > Link: https://csrc.nist.gov/glossary/term/reseaux_ip_europeens_network_coordination_centre
 
 ## Related Terms
+- [internet](internet.md)
 - [registry](registry.md)
 - [service](service.md)

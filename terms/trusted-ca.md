@@ -12,13 +12,13 @@ summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a CA upon which a
 aliases: []
 related_terms:
 - certification-path
+- root
 - trust-anchor-ca
 - validation
 - path-validation
 - reference
 - certificate-user
 - trust
-- x-509-certificate
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -37,10 +37,10 @@ Per IETF RFC 4949 (Informational / Cross-reference), a CA upon which a certifica
 
 ## Related Terms
 - [certification-path](certification-path.md)
+- [root](root.md)
 - [trust-anchor-ca](trust-anchor-ca.md)
 - [validation](validation.md)
 - [path-validation](path-validation.md)
 - [reference](reference.md)
 - [certificate-user](certificate-user.md)
 - [trust](trust.md)
-- [x-509-certificate](x-509-certificate.md)

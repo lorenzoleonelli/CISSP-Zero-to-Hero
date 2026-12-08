@@ -105,7 +105,7 @@ Access permissions
 18. Controls implemented to proactively prevent unauthorized activities or security breaches from occurring within the system
 <details>
   <summary>Show answer</summary>
-Access control list (ACL)
+[Access control list (ACL)](../terms/access-control-list-acl.md)
 </details>
 
 19. Controls implemented to detect and identify unauthorized activities or security breaches that have already occurred within the system.

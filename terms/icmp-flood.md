@@ -8,12 +8,13 @@ summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a denial-of-servi
 aliases: []
 related_terms:
 - flooding
+- smurf
 - reference
 - service
 - attack
+- echo-request
 - protocol
 - implementation
-- handle
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -32,9 +33,10 @@ Per IETF RFC 4949 (Informational / Cross-reference), a denial-of-service attack 
 
 ## Related Terms
 - [flooding](flooding.md)
+- [smurf](smurf.md)
 - [reference](reference.md)
 - [service](service.md)
 - [attack](attack.md)
+- [echo-request](echo-request.md)
 - [protocol](protocol.md)
 - [implementation](implementation.md)
-- [handle](handle.md)

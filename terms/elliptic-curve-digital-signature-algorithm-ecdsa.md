@@ -9,7 +9,7 @@ aliases:
 - ECDSA
 related_terms:
 - elliptic-curve-cryptography
-- digital-signature-algorithm
+- digital-signature-algorithm-dsa
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,4 +28,4 @@ Per IETF RFC 4949 (Normative / Defined term), a standard [A9062] that is the ana
 
 ## Related Terms
 - [elliptic-curve-cryptography](elliptic-curve-cryptography.md)
-- [digital-signature-algorithm](digital-signature-algorithm.md)
+- [digital-signature-algorithm-dsa](digital-signature-algorithm-dsa.md)

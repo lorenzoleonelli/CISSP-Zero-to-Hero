@@ -14,8 +14,8 @@ summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a working documen
   interested organization may request to have its working documents published as Internet-Drafts.'
 aliases: []
 related_terms:
-- rfc
 - reference
+- internet
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -33,5 +33,5 @@ Per IETF RFC 4949 (Informational / Cross-reference), a working document of the I
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [rfc](rfc.md)
 - [reference](reference.md)
+- [internet](internet.md)

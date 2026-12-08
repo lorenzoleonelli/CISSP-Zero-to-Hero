@@ -23,8 +23,8 @@ related_terms:
 - subject
 - security-model
 - chinese-wall-policy
-- proprietary
-- information
+- proprietary-information
+- conflict
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -48,5 +48,5 @@ Per IETF RFC 4949 (Normative / Defined term), a security model [BN89] to enforce
 - [subject](subject.md)
 - [security-model](security-model.md)
 - [chinese-wall-policy](chinese-wall-policy.md)
-- [proprietary](proprietary.md)
-- [information](information.md)
+- [proprietary-information](proprietary-information.md)
+- [conflict](conflict.md)

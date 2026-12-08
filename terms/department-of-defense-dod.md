@@ -8,15 +8,10 @@ aliases:
 - Department of Defense
 - DoD
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
@@ -29,14 +24,6 @@ sources:
 Per CISA, an Executive branch agency of the federal government that coordinates and oversees the United States Armed Forces.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "An Executive branch agency of the federal government that coordinates and oversees the United States Armed Forces."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "An Executive branch agency of the federal government that coordinates and oversees the United States Armed Forces."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "An Executive branch agency of the federal government that coordinates and oversees the United States Armed Forces."
 > Link: https://www.cisa.gov/

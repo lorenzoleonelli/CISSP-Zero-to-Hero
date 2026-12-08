@@ -18,7 +18,7 @@ related_terms:
 - national-academy-of-sciences-nas
 - compusec
 - trustworthiness
-- information-security-infosec
+- information-security
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -41,4 +41,4 @@ Per IETF RFC 4949 (Other / Non-security term), the 1991 report [NRC91] of the Sy
 - [national-academy-of-sciences-nas](national-academy-of-sciences-nas.md)
 - [compusec](compusec.md)
 - [trustworthiness](trustworthiness.md)
-- [information-security-infosec](information-security-infosec.md)
+- [information-security](information-security.md)

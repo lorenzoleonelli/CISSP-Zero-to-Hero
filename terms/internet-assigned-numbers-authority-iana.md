@@ -11,6 +11,7 @@ aliases:
 - IANA
 related_terms:
 - reference
+- internet
 - network
 - coordination
 - registration
@@ -18,9 +19,6 @@ related_terms:
 review_status: sourced_draft
 review_reasons: []
 sources:
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Informational / Cross-reference)
   url: https://datatracker.ietf.org/doc/html/rfc4949
@@ -34,12 +32,9 @@ Per IETF RFC 4949 (Informational / Cross-reference), from the early days of the 
 > "From the early days of the Internet, the IANA was chartered by the ISOC and the U.S. Government's Federal Network Council to be the central coordination, allocation, and registration body for parameters for Internet protocols. Superseded by ICANN."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "From the early days of the Internet, the IANA was chartered by the ISOC and the U.S. Government's Federal Network Council to be the central coordination, allocation, and registration body for parameters for Internet protocols. Superseded by ICANN."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
 ## Related Terms
 - [reference](reference.md)
+- [internet](internet.md)
 - [network](network.md)
 - [coordination](coordination.md)
 - [registration](registration.md)

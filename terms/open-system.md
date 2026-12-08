@@ -11,6 +11,7 @@ related_terms:
 - access
 - information
 - inter-enterprise-subsystem
+- share
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -32,3 +33,4 @@ Per NIST CSRC (NIST SP 800-98), a system that allows entities from different ent
 - [access](access.md)
 - [information](information.md)
 - [inter-enterprise-subsystem](inter-enterprise-subsystem.md)
+- [share](share.md)

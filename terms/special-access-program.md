@@ -26,8 +26,9 @@ related_terms:
 - information
 - access
 - classification-level
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-53 Rev. 4, NIST SP 800-53 Rev. 5, CNSSI 4009-2022)

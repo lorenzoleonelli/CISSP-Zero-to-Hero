@@ -16,15 +16,10 @@ related_terms:
 - biometric
 - records
 - identifying-information
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
@@ -50,14 +45,6 @@ sources:
 Per CISA, the information that permits the identity of an individual to be directly or indirectly inferred.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "The information that permits the identity of an individual to be directly or indirectly inferred."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "The information that permits the identity of an individual to be directly or indirectly inferred."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "The information that permits the identity of an individual to be directly or indirectly inferred."
 > Link: https://www.cisa.gov/

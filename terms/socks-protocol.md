@@ -6,7 +6,7 @@ summary: Per NIST CSRC (NIST SP 800-44 Version 2), an Internet protocol to allow
   applications to form a circuit-level gateway to a network firewall via a proxy service.
 aliases: []
 related_terms:
-- internet-protocol
+- internet-protocol-ip
 - client
 - circuit
 - gateway
@@ -31,7 +31,7 @@ Per NIST CSRC (NIST SP 800-44 Version 2), an Internet protocol to allow client a
 > Link: https://csrc.nist.gov/glossary/term/socks_protocol
 
 ## Related Terms
-- [internet-protocol](internet-protocol.md)
+- [internet-protocol-ip](internet-protocol-ip.md)
 - [client](client.md)
 - [circuit](circuit.md)
 - [gateway](gateway.md)

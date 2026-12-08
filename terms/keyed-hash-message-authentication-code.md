@@ -6,7 +6,7 @@ summary: Per NIST CSRC (CNSSI 4009-2015), a message authentication code that use
   a cryptographic key in conjunction with a hash function.
 aliases: []
 related_terms:
-- mac
+- mandatory-access-control-mac
 - cryptographic-key
 - hash-function
 - approved
@@ -49,7 +49,7 @@ Per NIST CSRC (CNSSI 4009-2015), a message authentication code that uses a crypt
 > Link: https://csrc.nist.gov/glossary/term/keyed_hash_message_authentication_code
 
 ## Related Terms
-- [mac](mac.md)
+- [mandatory-access-control-mac](mandatory-access-control-mac.md)
 - [cryptographic-key](cryptographic-key.md)
 - [hash-function](hash-function.md)
 - [approved](approved.md)

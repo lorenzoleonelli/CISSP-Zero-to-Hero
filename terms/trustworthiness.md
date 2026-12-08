@@ -54,16 +54,10 @@ sources:
   ref: NIST CSRC (NISTIR 8062)
   url: https://csrc.nist.gov/glossary/term/trustworthiness
 - name: NIST CSRC
-  ref: NIST CSRC (NISTIR 8062)
-  url: https://csrc.nist.gov/glossary/term/trustworthiness
-- name: NIST CSRC
   ref: NIST CSRC (NISTIR 8320A, NISTIR 8320B)
   url: https://csrc.nist.gov/glossary/term/trustworthiness
 - name: NIST CSRC
   ref: NIST CSRC (FIPS 201)
-  url: https://csrc.nist.gov/glossary/term/trustworthiness
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-160 Vol. 1)
   url: https://csrc.nist.gov/glossary/term/trustworthiness
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160 Vol. 1)
@@ -119,11 +113,6 @@ Per NIST CSRC (NIST SP 800-161r1-upd1), the interdependent combination of attrib
 > "Worthy of being trusted to fulfill whatever critical requirements may be needed for a particular component, subsystem, system, network, application, mission, enterprise, or other entity. Note: From a privacy perspective, a trustworthy system is a system that meets specific privacy requirements in addition to meeting other critical requirements."
 > Link: https://csrc.nist.gov/glossary/term/trustworthiness
 
-### NIST CSRC — NIST CSRC (NISTIR 8062)
-> "Worthy of being trusted to fulfill whatever critical requirements may be needed for a particular component, subsystem, system, network, application, mission, enterprise, or other entity.
-Note From a privacy perspective, a trustworthy system is a system that meets specific privacy requirements in addition to meeting other critical requirements."
-> Link: https://csrc.nist.gov/glossary/term/trustworthiness
-
 ### NIST CSRC — NIST CSRC (NISTIR 8320A, NISTIR 8320B)
 > "Worthy of being trusted to fulfill whatever critical requirements may be needed."
 > Link: https://csrc.nist.gov/glossary/term/trustworthiness
@@ -138,11 +127,6 @@ Note From a privacy perspective, a trustworthy system is a system that meets spe
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
 > "Worthy of being trusted to fulfill whatever critical requirements may be needed for a particular component, subsystem, system, network, application, mission, enterprise, or other entity. Note: From a security perspective, a trustworthy system is a system that meets specific security requirements in addition to meeting other critical requirements."
-> Link: https://csrc.nist.gov/glossary/term/trustworthiness
-
-### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
-> "Worthy of being trusted to fulfill whatever critical requirements may be needed for a particular component, subsystem, system, network, application, mission, enterprise, or other entity.
-Note: From a security perspective, a trustworthy system is a system that meets specific security requirements in addition to meeting other critical requirements."
 > Link: https://csrc.nist.gov/glossary/term/trustworthiness
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2)

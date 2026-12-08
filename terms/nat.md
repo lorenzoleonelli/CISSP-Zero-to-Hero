@@ -30,12 +30,6 @@ sources:
   ref: NIST CSRC (NIST SP 800-41 Rev. 1)
   url: https://csrc.nist.gov/glossary/term/network_address_translation
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-77)
-  url: https://csrc.nist.gov/glossary/term/network_address_translation
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-86)
-  url: https://csrc.nist.gov/glossary/term/network_address_translation
-- name: NIST CSRC
   ref: NIST CSRC (NIST SP 1800-15B)
   url: https://csrc.nist.gov/glossary/term/network_address_translation
 - name: NIST CSRC
@@ -57,14 +51,6 @@ Per NIST CSRC (NIST SP 800-77), a mechanism for mapping addresses on one network
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-41 Rev. 1)
 > "A routing technology used by many firewalls to hide internal system addresses from an external network through use of an addressing schema."
-> Link: https://csrc.nist.gov/glossary/term/network_address_translation
-
-### NIST CSRC — NIST CSRC (NIST SP 800-77)
-> "A mechanism for mapping addresses on one network to addresses on another network, typically private addresses to public addresses."
-> Link: https://csrc.nist.gov/glossary/term/network_address_translation
-
-### NIST CSRC — NIST CSRC (NIST SP 800-86)
-> "The process of mapping addresses on one network to addresses on another network."
 > Link: https://csrc.nist.gov/glossary/term/network_address_translation
 
 ### NIST CSRC — NIST CSRC (NIST SP 1800-15B)

@@ -10,12 +10,12 @@ aliases: []
 related_terms:
 - negative-control-security
 - relationship
+- frames
 - association
 - sequence
 - fresh
 - confidentiality
 - integrity
-- protection
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -57,9 +57,9 @@ Per NIST CSRC (CNSSI 4009-2022), a MACsec security relationship used to provide 
 ## Related Terms
 - [negative-control-security](negative-control-security.md)
 - [relationship](relationship.md)
+- [frames](frames.md)
 - [association](association.md)
 - [sequence](sequence.md)
 - [fresh](fresh.md)
 - [confidentiality](confidentiality.md)
 - [integrity](integrity.md)
-- [protection](protection.md)

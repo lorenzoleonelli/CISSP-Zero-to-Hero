@@ -12,8 +12,9 @@ related_terms:
 - tcp-ip
 - protocol
 - communications
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-113, NIST SP 1800-21B)

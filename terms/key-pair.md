@@ -18,13 +18,13 @@ summary: 'Per NIST CSRC (FIPS 203), a set of two keys with the property that one
 aliases: []
 related_terms:
 - diffie-hellman-merkle
-- rsa
 - public
 - encapsulation-key
 - decapsulation-key
 - encryption-key
 - decryption-key
 - reference
+- public-key
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -122,10 +122,10 @@ Per NIST CSRC (FIPS 203), a set of two keys with the property that one key can b
 
 ## Related Terms
 - [diffie-hellman-merkle](diffie-hellman-merkle.md)
-- [rsa](rsa.md)
 - [public](public.md)
 - [encapsulation-key](encapsulation-key.md)
 - [decapsulation-key](decapsulation-key.md)
 - [encryption-key](encryption-key.md)
 - [decryption-key](decryption-key.md)
 - [reference](reference.md)
+- [public-key](public-key.md)

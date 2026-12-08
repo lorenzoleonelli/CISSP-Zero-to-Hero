@@ -10,8 +10,7 @@ related_terms:
 - architecture
 - design
 - implementation
-- threat
-- model
+- threat-model
 - mission
 review_status: needs_review
 review_reasons:
@@ -41,6 +40,5 @@ Per NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1), the property of an architecture, 
 - [architecture](architecture.md)
 - [design](design.md)
 - [implementation](implementation.md)
-- [threat](threat.md)
-- [model](model.md)
+- [threat-model](threat-model.md)
 - [mission](mission.md)

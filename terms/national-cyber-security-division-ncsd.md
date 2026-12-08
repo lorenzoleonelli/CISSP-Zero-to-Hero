@@ -19,26 +19,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, a former division of the U.S. Department of Homeland Security (DHS) established in June 2003 to serve as the national focal point for cybersecurity and critical infrastructure protection.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "A former division of the U.S. Department of Homeland Security (DHS) established in June 2003 to serve as the national focal point for cybersecurity and critical infrastructure protection."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "A former division of the U.S. Department of Homeland Security (DHS) established in June 2003 to serve as the national focal point for cybersecurity and critical infrastructure protection."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "A former division of the U.S. Department of Homeland Security (DHS) established in June 2003 to serve as the national focal point for cybersecurity and critical infrastructure protection."
 > Link: https://www.cisa.gov/

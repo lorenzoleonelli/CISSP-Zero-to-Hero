@@ -17,6 +17,7 @@ related_terms:
 - access
 - backup
 - cover-transec
+- internet
 - individual-accountability
 review_status: sourced_draft
 review_reasons: []
@@ -41,4 +42,5 @@ Per IETF RFC 4949 (Informational / Cross-reference), a body of security policy t
 - [access](access.md)
 - [backup](backup.md)
 - [cover-transec](cover-transec.md)
+- [internet](internet.md)
 - [individual-accountability](individual-accountability.md)

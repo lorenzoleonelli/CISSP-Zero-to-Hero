@@ -22,8 +22,9 @@ related_terms:
 - information
 - fully-qualified-domain-name
 - ip-address
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D)

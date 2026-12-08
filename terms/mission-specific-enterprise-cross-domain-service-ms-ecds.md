@@ -17,26 +17,12 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2022)
   url: https://csrc.nist.gov/glossary/term/mission_specific_ecds
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2022)
-  url: https://csrc.nist.gov/glossary/term/mission_specific_ecds
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2022)
-  url: https://csrc.nist.gov/glossary/term/mission_specific_ecds
 ---
 
 ## Summary
 Per NIST CSRC (CNSSI 4009-2022), an enterprise cross domain service available to a select community [e.g., signals intelligence (SIGINT), geospatial intelligence (GEOINT), Maritime] with a limited set of data types and domains.
 
 ## Authoritative Sources
-### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
-> "An enterprise cross domain service available to a select community [e.g., signals intelligence (SIGINT), geospatial intelligence (GEOINT), Maritime] with a limited set of data types and domains."
-> Link: https://csrc.nist.gov/glossary/term/mission_specific_ecds
-
-### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
-> "An enterprise cross domain service available to a select community [e.g., signals intelligence (SIGINT), geospatial intelligence (GEOINT), Maritime] with a limited set of data types and domains."
-> Link: https://csrc.nist.gov/glossary/term/mission_specific_ecds
-
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "An enterprise cross domain service available to a select community [e.g., signals intelligence (SIGINT), geospatial intelligence (GEOINT), Maritime] with a limited set of data types and domains."
 > Link: https://csrc.nist.gov/glossary/term/mission_specific_ecds

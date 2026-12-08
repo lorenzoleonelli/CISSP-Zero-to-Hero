@@ -15,7 +15,7 @@ related_terms:
 - negative-control-security
 - protection
 - network
-- firewall
+- personal-firewalls
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -62,4 +62,4 @@ Per NIST CSRC (NIST SP 800-127), a software application residing on a client dev
 - [negative-control-security](negative-control-security.md)
 - [protection](protection.md)
 - [network](network.md)
-- [firewall](firewall.md)
+- [personal-firewalls](personal-firewalls.md)

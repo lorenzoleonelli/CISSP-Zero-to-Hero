@@ -19,15 +19,10 @@ related_terms:
 - pop
 - piv-card
 - identity-proofing
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
@@ -40,14 +35,6 @@ sources:
 Per CISA, an identification card issued by a federal agency that contains a computer chip, which allows it to receive, store, recall, and send information in a secure method.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "An identification card issued by a federal agency that contains a computer chip, which allows it to receive, store, recall, and send information in a secure method"
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "An identification card issued by a federal agency that contains a computer chip, which allows it to receive, store, recall, and send information in a secure method"
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "An identification card issued by a federal agency that contains a computer chip, which allows it to receive, store, recall, and send information in a secure method"
 > Link: https://www.cisa.gov/

@@ -11,10 +11,10 @@ related_terms:
 - project
 - design
 - architecture
-- border-gateway-protocol
+- border-gateway-protocol-bgp
+- internet
 - negative-control-security
 - mechanisms
-- authentication
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -44,7 +44,7 @@ Per IETF RFC 4949 (Informational / Cross-reference), see: Secure BGP.
 - [project](project.md)
 - [design](design.md)
 - [architecture](architecture.md)
-- [border-gateway-protocol](border-gateway-protocol.md)
+- [border-gateway-protocol-bgp](border-gateway-protocol-bgp.md)
+- [internet](internet.md)
 - [negative-control-security](negative-control-security.md)
 - [mechanisms](mechanisms.md)
-- [authentication](authentication.md)

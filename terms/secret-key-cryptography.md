@@ -15,6 +15,7 @@ related_terms:
 - asymmetric-cryptography
 - private-key
 - secret
+- share
 - originator
 - message
 review_status: sourced_draft
@@ -39,5 +40,6 @@ Per IETF RFC 4949 (Deprecated usage), synonym for "symmetric cryptography". Depr
 - [asymmetric-cryptography](asymmetric-cryptography.md)
 - [private-key](private-key.md)
 - [secret](secret.md)
+- [share](share.md)
 - [originator](originator.md)
 - [message](message.md)

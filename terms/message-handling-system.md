@@ -9,6 +9,7 @@ summary: 'Per IETF RFC 4949 (Deprecated usage), synonym for the Internet electro
 aliases: []
 related_terms:
 - deprecated
+- internet
 - backup
 - specific
 - itu-t
@@ -40,6 +41,7 @@ Per IETF RFC 4949 (Deprecated usage), synonym for the Internet electronic mail s
 
 ## Related Terms
 - [deprecated](deprecated.md)
+- [internet](internet.md)
 - [backup](backup.md)
 - [specific](specific.md)
 - [itu-t](itu-t.md)

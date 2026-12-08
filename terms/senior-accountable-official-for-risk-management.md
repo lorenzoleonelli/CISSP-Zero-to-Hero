@@ -8,7 +8,7 @@ summary: Per NIST CSRC (NIST SP 800-37 Rev. 2), the senior official, designated 
   operational, and budgetary planning processes.
 aliases: []
 related_terms:
-- information-security-infosec
+- information-security
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,4 +26,4 @@ Per NIST CSRC (NIST SP 800-37 Rev. 2), the senior official, designated by the he
 > Link: https://csrc.nist.gov/glossary/term/senior_accountable_official_for_risk_management
 
 ## Related Terms
-- [information-security-infosec](information-security-infosec.md)
+- [information-security](information-security.md)

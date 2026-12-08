@@ -10,6 +10,7 @@ related_terms:
 - interface
 - iot-device
 - network
+- ethernet
 - wi-fi
 - bluetooth
 review_status: needs_review
@@ -40,5 +41,6 @@ Per NIST CSRC (NISTIR 8259), an interface that connects an IoT device to a netwo
 - [interface](interface.md)
 - [iot-device](iot-device.md)
 - [network](network.md)
+- [ethernet](ethernet.md)
 - [wi-fi](wi-fi.md)
 - [bluetooth](bluetooth.md)

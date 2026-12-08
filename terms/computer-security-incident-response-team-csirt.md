@@ -13,7 +13,7 @@ aliases:
 - computer security incident response team
 - CSIRT
 related_terms:
-- cert
+- computer-emergency-response-team-cert
 - first
 - security-incident
 - reference
@@ -21,15 +21,10 @@ related_terms:
 - negative-control-security
 - channel
 - incident
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Informational / Cross-reference)
   url: https://datatracker.ietf.org/doc/html/rfc4949
@@ -47,19 +42,11 @@ Per IETF RFC 4949 (Informational / Cross-reference), an organization "that coord
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "An organization "that coordinates and supports the response to security incidents that involve sites within a defined constituency." [R2350] (See: CERT, FIRST, security incident.) Tutorial: To be considered a CSIRT, an organization must do as follows: (a) Provide a (secure) channel for receiving reports about suspected security incidents. (b) Provide assistance to members of its constituency in handling the incidents. (c) Disseminate incident-related information to its constituency and other involved parties."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "An organization "that coordinates and supports the response to security incidents that involve sites within a defined constituency." [R2350] (See: CERT, FIRST, security incident.) Tutorial: To be considered a CSIRT, an organization must do as follows: (a) Provide a (secure) channel for receiving reports about suspected security incidents. (b) Provide assistance to members of its constituency in handling the incidents. (c) Disseminate incident-related information to its constituency and other involved parties."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "See: computer security incident response team."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [cert](cert.md)
+- [computer-emergency-response-team-cert](computer-emergency-response-team-cert.md)
 - [first](first.md)
 - [security-incident](security-incident.md)
 - [reference](reference.md)

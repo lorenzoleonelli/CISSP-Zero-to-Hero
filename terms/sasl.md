@@ -11,11 +11,11 @@ related_terms:
 - simple-authentication
 - generic-security-service-application-program-interface-gss-api
 - reference
+- internet
 - specification
 - authentication-service
 - protocol
 - server
-- protection
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -44,8 +44,8 @@ Per IETF RFC 4949 (Informational / Cross-reference), see: Simple Authentication 
 - [simple-authentication](simple-authentication.md)
 - [generic-security-service-application-program-interface-gss-api](generic-security-service-application-program-interface-gss-api.md)
 - [reference](reference.md)
+- [internet](internet.md)
 - [specification](specification.md)
 - [authentication-service](authentication-service.md)
 - [protocol](protocol.md)
 - [server](server.md)
-- [protection](protection.md)

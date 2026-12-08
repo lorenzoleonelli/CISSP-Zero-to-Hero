@@ -15,6 +15,7 @@ related_terms:
 - specification
 - information
 - negative-control-security
+- covert-channels
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -39,3 +40,4 @@ Per IETF RFC 4949 (Informational / Cross-reference), an analysis performed on a 
 - [specification](specification.md)
 - [information](information.md)
 - [negative-control-security](negative-control-security.md)
+- [covert-channels](covert-channels.md)

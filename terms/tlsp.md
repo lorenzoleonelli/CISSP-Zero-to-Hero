@@ -8,7 +8,6 @@ aliases:
 - Transport Layer Security Protocol (TLSP)
 - Transport Layer Security Protocol
 related_terms:
-- tls
 - end-to-end-encryption
 - protocol
 - negative-control-security
@@ -38,7 +37,6 @@ Per IETF RFC 4949 (Normative / Defined term), see: Transport Layer Security Prot
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [tls](tls.md)
 - [end-to-end-encryption](end-to-end-encryption.md)
 - [protocol](protocol.md)
 - [negative-control-security](negative-control-security.md)

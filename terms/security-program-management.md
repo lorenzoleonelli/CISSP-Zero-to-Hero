@@ -11,7 +11,7 @@ aliases: []
 related_terms:
 - cybersecurity
 - person
-- information-security-infosec
+- information-security
 - specific
 - policy
 - negative-control-security
@@ -36,7 +36,7 @@ Per CISA, in the NICE Framework, cybersecurity work where a person: Manages info
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
 - [person](person.md)
-- [information-security-infosec](information-security-infosec.md)
+- [information-security](information-security.md)
 - [specific](specific.md)
 - [policy](policy.md)
 - [negative-control-security](negative-control-security.md)

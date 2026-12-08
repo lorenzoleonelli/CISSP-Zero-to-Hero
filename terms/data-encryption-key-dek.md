@@ -13,15 +13,10 @@ related_terms:
 - cryptographic-key
 - encipher
 - application
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Informational / Cross-reference)
   url: https://datatracker.ietf.org/doc/html/rfc4949
@@ -34,14 +29,6 @@ sources:
 Per IETF RFC 4949 (Informational / Cross-reference), a cryptographic key that is used to encipher application data. (Compare: key-encrypting key.).
 
 ## Authoritative Sources
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "A cryptographic key that is used to encipher application data. (Compare: key-encrypting key.)"
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "A cryptographic key that is used to encipher application data. (Compare: key-encrypting key.)"
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "A cryptographic key that is used to encipher application data. (Compare: key-encrypting key.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

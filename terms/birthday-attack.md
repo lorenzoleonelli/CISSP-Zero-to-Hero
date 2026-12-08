@@ -22,11 +22,11 @@ related_terms:
 - reference
 - cryptographic
 - encryption
+- hash-functions
 - cryptographic-function
 - communicate-p-function
 - hash-function
-- group
-- adversary
+- share
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -47,8 +47,8 @@ Per IETF RFC 4949 (Informational / Cross-reference), a class of attacks against 
 - [reference](reference.md)
 - [cryptographic](cryptographic.md)
 - [encryption](encryption.md)
+- [hash-functions](hash-functions.md)
 - [cryptographic-function](cryptographic-function.md)
 - [communicate-p-function](communicate-p-function.md)
 - [hash-function](hash-function.md)
-- [group](group.md)
-- [adversary](adversary.md)
+- [share](share.md)

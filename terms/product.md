@@ -32,9 +32,6 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160 Vol. 1)
   url: https://csrc.nist.gov/glossary/term/product
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-160 Vol. 1)
-  url: https://csrc.nist.gov/glossary/term/product
 ---
 
 ## Summary
@@ -59,11 +56,6 @@ Per NIST CSRC (NIST SP 800-160v1r1), result of a process.
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
 > "Result of a process. Note: A system as a “product” is what is delivered by systems engineering."
-> Link: https://csrc.nist.gov/glossary/term/product
-
-### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
-> "Result of a process.
-Note: A system as a “product” is what is delivered by systems engineering."
 > Link: https://csrc.nist.gov/glossary/term/product
 
 ## Related Terms

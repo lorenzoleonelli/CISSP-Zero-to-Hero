@@ -16,12 +16,10 @@ related_terms:
 - transmission
 - analysis
 - evaluation
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
@@ -58,10 +56,6 @@ sources:
 Per CISA, the use of computers, software, networks, and electronic devices to create, process, store, retrieve, and transmit information.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "The use of computers, software, networks, and electronic devices to create, process, store, retrieve, and transmit information."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "The use of computers, software, networks, and electronic devices to create, process, store, retrieve, and transmit information."
 > Link: https://www.cisa.gov/

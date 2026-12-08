@@ -16,7 +16,7 @@ related_terms:
 - formal
 - authorization
 - clearance
-- mac
+- mandatory-access-control-mac
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -70,4 +70,4 @@ Per NIST CSRC (NIST SP 800-53 Rev. 4), a means of restricting access to objects 
 - [formal](formal.md)
 - [authorization](authorization.md)
 - [clearance](clearance.md)
-- [mac](mac.md)
+- [mandatory-access-control-mac](mandatory-access-control-mac.md)

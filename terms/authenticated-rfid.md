@@ -8,7 +8,7 @@ aliases: []
 related_terms:
 - digital-signature
 - authenticity
-- chain
+- chain-of-custody
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,4 +28,4 @@ Per NIST CSRC (NIST SP 800-98), the use of digital signature technology to provi
 ## Related Terms
 - [digital-signature](digital-signature.md)
 - [authenticity](authenticity.md)
-- [chain](chain.md)
+- [chain-of-custody](chain-of-custody.md)

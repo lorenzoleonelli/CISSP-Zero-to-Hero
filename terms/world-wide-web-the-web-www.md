@@ -11,7 +11,8 @@ related_terms:
 - hypermedia
 - collection
 - information
-- http
+- internet
+- hypertext-transfer-protocol-http
 - mechanisms
 review_status: sourced_draft
 review_reasons: []
@@ -33,5 +34,6 @@ Per IETF RFC 4949 (Normative / Defined term), the global, hypermedia-based colle
 - [hypermedia](hypermedia.md)
 - [collection](collection.md)
 - [information](information.md)
-- [http](http.md)
+- [internet](internet.md)
+- [hypertext-transfer-protocol-http](hypertext-transfer-protocol-http.md)
 - [mechanisms](mechanisms.md)

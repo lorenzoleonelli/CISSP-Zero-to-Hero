@@ -2,10 +2,12 @@
 term: Incident
 slug: incident
 manual_locked: false
-summary: 'Per CISA, an occurrence that actually or potentially results in adverse
-  consequences to (adverse effects on) (poses a threat to) an information system or
-  the information that the system processes, stores, or transmits and that may require
-  a response action to mitigate the consequences.
+summary: 'Per SANS, an incident as an adverse network event in an information system
+  or network or the threat of the occurrence of such an event. Per CISA, an occurrence
+  that actually or potentially results in adverse consequences to (adverse effects
+  on) (poses a threat to) an information system or the information that the system
+  processes, stores, or transmits and that may require a response action to mitigate
+  the consequences.
 
   An occurrence that constitutes a violation or imminent threat of violation of security
   policies, security procedures, or acceptable use policies. Per IETF RFC 4949, see:
@@ -13,16 +15,20 @@ summary: 'Per CISA, an occurrence that actually or potentially results in advers
 aliases: []
 related_terms:
 - security-incident
-- results
-- threat
+- network
+- event
 - information-system
+- threat
+- results
 - information
 - backup
-- response
-- mitigate
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
@@ -32,10 +38,14 @@ sources:
 ---
 
 ## Summary
-Per CISA, an occurrence that actually or potentially results in adverse consequences to (adverse effects on) (poses a threat to) an information system or the information that the system processes, stores, or transmits and that may require a response action to mitigate the consequences.
+Per SANS, an incident as an adverse network event in an information system or network or the threat of the occurrence of such an event. Per CISA, an occurrence that actually or potentially results in adverse consequences to (adverse effects on) (poses a threat to) an information system or the information that the system processes, stores, or transmits and that may require a response action to mitigate the consequences.
 An occurrence that constitutes a violation or imminent threat of violation of security policies, security procedures, or acceptable use policies. Per IETF RFC 4949, see: security incident.
 
 ## Authoritative Sources
+### SANS — SANS Glossary
+> "An incident as an adverse network event in an information system or network or the threat of the occurrence of such an event."
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ### CISA — CISA Glossary
 > "An occurrence that actually or potentially results in adverse consequences to (adverse effects on) (poses a threat to) an information system or the information that the system processes, stores, or transmits and that may require a response action to mitigate the consequences.
 An occurrence that constitutes a violation or imminent threat of violation of security policies, security procedures, or acceptable use policies."
@@ -47,10 +57,10 @@ An occurrence that constitutes a violation or imminent threat of violation of se
 
 ## Related Terms
 - [security-incident](security-incident.md)
-- [results](results.md)
-- [threat](threat.md)
+- [network](network.md)
+- [event](event.md)
 - [information-system](information-system.md)
+- [threat](threat.md)
+- [results](results.md)
 - [information](information.md)
 - [backup](backup.md)
-- [response](response.md)
-- [mitigate](mitigate.md)

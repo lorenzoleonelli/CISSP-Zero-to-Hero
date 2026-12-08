@@ -17,7 +17,7 @@ related_terms:
 - privacy
 - controls
 - negative-control-security
-- information-security-infosec
+- information-security
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -58,4 +58,4 @@ Note: Controls can be selected to achieve multiple objectives; those controls th
 - [privacy](privacy.md)
 - [controls](controls.md)
 - [negative-control-security](negative-control-security.md)
-- [information-security-infosec](information-security-infosec.md)
+- [information-security](information-security.md)

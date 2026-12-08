@@ -17,26 +17,12 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-128)
   url: https://csrc.nist.gov/glossary/term/extensible_configuration_checklist_description_format_xccdf
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-128)
-  url: https://csrc.nist.gov/glossary/term/extensible_configuration_checklist_description_format_xccdf
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-128)
-  url: https://csrc.nist.gov/glossary/term/extensible_configuration_checklist_description_format_xccdf
 ---
 
 ## Summary
 Per NIST CSRC (NIST SP 800-128), sCAP language for specifying checklists and reporting checklist results.
 
 ## Authoritative Sources
-### NIST CSRC — NIST CSRC (NIST SP 800-128)
-> "SCAP language for specifying checklists and reporting checklist results."
-> Link: https://csrc.nist.gov/glossary/term/extensible_configuration_checklist_description_format_xccdf
-
-### NIST CSRC — NIST CSRC (NIST SP 800-128)
-> "SCAP language for specifying checklists and reporting checklist results."
-> Link: https://csrc.nist.gov/glossary/term/extensible_configuration_checklist_description_format_xccdf
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-128)
 > "SCAP language for specifying checklists and reporting checklist results."
 > Link: https://csrc.nist.gov/glossary/term/extensible_configuration_checklist_description_format_xccdf

@@ -9,9 +9,10 @@ aliases: []
 related_terms:
 - negative-control-security
 - classified
-- internet-protocol
+- internet-protocol-ip
 - router
 - network
+- internet
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -31,6 +32,7 @@ Per IETF RFC 4949 (Other / Non-security term), the U.S. DoD's common-use Non-Cla
 ## Related Terms
 - [negative-control-security](negative-control-security.md)
 - [classified](classified.md)
-- [internet-protocol](internet-protocol.md)
+- [internet-protocol-ip](internet-protocol-ip.md)
 - [router](router.md)
 - [network](network.md)
+- [internet](internet.md)

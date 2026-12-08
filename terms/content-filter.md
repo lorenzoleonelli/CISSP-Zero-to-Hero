@@ -17,7 +17,7 @@ related_terms:
 - software
 - access
 - browser
-- server
+- cache
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -42,4 +42,4 @@ Per IETF RFC 4949 (Informational / Cross-reference), /World Wide Web/ Applicatio
 - [software](software.md)
 - [access](access.md)
 - [browser](browser.md)
-- [server](server.md)
+- [cache](cache.md)

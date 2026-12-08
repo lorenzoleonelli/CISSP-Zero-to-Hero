@@ -6,6 +6,7 @@ summary: Per NIST CSRC (NIST SP 800-38C), the bit length of the payload.
 aliases: []
 related_terms:
 - bit-length
+- payload
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,3 +25,4 @@ Per NIST CSRC (NIST SP 800-38C), the bit length of the payload.
 
 ## Related Terms
 - [bit-length](bit-length.md)
+- [payload](payload.md)

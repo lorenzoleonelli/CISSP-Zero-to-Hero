@@ -8,7 +8,6 @@ aliases:
 - Domain Keys Identified Mail (DKIM)
 - Domain Keys Identified Mail
 related_terms:
-- dns
 - pem
 - reference
 - protocol
@@ -16,6 +15,7 @@ related_terms:
 - data-integrity
 - domain
 - domain-name
+- data-origin-authentication
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -41,7 +41,6 @@ Per IETF RFC 4949 (Informational / Cross-reference), see: Domain Keys Identified
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [dns](dns.md)
 - [pem](pem.md)
 - [reference](reference.md)
 - [protocol](protocol.md)
@@ -49,3 +48,4 @@ Per IETF RFC 4949 (Informational / Cross-reference), see: Domain Keys Identified
 - [data-integrity](data-integrity.md)
 - [domain](domain.md)
 - [domain-name](domain-name.md)
+- [data-origin-authentication](data-origin-authentication.md)

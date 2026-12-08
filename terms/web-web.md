@@ -13,6 +13,7 @@ summary: 'Per IETF RFC 4949, 1. (I) /not capitalized/ IDOCs SHOULD NOT capitaliz
   at the first instance of usage.'
 aliases: []
 related_terms:
+- internet
 - web-of-trust
 - first
 review_status: sourced_draft
@@ -32,5 +33,6 @@ Per IETF RFC 4949, 1. (I) /not capitalized/ IDOCs SHOULD NOT capitalize "web" wh
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
+- [internet](internet.md)
 - [web-of-trust](web-of-trust.md)
 - [first](first.md)

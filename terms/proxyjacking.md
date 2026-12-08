@@ -11,6 +11,7 @@ related_terms:
 - target
 - proxy-server
 - targets
+- internet
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -33,3 +34,4 @@ Per CISA, a malicious technique where an attacker gains control over a target's 
 - [target](target.md)
 - [proxy-server](proxy-server.md)
 - [targets](targets.md)
+- [internet](internet.md)

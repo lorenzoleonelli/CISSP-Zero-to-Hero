@@ -23,10 +23,10 @@ related_terms:
 - x-509
 - group
 - architecture
+- internet
 - public
 - interoperability
 - range
-- trust
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -48,7 +48,7 @@ Per IETF RFC 4949, 1a. (I) A contraction of "Public-Key Infrastructure (X.509)",
 - [x-509](x-509.md)
 - [group](group.md)
 - [architecture](architecture.md)
+- [internet](internet.md)
 - [public](public.md)
 - [interoperability](interoperability.md)
 - [range](range.md)
-- [trust](trust.md)

@@ -11,6 +11,7 @@ related_terms:
 - digital-signature
 - public-key
 - private-key
+- possession
 - public
 review_status: needs_review
 review_reasons:
@@ -55,4 +56,5 @@ Per NIST CSRC (FIPS 186-5), the (mathematical) verification of the digital signa
 - [digital-signature](digital-signature.md)
 - [public-key](public-key.md)
 - [private-key](private-key.md)
+- [possession](possession.md)
 - [public](public.md)

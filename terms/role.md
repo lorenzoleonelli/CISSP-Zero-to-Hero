@@ -8,6 +8,7 @@ summary: 'Per IETF RFC 4949, 1. (I) A job function or employment position to whi
   set of rules establishing the allowed interactions between a user and the TOE.'
 aliases: []
 related_terms:
+- role-based-access-control
 - duty
 - billet
 - principal
@@ -15,7 +16,6 @@ related_terms:
 - communicate-p-function
 - other-system
 - backup
-- access-control
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -33,6 +33,7 @@ Per IETF RFC 4949, 1. (I) A job function or employment position to which people 
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
+- [role-based-access-control](role-based-access-control.md)
 - [duty](duty.md)
 - [billet](billet.md)
 - [principal](principal.md)
@@ -40,4 +41,3 @@ Per IETF RFC 4949, 1. (I) A job function or employment position to which people 
 - [communicate-p-function](communicate-p-function.md)
 - [other-system](other-system.md)
 - [backup](backup.md)
-- [access-control](access-control.md)

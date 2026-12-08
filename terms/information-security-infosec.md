@@ -14,28 +14,17 @@ aliases:
 - information systems security
 related_terms:
 - compusec
+- information-security
 - sensitive
 - information
 - disruption
 - inspection
 - measures
 - negative-control-security
-- computer
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
@@ -55,9 +44,6 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-59)
   url: https://csrc.nist.gov/glossary/term/infosec
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-16)
-  url: https://csrc.nist.gov/glossary/term/infosec
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Normative / Defined term)
   url: https://datatracker.ietf.org/doc/html/rfc4949
@@ -70,22 +56,6 @@ sources:
 Per CISA, the processes and tools designed and deployed to protect sensitive business information from modification, disruption, destruction, and inspection. Per IETF RFC 4949 (Normative / Defined term), measures that implement and assure security services in information systems, including in computer systems (see: COMPUSEC) and in communication systems (see: COMSEC).
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "The processes and tools designed and deployed to protect sensitive business information from modification, disruption, destruction, and inspection."
-> Link: https://www.cisa.gov/
-
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "Measures that implement and assure security services in information systems, including in computer systems (see: COMPUSEC) and in communication systems (see: COMSEC)."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### CISA — CISA Glossary
-> "The processes and tools designed and deployed to protect sensitive business information from modification, disruption, destruction, and inspection."
-> Link: https://www.cisa.gov/
-
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "Measures that implement and assure security services in information systems, including in computer systems (see: COMPUSEC) and in communication systems (see: COMSEC)."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
 ### CISA — CISA Glossary
 > "The processes and tools designed and deployed to protect sensitive business information from modification, disruption, destruction, and inspection."
 > Link: https://www.cisa.gov/
@@ -106,10 +76,6 @@ Per CISA, the processes and tools designed and deployed to protect sensitive bus
 > "The term 'information security' means protecting information and information systems from unauthorized access, use, disclosure, disruption, modification, or destruction in order to provide integrity, confidentiality, and availability."
 > Link: https://csrc.nist.gov/glossary/term/infosec
 
-### NIST CSRC — NIST CSRC (NIST SP 800-16)
-> "synonymous withIT Security."
-> Link: https://csrc.nist.gov/glossary/term/infosec
-
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
 > "Measures that implement and assure security services in information systems, including in computer systems (see: COMPUSEC) and in communication systems (see: COMSEC)."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
@@ -120,10 +86,10 @@ Per CISA, the processes and tools designed and deployed to protect sensitive bus
 
 ## Related Terms
 - [compusec](compusec.md)
+- [information-security](information-security.md)
 - [sensitive](sensitive.md)
 - [information](information.md)
 - [disruption](disruption.md)
 - [inspection](inspection.md)
 - [measures](measures.md)
 - [negative-control-security](negative-control-security.md)
-- [computer](computer.md)

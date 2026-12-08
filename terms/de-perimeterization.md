@@ -7,7 +7,7 @@ summary: Per CISA, an information security strategy to strengthens an organizati
   secure computer systems and protocols, high-level encryption, and authentication.
 aliases: []
 related_terms:
-- information-security-infosec
+- information-security
 - negative-control-security
 - protection
 - computer
@@ -30,7 +30,7 @@ Per CISA, an information security strategy to strengthens an organization's secu
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [information-security-infosec](information-security-infosec.md)
+- [information-security](information-security.md)
 - [negative-control-security](negative-control-security.md)
 - [protection](protection.md)
 - [computer](computer.md)

@@ -29,12 +29,12 @@ aliases: []
 related_terms:
 - hierarchical-pki
 - hierarchy-management
+- root
 - top-ca
 - end-entity
+- topology
 - issue
 - public
-- certification
-- certificate
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -54,9 +54,9 @@ Per IETF RFC 4949, 1. (I) A tree-structured (loop-free) topology of relationship
 ## Related Terms
 - [hierarchical-pki](hierarchical-pki.md)
 - [hierarchy-management](hierarchy-management.md)
+- [root](root.md)
 - [top-ca](top-ca.md)
 - [end-entity](end-entity.md)
+- [topology](topology.md)
 - [issue](issue.md)
 - [public](public.md)
-- [certification](certification.md)
-- [certificate](certificate.md)

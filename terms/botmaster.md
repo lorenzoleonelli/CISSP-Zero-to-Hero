@@ -13,10 +13,10 @@ related_terms:
 - botnet
 - network
 - metadata-compromised
+- internet
+- zombies
 - malware
 - bot-herder
-- activities
-- knowledge
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -38,7 +38,7 @@ Per CISA, a botmaster is a cybercriminal who controls a botnet - a network of co
 - [botnet](botnet.md)
 - [network](network.md)
 - [metadata-compromised](metadata-compromised.md)
+- [internet](internet.md)
+- [zombies](zombies.md)
 - [malware](malware.md)
 - [bot-herder](bot-herder.md)
-- [activities](activities.md)
-- [knowledge](knowledge.md)

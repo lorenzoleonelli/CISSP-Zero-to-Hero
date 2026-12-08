@@ -18,15 +18,10 @@ related_terms:
 - cryptographic
 - software
 - processing
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Normative / Defined term)
   url: https://datatracker.ietf.org/doc/html/rfc4949
@@ -39,14 +34,6 @@ sources:
 Per IETF RFC 4949 (Normative / Defined term), a place where ECU hardware is activated after being fabricated. (Compare: CLEF.) Tutorial: Before going to its KLIF, an ECU is not ready to be fielded, usually because it is not yet able to receive DEKs. The KLIF employs trusted processes to complete the ECU by installing needed data such as KEKs, seed values, and, in some cases, cryptographic software. After KLIF processing, the ECU is ready for deployment.
 
 ## Authoritative Sources
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "A place where ECU hardware is activated after being fabricated. (Compare: CLEF.) Tutorial: Before going to its KLIF, an ECU is not ready to be fielded, usually because it is not yet able to receive DEKs. The KLIF employs trusted processes to complete the ECU by installing needed data such as KEKs, seed values, and, in some cases, cryptographic software. After KLIF processing, the ECU is ready for deployment."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "A place where ECU hardware is activated after being fabricated. (Compare: CLEF.) Tutorial: Before going to its KLIF, an ECU is not ready to be fielded, usually because it is not yet able to receive DEKs. The KLIF employs trusted processes to complete the ECU by installing needed data such as KEKs, seed values, and, in some cases, cryptographic software. After KLIF processing, the ECU is ready for deployment."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
 > "A place where ECU hardware is activated after being fabricated. (Compare: CLEF.) Tutorial: Before going to its KLIF, an ECU is not ready to be fielded, usually because it is not yet able to receive DEKs. The KLIF employs trusted processes to complete the ECU by installing needed data such as KEKs, seed values, and, in some cases, cryptographic software. After KLIF processing, the ECU is ready for deployment."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

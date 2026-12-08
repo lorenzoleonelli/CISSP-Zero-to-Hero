@@ -18,26 +18,12 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
   url: https://csrc.nist.gov/glossary/term/short_title_assignment_requester
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-  url: https://csrc.nist.gov/glossary/term/short_title_assignment_requester
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-  url: https://csrc.nist.gov/glossary/term/short_title_assignment_requester
 ---
 
 ## Summary
 Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), the key management entity (KME) privileged to request assignment of a new short title and generation of key against that short title.
 
 ## Authoritative Sources
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "The key management entity (KME) privileged to request assignment of a new short title and generation of key against that short title."
-> Link: https://csrc.nist.gov/glossary/term/short_title_assignment_requester
-
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "The key management entity (KME) privileged to request assignment of a new short title and generation of key against that short title."
-> Link: https://csrc.nist.gov/glossary/term/short_title_assignment_requester
-
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "The key management entity (KME) privileged to request assignment of a new short title and generation of key against that short title."
 > Link: https://csrc.nist.gov/glossary/term/short_title_assignment_requester

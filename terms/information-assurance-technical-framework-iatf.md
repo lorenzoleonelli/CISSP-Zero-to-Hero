@@ -25,19 +25,12 @@ sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Other / Non-security term)
   url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Other / Non-security term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
 ## Summary
 Per IETF RFC 4949 (Other / Non-security term), a publicly available document [IATF], developed through a collaborative effort by organizations in the U.S. Government and industry, and issued by NSA. Intended for security managers and system security engineers as a tutorial and reference document about security problems in information systems and networks, to improve awareness of tradeoffs among available technology solutions and of desired characteristics of security approaches for particular problems. (See: ISO 17799, [SP14].).
 
 ## Authoritative Sources
-### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> "A publicly available document [IATF], developed through a collaborative effort by organizations in the U.S. Government and industry, and issued by NSA. Intended for security managers and system security engineers as a tutorial and reference document about security problems in information systems and networks, to improve awareness of tradeoffs among available technology solutions and of desired characteristics of security approaches for particular problems. (See: ISO 17799, [SP14].)"
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
 ### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
 > "A publicly available document [IATF], developed through a collaborative effort by organizations in the U.S. Government and industry, and issued by NSA. Intended for security managers and system security engineers as a tutorial and reference document about security problems in information systems and networks, to improve awareness of tradeoffs among available technology solutions and of desired characteristics of security approaches for particular problems. (See: ISO 17799, [SP14].)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

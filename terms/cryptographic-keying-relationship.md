@@ -6,6 +6,7 @@ summary: Per NIST CSRC (NIST SP 800-57 Part 2 Rev.1), two or more entities share
   same symmetric key.
 aliases: []
 related_terms:
+- share
 - symmetric-key
 - state
 - cryptographic-key
@@ -34,6 +35,7 @@ Per NIST CSRC (NIST SP 800-57 Part 2 Rev.1), two or more entities share the same
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_keying_relationship
 
 ## Related Terms
+- [share](share.md)
 - [symmetric-key](symmetric-key.md)
 - [state](state.md)
 - [cryptographic-key](cryptographic-key.md)

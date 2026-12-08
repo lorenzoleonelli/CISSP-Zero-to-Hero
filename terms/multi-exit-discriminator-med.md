@@ -15,26 +15,12 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-54)
   url: https://csrc.nist.gov/glossary/term/multi_exit_discriminator
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-54)
-  url: https://csrc.nist.gov/glossary/term/multi_exit_discriminator
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-54)
-  url: https://csrc.nist.gov/glossary/term/multi_exit_discriminator
 ---
 
 ## Summary
 Per NIST CSRC (NIST SP 800-54), a BGP attribute used on external links to indicate preferred entry or exit points (among many) for an AS.
 
 ## Authoritative Sources
-### NIST CSRC — NIST CSRC (NIST SP 800-54)
-> "A BGP attribute used on external links to indicate preferred entry or exit points (among many) for an AS."
-> Link: https://csrc.nist.gov/glossary/term/multi_exit_discriminator
-
-### NIST CSRC — NIST CSRC (NIST SP 800-54)
-> "A BGP attribute used on external links to indicate preferred entry or exit points (among many) for an AS."
-> Link: https://csrc.nist.gov/glossary/term/multi_exit_discriminator
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-54)
 > "A BGP attribute used on external links to indicate preferred entry or exit points (among many) for an AS."
 > Link: https://csrc.nist.gov/glossary/term/multi_exit_discriminator

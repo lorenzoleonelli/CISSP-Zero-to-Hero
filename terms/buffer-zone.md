@@ -13,9 +13,10 @@ aliases: []
 related_terms:
 - reference
 - internetwork
-- data-segment-segment
+- segment
 - security-policy
 - network
+- internet
 - public
 - firewall
 review_status: sourced_draft
@@ -37,8 +38,9 @@ Per IETF RFC 4949 (Informational / Cross-reference), a neutral internetwork segm
 ## Related Terms
 - [reference](reference.md)
 - [internetwork](internetwork.md)
-- [data-segment-segment](data-segment-segment.md)
+- [segment](segment.md)
 - [security-policy](security-policy.md)
 - [network](network.md)
+- [internet](internet.md)
 - [public](public.md)
 - [firewall](firewall.md)

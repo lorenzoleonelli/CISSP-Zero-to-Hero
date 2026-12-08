@@ -14,11 +14,11 @@ related_terms:
 - reference
 - access
 - knowledge
+- possession
 - specific
 - information
 - negative-control-security
 - custodian
-- sensitive-information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -39,8 +39,8 @@ Per IETF RFC 4949 (Informational / Cross-reference), the necessity for access to
 - [reference](reference.md)
 - [access](access.md)
 - [knowledge](knowledge.md)
+- [possession](possession.md)
 - [specific](specific.md)
 - [information](information.md)
 - [negative-control-security](negative-control-security.md)
 - [custodian](custodian.md)
-- [sensitive-information](sensitive-information.md)

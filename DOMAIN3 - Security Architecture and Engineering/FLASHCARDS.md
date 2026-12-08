@@ -16,11 +16,11 @@
 
 <details> <summary>Show answer</summary> Secure Access Service Edge (SASE) </details>
 
-5. A security model focused on maintaining [data confidentiality](../terms/data-confidentiality.md) by enforcing access control rules based on security levels.
+5. A [security model](../terms/security-model.md) focused on maintaining [data confidentiality](../terms/data-confidentiality.md) by enforcing access control rules based on security levels.
 
 <details> <summary>Show answer</summary> [Bell-LaPadula Model](../terms/bell-lapadula-model.md) </details>
 
-6. A security model that enforces data integrity by preventing lower integrity levels from modifying higher integrity data.
+6. A [security model](../terms/security-model.md) that enforces data integrity by preventing lower integrity levels from modifying higher integrity data.
 
 <details> <summary>Show answer</summary> [Biba Model](../terms/biba-model.md) </details>
 
@@ -88,7 +88,7 @@
 
 <details> <summary>Show answer</summary> High-Performance Computing </details>
 
-23. Processing data closer to the source rather than in centralized data centers, requiring localized security controls.
+23. Processing data closer to the source rather than in centralized data centers, requiring localized [security controls](../terms/security-controls.md).
 
 <details> <summary>Show answer</summary> Edge Computing </details>
 
@@ -120,7 +120,7 @@
 
 <details> <summary>Show answer</summary> [Public Key](../terms/public-key.md) Infrastructure (PKI) </details>
 
-31. A cryptanalytic method where an attacker systematically tries all possible keys or passwords to gain unauthorized access.
+31. A cryptanalytic method where an attacker systematically tries all possible keys or passwords to gain [unauthorized access](../terms/unauthorized-access.md).
 
 <details> <summary>Show answer</summary> [Brute Force](../terms/brute-force.md) Attack </details>
 
@@ -144,7 +144,7 @@
 
 <details> <summary>Show answer</summary> Pass-the-Hash Attack </details>
 
-37. Attacks that target weaknesses in the Kerberos authentication protocol to gain unauthorized access.
+37. Attacks that target weaknesses in the Kerberos authentication protocol to gain [unauthorized access](../terms/unauthorized-access.md).
 
 <details> <summary>Show answer</summary> Kerberos Exploitation </details>
 
@@ -184,13 +184,13 @@
 
 <details> <summary>Show answer</summary> Hardware Security Module (HSM) </details>
 
-47. A technique where attackers intentionally introduce errors (e.g., voltage manipulation or glitching) into a system to bypass security controls.
+47. A technique where attackers intentionally introduce errors (e.g., voltage manipulation or glitching) into a system to bypass [security controls](../terms/security-controls.md).
 
 <details> <summary>Show answer</summary> Fault Injection Attacks </details>
 
 48. A method of using quantum mechanics to securely distribute encryption keys, ensuring protection against future quantum computing attacks.
 
-<details> <summary>Show answer</summary> Quantum Key Distribution (QKD) </details>
+<details> <summary>Show answer</summary> Quantum [Key Distribution](../terms/key-distribution.md) (QKD) </details>
 
 49. Strategies like flood barriers, earthquake-resistant structures, and fireproofing to protect IT infrastructure from natural disasters.
 

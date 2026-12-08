@@ -15,11 +15,11 @@ related_terms:
 - internet-layer
 - internet-protocol-suite-ips
 - internetwork
+- internet
 - backup
 - computer
+- share
 - protocol-suite
-- address
-- icann
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -40,8 +40,8 @@ Per IETF RFC 4949, 1. (I) /not capitalized/ Abbreviation of "internetwork". 2. (
 - [internet-layer](internet-layer.md)
 - [internet-protocol-suite-ips](internet-protocol-suite-ips.md)
 - [internetwork](internetwork.md)
+- [internet](internet.md)
 - [backup](backup.md)
 - [computer](computer.md)
+- [share](share.md)
 - [protocol-suite](protocol-suite.md)
-- [address](address.md)
-- [icann](icann.md)

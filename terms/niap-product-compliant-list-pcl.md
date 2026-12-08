@@ -20,26 +20,12 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2022)
   url: https://csrc.nist.gov/glossary/term/niap_product_compliant_list
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2022)
-  url: https://csrc.nist.gov/glossary/term/niap_product_compliant_list
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2022)
-  url: https://csrc.nist.gov/glossary/term/niap_product_compliant_list
 ---
 
 ## Summary
 Per NIST CSRC (CNSSI 4009-2022), the list of CS and CS-enabled COTS products evaluated and validated pursuant to the National Information Assurance Partnership (NIAP) program. PCL products conform with Common Criteria for IT Security Evaluation (ISO/IEC Standard 15408-1:2009).
 
 ## Authoritative Sources
-### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
-> "The list of CS and CS-enabled COTS products evaluated and validated pursuant to the National Information Assurance Partnership (NIAP) program. PCL products conform with Common Criteria for IT Security Evaluation (ISO/IEC Standard 15408-1:2009)."
-> Link: https://csrc.nist.gov/glossary/term/niap_product_compliant_list
-
-### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
-> "The list of CS and CS-enabled COTS products evaluated and validated pursuant to the National Information Assurance Partnership (NIAP) program. PCL products conform with Common Criteria for IT Security Evaluation (ISO/IEC Standard 15408-1:2009)."
-> Link: https://csrc.nist.gov/glossary/term/niap_product_compliant_list
-
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "The list of CS and CS-enabled COTS products evaluated and validated pursuant to the National Information Assurance Partnership (NIAP) program. PCL products conform with Common Criteria for IT Security Evaluation (ISO/IEC Standard 15408-1:2009)."
 > Link: https://csrc.nist.gov/glossary/term/niap_product_compliant_list

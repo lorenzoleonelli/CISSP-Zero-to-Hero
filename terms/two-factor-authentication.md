@@ -6,6 +6,7 @@ summary: Per NIST CSRC (NIST SP 800-175A), proof of the possession of a physical
   software token in combination with some memorized secret knowledge.
 aliases: []
 related_terms:
+- possession
 - software
 - token
 - memorized-secret
@@ -27,6 +28,7 @@ Per NIST CSRC (NIST SP 800-175A), proof of the possession of a physical or softw
 > Link: https://csrc.nist.gov/glossary/term/two_factor_authentication
 
 ## Related Terms
+- [possession](possession.md)
 - [software](software.md)
 - [token](token.md)
 - [memorized-secret](memorized-secret.md)

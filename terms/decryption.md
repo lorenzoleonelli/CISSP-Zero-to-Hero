@@ -2,7 +2,9 @@
 term: Decryption
 slug: decryption
 manual_locked: false
-summary: 'Per CISA, the process of transforming ciphertext into its original plaintext.
+summary: 'Per SANS, decryption is the process of transforming an encrypted message
+  into its original plaintext. Per CISA, the process of transforming ciphertext into
+  its original plaintext.
 
   The process of converting encrypted data back into its original form, so it can
   be understood. Per NIST CSRC (NIST IR 8459), the process of transforming ciphertext
@@ -11,8 +13,9 @@ summary: 'Per CISA, the process of transforming ciphertext into its original pla
 aliases: []
 related_terms:
 - process
-- ciphertext
+- message
 - plaintext
+- ciphertext
 - reference
 - encryption
 - cryptographic-algorithm
@@ -21,6 +24,9 @@ review_status: needs_review
 review_reasons:
 - multiple_source_definitions
 sources:
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
@@ -51,10 +57,14 @@ sources:
 ---
 
 ## Summary
-Per CISA, the process of transforming ciphertext into its original plaintext.
+Per SANS, decryption is the process of transforming an encrypted message into its original plaintext. Per CISA, the process of transforming ciphertext into its original plaintext.
 The process of converting encrypted data back into its original form, so it can be understood. Per NIST CSRC (NIST IR 8459), the process of transforming ciphertext into plaintext. Per IETF RFC 4949 (Informational / Cross-reference), see: secondary definition under "encryption".
 
 ## Authoritative Sources
+### SANS — SANS Glossary
+> "Decryption is the process of transforming an encrypted message into its original plaintext."
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ### CISA — CISA Glossary
 > "The process of transforming ciphertext into its original plaintext.
 The process of converting encrypted data back into its original form, so it can be understood."
@@ -90,8 +100,9 @@ The process of converting encrypted data back into its original form, so it can 
 
 ## Related Terms
 - [process](process.md)
-- [ciphertext](ciphertext.md)
+- [message](message.md)
 - [plaintext](plaintext.md)
+- [ciphertext](ciphertext.md)
 - [reference](reference.md)
 - [encryption](encryption.md)
 - [cryptographic-algorithm](cryptographic-algorithm.md)

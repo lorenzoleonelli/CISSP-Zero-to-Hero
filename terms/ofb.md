@@ -14,7 +14,7 @@ related_terms:
 - algorithm
 - output-block
 - input-block
-- data-segment-segment
+- segment
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -47,4 +47,4 @@ Per IETF RFC 4949 (Normative / Defined term), see: output feedback.
 - [algorithm](algorithm.md)
 - [output-block](output-block.md)
 - [input-block](input-block.md)
-- [data-segment-segment](data-segment-segment.md)
+- [segment](segment.md)

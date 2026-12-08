@@ -6,6 +6,7 @@ summary: Per NIST CSRC (NIST IR 8270), bus and payload combined into one operati
   asset.
 aliases: []
 related_terms:
+- payload
 - asset
 review_status: sourced_draft
 review_reasons: []
@@ -24,4 +25,5 @@ Per NIST CSRC (NIST IR 8270), bus and payload combined into one operational asse
 > Link: https://csrc.nist.gov/glossary/term/satellite
 
 ## Related Terms
+- [payload](payload.md)
 - [asset](asset.md)

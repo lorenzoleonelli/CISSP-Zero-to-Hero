@@ -17,26 +17,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, an independent U.S. government agency that audits, evaluates, and provides oversight of federal programs. They assess federal agencies' security posture, identifies weaknesses, and reports on risks to information systems.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "An independent U.S. government agency that audits, evaluates, and provides oversight of federal programs. They assess federal agencies' security posture, identifies weaknesses, and reports on risks to information systems."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "An independent U.S. government agency that audits, evaluates, and provides oversight of federal programs. They assess federal agencies' security posture, identifies weaknesses, and reports on risks to information systems."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "An independent U.S. government agency that audits, evaluates, and provides oversight of federal programs. They assess federal agencies' security posture, identifies weaknesses, and reports on risks to information systems."
 > Link: https://www.cisa.gov/

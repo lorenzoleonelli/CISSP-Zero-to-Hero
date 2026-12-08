@@ -13,7 +13,7 @@ related_terms:
 - signatory
 - claimant
 - identity
-- authentication-protocol
+- possession
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -95,4 +95,4 @@ Per NIST CSRC (FIPS 204), the entity that verifies the authenticity of a digital
 - [signatory](signatory.md)
 - [claimant](claimant.md)
 - [identity](identity.md)
-- [authentication-protocol](authentication-protocol.md)
+- [possession](possession.md)

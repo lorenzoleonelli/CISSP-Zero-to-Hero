@@ -12,8 +12,7 @@ summary: 'Per IETF RFC 4949 (Deprecated usage), /slang/ A contraction of "Web pa
 aliases: []
 related_terms:
 - deprecated
-- masquerade
-- attack
+- masquerade-attack
 - attacker
 - target
 - server
@@ -37,8 +36,7 @@ Per IETF RFC 4949 (Deprecated usage), /slang/ A contraction of "Web page hijacki
 
 ## Related Terms
 - [deprecated](deprecated.md)
-- [masquerade](masquerade.md)
-- [attack](attack.md)
+- [masquerade-attack](masquerade-attack.md)
 - [attacker](attacker.md)
 - [target](target.md)
 - [server](server.md)

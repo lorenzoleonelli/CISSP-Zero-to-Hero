@@ -19,7 +19,7 @@ related_terms:
 - information
 - syntax
 - semantics
-- information-security-infosec
+- information-security
 - specific
 - constraints
 - acceptable
@@ -122,7 +122,7 @@ Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-150, NIST SP 800-53 Rev. 4), informa
 - [information](information.md)
 - [syntax](syntax.md)
 - [semantics](semantics.md)
-- [information-security-infosec](information-security-infosec.md)
+- [information-security](information-security.md)
 - [specific](specific.md)
 - [constraints](constraints.md)
 - [acceptable](acceptable.md)

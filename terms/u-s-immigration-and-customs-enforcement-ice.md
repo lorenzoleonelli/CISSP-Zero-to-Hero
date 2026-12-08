@@ -16,26 +16,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, a federal law enforcement agency under the Department of Homeland Security (DHS) that enforces federal laws governing border control, customs, trade, and immigration within the interior of the United States.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "A federal law enforcement agency under the Department of Homeland Security (DHS) that enforces federal laws governing border control, customs, trade, and immigration within the interior of the United States."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "A federal law enforcement agency under the Department of Homeland Security (DHS) that enforces federal laws governing border control, customs, trade, and immigration within the interior of the United States."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "A federal law enforcement agency under the Department of Homeland Security (DHS) that enforces federal laws governing border control, customs, trade, and immigration within the interior of the United States."
 > Link: https://www.cisa.gov/

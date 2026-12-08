@@ -9,6 +9,7 @@ aliases:
 - Internet Assigned Numbers Authority
 related_terms:
 - reference
+- internet
 - network
 - coordination
 - registration
@@ -39,6 +40,7 @@ Per IETF RFC 4949 (Informational / Cross-reference), see: Internet Assigned Numb
 
 ## Related Terms
 - [reference](reference.md)
+- [internet](internet.md)
 - [network](network.md)
 - [coordination](coordination.md)
 - [registration](registration.md)

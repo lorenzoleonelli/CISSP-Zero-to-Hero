@@ -11,10 +11,10 @@ related_terms:
 - sensitive
 - personal-information
 - entity
+- internet
 - attack
 - subscriber
 - counterfeit
-- verifier
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -58,7 +58,7 @@ Per NIST CSRC (NIST SP 800-82r3), tricking individuals into disclosing sensitive
 - [sensitive](sensitive.md)
 - [personal-information](personal-information.md)
 - [entity](entity.md)
+- [internet](internet.md)
 - [attack](attack.md)
 - [subscriber](subscriber.md)
 - [counterfeit](counterfeit.md)
-- [verifier](verifier.md)

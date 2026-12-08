@@ -8,6 +8,7 @@ summary: Per CISA, the structured approach that enables an enterprise or organiz
 aliases: []
 related_terms:
 - approach
+- share
 - information
 - risk-analysis
 - risk-management
@@ -29,6 +30,7 @@ Per CISA, the structured approach that enables an enterprise or organization to 
 
 ## Related Terms
 - [approach](approach.md)
+- [share](share.md)
 - [information](information.md)
 - [risk-analysis](risk-analysis.md)
 - [risk-management](risk-management.md)

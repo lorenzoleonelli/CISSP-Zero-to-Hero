@@ -7,6 +7,7 @@ summary: Per NIST CSRC (NIST SP 800-89), a digital signature on a private-key-po
 aliases: []
 related_terms:
 - digital-signature
+- possession
 - assurance-message
 review_status: sourced_draft
 review_reasons: []
@@ -26,4 +27,5 @@ Per NIST CSRC (NIST SP 800-89), a digital signature on a private-key-possession 
 
 ## Related Terms
 - [digital-signature](digital-signature.md)
+- [possession](possession.md)
 - [assurance-message](assurance-message.md)

@@ -7,8 +7,7 @@ summary: Per IETF RFC 4949 (Informational / Cross-reference), synonym for "masqu
 aliases: []
 related_terms:
 - reference
-- masquerade
-- attack
+- masquerade-attack
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,5 +26,4 @@ Per IETF RFC 4949 (Informational / Cross-reference), synonym for "masquerade att
 
 ## Related Terms
 - [reference](reference.md)
-- [masquerade](masquerade.md)
-- [attack](attack.md)
+- [masquerade-attack](masquerade-attack.md)

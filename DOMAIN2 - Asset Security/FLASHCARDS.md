@@ -1,11 +1,11 @@
 
 1. What are the three main roles in data ownership?
 
-<details> <summary>Show answer</summary> [Data owner](../terms/data-owner.md), data custodian, and data user. </details>
+<details> <summary>Show answer</summary> [Data owner](../terms/data-owner.md), [data custodian](../terms/data-custodian.md), and data user. </details>
 
 2. Who is responsible for classifying data?
 
-<details> <summary>Show answer</summary> The data owner. </details>
+<details> <summary>Show answer</summary> The [data owner](../terms/data-owner.md). </details>
 
 3. What is the purpose of data classification?
 
@@ -83,7 +83,7 @@
 
 <details> <summary>Show answer</summary> Hiding parts of data to protect sensitive information. </details>
 
-22. How does hashing help in data security?
+22. How does hashing help in [data security](../terms/data-security.md)?
 
 <details> <summary>Show answer</summary> It converts data into a fixed-length output that cannot be reversed. </details>
 
@@ -137,7 +137,7 @@
 
 35. What is the purpose of a [data breach](../terms/data-breach.md) response policy?
 
-<details> <summary>Show answer</summary> To define how an organization should respond to a data breach. </details>
+<details> <summary>Show answer</summary> To define how an organization should respond to a [data breach](../terms/data-breach.md). </details>
 
 36. What is an [Information Security](../terms/information-security-infosec.md) Policy (ISP)?
 
@@ -155,7 +155,7 @@
 
 <details> <summary>Show answer</summary> Unauthorized use of IT resources or applications. </details>
 
-40. What is the biggest insider threat to data security?
+40. What is the biggest insider threat to [data security](../terms/data-security.md)?
 
 <details> <summary>Show answer</summary> Employees mishandling sensitive information. </details>
 
@@ -169,17 +169,17 @@
 
 43. What is Scoping in risk management?
 
-<details> <summary>Show answer</summary> The process of selecting only relevant security controls from a broader standard or baseline for a specific system or environment. </details>
+<details> <summary>Show answer</summary> The process of selecting only relevant [security controls](../terms/security-controls.md) from a broader standard or baseline for a specific system or environment. </details>
 
 44. What is Secure Disposal?
 
 <details> <summary>Show answer</summary> The process of permanently destroying or erasing data to prevent [unauthorized access](../terms/unauthorized-access.md) or recovery. </details>
 
-45. A minimum set of security controls required to protect a system, often customized for specific operating systems or applications.
+45. A minimum set of [security controls](../terms/security-controls.md) required to protect a system, often customized for specific operating systems or applications.
 
 <details> <summary>Show answer</summary> Security Baseline </details>
 
-46. A measure designed to protect data and systems from unauthorized access, use, disclosure, modification, or destruction.
+46. A measure designed to protect data and systems from [unauthorized access](../terms/unauthorized-access.md), use, disclosure, modification, or destruction.
 
 <details> <summary>Show answer</summary> Security Control </details>
 
@@ -213,7 +213,7 @@
 
 54. Which [classification level](../terms/classification-level.md) should be applied to a server or storage medium holding multiple datasets of different sensitivity levels?
 
-<details> <summary>Show answer</summary> Always classify and protect the asset according to the **highest classification level** of the data it contains. </details>
+<details> <summary>Show answer</summary> Always classify and protect the asset according to the **highest [classification level](../terms/classification-level.md)** of the data it contains. </details>
 
 55. What is Controlled Unclassified Information (CUI)?
 
@@ -251,7 +251,7 @@
 
 <details> <summary>Show answer</summary> **Pseudonymized** data can still be re-identified using a separate key/table and remains regulated personal data; **Anonymized** data is irreversibly stripped of identifiers and falls outside GDPR. </details>
 
-64. How does Tokenization reduce PCI DSS compliance scope compared to Encryption?
+64. How does Tokenization reduce [PCI DSS](../terms/pci-dss.md) compliance scope compared to Encryption?
 
 <details> <summary>Show answer</summary> Tokenization replaces the real card number (FPAN) with a mathematically unrelated random token (DPAN) mapped in a secure Token Vault, removing downstream merchant systems from cardholder data scope. </details>
 
@@ -261,7 +261,7 @@
 
 66. What are the three deployment architectures for a Cloud Access Security Broker (CASB)?
 
-<details> <summary>Show answer</summary> **Forward Proxy** (inline between users and cloud), **Reverse Proxy** (inline in front of cloud apps), and **API-based** (out-of-band direct integration with cloud service APIs). </details>
+<details> <summary>Show answer</summary> **[Forward Proxy](../terms/forward-proxy.md)** (inline between users and cloud), **[Reverse Proxy](../terms/reverse-proxy.md)** (inline in front of cloud apps), and **API-based** (out-of-band direct integration with cloud service APIs). </details>
 
 67. What is the difference between Scoping and Tailoring when applying a security control baseline?
 

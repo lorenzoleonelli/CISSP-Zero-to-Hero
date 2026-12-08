@@ -8,7 +8,7 @@ summary: Per NIST CSRC (NIST IR 8401), a disciplined and structured process that
 aliases: []
 related_terms:
 - process
-- information-security-infosec
+- information-security
 - risk-management
 - activities
 - sdlc
@@ -49,7 +49,7 @@ Per NIST CSRC (NIST IR 8401), a disciplined and structured process that integrat
 
 ## Related Terms
 - [process](process.md)
-- [information-security-infosec](information-security-infosec.md)
+- [information-security](information-security.md)
 - [risk-management](risk-management.md)
 - [activities](activities.md)
 - [sdlc](sdlc.md)

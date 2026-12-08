@@ -11,7 +11,7 @@ aliases:
 - Elliptic Curve Digital Signature Algorithm
 related_terms:
 - elliptic-curve-digital-signature-algorithm
-- digital-signature-algorithm
+- digital-signature-algorithm-dsa
 - draft-standard
 - approved
 - elliptic-curve-cryptography
@@ -69,7 +69,7 @@ Per NIST CSRC (NIST SP 800-15), a digital signature algorithm that is an analog 
 
 ## Related Terms
 - [elliptic-curve-digital-signature-algorithm](elliptic-curve-digital-signature-algorithm.md)
-- [digital-signature-algorithm](digital-signature-algorithm.md)
+- [digital-signature-algorithm-dsa](digital-signature-algorithm-dsa.md)
 - [draft-standard](draft-standard.md)
 - [approved](approved.md)
 - [elliptic-curve-cryptography](elliptic-curve-cryptography.md)

@@ -11,6 +11,7 @@ summary: 'Per IETF RFC 4949 (Informational / Cross-reference), an abbreviation u
 aliases: []
 related_terms:
 - reference
+- internet
 - process
 - deprecated
 - first
@@ -32,6 +33,7 @@ Per IETF RFC 4949 (Informational / Cross-reference), an abbreviation used in thi
 
 ## Related Terms
 - [reference](reference.md)
+- [internet](internet.md)
 - [process](process.md)
 - [deprecated](deprecated.md)
 - [first](first.md)

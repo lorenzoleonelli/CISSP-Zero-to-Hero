@@ -7,6 +7,7 @@ summary: Per NIST CSRC (NIST SP 800-102), a payload of data that is assembled an
   a digital signature, and may also include one or more timestamps.
 aliases: []
 related_terms:
+- payload
 - message
 - signatory
 - digital-signature
@@ -50,6 +51,7 @@ Per NIST CSRC (NIST SP 800-102), a payload of data that is assembled and transmi
 > Link: https://csrc.nist.gov/glossary/term/d_lowercase
 
 ## Related Terms
+- [payload](payload.md)
 - [message](message.md)
 - [signatory](signatory.md)
 - [digital-signature](digital-signature.md)

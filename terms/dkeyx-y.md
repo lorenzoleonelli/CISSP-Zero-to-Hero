@@ -11,15 +11,10 @@ aliases:
 related_terms:
 - decrypt
 - encrypt
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-20)
-  url: https://csrc.nist.gov/glossary/term/dkeyy
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-20)
-  url: https://csrc.nist.gov/glossary/term/dkeyy
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-20)
   url: https://csrc.nist.gov/glossary/term/dkeyy
@@ -32,14 +27,6 @@ sources:
 Per NIST CSRC (NIST SP 800-20), decrypt Y with the key KEYx.
 
 ## Authoritative Sources
-### NIST CSRC — NIST CSRC (NIST SP 800-20)
-> "Decrypt Y with the key KEYx"
-> Link: https://csrc.nist.gov/glossary/term/dkeyy
-
-### NIST CSRC — NIST CSRC (NIST SP 800-20)
-> "Decrypt Y with the key KEYx"
-> Link: https://csrc.nist.gov/glossary/term/dkeyy
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-20)
 > "Decrypt Y with the key KEYx"
 > Link: https://csrc.nist.gov/glossary/term/dkeyy

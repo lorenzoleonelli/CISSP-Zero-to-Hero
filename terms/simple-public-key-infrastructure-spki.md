@@ -10,15 +10,10 @@ aliases:
 - SPKI
 related_terms:
 - reference
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Informational / Cross-reference)
   url: https://datatracker.ietf.org/doc/html/rfc4949
@@ -31,14 +26,6 @@ sources:
 Per IETF RFC 4949 (Informational / Cross-reference), a set of experimental concepts (RFCs 2692, 2693) that were proposed as alternatives to the concepts standardized in PKIX.
 
 ## Authoritative Sources
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "A set of experimental concepts (RFCs 2692, 2693) that were proposed as alternatives to the concepts standardized in PKIX."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "A set of experimental concepts (RFCs 2692, 2693) that were proposed as alternatives to the concepts standardized in PKIX."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "A set of experimental concepts (RFCs 2692, 2693) that were proposed as alternatives to the concepts standardized in PKIX."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

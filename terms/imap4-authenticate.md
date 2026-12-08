@@ -12,7 +12,7 @@ summary: 'Per IETF RFC 4949 (Informational / Cross-reference), an IMAP4 command 
   Kerberos, GSS-API, and S/Key -- are described in [R1731].'
 aliases: []
 related_terms:
-- pop3
+- post-office-protocol-version-3-pop3
 - reference
 - imap4
 - transaction
@@ -37,7 +37,7 @@ Per IETF RFC 4949 (Informational / Cross-reference), an IMAP4 command (better de
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [pop3](pop3.md)
+- [post-office-protocol-version-3-pop3](post-office-protocol-version-3-pop3.md)
 - [reference](reference.md)
 - [imap4](imap4.md)
 - [transaction](transaction.md)

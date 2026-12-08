@@ -10,6 +10,7 @@ related_terms:
 - process
 - ciphertext
 - authenticity
+- payload
 - associated-data
 review_status: sourced_draft
 review_reasons: []
@@ -31,4 +32,5 @@ Per NIST CSRC (NIST SP 800-38C), the process of CCM in which a purported ciphert
 - [process](process.md)
 - [ciphertext](ciphertext.md)
 - [authenticity](authenticity.md)
+- [payload](payload.md)
 - [associated-data](associated-data.md)

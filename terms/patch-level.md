@@ -9,6 +9,7 @@ aliases: []
 related_terms:
 - patch-set
 - identifier
+- patch
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,3 +29,4 @@ Per NIST CSRC (NISTIR 8011 Vol. 4), denotes either a patch level or a patch set.
 ## Related Terms
 - [patch-set](patch-set.md)
 - [identifier](identifier.md)
+- [patch](patch.md)

@@ -50,9 +50,6 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160 Vol. 1)
   url: https://csrc.nist.gov/glossary/term/security_architecture
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-160 Vol. 1)
-  url: https://csrc.nist.gov/glossary/term/security_architecture
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Informational / Cross-reference)
   url: https://datatracker.ietf.org/doc/html/rfc4949
@@ -88,11 +85,6 @@ Per NIST CSRC (NIST SP 800-160v1r1), fundamental concepts or properties related 
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
 > "A set of physical and logical security-relevant representations (i.e., views) of system architecture that conveys information about how the system is partitioned into security domains and makes use of security-relevant elements to enforce security policies within and between security domains based on how data and information must be protected. Note: The security architecture reflects security domains, the placement of security-relevant elements within the security domains, the interconnections and trust relationships between the security-relevant elements, and the behavior and interactions between the security-relevant elements. The security architecture, similar to the system architecture, may be expressed at different levels of abstraction and with different scopes."
-> Link: https://csrc.nist.gov/glossary/term/security_architecture
-
-### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
-> "A set of physical and logical security-relevant representations (i.e., views) of system architecture that conveys information about how the system is partitioned into security domains and makes use of security-relevant elements to enforce security policies within and between security domains based on how data and information must be protected.
-Note: The security architecture reflects security domains, the placement of security-relevant elements within the security domains, the interconnections and trust relationships between the security-relevant elements, and the behavior and interactions between the security-relevant elements. The security architecture, similar to the system architecture, may be expressed at different levels of abstraction and with different scopes."
 > Link: https://csrc.nist.gov/glossary/term/security_architecture
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)

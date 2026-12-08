@@ -15,8 +15,9 @@ related_terms:
 - integrity
 - confidentiality
 - reference
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST IR 8547)

@@ -6,7 +6,7 @@ summary: Per NIST CSRC (NIST SP 800-108, NIST SP 800-56C), message Authenticatio
   Code.
 aliases: []
 related_terms:
-- mac
+- mandatory-access-control-mac
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,4 +24,4 @@ Per NIST CSRC (NIST SP 800-108, NIST SP 800-56C), message Authentication Code.
 > Link: https://csrc.nist.gov/glossary/term/modification_access_and_creation
 
 ## Related Terms
-- [mac](mac.md)
+- [mandatory-access-control-mac](mandatory-access-control-mac.md)

@@ -9,7 +9,7 @@ summary: 'Per IETF RFC 4949 (Other / Non-security term), an urgent response to a
 aliases: []
 related_terms:
 - availability
-- cert
+- computer-emergency-response-team-cert
 - emergency-plan
 - negative-control-security
 - response
@@ -34,7 +34,7 @@ Per IETF RFC 4949 (Other / Non-security term), an urgent response to a fire, flo
 
 ## Related Terms
 - [availability](availability.md)
-- [cert](cert.md)
+- [computer-emergency-response-team-cert](computer-emergency-response-team-cert.md)
 - [emergency-plan](emergency-plan.md)
 - [negative-control-security](negative-control-security.md)
 - [response](response.md)

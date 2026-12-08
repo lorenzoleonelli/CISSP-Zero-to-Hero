@@ -25,26 +25,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, the DHS Cybersecurity Education Office (CEO) leads efforts to enhance national cybersecurity education, training, and awareness. It manages the National Initiative for Cybersecurity Careers and Studies (NICCS), providing training catalogs, certification information, and resources to support the cybersecurity workforce and expand cyber education initiatives.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "The DHS Cybersecurity Education Office (CEO) leads efforts to enhance national cybersecurity education, training, and awareness. It manages the National Initiative for Cybersecurity Careers and Studies (NICCS), providing training catalogs, certification information, and resources to support the cybersecurity workforce and expand cyber education initiatives."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "The DHS Cybersecurity Education Office (CEO) leads efforts to enhance national cybersecurity education, training, and awareness. It manages the National Initiative for Cybersecurity Careers and Studies (NICCS), providing training catalogs, certification information, and resources to support the cybersecurity workforce and expand cyber education initiatives."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "The DHS Cybersecurity Education Office (CEO) leads efforts to enhance national cybersecurity education, training, and awareness. It manages the National Initiative for Cybersecurity Careers and Studies (NICCS), providing training catalogs, certification information, and resources to support the cybersecurity workforce and expand cyber education initiatives."
 > Link: https://www.cisa.gov/

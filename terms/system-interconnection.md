@@ -9,11 +9,11 @@ related_terms:
 - information
 - information-resources
 - interconnection
+- share
 - processing
 - capability
 - support
 - public
-- authorization
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -56,8 +56,8 @@ Per NIST CSRC (CNSSI 4009-2015), the direct connection of two or more informatio
 - [information](information.md)
 - [information-resources](information-resources.md)
 - [interconnection](interconnection.md)
+- [share](share.md)
 - [processing](processing.md)
 - [capability](capability.md)
 - [support](support.md)
 - [public](public.md)
-- [authorization](authorization.md)

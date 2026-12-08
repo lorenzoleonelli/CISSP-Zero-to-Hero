@@ -22,7 +22,6 @@ related_terms:
 - proxy-server
 - router
 - subnetwork
-- internet-protocol
 - reference
 review_status: sourced_draft
 review_reasons: []
@@ -48,5 +47,4 @@ Per IETF RFC 4949 (Informational / Cross-reference), an intermediate system (int
 - [proxy-server](proxy-server.md)
 - [router](router.md)
 - [subnetwork](subnetwork.md)
-- [internet-protocol](internet-protocol.md)
 - [reference](reference.md)

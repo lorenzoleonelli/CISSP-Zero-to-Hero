@@ -15,7 +15,7 @@ summary: 'Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4), a keyed cryptographic ch
   integrity function rather than a data origin authentication function.'
 aliases: []
 related_terms:
-- mac
+- mandatory-access-control-mac
 - cryptographic-checksum
 - approved-security-function
 - deprecated
@@ -62,7 +62,7 @@ Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4), a keyed cryptographic checksum bas
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [mac](mac.md)
+- [mandatory-access-control-mac](mandatory-access-control-mac.md)
 - [cryptographic-checksum](cryptographic-checksum.md)
 - [approved-security-function](approved-security-function.md)
 - [deprecated](deprecated.md)

@@ -10,6 +10,7 @@ summary: Per NIST CSRC (NIST TN 2060), the Resource Public Key Infrastructure is
 aliases: []
 related_terms:
 - resource-public-key-infrastructure
+- internet
 - information
 - ip-address
 - originator
@@ -34,6 +35,7 @@ Per NIST CSRC (NIST TN 2060), the Resource Public Key Infrastructure is a framew
 
 ## Related Terms
 - [resource-public-key-infrastructure](resource-public-key-infrastructure.md)
+- [internet](internet.md)
 - [information](information.md)
 - [ip-address](ip-address.md)
 - [originator](originator.md)

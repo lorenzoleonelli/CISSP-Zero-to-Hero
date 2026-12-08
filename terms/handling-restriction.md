@@ -11,9 +11,9 @@ related_terms:
 - reference
 - access-control
 - fckms-services-protections
-- mac
+- mandatory-access-control-mac
 - identity
-- discretionary-access-control
+- discretionary-access-control-dac
 - administrative-security
 review_status: sourced_draft
 review_reasons: []
@@ -35,7 +35,7 @@ Per IETF RFC 4949 (Informational / Cross-reference), a type of access control ot
 - [reference](reference.md)
 - [access-control](access-control.md)
 - [fckms-services-protections](fckms-services-protections.md)
-- [mac](mac.md)
+- [mandatory-access-control-mac](mandatory-access-control-mac.md)
 - [identity](identity.md)
-- [discretionary-access-control](discretionary-access-control.md)
+- [discretionary-access-control-dac](discretionary-access-control-dac.md)
 - [administrative-security](administrative-security.md)

@@ -43,9 +43,6 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160 Vol. 1)
   url: https://csrc.nist.gov/glossary/term/control_baseline
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-160 Vol. 1)
-  url: https://csrc.nist.gov/glossary/term/control_baseline
 ---
 
 ## Summary
@@ -82,11 +79,6 @@ Per NIST CSRC (NIST SP 800-161r1-upd1), hardware, software, databases, and relev
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
 > "Formally approved version of a configuration item, regardless of media, formally designated and fixed at a specific time during the configuration item's life cycle. Note: The engineering process generates many artifacts that are maintained as a baseline over the course of the engineering effort and after its completion. The configuration control processes of the engineering effort manage baselined artifacts. Examples include stakeholder requirements baseline, system requirements baseline, architecture/design baseline, and configuration baseline."
-> Link: https://csrc.nist.gov/glossary/term/control_baseline
-
-### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
-> "Formally approved version of a configuration item, regardless of media, formally designated and fixed at a specific time during the configuration item's life cycle.
-Note: The engineering process generates many artifacts that are maintained as a baseline over the course of the engineering effort and after its completion. The configuration control processes of the engineering effort manage baselined artifacts. Examples include stakeholder requirements baseline, system requirements baseline, architecture/design baseline, and configuration baseline."
 > Link: https://csrc.nist.gov/glossary/term/control_baseline
 
 ## Related Terms

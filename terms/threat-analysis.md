@@ -47,9 +47,6 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160 Vol. 1)
   url: https://csrc.nist.gov/glossary/term/threat_analysis
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-160 Vol. 1)
-  url: https://csrc.nist.gov/glossary/term/threat_analysis
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Informational / Cross-reference)
   url: https://datatracker.ietf.org/doc/html/rfc4949
@@ -87,11 +84,6 @@ In the NICE Framework, cybersecurity work where a person: Identifies and assesse
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
 > "Assessment to evaluate the actual or potential effect of a threat to a system. Note: The threat assessment may include identifying and describing the nature of the threat."
-> Link: https://csrc.nist.gov/glossary/term/threat_analysis
-
-### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
-> "Assessment to evaluate the actual or potential effect of a threat to a system.
-Note: The threat assessment may include identifying and describing the nature of the threat."
 > Link: https://csrc.nist.gov/glossary/term/threat_analysis
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)

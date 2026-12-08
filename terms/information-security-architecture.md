@@ -10,7 +10,7 @@ aliases: []
 related_terms:
 - behavior
 - negative-control-security
-- information-security-infosec
+- information-security
 - mission
 - architecture
 - security-architecture
@@ -62,7 +62,7 @@ Per NIST CSRC (NIST SP 800-30 Rev. 1), a description of the structure and behavi
 ## Related Terms
 - [behavior](behavior.md)
 - [negative-control-security](negative-control-security.md)
-- [information-security-infosec](information-security-infosec.md)
+- [information-security](information-security.md)
 - [mission](mission.md)
 - [architecture](architecture.md)
 - [security-architecture](security-architecture.md)

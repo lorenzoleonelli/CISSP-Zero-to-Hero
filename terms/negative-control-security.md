@@ -19,15 +19,10 @@ related_terms:
 - contingency-plan
 - monitoring
 - event
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2022)
-  url: https://csrc.nist.gov/glossary/term/negative_control
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2022)
-  url: https://csrc.nist.gov/glossary/term/negative_control
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2022)
   url: https://csrc.nist.gov/glossary/term/negative_control
@@ -43,14 +38,6 @@ sources:
 Per NIST CSRC (CNSSI 4009-2022), passive form of security monitoring where a specified action or event triggers an alarm; a lack of information indicates the item being monitored is secure.
 
 ## Authoritative Sources
-### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
-> "Passive form of security monitoring where a specified action or event triggers an alarm; a lack of information indicates the item being monitored is secure."
-> Link: https://csrc.nist.gov/glossary/term/negative_control
-
-### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
-> "Passive form of security monitoring where a specified action or event triggers an alarm; a lack of information indicates the item being monitored is secure."
-> Link: https://csrc.nist.gov/glossary/term/negative_control
-
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "Passive form of security monitoring where a specified action or event triggers an alarm; a lack of information indicates the item being monitored is secure."
 > Link: https://csrc.nist.gov/glossary/term/negative_control

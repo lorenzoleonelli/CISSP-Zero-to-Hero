@@ -1,45 +1,56 @@
 ---
-term: dictionary attack
+term: Dictionary Attack
 slug: dictionary-attack
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), an attack that uses
-  a brute-force technique of successively trying all the words in some large, exhaustive
-  list. Examples: Attack an authentication service by trying all possible passwords.
-  Attack an encryption service by encrypting some known plaintext phrase with all
-  possible keys so that the key for any given encrypted message containing that phrase
-  may be obtained by lookup.'
+summary: 'Per SANS, an attack that tries all of the phrases or words in a dictionary,
+  trying to crack a password or key. A dictionary attack uses a predefined list of
+  words compared to a brute force attack that tries all possible combinations. Per
+  IETF RFC 4949 (Informational / Cross-reference), an attack that uses a brute-force
+  technique of successively trying all the words in some large, exhaustive list. Examples:
+  Attack an authentication service by trying all possible passwords. Attack an encryption
+  service by encrypting some known plaintext phrase with all possible keys so that
+  the key for any given encrypted message containing that phrase may be obtained by
+  lookup.'
 aliases: []
 related_terms:
-- reference
 - attack
+- password
+- brute-force
+- reference
 - technique
 - authentication-service
 - encryption
 - service
-- plaintext
-- message
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Informational / Cross-reference)
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
 ## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), an attack that uses a brute-force technique of successively trying all the words in some large, exhaustive list. Examples: Attack an authentication service by trying all possible passwords. Attack an encryption service by encrypting some known plaintext phrase with all possible keys so that the key for any given encrypted message containing that phrase may be obtained by lookup.
+Per SANS, an attack that tries all of the phrases or words in a dictionary, trying to crack a password or key. A dictionary attack uses a predefined list of words compared to a brute force attack that tries all possible combinations. Per IETF RFC 4949 (Informational / Cross-reference), an attack that uses a brute-force technique of successively trying all the words in some large, exhaustive list. Examples: Attack an authentication service by trying all possible passwords. Attack an encryption service by encrypting some known plaintext phrase with all possible keys so that the key for any given encrypted message containing that phrase may be obtained by lookup.
 
 ## Authoritative Sources
+### SANS — SANS Glossary
+> "An attack that tries all of the phrases or words in a dictionary, trying to crack a password or key. A dictionary attack uses a predefined list of words compared to a brute force attack that tries all possible combinations."
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "An attack that uses a brute-force technique of successively trying all the words in some large, exhaustive list. Examples: Attack an authentication service by trying all possible passwords. Attack an encryption service by encrypting some known plaintext phrase with all possible keys so that the key for any given encrypted message containing that phrase may be obtained by lookup."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [reference](reference.md)
 - [attack](attack.md)
+- [password](password.md)
+- [brute-force](brute-force.md)
+- [reference](reference.md)
 - [technique](technique.md)
 - [authentication-service](authentication-service.md)
 - [encryption](encryption.md)
 - [service](service.md)
-- [plaintext](plaintext.md)
-- [message](message.md)

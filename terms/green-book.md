@@ -21,11 +21,11 @@ related_terms:
 - rainbow-series
 - deprecated
 - password
+- internet
 - process
 - information-system
 - itu-t
 - ccitt
-- design
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -46,8 +46,8 @@ Per IETF RFC 4949 (Deprecated usage), /slang/ Synonym for "Defense Password Mana
 - [rainbow-series](rainbow-series.md)
 - [deprecated](deprecated.md)
 - [password](password.md)
+- [internet](internet.md)
 - [process](process.md)
 - [information-system](information-system.md)
 - [itu-t](itu-t.md)
 - [ccitt](ccitt.md)
-- [design](design.md)

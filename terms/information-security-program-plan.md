@@ -10,7 +10,7 @@ aliases: []
 related_terms:
 - formal
 - negative-control-security
-- information-security-infosec
+- information-security
 - controls
 review_status: needs_review
 review_reasons:
@@ -42,5 +42,5 @@ Per NIST CSRC (NIST SP 800-18r2), formal document that provides an overview of t
 ## Related Terms
 - [formal](formal.md)
 - [negative-control-security](negative-control-security.md)
-- [information-security-infosec](information-security-infosec.md)
+- [information-security](information-security.md)
 - [controls](controls.md)

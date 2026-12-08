@@ -18,19 +18,12 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-152)
   url: https://csrc.nist.gov/glossary/term/metadata_implicit
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-152)
-  url: https://csrc.nist.gov/glossary/term/metadata_implicit
 ---
 
 ## Summary
 Per NIST CSRC (NIST SP 800-152), information about a cryptographic key that may be inferred (i.e., by context), but is not explicitly recorded, managed, or protected by the CKMS.
 
 ## Authoritative Sources
-### NIST CSRC — NIST CSRC (NIST SP 800-152)
-> "Information about a cryptographic key that may be inferred (i.e., by context), but is not explicitly recorded, managed, or protected by the CKMS."
-> Link: https://csrc.nist.gov/glossary/term/metadata_implicit
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "Information about a cryptographic key that may be inferred (i.e., by context), but is not explicitly recorded, managed, or protected by the CKMS."
 > Link: https://csrc.nist.gov/glossary/term/metadata_implicit

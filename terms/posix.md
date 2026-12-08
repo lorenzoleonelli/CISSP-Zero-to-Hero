@@ -21,7 +21,7 @@ related_terms:
 - support
 - application
 - security-functionality
-- discretionary-access-control
+- discretionary-access-control-dac
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -46,4 +46,4 @@ Per IETF RFC 4949 (Normative / Defined term), portable Operating System Interfac
 - [support](support.md)
 - [application](application.md)
 - [security-functionality](security-functionality.md)
-- [discretionary-access-control](discretionary-access-control.md)
+- [discretionary-access-control-dac](discretionary-access-control-dac.md)

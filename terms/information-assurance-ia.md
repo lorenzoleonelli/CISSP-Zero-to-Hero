@@ -36,9 +36,6 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 7711)
   url: https://csrc.nist.gov/glossary/term/ia
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
@@ -60,10 +57,6 @@ Per CISA, the strategic and operational practice of managing risks to informatio
 ### NIST CSRC — NIST CSRC (NISTIR 7711)
 > "The process of establishing the identity of an entity interacting with a system."
 > Link: https://csrc.nist.gov/glossary/term/ia
-
-### CISA — CISA Glossary
-> "The strategic and operational practice of managing risks to information and information systems to ensure trustworthiness across their entire lifecycle."
-> Link: https://www.cisa.gov/
 
 ## Related Terms
 - [information](information.md)

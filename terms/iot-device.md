@@ -8,6 +8,7 @@ summary: Per NIST CSRC (NISTIR 8425), devices that have at least one transducer 
 aliases: []
 related_terms:
 - network-interface
+- ethernet
 - wi-fi
 - bluetooth
 review_status: sourced_draft
@@ -28,5 +29,6 @@ Per NIST CSRC (NISTIR 8425), devices that have at least one transducer (sensor o
 
 ## Related Terms
 - [network-interface](network-interface.md)
+- [ethernet](ethernet.md)
 - [wi-fi](wi-fi.md)
 - [bluetooth](bluetooth.md)

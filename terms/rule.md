@@ -9,8 +9,9 @@ related_terms:
 - policy-rule
 - element
 - information
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 7275 Rev. 4)

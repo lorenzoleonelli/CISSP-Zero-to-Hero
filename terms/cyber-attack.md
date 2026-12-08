@@ -14,11 +14,14 @@ related_terms:
 - system-integrity
 - availability
 - confidentiality
-- disruption
+- cyber
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
 sources:
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-82r3)
   url: https://csrc.nist.gov/glossary/term/cyber_attack
@@ -41,6 +44,10 @@ sources:
 Per NIST CSRC (NIST SP 800-82r3), an attempt to gain unauthorized access to system services, resources, or information, or an attempt to compromise system integrity, availability, or confidentiality.
 
 ## Authoritative Sources
+### SANS — SANS Glossary
+> "A cyber- attack is any unauthorized attempt to access, disrupt, steal, or damage computer systems, networks, or data. Learn more."
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ### NIST CSRC — NIST CSRC (NIST SP 800-82r3)
 > "An attempt to gain unauthorized access to system services, resources, or information, or an attempt to compromise system integrity, availability, or confidentiality."
 > Link: https://csrc.nist.gov/glossary/term/cyber_attack
@@ -69,4 +76,4 @@ Per NIST CSRC (NIST SP 800-82r3), an attempt to gain unauthorized access to syst
 - [system-integrity](system-integrity.md)
 - [availability](availability.md)
 - [confidentiality](confidentiality.md)
-- [disruption](disruption.md)
+- [cyber](cyber.md)

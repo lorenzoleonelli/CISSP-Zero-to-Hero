@@ -16,26 +16,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, representing an interconnected group of technical fields that drive innovation, economic growth, and problem-solving.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "Representing an interconnected group of technical fields that drive innovation, economic growth, and problem-solving."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "Representing an interconnected group of technical fields that drive innovation, economic growth, and problem-solving."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "Representing an interconnected group of technical fields that drive innovation, economic growth, and problem-solving."
 > Link: https://www.cisa.gov/

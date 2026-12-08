@@ -10,6 +10,7 @@ related_terms:
 - protocol
 - communications
 - network
+- ethernet
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -31,3 +32,4 @@ Per NIST CSRC (NIST SP 800-113), layer of the TCP/IP protocol stack that handles
 - [protocol](protocol.md)
 - [communications](communications.md)
 - [network](network.md)
+- [ethernet](ethernet.md)

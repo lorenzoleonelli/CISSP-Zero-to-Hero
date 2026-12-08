@@ -17,19 +17,12 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-56A Rev. 2)
   url: https://csrc.nist.gov/glossary/term/diffie_hellman_algorithm
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-56A Rev. 2)
-  url: https://csrc.nist.gov/glossary/term/diffie_hellman_algorithm
 ---
 
 ## Summary
 Per NIST CSRC (NIST SP 800-56A Rev. 2), the (non-cofactor) FFC Diffie-Hellman key-agreement primitive.
 
 ## Authoritative Sources
-### NIST CSRC — NIST CSRC (NIST SP 800-56A Rev. 2)
-> "The (non-cofactor) FFC Diffie-Hellman key-agreement primitive."
-> Link: https://csrc.nist.gov/glossary/term/diffie_hellman_algorithm
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-56A Rev. 2)
 > "The (non-cofactor) FFC Diffie-Hellman key-agreement primitive."
 > Link: https://csrc.nist.gov/glossary/term/diffie_hellman_algorithm

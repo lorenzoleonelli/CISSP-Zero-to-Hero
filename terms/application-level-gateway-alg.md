@@ -18,15 +18,10 @@ related_terms:
 - realm
 - state
 - information
+- payload
 review_status: sourced_draft
 review_reasons: []
 sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-58)
-  url: https://csrc.nist.gov/glossary/term/application_level_gateway
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-58)
-  url: https://csrc.nist.gov/glossary/term/application_level_gateway
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-58)
   url: https://csrc.nist.gov/glossary/term/application_level_gateway
@@ -40,14 +35,6 @@ Per NIST CSRC (NIST SP 800-58), application Level Gateways (ALGs) are applicatio
 > "Application Level Gateways (ALGs) are application specific translation agents that allow an application (like VOIP) on a host in one address realm to connect to its counterpart running on a host in different realm transparently. An ALG may interact with NAT to set up state, use NAT state information, modify application specific payload and perform whatever else is necessary to get the application running across disparate address realms."
 > Link: https://csrc.nist.gov/glossary/term/application_level_gateway
 
-### NIST CSRC — NIST CSRC (NIST SP 800-58)
-> "Application Level Gateways (ALGs) are application specific translation agents that allow an application (like VOIP) on a host in one address realm to connect to its counterpart running on a host in different realm transparently. An ALG may interact with NAT to set up state, use NAT state information, modify application specific payload and perform whatever else is necessary to get the application running across disparate address realms."
-> Link: https://csrc.nist.gov/glossary/term/application_level_gateway
-
-### NIST CSRC — NIST CSRC (NIST SP 800-58)
-> "Application Level Gateways (ALGs) are application specific translation agents that allow an application (like VOIP) on a host in one address realm to connect to its counterpart running on a host in different realm transparently. An ALG may interact with NAT to set up state, use NAT state information, modify application specific payload and perform whatever else is necessary to get the application running across disparate address realms."
-> Link: https://csrc.nist.gov/glossary/term/application_level_gateway
-
 ## Related Terms
 - [application](application.md)
 - [specific](specific.md)
@@ -55,3 +42,4 @@ Per NIST CSRC (NIST SP 800-58), application Level Gateways (ALGs) are applicatio
 - [realm](realm.md)
 - [state](state.md)
 - [information](information.md)
+- [payload](payload.md)

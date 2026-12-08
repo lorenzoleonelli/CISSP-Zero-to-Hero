@@ -7,10 +7,11 @@ summary: Per NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C), the internet's equi
   Name System, and translates them to Internet Protocol addresses.
 aliases: []
 related_terms:
+- internet
 - directory
 - domain
-- dns
-- internet-protocol
+- domain-name-system-dns
+- internet-protocol-ip
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,7 +29,8 @@ Per NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C), the internet's equivalent of
 > Link: https://csrc.nist.gov/glossary/term/domain_name_server
 
 ## Related Terms
+- [internet](internet.md)
 - [directory](directory.md)
 - [domain](domain.md)
-- [dns](dns.md)
-- [internet-protocol](internet-protocol.md)
+- [domain-name-system-dns](domain-name-system-dns.md)
+- [internet-protocol-ip](internet-protocol-ip.md)

@@ -15,30 +15,11 @@ related_terms:
 - application
 - internet-standard
 - computer
+- internet
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
 sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-45 Version 2)
-  url: https://csrc.nist.gov/glossary/term/simple_mail_transfer_protocol
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D, NISTIR 7250,
-    NISTIR 7387)
-  url: https://csrc.nist.gov/glossary/term/simple_mail_transfer_protocol
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-45 Version 2)
-  url: https://csrc.nist.gov/glossary/term/simple_mail_transfer_protocol
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D, NISTIR 7250,
-    NISTIR 7387)
-  url: https://csrc.nist.gov/glossary/term/simple_mail_transfer_protocol
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-45 Version 2)
   url: https://csrc.nist.gov/glossary/term/simple_mail_transfer_protocol
@@ -69,30 +50,6 @@ Per NIST CSRC (NIST SP 800-45 Version 2), an MTA protocol defined by IETF RFC 28
 > "the primary protocol used to transfer electronic mail messages on the Internet."
 > Link: https://csrc.nist.gov/glossary/term/simple_mail_transfer_protocol
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "A TCP-based, Application-Layer, Internet Standard protocol (RFC 821) for moving electronic mail messages from one computer to another."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### NIST CSRC — NIST CSRC (NIST SP 800-45 Version 2)
-> "An MTA protocol defined by IETF RFC 2821. SMTP is the most commonly used MTA protocol."
-> Link: https://csrc.nist.gov/glossary/term/simple_mail_transfer_protocol
-
-### NIST CSRC — NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D, NISTIR 7250, NISTIR 7387)
-> "the primary protocol used to transfer electronic mail messages on the Internet."
-> Link: https://csrc.nist.gov/glossary/term/simple_mail_transfer_protocol
-
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "A TCP-based, Application-Layer, Internet Standard protocol (RFC 821) for moving electronic mail messages from one computer to another."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### NIST CSRC — NIST CSRC (NIST SP 800-45 Version 2)
-> "An MTA protocol defined by IETF RFC 2821. SMTP is the most commonly used MTA protocol."
-> Link: https://csrc.nist.gov/glossary/term/simple_mail_transfer_protocol
-
-### NIST CSRC — NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D, NISTIR 7250, NISTIR 7387)
-> "the primary protocol used to transfer electronic mail messages on the Internet."
-> Link: https://csrc.nist.gov/glossary/term/simple_mail_transfer_protocol
-
 ### NIST CSRC — NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NISTIR 7250, NISTIR 7387)
 > "the primary protocol used to transfer electronic mail messages on the Internet."
 > Link: https://csrc.nist.gov/glossary/term/smtp
@@ -111,3 +68,4 @@ Per NIST CSRC (NIST SP 800-45 Version 2), an MTA protocol defined by IETF RFC 28
 - [application](application.md)
 - [internet-standard](internet-standard.md)
 - [computer](computer.md)
+- [internet](internet.md)

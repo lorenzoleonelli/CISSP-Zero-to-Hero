@@ -17,26 +17,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, application Security (AppSec) encompasses measures, tools, and practices aimed at protecting software applications from threats throughout their lifecycle.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "Application Security (AppSec) encompasses measures, tools, and practices aimed at protecting software applications from threats throughout their lifecycle."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "Application Security (AppSec) encompasses measures, tools, and practices aimed at protecting software applications from threats throughout their lifecycle."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "Application Security (AppSec) encompasses measures, tools, and practices aimed at protecting software applications from threats throughout their lifecycle."
 > Link: https://www.cisa.gov/

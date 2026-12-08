@@ -9,6 +9,7 @@ aliases: []
 related_terms:
 - software
 - fckms-component-component
+- share
 - network
 review_status: sourced_draft
 review_reasons: []
@@ -29,4 +30,5 @@ Per NIST CSRC (NIST SP 800-190), a software-defined networking component include
 ## Related Terms
 - [software](software.md)
 - [fckms-component-component](fckms-component-component.md)
+- [share](share.md)
 - [network](network.md)

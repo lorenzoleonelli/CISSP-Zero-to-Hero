@@ -1,62 +1,66 @@
 ---
-term: hash function
+term: Hash Function
 slug: hash-function
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-108r1), <p>A function that maps a bit string
-  of arbitrary length to a fixed-length bit string. Approved hash functions satisfy
-  the following properties:</p><p>i. (Collision resistance) It is computationally
-  infeasible to find any two distinct inputs that map to the same output.</p><p>ii.
-  (Preimage resistance) Given a randomly chosen target output, it is computationally
-  infeasible to find any input that maps to that output. (This property is called
-  the one-way property.)</p><p>iii. (Second preimage resistance) Given one input value,
-  it is computationally infeasible to find a second (distinct) input value that maps
-  to the same output as the first value.</p><p>This Recommendation uses the strength
-  of the preimage resistance of a hash function as a contributing factor when determining
-  the security strength provided by a key-derivation function.</p>. Per IETF RFC 4949,
-  1. (I) A function H that maps an arbitrary, variable-length bit string, s, into
-  a fixed-length string, h = H(s) (called the "hash result"). For most computing applications,
-  it is desirable that given a string s with H(s) = h, any change to s that creates
-  a different string s'' will result in an unpredictable hash result H(s'') that is,
-  with high probability, not equal to H(s). 2. (O) "A (mathematical) function which
-  maps values from a large (possibly very large) domain into a smaller range. A ''good''
-  hash function is such that the results of applying the function to a (large) set
-  of values in the domain will be evenly distributed (and apparently at random) over
-  the range." [X509] Tutorial: A hash function operates on variable-length input (e.g.,
-  a message or a file) and outputs a fixed-length output, which typically is much
-  shorter than most input values. If the algorithm is "good" as described in the "O"
-  definition, then the hash function may be a candidate for use in a security mechanism
-  to detect accidental changes in data, but not necessarily for a mechanism to detect
-  changes made by active wiretapping. (See: Tutorial under "checksum".) Security mechanisms
-  require a "cryptographic hash function" (e.g., MD2, MD4, MD5, SHA-1, Snefru), i.e.,
-  a good hash function that also has the one-way property and one of the two collision-free
-  properties: - "One-way property": Given H and a hash result h = H(s), it is hard
-  (i.e., computationally infeasible, "impossible") to find s. (Of course, given H
-  and an input s, it must be relatively easy to compute the hash result H(s).) - "Weakly
-  collision-free property": Given H and an input s, it is hard (i.e., computationally
-  infeasible, "impossible") to find a different input, s'', such that H(s) = H(s'').
-  - "Strongly collision-free property": Given H, it is hard to find any pair of inputs
-  s and s'' such that H(s) = H(s''). If H produces a hash result N bits long, then
-  to find an s'' where H(s'') = H(s) for a specific given s, the amount of computation
-  required is O(2**n); i.e., it is necessary to try on the order of 2 to the power
-  n values of s'' before finding a collision. However, to simply find any pair of
-  values s and s'' that collide, the amount of computation required is only O(2**(n/2));
-  i.e., after computing H(s) for 2 to the power n/2 randomly chosen values of s, the
-  probability is greater than 1/2 that two of those values have the same hash result.
-  (See: birthday attack.).'
+summary: 'Per SANS, an algorithm that computes a value based on a data object thereby
+  mapping the data object to a smaller data object. Per NIST CSRC (NIST SP 800-108r1),
+  <p>A function that maps a bit string of arbitrary length to a fixed-length bit string.
+  Approved hash functions satisfy the following properties:</p><p>i. (Collision resistance)
+  It is computationally infeasible to find any two distinct inputs that map to the
+  same output.</p><p>ii. (Preimage resistance) Given a randomly chosen target output,
+  it is computationally infeasible to find any input that maps to that output. (This
+  property is called the one-way property.)</p><p>iii. (Second preimage resistance)
+  Given one input value, it is computationally infeasible to find a second (distinct)
+  input value that maps to the same output as the first value.</p><p>This Recommendation
+  uses the strength of the preimage resistance of a hash function as a contributing
+  factor when determining the security strength provided by a key-derivation function.</p>.
+  Per IETF RFC 4949, 1. (I) A function H that maps an arbitrary, variable-length bit
+  string, s, into a fixed-length string, h = H(s) (called the "hash result"). For
+  most computing applications, it is desirable that given a string s with H(s) = h,
+  any change to s that creates a different string s'' will result in an unpredictable
+  hash result H(s'') that is, with high probability, not equal to H(s). 2. (O) "A
+  (mathematical) function which maps values from a large (possibly very large) domain
+  into a smaller range. A ''good'' hash function is such that the results of applying
+  the function to a (large) set of values in the domain will be evenly distributed
+  (and apparently at random) over the range." [X509] Tutorial: A hash function operates
+  on variable-length input (e.g., a message or a file) and outputs a fixed-length
+  output, which typically is much shorter than most input values. If the algorithm
+  is "good" as described in the "O" definition, then the hash function may be a candidate
+  for use in a security mechanism to detect accidental changes in data, but not necessarily
+  for a mechanism to detect changes made by active wiretapping. (See: Tutorial under
+  "checksum".) Security mechanisms require a "cryptographic hash function" (e.g.,
+  MD2, MD4, MD5, SHA-1, Snefru), i.e., a good hash function that also has the one-way
+  property and one of the two collision-free properties: - "One-way property": Given
+  H and a hash result h = H(s), it is hard (i.e., computationally infeasible, "impossible")
+  to find s. (Of course, given H and an input s, it must be relatively easy to compute
+  the hash result H(s).) - "Weakly collision-free property": Given H and an input
+  s, it is hard (i.e., computationally infeasible, "impossible") to find a different
+  input, s'', such that H(s) = H(s''). - "Strongly collision-free property": Given
+  H, it is hard to find any pair of inputs s and s'' such that H(s) = H(s''). If H
+  produces a hash result N bits long, then to find an s'' where H(s'') = H(s) for
+  a specific given s, the amount of computation required is O(2**n); i.e., it is necessary
+  to try on the order of 2 to the power n values of s'' before finding a collision.
+  However, to simply find any pair of values s and s'' that collide, the amount of
+  computation required is only O(2**(n/2)); i.e., after computing H(s) for 2 to the
+  power n/2 randomly chosen values of s, the probability is greater than 1/2 that
+  two of those values have the same hash result. (See: birthday attack.).'
 aliases: []
 related_terms:
 - birthday-attack
+- algorithm
+- value
+- object
+- mapping
 - communicate-p-function
 - bit-string
 - approved
-- collision-resistance
-- infeasible
-- preimage-resistance
-- target
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
 sources:
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-108r1)
   url: https://csrc.nist.gov/glossary/term/hash_function
@@ -119,9 +123,6 @@ sources:
   ref: NIST CSRC (NIST SP 800-57 Part 1 Rev. 4)
   url: https://csrc.nist.gov/glossary/term/hash_function
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-63-3)
-  url: https://csrc.nist.gov/glossary/term/hash_function
-- name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-175B Rev. 1)
   url: https://csrc.nist.gov/glossary/term/hash_function
 - name: NIST CSRC
@@ -148,9 +149,13 @@ sources:
 ---
 
 ## Summary
-Per NIST CSRC (NIST SP 800-108r1), <p>A function that maps a bit string of arbitrary length to a fixed-length bit string. Approved hash functions satisfy the following properties:</p><p>i. (Collision resistance) It is computationally infeasible to find any two distinct inputs that map to the same output.</p><p>ii. (Preimage resistance) Given a randomly chosen target output, it is computationally infeasible to find any input that maps to that output. (This property is called the one-way property.)</p><p>iii. (Second preimage resistance) Given one input value, it is computationally infeasible to find a second (distinct) input value that maps to the same output as the first value.</p><p>This Recommendation uses the strength of the preimage resistance of a hash function as a contributing factor when determining the security strength provided by a key-derivation function.</p>. Per IETF RFC 4949, 1. (I) A function H that maps an arbitrary, variable-length bit string, s, into a fixed-length string, h = H(s) (called the "hash result"). For most computing applications, it is desirable that given a string s with H(s) = h, any change to s that creates a different string s' will result in an unpredictable hash result H(s') that is, with high probability, not equal to H(s). 2. (O) "A (mathematical) function which maps values from a large (possibly very large) domain into a smaller range. A 'good' hash function is such that the results of applying the function to a (large) set of values in the domain will be evenly distributed (and apparently at random) over the range." [X509] Tutorial: A hash function operates on variable-length input (e.g., a message or a file) and outputs a fixed-length output, which typically is much shorter than most input values. If the algorithm is "good" as described in the "O" definition, then the hash function may be a candidate for use in a security mechanism to detect accidental changes in data, but not necessarily for a mechanism to detect changes made by active wiretapping. (See: Tutorial under "checksum".) Security mechanisms require a "cryptographic hash function" (e.g., MD2, MD4, MD5, SHA-1, Snefru), i.e., a good hash function that also has the one-way property and one of the two collision-free properties: - "One-way property": Given H and a hash result h = H(s), it is hard (i.e., computationally infeasible, "impossible") to find s. (Of course, given H and an input s, it must be relatively easy to compute the hash result H(s).) - "Weakly collision-free property": Given H and an input s, it is hard (i.e., computationally infeasible, "impossible") to find a different input, s', such that H(s) = H(s'). - "Strongly collision-free property": Given H, it is hard to find any pair of inputs s and s' such that H(s) = H(s'). If H produces a hash result N bits long, then to find an s' where H(s') = H(s) for a specific given s, the amount of computation required is O(2**n); i.e., it is necessary to try on the order of 2 to the power n values of s' before finding a collision. However, to simply find any pair of values s and s' that collide, the amount of computation required is only O(2**(n/2)); i.e., after computing H(s) for 2 to the power n/2 randomly chosen values of s, the probability is greater than 1/2 that two of those values have the same hash result. (See: birthday attack.).
+Per SANS, an algorithm that computes a value based on a data object thereby mapping the data object to a smaller data object. Per NIST CSRC (NIST SP 800-108r1), <p>A function that maps a bit string of arbitrary length to a fixed-length bit string. Approved hash functions satisfy the following properties:</p><p>i. (Collision resistance) It is computationally infeasible to find any two distinct inputs that map to the same output.</p><p>ii. (Preimage resistance) Given a randomly chosen target output, it is computationally infeasible to find any input that maps to that output. (This property is called the one-way property.)</p><p>iii. (Second preimage resistance) Given one input value, it is computationally infeasible to find a second (distinct) input value that maps to the same output as the first value.</p><p>This Recommendation uses the strength of the preimage resistance of a hash function as a contributing factor when determining the security strength provided by a key-derivation function.</p>. Per IETF RFC 4949, 1. (I) A function H that maps an arbitrary, variable-length bit string, s, into a fixed-length string, h = H(s) (called the "hash result"). For most computing applications, it is desirable that given a string s with H(s) = h, any change to s that creates a different string s' will result in an unpredictable hash result H(s') that is, with high probability, not equal to H(s). 2. (O) "A (mathematical) function which maps values from a large (possibly very large) domain into a smaller range. A 'good' hash function is such that the results of applying the function to a (large) set of values in the domain will be evenly distributed (and apparently at random) over the range." [X509] Tutorial: A hash function operates on variable-length input (e.g., a message or a file) and outputs a fixed-length output, which typically is much shorter than most input values. If the algorithm is "good" as described in the "O" definition, then the hash function may be a candidate for use in a security mechanism to detect accidental changes in data, but not necessarily for a mechanism to detect changes made by active wiretapping. (See: Tutorial under "checksum".) Security mechanisms require a "cryptographic hash function" (e.g., MD2, MD4, MD5, SHA-1, Snefru), i.e., a good hash function that also has the one-way property and one of the two collision-free properties: - "One-way property": Given H and a hash result h = H(s), it is hard (i.e., computationally infeasible, "impossible") to find s. (Of course, given H and an input s, it must be relatively easy to compute the hash result H(s).) - "Weakly collision-free property": Given H and an input s, it is hard (i.e., computationally infeasible, "impossible") to find a different input, s', such that H(s) = H(s'). - "Strongly collision-free property": Given H, it is hard to find any pair of inputs s and s' such that H(s) = H(s'). If H produces a hash result N bits long, then to find an s' where H(s') = H(s) for a specific given s, the amount of computation required is O(2**n); i.e., it is necessary to try on the order of 2 to the power n values of s' before finding a collision. However, to simply find any pair of values s and s' that collide, the amount of computation required is only O(2**(n/2)); i.e., after computing H(s) for 2 to the power n/2 randomly chosen values of s, the probability is greater than 1/2 that two of those values have the same hash result. (See: birthday attack.).
 
 ## Authoritative Sources
+### SANS — SANS Glossary
+> "An algorithm that computes a value based on a data object thereby mapping the data object to a smaller data object."
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ### NIST CSRC — NIST CSRC (NIST SP 800-108r1)
 > "<p>A function that maps a bit string of arbitrary length to a fixed-length bit string. Approved hash functions satisfy the following properties:</p><p>i. (Collision resistance) It is computationally infeasible to find any two distinct inputs that map to the same output.</p><p>ii. (Preimage resistance) Given a randomly chosen target output, it is computationally infeasible to find any input that maps to that output. (This property is called the one-way property.)</p><p>iii. (Second preimage resistance) Given one input value, it is computationally infeasible to find a second (distinct) input value that maps to the same output as the first value.</p><p>This Recommendation uses the strength of the preimage resistance of a hash function as a contributing factor when determining the security strength provided by a key-derivation function.</p>"
 > Link: https://csrc.nist.gov/glossary/term/hash_function
@@ -243,10 +248,6 @@ Approved hash functions are specified in FIPS 180."
 > "A function that maps a bit string of arbitrary (although bounded) length to a fixed-length bit string. Approved hash functions satisfy the following properties: 1. (One-way) It is computationally infeasible to find any input that maps to any pre-specified output, and 2. (Collision resistant) It is computationally infeasible to find any two distinct inputs that map to the same output."
 > Link: https://csrc.nist.gov/glossary/term/hash_function
 
-### NIST CSRC — NIST CSRC (NIST SP 800-63-3)
-> "A function that maps a bit string of arbitrary length to a fixed-length bit string. Approved hash functions satisfy the following properties: One-way - It is computationally infeasible to find any input that maps to any pre-specified output; and Collision resistant - It is computationally infeasible to find any two distinct inputs that map to the same output."
-> Link: https://csrc.nist.gov/glossary/term/hash_function
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-175B Rev. 1)
 > "A function that maps a bit string of arbitrary length to a fixed-length bit string. Approved hash functions satisfy the following properties: 1. One-way – It is computationally infeasible to find any input that maps to any pre-specified output. 2. Collision resistant – It is computationally infeasible to find any two distinct inputs that map to the same output."
 > Link: https://csrc.nist.gov/glossary/term/hash_function
@@ -283,10 +284,10 @@ Approved hash functions are specified in FIPS 180."
 
 ## Related Terms
 - [birthday-attack](birthday-attack.md)
+- [algorithm](algorithm.md)
+- [value](value.md)
+- [object](object.md)
+- [mapping](mapping.md)
 - [communicate-p-function](communicate-p-function.md)
 - [bit-string](bit-string.md)
 - [approved](approved.md)
-- [collision-resistance](collision-resistance.md)
-- [infeasible](infeasible.md)
-- [preimage-resistance](preimage-resistance.md)
-- [target](target.md)

@@ -17,7 +17,7 @@ related_terms:
 - computer-science-cs
 - examination
 - authority
-- chain
+- chain-of-custody
 - validation
 review_status: needs_review
 review_reasons:
@@ -57,5 +57,5 @@ Per CISA, the practice of collecting, preserving, analyzing, and presenting digi
 - [computer-science-cs](computer-science-cs.md)
 - [examination](examination.md)
 - [authority](authority.md)
-- [chain](chain.md)
+- [chain-of-custody](chain-of-custody.md)
 - [validation](validation.md)

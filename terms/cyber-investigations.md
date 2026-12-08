@@ -10,6 +10,7 @@ related_terms:
 - process
 - digital-evidence
 - negative-control-security
+- internet
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,3 +31,4 @@ Per CISA, the systematic process of identifying, collecting, preserving, analyzi
 - [process](process.md)
 - [digital-evidence](digital-evidence.md)
 - [negative-control-security](negative-control-security.md)
+- [internet](internet.md)

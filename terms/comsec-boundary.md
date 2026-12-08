@@ -19,8 +19,9 @@ related_terms:
 - critical
 - administrative-incident-comsec
 - key-generation
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015)

@@ -11,6 +11,7 @@ related_terms:
 - sequence
 - claimant
 - verifier
+- possession
 - identity
 - token
 - message
@@ -64,6 +65,7 @@ Per NIST CSRC (NIST SP 800-63-4), a defined sequence of messages between a claim
 - [sequence](sequence.md)
 - [claimant](claimant.md)
 - [verifier](verifier.md)
+- [possession](possession.md)
 - [identity](identity.md)
 - [token](token.md)
 - [message](message.md)

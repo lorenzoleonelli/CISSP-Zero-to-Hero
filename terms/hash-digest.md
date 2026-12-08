@@ -43,9 +43,6 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8202)
   url: https://csrc.nist.gov/glossary/term/hash_digest
-- name: NIST CSRC
-  ref: NIST CSRC (NISTIR 8202)
-  url: https://csrc.nist.gov/glossary/term/hash_digest
 ---
 
 ## Summary
@@ -82,10 +79,6 @@ Per NIST CSRC (NIST SP 800-102), the result of applying a hash function to data.
 
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "The output of a hash function (e.g., hash(data) = digest). Also known as a message digest, digest or harsh value. The number of cryptographic has functions a processor can calculate in a given time, usually denominated as hashes per second."
-> Link: https://csrc.nist.gov/glossary/term/hash_digest
-
-### NIST CSRC — NIST CSRC (NISTIR 8202)
-> "See Hash digest."
 > Link: https://csrc.nist.gov/glossary/term/hash_digest
 
 ## Related Terms

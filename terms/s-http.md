@@ -10,12 +10,12 @@ aliases:
 related_terms:
 - https
 - reference
-- internet-protocol
+- internet-protocol-ip
 - client
 - server
 - negative-control-security
 - communications
-- message
+- internet
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -43,9 +43,9 @@ Per IETF RFC 4949 (Informational / Cross-reference), see: Secure Hypertext Trans
 ## Related Terms
 - [https](https.md)
 - [reference](reference.md)
-- [internet-protocol](internet-protocol.md)
+- [internet-protocol-ip](internet-protocol-ip.md)
 - [client](client.md)
 - [server](server.md)
 - [negative-control-security](negative-control-security.md)
 - [communications](communications.md)
-- [message](message.md)
+- [internet](internet.md)

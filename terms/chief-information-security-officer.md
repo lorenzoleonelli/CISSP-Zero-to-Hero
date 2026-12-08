@@ -13,9 +13,9 @@ related_terms:
 - federal-information-security-modernization-act-fisma
 - information-system
 - negative-control-security
+- information-security
 - information-security-infosec
 - security-configuration-management-seccm
-- individual
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -108,6 +108,6 @@ Note: Organizations subordinate to federal agencies may use the term Senior Info
 - [federal-information-security-modernization-act-fisma](federal-information-security-modernization-act-fisma.md)
 - [information-system](information-system.md)
 - [negative-control-security](negative-control-security.md)
+- [information-security](information-security.md)
 - [information-security-infosec](information-security-infosec.md)
 - [security-configuration-management-seccm](security-configuration-management-seccm.md)
-- [individual](individual.md)

@@ -7,6 +7,7 @@ summary: Per NIST CSRC (NIST SP 800-63-4), an authenticator that the claimant pr
 aliases: []
 related_terms:
 - claimant
+- possession
 - authentication
 - process
 review_status: sourced_draft
@@ -27,5 +28,6 @@ Per NIST CSRC (NIST SP 800-63-4), an authenticator that the claimant proves poss
 
 ## Related Terms
 - [claimant](claimant.md)
+- [possession](possession.md)
 - [authentication](authentication.md)
 - [process](process.md)

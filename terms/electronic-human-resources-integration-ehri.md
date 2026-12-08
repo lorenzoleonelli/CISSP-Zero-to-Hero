@@ -23,26 +23,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, a U.S. government system that stores and manages federal employee HR data. It represents a sensitive system requiring strong access controls, privacy protections, and continuous monitoring.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "A U.S. government system that stores and manages federal employee HR data. It represents a sensitive system requiring strong access controls, privacy protections, and continuous monitoring."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "A U.S. government system that stores and manages federal employee HR data. It represents a sensitive system requiring strong access controls, privacy protections, and continuous monitoring."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "A U.S. government system that stores and manages federal employee HR data. It represents a sensitive system requiring strong access controls, privacy protections, and continuous monitoring."
 > Link: https://www.cisa.gov/

@@ -19,7 +19,7 @@ related_terms:
 - security-label
 - negative-control-security
 - process
-- information-security-infosec
+- information-security
 - reference
 - marking
 - metadata-bound
@@ -67,7 +67,7 @@ Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4), the means used to associ
 - [security-label](security-label.md)
 - [negative-control-security](negative-control-security.md)
 - [process](process.md)
-- [information-security-infosec](information-security-infosec.md)
+- [information-security](information-security.md)
 - [reference](reference.md)
 - [marking](marking.md)
 - [metadata-bound](metadata-bound.md)

@@ -19,7 +19,7 @@ related_terms:
 - key-escrow
 - telecommunications
 - public
-- network
+- switched-network
 - scheme
 review_status: sourced_draft
 review_reasons: []
@@ -44,5 +44,5 @@ Per IETF RFC 4949 (Normative / Defined term), an integrated microcircuit (in MYK
 - [key-escrow](key-escrow.md)
 - [telecommunications](telecommunications.md)
 - [public](public.md)
-- [network](network.md)
+- [switched-network](switched-network.md)
 - [scheme](scheme.md)

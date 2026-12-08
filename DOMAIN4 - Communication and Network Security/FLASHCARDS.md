@@ -20,7 +20,7 @@
 
 <details> <summary>Show answer</summary> [Virtual Private Network (VPN)](../terms/virtual-private-network-vpn.md) </details>
 
-6. A [security mechanism](../terms/security-mechanism.md) that detects and prevents unauthorized access to or from a private network using a set of predefined rules.
+6. A [security mechanism](../terms/security-mechanism.md) that detects and prevents [unauthorized access](../terms/unauthorized-access.md) to or from a private network using a set of predefined rules.
 
 <details> <summary>Show answer</summary> Intrusion Prevention System (IPS) </details>
 
@@ -182,7 +182,7 @@
 
 46. A system designed to detect, alert, and respond to network-based threats in real-time.
 
-<details> <summary>Show answer</summary> Network-based Intrusion Detection System (NIDS) </details>
+<details> <summary>Show answer</summary> Network-based [Intrusion Detection System](../terms/intrusion-detection-system-ids.md) (NIDS) </details>
 
 47. A feature of switches that prevents loops by disabling redundant paths in a network.
 

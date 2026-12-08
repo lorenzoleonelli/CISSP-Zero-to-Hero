@@ -108,9 +108,6 @@ sources:
   ref: NIST CSRC (NIST SP 800-57 Part 1 Rev. 4)
   url: https://csrc.nist.gov/glossary/term/cryptographic_key
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-63-3)
-  url: https://csrc.nist.gov/glossary/term/cryptographic_key
-- name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-175B Rev. 1)
   url: https://csrc.nist.gov/glossary/term/cryptographic_key
 - name: NIST CSRC
@@ -269,10 +266,6 @@ See also Asymmetric Keys, Symmetric Key."
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 4)
 > "A parameter used in conjunction with a cryptographic algorithm that determines its operation in such a way that an entity with knowledge of the key can reproduce, reverse or verify the operation, while an entity without knowledge of the key cannot. Examples include: 1. The transformation of plaintext data into ciphertext data, 2. The transformation of ciphertext data into plaintext data, 3. The computation of a digital signature from data, 4. The verification of a digital signature on data, 5. The computation of an authentication code from data, 6. The verification of an authentication code from data and a received authentication code, 7. The computation of a shared secret that is used to derive keying material."
-> Link: https://csrc.nist.gov/glossary/term/cryptographic_key
-
-### NIST CSRC — NIST CSRC (NIST SP 800-63-3)
-> "A value used to control cryptographic operations, such as decryption, encryption, signature generation, or signature verification. For the purposes of these guidelines, key requirements shall meet the minimum requirements stated in Table 2 of NIST SP 800-57 Part 1. See also Asymmetric Keys, Symmetric Key."
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_key
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-175B Rev. 1)

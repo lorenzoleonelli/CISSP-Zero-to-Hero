@@ -10,6 +10,7 @@ summary: 'Per IETF RFC 4949 (Normative / Defined term), an OSI term for a system
 aliases: []
 related_terms:
 - gateway
+- internet
 - router
 - backup
 - packet
@@ -34,6 +35,7 @@ Per IETF RFC 4949 (Normative / Defined term), an OSI term for a system of packet
 
 ## Related Terms
 - [gateway](gateway.md)
+- [internet](internet.md)
 - [router](router.md)
 - [backup](backup.md)
 - [packet](packet.md)

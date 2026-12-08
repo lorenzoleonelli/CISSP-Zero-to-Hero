@@ -9,6 +9,7 @@ aliases: []
 related_terms:
 - trust
 - federation
+- share
 - information
 review_status: sourced_draft
 review_reasons: []
@@ -29,4 +30,5 @@ Per NIST CSRC (NIST SP 800-95), trust established within a federation, enabling 
 ## Related Terms
 - [trust](trust.md)
 - [federation](federation.md)
+- [share](share.md)
 - [information](information.md)

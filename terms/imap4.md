@@ -8,11 +8,11 @@ aliases:
 - Internet Message Access Protocol, version 4 (IMAP4)
 - Internet Message Access Protocol, version 4
 related_terms:
-- imap
-- pop3
+- internet-message-access-protocol-imap
+- post-office-protocol-version-3-pop3
 - imap4-authenticate
 - reference
-- internet-protocol
+- internet-protocol-ip
 - client
 - access
 - server
@@ -41,11 +41,11 @@ Per IETF RFC 4949 (Informational / Cross-reference), see: Internet Message Acces
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [imap](imap.md)
-- [pop3](pop3.md)
+- [internet-message-access-protocol-imap](internet-message-access-protocol-imap.md)
+- [post-office-protocol-version-3-pop3](post-office-protocol-version-3-pop3.md)
 - [imap4-authenticate](imap4-authenticate.md)
 - [reference](reference.md)
-- [internet-protocol](internet-protocol.md)
+- [internet-protocol-ip](internet-protocol-ip.md)
 - [client](client.md)
 - [access](access.md)
 - [server](server.md)

@@ -13,10 +13,10 @@ related_terms:
 - cps
 - reference
 - x-509
+- internet
 - certification-hierarchy
 - security-policy
 - constraints
-- policy
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -38,7 +38,7 @@ Per IETF RFC 4949 (Informational / Cross-reference), an X.509-compliant CA at th
 - [cps](cps.md)
 - [reference](reference.md)
 - [x-509](x-509.md)
+- [internet](internet.md)
 - [certification-hierarchy](certification-hierarchy.md)
 - [security-policy](security-policy.md)
 - [constraints](constraints.md)
-- [policy](policy.md)

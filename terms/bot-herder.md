@@ -14,9 +14,9 @@ related_terms:
 - botnet
 - network
 - metadata-compromised
+- internet
+- zombies
 - malware
-- activities
-- knowledge
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -39,6 +39,6 @@ Per CISA, a bot herder (or botmaster) is a cybercriminal who controls a botnet -
 - [botnet](botnet.md)
 - [network](network.md)
 - [metadata-compromised](metadata-compromised.md)
+- [internet](internet.md)
+- [zombies](zombies.md)
 - [malware](malware.md)
-- [activities](activities.md)
-- [knowledge](knowledge.md)

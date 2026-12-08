@@ -7,6 +7,7 @@ summary: Per NIST CSRC (NIST SP 800-125), the hypervisor allowing multiple guest
 aliases: []
 related_terms:
 - hypervisor
+- share
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,3 +26,4 @@ Per NIST CSRC (NIST SP 800-125), the hypervisor allowing multiple guest OSs to s
 
 ## Related Terms
 - [hypervisor](hypervisor.md)
+- [share](share.md)

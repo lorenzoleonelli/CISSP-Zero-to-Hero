@@ -13,12 +13,12 @@ aliases: []
 related_terms:
 - computer-network
 - communications
+- internet
 - claimant
 - subject
-- session
+- session-hijacking
 - eavesdropping
 - verifier
-- reference
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -96,9 +96,9 @@ Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), an open communications medi
 ## Related Terms
 - [computer-network](computer-network.md)
 - [communications](communications.md)
+- [internet](internet.md)
 - [claimant](claimant.md)
 - [subject](subject.md)
-- [session](session.md)
+- [session-hijacking](session-hijacking.md)
 - [eavesdropping](eavesdropping.md)
 - [verifier](verifier.md)
-- [reference](reference.md)

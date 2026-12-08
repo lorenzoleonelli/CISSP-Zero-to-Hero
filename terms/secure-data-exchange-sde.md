@@ -17,19 +17,12 @@ sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Normative / Defined term)
   url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
 ## Summary
 Per IETF RFC 4949 (Normative / Defined term), a LAN security protocol defined by the IEEE 802.10 standard.
 
 ## Authoritative Sources
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "A LAN security protocol defined by the IEEE 802.10 standard."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
 > "A LAN security protocol defined by the IEEE 802.10 standard."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

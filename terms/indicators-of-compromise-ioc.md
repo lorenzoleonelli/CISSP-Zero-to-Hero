@@ -14,26 +14,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, clues and evidence of a data breach.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "Clues and evidence of a data breach."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "Clues and evidence of a data breach."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "Clues and evidence of a data breach."
 > Link: https://www.cisa.gov/

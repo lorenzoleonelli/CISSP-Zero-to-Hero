@@ -17,19 +17,12 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST Privacy Framework Version 1.0)
   url: https://csrc.nist.gov/glossary/term/govern_pf
-- name: NIST CSRC
-  ref: NIST CSRC (NIST Privacy Framework Version 1.0)
-  url: https://csrc.nist.gov/glossary/term/govern_pf
 ---
 
 ## Summary
 Per NIST CSRC (NIST Privacy Framework Version 1.0), develop and implement the organizational governance structure to enable an ongoing understanding of the organization’s risk management priorities that are informed by privacy risk.
 
 ## Authoritative Sources
-### NIST CSRC — NIST CSRC (NIST Privacy Framework Version 1.0)
-> "Develop and implement the organizational governance structure to enable an ongoing understanding of the organization’s risk management priorities that are informed by privacy risk."
-> Link: https://csrc.nist.gov/glossary/term/govern_pf
-
 ### NIST CSRC — NIST CSRC (NIST Privacy Framework Version 1.0)
 > "Develop and implement the organizational governance structure to enable an ongoing understanding of the organization’s risk management priorities that are informed by privacy risk."
 > Link: https://csrc.nist.gov/glossary/term/govern_pf

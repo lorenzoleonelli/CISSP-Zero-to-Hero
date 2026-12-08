@@ -12,6 +12,7 @@ related_terms:
 - internet-open-trading-protocol-iotp
 - negative-control-security
 - mechanism
+- internet
 - state
 - mechanisms
 review_status: sourced_draft
@@ -34,5 +35,6 @@ Per IETF RFC 4949 (Other / Non-security term), electronic cash; money that is in
 - [internet-open-trading-protocol-iotp](internet-open-trading-protocol-iotp.md)
 - [negative-control-security](negative-control-security.md)
 - [mechanism](mechanism.md)
+- [internet](internet.md)
 - [state](state.md)
 - [mechanisms](mechanisms.md)

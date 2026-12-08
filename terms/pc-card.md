@@ -19,6 +19,7 @@ related_terms:
 - proprietary
 - form-factor
 - interface
+- socket
 - cryptographic
 review_status: sourced_draft
 review_reasons: []
@@ -43,4 +44,5 @@ Per IETF RFC 4949 (Normative / Defined term), a type of credit card-sized, plug-
 - [proprietary](proprietary.md)
 - [form-factor](form-factor.md)
 - [interface](interface.md)
+- [socket](socket.md)
 - [cryptographic](cryptographic.md)

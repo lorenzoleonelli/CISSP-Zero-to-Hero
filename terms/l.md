@@ -10,7 +10,7 @@ aliases:
 - n
 related_terms:
 - message-digest
-- digital-signature-algorithm
+- digital-signature-algorithm-dsa
 - communicate-p-function
 - modulus
 - relatively-prime
@@ -40,7 +40,7 @@ Per NIST CSRC (NIST SP 800-107 Rev. 1), the length in bits of a MacTag, or the l
 
 ## Related Terms
 - [message-digest](message-digest.md)
-- [digital-signature-algorithm](digital-signature-algorithm.md)
+- [digital-signature-algorithm-dsa](digital-signature-algorithm-dsa.md)
 - [communicate-p-function](communicate-p-function.md)
 - [modulus](modulus.md)
 - [relatively-prime](relatively-prime.md)

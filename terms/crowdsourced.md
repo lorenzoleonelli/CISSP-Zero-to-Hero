@@ -12,6 +12,7 @@ aliases: []
 related_terms:
 - information
 - project
+- internet
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -33,3 +34,4 @@ The best-known example of a crowdsourcing project in which crowd workers are not
 ## Related Terms
 - [information](information.md)
 - [project](project.md)
+- [internet](internet.md)

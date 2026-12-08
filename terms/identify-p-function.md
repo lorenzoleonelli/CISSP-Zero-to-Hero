@@ -17,19 +17,12 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST Privacy Framework Version 1.0)
   url: https://csrc.nist.gov/glossary/term/identify_pf
-- name: NIST CSRC
-  ref: NIST CSRC (NIST Privacy Framework Version 1.0)
-  url: https://csrc.nist.gov/glossary/term/identify_pf
 ---
 
 ## Summary
 Per NIST CSRC (NIST Privacy Framework Version 1.0), develop the organizational understanding to manage privacy risk for individuals arising from data processing.
 
 ## Authoritative Sources
-### NIST CSRC — NIST CSRC (NIST Privacy Framework Version 1.0)
-> "Develop the organizational understanding to manage privacy risk for individuals arising from data processing."
-> Link: https://csrc.nist.gov/glossary/term/identify_pf
-
 ### NIST CSRC — NIST CSRC (NIST Privacy Framework Version 1.0)
 > "Develop the organizational understanding to manage privacy risk for individuals arising from data processing."
 > Link: https://csrc.nist.gov/glossary/term/identify_pf

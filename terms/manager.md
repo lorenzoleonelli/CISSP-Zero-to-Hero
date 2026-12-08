@@ -11,14 +11,15 @@ aliases: []
 related_terms:
 - administrative-security
 - operator
-- sso
 - user
 - individual
 - network
 - processing
 - capability
-review_status: sourced_draft
-review_reasons: []
+- reference
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 4734)
@@ -43,9 +44,9 @@ Per NIST CSRC (NISTIR 4734), an individual responsible for network resources (pe
 ## Related Terms
 - [administrative-security](administrative-security.md)
 - [operator](operator.md)
-- [sso](sso.md)
 - [user](user.md)
 - [individual](individual.md)
 - [network](network.md)
 - [processing](processing.md)
 - [capability](capability.md)
+- [reference](reference.md)

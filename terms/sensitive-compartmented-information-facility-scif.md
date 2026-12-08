@@ -19,19 +19,12 @@ sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Other / Non-security term)
   url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Other / Non-security term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
 ## Summary
 Per IETF RFC 4949 (Other / Non-security term), /U.S. Government/ "An accredited area, room, group of rooms, building, or installation where SCI may be stored, used, discussed, and/or processed." [C4009] (See: SCI. Compare: shielded enclosure.).
 
 ## Authoritative Sources
-### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> "/U.S. Government/ "An accredited area, room, group of rooms, building, or installation where SCI may be stored, used, discussed, and/or processed." [C4009] (See: SCI. Compare: shielded enclosure.)"
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
 ### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
 > "/U.S. Government/ "An accredited area, room, group of rooms, building, or installation where SCI may be stored, used, discussed, and/or processed." [C4009] (See: SCI. Compare: shielded enclosure.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

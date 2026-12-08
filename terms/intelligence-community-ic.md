@@ -31,6 +31,7 @@ related_terms:
 - national-security-agency-nsa
 - department-of-defense-dod
 - collection
+- reconnaissance
 - state
 - investigation
 review_status: needs_review
@@ -46,12 +47,6 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-60 Vol. 1 Rev. 1, NIST SP 800-60 Vol. 2 Rev. 1)
   url: https://csrc.nist.gov/glossary/term/ic
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
@@ -91,19 +86,12 @@ Per CISA, a cooperative federation of 18 federal agencies and organizations. Per
 (vii) The staff elements of the Director of Central Intelligence."
 > Link: https://csrc.nist.gov/glossary/term/ic
 
-### CISA — CISA Glossary
-> "A cooperative federation of 18 federal agencies and organizations."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "A cooperative federation of 18 federal agencies and organizations."
-> Link: https://www.cisa.gov/
-
 ## Related Terms
 - [federation](federation.md)
 - [central-intelligence-agency-cia](central-intelligence-agency-cia.md)
 - [national-security-agency-nsa](national-security-agency-nsa.md)
 - [department-of-defense-dod](department-of-defense-dod.md)
 - [collection](collection.md)
+- [reconnaissance](reconnaissance.md)
 - [state](state.md)
 - [investigation](investigation.md)

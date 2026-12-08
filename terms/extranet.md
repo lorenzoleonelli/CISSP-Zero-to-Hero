@@ -15,8 +15,10 @@ related_terms:
 - computer-network
 - application
 - reference
-review_status: sourced_draft
-review_reasons: []
+- internet
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
@@ -43,3 +45,4 @@ Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), a computer network that an org
 - [computer-network](computer-network.md)
 - [application](application.md)
 - [reference](reference.md)
+- [internet](internet.md)

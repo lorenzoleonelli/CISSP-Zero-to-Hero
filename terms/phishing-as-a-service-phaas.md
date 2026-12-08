@@ -17,26 +17,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, a subscription-based cybercrime model where developers build, host, and maintain phishing infrastructure and rent it out to low-skill attackers ("affiliates").
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "A subscription-based cybercrime model where developers build, host, and maintain phishing infrastructure and rent it out to low-skill attackers ("affiliates")."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "A subscription-based cybercrime model where developers build, host, and maintain phishing infrastructure and rent it out to low-skill attackers ("affiliates")."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "A subscription-based cybercrime model where developers build, host, and maintain phishing infrastructure and rent it out to low-skill attackers ("affiliates")."
 > Link: https://www.cisa.gov/

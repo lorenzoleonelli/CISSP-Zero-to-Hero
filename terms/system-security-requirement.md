@@ -27,9 +27,6 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160 Vol. 1)
   url: https://csrc.nist.gov/glossary/term/system_security_requirement
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-160 Vol. 1)
-  url: https://csrc.nist.gov/glossary/term/system_security_requirement
 ---
 
 ## Summary
@@ -42,11 +39,6 @@ Per NIST CSRC (NIST SP 800-160v1r1), system requirement that has security releva
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
 > "System requirements that have security relevance. System security requirements define the protection capabilities provided by the system, the performance and behavioral characteristics exhibited by the system, and the evidence used to determine that the system security requirements have been satisfied. Note: Each system security requirement is expressed in a manner that makes verification possible via analysis, observation, test, inspection, measurement, or other defined and achievable means."
-> Link: https://csrc.nist.gov/glossary/term/system_security_requirement
-
-### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
-> "System requirements that have security relevance. System security requirements define the protection capabilities provided by the system, the performance and behavioral characteristics exhibited by the system, and the evidence used to determine that the system security requirements have been satisfied.
-Note: Each system security requirement is expressed in a manner that makes verification possible via analysis, observation, test, inspection, measurement, or other defined and achievable means."
 > Link: https://csrc.nist.gov/glossary/term/system_security_requirement
 
 ## Related Terms

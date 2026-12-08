@@ -14,14 +14,12 @@ aliases:
 related_terms:
 - reference
 - activities
+- internet
 - process
 - approved
 review_status: sourced_draft
 review_reasons: []
 sources:
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Informational / Cross-reference)
   url: https://datatracker.ietf.org/doc/html/rfc4949
@@ -35,12 +33,9 @@ Per IETF RFC 4949 (Informational / Cross-reference), the part of the ISOC respon
 > "The part of the ISOC responsible for technical management of IETF activities and administration of the Internet Standards Process according to procedures approved by the ISOC Trustees. Directly responsible for actions along the "standards track", including final approval of specifications as Internet Standards. Composed of IETF Area Directors and the IETF chairperson, who also chairs the IESG. (RFC 2026)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "The part of the ISOC responsible for technical management of IETF activities and administration of the Internet Standards Process according to procedures approved by the ISOC Trustees. Directly responsible for actions along the "standards track", including final approval of specifications as Internet Standards. Composed of IETF Area Directors and the IETF chairperson, who also chairs the IESG. (RFC 2026)"
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
 ## Related Terms
 - [reference](reference.md)
 - [activities](activities.md)
+- [internet](internet.md)
 - [process](process.md)
 - [approved](approved.md)

@@ -9,6 +9,7 @@ aliases:
 - Multi-State Information Sharing and Analysis Center
 - MS-ISAC
 related_terms:
+- internet
 - negative-control-security
 - cybersecurity
 - resource
@@ -16,12 +17,6 @@ related_terms:
 review_status: sourced_draft
 review_reasons: []
 sources:
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
@@ -35,15 +30,8 @@ Per CISA, a CISA-supported collaboration with the Center for Internet Security d
 > "A CISA-supported collaboration with the Center for Internet Security designed to serve as the central cybersecurity resource for the nation's State, Local, Territorial, Tribal (SLTT) governments."
 > Link: https://www.cisa.gov/
 
-### CISA — CISA Glossary
-> "A CISA-supported collaboration with the Center for Internet Security designed to serve as the central cybersecurity resource for the nation's State, Local, Territorial, Tribal (SLTT) governments."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "A CISA-supported collaboration with the Center for Internet Security designed to serve as the central cybersecurity resource for the nation's State, Local, Territorial, Tribal (SLTT) governments."
-> Link: https://www.cisa.gov/
-
 ## Related Terms
+- [internet](internet.md)
 - [negative-control-security](negative-control-security.md)
 - [cybersecurity](cybersecurity.md)
 - [resource](resource.md)

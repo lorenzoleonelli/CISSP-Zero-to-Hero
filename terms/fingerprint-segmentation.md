@@ -11,6 +11,7 @@ related_terms:
 - key-transport-automated
 - image
 - individual
+- finger
 - capture
 review_status: sourced_draft
 review_reasons: []
@@ -32,4 +33,5 @@ Per NIST CSRC (NIST SP 800-76-2), segmentation is the automated (and often manua
 - [key-transport-automated](key-transport-automated.md)
 - [image](image.md)
 - [individual](individual.md)
+- [finger](finger.md)
 - [capture](capture.md)

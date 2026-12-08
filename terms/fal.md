@@ -36,9 +36,6 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-63-3)
   url: https://csrc.nist.gov/glossary/term/federation_assurance_level
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 1800-17b)
-  url: https://csrc.nist.gov/glossary/term/federation_assurance_level
 ---
 
 ## Summary
@@ -63,10 +60,6 @@ Per NIST CSRC (NIST SP 1800-17b), a category describing the assertion protocol u
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-3)
 > "A category describing the assertion protocol used by the federation to communicate authentication and attribute information (if applicable) to an RP."
-> Link: https://csrc.nist.gov/glossary/term/federation_assurance_level
-
-### NIST CSRC — NIST CSRC (NIST SP 1800-17b)
-> "A category describing the assertion protocol used by the federation to communicate authentication and attribute information (if applicable) to a relying party."
 > Link: https://csrc.nist.gov/glossary/term/federation_assurance_level
 
 ## Related Terms

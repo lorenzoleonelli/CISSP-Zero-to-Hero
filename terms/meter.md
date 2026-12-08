@@ -5,6 +5,7 @@ manual_locked: false
 summary: Per NIST CSRC (NIST SP 800-38C), the number of blocks in the formatted payload.
 aliases: []
 related_terms:
+- payload
 - merkle-tree
 review_status: needs_review
 review_reasons:
@@ -31,4 +32,5 @@ Per NIST CSRC (NIST SP 800-38C), the number of blocks in the formatted payload.
 > Link: https://csrc.nist.gov/glossary/term/meter
 
 ## Related Terms
+- [payload](payload.md)
 - [merkle-tree](merkle-tree.md)

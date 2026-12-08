@@ -26,9 +26,6 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
   url: https://csrc.nist.gov/glossary/term/cyclic_redundancy_check
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-72)
-  url: https://csrc.nist.gov/glossary/term/cyclic_redundancy_check
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Informational / Cross-reference)
   url: https://datatracker.ietf.org/doc/html/rfc4949
@@ -47,10 +44,6 @@ Per NIST CSRC (NIST SP 800-72), a method to ensure data has not been altered aft
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "A type of checksum algorithm that is not a cryptographic hash but is used to implement data integrity service where accidental changes to data are expected."
-> Link: https://csrc.nist.gov/glossary/term/cyclic_redundancy_check
-
-### NIST CSRC — NIST CSRC (NIST SP 800-72)
-> "A method to ensure data has not been altered after being sent through a communication channel."
 > Link: https://csrc.nist.gov/glossary/term/cyclic_redundancy_check
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)

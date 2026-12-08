@@ -15,7 +15,7 @@ related_terms:
 - server
 - backup
 - contract
-- domain
+- internet
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -48,4 +48,4 @@ Per IETF RFC 4949 (Informational / Cross-reference), see: Internet Corporation f
 - [server](server.md)
 - [backup](backup.md)
 - [contract](contract.md)
-- [domain](domain.md)
+- [internet](internet.md)

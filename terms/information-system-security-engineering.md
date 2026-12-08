@@ -9,7 +9,7 @@ summary: Per NIST CSRC (NIST SP 800-137), process that captures and refines info
 aliases: []
 related_terms:
 - process
-- information-security-infosec
+- information-security
 - information-technology
 - fckms-component-component
 - information
@@ -41,7 +41,7 @@ Per NIST CSRC (NIST SP 800-137), process that captures and refines information s
 
 ## Related Terms
 - [process](process.md)
-- [information-security-infosec](information-security-infosec.md)
+- [information-security](information-security.md)
 - [information-technology](information-technology.md)
 - [fckms-component-component](fckms-component-component.md)
 - [information](information.md)

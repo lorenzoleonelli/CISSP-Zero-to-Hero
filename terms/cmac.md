@@ -14,12 +14,13 @@ related_terms:
 - hmac
 - mode-of-operation-mode
 - cipher-based-message-authentication-code
-- mac
+- mandatory-access-control-mac
 - cipher
 - approved
 - block
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-108, NIST SP 800-56C)
@@ -46,7 +47,7 @@ Per NIST CSRC (NIST SP 800-108, NIST SP 800-56C), cipher-based Message Authentic
 - [hmac](hmac.md)
 - [mode-of-operation-mode](mode-of-operation-mode.md)
 - [cipher-based-message-authentication-code](cipher-based-message-authentication-code.md)
-- [mac](mac.md)
+- [mandatory-access-control-mac](mandatory-access-control-mac.md)
 - [cipher](cipher.md)
 - [approved](approved.md)
 - [block](block.md)

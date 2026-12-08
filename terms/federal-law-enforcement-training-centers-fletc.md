@@ -18,26 +18,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, a U.S. government organization that provides training to law enforcement personnel, including instruction related to cybercrime investigation and digital evidence handling.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "A U.S. government organization that provides training to law enforcement personnel, including instruction related to cybercrime investigation and digital evidence handling."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "A U.S. government organization that provides training to law enforcement personnel, including instruction related to cybercrime investigation and digital evidence handling."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "A U.S. government organization that provides training to law enforcement personnel, including instruction related to cybercrime investigation and digital evidence handling."
 > Link: https://www.cisa.gov/

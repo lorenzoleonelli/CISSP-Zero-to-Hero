@@ -9,6 +9,7 @@ summary: Per NIST CSRC (NIST TN 2060), the Resource Public Key Infrastructure is
   AS is permitted to publish the embedded IP address prefix(es).
 aliases: []
 related_terms:
+- internet
 - information
 - ip-address
 - originator
@@ -32,6 +33,7 @@ Per NIST CSRC (NIST TN 2060), the Resource Public Key Infrastructure is a framew
 > Link: https://csrc.nist.gov/glossary/term/resource_public_key_infrastructure
 
 ## Related Terms
+- [internet](internet.md)
 - [information](information.md)
 - [ip-address](ip-address.md)
 - [originator](originator.md)

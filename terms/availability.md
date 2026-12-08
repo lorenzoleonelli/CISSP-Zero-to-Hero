@@ -2,7 +2,9 @@
 term: Availability
 slug: availability
 manual_locked: false
-summary: 'Per CISA, the property of being accessible and usable upon demand. In cybersecurity,
+summary: 'Per SANS, availability is the need to ensure that the business purpose of
+  the system can be met and that it is accessible to those who need to use it. Per
+  CISA, the property of being accessible and usable upon demand. In cybersecurity,
   applies to assets such as information or information systems. Per NIST CSRC (NISTIR
   7946), measures an attacker’s ability to disrupt or prevent access to services or
   data. Vulnerabilities that impact availability can affect hardware, software, and
@@ -28,17 +30,20 @@ aliases:
 - PNT
 related_terms:
 - critical
-- denial-of-service-dos
+- denial-of-service
 - precedence
 - reliability
 - survivability
+- backup
 - cybersecurity
 - information
-- measures
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
 sources:
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
@@ -101,9 +106,6 @@ sources:
   ref: NIST CSRC (NIST SP 800-160 Vol. 1)
   url: https://csrc.nist.gov/glossary/term/availability
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-160 Vol. 1)
-  url: https://csrc.nist.gov/glossary/term/availability
-- name: NIST CSRC
   ref: NIST CSRC (NISTIR 8323, NIST IR 8323r1)
   url: https://csrc.nist.gov/glossary/term/availability_pnt
 - name: IETF RFC 4949
@@ -112,9 +114,13 @@ sources:
 ---
 
 ## Summary
-Per CISA, the property of being accessible and usable upon demand. In cybersecurity, applies to assets such as information or information systems. Per NIST CSRC (NISTIR 7946), measures an attacker’s ability to disrupt or prevent access to services or data. Vulnerabilities that impact availability can affect hardware, software, and network resources, such as flooding network bandwidth, consuming large amounts of memory, CPU cycles, or unnecessary power consumption. Per IETF RFC 4949, 1. (I) The property of a system or a system resource being accessible, or usable or operational upon demand, by an authorized system entity, according to performance specifications for the system; i.e., a system is available if it provides services according to the system design whenever users request them. (See: critical, denial of service. Compare: precedence, reliability, survivability.) 2. (O) "The property of being accessible and usable upon demand by an authorized entity." [I7498-2] 3. (D) "Timely, reliable access to data and information services for authorized users." [C4009] Deprecated Definition: IDOCs SHOULD NOT use the term with definition 3; the definition mixes "availability" with "reliability", which is a different property. (See: reliability.) Tutorial: Availability requirements can be specified by quantitative metrics, but sometimes are stated qualitatively, such as in the following: - "Flexible tolerance for delay" may mean that brief system outages do not endanger mission accomplishment, but extended outages may endanger the mission. - "Minimum tolerance for delay" may mean that mission accomplishment requires the system to provide requested services in a short time.
+Per SANS, availability is the need to ensure that the business purpose of the system can be met and that it is accessible to those who need to use it. Per CISA, the property of being accessible and usable upon demand. In cybersecurity, applies to assets such as information or information systems. Per NIST CSRC (NISTIR 7946), measures an attacker’s ability to disrupt or prevent access to services or data. Vulnerabilities that impact availability can affect hardware, software, and network resources, such as flooding network bandwidth, consuming large amounts of memory, CPU cycles, or unnecessary power consumption. Per IETF RFC 4949, 1. (I) The property of a system or a system resource being accessible, or usable or operational upon demand, by an authorized system entity, according to performance specifications for the system; i.e., a system is available if it provides services according to the system design whenever users request them. (See: critical, denial of service. Compare: precedence, reliability, survivability.) 2. (O) "The property of being accessible and usable upon demand by an authorized entity." [I7498-2] 3. (D) "Timely, reliable access to data and information services for authorized users." [C4009] Deprecated Definition: IDOCs SHOULD NOT use the term with definition 3; the definition mixes "availability" with "reliability", which is a different property. (See: reliability.) Tutorial: Availability requirements can be specified by quantitative metrics, but sometimes are stated qualitatively, such as in the following: - "Flexible tolerance for delay" may mean that brief system outages do not endanger mission accomplishment, but extended outages may endanger the mission. - "Minimum tolerance for delay" may mean that mission accomplishment requires the system to provide requested services in a short time.
 
 ## Authoritative Sources
+### SANS — SANS Glossary
+> "Availability is the need to ensure that the business purpose of the system can be met and that it is accessible to those who need to use it."
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ### CISA — CISA Glossary
 > "The property of being accessible and usable upon demand. In cybersecurity, applies to assets such as information or information systems."
 > Link: https://www.cisa.gov/
@@ -187,11 +193,6 @@ Per CISA, the property of being accessible and usable upon demand. In cybersecur
 > "Ensuring timely and reliable access to and use of information. Note: Mission/business resiliency objectives extend the concept of availability to refer to a point-in-time availability (i.e., the system, component, or device is usable when needed) and the continuity of availability (i.e., the system, component, or device remains usable for the duration of the time it is needed)."
 > Link: https://csrc.nist.gov/glossary/term/availability
 
-### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
-> "Ensuring timely and reliable access to and use of information.
-Note: Mission/business resiliency objectives extend the concept of availability to refer to a point-in-time availability (i.e., the system, component, or device is usable when needed) and the continuity of availability (i.e., the system, component, or device remains usable for the duration of the time it is needed)."
-> Link: https://csrc.nist.gov/glossary/term/availability
-
 ### NIST CSRC — NIST CSRC (NISTIR 8323, NIST IR 8323r1)
 > "The availability of a PNT system is the percentage of time that the services of the system are usable. Availability is an indication of the ability of the system to provide usable service within the specified coverage area. Signal availability is the percentage of time that PNT signals transmitted from external sources are available for use. Availability is a function of both the physical characteristics of the environment and the technical capabilities of the PNT service provider."
 > Link: https://csrc.nist.gov/glossary/term/availability_pnt
@@ -202,10 +203,10 @@ Note: Mission/business resiliency objectives extend the concept of availability 
 
 ## Related Terms
 - [critical](critical.md)
-- [denial-of-service-dos](denial-of-service-dos.md)
+- [denial-of-service](denial-of-service.md)
 - [precedence](precedence.md)
 - [reliability](reliability.md)
 - [survivability](survivability.md)
+- [backup](backup.md)
 - [cybersecurity](cybersecurity.md)
 - [information](information.md)
-- [measures](measures.md)

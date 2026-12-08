@@ -12,7 +12,7 @@ summary: 'Per NIST CSRC (CNSSI 4009-2015), maintaining ongoing awareness of info
 aliases: []
 related_terms:
 - awareness
-- information-security-infosec
+- information-security
 - support
 - risk-management
 - context
@@ -59,7 +59,7 @@ Per NIST CSRC (CNSSI 4009-2015), maintaining ongoing awareness of information se
 
 ## Related Terms
 - [awareness](awareness.md)
-- [information-security-infosec](information-security-infosec.md)
+- [information-security](information-security.md)
 - [support](support.md)
 - [risk-management](risk-management.md)
 - [context](context.md)

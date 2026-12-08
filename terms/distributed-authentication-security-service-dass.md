@@ -10,7 +10,7 @@ aliases:
 - DASS
 related_terms:
 - reference
-- internet-protocol
+- internet-protocol-ip
 - cryptographic
 - mechanisms
 - strong
@@ -19,9 +19,6 @@ related_terms:
 review_status: sourced_draft
 review_reasons: []
 sources:
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Informational / Cross-reference)
   url: https://datatracker.ietf.org/doc/html/rfc4949
@@ -35,13 +32,9 @@ Per IETF RFC 4949 (Informational / Cross-reference), an experimental Internet pr
 > "An experimental Internet protocol [R1507] that uses cryptographic mechanisms to provide strong, mutual authentication services in a distributed environment."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "An experimental Internet protocol [R1507] that uses cryptographic mechanisms to provide strong, mutual authentication services in a distributed environment."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
 ## Related Terms
 - [reference](reference.md)
-- [internet-protocol](internet-protocol.md)
+- [internet-protocol-ip](internet-protocol-ip.md)
 - [cryptographic](cryptographic.md)
 - [mechanisms](mechanisms.md)
 - [strong](strong.md)

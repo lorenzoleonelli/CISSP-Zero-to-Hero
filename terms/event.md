@@ -2,11 +2,12 @@
 term: Event
 slug: event
 manual_locked: false
-summary: Per CISA, any observable occurrence within a system or network, such as a
-  login attempt, file access, or system alert. Events may be benign or may indicate
-  potential security incidents. Per NIST CSRC (NIST SP 800-61r3), any observable occurrence
-  involving computing assets, including physical and virtual platforms, networks,
-  services, and cloud environments.
+summary: Per SANS, an event is an observable occurrence in a system or network. Per
+  CISA, any observable occurrence within a system or network, such as a login attempt,
+  file access, or system alert. Events may be benign or may indicate potential security
+  incidents. Per NIST CSRC (NIST SP 800-61r3), any observable occurrence involving
+  computing assets, including physical and virtual platforms, networks, services,
+  and cloud environments.
 aliases: []
 related_terms:
 - observable
@@ -21,6 +22,9 @@ review_status: needs_review
 review_reasons:
 - multiple_source_definitions
 sources:
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
@@ -58,9 +62,13 @@ sources:
 ---
 
 ## Summary
-Per CISA, any observable occurrence within a system or network, such as a login attempt, file access, or system alert. Events may be benign or may indicate potential security incidents. Per NIST CSRC (NIST SP 800-61r3), any observable occurrence involving computing assets, including physical and virtual platforms, networks, services, and cloud environments.
+Per SANS, an event is an observable occurrence in a system or network. Per CISA, any observable occurrence within a system or network, such as a login attempt, file access, or system alert. Events may be benign or may indicate potential security incidents. Per NIST CSRC (NIST SP 800-61r3), any observable occurrence involving computing assets, including physical and virtual platforms, networks, services, and cloud environments.
 
 ## Authoritative Sources
+### SANS — SANS Glossary
+> "An event is an observable occurrence in a system or network."
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ### CISA — CISA Glossary
 > "Any observable occurrence within a system or network, such as a login attempt, file access, or system alert. Events may be benign or may indicate potential security incidents."
 > Link: https://www.cisa.gov/

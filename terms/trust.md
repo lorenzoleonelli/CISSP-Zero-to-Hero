@@ -1,29 +1,31 @@
 ---
-term: trust
+term: Trust
 slug: trust
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-160v1r1), a belief that an entity meets certain
-  expectations and therefore, can be relied upon. Per IETF RFC 4949, 1. (I) /information
-  system/ A feeling of certainty (sometimes based on inconclusive evidence) either
-  (a) that the system will not fail or (b) that the system meets its specifications
-  (i.e., the system does what it claims to do and does not perform unwanted functions).
-  (See: trust level, trusted system, trustworthy system. Compare: assurance.) Tutorial:
-  Components of a system can be grouped into three classes of trust [Gass]: - "Trusted":
-  The component is responsible for enforcing security policy on other components;
-  the system''s security depends on flawless operation of the component. (See: trusted
-  process.) - "Benign": The component is not responsible for enforcing security policy,
-  but it has sensitive authorizations. It must be trusted not to intentionally violate
-  security policy, but security violations are assumed to be accidental and not likely
-  to affect overall system security. - "Untrusted": The component is of unknown or
-  suspicious provenance and must be treated as deliberately malicious. (See: malicious
-  logic.) 2. (I) /PKI/ A relationship between a certificate user and a CA in which
-  the user acts according to the assumption that the CA creates only valid digital
-  certificates. Tutorial: "Generally, an entity is said to ''trust'' a second entity
-  when the first entity makes the assumption that the second entity will behave exactly
-  as the first entity expects. This trust may apply only for some specific function.
-  The key role of trust in [X.509] is to describe the relationship between an entity
-  [i.e., a certificate user] and a [CA]; an entity shall be certain that it can trust
-  the CA to create only valid and reliable certificates." [X509].'
+summary: 'Per SANS, trust determine which permissions and what actions other systems
+  or users can perform on remote machines. Per NIST CSRC (NIST SP 800-160v1r1), a
+  belief that an entity meets certain expectations and therefore, can be relied upon.
+  Per IETF RFC 4949, 1. (I) /information system/ A feeling of certainty (sometimes
+  based on inconclusive evidence) either (a) that the system will not fail or (b)
+  that the system meets its specifications (i.e., the system does what it claims to
+  do and does not perform unwanted functions). (See: trust level, trusted system,
+  trustworthy system. Compare: assurance.) Tutorial: Components of a system can be
+  grouped into three classes of trust [Gass]: - "Trusted": The component is responsible
+  for enforcing security policy on other components; the system''s security depends
+  on flawless operation of the component. (See: trusted process.) - "Benign": The
+  component is not responsible for enforcing security policy, but it has sensitive
+  authorizations. It must be trusted not to intentionally violate security policy,
+  but security violations are assumed to be accidental and not likely to affect overall
+  system security. - "Untrusted": The component is of unknown or suspicious provenance
+  and must be treated as deliberately malicious. (See: malicious logic.) 2. (I) /PKI/
+  A relationship between a certificate user and a CA in which the user acts according
+  to the assumption that the CA creates only valid digital certificates. Tutorial:
+  "Generally, an entity is said to ''trust'' a second entity when the first entity
+  makes the assumption that the second entity will behave exactly as the first entity
+  expects. This trust may apply only for some specific function. The key role of trust
+  in [X.509] is to describe the relationship between an entity [i.e., a certificate
+  user] and a [CA]; an entity shall be certain that it can trust the CA to create
+  only valid and reliable certificates." [X509].'
 aliases: []
 related_terms:
 - trust-level
@@ -32,12 +34,15 @@ related_terms:
 - assurance
 - trusted-process
 - malicious-logic
+- permissions
 - entity
-- information-system
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
 sources:
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160v1r1)
   url: https://csrc.nist.gov/glossary/term/trust
@@ -65,9 +70,13 @@ sources:
 ---
 
 ## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), a belief that an entity meets certain expectations and therefore, can be relied upon. Per IETF RFC 4949, 1. (I) /information system/ A feeling of certainty (sometimes based on inconclusive evidence) either (a) that the system will not fail or (b) that the system meets its specifications (i.e., the system does what it claims to do and does not perform unwanted functions). (See: trust level, trusted system, trustworthy system. Compare: assurance.) Tutorial: Components of a system can be grouped into three classes of trust [Gass]: - "Trusted": The component is responsible for enforcing security policy on other components; the system's security depends on flawless operation of the component. (See: trusted process.) - "Benign": The component is not responsible for enforcing security policy, but it has sensitive authorizations. It must be trusted not to intentionally violate security policy, but security violations are assumed to be accidental and not likely to affect overall system security. - "Untrusted": The component is of unknown or suspicious provenance and must be treated as deliberately malicious. (See: malicious logic.) 2. (I) /PKI/ A relationship between a certificate user and a CA in which the user acts according to the assumption that the CA creates only valid digital certificates. Tutorial: "Generally, an entity is said to 'trust' a second entity when the first entity makes the assumption that the second entity will behave exactly as the first entity expects. This trust may apply only for some specific function. The key role of trust in [X.509] is to describe the relationship between an entity [i.e., a certificate user] and a [CA]; an entity shall be certain that it can trust the CA to create only valid and reliable certificates." [X509].
+Per SANS, trust determine which permissions and what actions other systems or users can perform on remote machines. Per NIST CSRC (NIST SP 800-160v1r1), a belief that an entity meets certain expectations and therefore, can be relied upon. Per IETF RFC 4949, 1. (I) /information system/ A feeling of certainty (sometimes based on inconclusive evidence) either (a) that the system will not fail or (b) that the system meets its specifications (i.e., the system does what it claims to do and does not perform unwanted functions). (See: trust level, trusted system, trustworthy system. Compare: assurance.) Tutorial: Components of a system can be grouped into three classes of trust [Gass]: - "Trusted": The component is responsible for enforcing security policy on other components; the system's security depends on flawless operation of the component. (See: trusted process.) - "Benign": The component is not responsible for enforcing security policy, but it has sensitive authorizations. It must be trusted not to intentionally violate security policy, but security violations are assumed to be accidental and not likely to affect overall system security. - "Untrusted": The component is of unknown or suspicious provenance and must be treated as deliberately malicious. (See: malicious logic.) 2. (I) /PKI/ A relationship between a certificate user and a CA in which the user acts according to the assumption that the CA creates only valid digital certificates. Tutorial: "Generally, an entity is said to 'trust' a second entity when the first entity makes the assumption that the second entity will behave exactly as the first entity expects. This trust may apply only for some specific function. The key role of trust in [X.509] is to describe the relationship between an entity [i.e., a certificate user] and a [CA]; an entity shall be certain that it can trust the CA to create only valid and reliable certificates." [X509].
 
 ## Authoritative Sources
+### SANS — SANS Glossary
+> "Trust determine which permissions and what actions other systems or users can perform on remote machines."
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "A belief that an entity meets certain expectations and therefore, can be relied upon."
 > Link: https://csrc.nist.gov/glossary/term/trust
@@ -107,5 +116,5 @@ Per NIST CSRC (NIST SP 800-160v1r1), a belief that an entity meets certain expec
 - [assurance](assurance.md)
 - [trusted-process](trusted-process.md)
 - [malicious-logic](malicious-logic.md)
+- [permissions](permissions.md)
 - [entity](entity.md)
-- [information-system](information-system.md)

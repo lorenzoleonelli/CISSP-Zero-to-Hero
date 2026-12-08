@@ -2,40 +2,36 @@
 term: National Institute of Standards and Technology (NIST)
 slug: national-institute-of-standards-and-technology-nist
 manual_locked: false
-summary: 'Per CISA, a non-regulatory federal agency within the U.S. Department of
-  Commerce that develops measurement standards, technology, and guidelines to promote
-  industrial competitiveness and innovation. Per IETF RFC 4949 (Normative / Defined
-  term), a U.S. Department of Commerce organization that promotes U.S. economic growth
-  by working with industry to develop and apply technology, measurements, and standards.
-  Has primary U.S. Government responsibility for INFOSEC standards for sensitive unclassified
-  information. (See: ANSI, DES, DSA, DSS, FIPS, NIAP, NSA.).'
+summary: 'Per SANS, national Institute of Standards and Technology, a unit of the
+  US Commerce Department. Formerly known as the National Bureau of Standards, NIST
+  promotes and maintains measurement standards. It also has active programs for encouraging
+  and assisting industry and science to develop and use these standards. Per CISA,
+  a non-regulatory federal agency within the U.S. Department of Commerce that develops
+  measurement standards, technology, and guidelines to promote industrial competitiveness
+  and innovation. Per IETF RFC 4949 (Normative / Defined term), a U.S. Department
+  of Commerce organization that promotes U.S. economic growth by working with industry
+  to develop and apply technology, measurements, and standards. Has primary U.S. Government
+  responsibility for INFOSEC standards for sensitive unclassified information. (See:
+  ANSI, DES, DSA, DSS, FIPS, NIAP, NSA.).'
 aliases:
 - National Institute of Standards and Technology
 - NIST
 related_terms:
 - american-national-standards-institute-ansi
-- des
-- dsa
 - fips
 - national-information-assurance-partnership-niap
-- federal-agency
 - measurement
-- information-security-infosec
-review_status: sourced_draft
-review_reasons: []
+- federal-agency
+- information-security
+- sensitive
+- unclassified
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
@@ -48,24 +44,12 @@ sources:
 ---
 
 ## Summary
-Per CISA, a non-regulatory federal agency within the U.S. Department of Commerce that develops measurement standards, technology, and guidelines to promote industrial competitiveness and innovation. Per IETF RFC 4949 (Normative / Defined term), a U.S. Department of Commerce organization that promotes U.S. economic growth by working with industry to develop and apply technology, measurements, and standards. Has primary U.S. Government responsibility for INFOSEC standards for sensitive unclassified information. (See: ANSI, DES, DSA, DSS, FIPS, NIAP, NSA.).
+Per SANS, national Institute of Standards and Technology, a unit of the US Commerce Department. Formerly known as the National Bureau of Standards, NIST promotes and maintains measurement standards. It also has active programs for encouraging and assisting industry and science to develop and use these standards. Per CISA, a non-regulatory federal agency within the U.S. Department of Commerce that develops measurement standards, technology, and guidelines to promote industrial competitiveness and innovation. Per IETF RFC 4949 (Normative / Defined term), a U.S. Department of Commerce organization that promotes U.S. economic growth by working with industry to develop and apply technology, measurements, and standards. Has primary U.S. Government responsibility for INFOSEC standards for sensitive unclassified information. (See: ANSI, DES, DSA, DSS, FIPS, NIAP, NSA.).
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "A non-regulatory federal agency within the U.S. Department of Commerce that develops measurement standards, technology, and guidelines to promote industrial competitiveness and innovation."
-> Link: https://www.cisa.gov/
-
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "A U.S. Department of Commerce organization that promotes U.S. economic growth by working with industry to develop and apply technology, measurements, and standards. Has primary U.S. Government responsibility for INFOSEC standards for sensitive unclassified information. (See: ANSI, DES, DSA, DSS, FIPS, NIAP, NSA.)"
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### CISA — CISA Glossary
-> "A non-regulatory federal agency within the U.S. Department of Commerce that develops measurement standards, technology, and guidelines to promote industrial competitiveness and innovation."
-> Link: https://www.cisa.gov/
-
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "A U.S. Department of Commerce organization that promotes U.S. economic growth by working with industry to develop and apply technology, measurements, and standards. Has primary U.S. Government responsibility for INFOSEC standards for sensitive unclassified information. (See: ANSI, DES, DSA, DSS, FIPS, NIAP, NSA.)"
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
+### SANS — SANS Glossary
+> "National Institute of Standards and Technology, a unit of the US Commerce Department. Formerly known as the National Bureau of Standards, NIST promotes and maintains measurement standards. It also has active programs for encouraging and assisting industry and science to develop and use these standards."
+> Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ### CISA — CISA Glossary
 > "A non-regulatory federal agency within the U.S. Department of Commerce that develops measurement standards, technology, and guidelines to promote industrial competitiveness and innovation."
@@ -81,10 +65,10 @@ Per CISA, a non-regulatory federal agency within the U.S. Department of Commerce
 
 ## Related Terms
 - [american-national-standards-institute-ansi](american-national-standards-institute-ansi.md)
-- [des](des.md)
-- [dsa](dsa.md)
 - [fips](fips.md)
 - [national-information-assurance-partnership-niap](national-information-assurance-partnership-niap.md)
-- [federal-agency](federal-agency.md)
 - [measurement](measurement.md)
-- [information-security-infosec](information-security-infosec.md)
+- [federal-agency](federal-agency.md)
+- [information-security](information-security.md)
+- [sensitive](sensitive.md)
+- [unclassified](unclassified.md)

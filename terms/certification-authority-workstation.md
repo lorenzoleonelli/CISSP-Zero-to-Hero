@@ -20,8 +20,9 @@ related_terms:
 - rationale
 - ca
 - computer-system
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015)

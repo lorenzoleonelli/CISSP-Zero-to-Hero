@@ -4,7 +4,8 @@ slug: assurance-message
 manual_locked: false
 summary: Per NIST CSRC (NIST SP 800-89), see private-key-possession assurance message.
 aliases: []
-related_terms: []
+related_terms:
+- possession
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,3 +21,6 @@ Per NIST CSRC (NIST SP 800-89), see private-key-possession assurance message.
 ### NIST CSRC — NIST CSRC (NIST SP 800-89)
 > "See private-key-possession assurance message."
 > Link: https://csrc.nist.gov/glossary/term/assurance_message
+
+## Related Terms
+- [possession](possession.md)

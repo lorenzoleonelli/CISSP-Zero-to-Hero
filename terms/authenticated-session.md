@@ -13,6 +13,7 @@ aliases: []
 related_terms:
 - session
 - integrity
+- possession
 - party
 - verify
 - identity
@@ -35,6 +36,7 @@ Per NIST CSRC (NIST SP 800-63-4), a session in which messages between two partic
 ## Related Terms
 - [session](session.md)
 - [integrity](integrity.md)
+- [possession](possession.md)
 - [party](party.md)
 - [verify](verify.md)
 - [identity](identity.md)

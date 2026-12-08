@@ -14,6 +14,7 @@ related_terms:
 - knowledge
 - negative-control-security
 - design
+- auditing
 - cybersecurity
 review_status: needs_review
 review_reasons:
@@ -67,4 +68,5 @@ Per NIST CSRC (NIST SP 800-50r1), instruction or learning activity to enhance th
 - [knowledge](knowledge.md)
 - [negative-control-security](negative-control-security.md)
 - [design](design.md)
+- [auditing](auditing.md)
 - [cybersecurity](cybersecurity.md)

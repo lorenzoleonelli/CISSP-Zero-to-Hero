@@ -18,26 +18,12 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-101 Rev. 1)
   url: https://csrc.nist.gov/glossary/term/cdma_subscriber_identity_module
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-101 Rev. 1)
-  url: https://csrc.nist.gov/glossary/term/cdma_subscriber_identity_module
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-101 Rev. 1)
-  url: https://csrc.nist.gov/glossary/term/cdma_subscriber_identity_module
 ---
 
 ## Summary
 Per NIST CSRC (NIST SP 800-101 Rev. 1), cSIM is an application to support CDMA2000 phones that runs on a UICC, with a file structure derived from the R-UIM card.
 
 ## Authoritative Sources
-### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1)
-> "CSIM is an application to support CDMA2000 phones that runs on a UICC, with a file structure derived from the R-UIM card."
-> Link: https://csrc.nist.gov/glossary/term/cdma_subscriber_identity_module
-
-### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1)
-> "CSIM is an application to support CDMA2000 phones that runs on a UICC, with a file structure derived from the R-UIM card."
-> Link: https://csrc.nist.gov/glossary/term/cdma_subscriber_identity_module
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1)
 > "CSIM is an application to support CDMA2000 phones that runs on a UICC, with a file structure derived from the R-UIM card."
 > Link: https://csrc.nist.gov/glossary/term/cdma_subscriber_identity_module

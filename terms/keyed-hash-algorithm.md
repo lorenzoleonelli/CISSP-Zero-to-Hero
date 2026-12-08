@@ -10,7 +10,7 @@ related_terms:
 - message
 - secret-key
 - hash-message-authentication-code
-- mac
+- mandatory-access-control-mac
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -40,4 +40,4 @@ Per NIST CSRC (NIST SP 800-77), algorithm that creates a hash based on both a me
 - [message](message.md)
 - [secret-key](secret-key.md)
 - [hash-message-authentication-code](hash-message-authentication-code.md)
-- [mac](mac.md)
+- [mandatory-access-control-mac](mandatory-access-control-mac.md)

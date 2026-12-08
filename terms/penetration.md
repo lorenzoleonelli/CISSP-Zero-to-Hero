@@ -2,24 +2,28 @@
 term: Penetration
 slug: penetration
 manual_locked: false
-summary: 'Per CISA, any intrusion into a system. Per NIST CSRC (CNSSI 4009-2022),
-  unauthorized access to a Federal Government or critical infrastructure network,
-  information system, or application. Per IETF RFC 4949 (Informational / Cross-reference),
-  /threat action/ See: secondary definition under "intrusion".'
+summary: 'Per SANS, gaining unauthorized logical access to sensitive data by circumventing
+  a system''s protections. Per CISA, any intrusion into a system. Per NIST CSRC (CNSSI
+  4009-2022), unauthorized access to a Federal Government or critical infrastructure
+  network, information system, or application. Per IETF RFC 4949 (Informational /
+  Cross-reference), /threat action/ See: secondary definition under "intrusion".'
 aliases: []
 related_terms:
-- intrusion
+- access
+- sensitive
 - backup
+- fckms-services-protections
+- intrusion
 - unauthorized-access
 - critical-infrastructure
 - network
-- information-system
-- application
-- reference
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
 sources:
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
@@ -38,9 +42,13 @@ sources:
 ---
 
 ## Summary
-Per CISA, any intrusion into a system. Per NIST CSRC (CNSSI 4009-2022), unauthorized access to a Federal Government or critical infrastructure network, information system, or application. Per IETF RFC 4949 (Informational / Cross-reference), /threat action/ See: secondary definition under "intrusion".
+Per SANS, gaining unauthorized logical access to sensitive data by circumventing a system's protections. Per CISA, any intrusion into a system. Per NIST CSRC (CNSSI 4009-2022), unauthorized access to a Federal Government or critical infrastructure network, information system, or application. Per IETF RFC 4949 (Informational / Cross-reference), /threat action/ See: secondary definition under "intrusion".
 
 ## Authoritative Sources
+### SANS — SANS Glossary
+> "Gaining unauthorized logical access to sensitive data by circumventing a system's protections."
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ### CISA — CISA Glossary
 > "Any intrusion into a system."
 > Link: https://www.cisa.gov/
@@ -62,11 +70,11 @@ Per CISA, any intrusion into a system. Per NIST CSRC (CNSSI 4009-2022), unauthor
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [intrusion](intrusion.md)
+- [access](access.md)
+- [sensitive](sensitive.md)
 - [backup](backup.md)
+- [fckms-services-protections](fckms-services-protections.md)
+- [intrusion](intrusion.md)
 - [unauthorized-access](unauthorized-access.md)
 - [critical-infrastructure](critical-infrastructure.md)
 - [network](network.md)
-- [information-system](information-system.md)
-- [application](application.md)
-- [reference](reference.md)

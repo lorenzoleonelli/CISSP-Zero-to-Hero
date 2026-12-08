@@ -15,7 +15,7 @@ related_terms:
 - unauthorized-access
 - disclosure
 - information
-- denial-of-service-dos
+- denial-of-service
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -60,9 +60,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/negative_risk
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-27 Rev. A)
-  url: https://csrc.nist.gov/glossary/term/negative_risk
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-160 Vol. 1)
   url: https://csrc.nist.gov/glossary/term/negative_risk
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160 Vol. 1)
@@ -129,11 +126,6 @@ Per NIST CSRC (NIST SP 1800-30B), any circumstance or event with the potential t
 > "An event or condition that has the potential for causing asset loss and the undesirable consequences or impact from such loss. Note: The specific causes of asset loss, and for which the consequences of asset loss are assessed, can arise from a variety of conditions and events related to adversity, typically referred to as disruptions, hazards, or threats. Regardless of the specific term used, the basis of asset loss constitutes all forms of intentional, unintentional, accidental, incidental, misuse, abuse, error, weakness, defect, fault, and/or failure events and associated conditions."
 > Link: https://csrc.nist.gov/glossary/term/negative_risk
 
-### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
-> "An event or condition that has the potential for causing asset loss and the undesirable consequences or impact from such loss.
-Note: The specific causes of asset loss, and for which the consequences of asset loss are assessed, can arise from a variety of conditions and events related to adversity, typically referred to as disruptions, hazards, or threats. Regardless of the specific term used, the basis of asset loss constitutes all forms of intentional, unintentional, accidental, incidental, misuse, abuse, error, weakness, defect, fault, and/or failure events and associated conditions."
-> Link: https://csrc.nist.gov/glossary/term/negative_risk
-
 ## Related Terms
 - [event](event.md)
 - [impact](impact.md)
@@ -142,4 +134,4 @@ Note: The specific causes of asset loss, and for which the consequences of asset
 - [unauthorized-access](unauthorized-access.md)
 - [disclosure](disclosure.md)
 - [information](information.md)
-- [denial-of-service-dos](denial-of-service-dos.md)
+- [denial-of-service](denial-of-service.md)

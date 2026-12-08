@@ -2,8 +2,11 @@
 term: Trojan Horse
 slug: trojan-horse
 manual_locked: false
-summary: 'Per CISA, a computer program that appears to have a useful function, but
+summary: 'Per SANS, a computer program that appears to have a useful function, but
   also has a hidden and potentially malicious function that evades security mechanisms,
+  sometimes by exploiting legitimate authorizations of a system entity that invokes
+  the program. Per CISA, a computer program that appears to have a useful function,
+  but also has a hidden and potentially malicious function that evades security mechanisms,
   sometimes by exploiting legitimate authorizations of a system entity that invokes
   the program. Per IETF RFC 4949 (Informational / Cross-reference), a computer program
   that appears to have a useful function, but also has a hidden and potentially malicious
@@ -20,9 +23,13 @@ related_terms:
 - computer
 - communicate-p-function
 - negative-control-security
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
@@ -32,9 +39,13 @@ sources:
 ---
 
 ## Summary
-Per CISA, a computer program that appears to have a useful function, but also has a hidden and potentially malicious function that evades security mechanisms, sometimes by exploiting legitimate authorizations of a system entity that invokes the program. Per IETF RFC 4949 (Informational / Cross-reference), a computer program that appears to have a useful function, but also has a hidden and potentially malicious function that evades security mechanisms, sometimes by exploiting legitimate authorizations of a system entity that invokes the program. (See: malware, spyware. Compare: logic bomb, virus, worm.).
+Per SANS, a computer program that appears to have a useful function, but also has a hidden and potentially malicious function that evades security mechanisms, sometimes by exploiting legitimate authorizations of a system entity that invokes the program. Per CISA, a computer program that appears to have a useful function, but also has a hidden and potentially malicious function that evades security mechanisms, sometimes by exploiting legitimate authorizations of a system entity that invokes the program. Per IETF RFC 4949 (Informational / Cross-reference), a computer program that appears to have a useful function, but also has a hidden and potentially malicious function that evades security mechanisms, sometimes by exploiting legitimate authorizations of a system entity that invokes the program. (See: malware, spyware. Compare: logic bomb, virus, worm.).
 
 ## Authoritative Sources
+### SANS — SANS Glossary
+> "A computer program that appears to have a useful function, but also has a hidden and potentially malicious function that evades security mechanisms, sometimes by exploiting legitimate authorizations of a system entity that invokes the program."
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ### CISA — CISA Glossary
 > "A computer program that appears to have a useful function, but also has a hidden and potentially malicious function that evades security mechanisms, sometimes by exploiting legitimate authorizations of a system entity that invokes the program."
 > Link: https://www.cisa.gov/

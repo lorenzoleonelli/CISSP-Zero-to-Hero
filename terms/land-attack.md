@@ -16,9 +16,9 @@ related_terms:
 - attack
 - packet
 - address
+- source-port
 - cracker
 - exploit
-- flooding
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -41,6 +41,6 @@ Per IETF RFC 4949 (Informational / Cross-reference), a denial-of-service attack 
 - [attack](attack.md)
 - [packet](packet.md)
 - [address](address.md)
+- [source-port](source-port.md)
 - [cracker](cracker.md)
 - [exploit](exploit.md)
-- [flooding](flooding.md)

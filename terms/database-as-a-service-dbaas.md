@@ -15,26 +15,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, a cloud database offering that provides customers with access to a database without having to deploy and manage the underlying infrastructure.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "A cloud database offering that provides customers with access to a database without having to deploy and manage the underlying infrastructure."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "A cloud database offering that provides customers with access to a database without having to deploy and manage the underlying infrastructure."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "A cloud database offering that provides customers with access to a database without having to deploy and manage the underlying infrastructure."
 > Link: https://www.cisa.gov/

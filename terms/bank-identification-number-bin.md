@@ -12,15 +12,10 @@ related_terms:
 - pan
 - identify
 - first
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
-- name: IETF RFC 4949
-  ref: IETF RFC 4949
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: IETF RFC 4949
-  ref: IETF RFC 4949
-  url: https://datatracker.ietf.org/doc/html/rfc4949
 - name: IETF RFC 4949
   ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
@@ -33,14 +28,6 @@ sources:
 Per IETF RFC 4949, 1. (O) The digits of a credit card number that identify the issuing bank. (See: primary account number.) 2. (O) /SET/ The first six digits of a primary account number.
 
 ## Authoritative Sources
-### IETF RFC 4949 — IETF RFC 4949
-> "1. (O) The digits of a credit card number that identify the issuing bank. (See: primary account number.) 2. (O) /SET/ The first six digits of a primary account number."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### IETF RFC 4949 — IETF RFC 4949
-> "1. (O) The digits of a credit card number that identify the issuing bank. (See: primary account number.) 2. (O) /SET/ The first six digits of a primary account number."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
 ### IETF RFC 4949 — IETF RFC 4949
 > "1. (O) The digits of a credit card number that identify the issuing bank. (See: primary account number.) 2. (O) /SET/ The first six digits of a primary account number."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

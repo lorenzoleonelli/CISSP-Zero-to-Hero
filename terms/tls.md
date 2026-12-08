@@ -53,9 +53,6 @@ sources:
   ref: NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D)
   url: https://csrc.nist.gov/glossary/term/transport_layer_security
 - name: NIST CSRC
-  ref: NIST CSRC (NISTIR 7711)
-  url: https://csrc.nist.gov/glossary/term/transport_layer_security
-- name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-63-2)
   url: https://csrc.nist.gov/glossary/term/transport_layer_security
 - name: NIST CSRC
@@ -111,10 +108,6 @@ Per NIST CSRC (NISTIR 7711), an authentication and encryption protocol widely im
 
 ### NIST CSRC — NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D)
 > "An authentication and security protocol widely implemented in browsers and web servers. TLS is defined by RFC 5246 and RFC 8446."
-> Link: https://csrc.nist.gov/glossary/term/transport_layer_security
-
-### NIST CSRC — NIST CSRC (NISTIR 7711)
-> "An authentication and encryption protocol widely implemented in browsers and Web servers. HTTP traffic transmitted using TLS is known as HTTPS."
 > Link: https://csrc.nist.gov/glossary/term/transport_layer_security
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-2)

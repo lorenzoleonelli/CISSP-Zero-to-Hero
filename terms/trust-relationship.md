@@ -31,9 +31,6 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160 Vol. 1)
   url: https://csrc.nist.gov/glossary/term/trust_relationship
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-160 Vol. 1)
-  url: https://csrc.nist.gov/glossary/term/trust_relationship
 ---
 
 ## Summary
@@ -54,11 +51,6 @@ Per NIST CSRC (NIST SP 800-160v1r1), an agreed upon relationship between two or 
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
 > "An agreed upon relationship between two or more system elements that is governed by criteria for secure interaction, behavior, and outcomes relative to the protection of assets. Note: This refers to trust relationships between system elements implemented by hardware, firmware, and software."
-> Link: https://csrc.nist.gov/glossary/term/trust_relationship
-
-### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
-> "An agreed upon relationship between two or more system elements that is governed by criteria for secure interaction, behavior, and outcomes relative to the protection of assets.
-Note: This refers to trust relationships between system elements implemented by hardware, firmware, and software."
 > Link: https://csrc.nist.gov/glossary/term/trust_relationship
 
 ## Related Terms

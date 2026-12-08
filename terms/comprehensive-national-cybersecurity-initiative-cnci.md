@@ -18,26 +18,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, established in January 2008 by President George W. Bush through NSPD-54/HSPD-23 to protect U.S. digital infrastructure, identify cyber threats, and secure federal networks.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "established in January 2008 by President George W. Bush through NSPD-54/HSPD-23 to protect U.S. digital infrastructure, identify cyber threats, and secure federal networks."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "established in January 2008 by President George W. Bush through NSPD-54/HSPD-23 to protect U.S. digital infrastructure, identify cyber threats, and secure federal networks."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "established in January 2008 by President George W. Bush through NSPD-54/HSPD-23 to protect U.S. digital infrastructure, identify cyber threats, and secure federal networks."
 > Link: https://www.cisa.gov/

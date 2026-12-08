@@ -2,33 +2,38 @@
 term: Exposure
 slug: exposure
 manual_locked: false
-summary: 'Per CISA, the condition of being vulnerable to potential threats due to
-  weaknesses such as misconfigurations, unpatched systems, or publicly accessible
-  sensitive data. Per NIST CSRC (NIST SP 800-161r1-upd1), extent to which an organization
-  and/or stakeholder is subject to a risk. Per IETF RFC 4949 (Informational / Cross-reference),
-  a type of threat action whereby sensitive data is directly released to an unauthorized
-  entity. (See: unauthorized disclosure.) Usage: This type of threat action includes
-  the following subtypes: - "Deliberate Exposure": Intentional release of sensitive
-  data to an unauthorized entity. - "Scavenging": Searching through data residue in
-  a system to gain unauthorized knowledge of sensitive data. - "Human error": /exposure/
-  Human action or inaction that unintentionally results in an entity gaining unauthorized
-  knowledge of sensitive data. (Compare: corruption, incapacitation.) - "Hardware
-  or software error": /exposure/ System failure that unintentionally results in an
-  entity gaining unauthorized knowledge of sensitive data. (Compare: corruption, incapacitation.).'
+summary: 'Per SANS, a threat action whereby sensitive data is directly released to
+  an unauthorized entity. Per CISA, the condition of being vulnerable to potential
+  threats due to weaknesses such as misconfigurations, unpatched systems, or publicly
+  accessible sensitive data. Per NIST CSRC (NIST SP 800-161r1-upd1), extent to which
+  an organization and/or stakeholder is subject to a risk. Per IETF RFC 4949 (Informational
+  / Cross-reference), a type of threat action whereby sensitive data is directly released
+  to an unauthorized entity. (See: unauthorized disclosure.) Usage: This type of threat
+  action includes the following subtypes: - "Deliberate Exposure": Intentional release
+  of sensitive data to an unauthorized entity. - "Scavenging": Searching through data
+  residue in a system to gain unauthorized knowledge of sensitive data. - "Human error":
+  /exposure/ Human action or inaction that unintentionally results in an entity gaining
+  unauthorized knowledge of sensitive data. (Compare: corruption, incapacitation.)
+  - "Hardware or software error": /exposure/ System failure that unintentionally results
+  in an entity gaining unauthorized knowledge of sensitive data. (Compare: corruption,
+  incapacitation.).'
 aliases: []
 related_terms:
 - unauthorized-disclosure
 - corruption
 - incapacitation
+- threat-action
 - sensitive
+- entity
 - stakeholder
 - subject
-- reference
-- threat-action
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
 sources:
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
@@ -44,9 +49,13 @@ sources:
 ---
 
 ## Summary
-Per CISA, the condition of being vulnerable to potential threats due to weaknesses such as misconfigurations, unpatched systems, or publicly accessible sensitive data. Per NIST CSRC (NIST SP 800-161r1-upd1), extent to which an organization and/or stakeholder is subject to a risk. Per IETF RFC 4949 (Informational / Cross-reference), a type of threat action whereby sensitive data is directly released to an unauthorized entity. (See: unauthorized disclosure.) Usage: This type of threat action includes the following subtypes: - "Deliberate Exposure": Intentional release of sensitive data to an unauthorized entity. - "Scavenging": Searching through data residue in a system to gain unauthorized knowledge of sensitive data. - "Human error": /exposure/ Human action or inaction that unintentionally results in an entity gaining unauthorized knowledge of sensitive data. (Compare: corruption, incapacitation.) - "Hardware or software error": /exposure/ System failure that unintentionally results in an entity gaining unauthorized knowledge of sensitive data. (Compare: corruption, incapacitation.).
+Per SANS, a threat action whereby sensitive data is directly released to an unauthorized entity. Per CISA, the condition of being vulnerable to potential threats due to weaknesses such as misconfigurations, unpatched systems, or publicly accessible sensitive data. Per NIST CSRC (NIST SP 800-161r1-upd1), extent to which an organization and/or stakeholder is subject to a risk. Per IETF RFC 4949 (Informational / Cross-reference), a type of threat action whereby sensitive data is directly released to an unauthorized entity. (See: unauthorized disclosure.) Usage: This type of threat action includes the following subtypes: - "Deliberate Exposure": Intentional release of sensitive data to an unauthorized entity. - "Scavenging": Searching through data residue in a system to gain unauthorized knowledge of sensitive data. - "Human error": /exposure/ Human action or inaction that unintentionally results in an entity gaining unauthorized knowledge of sensitive data. (Compare: corruption, incapacitation.) - "Hardware or software error": /exposure/ System failure that unintentionally results in an entity gaining unauthorized knowledge of sensitive data. (Compare: corruption, incapacitation.).
 
 ## Authoritative Sources
+### SANS — SANS Glossary
+> "A threat action whereby sensitive data is directly released to an unauthorized entity."
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ### CISA — CISA Glossary
 > "The condition of being vulnerable to potential threats due to weaknesses such as misconfigurations, unpatched systems, or publicly accessible sensitive data."
 > Link: https://www.cisa.gov/
@@ -67,8 +76,8 @@ Per CISA, the condition of being vulnerable to potential threats due to weakness
 - [unauthorized-disclosure](unauthorized-disclosure.md)
 - [corruption](corruption.md)
 - [incapacitation](incapacitation.md)
+- [threat-action](threat-action.md)
 - [sensitive](sensitive.md)
+- [entity](entity.md)
 - [stakeholder](stakeholder.md)
 - [subject](subject.md)
-- [reference](reference.md)
-- [threat-action](threat-action.md)

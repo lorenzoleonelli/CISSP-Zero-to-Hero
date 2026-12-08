@@ -2,28 +2,51 @@
 term: TCP/IP
 slug: tcp-ip
 manual_locked: false
-summary: Per IETF RFC 4949 (Informational / Cross-reference), synonym for "Internet
-  Protocol Suite".
+summary: Per SANS, a synonym for "Internet Protocol Suite;" in which the Transmission
+  Control Protocol and the Internet Protocol are important parts. TCP/IP is the basic
+  communication language or protocol of the Internet. It can also be used as a communications
+  protocol in a private network (either an Intranet or an Extranet). Per IETF RFC
+  4949 (Informational / Cross-reference), synonym for "Internet Protocol Suite".
 aliases: []
 related_terms:
-- reference
 - internet-protocol-suite-ips
-review_status: sourced_draft
-review_reasons: []
+- transmission-control-protocol-tcp
+- internet-protocol-ip
+- protocol
+- internet
+- communications
+- network
+- intranet
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Informational / Cross-reference)
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
 ## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), synonym for "Internet Protocol Suite".
+Per SANS, a synonym for "Internet Protocol Suite;" in which the Transmission Control Protocol and the Internet Protocol are important parts. TCP/IP is the basic communication language or protocol of the Internet. It can also be used as a communications protocol in a private network (either an Intranet or an Extranet). Per IETF RFC 4949 (Informational / Cross-reference), synonym for "Internet Protocol Suite".
 
 ## Authoritative Sources
+### SANS — SANS Glossary
+> "A synonym for "Internet Protocol Suite;" in which the Transmission Control Protocol and the Internet Protocol are important parts. TCP/IP is the basic communication language or protocol of the Internet. It can also be used as a communications protocol in a private network (either an Intranet or an Extranet)."
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "Synonym for "Internet Protocol Suite"."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [reference](reference.md)
 - [internet-protocol-suite-ips](internet-protocol-suite-ips.md)
+- [transmission-control-protocol-tcp](transmission-control-protocol-tcp.md)
+- [internet-protocol-ip](internet-protocol-ip.md)
+- [protocol](protocol.md)
+- [internet](internet.md)
+- [communications](communications.md)
+- [network](network.md)
+- [intranet](intranet.md)

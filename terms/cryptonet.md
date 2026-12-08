@@ -12,6 +12,7 @@ related_terms:
 - reference
 - network
 - backup
+- share
 - secret
 - cryptographic-key
 - algorithm
@@ -36,6 +37,7 @@ Per IETF RFC 4949 (Informational / Cross-reference), a network (i.e., a communic
 - [reference](reference.md)
 - [network](network.md)
 - [backup](backup.md)
+- [share](share.md)
 - [secret](secret.md)
 - [cryptographic-key](cryptographic-key.md)
 - [algorithm](algorithm.md)

@@ -32,12 +32,6 @@ sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Other / Non-security term)
   url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-  url: https://csrc.nist.gov/glossary/term/principal_accrediting_authority
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-  url: https://csrc.nist.gov/glossary/term/principal_accrediting_authority
 ---
 
 ## Summary
@@ -55,14 +49,6 @@ Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), senior official with authority
 ### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
 > "/MISSI/ The top-level signing authority of a MISSI certification hierarchy. The term refers both to that authoritative office or role and to the person who plays that role. (See: policy management authority, root registry.) Tutorial: A MISSI PAA (a) registers MISSI PCAs and signs their X.509 public-key certificates, (b) issues CRLs but does not issue a CKL, and (c) may issue cross-certificates to other PAAs."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "Senior official with authority and responsibility for all intelligence systems within an agency."
-> Link: https://csrc.nist.gov/glossary/term/principal_accrediting_authority
-
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "Senior official with authority and responsibility for all intelligence systems within an agency."
-> Link: https://csrc.nist.gov/glossary/term/principal_accrediting_authority
 
 ## Related Terms
 - [pma](pma.md)

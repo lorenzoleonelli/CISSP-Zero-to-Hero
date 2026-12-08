@@ -15,26 +15,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, an experiential training program designed to accelerate the commercialization of deep-technology research from university laboratories into the marketplace.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "An experiential training program designed to accelerate the commercialization of deep-technology research from university laboratories into the marketplace."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "An experiential training program designed to accelerate the commercialization of deep-technology research from university laboratories into the marketplace."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "An experiential training program designed to accelerate the commercialization of deep-technology research from university laboratories into the marketplace."
 > Link: https://www.cisa.gov/

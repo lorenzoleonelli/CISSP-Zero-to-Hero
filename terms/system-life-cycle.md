@@ -27,9 +27,6 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160 Vol. 1)
   url: https://csrc.nist.gov/glossary/term/system_life_cycle
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-160 Vol. 1)
-  url: https://csrc.nist.gov/glossary/term/system_life_cycle
 ---
 
 ## Summary
@@ -46,11 +43,6 @@ Per NIST CSRC (NIST SP 800-160v1r1), period that begins when a system is conceiv
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
 > "The period of time that begins when a system is conceived and ends when the system is no longer available for use. Refer to life cycle stages."
-> Link: https://csrc.nist.gov/glossary/term/system_life_cycle
-
-### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
-> "The period of time that begins when a system is conceived and ends when the system is no longer available for use.
-Refer to life cycle stages."
 > Link: https://csrc.nist.gov/glossary/term/system_life_cycle
 
 ## Related Terms

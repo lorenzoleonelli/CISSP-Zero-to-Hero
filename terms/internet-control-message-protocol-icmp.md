@@ -2,14 +2,14 @@
 term: Internet Control Message Protocol (ICMP)
 slug: internet-control-message-protocol-icmp
 manual_locked: false
-summary: Per IETF RFC 4949 (Informational / Cross-reference), an Internet Standard
-  protocol (RFC 792) that is used to report error conditions during IP datagram processing
-  and to exchange other information concerning the state of the IP network.
+summary: 'Per SANS, an Internet Standard protocol that is used to report error conditions
+  during IP datagram processing and to exchange other information concerning the state
+  of the IP network. Per IETF RFC 4949 (Informational / Cross-reference), see: Internet
+  Control Message Protocol.'
 aliases:
 - Internet Control Message Protocol
 - ICMP
 related_terms:
-- reference
 - internet-standard
 - protocol
 - error
@@ -17,9 +17,14 @@ related_terms:
 - processing
 - information
 - state
-review_status: sourced_draft
-review_reasons: []
+- network
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Informational / Cross-reference)
   url: https://datatracker.ietf.org/doc/html/rfc4949
@@ -29,11 +34,15 @@ sources:
 ---
 
 ## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), an Internet Standard protocol (RFC 792) that is used to report error conditions during IP datagram processing and to exchange other information concerning the state of the IP network.
+Per SANS, an Internet Standard protocol that is used to report error conditions during IP datagram processing and to exchange other information concerning the state of the IP network. Per IETF RFC 4949 (Informational / Cross-reference), see: Internet Control Message Protocol.
 
 ## Authoritative Sources
+### SANS — SANS Glossary
+> "An Internet Standard protocol that is used to report error conditions during IP datagram processing and to exchange other information concerning the state of the IP network."
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "An Internet Standard protocol (RFC 792) that is used to report error conditions during IP datagram processing and to exchange other information concerning the state of the IP network."
+> "See: Internet Control Message Protocol."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
@@ -41,7 +50,6 @@ Per IETF RFC 4949 (Informational / Cross-reference), an Internet Standard protoc
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [reference](reference.md)
 - [internet-standard](internet-standard.md)
 - [protocol](protocol.md)
 - [error](error.md)
@@ -49,3 +57,4 @@ Per IETF RFC 4949 (Informational / Cross-reference), an Internet Standard protoc
 - [processing](processing.md)
 - [information](information.md)
 - [state](state.md)
+- [network](network.md)

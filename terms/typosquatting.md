@@ -9,6 +9,7 @@ aliases: []
 related_terms:
 - brand
 - targets
+- internet
 - website
 - address
 - web-browser
@@ -31,6 +32,7 @@ Per CISA, a form of cybersquatting (sitting on sites under someone else's brand 
 ## Related Terms
 - [brand](brand.md)
 - [targets](targets.md)
+- [internet](internet.md)
 - [website](website.md)
 - [address](address.md)
 - [web-browser](web-browser.md)

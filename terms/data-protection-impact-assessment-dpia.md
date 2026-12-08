@@ -24,12 +24,6 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
@@ -37,16 +31,6 @@ Per CISA, is a structured risk-management process used to identify, evaluate, an
 DPIAs are important tools for negating risk, and for demonstrating compliance with the GDPR.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "Is a structured risk-management process used to identify, evaluate, and minimize privacy and data protection risks before launching projects that handle personal information.
-DPIAs are important tools for negating risk, and for demonstrating compliance with the GDPR."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "Is a structured risk-management process used to identify, evaluate, and minimize privacy and data protection risks before launching projects that handle personal information.
-DPIAs are important tools for negating risk, and for demonstrating compliance with the GDPR."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "Is a structured risk-management process used to identify, evaluate, and minimize privacy and data protection risks before launching projects that handle personal information.
 DPIAs are important tools for negating risk, and for demonstrating compliance with the GDPR."

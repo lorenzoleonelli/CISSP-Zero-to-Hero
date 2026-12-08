@@ -7,6 +7,7 @@ summary: Per NIST CSRC (NIST SP 800-38C), the function that transforms the paylo
 aliases: []
 related_terms:
 - communicate-p-function
+- payload
 - associated-data
 - nonce
 - sequence
@@ -28,6 +29,7 @@ Per NIST CSRC (NIST SP 800-38C), the function that transforms the payload, assoc
 
 ## Related Terms
 - [communicate-p-function](communicate-p-function.md)
+- [payload](payload.md)
 - [associated-data](associated-data.md)
 - [nonce](nonce.md)
 - [sequence](sequence.md)

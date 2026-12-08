@@ -12,6 +12,7 @@ related_terms:
 - hardware
 - software
 - system-architecture
+- patch
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -34,3 +35,4 @@ Per CISA, a proactive engineering approach that integrates security controls int
 - [hardware](hardware.md)
 - [software](software.md)
 - [system-architecture](system-architecture.md)
+- [patch](patch.md)

@@ -21,12 +21,10 @@ related_terms:
 - service
 - device
 - capability
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-152)
-  url: https://csrc.nist.gov/glossary/term/backup_system
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-152)
   url: https://csrc.nist.gov/glossary/term/backup_system
@@ -48,10 +46,6 @@ sources:
 Per NIST CSRC (NIST SP 800-152), the process of copying information or processing status to a redundant system, service, device or medium that can provide the needed processing capability when needed.
 
 ## Authoritative Sources
-### NIST CSRC — NIST CSRC (NIST SP 800-152)
-> "The process of copying information or processing status to a redundant system, service, device or medium that can provide the needed processing capability when needed."
-> Link: https://csrc.nist.gov/glossary/term/backup_system
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "The process of copying information or processing status to a redundant system, service, device or medium that can provide the needed processing capability when needed."
 > Link: https://csrc.nist.gov/glossary/term/backup_system

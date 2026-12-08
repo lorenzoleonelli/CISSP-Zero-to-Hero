@@ -31,9 +31,6 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-208)
   url: https://csrc.nist.gov/glossary/term/shake256_256_m
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-208)
-  url: https://csrc.nist.gov/glossary/term/sha_256_m
 ---
 
 ## Summary
@@ -55,10 +52,6 @@ Per NIST CSRC (NIST SP 800-208), sHA-256 hash function as specified in [3].
 ### NIST CSRC — NIST CSRC (NIST SP 800-208)
 > "SHAKE256(M, 256), where SHAKE256 is specified in Section 6.2 of [5]. The output length is 256 bits."
 > Link: https://csrc.nist.gov/glossary/term/shake256_256_m
-
-### NIST CSRC — NIST CSRC (NIST SP 800-208)
-> "SHA-256 hash function as specified in [3]."
-> Link: https://csrc.nist.gov/glossary/term/sha_256_m
 
 ## Related Terms
 - [sha-256](sha-256.md)

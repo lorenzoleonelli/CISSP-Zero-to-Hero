@@ -14,7 +14,7 @@ related_terms:
 - positioning
 - navigation
 - backup
-- data-segment-segment
+- segment
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -52,4 +52,4 @@ Per NIST CSRC (NIST IR 8323r1), the Global Positioning System (GPS) is a U.S.-ow
 - [positioning](positioning.md)
 - [navigation](navigation.md)
 - [backup](backup.md)
-- [data-segment-segment](data-segment-segment.md)
+- [segment](segment.md)

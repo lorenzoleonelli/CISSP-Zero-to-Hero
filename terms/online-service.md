@@ -8,6 +8,7 @@ aliases: []
 related_terms:
 - service
 - network
+- internet
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,3 +28,4 @@ Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), a service that is accessed 
 ## Related Terms
 - [service](service.md)
 - [network](network.md)
+- [internet](internet.md)

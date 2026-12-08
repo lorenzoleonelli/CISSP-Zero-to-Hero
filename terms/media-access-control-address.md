@@ -6,7 +6,7 @@ summary: Per NIST CSRC (NIST SP 800-108, NIST SP 800-56C), message Authenticatio
   Code.
 aliases: []
 related_terms:
-- mac
+- mandatory-access-control-mac
 - hardware
 - address
 - fckms-component-component
@@ -38,7 +38,7 @@ Per NIST CSRC (NIST SP 800-108, NIST SP 800-56C), message Authentication Code.
 > Link: https://csrc.nist.gov/glossary/term/media_access_control_address
 
 ## Related Terms
-- [mac](mac.md)
+- [mandatory-access-control-mac](mandatory-access-control-mac.md)
 - [hardware](hardware.md)
 - [address](address.md)
 - [fckms-component-component](fckms-component-component.md)

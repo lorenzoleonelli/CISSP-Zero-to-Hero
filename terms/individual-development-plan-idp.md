@@ -41,12 +41,6 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8149)
   url: https://csrc.nist.gov/glossary/term/identity_provider
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
@@ -72,14 +66,6 @@ Per CISA, is a personalized, living document that maps an employee's career goal
 ### NIST CSRC — NIST CSRC (NISTIR 8149)
 > "See Credential Service Provider."
 > Link: https://csrc.nist.gov/glossary/term/identity_provider
-
-### CISA — CISA Glossary
-> "Is a personalized, living document that maps an employee's career goals, skill gaps, and professional growth strategies. It is an employee-driven collaborative tool - not a performance evaluation - designed to align personal ambitions with organizational needs."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "Is a personalized, living document that maps an employee's career goals, skill gaps, and professional growth strategies. It is an employee-driven collaborative tool - not a performance evaluation - designed to align personal ambitions with organizational needs."
-> Link: https://www.cisa.gov/
 
 ## Related Terms
 - [skill](skill.md)

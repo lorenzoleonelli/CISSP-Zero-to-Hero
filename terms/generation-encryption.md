@@ -8,6 +8,7 @@ summary: Per NIST CSRC (NIST SP 800-38C), the process of CCM in which a MAC is g
 aliases: []
 related_terms:
 - process
+- payload
 - associated-data
 - encryption
 review_status: sourced_draft
@@ -28,5 +29,6 @@ Per NIST CSRC (NIST SP 800-38C), the process of CCM in which a MAC is generated 
 
 ## Related Terms
 - [process](process.md)
+- [payload](payload.md)
 - [associated-data](associated-data.md)
 - [encryption](encryption.md)

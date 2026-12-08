@@ -8,6 +8,7 @@ aliases: []
 related_terms:
 - reference
 - authorization
+- possession
 - system-entity
 review_status: sourced_draft
 review_reasons: []
@@ -28,4 +29,5 @@ Per IETF RFC 4949 (Informational / Cross-reference), synonym for "authorization"
 ## Related Terms
 - [reference](reference.md)
 - [authorization](authorization.md)
+- [possession](possession.md)
 - [system-entity](system-entity.md)

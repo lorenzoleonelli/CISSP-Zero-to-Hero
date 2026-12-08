@@ -7,6 +7,7 @@ summary: Per NIST CSRC (NISTIR 7250, NISTIR 7387), a standard that defines the w
   mobile devices.
 aliases: []
 related_terms:
+- internet
 - communications
 review_status: sourced_draft
 review_reasons: []
@@ -25,4 +26,5 @@ Per NIST CSRC (NISTIR 7250, NISTIR 7387), a standard that defines the way in whi
 > Link: https://csrc.nist.gov/glossary/term/wap
 
 ## Related Terms
+- [internet](internet.md)
 - [communications](communications.md)

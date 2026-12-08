@@ -15,7 +15,7 @@ summary: 'Per IETF RFC 4949 (Informational / Cross-reference), an Internet proto
 aliases: []
 related_terms:
 - reference
-- internet-protocol
+- internet-protocol-ip
 - client
 - time-stamp
 - server
@@ -40,7 +40,7 @@ Per IETF RFC 4949 (Informational / Cross-reference), an Internet protocol (RFC 3
 
 ## Related Terms
 - [reference](reference.md)
-- [internet-protocol](internet-protocol.md)
+- [internet-protocol-ip](internet-protocol-ip.md)
 - [client](client.md)
 - [time-stamp](time-stamp.md)
 - [server](server.md)

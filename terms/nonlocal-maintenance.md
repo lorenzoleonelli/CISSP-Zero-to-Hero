@@ -9,6 +9,7 @@ related_terms:
 - activities
 - individuals
 - external-network
+- internet
 - internal-network
 - network
 review_status: needs_review
@@ -54,5 +55,6 @@ Per NIST CSRC (NIST SP 800-171r3), maintenance activities conducted by individua
 - [activities](activities.md)
 - [individuals](individuals.md)
 - [external-network](external-network.md)
+- [internet](internet.md)
 - [internal-network](internal-network.md)
 - [network](network.md)

@@ -9,6 +9,7 @@ aliases: []
 related_terms:
 - environment
 - individuals
+- internet
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,3 +29,4 @@ Per NIST CSRC (NISTIR 8149), an online environment where individuals can choose 
 ## Related Terms
 - [environment](environment.md)
 - [individuals](individuals.md)
+- [internet](internet.md)

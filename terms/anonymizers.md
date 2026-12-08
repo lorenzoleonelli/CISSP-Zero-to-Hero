@@ -9,6 +9,7 @@ aliases: []
 related_terms:
 - network
 - ip-address
+- internet
 - digital-identity
 - browsing
 review_status: sourced_draft
@@ -30,5 +31,6 @@ Per CISA, anonymizers are tools, such as VPNs, proxies, or the Tor network, that
 ## Related Terms
 - [network](network.md)
 - [ip-address](ip-address.md)
+- [internet](internet.md)
 - [digital-identity](digital-identity.md)
 - [browsing](browsing.md)

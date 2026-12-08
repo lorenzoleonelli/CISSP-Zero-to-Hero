@@ -22,21 +22,10 @@ related_terms:
 - national-institute-of-standards-and-technology-nist
 - skipjack
 - department-of-defense-dod
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
@@ -52,22 +41,6 @@ sources:
 Per CISA, an intelligence agency of the United States Department of Defense responsible for global monitoring, collection, and processing of information for foreign intelligence and counterintelligence purposes, as well as protecting U.S. communications networks and information systems. Per IETF RFC 4949 (Normative / Defined term), a U.S. DoD organization that has primary U.S. Government responsibility for INFOSEC standards for classified information and for sensitive unclassified information handled by national security systems. (See: FORTEZZA, KEA, MISSI, national security system, NIAP, NIST, SKIPJACK.).
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "An intelligence agency of the United States Department of Defense responsible for global monitoring, collection, and processing of information for foreign intelligence and counterintelligence purposes, as well as protecting U.S. communications networks and information systems."
-> Link: https://www.cisa.gov/
-
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "A U.S. DoD organization that has primary U.S. Government responsibility for INFOSEC standards for classified information and for sensitive unclassified information handled by national security systems. (See: FORTEZZA, KEA, MISSI, national security system, NIAP, NIST, SKIPJACK.)"
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### CISA — CISA Glossary
-> "An intelligence agency of the United States Department of Defense responsible for global monitoring, collection, and processing of information for foreign intelligence and counterintelligence purposes, as well as protecting U.S. communications networks and information systems."
-> Link: https://www.cisa.gov/
-
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "A U.S. DoD organization that has primary U.S. Government responsibility for INFOSEC standards for classified information and for sensitive unclassified information handled by national security systems. (See: FORTEZZA, KEA, MISSI, national security system, NIAP, NIST, SKIPJACK.)"
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
 ### CISA — CISA Glossary
 > "An intelligence agency of the United States Department of Defense responsible for global monitoring, collection, and processing of information for foreign intelligence and counterintelligence purposes, as well as protecting U.S. communications networks and information systems."
 > Link: https://www.cisa.gov/

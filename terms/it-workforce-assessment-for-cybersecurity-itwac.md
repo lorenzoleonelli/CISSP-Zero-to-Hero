@@ -16,26 +16,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, a comprehensive, data-driven initiative launched by the federal government to analyze, evaluate, and scale the capabilities of the federal civilian cybersecurity workforce.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "A comprehensive, data-driven initiative launched by the federal government to analyze, evaluate, and scale the capabilities of the federal civilian cybersecurity workforce."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "A comprehensive, data-driven initiative launched by the federal government to analyze, evaluate, and scale the capabilities of the federal civilian cybersecurity workforce."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "A comprehensive, data-driven initiative launched by the federal government to analyze, evaluate, and scale the capabilities of the federal civilian cybersecurity workforce."
 > Link: https://www.cisa.gov/

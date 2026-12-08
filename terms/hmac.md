@@ -24,7 +24,7 @@ summary: 'Per NIST CSRC (CNSSI 4009-2015, NISTIR 7711), a message authentication
 aliases: []
 related_terms:
 - cmac
-- mac
+- mandatory-access-control-mac
 - cryptographic-key
 - hash-function
 - reference
@@ -71,7 +71,7 @@ Per NIST CSRC (CNSSI 4009-2015, NISTIR 7711), a message authentication code that
 
 ## Related Terms
 - [cmac](cmac.md)
-- [mac](mac.md)
+- [mandatory-access-control-mac](mandatory-access-control-mac.md)
 - [cryptographic-key](cryptographic-key.md)
 - [hash-function](hash-function.md)
 - [reference](reference.md)

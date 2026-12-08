@@ -23,9 +23,6 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160 Vol. 1)
   url: https://csrc.nist.gov/glossary/term/process
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-160 Vol. 1)
-  url: https://csrc.nist.gov/glossary/term/process
 ---
 
 ## Summary
@@ -46,11 +43,6 @@ Per NIST CSRC (NIST SP 800-160v1r1), set of interrelated or interacting activiti
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
 > "Set of interrelated or interacting activities which transforms inputs into outputs. A program in execution."
-> Link: https://csrc.nist.gov/glossary/term/process
-
-### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
-> "Set of interrelated or interacting activities which transforms inputs into outputs.
-A program in execution."
 > Link: https://csrc.nist.gov/glossary/term/process
 
 ## Related Terms

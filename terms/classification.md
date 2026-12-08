@@ -22,8 +22,9 @@ related_terms:
 - declassification
 - sensitive-information
 - data-integrity
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST AI 100-2e2025)

@@ -8,7 +8,7 @@ summary: Per NIST CSRC (NIST SP 800-101 Rev. 1), locates, identifies, collects, 
 aliases: []
 related_terms:
 - integrity
-- chain
+- chain-of-custody
 - information
 review_status: needs_review
 review_reasons:
@@ -36,5 +36,5 @@ Per NIST CSRC (NIST SP 800-101 Rev. 1), locates, identifies, collects, analyzes,
 
 ## Related Terms
 - [integrity](integrity.md)
-- [chain](chain.md)
+- [chain-of-custody](chain-of-custody.md)
 - [information](information.md)

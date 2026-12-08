@@ -23,26 +23,12 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-145)
   url: https://csrc.nist.gov/glossary/term/infrastructure_as_a_service
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-145)
-  url: https://csrc.nist.gov/glossary/term/infrastructure_as_a_service
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-145)
-  url: https://csrc.nist.gov/glossary/term/infrastructure_as_a_service
 ---
 
 ## Summary
 Per NIST CSRC (NIST SP 800-145), the capability provided to the consumer is to provision processing, storage, networks, and other fundamental computing resources where the consumer is able to deploy and run arbitrary software, which can include operating systems and applications. The consumer does not manage or control the underlying cloud infrastructure but has control over operating systems, storage, and deployed applications; and possibly limited control of select networking components (e.g., host firewalls).
 
 ## Authoritative Sources
-### NIST CSRC — NIST CSRC (NIST SP 800-145)
-> "The capability provided to the consumer is to provision processing, storage, networks, and other fundamental computing resources where the consumer is able to deploy and run arbitrary software, which can include operating systems and applications. The consumer does not manage or control the underlying cloud infrastructure but has control over operating systems, storage, and deployed applications; and possibly limited control of select networking components (e.g., host firewalls)."
-> Link: https://csrc.nist.gov/glossary/term/infrastructure_as_a_service
-
-### NIST CSRC — NIST CSRC (NIST SP 800-145)
-> "The capability provided to the consumer is to provision processing, storage, networks, and other fundamental computing resources where the consumer is able to deploy and run arbitrary software, which can include operating systems and applications. The consumer does not manage or control the underlying cloud infrastructure but has control over operating systems, storage, and deployed applications; and possibly limited control of select networking components (e.g., host firewalls)."
-> Link: https://csrc.nist.gov/glossary/term/infrastructure_as_a_service
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-145)
 > "The capability provided to the consumer is to provision processing, storage, networks, and other fundamental computing resources where the consumer is able to deploy and run arbitrary software, which can include operating systems and applications. The consumer does not manage or control the underlying cloud infrastructure but has control over operating systems, storage, and deployed applications; and possibly limited control of select networking components (e.g., host firewalls)."
 > Link: https://csrc.nist.gov/glossary/term/infrastructure_as_a_service

@@ -32,9 +32,6 @@ sources:
   ref: NIST CSRC (NIST SP 800-53 Rev. 4)
   url: https://csrc.nist.gov/glossary/term/insider_threat
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-53 Rev. 4)
-  url: https://csrc.nist.gov/glossary/term/insider_threat
-- name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-32)
   url: https://csrc.nist.gov/glossary/term/insider_threat
 - name: NIST CSRC
@@ -51,10 +48,6 @@ Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-171 Rev. 2, NIST SP 800-171 Rev. 1, 
 ## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-171 Rev. 2, NIST SP 800-171 Rev. 1, NIST SP 800-171r3)
 > "The threat that an insider will use her/his authorized access, wittingly or unwittingly, to do harm to the security of the United States. This threat can include damage to the United States through espionage, terrorism, unauthorized disclosure, or through the loss or degradation of departmental resources or capabilities."
-> Link: https://csrc.nist.gov/glossary/term/insider_threat
-
-### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
-> "An entity with authorized access (i.e., within the security domain) that has the potential to harm an information system or enterprise through destruction, disclosure, modification of data, and/or denial of service."
 > Link: https://csrc.nist.gov/glossary/term/insider_threat
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)

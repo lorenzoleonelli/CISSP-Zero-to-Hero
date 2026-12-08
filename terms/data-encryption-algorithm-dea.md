@@ -12,7 +12,6 @@ aliases:
 - Data Encryption Algorithm
 - DEA
 related_terms:
-- aes
 - symmetric-cryptography
 - block-cipher
 - block
@@ -34,7 +33,6 @@ Per IETF RFC 4949 (Normative / Defined term), a symmetric block cipher, defined 
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [aes](aes.md)
 - [symmetric-cryptography](symmetric-cryptography.md)
 - [block-cipher](block-cipher.md)
 - [block](block.md)

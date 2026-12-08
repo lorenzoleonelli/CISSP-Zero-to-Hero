@@ -13,19 +13,12 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 1800-21C)
   url: https://csrc.nist.gov/glossary/term/hypertext_transfer_protocol_secure
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 1800-21C)
-  url: https://csrc.nist.gov/glossary/term/hypertext_transfer_protocol_secure
 ---
 
 ## Summary
 Per NIST CSRC (NIST SP 1800-21C), hTTP transmitted over TLS.
 
 ## Authoritative Sources
-### NIST CSRC — NIST CSRC (NIST SP 1800-21C)
-> "HTTP transmitted over TLS."
-> Link: https://csrc.nist.gov/glossary/term/hypertext_transfer_protocol_secure
-
 ### NIST CSRC — NIST CSRC (NIST SP 1800-21C)
 > "HTTP transmitted over TLS."
 > Link: https://csrc.nist.gov/glossary/term/hypertext_transfer_protocol_secure

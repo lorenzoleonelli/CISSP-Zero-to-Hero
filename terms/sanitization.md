@@ -60,9 +60,6 @@ sources:
   ref: NIST CSRC (NIST SP 800-53 Rev. 4)
   url: https://csrc.nist.gov/glossary/term/sanitization
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-53 Rev. 4)
-  url: https://csrc.nist.gov/glossary/term/sanitization
-- name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-172, NIST SP 800-172A)
   url: https://csrc.nist.gov/glossary/term/sanitization
 ---
@@ -121,11 +118,6 @@ Per NIST CSRC (NIST SP 800-171r3), actions taken to render data written on media
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
 > "Actions taken to render data written on media unrecoverable by both ordinary and, for some forms of sanitization, extraordinary means. Process to remove information from media such that data recovery is not possible. It includes removing all classified labels, markings, and activity logs."
-> Link: https://csrc.nist.gov/glossary/term/sanitization
-
-### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
-> "Actions taken to render data written on media unrecoverable by both ordinary and, for some forms of sanitization, extraordinary means.
-Process to remove information from media such that data recovery is not possible. It includes removing all classified labels, markings, and activity logs."
 > Link: https://csrc.nist.gov/glossary/term/sanitization
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-172, NIST SP 800-172A)

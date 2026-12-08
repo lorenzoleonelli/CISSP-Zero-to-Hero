@@ -15,26 +15,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, an independent United States government agency established to lead and coordinate the U.S. Intelligence Community (IC).
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "An independent United States government agency established to lead and coordinate the U.S. Intelligence Community (IC)."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "An independent United States government agency established to lead and coordinate the U.S. Intelligence Community (IC)."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "An independent United States government agency established to lead and coordinate the U.S. Intelligence Community (IC)."
 > Link: https://www.cisa.gov/

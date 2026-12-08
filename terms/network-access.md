@@ -12,9 +12,9 @@ related_terms:
 - process
 - network
 - lan
+- internet
 - information-system
 - local-access
-- device
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -82,6 +82,6 @@ Per NIST CSRC (NIST SP 800-171r3), access to a system by a user (or a process ac
 - [process](process.md)
 - [network](network.md)
 - [lan](lan.md)
+- [internet](internet.md)
 - [information-system](information-system.md)
 - [local-access](local-access.md)
-- [device](device.md)

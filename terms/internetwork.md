@@ -12,6 +12,7 @@ summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a system of inter
   hosts that use communication services provided by the internet. (See: router.).'
 aliases: []
 related_terms:
+- internet
 - router
 - reference
 - backup
@@ -19,7 +20,6 @@ related_terms:
 - internet-internet
 - open-systems-interconnection-osi-reference-model-osirm
 - protocol
-- service
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -37,6 +37,7 @@ Per IETF RFC 4949 (Informational / Cross-reference), a system of interconnected 
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
+- [internet](internet.md)
 - [router](router.md)
 - [reference](reference.md)
 - [backup](backup.md)
@@ -44,4 +45,3 @@ Per IETF RFC 4949 (Informational / Cross-reference), a system of interconnected 
 - [internet-internet](internet-internet.md)
 - [open-systems-interconnection-osi-reference-model-osirm](open-systems-interconnection-osi-reference-model-osirm.md)
 - [protocol](protocol.md)
-- [service](service.md)

@@ -11,6 +11,7 @@ aliases:
 - Simple Certificate Enrollment Protocol
 related_terms:
 - protocol
+- internet
 - specification
 - network
 - software
@@ -41,6 +42,7 @@ Per NIST CSRC (NIST SP 1800-16B), a protocol defined in an IETF internet draft s
 
 ## Related Terms
 - [protocol](protocol.md)
+- [internet](internet.md)
 - [specification](specification.md)
 - [network](network.md)
 - [software](software.md)

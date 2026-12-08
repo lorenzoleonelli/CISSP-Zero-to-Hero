@@ -16,26 +16,12 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
   url: https://csrc.nist.gov/glossary/term/common_fill_device
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-  url: https://csrc.nist.gov/glossary/term/common_fill_device
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-  url: https://csrc.nist.gov/glossary/term/common_fill_device
 ---
 
 ## Summary
 Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), a COMSEC item used to transfer or store key in electronic form or to insert key into cryptographic equipment.
 
 ## Authoritative Sources
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "A COMSEC item used to transfer or store key in electronic form or to insert key into cryptographic equipment."
-> Link: https://csrc.nist.gov/glossary/term/common_fill_device
-
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "A COMSEC item used to transfer or store key in electronic form or to insert key into cryptographic equipment."
-> Link: https://csrc.nist.gov/glossary/term/common_fill_device
-
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "A COMSEC item used to transfer or store key in electronic form or to insert key into cryptographic equipment."
 > Link: https://csrc.nist.gov/glossary/term/common_fill_device

@@ -6,7 +6,7 @@ summary: Per NIST CSRC (NIST SP 800-37 Rev. 2), a measure of whether a given con
   is contributing to the reduction of information security or privacy risk.
 aliases: []
 related_terms:
-- information-security-infosec
+- information-security
 - privacy
 - negative-control-security
 - privacy-control
@@ -35,7 +35,7 @@ Per NIST CSRC (NIST SP 800-37 Rev. 2), a measure of whether a given control is c
 > Link: https://csrc.nist.gov/glossary/term/control_effectiveness
 
 ## Related Terms
-- [information-security-infosec](information-security-infosec.md)
+- [information-security](information-security.md)
 - [privacy](privacy.md)
 - [negative-control-security](negative-control-security.md)
 - [privacy-control](privacy-control.md)

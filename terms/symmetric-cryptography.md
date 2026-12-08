@@ -2,18 +2,23 @@
 term: Symmetric Cryptography
 slug: symmetric-cryptography
 manual_locked: false
-summary: 'Per CISA, a branch of cryptography in which a cryptographic system or algorithms
-  use the same secret key (a shared secret key). Per NIST CSRC (NIST SP 800-77), cryptography
-  that uses the same key for both encryption and decryption. Per IETF RFC 4949 (Informational
-  / Cross-reference), a branch of cryptography in which the algorithms use the same
-  key for both of two counterpart cryptographic operations (e.g., encryption and decryption).
-  (See: asymmetric cryptography. Compare: secret-key cryptography.) Tutorial: Symmetric
-  cryptography has been used for thousands of years [Kahn]. A modern example is AES.
-  Symmetric cryptography has a disadvantage compared to asymmetric cryptography with
-  regard to key distribution. For example, when Alice wants to ensure confidentiality
-  for data she sends to Bob, she encrypts the data with a key, and Bob uses the same
-  key to decrypt. However, keeping the shared key secret entails both cost and risk
-  when the key is distributed to both Alice and Bob. (See: key distribution, key management.).'
+summary: 'Per SANS, a branch of cryptography involving algorithms that use the same
+  key for two different steps of the algorithm (such as encryption and decryption,
+  or signature creation and signature verification). Symmetric cryptography is sometimes
+  called "secret-key cryptography" (versus public-key cryptography) because the entities
+  that share the key. Per CISA, a branch of cryptography in which a cryptographic
+  system or algorithms use the same secret key (a shared secret key). Per NIST CSRC
+  (NIST SP 800-77), cryptography that uses the same key for both encryption and decryption.
+  Per IETF RFC 4949 (Informational / Cross-reference), a branch of cryptography in
+  which the algorithms use the same key for both of two counterpart cryptographic
+  operations (e.g., encryption and decryption). (See: asymmetric cryptography. Compare:
+  secret-key cryptography.) Tutorial: Symmetric cryptography has been used for thousands
+  of years [Kahn]. A modern example is AES. Symmetric cryptography has a disadvantage
+  compared to asymmetric cryptography with regard to key distribution. For example,
+  when Alice wants to ensure confidentiality for data she sends to Bob, she encrypts
+  the data with a key, and Bob uses the same key to decrypt. However, keeping the
+  shared key secret entails both cost and risk when the key is distributed to both
+  Alice and Bob. (See: key distribution, key management.).'
 aliases: []
 related_terms:
 - asymmetric-cryptography
@@ -21,13 +26,16 @@ related_terms:
 - key-distribution
 - key-management
 - cryptography
-- cryptographic-system
-- secret-key
-- shared-secret-key
+- algorithm
+- encryption
+- decryption
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
 sources:
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
@@ -43,9 +51,13 @@ sources:
 ---
 
 ## Summary
-Per CISA, a branch of cryptography in which a cryptographic system or algorithms use the same secret key (a shared secret key). Per NIST CSRC (NIST SP 800-77), cryptography that uses the same key for both encryption and decryption. Per IETF RFC 4949 (Informational / Cross-reference), a branch of cryptography in which the algorithms use the same key for both of two counterpart cryptographic operations (e.g., encryption and decryption). (See: asymmetric cryptography. Compare: secret-key cryptography.) Tutorial: Symmetric cryptography has been used for thousands of years [Kahn]. A modern example is AES. Symmetric cryptography has a disadvantage compared to asymmetric cryptography with regard to key distribution. For example, when Alice wants to ensure confidentiality for data she sends to Bob, she encrypts the data with a key, and Bob uses the same key to decrypt. However, keeping the shared key secret entails both cost and risk when the key is distributed to both Alice and Bob. (See: key distribution, key management.).
+Per SANS, a branch of cryptography involving algorithms that use the same key for two different steps of the algorithm (such as encryption and decryption, or signature creation and signature verification). Symmetric cryptography is sometimes called "secret-key cryptography" (versus public-key cryptography) because the entities that share the key. Per CISA, a branch of cryptography in which a cryptographic system or algorithms use the same secret key (a shared secret key). Per NIST CSRC (NIST SP 800-77), cryptography that uses the same key for both encryption and decryption. Per IETF RFC 4949 (Informational / Cross-reference), a branch of cryptography in which the algorithms use the same key for both of two counterpart cryptographic operations (e.g., encryption and decryption). (See: asymmetric cryptography. Compare: secret-key cryptography.) Tutorial: Symmetric cryptography has been used for thousands of years [Kahn]. A modern example is AES. Symmetric cryptography has a disadvantage compared to asymmetric cryptography with regard to key distribution. For example, when Alice wants to ensure confidentiality for data she sends to Bob, she encrypts the data with a key, and Bob uses the same key to decrypt. However, keeping the shared key secret entails both cost and risk when the key is distributed to both Alice and Bob. (See: key distribution, key management.).
 
 ## Authoritative Sources
+### SANS — SANS Glossary
+> "A branch of cryptography involving algorithms that use the same key for two different steps of the algorithm (such as encryption and decryption, or signature creation and signature verification). Symmetric cryptography is sometimes called "secret-key cryptography" (versus public-key cryptography) because the entities that share the key."
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ### CISA — CISA Glossary
 > "A branch of cryptography in which a cryptographic system or algorithms use the same secret key (a shared secret key)."
 > Link: https://www.cisa.gov/
@@ -68,6 +80,6 @@ Per CISA, a branch of cryptography in which a cryptographic system or algorithms
 - [key-distribution](key-distribution.md)
 - [key-management](key-management.md)
 - [cryptography](cryptography.md)
-- [cryptographic-system](cryptographic-system.md)
-- [secret-key](secret-key.md)
-- [shared-secret-key](shared-secret-key.md)
+- [algorithm](algorithm.md)
+- [encryption](encryption.md)
+- [decryption](decryption.md)

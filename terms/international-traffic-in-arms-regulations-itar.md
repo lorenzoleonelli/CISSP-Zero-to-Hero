@@ -17,17 +17,12 @@ related_terms:
 - state
 - authority
 - import
-- information-security-infosec
+- information-security
 - cryptographic
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Other / Non-security term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Other / Non-security term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Other / Non-security term)
   url: https://datatracker.ietf.org/doc/html/rfc4949
@@ -45,14 +40,6 @@ Per IETF RFC 4949 (Other / Non-security term), rules issued by the U.S. State De
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> "Rules issued by the U.S. State Department, by authority of the Arms Export Control Act (22 U.S.C. 2778), to control export and import of defense articles and defense services, including information security systems, such as cryptographic systems, and TEMPEST suppression technology. (See: type 1 product, Wassenaar Arrangement.)"
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> "Rules issued by the U.S. State Department, by authority of the Arms Export Control Act (22 U.S.C. 2778), to control export and import of defense articles and defense services, including information security systems, such as cryptographic systems, and TEMPEST suppression technology. (See: type 1 product, Wassenaar Arrangement.)"
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
 > "See: International Traffic in Arms Regulations."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
@@ -63,5 +50,5 @@ Per IETF RFC 4949 (Other / Non-security term), rules issued by the U.S. State De
 - [state](state.md)
 - [authority](authority.md)
 - [import](import.md)
-- [information-security-infosec](information-security-infosec.md)
+- [information-security](information-security.md)
 - [cryptographic](cryptographic.md)

@@ -12,6 +12,7 @@ related_terms:
 - sha-1
 - specification
 - approved
+- hash-functions
 - keyed-hash-message-authentication-code
 review_status: needs_review
 review_reasons:
@@ -43,4 +44,5 @@ Per NIST CSRC (NIST SP 800-135 Rev. 1), the HMAC algorithm using the hash functi
 - [sha-1](sha-1.md)
 - [specification](specification.md)
 - [approved](approved.md)
+- [hash-functions](hash-functions.md)
 - [keyed-hash-message-authentication-code](keyed-hash-message-authentication-code.md)

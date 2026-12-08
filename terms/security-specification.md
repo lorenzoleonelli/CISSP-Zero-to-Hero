@@ -37,12 +37,6 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160 Vol. 1)
   url: https://csrc.nist.gov/glossary/term/security_specification
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-160 Vol. 1)
-  url: https://csrc.nist.gov/glossary/term/security_specification
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-160 Vol. 1)
-  url: https://csrc.nist.gov/glossary/term/security_specification
 ---
 
 ## Summary
@@ -71,16 +65,6 @@ Per NIST CSRC (NIST SP 800-53A Rev. 5), an assessment object that includes docum
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
 > "The requirements for the security-relevant portion of the system. Note: The security specification may be provided as a separate document or may be captured with a broader specification."
-> Link: https://csrc.nist.gov/glossary/term/security_specification
-
-### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
-> "The requirements for the security-relevant portion of the system.
-Note: The security specification may be provided as a separate document or may be captured with a broader specification."
-> Link: https://csrc.nist.gov/glossary/term/security_specification
-
-### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
-> "A document that specifies, in a complete, precise, verifiable manner, the requirements, design, behavior, or other characteristics of a system or component and often the procedures for determining whether these provisions have been satisfied.
-Refer to security specification."
 > Link: https://csrc.nist.gov/glossary/term/security_specification
 
 ## Related Terms

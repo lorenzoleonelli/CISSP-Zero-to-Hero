@@ -10,7 +10,7 @@ aliases:
 related_terms:
 - tacacs
 - reference
-- internet-protocol
+- internet-protocol-ip
 - authentication-information
 - information
 - authentication
@@ -43,7 +43,7 @@ Per IETF RFC 4949 (Informational / Cross-reference), see: Remote Authentication 
 ## Related Terms
 - [tacacs](tacacs.md)
 - [reference](reference.md)
-- [internet-protocol](internet-protocol.md)
+- [internet-protocol-ip](internet-protocol-ip.md)
 - [authentication-information](authentication-information.md)
 - [information](information.md)
 - [authentication](authentication.md)

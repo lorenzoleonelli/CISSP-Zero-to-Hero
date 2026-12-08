@@ -2,7 +2,8 @@
 term: Symmetric Key
 slug: symmetric-key
 manual_locked: false
-summary: 'Per CISA, a cryptographic key that is used to perform both the cryptographic
+summary: 'Per SANS, a cryptographic key that is used in a symmetric cryptographic
+  algorithm. Per CISA, a cryptographic key that is used to perform both the cryptographic
   operation and its inverse, for example to encrypt plaintext and decrypt ciphertext,
   or create a message authentication code and to verify the code.
 
@@ -14,15 +15,19 @@ aliases: []
 related_terms:
 - symmetric-cryptography
 - cryptographic-key
+- cryptographic-algorithm
 - cryptographic-operation
 - inverse
 - encrypt
 - plaintext
 - decrypt
-- ciphertext
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
@@ -32,10 +37,14 @@ sources:
 ---
 
 ## Summary
-Per CISA, a cryptographic key that is used to perform both the cryptographic operation and its inverse, for example to encrypt plaintext and decrypt ciphertext, or create a message authentication code and to verify the code.
+Per SANS, a cryptographic key that is used in a symmetric cryptographic algorithm. Per CISA, a cryptographic key that is used to perform both the cryptographic operation and its inverse, for example to encrypt plaintext and decrypt ciphertext, or create a message authentication code and to verify the code.
 Also, a cryptographic algorithm that uses a single key (i.e., a secret key) for both encryption of plaintext and decryption of ciphertext. Per IETF RFC 4949 (Informational / Cross-reference), a cryptographic key that is used in a symmetric cryptographic algorithm. (See: symmetric cryptography.).
 
 ## Authoritative Sources
+### SANS — SANS Glossary
+> "A cryptographic key that is used in a symmetric cryptographic algorithm."
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ### CISA — CISA Glossary
 > "A cryptographic key that is used to perform both the cryptographic operation and its inverse, for example to encrypt plaintext and decrypt ciphertext, or create a message authentication code and to verify the code.
 Also, a cryptographic algorithm that uses a single key (i.e., a secret key) for both encryption of plaintext and decryption of ciphertext."
@@ -48,9 +57,9 @@ Also, a cryptographic algorithm that uses a single key (i.e., a secret key) for 
 ## Related Terms
 - [symmetric-cryptography](symmetric-cryptography.md)
 - [cryptographic-key](cryptographic-key.md)
+- [cryptographic-algorithm](cryptographic-algorithm.md)
 - [cryptographic-operation](cryptographic-operation.md)
 - [inverse](inverse.md)
 - [encrypt](encrypt.md)
 - [plaintext](plaintext.md)
 - [decrypt](decrypt.md)
-- [ciphertext](ciphertext.md)

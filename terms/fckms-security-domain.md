@@ -7,6 +7,7 @@ summary: Per NIST CSRC (NIST SP 800-152), a collection of entities that share a 
 aliases: []
 related_terms:
 - collection
+- share
 - fckms-security-policy
 review_status: sourced_draft
 review_reasons: []
@@ -26,4 +27,5 @@ Per NIST CSRC (NIST SP 800-152), a collection of entities that share a common FC
 
 ## Related Terms
 - [collection](collection.md)
+- [share](share.md)
 - [fckms-security-policy](fckms-security-policy.md)

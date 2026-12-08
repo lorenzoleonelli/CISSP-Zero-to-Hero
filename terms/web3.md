@@ -18,6 +18,7 @@ summary: Per NIST CSRC (NIST IR 8475), <p>Web3 is a restructuring of the interne
   in web-native currencies (e.g., cryptocurrencies).</li></ul>.
 aliases: []
 related_terms:
+- internet
 - operation
 - architecture
 - data-security
@@ -25,7 +26,6 @@ related_terms:
 - access
 - application
 - transaction
-- state
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -43,6 +43,7 @@ Per NIST CSRC (NIST IR 8475), <p>Web3 is a restructuring of the internet that pl
 > Link: https://csrc.nist.gov/glossary/term/web3
 
 ## Related Terms
+- [internet](internet.md)
 - [operation](operation.md)
 - [architecture](architecture.md)
 - [data-security](data-security.md)
@@ -50,4 +51,3 @@ Per NIST CSRC (NIST IR 8475), <p>Web3 is a restructuring of the internet that pl
 - [access](access.md)
 - [application](application.md)
 - [transaction](transaction.md)
-- [state](state.md)

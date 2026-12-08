@@ -31,9 +31,6 @@ sources:
   ref: NIST CSRC (NIST SP 800-53 Rev. 4)
   url: https://csrc.nist.gov/glossary/term/information_system_user
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-53 Rev. 4)
-  url: https://csrc.nist.gov/glossary/term/information_system_user
-- name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-128)
   url: https://csrc.nist.gov/glossary/term/information_system_user
 - name: NIST CSRC
@@ -93,10 +90,6 @@ Per NIST CSRC (NIST IR 8278r1, NIST IR 8278Ar1), a person, team, or organization
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
 > "Individual, or (system) process acting on behalf of an individual, authorized to access an information system.
 See Organizational User and Non-Organizational User."
-> Link: https://csrc.nist.gov/glossary/term/information_system_user
-
-### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
-> "Individual, or (system) process acting on behalf of an individual, authorized to access an information system. See Organizational User and Non-Organizational User."
 > Link: https://csrc.nist.gov/glossary/term/information_system_user
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-128)

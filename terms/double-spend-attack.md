@@ -24,9 +24,6 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8202)
   url: https://csrc.nist.gov/glossary/term/double_spend_problem
-- name: NIST CSRC
-  ref: NIST CSRC (NISTIR 8202)
-  url: https://csrc.nist.gov/glossary/term/double_spend_attack
 ---
 
 ## Summary
@@ -40,10 +37,6 @@ Per NIST CSRC (NISTIR 8202), an attack where a blockchain network user attempts 
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "Transacting with the same set of digital assets more than once. This is a problem which has plagued many digital money systems, and a problem that most blockchain networks are designed to prevent."
 > Link: https://csrc.nist.gov/glossary/term/double_spend_problem
-
-### NIST CSRC — NIST CSRC (NISTIR 8202)
-> "An attack where a blockchain network user attempts to explicitly double spend a digital asset."
-> Link: https://csrc.nist.gov/glossary/term/double_spend_attack
 
 ## Related Terms
 - [attack](attack.md)

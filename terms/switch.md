@@ -2,17 +2,22 @@
 term: Switch
 slug: switch
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-47), a network device that filters and forwards
-  packets between LAN segments.
+summary: Per SANS, a switch is a networking device that keeps track of MAC addresses
+  attached to each of its ports so that data is only transmitted on the ports that
+  are the intended recipient of the data. Per NIST CSRC (NIST SP 800-47), a network
+  device that filters and forwards packets between LAN segments.
 aliases: []
 related_terms:
-- network
 - device
+- network
 - specific
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
 sources:
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-47)
   url: https://csrc.nist.gov/glossary/term/switch
@@ -26,9 +31,13 @@ sources:
 ---
 
 ## Summary
-Per NIST CSRC (NIST SP 800-47), a network device that filters and forwards packets between LAN segments.
+Per SANS, a switch is a networking device that keeps track of MAC addresses attached to each of its ports so that data is only transmitted on the ports that are the intended recipient of the data. Per NIST CSRC (NIST SP 800-47), a network device that filters and forwards packets between LAN segments.
 
 ## Authoritative Sources
+### SANS — SANS Glossary
+> "A switch is a networking device that keeps track of MAC addresses attached to each of its ports so that data is only transmitted on the ports that are the intended recipient of the data."
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ### NIST CSRC — NIST CSRC (NIST SP 800-47)
 > "A network device that filters and forwards packets between LAN segments."
 > Link: https://csrc.nist.gov/glossary/term/switch
@@ -42,6 +51,6 @@ Per NIST CSRC (NIST SP 800-47), a network device that filters and forwards packe
 > Link: https://csrc.nist.gov/glossary/term/switch
 
 ## Related Terms
-- [network](network.md)
 - [device](device.md)
+- [network](network.md)
 - [specific](specific.md)

@@ -7,6 +7,7 @@ summary: Per NIST CSRC (NIST SP 800-32), the use of network technology (especial
 aliases: []
 related_terms:
 - network
+- internet
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,3 +26,4 @@ Per NIST CSRC (NIST SP 800-32), the use of network technology (especially the in
 
 ## Related Terms
 - [network](network.md)
+- [internet](internet.md)

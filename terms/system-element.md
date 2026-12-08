@@ -42,9 +42,6 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160 Vol. 1)
   url: https://csrc.nist.gov/glossary/term/system_element
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-160 Vol. 1)
-  url: https://csrc.nist.gov/glossary/term/system_element
 ---
 
 ## Summary
@@ -77,14 +74,6 @@ Per NIST CSRC (NIST IR 8401, NIST IR 8441), a hardware, software, or firmware pa
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
 > "See system element."
-> Link: https://csrc.nist.gov/glossary/term/system_element
-
-### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
-> "Member of a set of elements that constitute a system.
-Note 1: A system element can be a discrete component, product, service, subsystem, system, infrastructure, or enterprise.
-Note 2: Each element of the system is implemented to fulfill specified requirements.
-Note 3: The recursive nature of the term allows the term system to apply equally when referring to a discrete component or to a large, complex, geographically distributed system-of-systems.
-Note 4: System elements are implemented by: hardware, software, and firmware that perform operations on data/information; physical structures, devices, and components in the environment of operation; and the people, processes, and procedures for operating, sustaining, and supporting the system elements."
 > Link: https://csrc.nist.gov/glossary/term/system_element
 
 ## Related Terms

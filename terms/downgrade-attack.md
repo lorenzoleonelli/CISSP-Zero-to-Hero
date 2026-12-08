@@ -10,7 +10,7 @@ aliases: []
 related_terms:
 - downgrade
 - reference
-- man-in-the-middle-attack
+- man-in-the-middle-attack-mitm
 - attacker
 - specialty-area-sa
 - protection
@@ -33,7 +33,7 @@ Per IETF RFC 4949 (Informational / Cross-reference), a type of man-in-the-middle
 ## Related Terms
 - [downgrade](downgrade.md)
 - [reference](reference.md)
-- [man-in-the-middle-attack](man-in-the-middle-attack.md)
+- [man-in-the-middle-attack-mitm](man-in-the-middle-attack-mitm.md)
 - [attacker](attacker.md)
 - [specialty-area-sa](specialty-area-sa.md)
 - [protection](protection.md)

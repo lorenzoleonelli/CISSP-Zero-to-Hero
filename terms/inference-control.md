@@ -23,10 +23,10 @@ related_terms:
 - reference
 - protection
 - data-confidentiality
-- inference
-- attack
+- inference-attack
 - backup
 - records
+- individuals
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -48,7 +48,7 @@ Per IETF RFC 4949 (Informational / Cross-reference), protection of data confiden
 - [reference](reference.md)
 - [protection](protection.md)
 - [data-confidentiality](data-confidentiality.md)
-- [inference](inference.md)
-- [attack](attack.md)
+- [inference-attack](inference-attack.md)
 - [backup](backup.md)
 - [records](records.md)
+- [individuals](individuals.md)

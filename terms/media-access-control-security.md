@@ -9,13 +9,13 @@ summary: Per NIST CSRC (CNSSI 4009-2022), provides interoperable cryptographical
 aliases: []
 related_terms:
 - negative-control-security
+- ethernet
 - access-control
 - integrity
 - data-origin-authentication
 - detection
 - sequence
 - confidentiality
-- encryption
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -34,10 +34,10 @@ Per NIST CSRC (CNSSI 4009-2022), provides interoperable cryptographically- based
 
 ## Related Terms
 - [negative-control-security](negative-control-security.md)
+- [ethernet](ethernet.md)
 - [access-control](access-control.md)
 - [integrity](integrity.md)
 - [data-origin-authentication](data-origin-authentication.md)
 - [detection](detection.md)
 - [sequence](sequence.md)
 - [confidentiality](confidentiality.md)
-- [encryption](encryption.md)

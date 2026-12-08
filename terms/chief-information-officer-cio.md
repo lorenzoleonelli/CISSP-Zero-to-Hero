@@ -19,15 +19,10 @@ related_terms:
 - vendor
 - resilience
 - information-technology
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
@@ -68,14 +63,6 @@ sources:
 Per CISA, the Chief Information Officer (CIO) drives cybersecurity strategy, governance, and risk management, embedding security into IT infrastructure while aligning it with business goals. While often partnering with a Chief Information Security Officer (CISO) for operational security, the CIO manages vendor security, compliance, and technological resilience.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "The Chief Information Officer (CIO) drives cybersecurity strategy, governance, and risk management, embedding security into IT infrastructure while aligning it with business goals. While often partnering with a Chief Information Security Officer (CISO) for operational security, the CIO manages vendor security, compliance, and technological resilience"
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "The Chief Information Officer (CIO) drives cybersecurity strategy, governance, and risk management, embedding security into IT infrastructure while aligning it with business goals. While often partnering with a Chief Information Security Officer (CISO) for operational security, the CIO manages vendor security, compliance, and technological resilience"
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "The Chief Information Officer (CIO) drives cybersecurity strategy, governance, and risk management, embedding security into IT infrastructure while aligning it with business goals. While often partnering with a Chief Information Security Officer (CISO) for operational security, the CIO manages vendor security, compliance, and technological resilience"
 > Link: https://www.cisa.gov/

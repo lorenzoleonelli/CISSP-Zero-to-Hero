@@ -15,11 +15,11 @@ related_terms:
 - domain
 - backup
 - security-domain
+- share
 - protection
 - security-perimeter
 - collection
 - authority
-- security-policy
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -40,8 +40,8 @@ Per IETF RFC 4949, 1. (I) A set of system resources that operate in the same sec
 - [domain](domain.md)
 - [backup](backup.md)
 - [security-domain](security-domain.md)
+- [share](share.md)
 - [protection](protection.md)
 - [security-perimeter](security-perimeter.md)
 - [collection](collection.md)
 - [authority](authority.md)
-- [security-policy](security-policy.md)

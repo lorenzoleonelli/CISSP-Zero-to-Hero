@@ -5,6 +5,7 @@ manual_locked: false
 summary: Per NIST CSRC (NIST SP 800-44 Version 2), microsoft’s term for “patch.”.
 aliases: []
 related_terms:
+- patch
 - specific
 - negative-control-security
 - double-spend-attack
@@ -33,6 +34,7 @@ Per NIST CSRC (NIST SP 800-44 Version 2), microsoft’s term for “patch.”.
 > Link: https://csrc.nist.gov/glossary/term/hotfix
 
 ## Related Terms
+- [patch](patch.md)
 - [specific](specific.md)
 - [negative-control-security](negative-control-security.md)
 - [double-spend-attack](double-spend-attack.md)

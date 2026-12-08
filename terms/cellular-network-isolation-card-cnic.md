@@ -15,26 +15,12 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-101 Rev. 1)
   url: https://csrc.nist.gov/glossary/term/cellular_network_isolation_card
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-101 Rev. 1)
-  url: https://csrc.nist.gov/glossary/term/cellular_network_isolation_card
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-101 Rev. 1)
-  url: https://csrc.nist.gov/glossary/term/cellular_network_isolation_card
 ---
 
 ## Summary
 Per NIST CSRC (NIST SP 800-101 Rev. 1), a SIM card that isolates the device from cell tower connectivity.
 
 ## Authoritative Sources
-### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1)
-> "A SIM card that isolates the device from cell tower connectivity."
-> Link: https://csrc.nist.gov/glossary/term/cellular_network_isolation_card
-
-### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1)
-> "A SIM card that isolates the device from cell tower connectivity."
-> Link: https://csrc.nist.gov/glossary/term/cellular_network_isolation_card
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1)
 > "A SIM card that isolates the device from cell tower connectivity."
 > Link: https://csrc.nist.gov/glossary/term/cellular_network_isolation_card

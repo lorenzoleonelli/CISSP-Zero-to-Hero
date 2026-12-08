@@ -14,7 +14,7 @@
 
 4. What does the "location" factor refer to in security assessments?
 
-<details> <summary>Show answer</summary> The "location" factor considers where assets and operations are managed—**on-premises, in the cloud, or hybrid**—and ensures security controls are tailored to the specific environment and its associated risks. </details>
+<details> <summary>Show answer</summary> The "location" factor considers where assets and operations are managed—**on-premises, in the cloud, or hybrid**—and ensures [security controls](../terms/security-controls.md) are tailored to the specific environment and its associated risks. </details>
 
 5. What is vulnerability assessment in the context of [security testing](../terms/security-testing.md)?
 
@@ -28,11 +28,11 @@
 
 <details> <summary>Show answer</summary> Red teams **simulate attacks**, blue teams **defend**, and purple teams **foster collaboration** between them to improve an organization’s security posture through practical, real-world scenarios. </details>
 
-8. What is log review in security testing?
+8. What is log review in [security testing](../terms/security-testing.md)?
 
 <details> <summary>Show answer</summary> Log review involves **examining system logs** for unusual activities, errors, or security incidents, helping detect potential breaches or misconfigurations early. </details>
 
-9. What are synthetic transactions, and how are they used in security testing?
+9. What are synthetic transactions, and how are they used in [security testing](../terms/security-testing.md)?
 
 <details> <summary>Show answer</summary> Synthetic transactions **simulate user interactions** with an application or system to assess performance and security under controlled conditions, replicating normal usage behavior. </details>
 
@@ -114,7 +114,7 @@
 
 29. How do security audits differ for on-premises vs. cloud environments?
 
-<details> <summary>Show answer</summary> On-premises audits focus on **physical assets and local network infrastructure**, while cloud audits assess **security controls, compliance, and shared responsibility** in virtualized environments. </details>
+<details> <summary>Show answer</summary> On-premises audits focus on **physical assets and local network infrastructure**, while cloud audits assess **[security controls](../terms/security-controls.md), compliance, and shared responsibility** in virtualized environments. </details>
 
 30. What is the significance of location in security assessments?
 

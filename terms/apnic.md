@@ -6,6 +6,7 @@ summary: Per NIST CSRC (NIST TN 2060), the Regional Internet Registry for the As
   Pacific region that allocates and registers Internet resources in its region.
 aliases: []
 related_terms:
+- internet
 - registry
 review_status: sourced_draft
 review_reasons: []
@@ -24,4 +25,5 @@ Per NIST CSRC (NIST TN 2060), the Regional Internet Registry for the Asia Pacifi
 > Link: https://csrc.nist.gov/glossary/term/apnic
 
 ## Related Terms
+- [internet](internet.md)
 - [registry](registry.md)

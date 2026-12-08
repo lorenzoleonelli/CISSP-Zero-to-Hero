@@ -15,26 +15,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, is the largest standing committee in the U.S. Senate, responsible for writing legislation that allocates federal discretionary funds to government agencies, departments, and organizations.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "Is the largest standing committee in the U.S. Senate, responsible for writing legislation that allocates federal discretionary funds to government agencies, departments, and organizations."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "Is the largest standing committee in the U.S. Senate, responsible for writing legislation that allocates federal discretionary funds to government agencies, departments, and organizations."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "Is the largest standing committee in the U.S. Senate, responsible for writing legislation that allocates federal discretionary funds to government agencies, departments, and organizations."
 > Link: https://www.cisa.gov/

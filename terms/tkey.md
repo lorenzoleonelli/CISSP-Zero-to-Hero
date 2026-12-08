@@ -9,7 +9,7 @@ aliases: []
 related_terms:
 - trusted-systems-interoperability-group-tsig
 - reference
-- internet-protocol
+- internet-protocol-ip
 - shared-secret-key
 - resolver
 - server
@@ -32,7 +32,7 @@ Per IETF RFC 4949 (Informational / Cross-reference), a mnemonic referring to an 
 ## Related Terms
 - [trusted-systems-interoperability-group-tsig](trusted-systems-interoperability-group-tsig.md)
 - [reference](reference.md)
-- [internet-protocol](internet-protocol.md)
+- [internet-protocol-ip](internet-protocol-ip.md)
 - [shared-secret-key](shared-secret-key.md)
 - [resolver](resolver.md)
 - [server](server.md)

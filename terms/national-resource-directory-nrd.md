@@ -20,26 +20,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, a free, vetted online web portal and directory that connects service members, veterans, wounded warriors, their families, and caregivers to thousands of national, state, and local support programs and services.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "A free, vetted online web portal and directory that connects service members, veterans, wounded warriors, their families, and caregivers to thousands of national, state, and local support programs and services."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "A free, vetted online web portal and directory that connects service members, veterans, wounded warriors, their families, and caregivers to thousands of national, state, and local support programs and services."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "A free, vetted online web portal and directory that connects service members, veterans, wounded warriors, their families, and caregivers to thousands of national, state, and local support programs and services."
 > Link: https://www.cisa.gov/

@@ -2,40 +2,45 @@
 term: Encryption
 slug: encryption
 manual_locked: false
-summary: 'Per CISA, the process of converting plaintext into ciphertext using cryptographic
-  techniques to prevent unauthorized access to sensitive information. Per NIST CSRC
-  (NIST SP 800-175A), the process of transforming plaintext into ciphertext for the
-  purpose of security or privacy. Per IETF RFC 4949, 1. (I) Cryptographic transformation
-  of data (called "plain text") into a different form (called "cipher text") that
-  conceals the data''s original meaning and prevents the original form from being
-  used. The corresponding reverse process is "decryption", a transformation that restores
-  encrypted data to its original form. (See: cryptography.) 2. (O) "The cryptographic
-  transformation of data to produce ciphertext." [I7498-2] Usage: For this concept,
-  IDOCs SHOULD use the verb "to encrypt" (and related variations: encryption, decrypt,
-  and decryption). However, because of cultural biases involving human burial, some
-  international documents (particularly ISO and CCITT standards) avoid "to encrypt"
-  and instead use the verb "to encipher" (and related variations: encipherment, decipher,
-  decipherment). Tutorial: Usually, the plaintext input to an encryption operation
-  is clear text. But in some cases, the plain text may be cipher text that was output
-  from another encryption operation. (See: superencryption.) Encryption and decryption
-  involve a mathematical algorithm for transforming data. Besides the data to be transformed,
-  the algorithm has one or more inputs that are control parameters: (a) a key that
-  varies the transformation and, in some cases, (b) an IV that establishes the starting
-  state of the algorithm.'
+summary: 'Per SANS, cryptographic transformation of data (called "plaintext") into
+  a form (called "cipher text") that conceals the data''s original meaning to prevent
+  it from being known or used. Per CISA, the process of converting plaintext into
+  ciphertext using cryptographic techniques to prevent unauthorized access to sensitive
+  information. Per NIST CSRC (NIST SP 800-175A), the process of transforming plaintext
+  into ciphertext for the purpose of security or privacy. Per IETF RFC 4949, 1. (I)
+  Cryptographic transformation of data (called "plain text") into a different form
+  (called "cipher text") that conceals the data''s original meaning and prevents the
+  original form from being used. The corresponding reverse process is "decryption",
+  a transformation that restores encrypted data to its original form. (See: cryptography.)
+  2. (O) "The cryptographic transformation of data to produce ciphertext." [I7498-2]
+  Usage: For this concept, IDOCs SHOULD use the verb "to encrypt" (and related variations:
+  encryption, decrypt, and decryption). However, because of cultural biases involving
+  human burial, some international documents (particularly ISO and CCITT standards)
+  avoid "to encrypt" and instead use the verb "to encipher" (and related variations:
+  encipherment, decipher, decipherment). Tutorial: Usually, the plaintext input to
+  an encryption operation is clear text. But in some cases, the plain text may be
+  cipher text that was output from another encryption operation. (See: superencryption.)
+  Encryption and decryption involve a mathematical algorithm for transforming data.
+  Besides the data to be transformed, the algorithm has one or more inputs that are
+  control parameters: (a) a key that varies the transformation and, in some cases,
+  (b) an IV that establishes the starting state of the algorithm.'
 aliases: []
 related_terms:
 - cryptography
 - superencryption
-- process
-- plaintext
-- ciphertext
 - cryptographic
-- unauthorized-access
-- sensitive-information
+- transformation
+- plaintext
+- cipher-text
+- process
+- ciphertext
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
 sources:
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
@@ -87,9 +92,13 @@ sources:
 ---
 
 ## Summary
-Per CISA, the process of converting plaintext into ciphertext using cryptographic techniques to prevent unauthorized access to sensitive information. Per NIST CSRC (NIST SP 800-175A), the process of transforming plaintext into ciphertext for the purpose of security or privacy. Per IETF RFC 4949, 1. (I) Cryptographic transformation of data (called "plain text") into a different form (called "cipher text") that conceals the data's original meaning and prevents the original form from being used. The corresponding reverse process is "decryption", a transformation that restores encrypted data to its original form. (See: cryptography.) 2. (O) "The cryptographic transformation of data to produce ciphertext." [I7498-2] Usage: For this concept, IDOCs SHOULD use the verb "to encrypt" (and related variations: encryption, decrypt, and decryption). However, because of cultural biases involving human burial, some international documents (particularly ISO and CCITT standards) avoid "to encrypt" and instead use the verb "to encipher" (and related variations: encipherment, decipher, decipherment). Tutorial: Usually, the plaintext input to an encryption operation is clear text. But in some cases, the plain text may be cipher text that was output from another encryption operation. (See: superencryption.) Encryption and decryption involve a mathematical algorithm for transforming data. Besides the data to be transformed, the algorithm has one or more inputs that are control parameters: (a) a key that varies the transformation and, in some cases, (b) an IV that establishes the starting state of the algorithm.
+Per SANS, cryptographic transformation of data (called "plaintext") into a form (called "cipher text") that conceals the data's original meaning to prevent it from being known or used. Per CISA, the process of converting plaintext into ciphertext using cryptographic techniques to prevent unauthorized access to sensitive information. Per NIST CSRC (NIST SP 800-175A), the process of transforming plaintext into ciphertext for the purpose of security or privacy. Per IETF RFC 4949, 1. (I) Cryptographic transformation of data (called "plain text") into a different form (called "cipher text") that conceals the data's original meaning and prevents the original form from being used. The corresponding reverse process is "decryption", a transformation that restores encrypted data to its original form. (See: cryptography.) 2. (O) "The cryptographic transformation of data to produce ciphertext." [I7498-2] Usage: For this concept, IDOCs SHOULD use the verb "to encrypt" (and related variations: encryption, decrypt, and decryption). However, because of cultural biases involving human burial, some international documents (particularly ISO and CCITT standards) avoid "to encrypt" and instead use the verb "to encipher" (and related variations: encipherment, decipher, decipherment). Tutorial: Usually, the plaintext input to an encryption operation is clear text. But in some cases, the plain text may be cipher text that was output from another encryption operation. (See: superencryption.) Encryption and decryption involve a mathematical algorithm for transforming data. Besides the data to be transformed, the algorithm has one or more inputs that are control parameters: (a) a key that varies the transformation and, in some cases, (b) an IV that establishes the starting state of the algorithm.
 
 ## Authoritative Sources
+### SANS — SANS Glossary
+> "Cryptographic transformation of data (called "plaintext") into a form (called "cipher text") that conceals the data's original meaning to prevent it from being known or used."
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ### CISA — CISA Glossary
 > "The process of converting plaintext into ciphertext using cryptographic techniques to prevent unauthorized access to sensitive information."
 > Link: https://www.cisa.gov/
@@ -153,9 +162,9 @@ Per CISA, the process of converting plaintext into ciphertext using cryptographi
 ## Related Terms
 - [cryptography](cryptography.md)
 - [superencryption](superencryption.md)
-- [process](process.md)
-- [plaintext](plaintext.md)
-- [ciphertext](ciphertext.md)
 - [cryptographic](cryptographic.md)
-- [unauthorized-access](unauthorized-access.md)
-- [sensitive-information](sensitive-information.md)
+- [transformation](transformation.md)
+- [plaintext](plaintext.md)
+- [cipher-text](cipher-text.md)
+- [process](process.md)
+- [ciphertext](ciphertext.md)

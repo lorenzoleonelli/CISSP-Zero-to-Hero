@@ -10,7 +10,7 @@ related_terms:
 - communicate-p-function
 - person
 - controls
-- information-security-infosec
+- information-security
 - privacy
 - negative-control-security
 - capability-security
@@ -85,7 +85,7 @@ Per CISA, the means to accomplish a mission, function, or objective. Per NIST CS
 - [communicate-p-function](communicate-p-function.md)
 - [person](person.md)
 - [controls](controls.md)
-- [information-security-infosec](information-security-infosec.md)
+- [information-security](information-security.md)
 - [privacy](privacy.md)
 - [negative-control-security](negative-control-security.md)
 - [capability-security](capability-security.md)

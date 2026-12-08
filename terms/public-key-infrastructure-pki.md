@@ -2,9 +2,15 @@
 term: Public Key Infrastructure (PKI)
 slug: public-key-infrastructure-pki
 manual_locked: false
-summary: 'Per CISA, a framework consisting of standards and services to enable secure,
-  encrypted communication and authentication over potentially insecure networks such
-  as the Internet.
+summary: 'Per SANS, a PKI (public key infrastructure) enables users of a basically
+  unsecured public network such as the Internet to securely and privately exchange
+  data and money through the use of a public and a private cryptographic key pair
+  that is obtained and shared through a trusted authority. The public key infrastructure
+  provides for a digital certificate that can identify an individual or an organization
+  and directory services that can store and, when necessary, revoke the certificates.
+  Per CISA, a framework consisting of standards and services to enable secure, encrypted
+  communication and authentication over potentially insecure networks such as the
+  Internet.
 
   A framework and services for generating, producing, distributing, controlling, accounting
   for, and revoking (destroying) public key certificates. Per NIST CSRC (NIST SP 800-53
@@ -23,14 +29,17 @@ related_terms:
 - mesh-pki
 - security-management-infrastructure-smi
 - trust-file-pki
-- authentication
-- public-key
-- architecture
-- support
+- public
+- network
+- internet
+- cryptographic-key
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
 sources:
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
@@ -52,25 +61,17 @@ sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: IETF RFC 4949
-  ref: IETF RFC 4949
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: IETF RFC 4949
-  ref: IETF RFC 4949
-  url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
 ## Summary
-Per CISA, a framework consisting of standards and services to enable secure, encrypted communication and authentication over potentially insecure networks such as the Internet.
+Per SANS, a PKI (public key infrastructure) enables users of a basically unsecured public network such as the Internet to securely and privately exchange data and money through the use of a public and a private cryptographic key pair that is obtained and shared through a trusted authority. The public key infrastructure provides for a digital certificate that can identify an individual or an organization and directory services that can store and, when necessary, revoke the certificates. Per CISA, a framework consisting of standards and services to enable secure, encrypted communication and authentication over potentially insecure networks such as the Internet.
 A framework and services for generating, producing, distributing, controlling, accounting for, and revoking (destroying) public key certificates. Per NIST CSRC (NIST SP 800-53 Rev. 5), the architecture, organization, techniques, practices, and procedures that collectively support the implementation and operation of a certificate-based public key cryptographic system. Framework established to issue, maintain, and revoke public key certificates. Per IETF RFC 4949 (Informational / Cross-reference), see: public-key infrastructure.
 
 ## Authoritative Sources
+### SANS — SANS Glossary
+> "A PKI (public key infrastructure) enables users of a basically unsecured public network such as the Internet to securely and privately exchange data and money through the use of a public and a private cryptographic key pair that is obtained and shared through a trusted authority. The public key infrastructure provides for a digital certificate that can identify an individual or an organization and directory services that can store and, when necessary, revoke the certificates."
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ### CISA — CISA Glossary
 > "A framework consisting of standards and services to enable secure, encrypted communication and authentication over potentially insecure networks such as the Internet.
 A framework and services for generating, producing, distributing, controlling, accounting for, and revoking (destroying) public key certificates."
@@ -100,30 +101,12 @@ A framework and services for generating, producing, distributing, controlling, a
 > "1. (I) A system of CAs (and, optionally, RAs and other supporting servers and agents) that perform some set of certificate management, archive management, key management, and token management functions for a community of users in an application of asymmetric cryptography. (See: hierarchical PKI, mesh PKI, security management infrastructure, trust-file PKI.) 2. (I) /PKIX/ The set of hardware, software, people, policies, and procedures needed to create, manage, store, distribute, and revoke digital certificates based on asymmetric cryptography. Tutorial: The core PKI functions are (a) to register users and issue their public-key certificates, (b) to revoke certificates when required, and (c) to archive data needed to validate certificates at a much later time. Key pairs for data confidentiality may be generated (and perhaps escrowed) by CAs or RAs, but requiring a PKI client to generate its own digital signature key pair helps maintain system integrity of the cryptographic system, because then only the client ever possesses the private key it uses. Also, an authority may be established to approve or coordinate CPSs, which are security policies under which components of a PKI operate. A number of other servers and agents may support the core PKI, and PKI clients may obtain services from them, such as certificate validation services. The full range of such services is not yet fully understood and is evolving, but supporting roles may include archive agent, certified delivery agent, confirmation agent, digital notary, directory, key escrow agent, key generation agent, naming agent who ensures that issuers and subjects have unique identifiers within the PKI, repository, ticket-granting agent, time-stamp agent, and validation agent."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
-### CISA — CISA Glossary
-> "A framework consisting of standards and services to enable secure, encrypted communication and authentication over potentially insecure networks such as the Internet.
-A framework and services for generating, producing, distributing, controlling, accounting for, and revoking (destroying) public key certificates."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "A framework consisting of standards and services to enable secure, encrypted communication and authentication over potentially insecure networks such as the Internet.
-A framework and services for generating, producing, distributing, controlling, accounting for, and revoking (destroying) public key certificates."
-> Link: https://www.cisa.gov/
-
-### IETF RFC 4949 — IETF RFC 4949
-> "1. (I) A system of CAs (and, optionally, RAs and other supporting servers and agents) that perform some set of certificate management, archive management, key management, and token management functions for a community of users in an application of asymmetric cryptography. (See: hierarchical PKI, mesh PKI, security management infrastructure, trust-file PKI.) 2. (I) /PKIX/ The set of hardware, software, people, policies, and procedures needed to create, manage, store, distribute, and revoke digital certificates based on asymmetric cryptography. Tutorial: The core PKI functions are (a) to register users and issue their public-key certificates, (b) to revoke certificates when required, and (c) to archive data needed to validate certificates at a much later time. Key pairs for data confidentiality may be generated (and perhaps escrowed) by CAs or RAs, but requiring a PKI client to generate its own digital signature key pair helps maintain system integrity of the cryptographic system, because then only the client ever possesses the private key it uses. Also, an authority may be established to approve or coordinate CPSs, which are security policies under which components of a PKI operate. A number of other servers and agents may support the core PKI, and PKI clients may obtain services from them, such as certificate validation services. The full range of such services is not yet fully understood and is evolving, but supporting roles may include archive agent, certified delivery agent, confirmation agent, digital notary, directory, key escrow agent, key generation agent, naming agent who ensures that issuers and subjects have unique identifiers within the PKI, repository, ticket-granting agent, time-stamp agent, and validation agent."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### IETF RFC 4949 — IETF RFC 4949
-> "1. (I) A system of CAs (and, optionally, RAs and other supporting servers and agents) that perform some set of certificate management, archive management, key management, and token management functions for a community of users in an application of asymmetric cryptography. (See: hierarchical PKI, mesh PKI, security management infrastructure, trust-file PKI.) 2. (I) /PKIX/ The set of hardware, software, people, policies, and procedures needed to create, manage, store, distribute, and revoke digital certificates based on asymmetric cryptography. Tutorial: The core PKI functions are (a) to register users and issue their public-key certificates, (b) to revoke certificates when required, and (c) to archive data needed to validate certificates at a much later time. Key pairs for data confidentiality may be generated (and perhaps escrowed) by CAs or RAs, but requiring a PKI client to generate its own digital signature key pair helps maintain system integrity of the cryptographic system, because then only the client ever possesses the private key it uses. Also, an authority may be established to approve or coordinate CPSs, which are security policies under which components of a PKI operate. A number of other servers and agents may support the core PKI, and PKI clients may obtain services from them, such as certificate validation services. The full range of such services is not yet fully understood and is evolving, but supporting roles may include archive agent, certified delivery agent, confirmation agent, digital notary, directory, key escrow agent, key generation agent, naming agent who ensures that issuers and subjects have unique identifiers within the PKI, repository, ticket-granting agent, time-stamp agent, and validation agent."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
 ## Related Terms
 - [hierarchical-pki](hierarchical-pki.md)
 - [mesh-pki](mesh-pki.md)
 - [security-management-infrastructure-smi](security-management-infrastructure-smi.md)
 - [trust-file-pki](trust-file-pki.md)
-- [authentication](authentication.md)
-- [public-key](public-key.md)
-- [architecture](architecture.md)
-- [support](support.md)
+- [public](public.md)
+- [network](network.md)
+- [internet](internet.md)
+- [cryptographic-key](cryptographic-key.md)

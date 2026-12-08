@@ -38,9 +38,6 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160 Vol. 1)
   url: https://csrc.nist.gov/glossary/term/threat_assessment_analysis
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-160 Vol. 1)
-  url: https://csrc.nist.gov/glossary/term/threat_assessment_analysis
 ---
 
 ## Summary
@@ -69,11 +66,6 @@ Per NIST CSRC (NIST SP 800-161r1-upd1), formal description and evaluation of thr
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
 > "Assessment to evaluate the actual or potential effect of a threat to a system. Note: The threat assessment may include identifying and describing the nature of the threat."
-> Link: https://csrc.nist.gov/glossary/term/threat_assessment_analysis
-
-### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
-> "Assessment to evaluate the actual or potential effect of a threat to a system.
-Note: The threat assessment may include identifying and describing the nature of the threat."
 > Link: https://csrc.nist.gov/glossary/term/threat_assessment_analysis
 
 ## Related Terms

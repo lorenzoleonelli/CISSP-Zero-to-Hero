@@ -39,9 +39,6 @@ sources:
   ref: NIST CSRC (CNSSI 4009-2015)
   url: https://csrc.nist.gov/glossary/term/public_key_cryptography
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-77, NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D)
-  url: https://csrc.nist.gov/glossary/term/public_key_cryptography
-- name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-56B Rev. 2)
   url: https://csrc.nist.gov/glossary/term/public_key_cryptography
 - name: NIST CSRC
@@ -81,10 +78,6 @@ Per NIST CSRC (NIST SP 800-12 Rev. 1), encryption system that uses a public-priv
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "See public key cryptography (PKC)."
-> Link: https://csrc.nist.gov/glossary/term/public_key_cryptography
-
-### NIST CSRC — NIST CSRC (NIST SP 800-77, NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D)
-> "Cryptography that uses separate keys for encryption and decryption; also known as asymmetric cryptography."
 > Link: https://csrc.nist.gov/glossary/term/public_key_cryptography
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2)

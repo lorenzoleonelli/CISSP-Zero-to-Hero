@@ -6,7 +6,7 @@ summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a complementary c
   of communication protocols used in a computer network. (See: IPS, OSI.).'
 aliases: []
 related_terms:
-- ips
+- osi
 - reference
 - collection
 - computer-network
@@ -27,7 +27,7 @@ Per IETF RFC 4949 (Informational / Cross-reference), a complementary collection 
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [ips](ips.md)
+- [osi](osi.md)
 - [reference](reference.md)
 - [collection](collection.md)
 - [computer-network](computer-network.md)

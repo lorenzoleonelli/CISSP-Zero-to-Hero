@@ -19,26 +19,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, a collection of common questions and answers about a system, service, or policy.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "A collection of common questions and answers about a system, service, or policy."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "A collection of common questions and answers about a system, service, or policy."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "A collection of common questions and answers about a system, service, or policy."
 > Link: https://www.cisa.gov/

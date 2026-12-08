@@ -15,26 +15,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, a practice of using public cloud storage resources to store your data.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "A practice of using public cloud storage resources to store your data."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "A practice of using public cloud storage resources to store your data."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "A practice of using public cloud storage resources to store your data."
 > Link: https://www.cisa.gov/

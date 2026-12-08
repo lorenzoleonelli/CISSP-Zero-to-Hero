@@ -11,6 +11,7 @@ related_terms:
 - safeguards
 - software
 - attack
+- personal-firewalls
 - intrusion-detection
 - prevention
 review_status: sourced_draft
@@ -33,5 +34,6 @@ Per NIST CSRC (NIST SP 800-128), safeguards implemented through software to prot
 - [safeguards](safeguards.md)
 - [software](software.md)
 - [attack](attack.md)
+- [personal-firewalls](personal-firewalls.md)
 - [intrusion-detection](intrusion-detection.md)
 - [prevention](prevention.md)

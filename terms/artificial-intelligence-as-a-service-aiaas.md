@@ -21,26 +21,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, artificial Intelligence as a Service (AIaaS) is the third-party offering of AI tools via cloud computing, allowing businesses to implement AI capabilities - such as machine learning, natural language processing (NLP), and computer vision - without massive upfront infrastructure investment.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "Artificial Intelligence as a Service (AIaaS) is the third-party offering of AI tools via cloud computing, allowing businesses to implement AI capabilities - such as machine learning, natural language processing (NLP), and computer vision - without massive upfront infrastructure investment."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "Artificial Intelligence as a Service (AIaaS) is the third-party offering of AI tools via cloud computing, allowing businesses to implement AI capabilities - such as machine learning, natural language processing (NLP), and computer vision - without massive upfront infrastructure investment."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "Artificial Intelligence as a Service (AIaaS) is the third-party offering of AI tools via cloud computing, allowing businesses to implement AI capabilities - such as machine learning, natural language processing (NLP), and computer vision - without massive upfront infrastructure investment."
 > Link: https://www.cisa.gov/

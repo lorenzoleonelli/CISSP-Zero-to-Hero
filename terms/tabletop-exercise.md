@@ -21,8 +21,9 @@ related_terms:
 - incident
 - situation
 - facilitator
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
 - name: CISA
   ref: CISA Glossary

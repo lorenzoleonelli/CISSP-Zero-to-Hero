@@ -11,6 +11,7 @@ related_terms:
 - domain-parameter
 - prime-number
 - octet-length
+- payload
 - factor
 - modulus
 - bit-string
@@ -63,6 +64,7 @@ Per NIST CSRC (NIST SP 800-56A Rev. 2), when used as an FFC domain parameter, <i
 - [domain-parameter](domain-parameter.md)
 - [prime-number](prime-number.md)
 - [octet-length](octet-length.md)
+- [payload](payload.md)
 - [factor](factor.md)
 - [modulus](modulus.md)
 - [bit-string](bit-string.md)

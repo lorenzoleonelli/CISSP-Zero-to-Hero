@@ -16,6 +16,7 @@ related_terms:
 - delay
 - receiver
 - uncertainty
+- broadcast
 - correction
 - measurement
 - accuracy-absolute
@@ -40,6 +41,7 @@ Per NIST CSRC (NISTIR 8323, NIST IR 8323r1), the [signal] delay between a transm
 - [delay](delay.md)
 - [receiver](receiver.md)
 - [uncertainty](uncertainty.md)
+- [broadcast](broadcast.md)
 - [correction](correction.md)
 - [measurement](measurement.md)
 - [accuracy-absolute](accuracy-absolute.md)

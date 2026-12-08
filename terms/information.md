@@ -15,12 +15,12 @@ aliases: []
 related_terms:
 - knowledge
 - backup
+- internet
 - negative-control-security
 - measures
 - authentication-information
 - classified
 - collateral-information
-- national-security-information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -40,9 +40,9 @@ Per IETF RFC 4949, 1. (I) Facts and ideas, which can be represented (encoded) as
 ## Related Terms
 - [knowledge](knowledge.md)
 - [backup](backup.md)
+- [internet](internet.md)
 - [negative-control-security](negative-control-security.md)
 - [measures](measures.md)
 - [authentication-information](authentication-information.md)
 - [classified](classified.md)
 - [collateral-information](collateral-information.md)
-- [national-security-information](national-security-information.md)

@@ -2,34 +2,41 @@
 term: Kerberos
 slug: kerberos
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-47, NIST SP 1800-25B, NIST SP 1800-26B), an authentication
-  system developed at the Massachusetts Institute of Technology (MIT). Kerberos is
-  designed to enable two parties to exchange private information across a public network.
-  Per IETF RFC 4949 (Informational / Cross-reference), a system developed at the Massachusetts
-  Institute of Technology that depends on passwords and symmetric cryptography (DES)
-  to implement ticket-based, peer entity authentication service and access control
-  service distributed in a client-server network environment. [R4120, Stei] (See:
-  realm.) Tutorial: Kerberos was originally developed by Project Athena and is named
-  for the mythical three-headed dog that guards Hades. The system architecture includes
-  authentication servers and ticket- granting servers that function as an ACC and
-  a KDC. RFC 4556 describes extensions to the Kerberos specification that modify the
-  initial authentication exchange between a client and the KDC. The extensions employ
-  public-key cryptography to enable the client and KDC to mutually authenticate and
-  establish shared, symmetric keys that are used to complete the exchange. (See: PKINIT.).'
+summary: 'Per SANS, a system developed at the Massachusetts Institute of Technology
+  that depends on passwords and symmetric cryptography (DES) to implement ticket-based,
+  peer entity authentication service and access control service distributed in a client-server
+  network environment. Per NIST CSRC (NIST SP 800-47, NIST SP 1800-25B, NIST SP 1800-26B),
+  an authentication system developed at the Massachusetts Institute of Technology
+  (MIT). Kerberos is designed to enable two parties to exchange private information
+  across a public network. Per IETF RFC 4949 (Informational / Cross-reference), a
+  system developed at the Massachusetts Institute of Technology that depends on passwords
+  and symmetric cryptography (DES) to implement ticket-based, peer entity authentication
+  service and access control service distributed in a client-server network environment.
+  [R4120, Stei] (See: realm.) Tutorial: Kerberos was originally developed by Project
+  Athena and is named for the mythical three-headed dog that guards Hades. The system
+  architecture includes authentication servers and ticket- granting servers that function
+  as an ACC and a KDC. RFC 4556 describes extensions to the Kerberos specification
+  that modify the initial authentication exchange between a client and the KDC. The
+  extensions employ public-key cryptography to enable the client and KDC to mutually
+  authenticate and establish shared, symmetric keys that are used to complete the
+  exchange. (See: PKINIT.).'
 aliases: []
 related_terms:
 - realm
 - pkinit
-- authentication
 - backup
-- information
-- public
-- network
-- reference
+- symmetric-cryptography
+- ticket
+- peer-entity-authentication-service
+- access-control-service
+- client
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
 sources:
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-47, NIST SP 1800-25B, NIST SP 1800-26B)
   url: https://csrc.nist.gov/glossary/term/kerberos
@@ -51,9 +58,13 @@ sources:
 ---
 
 ## Summary
-Per NIST CSRC (NIST SP 800-47, NIST SP 1800-25B, NIST SP 1800-26B), an authentication system developed at the Massachusetts Institute of Technology (MIT). Kerberos is designed to enable two parties to exchange private information across a public network. Per IETF RFC 4949 (Informational / Cross-reference), a system developed at the Massachusetts Institute of Technology that depends on passwords and symmetric cryptography (DES) to implement ticket-based, peer entity authentication service and access control service distributed in a client-server network environment. [R4120, Stei] (See: realm.) Tutorial: Kerberos was originally developed by Project Athena and is named for the mythical three-headed dog that guards Hades. The system architecture includes authentication servers and ticket- granting servers that function as an ACC and a KDC. RFC 4556 describes extensions to the Kerberos specification that modify the initial authentication exchange between a client and the KDC. The extensions employ public-key cryptography to enable the client and KDC to mutually authenticate and establish shared, symmetric keys that are used to complete the exchange. (See: PKINIT.).
+Per SANS, a system developed at the Massachusetts Institute of Technology that depends on passwords and symmetric cryptography (DES) to implement ticket-based, peer entity authentication service and access control service distributed in a client-server network environment. Per NIST CSRC (NIST SP 800-47, NIST SP 1800-25B, NIST SP 1800-26B), an authentication system developed at the Massachusetts Institute of Technology (MIT). Kerberos is designed to enable two parties to exchange private information across a public network. Per IETF RFC 4949 (Informational / Cross-reference), a system developed at the Massachusetts Institute of Technology that depends on passwords and symmetric cryptography (DES) to implement ticket-based, peer entity authentication service and access control service distributed in a client-server network environment. [R4120, Stei] (See: realm.) Tutorial: Kerberos was originally developed by Project Athena and is named for the mythical three-headed dog that guards Hades. The system architecture includes authentication servers and ticket- granting servers that function as an ACC and a KDC. RFC 4556 describes extensions to the Kerberos specification that modify the initial authentication exchange between a client and the KDC. The extensions employ public-key cryptography to enable the client and KDC to mutually authenticate and establish shared, symmetric keys that are used to complete the exchange. (See: PKINIT.).
 
 ## Authoritative Sources
+### SANS — SANS Glossary
+> "A system developed at the Massachusetts Institute of Technology that depends on passwords and symmetric cryptography (DES) to implement ticket-based, peer entity authentication service and access control service distributed in a client-server network environment."
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ### NIST CSRC — NIST CSRC (NIST SP 800-47, NIST SP 1800-25B, NIST SP 1800-26B)
 > "An authentication system developed at the Massachusetts Institute of Technology (MIT). Kerberos is designed to enable two parties to exchange private information across a public network."
 > Link: https://csrc.nist.gov/glossary/term/kerberos
@@ -82,9 +93,9 @@ See SP 800-63C Section 11.2 for more information."
 ## Related Terms
 - [realm](realm.md)
 - [pkinit](pkinit.md)
-- [authentication](authentication.md)
 - [backup](backup.md)
-- [information](information.md)
-- [public](public.md)
-- [network](network.md)
-- [reference](reference.md)
+- [symmetric-cryptography](symmetric-cryptography.md)
+- [ticket](ticket.md)
+- [peer-entity-authentication-service](peer-entity-authentication-service.md)
+- [access-control-service](access-control-service.md)
+- [client](client.md)

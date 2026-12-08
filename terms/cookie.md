@@ -1,38 +1,47 @@
 ---
-term: cookie
+term: Cookie
 slug: cookie
 manual_locked: false
-summary: 'Per NIST CSRC (NIST IR 8459), a piece of state information supplied by a
-  web server to a browser that is temporarily stored and returned to the server on
-  any subsequent visits or requests. Per IETF RFC 4949, 1. (I) /HTTP/ Data exchanged
-  between an HTTP server and a browser (a client of the server) to store state information
-  on the client side and retrieve it later for server use. Tutorial: An HTTP server,
-  when sending data to a client, may send along a cookie, which the client retains
-  after the HTTP connection closes. A server can use this mechanism to maintain persistent
-  client-side state information for HTTP-based applications, retrieving the state
-  information in later connections. A cookie may include a description of the range
-  of URLs for which the state is valid. Future requests made by the client in that
-  range will also send the current value of the cookie to the server. Cookies can
-  be used to generate profiles of web usage habits, and thus may infringe on personal
-  privacy. 2. (I) /IPsec/ Data objects exchanged by ISAKMP to prevent certain denial-of-service
+summary: 'Per SANS, data exchanged between an HTTP server and a browser (a client
+  of the server) to store state information on the client side and retrieve it later
+  for server use. An HTTP server, when sending data to a client, may send along a
+  cookie, which the client retains after the HTTP connection closes. A server can
+  use this mechanism to maintain persistent client-side state information for HTTP-based
+  applications, retrieving the state information in later connections. Per NIST CSRC
+  (NIST IR 8459), a piece of state information supplied by a web server to a browser
+  that is temporarily stored and returned to the server on any subsequent visits or
+  requests. Per IETF RFC 4949, 1. (I) /HTTP/ Data exchanged between an HTTP server
+  and a browser (a client of the server) to store state information on the client
+  side and retrieve it later for server use. Tutorial: An HTTP server, when sending
+  data to a client, may send along a cookie, which the client retains after the HTTP
+  connection closes. A server can use this mechanism to maintain persistent client-side
+  state information for HTTP-based applications, retrieving the state information
+  in later connections. A cookie may include a description of the range of URLs for
+  which the state is valid. Future requests made by the client in that range will
+  also send the current value of the cookie to the server. Cookies can be used to
+  generate profiles of web usage habits, and thus may infringe on personal privacy.
+  2. (I) /IPsec/ Data objects exchanged by ISAKMP to prevent certain denial-of-service
   attacks during the establishment of a security association. 3. (D) /access control/
   Synonym for "capability token" or "ticket". Deprecated Definition: IDOCs SHOULD
   NOT use this term with definition 3; that would duplicate the meaning of better-
   established terms and mix concepts in a potentially misleading way.'
 aliases: []
 related_terms:
+- server
+- browser
+- client
 - state
 - information
-- web-server
-- browser
-- server
-- client
 - mechanism
 - client-side
+- web-server
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
 sources:
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: NIST CSRC
   ref: NIST CSRC (NIST IR 8459)
   url: https://csrc.nist.gov/glossary/term/cookie
@@ -54,9 +63,13 @@ sources:
 ---
 
 ## Summary
-Per NIST CSRC (NIST IR 8459), a piece of state information supplied by a web server to a browser that is temporarily stored and returned to the server on any subsequent visits or requests. Per IETF RFC 4949, 1. (I) /HTTP/ Data exchanged between an HTTP server and a browser (a client of the server) to store state information on the client side and retrieve it later for server use. Tutorial: An HTTP server, when sending data to a client, may send along a cookie, which the client retains after the HTTP connection closes. A server can use this mechanism to maintain persistent client-side state information for HTTP-based applications, retrieving the state information in later connections. A cookie may include a description of the range of URLs for which the state is valid. Future requests made by the client in that range will also send the current value of the cookie to the server. Cookies can be used to generate profiles of web usage habits, and thus may infringe on personal privacy. 2. (I) /IPsec/ Data objects exchanged by ISAKMP to prevent certain denial-of-service attacks during the establishment of a security association. 3. (D) /access control/ Synonym for "capability token" or "ticket". Deprecated Definition: IDOCs SHOULD NOT use this term with definition 3; that would duplicate the meaning of better- established terms and mix concepts in a potentially misleading way.
+Per SANS, data exchanged between an HTTP server and a browser (a client of the server) to store state information on the client side and retrieve it later for server use. An HTTP server, when sending data to a client, may send along a cookie, which the client retains after the HTTP connection closes. A server can use this mechanism to maintain persistent client-side state information for HTTP-based applications, retrieving the state information in later connections. Per NIST CSRC (NIST IR 8459), a piece of state information supplied by a web server to a browser that is temporarily stored and returned to the server on any subsequent visits or requests. Per IETF RFC 4949, 1. (I) /HTTP/ Data exchanged between an HTTP server and a browser (a client of the server) to store state information on the client side and retrieve it later for server use. Tutorial: An HTTP server, when sending data to a client, may send along a cookie, which the client retains after the HTTP connection closes. A server can use this mechanism to maintain persistent client-side state information for HTTP-based applications, retrieving the state information in later connections. A cookie may include a description of the range of URLs for which the state is valid. Future requests made by the client in that range will also send the current value of the cookie to the server. Cookies can be used to generate profiles of web usage habits, and thus may infringe on personal privacy. 2. (I) /IPsec/ Data objects exchanged by ISAKMP to prevent certain denial-of-service attacks during the establishment of a security association. 3. (D) /access control/ Synonym for "capability token" or "ticket". Deprecated Definition: IDOCs SHOULD NOT use this term with definition 3; that would duplicate the meaning of better- established terms and mix concepts in a potentially misleading way.
 
 ## Authoritative Sources
+### SANS — SANS Glossary
+> "Data exchanged between an HTTP server and a browser (a client of the server) to store state information on the client side and retrieve it later for server use. An HTTP server, when sending data to a client, may send along a cookie, which the client retains after the HTTP connection closes. A server can use this mechanism to maintain persistent client-side state information for HTTP-based applications, retrieving the state information in later connections."
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ### NIST CSRC — NIST CSRC (NIST IR 8459)
 > "A piece of state information supplied by a web server to a browser that is temporarily stored and returned to the server on any subsequent visits or requests."
 > Link: https://csrc.nist.gov/glossary/term/cookie
@@ -82,11 +95,11 @@ Per NIST CSRC (NIST IR 8459), a piece of state information supplied by a web ser
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
+- [server](server.md)
+- [browser](browser.md)
+- [client](client.md)
 - [state](state.md)
 - [information](information.md)
-- [web-server](web-server.md)
-- [browser](browser.md)
-- [server](server.md)
-- [client](client.md)
 - [mechanism](mechanism.md)
 - [client-side](client-side.md)
+- [web-server](web-server.md)

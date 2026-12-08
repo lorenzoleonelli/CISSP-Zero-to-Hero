@@ -18,13 +18,13 @@ summary: 'Per IETF RFC 4949, 1. (N) /capitalized/ A specific ANSI standard for a
   refers to computer software.'
 aliases: []
 related_terms:
-- mac
 - authentication-code
 - specific
 - checksum
 - keyed-hash
 - error-detection-code
 - deprecated
+- mandatory-access-control-mac
 - protected-checksum
 review_status: sourced_draft
 review_reasons: []
@@ -43,11 +43,11 @@ Per IETF RFC 4949, 1. (N) /capitalized/ A specific ANSI standard for a checksum 
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [mac](mac.md)
 - [authentication-code](authentication-code.md)
 - [specific](specific.md)
 - [checksum](checksum.md)
 - [keyed-hash](keyed-hash.md)
 - [error-detection-code](error-detection-code.md)
 - [deprecated](deprecated.md)
+- [mandatory-access-control-mac](mandatory-access-control-mac.md)
 - [protected-checksum](protected-checksum.md)

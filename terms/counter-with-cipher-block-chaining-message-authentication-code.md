@@ -10,7 +10,7 @@ related_terms:
 - block-cipher
 - data-confidentiality
 - data-origin-authentication
-- mac
+- mandatory-access-control-mac
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -31,4 +31,4 @@ Per IETF RFC 4949, (CCM) (N) A block cipher mode [SP38C] that provides both data
 - [block-cipher](block-cipher.md)
 - [data-confidentiality](data-confidentiality.md)
 - [data-origin-authentication](data-origin-authentication.md)
-- [mac](mac.md)
+- [mandatory-access-control-mac](mandatory-access-control-mac.md)

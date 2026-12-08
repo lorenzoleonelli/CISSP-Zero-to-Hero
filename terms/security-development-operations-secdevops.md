@@ -17,26 +17,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, a software development approach that places security as the primary, foundational requirement before writing any code or building infrastructure.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "A software development approach that places security as the primary, foundational requirement before writing any code or building infrastructure."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "A software development approach that places security as the primary, foundational requirement before writing any code or building infrastructure."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "A software development approach that places security as the primary, foundational requirement before writing any code or building infrastructure."
 > Link: https://www.cisa.gov/

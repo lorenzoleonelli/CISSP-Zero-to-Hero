@@ -9,7 +9,7 @@ aliases:
 - Distributed Authentication Security Service
 related_terms:
 - reference
-- internet-protocol
+- internet-protocol-ip
 - cryptographic
 - mechanisms
 - strong
@@ -41,7 +41,7 @@ Per IETF RFC 4949 (Informational / Cross-reference), see: Distributed Authentica
 
 ## Related Terms
 - [reference](reference.md)
-- [internet-protocol](internet-protocol.md)
+- [internet-protocol-ip](internet-protocol-ip.md)
 - [cryptographic](cryptographic.md)
 - [mechanisms](mechanisms.md)
 - [strong](strong.md)

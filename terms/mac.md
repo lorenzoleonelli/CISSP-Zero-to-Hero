@@ -59,22 +59,13 @@ sources:
   ref: NIST CSRC (NISTIR 7711)
   url: https://csrc.nist.gov/glossary/term/mac
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-53 Rev. 4)
-  url: https://csrc.nist.gov/glossary/term/mandatory_access_control
-- name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4)
   url: https://csrc.nist.gov/glossary/term/mandatory_access_control
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015)
   url: https://csrc.nist.gov/glossary/term/mandatory_access_control
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-108, NIST SP 800-56C)
-  url: https://csrc.nist.gov/glossary/term/mandatory_access_control
-- name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-192)
-  url: https://csrc.nist.gov/glossary/term/mandatory_access_control
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-44 Version 2)
   url: https://csrc.nist.gov/glossary/term/mandatory_access_control
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-53 Rev. 4)
@@ -83,20 +74,11 @@ sources:
   ref: NIST CSRC (NIST SP 800-53 Rev. 5)
   url: https://csrc.nist.gov/glossary/term/mandatory_access_control
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-108, NIST SP 800-56C)
-  url: https://csrc.nist.gov/glossary/term/media_access_control
-- name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-121 Rev. 2, NIST SP 800-48 Rev. 1, NIST SP 800-121 Rev.
     1)
   url: https://csrc.nist.gov/glossary/term/media_access_control
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-108r1)
-  url: https://csrc.nist.gov/glossary/term/message_authentication_code
-- name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-63-4)
-  url: https://csrc.nist.gov/glossary/term/message_authentication_code
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-227)
   url: https://csrc.nist.gov/glossary/term/message_authentication_code
 - name: NIST CSRC
   ref: NIST CSRC (NIST IR 8547)
@@ -105,13 +87,7 @@ sources:
   ref: NIST CSRC (CNSSI 4009-2015)
   url: https://csrc.nist.gov/glossary/term/message_authentication_code
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-108, NIST SP 800-56C)
-  url: https://csrc.nist.gov/glossary/term/message_authentication_code
-- name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-108)
-  url: https://csrc.nist.gov/glossary/term/message_authentication_code
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-15)
   url: https://csrc.nist.gov/glossary/term/message_authentication_code
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-152, NIST SP 800-57 Part 1 Rev. 3)
@@ -183,10 +159,6 @@ Per NIST CSRC (NIST SP 800-108r1), a family of secret-key cryptographic algorith
 > "A cryptographic checksum on data that uses a symmetric key to detect both accidental and intentional modifications of the data."
 > Link: https://csrc.nist.gov/glossary/term/mac
 
-### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
-> "A means of restricting access to objects based on the sensitivity (as represented by a security label) of the information contained in the objects and the formal authorization (i.e., clearance, formal access approvals, and need-to-know) of subjects to access information of such sensitivity. Mandatory Access Control is a type of nondiscretionary access control."
-> Link: https://csrc.nist.gov/glossary/term/mandatory_access_control
-
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4)
 > "An access control policy that is uniformly enforced across all subjects and objects within the boundary of an information system. A subject that has been granted access to information is constrained from doing any of the following: (i) passing the information to unauthorized subjects or objects; (ii) granting its privileges to other subjects; (iii) changing one or more security attributes on subjects, objects, the information system, or system components; (iv) choosing the security attributes to be associated with newly-created or modified objects; or (v) changing the rules governing access control. Organization-defined subjects may explicitly be granted organization-defined privileges (i.e., they are trusted subjects) such that they are not limited by some or all of the above constraints."
 > Link: https://csrc.nist.gov/glossary/term/mandatory_access_control
@@ -195,16 +167,8 @@ Per NIST CSRC (NIST SP 800-108r1), a family of secret-key cryptographic algorith
 > "See mandatory access control (MAC)."
 > Link: https://csrc.nist.gov/glossary/term/mandatory_access_control
 
-### NIST CSRC — NIST CSRC (NIST SP 800-108, NIST SP 800-56C)
-> "Message Authentication Code."
-> Link: https://csrc.nist.gov/glossary/term/mandatory_access_control
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-192)
 > "means that access control policy decisions are made by a central authority, not by the individual owner of an object. User cannot change access rights. An example of MAC occurs in military security, where an individual data owner does not decide who has a top-secret clearance, nor can the owner change the classification of an object from top-secret to secret."
-> Link: https://csrc.nist.gov/glossary/term/mandatory_access_control
-
-### NIST CSRC — NIST CSRC (NIST SP 800-44 Version 2)
-> "A means of restricting access to system resources based on the sensitivity (as represented by a label) of the information contained in the system resource and the formal authorization (i.e., clearance) of users to access information of such sensitivity."
 > Link: https://csrc.nist.gov/glossary/term/mandatory_access_control
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
@@ -215,24 +179,12 @@ Per NIST CSRC (NIST SP 800-108r1), a family of secret-key cryptographic algorith
 > "An access control policy that is uniformly enforced across all subjects and objects within a system. A subject that has been granted access to information is constrained from: passing the information to unauthorized subjects or objects; granting its privileges to other subjects; changing one or more security attributes on subjects, objects, the system, or system components; choosing the security attributes to be associated with newly created or modified objects; or changing the rules for governing access control. Organization-defined subjects may explicitly be granted organization-defined privileges (i.e., they are trusted subjects) such that they are not limited by some or all of the above constraints. Mandatory access control is considered a type of nondiscretionary access control."
 > Link: https://csrc.nist.gov/glossary/term/mandatory_access_control
 
-### NIST CSRC — NIST CSRC (NIST SP 800-108, NIST SP 800-56C)
-> "Message Authentication Code."
-> Link: https://csrc.nist.gov/glossary/term/media_access_control
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-121 Rev. 2, NIST SP 800-48 Rev. 1, NIST SP 800-121 Rev. 1)
 > "A unique 48-bit value that is assigned to a particular wireless network interface by the manufacturer."
 > Link: https://csrc.nist.gov/glossary/term/media_access_control
 
-### NIST CSRC — NIST CSRC (NIST SP 800-108r1)
-> "A family of secret-key cryptographic algorithms acting on input data of arbitrary length to produce an output value of a specified length (called the MAC of the input data). The MAC can be employed to provide an authentication of the origin of data and/or data-integrity protection. In this Recommendation, approved MAC algorithms are used to determine families of pseudorandom functions (indexed by the choice of key) that are employed during key derivation."
-> Link: https://csrc.nist.gov/glossary/term/message_authentication_code
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
 > "A cryptographic checksum on data that uses a symmetric key to detect both accidental and intentional modifications of the data. MACs provide authenticity and integrity protection but not non-repudiation protection."
-> Link: https://csrc.nist.gov/glossary/term/message_authentication_code
-
-### NIST CSRC — NIST CSRC (NIST SP 800-227)
-> "A family of symmetric-key cryptographic algorithms that act on input data of arbitrary length to produce an output value of a specified length (i.e., the MAC of the input data). The MAC can be employed to authenticate the origin of the input data and/or provide data integrity protection."
 > Link: https://csrc.nist.gov/glossary/term/message_authentication_code
 
 ### NIST CSRC — NIST CSRC (NIST IR 8547)
@@ -243,16 +195,8 @@ Per NIST CSRC (NIST SP 800-108r1), a family of secret-key cryptographic algorith
 > "A cryptographic checksum on data that uses a symmetric key to detect both accidental and intentional modifications of the data. See checksum."
 > Link: https://csrc.nist.gov/glossary/term/message_authentication_code
 
-### NIST CSRC — NIST CSRC (NIST SP 800-108, NIST SP 800-56C)
-> "Message Authentication Code."
-> Link: https://csrc.nist.gov/glossary/term/message_authentication_code
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-108)
 > "A family of cryptographic algorithms that is parameterized by a symmetric key. Each of the algorithms can act on input data of arbitrary length to produce an output value of a specified length (called the MAC of the input data). A MAC algorithm can be used to provide data origin authentication and data integrity."
-> Link: https://csrc.nist.gov/glossary/term/message_authentication_code
-
-### NIST CSRC — NIST CSRC (NIST SP 800-15)
-> "a data authenticator generated from the message, usually through cryptographic techniques. In general, a cryptographic key is also required as an input."
 > Link: https://csrc.nist.gov/glossary/term/message_authentication_code
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-152, NIST SP 800-57 Part 1 Rev. 3)

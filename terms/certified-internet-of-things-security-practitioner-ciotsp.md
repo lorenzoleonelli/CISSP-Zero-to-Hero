@@ -23,26 +23,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, a Certified Internet of Things Security Practitioner (CIoTSP) is a vendor-neutral certification holder trained to secure IoT ecosystems against cyber threats. They possess skills to identify vulnerabilities, deploy risk management, secure data, and maintain device integrity across the entire IoT lifecycle.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "A Certified Internet of Things Security Practitioner (CIoTSP) is a vendor-neutral certification holder trained to secure IoT ecosystems against cyber threats. They possess skills to identify vulnerabilities, deploy risk management, secure data, and maintain device integrity across the entire IoT lifecycle."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "A Certified Internet of Things Security Practitioner (CIoTSP) is a vendor-neutral certification holder trained to secure IoT ecosystems against cyber threats. They possess skills to identify vulnerabilities, deploy risk management, secure data, and maintain device integrity across the entire IoT lifecycle."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "A Certified Internet of Things Security Practitioner (CIoTSP) is a vendor-neutral certification holder trained to secure IoT ecosystems against cyber threats. They possess skills to identify vulnerabilities, deploy risk management, secure data, and maintain device integrity across the entire IoT lifecycle."
 > Link: https://www.cisa.gov/

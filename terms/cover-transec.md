@@ -28,18 +28,6 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015)
   url: https://csrc.nist.gov/glossary/term/cover
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-  url: https://csrc.nist.gov/glossary/term/cover
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015)
-  url: https://csrc.nist.gov/glossary/term/cover
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-  url: https://csrc.nist.gov/glossary/term/cover
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015)
-  url: https://csrc.nist.gov/glossary/term/cover
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Informational / Cross-reference)
   url: https://datatracker.ietf.org/doc/html/rfc4949
@@ -52,22 +40,6 @@ sources:
 Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), result of measures used to obfuscate message externals to resist traffic analysis.
 
 ## Authoritative Sources
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "Result of measures used to obfuscate message externals to resist traffic analysis."
-> Link: https://csrc.nist.gov/glossary/term/cover
-
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
-> "See cover (TRANSEC)."
-> Link: https://csrc.nist.gov/glossary/term/cover
-
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "Result of measures used to obfuscate message externals to resist traffic analysis."
-> Link: https://csrc.nist.gov/glossary/term/cover
-
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
-> "See cover (TRANSEC)."
-> Link: https://csrc.nist.gov/glossary/term/cover
-
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Result of measures used to obfuscate message externals to resist traffic analysis."
 > Link: https://csrc.nist.gov/glossary/term/cover

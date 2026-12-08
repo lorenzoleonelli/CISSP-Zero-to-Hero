@@ -9,6 +9,7 @@ related_terms:
 - cryptographic-key
 - encrypt
 - public
+- payload
 - asymmetric-cryptography
 - public-key
 - symmetric-cryptography
@@ -41,6 +42,7 @@ Per NIST CSRC (FIPS 203), a cryptographic key that is used with a PKE in order t
 - [cryptographic-key](cryptographic-key.md)
 - [encrypt](encrypt.md)
 - [public](public.md)
+- [payload](payload.md)
 - [asymmetric-cryptography](asymmetric-cryptography.md)
 - [public-key](public-key.md)
 - [symmetric-cryptography](symmetric-cryptography.md)

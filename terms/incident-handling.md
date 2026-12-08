@@ -1,23 +1,29 @@
 ---
-term: incident handling
+term: Incident Handling
 slug: incident-handling
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-61r3), the remediation or mitigation of violations
-  of security policies and recommended practices.
+summary: 'Per SANS, incident Handling is an action plan for dealing with intrusions,
+  cyber-theft, denial of service, fire, floods, and other security-related events.
+  It is comprised of a six step process: Preparation, Identification, Containment,
+  Eradication, Recovery, and Lessons Learned. Per NIST CSRC (NIST SP 800-61r3), the
+  remediation or mitigation of violations of security policies and recommended practices.'
 aliases: []
 related_terms:
-- mitigation
+- cyber
+- theft
+- denial-of-service
 - negative-control-security
-- security-incident
-- event
-- computer-system
-- network
-- failure
-- security-mechanism
+- process
+- identification
+- recovery
+- mitigation
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
 sources:
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-61r3)
   url: https://csrc.nist.gov/glossary/term/incident_handling
@@ -36,9 +42,13 @@ sources:
 ---
 
 ## Summary
-Per NIST CSRC (NIST SP 800-61r3), the remediation or mitigation of violations of security policies and recommended practices.
+Per SANS, incident Handling is an action plan for dealing with intrusions, cyber-theft, denial of service, fire, floods, and other security-related events. It is comprised of a six step process: Preparation, Identification, Containment, Eradication, Recovery, and Lessons Learned. Per NIST CSRC (NIST SP 800-61r3), the remediation or mitigation of violations of security policies and recommended practices.
 
 ## Authoritative Sources
+### SANS — SANS Glossary
+> "Incident Handling is an action plan for dealing with intrusions, cyber-theft, denial of service, fire, floods, and other security-related events. It is comprised of a six step process: Preparation, Identification, Containment, Eradication, Recovery, and Lessons Learned."
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ### NIST CSRC — NIST CSRC (NIST SP 800-61r3)
 > "The remediation or mitigation of violations of security policies and recommended practices."
 > Link: https://csrc.nist.gov/glossary/term/incident_handling
@@ -60,11 +70,11 @@ Per NIST CSRC (NIST SP 800-61r3), the remediation or mitigation of violations of
 > Link: https://csrc.nist.gov/glossary/term/incident_handling
 
 ## Related Terms
-- [mitigation](mitigation.md)
+- [cyber](cyber.md)
+- [theft](theft.md)
+- [denial-of-service](denial-of-service.md)
 - [negative-control-security](negative-control-security.md)
-- [security-incident](security-incident.md)
-- [event](event.md)
-- [computer-system](computer-system.md)
-- [network](network.md)
-- [failure](failure.md)
-- [security-mechanism](security-mechanism.md)
+- [process](process.md)
+- [identification](identification.md)
+- [recovery](recovery.md)
+- [mitigation](mitigation.md)

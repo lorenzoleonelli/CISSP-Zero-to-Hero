@@ -7,6 +7,7 @@ summary: Per CISA, cyber law is the legal framework that governs the use of comp
 aliases: []
 related_terms:
 - cyber
+- internet
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,3 +26,4 @@ Per CISA, cyber law is the legal framework that governs the use of computers, di
 
 ## Related Terms
 - [cyber](cyber.md)
+- [internet](internet.md)

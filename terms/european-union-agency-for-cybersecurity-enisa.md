@@ -18,26 +18,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, an agency of the European Union responsible for improving cybersecurity across member states by providing guidance, threat analysis, and supporting policy development.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "An agency of the European Union responsible for improving cybersecurity across member states by providing guidance, threat analysis, and supporting policy development."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "An agency of the European Union responsible for improving cybersecurity across member states by providing guidance, threat analysis, and supporting policy development."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "An agency of the European Union responsible for improving cybersecurity across member states by providing guidance, threat analysis, and supporting policy development."
 > Link: https://www.cisa.gov/

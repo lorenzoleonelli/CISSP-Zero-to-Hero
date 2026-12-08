@@ -11,6 +11,7 @@ related_terms:
 - assurance
 - key-establishment
 - protocol
+- share
 - symmetric-key
 review_status: sourced_draft
 review_reasons: []
@@ -32,4 +33,5 @@ Per IETF RFC 4949 (Normative / Defined term), "The assurance [provided to] the l
 - [assurance](assurance.md)
 - [key-establishment](key-establishment.md)
 - [protocol](protocol.md)
+- [share](share.md)
 - [symmetric-key](symmetric-key.md)

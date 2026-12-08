@@ -7,6 +7,7 @@ summary: Per NIST CSRC (NIST IR 8270), space operational items that include the 
 aliases: []
 related_terms:
 - satellite
+- payload
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,3 +26,4 @@ Per NIST CSRC (NIST IR 8270), space operational items that include the launching
 
 ## Related Terms
 - [satellite](satellite.md)
+- [payload](payload.md)

@@ -10,7 +10,7 @@ aliases:
 - Elliptic Curve Digital Signature Algorithm (ECDSA)
 - ECDSA
 related_terms:
-- digital-signature-algorithm
+- digital-signature-algorithm-dsa
 - draft-standard
 - elliptic-curve-cryptography
 - approved
@@ -60,7 +60,7 @@ Per NIST CSRC (NIST SP 800-15), a digital signature algorithm that is an analog 
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [digital-signature-algorithm](digital-signature-algorithm.md)
+- [digital-signature-algorithm-dsa](digital-signature-algorithm-dsa.md)
 - [draft-standard](draft-standard.md)
 - [elliptic-curve-cryptography](elliptic-curve-cryptography.md)
 - [approved](approved.md)

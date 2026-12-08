@@ -31,9 +31,6 @@ sources:
   ref: NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4)
   url: https://csrc.nist.gov/glossary/term/rbac
 - name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4)
-  url: https://csrc.nist.gov/glossary/term/role_based_access_control
-- name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-95)
   url: https://csrc.nist.gov/glossary/term/role_based_access_control
 - name: NIST CSRC
@@ -54,10 +51,6 @@ Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4), access control based on 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4)
 > "Access control based on user roles (i.e., a collection of access authorizations a user receives based on an explicit or implicit assumption of a given role). Role permissions may be inherited through a role hierarchy and typically reflect the permissions needed to perform defined functions within an organization. A given role may apply to a single individual or to several individuals."
 > Link: https://csrc.nist.gov/glossary/term/rbac
-
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4)
-> "Access control based on user roles (i.e., a collection of access authorizations a user receives based on an explicit or implicit assumption of a given role). Role permissions may be inherited through a role hierarchy and typically reflect the permissions needed to perform defined functions within an organization. A given role may apply to a single individual or to several individuals."
-> Link: https://csrc.nist.gov/glossary/term/role_based_access_control
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-95)
 > "A model for controlling access to resources where permitted actions on resources are identified with roles rather than with individual subject identities."

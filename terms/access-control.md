@@ -2,14 +2,15 @@
 term: Access Control
 slug: access-control
 manual_locked: false
-summary: 'Per CISA, the process of granting or denying specific requests for or attempts
-  to: 1) obtain and use information and related information processing services; and
-  2) enter specific physical facilities. Per NIST CSRC (FIPS 201-3), the process of
-  granting or denying specific requests to 1) obtain and use information and related
-  information processing services and 2) enter specific physical facilities (e.g.,
-  federal buildings, military establishments, border crossing entrances). Per IETF
-  RFC 4949, 1. (I) Protection of system resources against unauthorized access. 2.
-  (I) A process by which use of system resources is regulated according to a security
+summary: 'Per SANS, access Control ensures that resources are only granted to those
+  users who are entitled to them. Per CISA, the process of granting or denying specific
+  requests for or attempts to: 1) obtain and use information and related information
+  processing services; and 2) enter specific physical facilities. Per NIST CSRC (FIPS
+  201-3), the process of granting or denying specific requests to 1) obtain and use
+  information and related information processing services and 2) enter specific physical
+  facilities (e.g., federal buildings, military establishments, border crossing entrances).
+  Per IETF RFC 4949, 1. (I) Protection of system resources against unauthorized access.
+  2. (I) A process by which use of system resources is regulated according to a security
   policy and is permitted only by authorized entities (users, programs, processes,
   or other systems) according to that policy. (See: access, access control service,
   computer security, discretionary access control, mandatory access control, role-based
@@ -24,8 +25,8 @@ related_terms:
 - access
 - access-control-service
 - compusec
-- discretionary-access-control
-- mac
+- discretionary-access-control-dac
+- mandatory-access-control-mac
 - rbac
 - process
 - specific
@@ -33,6 +34,9 @@ review_status: needs_review
 review_reasons:
 - multiple_source_definitions
 sources:
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
@@ -119,9 +123,13 @@ sources:
 ---
 
 ## Summary
-Per CISA, the process of granting or denying specific requests for or attempts to: 1) obtain and use information and related information processing services; and 2) enter specific physical facilities. Per NIST CSRC (FIPS 201-3), the process of granting or denying specific requests to 1) obtain and use information and related information processing services and 2) enter specific physical facilities (e.g., federal buildings, military establishments, border crossing entrances). Per IETF RFC 4949, 1. (I) Protection of system resources against unauthorized access. 2. (I) A process by which use of system resources is regulated according to a security policy and is permitted only by authorized entities (users, programs, processes, or other systems) according to that policy. (See: access, access control service, computer security, discretionary access control, mandatory access control, role-based access control.) 3. (I) /formal model/ Limitations on interactions between subjects and objects in an information system. 4. (O) "The prevention of unauthorized use of a resource, including the prevention of use of a resource in an unauthorized manner." [I7498-2] 5. (O) /U.S. Government/ A system using physical, electronic, or human controls to identify or admit personnel with properly authorized access to a SCIF.
+Per SANS, access Control ensures that resources are only granted to those users who are entitled to them. Per CISA, the process of granting or denying specific requests for or attempts to: 1) obtain and use information and related information processing services; and 2) enter specific physical facilities. Per NIST CSRC (FIPS 201-3), the process of granting or denying specific requests to 1) obtain and use information and related information processing services and 2) enter specific physical facilities (e.g., federal buildings, military establishments, border crossing entrances). Per IETF RFC 4949, 1. (I) Protection of system resources against unauthorized access. 2. (I) A process by which use of system resources is regulated according to a security policy and is permitted only by authorized entities (users, programs, processes, or other systems) according to that policy. (See: access, access control service, computer security, discretionary access control, mandatory access control, role-based access control.) 3. (I) /formal model/ Limitations on interactions between subjects and objects in an information system. 4. (O) "The prevention of unauthorized use of a resource, including the prevention of use of a resource in an unauthorized manner." [I7498-2] 5. (O) /U.S. Government/ A system using physical, electronic, or human controls to identify or admit personnel with properly authorized access to a SCIF.
 
 ## Authoritative Sources
+### SANS — SANS Glossary
+> "Access Control ensures that resources are only granted to those users who are entitled to them."
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ### CISA — CISA Glossary
 > "The process of granting or denying specific requests for or attempts to: 1) obtain and use information and related information processing services; and 2) enter specific physical facilities."
 > Link: https://www.cisa.gov/
@@ -234,8 +242,8 @@ Per CISA, the process of granting or denying specific requests for or attempts t
 - [access](access.md)
 - [access-control-service](access-control-service.md)
 - [compusec](compusec.md)
-- [discretionary-access-control](discretionary-access-control.md)
-- [mac](mac.md)
+- [discretionary-access-control-dac](discretionary-access-control-dac.md)
+- [mandatory-access-control-mac](mandatory-access-control-mac.md)
 - [rbac](rbac.md)
 - [process](process.md)
 - [specific](specific.md)

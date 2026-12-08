@@ -13,13 +13,13 @@ summary: 'Per IETF RFC 4949 (Normative / Defined term), an attack that attempts 
 aliases: []
 related_terms:
 - anti-jam
-- denial-of-service-dos
+- denial-of-service
 - flooding
 - attack
+- broadcast
 - communications
 - interference
 - obstruction
-- disruption
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -38,10 +38,10 @@ Per IETF RFC 4949 (Normative / Defined term), an attack that attempts to interfe
 
 ## Related Terms
 - [anti-jam](anti-jam.md)
-- [denial-of-service-dos](denial-of-service-dos.md)
+- [denial-of-service](denial-of-service.md)
 - [flooding](flooding.md)
 - [attack](attack.md)
+- [broadcast](broadcast.md)
 - [communications](communications.md)
 - [interference](interference.md)
 - [obstruction](obstruction.md)
-- [disruption](disruption.md)

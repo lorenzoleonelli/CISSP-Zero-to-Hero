@@ -39,10 +39,6 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-101 Rev. 1, NISTIR 7250, NISTIR 7387)
   url: https://csrc.nist.gov/glossary/term/post_office_protocol
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 5, NIST
-    SP 800-57 Part 1 Rev. 3)
-  url: https://csrc.nist.gov/glossary/term/proof_of_possession
 ---
 
 ## Summary
@@ -68,10 +64,6 @@ Per NIST CSRC (NIST SP 1800-16D), a mailbox access protocol defined by IETF RFC 
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1, NISTIR 7250, NISTIR 7387)
 > "A standard protocol used to receive electronic mail from a server."
 > Link: https://csrc.nist.gov/glossary/term/post_office_protocol
-
-### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 5, NIST SP 800-57 Part 1 Rev. 3)
-> "A verification process whereby assurance is obtained that the owner of a key pair actually has the private key associated with the public key."
-> Link: https://csrc.nist.gov/glossary/term/proof_of_possession
 
 ## Related Terms
 - [access](access.md)

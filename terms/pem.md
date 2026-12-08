@@ -12,7 +12,7 @@ related_terms:
 - mime-object-security-services-moss
 - secure-multipurpose-internet-mail-extensions-s-mime
 - reference
-- internet-protocol
+- internet-protocol-ip
 - data-confidentiality
 - data-integrity
 - data-origin-authentication
@@ -45,7 +45,7 @@ Per IETF RFC 4949 (Informational / Cross-reference), see: Privacy Enhanced Mail.
 - [mime-object-security-services-moss](mime-object-security-services-moss.md)
 - [secure-multipurpose-internet-mail-extensions-s-mime](secure-multipurpose-internet-mail-extensions-s-mime.md)
 - [reference](reference.md)
-- [internet-protocol](internet-protocol.md)
+- [internet-protocol-ip](internet-protocol-ip.md)
 - [data-confidentiality](data-confidentiality.md)
 - [data-integrity](data-integrity.md)
 - [data-origin-authentication](data-origin-authentication.md)

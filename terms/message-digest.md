@@ -88,9 +88,6 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8202)
   url: https://csrc.nist.gov/glossary/term/message_digest
-- name: NIST CSRC
-  ref: NIST CSRC (NISTIR 8011 Vol. 3)
-  url: https://csrc.nist.gov/glossary/term/message_digest
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Deprecated usage)
   url: https://datatracker.ietf.org/doc/html/rfc4949
@@ -182,10 +179,6 @@ Per NIST CSRC (FIPS 186-5), the result of applying a hash function to a message.
 
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "See Hash digest."
-> Link: https://csrc.nist.gov/glossary/term/message_digest
-
-### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 3)
-> "The result of applying a hash function to a message."
 > Link: https://csrc.nist.gov/glossary/term/message_digest
 
 ### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)

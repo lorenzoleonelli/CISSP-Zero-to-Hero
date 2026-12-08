@@ -13,7 +13,7 @@ related_terms:
 - reference
 - client
 - server
-- internet-protocol
+- internet-protocol-ip
 - identity
 - string
 - owner
@@ -38,7 +38,7 @@ Per IETF RFC 4949 (Informational / Cross-reference), a client-server Internet pr
 - [reference](reference.md)
 - [client](client.md)
 - [server](server.md)
-- [internet-protocol](internet-protocol.md)
+- [internet-protocol-ip](internet-protocol-ip.md)
 - [identity](identity.md)
 - [string](string.md)
 - [owner](owner.md)

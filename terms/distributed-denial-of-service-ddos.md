@@ -11,11 +11,12 @@ aliases:
 - Distributed Denial-of-Service (DDoS)
 - Distributed Denial-of-Service
 related_terms:
-- denial-of-service-dos
+- denial-of-service
 - technique
 - attack
 - attacker
 - target
+- internet
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -29,18 +30,6 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 7711)
   url: https://csrc.nist.gov/glossary/term/ddos
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
@@ -59,25 +48,10 @@ Per CISA, a denial of service technique that uses numerous systems to perform th
 > "A denial of service technique that uses numerous hosts to perform the attack."
 > Link: https://csrc.nist.gov/glossary/term/ddos
 
-### CISA — CISA Glossary
-> "A denial of service technique that uses numerous systems to perform the attack simultaneously."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "A denial of service technique that uses numerous systems to perform the attack simultaneously."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "A cybercrime in which the attacker floods a target with internet traffic to prevent users from accessing connected online services and sites."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "A cybercrime in which the attacker floods a target with internet traffic to prevent users from accessing connected online services and sites."
-> Link: https://www.cisa.gov/
-
 ## Related Terms
-- [denial-of-service-dos](denial-of-service-dos.md)
+- [denial-of-service](denial-of-service.md)
 - [technique](technique.md)
 - [attack](attack.md)
 - [attacker](attacker.md)
 - [target](target.md)
+- [internet](internet.md)

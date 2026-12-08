@@ -12,10 +12,10 @@ aliases: []
 related_terms:
 - individual
 - group
-- information-security-infosec
+- information-security
 - architecture
 - reference
-- data-segment-segment
+- segment
 - information
 review_status: sourced_draft
 review_reasons: []
@@ -36,8 +36,8 @@ Per NIST CSRC (NIST SP 800-37 Rev. 2), individual, group, or organization respon
 ## Related Terms
 - [individual](individual.md)
 - [group](group.md)
-- [information-security-infosec](information-security-infosec.md)
+- [information-security](information-security.md)
 - [architecture](architecture.md)
 - [reference](reference.md)
-- [data-segment-segment](data-segment-segment.md)
+- [segment](segment.md)
 - [information](information.md)

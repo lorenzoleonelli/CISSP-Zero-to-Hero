@@ -6,7 +6,7 @@ summary: Per NIST CSRC (NIST SP 800-38A), the jth ciphertext segment.
 aliases: []
 related_terms:
 - ciphertext
-- data-segment-segment
+- segment
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,4 +25,4 @@ Per NIST CSRC (NIST SP 800-38A), the jth ciphertext segment.
 
 ## Related Terms
 - [ciphertext](ciphertext.md)
-- [data-segment-segment](data-segment-segment.md)
+- [segment](segment.md)

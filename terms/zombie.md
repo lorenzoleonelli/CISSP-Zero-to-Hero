@@ -14,13 +14,13 @@ summary: 'Per IETF RFC 4949 (Informational / Cross-reference), /slang/ An Intern
 aliases: []
 related_terms:
 - reference
+- internet
 - computer
 - intruder
 - daemon
 - software
-- denial-of-service-dos
+- denial-of-service
 - flooding
-- deprecated
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -39,10 +39,10 @@ Per IETF RFC 4949 (Informational / Cross-reference), /slang/ An Internet host co
 
 ## Related Terms
 - [reference](reference.md)
+- [internet](internet.md)
 - [computer](computer.md)
 - [intruder](intruder.md)
 - [daemon](daemon.md)
 - [software](software.md)
-- [denial-of-service-dos](denial-of-service-dos.md)
+- [denial-of-service](denial-of-service.md)
 - [flooding](flooding.md)
-- [deprecated](deprecated.md)

@@ -13,6 +13,7 @@ related_terms:
 - frequency
 - phase
 - reference
+- broadcast
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -34,3 +35,4 @@ Per NIST CSRC (NISTIR 8323, NIST IR 8323r1), an oscillator whose output frequenc
 - [frequency](frequency.md)
 - [phase](phase.md)
 - [reference](reference.md)
+- [broadcast](broadcast.md)

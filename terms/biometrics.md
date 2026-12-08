@@ -2,7 +2,8 @@
 term: Biometrics
 slug: biometrics
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), automated recognition
+summary: Per SANS, biometrics use physical characteristics of the users to determine
+  access. Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), automated recognition
   of individuals based on their biological or behavioral characteristics. Biological
   characteristics include but are not limited to fingerprints, palm prints, facial
   features, iris and retina patterns, voice prints, and vein patterns. Behavioral
@@ -11,6 +12,7 @@ summary: Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), automated recognit
   among others.
 aliases: []
 related_terms:
+- access
 - key-transport-automated
 - individuals
 - features
@@ -18,11 +20,13 @@ related_terms:
 - verify
 - applicant
 - information-technology
-- authentication
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
 sources:
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
   url: https://csrc.nist.gov/glossary/term/biometrics
@@ -41,9 +45,13 @@ sources:
 ---
 
 ## Summary
-Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), automated recognition of individuals based on their biological or behavioral characteristics. Biological characteristics include but are not limited to fingerprints, palm prints, facial features, iris and retina patterns, voice prints, and vein patterns. Behavioral characteristics include keystroke cadence, the angle of holding a smartphone, screen pressure, typing speed, mouse or mobile phone movements, and gyroscope position, among others.
+Per SANS, biometrics use physical characteristics of the users to determine access. Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), automated recognition of individuals based on their biological or behavioral characteristics. Biological characteristics include but are not limited to fingerprints, palm prints, facial features, iris and retina patterns, voice prints, and vein patterns. Behavioral characteristics include keystroke cadence, the angle of holding a smartphone, screen pressure, typing speed, mouse or mobile phone movements, and gyroscope position, among others.
 
 ## Authoritative Sources
+### SANS — SANS Glossary
+> "Biometrics use physical characteristics of the users to determine access."
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
 > "Automated recognition of individuals based on their biological or behavioral characteristics. Biological characteristics include but are not limited to fingerprints, palm prints, facial features, iris and retina patterns, voice prints, and vein patterns. Behavioral characteristics include keystroke cadence, the angle of holding a smartphone, screen pressure, typing speed, mouse or mobile phone movements, and gyroscope position, among others."
 > Link: https://csrc.nist.gov/glossary/term/biometrics
@@ -65,6 +73,7 @@ Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), automated recognition of in
 > Link: https://csrc.nist.gov/glossary/term/biometrics
 
 ## Related Terms
+- [access](access.md)
 - [key-transport-automated](key-transport-automated.md)
 - [individuals](individuals.md)
 - [features](features.md)
@@ -72,4 +81,3 @@ Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), automated recognition of in
 - [verify](verify.md)
 - [applicant](applicant.md)
 - [information-technology](information-technology.md)
-- [authentication](authentication.md)

@@ -14,6 +14,7 @@ related_terms:
 - digital-signature
 - asymmetric-key
 - message-authentication
+- hash-functions
 - random-bit
 review_status: sourced_draft
 review_reasons: []
@@ -38,4 +39,5 @@ Per NIST CSRC (NIST SP 800-57 Part 2 Rev.1), cryptographic algorithms, together 
 - [digital-signature](digital-signature.md)
 - [asymmetric-key](asymmetric-key.md)
 - [message-authentication](message-authentication.md)
+- [hash-functions](hash-functions.md)
 - [random-bit](random-bit.md)

@@ -63,9 +63,6 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160 Vol. 1)
   url: https://csrc.nist.gov/glossary/term/assurance
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-160 Vol. 1)
-  url: https://csrc.nist.gov/glossary/term/assurance
 ---
 
 ## Summary
@@ -130,12 +127,6 @@ Per NIST CSRC (NIST SP 800-53A Rev. 5), grounds for justified confidence that a 
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
 > "Grounds for justified confidence that a claim has been or will be achieved. Note 1: Assurance is typically obtained relative to a set of specific claims. The scope and focus of such claims may vary (e.g., security claims, safety claims) and the claims themselves may be interrelated. Note 2: Assurance is obtained through techniques and methods that generate credible evidence to substantiate claims."
-> Link: https://csrc.nist.gov/glossary/term/assurance
-
-### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
-> "Grounds for justified confidence that a claim has been or will be achieved.
-Note 1: Assurance is typically obtained relative to a set of specific claims. The scope and focus of such claims may vary (e.g., security claims, safety claims) and the claims themselves may be interrelated.
-Note 2: Assurance is obtained through techniques and methods that generate credible evidence to substantiate claims."
 > Link: https://csrc.nist.gov/glossary/term/assurance
 
 ## Related Terms

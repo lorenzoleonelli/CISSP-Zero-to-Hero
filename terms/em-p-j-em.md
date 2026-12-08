@@ -6,7 +6,7 @@ summary: Per NIST CSRC (NIST SP 800-38A), the jth plaintext segment.
 aliases: []
 related_terms:
 - plaintext
-- data-segment-segment
+- segment
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,4 +25,4 @@ Per NIST CSRC (NIST SP 800-38A), the jth plaintext segment.
 
 ## Related Terms
 - [plaintext](plaintext.md)
-- [data-segment-segment](data-segment-segment.md)
+- [segment](segment.md)

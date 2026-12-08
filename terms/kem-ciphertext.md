@@ -15,12 +15,10 @@ related_terms:
 - shared-secret-key
 - public-channel
 - key-generation
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
-- name: NIST CSRC
-  ref: NIST CSRC (FIPS 203)
-  url: https://csrc.nist.gov/glossary/term/kem_ciphertext
 - name: NIST CSRC
   ref: NIST CSRC (FIPS 203)
   url: https://csrc.nist.gov/glossary/term/kem_ciphertext
@@ -36,10 +34,6 @@ sources:
 Per NIST CSRC (FIPS 203), a bit string that is produced by encapsulation and used as an input to decapsulation.
 
 ## Authoritative Sources
-### NIST CSRC — NIST CSRC (FIPS 203)
-> "A bit string that is produced by encapsulation and used as an input to decapsulation."
-> Link: https://csrc.nist.gov/glossary/term/kem_ciphertext
-
 ### NIST CSRC — NIST CSRC (FIPS 203)
 > "A bit string that is produced by encapsulation and used as an input to decapsulation."
 > Link: https://csrc.nist.gov/glossary/term/kem_ciphertext

@@ -16,26 +16,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, the complete set of concepts, terms and activities that make up a professional domain.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "The complete set of concepts, terms and activities that make up a professional domain."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "The complete set of concepts, terms and activities that make up a professional domain."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "The complete set of concepts, terms and activities that make up a professional domain."
 > Link: https://www.cisa.gov/

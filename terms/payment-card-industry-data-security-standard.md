@@ -8,7 +8,7 @@ summary: Per NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D), a
   the major card schemes.
 aliases: []
 related_terms:
-- information-security-infosec
+- information-security
 - payment-card
 - negative-control-security
 - handle
@@ -29,7 +29,7 @@ Per NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D), an informa
 > Link: https://csrc.nist.gov/glossary/term/payment_card_industry_data_security_standard
 
 ## Related Terms
-- [information-security-infosec](information-security-infosec.md)
+- [information-security](information-security.md)
 - [payment-card](payment-card.md)
 - [negative-control-security](negative-control-security.md)
 - [handle](handle.md)

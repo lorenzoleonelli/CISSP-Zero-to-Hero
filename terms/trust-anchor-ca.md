@@ -12,6 +12,7 @@ summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a CA that is the 
   algorithm is the same, regardless of the choice.'
 aliases: []
 related_terms:
+- root
 - trusted-ca
 - reference
 - subject
@@ -19,7 +20,6 @@ related_terms:
 - trust-anchor-key
 - trust-anchor
 - policy
-- top-ca
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -37,6 +37,7 @@ Per IETF RFC 4949 (Informational / Cross-reference), a CA that is the subject of
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
+- [root](root.md)
 - [trusted-ca](trusted-ca.md)
 - [reference](reference.md)
 - [subject](subject.md)
@@ -44,4 +45,3 @@ Per IETF RFC 4949 (Informational / Cross-reference), a CA that is the subject of
 - [trust-anchor-key](trust-anchor-key.md)
 - [trust-anchor](trust-anchor.md)
 - [policy](policy.md)
-- [top-ca](top-ca.md)

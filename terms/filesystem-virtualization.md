@@ -8,6 +8,7 @@ summary: Per NIST CSRC (NIST SP 800-190), a form of virtualization that allows m
 aliases: []
 related_terms:
 - virtualization
+- share
 - access
 review_status: sourced_draft
 review_reasons: []
@@ -27,4 +28,5 @@ Per NIST CSRC (NIST SP 800-190), a form of virtualization that allows multiple c
 
 ## Related Terms
 - [virtualization](virtualization.md)
+- [share](share.md)
 - [access](access.md)

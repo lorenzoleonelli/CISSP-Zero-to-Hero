@@ -8,10 +8,11 @@ summary: 'Per NIST CSRC (FIPS 197), the block cipher that NIST selected as the w
   for the AES, and that won that competition. [Daem] (See: Advanced Encryption Standard.).'
 aliases: []
 related_terms:
-- advanced-encryption-standard
+- advanced-encryption-standard-aes
 - block-cipher
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (FIPS 197)
@@ -34,5 +35,5 @@ Per NIST CSRC (FIPS 197), the block cipher that NIST selected as the winner of t
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [advanced-encryption-standard](advanced-encryption-standard.md)
+- [advanced-encryption-standard-aes](advanced-encryption-standard-aes.md)
 - [block-cipher](block-cipher.md)

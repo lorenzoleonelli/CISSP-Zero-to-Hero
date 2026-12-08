@@ -51,17 +51,8 @@ sources:
   ref: NIST CSRC (NIST SP 800-127)
   url: https://csrc.nist.gov/glossary/term/security_association
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-77)
-  url: https://csrc.nist.gov/glossary/term/security_association
-- name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-77 Rev. 1)
   url: https://csrc.nist.gov/glossary/term/security_association
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
@@ -100,21 +91,9 @@ Per CISA, a foundational taxonomy for organizing security teams and careers, or 
 > "The logical set of security parameters containing elements required for authentication, key establishment, and data encryption."
 > Link: https://csrc.nist.gov/glossary/term/security_association
 
-### NIST CSRC — NIST CSRC (NIST SP 800-77)
-> "Set of values that define the features and protections applied to a connection."
-> Link: https://csrc.nist.gov/glossary/term/security_association
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-77 Rev. 1)
 > "A set of values that define the features and protections applied to a connection."
 > Link: https://csrc.nist.gov/glossary/term/security_association
-
-### CISA — CISA Glossary
-> "A foundational taxonomy for organizing security teams and careers, or a specific control family within government risk management frameworks."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "A foundational taxonomy for organizing security teams and careers, or a specific control family within government risk management frameworks."
-> Link: https://www.cisa.gov/
 
 ## Related Terms
 - [taxonomy](taxonomy.md)

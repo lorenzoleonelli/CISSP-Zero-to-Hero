@@ -2,7 +2,7 @@
 
 1. What is the main goal of [security operations](../terms/security-operations-secops.md)?
 
-<details> <summary>Show answer</summary> The main goal of security operations is to maintain the ongoing protection of an organization’s assets by detecting, responding to, and recovering from security incidents. </details>
+<details> <summary>Show answer</summary> The main goal of [security operations](../terms/security-operations-secops.md) is to maintain the ongoing protection of an organization’s assets by detecting, responding to, and recovering from security incidents. </details>
 
 2. What is the purpose of a [Security Operations Center (SOC)](../terms/security-operations-center-soc.md)?
 
@@ -16,7 +16,7 @@
 
 <details> <summary>Show answer</summary> A control ensuring that no single person has enough authority to complete a critical process alone, reducing the risk of fraud or errors. </details>
 
-5. What is job rotation in security operations?
+5. What is job rotation in [security operations](../terms/security-operations-secops.md)?
 
 <details> <summary>Show answer</summary> It’s the practice of regularly moving employees between roles to prevent collusion and detect fraud or policy violations. </details>
 
@@ -84,7 +84,7 @@
 
 <details> <summary>Show answer</summary> The practice of collecting, preserving, and analyzing [digital evidence](../terms/digital-evidence.md) in a legally defensible way. </details>
 
-22. What is chain of custody?
+22. What is [chain of custody](../terms/chain-of-custody.md)?
 
 <details> <summary>Show answer</summary> A documented process that tracks evidence handling to ensure its integrity in legal or investigative contexts. </details>
 

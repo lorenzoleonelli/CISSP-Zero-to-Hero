@@ -19,26 +19,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, a U.S. government-provided online cybersecurity training platform that offered free courses to federal employees, veterans, and other eligible users to enhance cybersecurity skills. It is the predecessor to the new CISA Learning platform.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "A U.S. government-provided online cybersecurity training platform that offered free courses to federal employees, veterans, and other eligible users to enhance cybersecurity skills. It is the predecessor to the new CISA Learning platform."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "A U.S. government-provided online cybersecurity training platform that offered free courses to federal employees, veterans, and other eligible users to enhance cybersecurity skills. It is the predecessor to the new CISA Learning platform."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "A U.S. government-provided online cybersecurity training platform that offered free courses to federal employees, veterans, and other eligible users to enhance cybersecurity skills. It is the predecessor to the new CISA Learning platform."
 > Link: https://www.cisa.gov/

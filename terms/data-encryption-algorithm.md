@@ -13,7 +13,6 @@ aliases:
 - Data Encryption Algorithm (DEA)
 - DEA
 related_terms:
-- aes
 - symmetric-cryptography
 - algorithm
 - fips-pub
@@ -21,6 +20,7 @@ related_terms:
 - block-cipher
 - block
 - cryptographic
+- triple-data-encryption-algorithm
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -67,7 +67,6 @@ Per NIST CSRC (NIST SP 800-20), the algorithm specified in FIPS PUB 46-3, Data E
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [aes](aes.md)
 - [symmetric-cryptography](symmetric-cryptography.md)
 - [algorithm](algorithm.md)
 - [fips-pub](fips-pub.md)
@@ -75,3 +74,4 @@ Per NIST CSRC (NIST SP 800-20), the algorithm specified in FIPS PUB 46-3, Data E
 - [block-cipher](block-cipher.md)
 - [block](block.md)
 - [cryptographic](cryptographic.md)
+- [triple-data-encryption-algorithm](triple-data-encryption-algorithm.md)

@@ -1,9 +1,10 @@
 ---
-term: block cipher
+term: Block Cipher
 slug: block-cipher
 manual_locked: false
-summary: 'Per NIST CSRC (FIPS 197), a family of permutations of blocks that is parameterized
-  by the key. Per IETF RFC 4949 (Informational / Cross-reference), an encryption algorithm
+summary: 'Per SANS, a block cipher encrypts one block of data at a time. Per NIST
+  CSRC (FIPS 197), a family of permutations of blocks that is parameterized by the
+  key. Per IETF RFC 4949 (Informational / Cross-reference), an encryption algorithm
   that breaks plain text into fixed-size segments and uses the same key to transform
   each plaintext segment into a fixed-size segment of cipher text. Examples: AES,
   Blowfish, DEA, IDEA, RC2, and SKIPJACK. (See: block, mode. Compare: stream cipher.)
@@ -22,11 +23,13 @@ related_terms:
 - dea
 - ecb
 - ofb
-- reference
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
 sources:
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: NIST CSRC
   ref: NIST CSRC (FIPS 197)
   url: https://csrc.nist.gov/glossary/term/block_cipher
@@ -57,9 +60,13 @@ sources:
 ---
 
 ## Summary
-Per NIST CSRC (FIPS 197), a family of permutations of blocks that is parameterized by the key. Per IETF RFC 4949 (Informational / Cross-reference), an encryption algorithm that breaks plain text into fixed-size segments and uses the same key to transform each plaintext segment into a fixed-size segment of cipher text. Examples: AES, Blowfish, DEA, IDEA, RC2, and SKIPJACK. (See: block, mode. Compare: stream cipher.) Tutorial: A block cipher can be adapted to have a different external interface, such as that of a stream cipher, by using a mode of cryptographic operation to package the basic algorithm. (See: CBC, CCM, CFB, CMAC, CTR, DEA, ECB, OFB.).
+Per SANS, a block cipher encrypts one block of data at a time. Per NIST CSRC (FIPS 197), a family of permutations of blocks that is parameterized by the key. Per IETF RFC 4949 (Informational / Cross-reference), an encryption algorithm that breaks plain text into fixed-size segments and uses the same key to transform each plaintext segment into a fixed-size segment of cipher text. Examples: AES, Blowfish, DEA, IDEA, RC2, and SKIPJACK. (See: block, mode. Compare: stream cipher.) Tutorial: A block cipher can be adapted to have a different external interface, such as that of a stream cipher, by using a mode of cryptographic operation to package the basic algorithm. (See: CBC, CCM, CFB, CMAC, CTR, DEA, ECB, OFB.).
 
 ## Authoritative Sources
+### SANS — SANS Glossary
+> "A block cipher encrypts one block of data at a time."
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ### NIST CSRC — NIST CSRC (FIPS 197)
 > "A family of permutations of blocks that is parameterized by the key."
 > Link: https://csrc.nist.gov/glossary/term/block_cipher
@@ -107,4 +114,3 @@ Per NIST CSRC (FIPS 197), a family of permutations of blocks that is parameteriz
 - [dea](dea.md)
 - [ecb](ecb.md)
 - [ofb](ofb.md)
-- [reference](reference.md)

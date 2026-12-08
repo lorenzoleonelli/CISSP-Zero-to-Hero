@@ -17,26 +17,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, a National Science Foundation (NSF) Advanced Technological Education (ATE) National Resource Center founded in 2003.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "A National Science Foundation (NSF) Advanced Technological Education (ATE) National Resource Center founded in 2003."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "A National Science Foundation (NSF) Advanced Technological Education (ATE) National Resource Center founded in 2003."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "A National Science Foundation (NSF) Advanced Technological Education (ATE) National Resource Center founded in 2003."
 > Link: https://www.cisa.gov/

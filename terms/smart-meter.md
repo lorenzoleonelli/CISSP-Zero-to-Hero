@@ -15,6 +15,7 @@ related_terms:
 - interface
 - utility
 - meter
+- socket
 - circuit
 review_status: sourced_draft
 review_reasons: []
@@ -39,4 +40,5 @@ Per NIST CSRC (NISTIR 7823), a device that includes Metrology, Communications Mo
 - [interface](interface.md)
 - [utility](utility.md)
 - [meter](meter.md)
+- [socket](socket.md)
 - [circuit](circuit.md)

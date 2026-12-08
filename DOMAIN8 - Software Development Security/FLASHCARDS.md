@@ -12,7 +12,7 @@
 
 <details> <summary>Show answer</summary> A structured process used to identify potential security threats and vulnerabilities in an application's design phase, and then define countermeasures. </details>
 
-4. What does the STRIDE model, used in threat modeling, stand for?
+4. What does the STRIDE model, used in [threat modeling](../terms/threat-modeling.md), stand for?
 
 <details> <summary>Show answer</summary> Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, and Elevation of Privilege. </details>
 
@@ -34,13 +34,13 @@
 
 9. What is a Time-of-Check to Time-of-Use (TOCTOU) attack?
 
-<details> <summary>Show answer</summary> A race condition vulnerability where an attacker manipulates the state of a resource (like a file) between the time the system checks it and the time it uses it. </details>
+<details> <summary>Show answer</summary> A [race condition](../terms/race-condition.md) vulnerability where an attacker manipulates the state of a resource (like a file) between the time the system checks it and the time it uses it. </details>
 
 10. What is Static [Application Security](../terms/application-security-appsec.md) Testing (SAST)?
 
 <details> <summary>Show answer</summary> A "white-box" testing methodology that analyzes an application's source code, byte code, or binary code without executing it to find security vulnerabilities. </details>
 
-11. What is Dynamic Application Security Testing (DAST)?
+11. What is Dynamic [Application Security](../terms/application-security-appsec.md) Testing (DAST)?
 
 <details> <summary>Show answer</summary> A "black-box" testing methodology that tests a running application from the outside, probing its inputs and outputs to find vulnerabilities just as an attacker would. </details>
 

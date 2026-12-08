@@ -2,8 +2,10 @@
 term: Integrity
 slug: integrity
 manual_locked: false
-summary: 'Per CISA, the property whereby information, an information system, or a
-  component of a system has not been modified or destroyed in an unauthorized manner.
+summary: 'Per SANS, integrity is the need to ensure that information has not been
+  changed accidentally or deliberately, and that it is accurate and complete. Per
+  CISA, the property whereby information, an information system, or a component of
+  a system has not been modified or destroyed in an unauthorized manner.
 
   A state in which information has remained unaltered from the point it was produced
   by a source, during transmission, storage, and eventual receipt by the destination.
@@ -19,9 +21,13 @@ related_terms:
 - system-integrity
 - information
 - information-system
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
@@ -31,10 +37,14 @@ sources:
 ---
 
 ## Summary
-Per CISA, the property whereby information, an information system, or a component of a system has not been modified or destroyed in an unauthorized manner.
+Per SANS, integrity is the need to ensure that information has not been changed accidentally or deliberately, and that it is accurate and complete. Per CISA, the property whereby information, an information system, or a component of a system has not been modified or destroyed in an unauthorized manner.
 A state in which information has remained unaltered from the point it was produced by a source, during transmission, storage, and eventual receipt by the destination. Per IETF RFC 4949, see: data integrity, datagram integrity service, correctness integrity, source integrity, stream integrity service, system integrity.
 
 ## Authoritative Sources
+### SANS — SANS Glossary
+> "Integrity is the need to ensure that information has not been changed accidentally or deliberately, and that it is accurate and complete."
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ### CISA — CISA Glossary
 > "The property whereby information, an information system, or a component of a system has not been modified or destroyed in an unauthorized manner.
 A state in which information has remained unaltered from the point it was produced by a source, during transmission, storage, and eventual receipt by the destination."

@@ -16,26 +16,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, a historical component of the U.S. Department of Homeland Security (DHS) established in 2007.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "A historical component of the U.S. Department of Homeland Security (DHS) established in 2007."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "A historical component of the U.S. Department of Homeland Security (DHS) established in 2007."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "A historical component of the U.S. Department of Homeland Security (DHS) established in 2007."
 > Link: https://www.cisa.gov/

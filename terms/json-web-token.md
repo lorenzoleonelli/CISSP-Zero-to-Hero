@@ -8,6 +8,7 @@ summary: Per NIST CSRC (NISTIR 8301), a data exchange format made of a header, p
 aliases: []
 related_terms:
 - header
+- payload
 - signature
 - aggregate
 review_status: sourced_draft
@@ -28,5 +29,6 @@ Per NIST CSRC (NISTIR 8301), a data exchange format made of a header, payload, a
 
 ## Related Terms
 - [header](header.md)
+- [payload](payload.md)
 - [signature](signature.md)
 - [aggregate](aggregate.md)

@@ -8,6 +8,7 @@ aliases: []
 related_terms:
 - partition
 - collection
+- partitions
 - entity
 - filesystem
 review_status: sourced_draft
@@ -29,5 +30,6 @@ Per NIST CSRC (NIST SP 800-86), a partition or a collection of partitions acting
 ## Related Terms
 - [partition](partition.md)
 - [collection](collection.md)
+- [partitions](partitions.md)
 - [entity](entity.md)
 - [filesystem](filesystem.md)

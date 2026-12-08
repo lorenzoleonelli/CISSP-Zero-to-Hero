@@ -26,7 +26,7 @@
 
 7. What credential stuffing is.
 
-<details> <summary>Show answer</summary> An attack where stolen username-password combinations are used to gain unauthorized access to multiple accounts. </details>
+<details> <summary>Show answer</summary> An attack where stolen username-password combinations are used to gain [unauthorized access](../terms/unauthorized-access.md) to multiple accounts. </details>
 
 8. The main security concern with shared accounts.
 
@@ -50,7 +50,7 @@
 
 13. How a session timeout improves security.
 
-<details> <summary>Show answer</summary> It automatically logs users out after a period of inactivity, preventing unauthorized access. </details>
+<details> <summary>Show answer</summary> It automatically logs users out after a period of inactivity, preventing [unauthorized access](../terms/unauthorized-access.md). </details>
 
 14. What an identity repository is.
 
@@ -122,7 +122,7 @@
 
 31. The concept of time-based access control.
 
-<details> <summary>Show answer</summary> A security mechanism that grants or restricts access based on predefined time periods. </details>
+<details> <summary>Show answer</summary> A [security mechanism](../terms/security-mechanism.md) that grants or restricts access based on predefined time periods. </details>
 
 32. The definition of [biometric authentication](../terms/biometric-authentication.md).
 
@@ -154,7 +154,7 @@
 
 39. What an adaptive [access control system](../terms/access-control-system.md) does.
 
-<details> <summary>Show answer</summary> A security mechanism that dynamically adjusts access permissions based on real-time risk assessments. </details>
+<details> <summary>Show answer</summary> A [security mechanism](../terms/security-mechanism.md) that dynamically adjusts access permissions based on real-time risk assessments. </details>
 
 40. The concept of [zero trust](../terms/zero-trust.md) identity management.
 

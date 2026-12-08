@@ -8,6 +8,7 @@ summary: Per NIST CSRC (NIST SP 800-50r1), an internet-based session that allows
   features can gauge performance.
 aliases: []
 related_terms:
+- internet
 - session
 - learners
 - testing
@@ -30,6 +31,7 @@ Per NIST CSRC (NIST SP 800-50r1), an internet-based session that allows learners
 > Link: https://csrc.nist.gov/glossary/term/web_based_training
 
 ## Related Terms
+- [internet](internet.md)
 - [session](session.md)
 - [learners](learners.md)
 - [testing](testing.md)

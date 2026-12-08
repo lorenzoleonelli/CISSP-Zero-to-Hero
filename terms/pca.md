@@ -10,6 +10,7 @@ aliases: []
 related_terms:
 - deprecated
 - ca
+- internet
 - policy
 - missi
 - authority
@@ -34,6 +35,7 @@ Per IETF RFC 4949 (Deprecated usage), abbreviation of various kinds of "certific
 ## Related Terms
 - [deprecated](deprecated.md)
 - [ca](ca.md)
+- [internet](internet.md)
 - [policy](policy.md)
 - [missi](missi.md)
 - [authority](authority.md)

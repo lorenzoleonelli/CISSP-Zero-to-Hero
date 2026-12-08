@@ -2,8 +2,10 @@
 term: Non-Repudiation
 slug: non-repudiation
 manual_locked: false
-summary: Per CISA, a property achieved through cryptographic methods to protect against
-  an individual or entity falsely denying having performed a particular action related
+summary: Per SANS, non-repudiation is the ability for a system to prove that a specific
+  user and only that specific user sent a message and that it hasn't been modified.
+  Per CISA, a property achieved through cryptographic methods to protect against an
+  individual or entity falsely denying having performed a particular action related
   to data. Provides the capability to determine whether a given individual took a
   particular action such as creating information, sending a message, approving information,
   and receiving a message. Per NIST CSRC (FIPS 186-5), a service that is used to provide
@@ -12,18 +14,21 @@ summary: Per CISA, a property achieved through cryptographic methods to protect 
   a specific entity in possession of the private key (i.e., the signatory).
 aliases: []
 related_terms:
+- backup
+- specific
+- message
 - cryptographic
 - individual
 - entity
 - capability
 - information
-- message
-- service
-- assurance
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
 sources:
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
@@ -74,9 +79,13 @@ sources:
 ---
 
 ## Summary
-Per CISA, a property achieved through cryptographic methods to protect against an individual or entity falsely denying having performed a particular action related to data. Provides the capability to determine whether a given individual took a particular action such as creating information, sending a message, approving information, and receiving a message. Per NIST CSRC (FIPS 186-5), a service that is used to provide assurance of the integrity and origin of data in such a way that the integrity and origin can be verified and validated by a third party as having originated from a specific entity in possession of the private key (i.e., the signatory).
+Per SANS, non-repudiation is the ability for a system to prove that a specific user and only that specific user sent a message and that it hasn't been modified. Per CISA, a property achieved through cryptographic methods to protect against an individual or entity falsely denying having performed a particular action related to data. Provides the capability to determine whether a given individual took a particular action such as creating information, sending a message, approving information, and receiving a message. Per NIST CSRC (FIPS 186-5), a service that is used to provide assurance of the integrity and origin of data in such a way that the integrity and origin can be verified and validated by a third party as having originated from a specific entity in possession of the private key (i.e., the signatory).
 
 ## Authoritative Sources
+### SANS — SANS Glossary
+> "Non-repudiation is the ability for a system to prove that a specific user and only that specific user sent a message and that it hasn't been modified."
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ### CISA — CISA Glossary
 > "A property achieved through cryptographic methods to protect against an individual or entity falsely denying having performed a particular action related to data. Provides the capability to determine whether a given individual took a particular action such as creating information, sending a message, approving information, and receiving a message."
 > Link: https://www.cisa.gov/
@@ -138,11 +147,11 @@ Per CISA, a property achieved through cryptographic methods to protect against a
 > Link: https://csrc.nist.gov/glossary/term/non_repudiation
 
 ## Related Terms
+- [backup](backup.md)
+- [specific](specific.md)
+- [message](message.md)
 - [cryptographic](cryptographic.md)
 - [individual](individual.md)
 - [entity](entity.md)
 - [capability](capability.md)
 - [information](information.md)
-- [message](message.md)
-- [service](service.md)
-- [assurance](assurance.md)

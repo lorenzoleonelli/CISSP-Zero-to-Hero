@@ -9,8 +9,10 @@ aliases: []
 related_terms:
 - internet-open-trading-protocol-iotp
 - negative-control-security
+- smartcard
 - backup
 - cryptography
+- internet
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,5 +32,7 @@ Per IETF RFC 4949 (Other / Non-security term), a smartcard-based electronic mone
 ## Related Terms
 - [internet-open-trading-protocol-iotp](internet-open-trading-protocol-iotp.md)
 - [negative-control-security](negative-control-security.md)
+- [smartcard](smartcard.md)
 - [backup](backup.md)
 - [cryptography](cryptography.md)
+- [internet](internet.md)

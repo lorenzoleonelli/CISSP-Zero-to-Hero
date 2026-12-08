@@ -12,6 +12,7 @@ related_terms:
 - implementation
 - data-encryption-standard-des
 - algorithm
+- triple-des
 - encryption
 - advanced-encryption-standard-aes
 - rationale
@@ -43,6 +44,7 @@ Per NIST CSRC (CNSSI 4009-2015), an implementation of the data encryption standa
 - [implementation](implementation.md)
 - [data-encryption-standard-des](data-encryption-standard-des.md)
 - [algorithm](algorithm.md)
+- [triple-des](triple-des.md)
 - [encryption](encryption.md)
 - [advanced-encryption-standard-aes](advanced-encryption-standard-aes.md)
 - [rationale](rationale.md)

@@ -10,7 +10,7 @@ related_terms:
 - security-controls
 - impact
 - information-system
-- information-security-infosec
+- information-security
 - controls
 - activities
 - address
@@ -72,7 +72,7 @@ Per NIST CSRC (FIPS 200, NIST SP 800-18 Rev. 1, NIST SP 800-39, NIST SP 800-53 R
 - [security-controls](security-controls.md)
 - [impact](impact.md)
 - [information-system](information-system.md)
-- [information-security-infosec](information-security-infosec.md)
+- [information-security](information-security.md)
 - [controls](controls.md)
 - [activities](activities.md)
 - [address](address.md)

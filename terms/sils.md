@@ -14,6 +14,7 @@ related_terms:
 - sde
 - protocol
 - key-management
+- ethernet
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -45,3 +46,4 @@ Per IETF RFC 4949 (Normative / Defined term), see: Standards for Interoperable L
 - [sde](sde.md)
 - [protocol](protocol.md)
 - [key-management](key-management.md)
+- [ethernet](ethernet.md)

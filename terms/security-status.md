@@ -9,7 +9,7 @@ summary: Per NIST CSRC (NIST SP 800-128), the security status of an enterpriseâ€
 aliases: []
 related_terms:
 - information
-- information-security-infosec
+- information-security
 - hardware
 - software
 - situation
@@ -55,7 +55,7 @@ Per NIST CSRC (NIST SP 800-128), the security status of an enterpriseâ€™s networ
 
 ## Related Terms
 - [information](information.md)
-- [information-security-infosec](information-security-infosec.md)
+- [information-security](information-security.md)
 - [hardware](hardware.md)
 - [software](software.md)
 - [situation](situation.md)

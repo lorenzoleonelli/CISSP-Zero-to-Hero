@@ -28,9 +28,6 @@ sources:
   ref: NIST CSRC (NIST SP 1800-16C)
   url: https://csrc.nist.gov/glossary/term/ietf
 - name: NIST CSRC
-  ref: NIST CSRC (NIST TN 2060)
-  url: https://csrc.nist.gov/glossary/term/internet_engineering_task_force_ietf
-- name: NIST CSRC
   ref: NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16D, NIST SP 1800-16C)
   url: https://csrc.nist.gov/glossary/term/internet_engineering_task_force_ietf
 - name: IETF RFC 4949
@@ -52,10 +49,6 @@ Per NIST CSRC (NIST TN 2060), the Internet Engineering Task Force is the premier
 ### NIST CSRC — NIST CSRC (NIST SP 1800-16C)
 > "The internet standards organization made up of network designers, operators, vendors, and researchers that defines protocol standards (e.g., IP, TCP, DNS) through process of collaboration and consensus."
 > Link: https://csrc.nist.gov/glossary/term/ietf
-
-### NIST CSRC — NIST CSRC (NIST TN 2060)
-> "The Internet Engineering Task Force is the premier Internet standards body that develops open Internet standards."
-> Link: https://csrc.nist.gov/glossary/term/internet_engineering_task_force_ietf
 
 ### NIST CSRC — NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16D, NIST SP 1800-16C)
 > "The internet standards organization made up of network designers, operators, vendors, and researchers that defines protocol standards (e.g., IP, TCP, DNS) through process of collaboration and consensus."

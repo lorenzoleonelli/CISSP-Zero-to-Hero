@@ -24,9 +24,9 @@ related_terms:
 - deprecated
 - service
 - attack
+- broadcast
 - intent
 - flooding
-- backup
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -49,6 +49,6 @@ Per IETF RFC 4949 (Deprecated usage), /slang/ A denial-of-service attack that us
 - [deprecated](deprecated.md)
 - [service](service.md)
 - [attack](attack.md)
+- [broadcast](broadcast.md)
 - [intent](intent.md)
 - [flooding](flooding.md)
-- [backup](backup.md)

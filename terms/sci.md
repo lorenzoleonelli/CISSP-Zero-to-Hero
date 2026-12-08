@@ -26,9 +26,6 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-53 Rev. 4)
   url: https://csrc.nist.gov/glossary/term/sci
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-53 Rev. 4)
-  url: https://csrc.nist.gov/glossary/term/sci
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Other / Non-security term)
   url: https://datatracker.ietf.org/doc/html/rfc4949
@@ -41,10 +38,6 @@ sources:
 Per NIST CSRC (NIST SP 800-53 Rev. 4), classified information concerning or derived from intelligence sources, methods, or analytical processes, which is required to be handled within formal access control systems established by the Director of National Intelligence. Per IETF RFC 4949 (Other / Non-security term), see: sensitive compartmented information.
 
 ## Authoritative Sources
-### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
-> "Classified information concerning or derived from intelligence sources, methods, or analytical processes, which is required to be handled within formal access control systems established by the Director of National Intelligence."
-> Link: https://csrc.nist.gov/glossary/term/sci
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
 > "Classified information concerning or derived from intelligence sources, methods, or analytical processes, which is required to be handled within formal access control systems established by the Director of National Intelligence."
 > Link: https://csrc.nist.gov/glossary/term/sci

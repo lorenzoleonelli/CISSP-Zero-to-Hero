@@ -9,6 +9,7 @@ aliases: []
 related_terms:
 - route-origin-attestation
 - attestation
+- internet
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,3 +29,4 @@ Per NIST CSRC (NIST TN 2060), a Route Origin Attestation is a cryptographically 
 ## Related Terms
 - [route-origin-attestation](route-origin-attestation.md)
 - [attestation](attestation.md)
+- [internet](internet.md)

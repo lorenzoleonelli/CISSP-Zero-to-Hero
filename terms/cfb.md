@@ -13,7 +13,7 @@ related_terms:
 - variable
 - block
 - ciphertext
-- data-segment-segment
+- segment
 - algorithm
 review_status: needs_review
 review_reasons:
@@ -46,5 +46,5 @@ Per IETF RFC 4949 (Normative / Defined term), see: cipher feedback.
 - [variable](variable.md)
 - [block](block.md)
 - [ciphertext](ciphertext.md)
-- [data-segment-segment](data-segment-segment.md)
+- [segment](segment.md)
 - [algorithm](algorithm.md)

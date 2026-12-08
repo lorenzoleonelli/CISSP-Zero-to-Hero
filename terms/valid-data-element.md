@@ -6,6 +6,7 @@ summary: Per NIST CSRC (NIST SP 800-38C), a payload, an associated data string, 
   a nonce that satisfies the restrictions of the formatting function.
 aliases: []
 related_terms:
+- payload
 - associated-data
 - string
 - nonce
@@ -27,6 +28,7 @@ Per NIST CSRC (NIST SP 800-38C), a payload, an associated data string, or a nonc
 > Link: https://csrc.nist.gov/glossary/term/valid_data_element
 
 ## Related Terms
+- [payload](payload.md)
 - [associated-data](associated-data.md)
 - [string](string.md)
 - [nonce](nonce.md)

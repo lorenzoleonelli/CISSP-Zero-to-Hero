@@ -17,7 +17,7 @@ related_terms:
 - transaction
 - cryptographic
 - scheme
-- static-key-pair
+- broadcast
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -50,4 +50,4 @@ Per NIST CSRC (NIST SP 800-56A Rev. 2), a key pair, consisting of a public key (
 - [transaction](transaction.md)
 - [cryptographic](cryptographic.md)
 - [scheme](scheme.md)
-- [static-key-pair](static-key-pair.md)
+- [broadcast](broadcast.md)

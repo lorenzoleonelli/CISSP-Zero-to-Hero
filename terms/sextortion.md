@@ -7,6 +7,7 @@ summary: Per CISA, a serious crime and form of sexual blackmail where an offende
   money, gift cards, more explicit images, or sexual favors.
 aliases: []
 related_terms:
+- share
 - metadata-explicit
 review_status: sourced_draft
 review_reasons: []
@@ -25,4 +26,5 @@ Per CISA, a serious crime and form of sexual blackmail where an offender threate
 > Link: https://www.cisa.gov/
 
 ## Related Terms
+- [share](share.md)
 - [metadata-explicit](metadata-explicit.md)

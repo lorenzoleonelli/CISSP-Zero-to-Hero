@@ -8,7 +8,6 @@ summary: 'Per IETF RFC 4949 (Informational / Cross-reference), the defining cons
 aliases: []
 related_terms:
 - diffie-hellman-merkle
-- rsa
 - reference
 - public-key
 - asymmetric-cryptography
@@ -30,7 +29,6 @@ Per IETF RFC 4949 (Informational / Cross-reference), the defining constant in mo
 
 ## Related Terms
 - [diffie-hellman-merkle](diffie-hellman-merkle.md)
-- [rsa](rsa.md)
 - [reference](reference.md)
 - [public-key](public-key.md)
 - [asymmetric-cryptography](asymmetric-cryptography.md)

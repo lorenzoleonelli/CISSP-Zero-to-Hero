@@ -16,26 +16,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, an annual event hosted by the CAE Community that brings together leaders from industry, government, academia, and the cybersecurity workforce.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "An annual event hosted by the CAE Community that brings together leaders from industry, government, academia, and the cybersecurity workforce."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "An annual event hosted by the CAE Community that brings together leaders from industry, government, academia, and the cybersecurity workforce."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "An annual event hosted by the CAE Community that brings together leaders from industry, government, academia, and the cybersecurity workforce."
 > Link: https://www.cisa.gov/

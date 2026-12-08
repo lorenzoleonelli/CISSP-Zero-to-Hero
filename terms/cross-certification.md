@@ -35,8 +35,9 @@ related_terms:
 - certificate
 - public-key
 - reference
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-57 Part 2 Rev.1)

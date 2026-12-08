@@ -1,9 +1,10 @@
 ---
-term: collision
+term: Collision
 slug: collision
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8459), for a given function, a pair of distinct input
-  values that yield the same output value.
+summary: Per SANS, a collision occurs when multiple systems transmit simultaneously
+  on the same wire. Per NIST CSRC (NIST IR 8459), for a given function, a pair of
+  distinct input values that yield the same output value.
 aliases: []
 related_terms:
 - communicate-p-function
@@ -16,6 +17,9 @@ review_status: needs_review
 review_reasons:
 - multiple_source_definitions
 sources:
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: NIST CSRC
   ref: NIST CSRC (NIST IR 8459)
   url: https://csrc.nist.gov/glossary/term/collision
@@ -38,9 +42,13 @@ sources:
 ---
 
 ## Summary
-Per NIST CSRC (NIST IR 8459), for a given function, a pair of distinct input values that yield the same output value.
+Per SANS, a collision occurs when multiple systems transmit simultaneously on the same wire. Per NIST CSRC (NIST IR 8459), for a given function, a pair of distinct input values that yield the same output value.
 
 ## Authoritative Sources
+### SANS — SANS Glossary
+> "A collision occurs when multiple systems transmit simultaneously on the same wire."
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ### NIST CSRC — NIST CSRC (NIST IR 8459)
 > "For a given function, a pair of distinct input values that yield the same output value."
 > Link: https://csrc.nist.gov/glossary/term/collision

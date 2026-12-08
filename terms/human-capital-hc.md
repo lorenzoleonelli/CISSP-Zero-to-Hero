@@ -16,26 +16,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, refers to the economic value of a worker's accumulated knowledge, skills, health, experience, and abilities.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "Refers to the economic value of a worker's accumulated knowledge, skills, health, experience, and abilities."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "Refers to the economic value of a worker's accumulated knowledge, skills, health, experience, and abilities."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "Refers to the economic value of a worker's accumulated knowledge, skills, health, experience, and abilities."
 > Link: https://www.cisa.gov/

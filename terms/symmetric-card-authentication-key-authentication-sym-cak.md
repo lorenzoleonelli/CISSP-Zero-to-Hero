@@ -24,26 +24,12 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (FIPS 201-3)
   url: https://csrc.nist.gov/glossary/term/symmetric_card_authentication_key_authentication_sym_cak
-- name: NIST CSRC
-  ref: NIST CSRC (FIPS 201-3)
-  url: https://csrc.nist.gov/glossary/term/symmetric_card_authentication_key_authentication_sym_cak
-- name: NIST CSRC
-  ref: NIST CSRC (FIPS 201-3)
-  url: https://csrc.nist.gov/glossary/term/symmetric_card_authentication_key_authentication_sym_cak
 ---
 
 ## Summary
 Per NIST CSRC (FIPS 201-3), an authentication mechanism where the PIV Card is identified using the CHUID or another data element, and then the card responds to a challenge by signing the challenge value with the symmetric card authentication key. This mechanism is deprecated.
 
 ## Authoritative Sources
-### NIST CSRC — NIST CSRC (FIPS 201-3)
-> "An authentication mechanism where the PIV Card is identified using the CHUID or another data element, and then the card responds to a challenge by signing the challenge value with the symmetric card authentication key. This mechanism is deprecated."
-> Link: https://csrc.nist.gov/glossary/term/symmetric_card_authentication_key_authentication_sym_cak
-
-### NIST CSRC — NIST CSRC (FIPS 201-3)
-> "An authentication mechanism where the PIV Card is identified using the CHUID or another data element, and then the card responds to a challenge by signing the challenge value with the symmetric card authentication key. This mechanism is deprecated."
-> Link: https://csrc.nist.gov/glossary/term/symmetric_card_authentication_key_authentication_sym_cak
-
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
 > "An authentication mechanism where the PIV Card is identified using the CHUID or another data element, and then the card responds to a challenge by signing the challenge value with the symmetric card authentication key. This mechanism is deprecated."
 > Link: https://csrc.nist.gov/glossary/term/symmetric_card_authentication_key_authentication_sym_cak

@@ -19,8 +19,9 @@ related_terms:
 - availability
 - information
 - information-system
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
 - name: CISA
   ref: CISA Glossary

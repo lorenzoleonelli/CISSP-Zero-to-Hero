@@ -2,9 +2,10 @@
 term: Authenticity
 slug: authenticity
 manual_locked: false
-summary: 'Per CISA, a property achieved through cryptographic methods of being genuine
-  and being able to be verified and trusted, resulting in confidence in the validity
-  of a transmission, information or a message, or sender of information or a message.
+summary: 'Per SANS, authenticity is the validity and conformance of the original information.
+  Per CISA, a property achieved through cryptographic methods of being genuine and
+  being able to be verified and trusted, resulting in confidence in the validity of
+  a transmission, information or a message, or sender of information or a message.
   Per NIST CSRC (NIST SP 800-30 Rev. 1), the property of being genuine and being able
   to be verified and trusted; confidence in the validity of a transmission, a message,
   or message originator. Per IETF RFC 4949 (Informational / Cross-reference), the
@@ -14,16 +15,19 @@ aliases: []
 related_terms:
 - authenticate
 - authentication
+- information
 - cryptographic
 - trusted
 - transmission
-- information
 - message
 - sender
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
 sources:
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
@@ -57,9 +61,13 @@ sources:
 ---
 
 ## Summary
-Per CISA, a property achieved through cryptographic methods of being genuine and being able to be verified and trusted, resulting in confidence in the validity of a transmission, information or a message, or sender of information or a message. Per NIST CSRC (NIST SP 800-30 Rev. 1), the property of being genuine and being able to be verified and trusted; confidence in the validity of a transmission, a message, or message originator. Per IETF RFC 4949 (Informational / Cross-reference), the property of being genuine and able to be verified and be trusted. (See: authenticate, authentication, validate vs. verify.).
+Per SANS, authenticity is the validity and conformance of the original information. Per CISA, a property achieved through cryptographic methods of being genuine and being able to be verified and trusted, resulting in confidence in the validity of a transmission, information or a message, or sender of information or a message. Per NIST CSRC (NIST SP 800-30 Rev. 1), the property of being genuine and being able to be verified and trusted; confidence in the validity of a transmission, a message, or message originator. Per IETF RFC 4949 (Informational / Cross-reference), the property of being genuine and able to be verified and be trusted. (See: authenticate, authentication, validate vs. verify.).
 
 ## Authoritative Sources
+### SANS — SANS Glossary
+> "Authenticity is the validity and conformance of the original information."
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ### CISA — CISA Glossary
 > "A property achieved through cryptographic methods of being genuine and being able to be verified and trusted, resulting in confidence in the validity of a transmission, information or a message, or sender of information or a message."
 > Link: https://www.cisa.gov/
@@ -99,9 +107,9 @@ Per CISA, a property achieved through cryptographic methods of being genuine and
 ## Related Terms
 - [authenticate](authenticate.md)
 - [authentication](authentication.md)
+- [information](information.md)
 - [cryptographic](cryptographic.md)
 - [trusted](trusted.md)
 - [transmission](transmission.md)
-- [information](information.md)
 - [message](message.md)
 - [sender](sender.md)

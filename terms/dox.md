@@ -8,6 +8,7 @@ aliases: []
 related_terms:
 - identifying-information
 - individual
+- internet
 - intent
 - information
 - aggregation
@@ -40,6 +41,7 @@ The aggregation and provision of previously published material is generally lega
 ## Related Terms
 - [identifying-information](identifying-information.md)
 - [individual](individual.md)
+- [internet](internet.md)
 - [intent](intent.md)
 - [information](information.md)
 - [aggregation](aggregation.md)

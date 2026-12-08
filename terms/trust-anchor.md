@@ -59,6 +59,7 @@ related_terms:
 - root-key
 - trusted-key
 - issue
+- root
 - trusted-ca
 - root-certificate
 - trusted-certificate
@@ -173,6 +174,7 @@ Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), a public or symmetric key t
 - [root-key](root-key.md)
 - [trusted-key](trusted-key.md)
 - [issue](issue.md)
+- [root](root.md)
 - [trusted-ca](trusted-ca.md)
 - [root-certificate](root-certificate.md)
 - [trusted-certificate](trusted-certificate.md)

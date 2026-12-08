@@ -42,9 +42,6 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160 Vol. 1)
   url: https://csrc.nist.gov/glossary/term/mechanism
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-160 Vol. 1)
-  url: https://csrc.nist.gov/glossary/term/mechanism
 ---
 
 ## Summary
@@ -81,14 +78,6 @@ Per NIST CSRC (NIST SP 800-160v1r1), a process or system that is used to produce
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
 > "A method, tool, or procedure that is the realization of security requirements. Note 1: A security mechanism exists in machine, technology, human, and physical forms. Note 2: A security mechanism reflects security and trust principles. Note 3: A security mechanism may enforce security policy and therefore must have capabilities consistent with the intent of the security policy."
-> Link: https://csrc.nist.gov/glossary/term/mechanism
-
-### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
-> "A process or system that is used to produce a particular result.
-The fundamental processes involved in or responsible for an action, reaction, or other natural phenomenon.
-A natural or established process by which something takes place or is brought about.
-Refer to security mechanism.
-Note: A mechanism can be technology- or nontechnology-based (e.g., apparatus, device, instrument, procedure, process, system, operation, method, technique, means, or medium)."
 > Link: https://csrc.nist.gov/glossary/term/mechanism
 
 ## Related Terms

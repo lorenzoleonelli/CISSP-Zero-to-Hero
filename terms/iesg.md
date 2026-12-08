@@ -10,6 +10,7 @@ aliases:
 related_terms:
 - reference
 - activities
+- internet
 - process
 - approved
 review_status: needs_review
@@ -39,5 +40,6 @@ Per IETF RFC 4949 (Informational / Cross-reference), see: Internet Engineering S
 ## Related Terms
 - [reference](reference.md)
 - [activities](activities.md)
+- [internet](internet.md)
 - [process](process.md)
 - [approved](approved.md)

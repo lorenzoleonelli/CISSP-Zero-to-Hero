@@ -12,13 +12,12 @@ summary: 'Per IETF RFC 4949, 1. (N) /capitalized/ A specific U.S. Government sta
   concepts in a potentially misleading way (see: authentication code).'
 aliases: []
 related_terms:
-- dac
 - authentication-code
 - specific
 - checksum
 - authentication
 - algorithm
-- mac
+- mandatory-access-control-mac
 - deprecated
 review_status: sourced_draft
 review_reasons: []
@@ -37,11 +36,10 @@ Per IETF RFC 4949, 1. (N) /capitalized/ A specific U.S. Government standard [FP1
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [dac](dac.md)
 - [authentication-code](authentication-code.md)
 - [specific](specific.md)
 - [checksum](checksum.md)
 - [authentication](authentication.md)
 - [algorithm](algorithm.md)
-- [mac](mac.md)
+- [mandatory-access-control-mac](mandatory-access-control-mac.md)
 - [deprecated](deprecated.md)

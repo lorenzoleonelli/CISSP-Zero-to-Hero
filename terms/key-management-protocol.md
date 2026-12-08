@@ -17,8 +17,9 @@ related_terms:
 - symmetric-key
 - group
 - internet-security-association-and-key-management-protocol-isakmp
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-57 Part 2 Rev.1)

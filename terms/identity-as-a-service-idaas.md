@@ -17,26 +17,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, a cloud-based identity and access management (IAM) offered by a third-party provider.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "A cloud-based identity and access management (IAM) offered by a third-party provider."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "A cloud-based identity and access management (IAM) offered by a third-party provider."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "A cloud-based identity and access management (IAM) offered by a third-party provider."
 > Link: https://www.cisa.gov/

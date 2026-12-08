@@ -17,26 +17,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, a general category of services related to cloud computing and remote access.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "A general category of services related to cloud computing and remote access."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "A general category of services related to cloud computing and remote access."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "A general category of services related to cloud computing and remote access."
 > Link: https://www.cisa.gov/

@@ -6,7 +6,7 @@ summary: Per NIST CSRC (NIST SP 800-137), an information security area that incl
   a grouping of tools, technologies, and data.
 aliases: []
 related_terms:
-- information-security-infosec
+- information-security
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,4 +24,4 @@ Per NIST CSRC (NIST SP 800-137), an information security area that includes a gr
 > Link: https://csrc.nist.gov/glossary/term/security_automation_domain
 
 ## Related Terms
-- [information-security-infosec](information-security-infosec.md)
+- [information-security](information-security.md)

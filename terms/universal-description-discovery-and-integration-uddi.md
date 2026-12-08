@@ -13,6 +13,8 @@ aliases:
 - UDDI
 related_terms:
 - service
+- internet
+- topology
 - platform
 - web-service
 - information
@@ -21,12 +23,6 @@ related_terms:
 review_status: sourced_draft
 review_reasons: []
 sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-95)
-  url: https://csrc.nist.gov/glossary/term/universal_description_discovery_and_integration
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-95)
-  url: https://csrc.nist.gov/glossary/term/universal_description_discovery_and_integration
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-95)
   url: https://csrc.nist.gov/glossary/term/universal_description_discovery_and_integration
@@ -40,16 +36,10 @@ Per NIST CSRC (NIST SP 800-95), an XML-based lookup service for locating Web ser
 > "An XML-based lookup service for locating Web services in an Internet Topology. UDDI provides a platform-independent way of describing and discovering Web services and Web service providers. The UDDI data structures provide a framework for the description of basic service information, and an extensible mechanism to specify detailed service access information using any standard description language."
 > Link: https://csrc.nist.gov/glossary/term/universal_description_discovery_and_integration
 
-### NIST CSRC — NIST CSRC (NIST SP 800-95)
-> "An XML-based lookup service for locating Web services in an Internet Topology. UDDI provides a platform-independent way of describing and discovering Web services and Web service providers. The UDDI data structures provide a framework for the description of basic service information, and an extensible mechanism to specify detailed service access information using any standard description language."
-> Link: https://csrc.nist.gov/glossary/term/universal_description_discovery_and_integration
-
-### NIST CSRC — NIST CSRC (NIST SP 800-95)
-> "An XML-based lookup service for locating Web services in an Internet Topology. UDDI provides a platform-independent way of describing and discovering Web services and Web service providers. The UDDI data structures provide a framework for the description of basic service information, and an extensible mechanism to specify detailed service access information using any standard description language."
-> Link: https://csrc.nist.gov/glossary/term/universal_description_discovery_and_integration
-
 ## Related Terms
 - [service](service.md)
+- [internet](internet.md)
+- [topology](topology.md)
 - [platform](platform.md)
 - [web-service](web-service.md)
 - [information](information.md)

@@ -12,15 +12,10 @@ aliases:
 related_terms:
 - deprecated
 - context
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Deprecated usage)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Deprecated usage)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Deprecated usage)
   url: https://datatracker.ietf.org/doc/html/rfc4949
@@ -33,14 +28,6 @@ sources:
 Per IETF RFC 4949 (Deprecated usage), /U.S. DoD/ Used to mean either a CA or an RA. [DoD7, SP32] Deprecated Term: IDOCs SHOULD NOT use this term because it is potentially ambiguous, such as in a context involving ICRLs. Instead, use CA, RA, or both, depending on what is meant.
 
 ## Authoritative Sources
-### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
-> "/U.S. DoD/ Used to mean either a CA or an RA. [DoD7, SP32] Deprecated Term: IDOCs SHOULD NOT use this term because it is potentially ambiguous, such as in a context involving ICRLs. Instead, use CA, RA, or both, depending on what is meant."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
-> "/U.S. DoD/ Used to mean either a CA or an RA. [DoD7, SP32] Deprecated Term: IDOCs SHOULD NOT use this term because it is potentially ambiguous, such as in a context involving ICRLs. Instead, use CA, RA, or both, depending on what is meant."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
 ### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
 > "/U.S. DoD/ Used to mean either a CA or an RA. [DoD7, SP32] Deprecated Term: IDOCs SHOULD NOT use this term because it is potentially ambiguous, such as in a context involving ICRLs. Instead, use CA, RA, or both, depending on what is meant."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

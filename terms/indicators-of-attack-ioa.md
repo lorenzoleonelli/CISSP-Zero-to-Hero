@@ -17,26 +17,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, a clue that a malicious entity has gained, or is attempting to gain, unauthorized access to the network or assets connected to the network.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "A clue that a malicious entity has gained, or is attempting to gain, unauthorized access to the network or assets connected to the network."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "A clue that a malicious entity has gained, or is attempting to gain, unauthorized access to the network or assets connected to the network."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "A clue that a malicious entity has gained, or is attempting to gain, unauthorized access to the network or assets connected to the network."
 > Link: https://www.cisa.gov/

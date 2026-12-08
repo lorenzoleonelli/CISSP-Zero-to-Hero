@@ -20,26 +20,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, is a federal program funded by the National Science Foundation (NSF) and administered in partnership with the Office of Personnel Management (OPM) to recruit and train cybersecurity and artificial intelligence professionals for government agencies.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "Is a federal program funded by the National Science Foundation (NSF) and administered in partnership with the Office of Personnel Management (OPM) to recruit and train cybersecurity and artificial intelligence professionals for government agencies."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "Is a federal program funded by the National Science Foundation (NSF) and administered in partnership with the Office of Personnel Management (OPM) to recruit and train cybersecurity and artificial intelligence professionals for government agencies."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "Is a federal program funded by the National Science Foundation (NSF) and administered in partnership with the Office of Personnel Management (OPM) to recruit and train cybersecurity and artificial intelligence professionals for government agencies."
 > Link: https://www.cisa.gov/

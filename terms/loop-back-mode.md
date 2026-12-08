@@ -9,7 +9,7 @@ related_terms:
 - backup
 - facility
 - device
-- address
+- loopback-address
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,4 +30,4 @@ Per NIST CSRC (NIST SP 800-72), an operating system facility that allows a devic
 - [backup](backup.md)
 - [facility](facility.md)
 - [device](device.md)
-- [address](address.md)
+- [loopback-address](loopback-address.md)

@@ -9,6 +9,7 @@ summary: Per NIST CSRC (NIST SP 1800-15B), a broadcast domain that is partitione
   the same VLAN, as if they were attached to the same physical LAN.
 aliases: []
 related_terms:
+- broadcast
 - domain
 - network
 - data-link-layer
@@ -31,6 +32,7 @@ Per NIST CSRC (NIST SP 1800-15B), a broadcast domain that is partitioned and iso
 > Link: https://csrc.nist.gov/glossary/term/vlan
 
 ## Related Terms
+- [broadcast](broadcast.md)
 - [domain](domain.md)
 - [network](network.md)
 - [data-link-layer](data-link-layer.md)

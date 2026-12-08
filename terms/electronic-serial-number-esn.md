@@ -8,15 +8,10 @@ aliases:
 - Electronic Serial Number
 - ESN
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-101 Rev. 1, NISTIR 7250, NISTIR 7387)
-  url: https://csrc.nist.gov/glossary/term/electronic_serial_number
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-101 Rev. 1, NISTIR 7250, NISTIR 7387)
-  url: https://csrc.nist.gov/glossary/term/electronic_serial_number
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-101 Rev. 1, NISTIR 7250, NISTIR 7387)
   url: https://csrc.nist.gov/glossary/term/electronic_serial_number
@@ -29,14 +24,6 @@ sources:
 Per NIST CSRC (NIST SP 800-101 Rev. 1, NISTIR 7250, NISTIR 7387), a unique 32-bit number programmed into CDMA phones when they are manufactured.
 
 ## Authoritative Sources
-### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1, NISTIR 7250, NISTIR 7387)
-> "A unique 32-bit number programmed into CDMA phones when they are manufactured."
-> Link: https://csrc.nist.gov/glossary/term/electronic_serial_number
-
-### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1, NISTIR 7250, NISTIR 7387)
-> "A unique 32-bit number programmed into CDMA phones when they are manufactured."
-> Link: https://csrc.nist.gov/glossary/term/electronic_serial_number
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1, NISTIR 7250, NISTIR 7387)
 > "A unique 32-bit number programmed into CDMA phones when they are manufactured."
 > Link: https://csrc.nist.gov/glossary/term/electronic_serial_number

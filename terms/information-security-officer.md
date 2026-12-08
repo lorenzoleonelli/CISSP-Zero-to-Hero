@@ -9,7 +9,7 @@ related_terms:
 - senior-information-security-officer-siso
 - chief-information-security-officer
 - individuals
-- information-security-infosec
+- information-security
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -39,4 +39,4 @@ Per NIST CSRC (NIST SP 800-128), see Senior Agency Information Security Officer.
 - [senior-information-security-officer-siso](senior-information-security-officer-siso.md)
 - [chief-information-security-officer](chief-information-security-officer.md)
 - [individuals](individuals.md)
-- [information-security-infosec](information-security-infosec.md)
+- [information-security](information-security.md)

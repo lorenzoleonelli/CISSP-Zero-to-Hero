@@ -12,7 +12,7 @@ related_terms:
 - capability
 - backup
 - stakeholder
-- information-security-infosec
+- information-security
 - privacy
 - protection-needs
 - negative-control-security
@@ -37,7 +37,7 @@ Per NIST CSRC (NIST SP 800-37 Rev. 2), a type of requirement describing the capa
 - [capability](capability.md)
 - [backup](backup.md)
 - [stakeholder](stakeholder.md)
-- [information-security-infosec](information-security-infosec.md)
+- [information-security](information-security.md)
 - [privacy](privacy.md)
 - [protection-needs](protection-needs.md)
 - [negative-control-security](negative-control-security.md)

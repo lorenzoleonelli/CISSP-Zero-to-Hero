@@ -7,7 +7,7 @@ summary: Per NIST CSRC (FIPS 204, FIPS 205), the process of using a digital sign
 aliases: []
 related_terms:
 - process
-- digital-signature-algorithm
+- digital-signature-algorithm-dsa
 - public-key
 - verify
 - digital-signature
@@ -52,7 +52,7 @@ Per NIST CSRC (FIPS 204, FIPS 205), the process of using a digital signature alg
 
 ## Related Terms
 - [process](process.md)
-- [digital-signature-algorithm](digital-signature-algorithm.md)
+- [digital-signature-algorithm-dsa](digital-signature-algorithm-dsa.md)
 - [public-key](public-key.md)
 - [verify](verify.md)
 - [digital-signature](digital-signature.md)

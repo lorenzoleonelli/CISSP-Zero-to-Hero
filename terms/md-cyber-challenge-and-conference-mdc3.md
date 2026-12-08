@@ -17,26 +17,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, an annual state cybersecurity competition and educational event that pits student and professional teams against real-world digital threats.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "An annual state cybersecurity competition and educational event that pits student and professional teams against real-world digital threats."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "An annual state cybersecurity competition and educational event that pits student and professional teams against real-world digital threats."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "An annual state cybersecurity competition and educational event that pits student and professional teams against real-world digital threats."
 > Link: https://www.cisa.gov/

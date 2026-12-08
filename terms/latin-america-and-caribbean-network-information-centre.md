@@ -7,6 +7,7 @@ summary: Per NIST CSRC (NIST TN 2060), the Internet Address Registry for Latin A
   for their region.
 aliases: []
 related_terms:
+- internet
 - address
 - registry
 review_status: sourced_draft
@@ -26,5 +27,6 @@ Per NIST CSRC (NIST TN 2060), the Internet Address Registry for Latin America an
 > Link: https://csrc.nist.gov/glossary/term/latin_america_and_caribbean_network_information_centre
 
 ## Related Terms
+- [internet](internet.md)
 - [address](address.md)
 - [registry](registry.md)

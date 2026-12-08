@@ -14,26 +14,12 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
   url: https://csrc.nist.gov/glossary/term/single_point_keying
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-  url: https://csrc.nist.gov/glossary/term/single_point_keying
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-  url: https://csrc.nist.gov/glossary/term/single_point_keying
 ---
 
 ## Summary
 Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), means of distributing key to multiple, local crypto equipment or devices from a single fill point.
 
 ## Authoritative Sources
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "Means of distributing key to multiple, local crypto equipment or devices from a single fill point."
-> Link: https://csrc.nist.gov/glossary/term/single_point_keying
-
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "Means of distributing key to multiple, local crypto equipment or devices from a single fill point."
-> Link: https://csrc.nist.gov/glossary/term/single_point_keying
-
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Means of distributing key to multiple, local crypto equipment or devices from a single fill point."
 > Link: https://csrc.nist.gov/glossary/term/single_point_keying

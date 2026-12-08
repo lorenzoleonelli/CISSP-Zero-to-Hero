@@ -16,26 +16,12 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 ---
 
 ## Summary
 Per CISA, anti-CSRF (Cross-Site Request Forgery) measures prevent unauthorized commands from being submitted by authenticated users.
 
 ## Authoritative Sources
-### CISA — CISA Glossary
-> "Anti-CSRF (Cross-Site Request Forgery) measures prevent unauthorized commands from being submitted by authenticated users."
-> Link: https://www.cisa.gov/
-
-### CISA — CISA Glossary
-> "Anti-CSRF (Cross-Site Request Forgery) measures prevent unauthorized commands from being submitted by authenticated users."
-> Link: https://www.cisa.gov/
-
 ### CISA — CISA Glossary
 > "Anti-CSRF (Cross-Site Request Forgery) measures prevent unauthorized commands from being submitted by authenticated users."
 > Link: https://www.cisa.gov/
