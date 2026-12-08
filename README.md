@@ -7,7 +7,6 @@
 
 **LORENZO LEONELLI** *CISSP, PMP, ITIL4 MP, ISO27001 LA*
 
-[![GitBook](https://img.shields.io/badge/Read_the_Vault-GitBook-009688?style=for-the-badge&logo=gitbook)](https://theinfosecvault.gitbook.io/cissp-zero-to-hero)
 [![LinkedIn](https://img.shields.io/badge/Connect-LinkedIn-616161?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/lorenzoleonelli/)
 [![Stars](https://img.shields.io/github/stars/lorenzoleonelli/CISSP-Zero-to-Hero?style=for-the-badge&logo=github&color=gold)](https://github.com/lorenzoleonelli/CISSP-Zero-to-Hero)
 
