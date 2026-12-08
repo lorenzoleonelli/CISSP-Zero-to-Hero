@@ -44,8 +44,6 @@
 
 - [1.S.1 Scenario 1](DOMAIN1%20-%20Security%20Governance%20and%20Risk%20Management/1.S.1%20Scenario%201.html)
 
-- [DICTIONARY](DOMAIN1%20-%20Security%20Governance%20and%20Risk%20Management/DICTIONARY.md)
-
 - [FLASHCARDS](DOMAIN1%20-%20Security%20Governance%20and%20Risk%20Management/FLASHCARDS.md)
 
 ---
@@ -72,8 +70,6 @@
 - [2.Q.1 Easy Questions](DOMAIN2%20-%20Asset%20Security/2.Q.1%20Easy%20Questions.md)
 
 - [2.Q.2 Hard Questions](DOMAIN2%20-%20Asset%20Security/2.Q.2%20Hard%20Questions.md)
-
-- [DICTIONARY](DOMAIN2%20-%20Asset%20Security/DICTIONARY.md)
 
 - [FLASHCARDS](DOMAIN2%20-%20Asset%20Security/FLASHCARDS.md)
 
@@ -115,8 +111,6 @@
 
 - [3.Q.2 Hard Questions](DOMAIN3%20-%20Security%20Architecture%20and%20Engineering/3.Q.2%20Hard%20Questions.md)
 
-- [DICTIONARY](DOMAIN3%20-%20Security%20Architecture%20and%20Engineering/DICTIONARY.md)
-
 - [FLASHCARDS](DOMAIN3%20-%20Security%20Architecture%20and%20Engineering/FLASHCARDS.md)
 
 ---
@@ -144,8 +138,6 @@
 - [4.Q.1 Easy Questions](DOMAIN4%20-%20Communication%20and%20Network%20Security/4.Q.1%20Easy%20Questions.md)
 
 - [4.Q.2 Hard Questions](DOMAIN4%20-%20Communication%20and%20Network%20Security/4.Q.2%20Hard%20Questions.md)
-
-- [DICTIONARY](DOMAIN4%20-%20Communication%20and%20Network%20Security/DICTIONARY.md)
 
 - [FLASHCARDS](DOMAIN4%20-%20Communication%20and%20Network%20Security/FLASHCARDS.md)
 
@@ -177,8 +169,6 @@
 
 - [5.Q.2 Hard Questions](DOMAIN5%20-%20Identity%20and%20Access%20Management%20(IAM)/5.Q.2%20Hard%20Questions.md)
 
-- [DICTIONARY](DOMAIN5%20-%20Identity%20and%20Access%20Management%20(IAM)/DICTIONARY.md)
-
 - [FLASHCARDS](DOMAIN5%20-%20Identity%20and%20Access%20Management%20(IAM)/FLASHCARDS.md)
 
 ---
@@ -204,8 +194,6 @@
 - [6.Q.1 Easy Questions](DOMAIN6%20-%20Security%20Assessment%20and%20Testing/6.Q.1%20Easy%20Questions.md)
 
 - [6.Q.2 Hard Questions](DOMAIN6%20-%20Security%20Assessment%20and%20Testing/6.Q.2%20Hard%20Questions.md)
-
-- [DICTIONARY](DOMAIN6%20-%20Security%20Assessment%20and%20Testing/DICTIONARY.md)
 
 - [FLASHCARDS](DOMAIN6%20-%20Security%20Assessment%20and%20Testing/FLASHCARDS.md)
 
@@ -249,8 +237,6 @@
 
 - [7.Q.2 Hard Questions](DOMAIN7%20-%20Security%20Operations/7.Q.2%20Hard%20Questions.md)
 
-- [DICTIONARY](DOMAIN7%20-%20Security%20Operations/DICTIONARY.md)
-
 - [FLASHCARDS](DOMAIN7%20-%20Security%20Operations/FLASHCARDS.md)
 
 ---
@@ -274,8 +260,6 @@
 - [8.Q.1 Easy Questions](DOMAIN8%20-%20Software%20Development%20Security/8.Q.1%20Easy%20Questions.md)
 
 - [8.Q.2 Hard Questions](DOMAIN8%20-%20Software%20Development%20Security/8.Q.2%20Hard%20Questions.md)
-
-- [DICTIONARY](DOMAIN8%20-%20Software%20Development%20Security/DICTIONARY.md)
 
 - [FLASHCARDS](DOMAIN8%20-%20Software%20Development%20Security/FLASHCARDS.md)
 
