@@ -1,0 +1,53 @@
+---
+term: Social Engineering
+slug: social-engineering
+manual_locked: false
+summary: 'Per CISA, the use of deception to manipulate individuals into divulging
+  confidential or personal information that may be used for fraudulent purposes. Per
+  IETF RFC 4949 (Deprecated usage), euphemism for non-technical or low-technology
+  methods, often involving trickery or fraud, that are used to attack information
+  systems. Example: phishing. Deprecated Term: IDOCs SHOULD NOT use this term; it
+  is too vague. Instead, use a term that is specific with regard to the means of attack,
+  e.g., blackmail, bribery, coercion, impersonation, intimidation, lying, or theft.'
+aliases: []
+related_terms:
+- deception
+- individuals
+- personal-information
+- deprecated
+- attack
+- information
+- phishing
+- specific
+review_status: sourced_draft
+review_reasons: []
+sources:
+- name: CISA
+  ref: CISA Glossary
+  url: https://www.cisa.gov/
+- name: IETF RFC 4949
+  ref: IETF RFC 4949 (Deprecated usage)
+  url: https://datatracker.ietf.org/doc/html/rfc4949
+---
+
+## Summary
+Per CISA, the use of deception to manipulate individuals into divulging confidential or personal information that may be used for fraudulent purposes. Per IETF RFC 4949 (Deprecated usage), euphemism for non-technical or low-technology methods, often involving trickery or fraud, that are used to attack information systems. Example: phishing. Deprecated Term: IDOCs SHOULD NOT use this term; it is too vague. Instead, use a term that is specific with regard to the means of attack, e.g., blackmail, bribery, coercion, impersonation, intimidation, lying, or theft.
+
+## Authoritative Sources
+### CISA — CISA Glossary
+> "The use of deception to manipulate individuals into divulging confidential or personal information that may be used for fraudulent purposes."
+> Link: https://www.cisa.gov/
+
+### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
+> "Euphemism for non-technical or low-technology methods, often involving trickery or fraud, that are used to attack information systems. Example: phishing. Deprecated Term: IDOCs SHOULD NOT use this term; it is too vague. Instead, use a term that is specific with regard to the means of attack, e.g., blackmail, bribery, coercion, impersonation, intimidation, lying, or theft."
+> Link: https://datatracker.ietf.org/doc/html/rfc4949
+
+## Related Terms
+- [deception](deception.md)
+- [individuals](individuals.md)
+- [personal-information](personal-information.md)
+- [deprecated](deprecated.md)
+- [attack](attack.md)
+- [information](information.md)
+- [phishing](phishing.md)
+- [specific](specific.md)

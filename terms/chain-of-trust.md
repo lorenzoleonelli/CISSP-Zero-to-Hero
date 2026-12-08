@@ -1,0 +1,63 @@
+---
+term: chain of trust
+slug: chain-of-trust
+manual_locked: false
+summary: Per NIST CSRC (FIPS 201-3), an interoperable data format for PIV enrollment
+  records that facilitates the import and export of records between PIV Card issuers.
+aliases: []
+related_terms:
+- enrollment
+- records
+- import
+- piv-card
+- trust
+- software
+- module
+- backup
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
+sources:
+- name: NIST CSRC
+  ref: NIST CSRC (FIPS 201-3)
+  url: https://csrc.nist.gov/glossary/term/chain_of_trust
+- name: NIST CSRC
+  ref: NIST CSRC (NISTIR 8320)
+  url: https://csrc.nist.gov/glossary/term/chain_of_trust
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-81-2)
+  url: https://csrc.nist.gov/glossary/term/chain_of_trust
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-37 Rev. 2)
+  url: https://csrc.nist.gov/glossary/term/chain_of_trust
+---
+
+## Summary
+Per NIST CSRC (FIPS 201-3), an interoperable data format for PIV enrollment records that facilitates the import and export of records between PIV Card issuers.
+
+## Authoritative Sources
+### NIST CSRC — NIST CSRC (FIPS 201-3)
+> "An interoperable data format for PIV enrollment records that facilitates the import and export of records between PIV Card issuers."
+> Link: https://csrc.nist.gov/glossary/term/chain_of_trust
+
+### NIST CSRC — NIST CSRC (NISTIR 8320)
+> "A method for maintaining valid trust boundaries by applying a principle of transitive trust, where each software module in a system boot process is required to measure the next module before transitioning control."
+> Link: https://csrc.nist.gov/glossary/term/chain_of_trust
+
+### NIST CSRC — NIST CSRC (NIST SP 800-81-2)
+> "See “authentication chain.”"
+> Link: https://csrc.nist.gov/glossary/term/chain_of_trust
+
+### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2)
+> "A certain level of trust in supply chain interactions such that each participant in the consumer-provider relationship provides adequate protection for its component products, systems, and services."
+> Link: https://csrc.nist.gov/glossary/term/chain_of_trust
+
+## Related Terms
+- [enrollment](enrollment.md)
+- [records](records.md)
+- [import](import.md)
+- [piv-card](piv-card.md)
+- [trust](trust.md)
+- [software](software.md)
+- [module](module.md)
+- [backup](backup.md)

@@ -1,0 +1,65 @@
+---
+term: Cloud Computing
+slug: cloud-computing
+manual_locked: false
+summary: Per CISA, cloud computing is the on-demand delivery of IT resources - including
+  servers, storage, databases, and software - over the internet with pay-as-you-go
+  pricing. Instead of buying and maintaining physical data centers, users access technology
+  services on an as-needed basis from providers. It offers high scalability, flexibility,
+  and cost efficiency, allowing organizations to reduce IT overhead. Per NIST CSRC
+  (CNSSI 4009-2015, NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D, NIST IR
+  8401), a model for enabling ubiquitous, convenient, on-demand network access to
+  a shared pool of configurable computing resources (e.g., networks, servers, storage,
+  applications, and services) that can be rapidly provisioned and released with minimal
+  management effort or service provider interaction.
+aliases: []
+related_terms:
+- software
+- access
+- scalability
+- model
+- network-access
+- configurable
+- service-provider
+- service
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
+sources:
+- name: CISA
+  ref: CISA Glossary
+  url: https://www.cisa.gov/
+- name: NIST CSRC
+  ref: NIST CSRC (CNSSI 4009-2015, NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D,
+    NIST IR 8401)
+  url: https://csrc.nist.gov/glossary/term/cloud_computing
+- name: NIST CSRC
+  ref: NIST CSRC (NISTIR 8006)
+  url: https://csrc.nist.gov/glossary/term/cloud_computing
+---
+
+## Summary
+Per CISA, cloud computing is the on-demand delivery of IT resources - including servers, storage, databases, and software - over the internet with pay-as-you-go pricing. Instead of buying and maintaining physical data centers, users access technology services on an as-needed basis from providers. It offers high scalability, flexibility, and cost efficiency, allowing organizations to reduce IT overhead. Per NIST CSRC (CNSSI 4009-2015, NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D, NIST IR 8401), a model for enabling ubiquitous, convenient, on-demand network access to a shared pool of configurable computing resources (e.g., networks, servers, storage, applications, and services) that can be rapidly provisioned and released with minimal management effort or service provider interaction.
+
+## Authoritative Sources
+### CISA — CISA Glossary
+> "Cloud computing is the on-demand delivery of IT resources - including servers, storage, databases, and software - over the internet with pay-as-you-go pricing. Instead of buying and maintaining physical data centers, users access technology services on an as-needed basis from providers. It offers high scalability, flexibility, and cost efficiency, allowing organizations to reduce IT overhead"
+> Link: https://www.cisa.gov/
+
+### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D, NIST IR 8401)
+> "A model for enabling ubiquitous, convenient, on-demand network access to a shared pool of configurable computing resources (e.g., networks, servers, storage, applications, and services) that can be rapidly provisioned and released with minimal management effort or service provider interaction."
+> Link: https://csrc.nist.gov/glossary/term/cloud_computing
+
+### NIST CSRC — NIST CSRC (NISTIR 8006)
+> "A model for enabling ubiquitous, convenient, on-demand network access to a shared pool of configurable computing resources (e.g., networks, servers, storage, applications, and services) that can be rapidly provisioned and released with minimal management effort or service Provider interaction. This cloud model is composed of five essential characteristics, three service models, and four deployment models"
+> Link: https://csrc.nist.gov/glossary/term/cloud_computing
+
+## Related Terms
+- [software](software.md)
+- [access](access.md)
+- [scalability](scalability.md)
+- [model](model.md)
+- [network-access](network-access.md)
+- [configurable](configurable.md)
+- [service-provider](service-provider.md)
+- [service](service.md)

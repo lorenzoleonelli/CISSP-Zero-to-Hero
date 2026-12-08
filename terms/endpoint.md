@@ -1,0 +1,36 @@
+---
+term: endpoint
+slug: endpoint
+manual_locked: false
+summary: Per NIST CSRC (NIST SP 800-63-4), any device that is used to access a digital
+  identity on a network, such as laptops, desktops, mobile phones, tablets, servers,
+  Internet of Things devices, and virtual environments.
+aliases: []
+related_terms:
+- device
+- access
+- digital-identity
+- network
+- internet-of-things-iot
+review_status: sourced_draft
+review_reasons: []
+sources:
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-63-4)
+  url: https://csrc.nist.gov/glossary/term/endpoint
+---
+
+## Summary
+Per NIST CSRC (NIST SP 800-63-4), any device that is used to access a digital identity on a network, such as laptops, desktops, mobile phones, tablets, servers, Internet of Things devices, and virtual environments.
+
+## Authoritative Sources
+### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
+> "Any device that is used to access a digital identity on a network, such as laptops, desktops, mobile phones, tablets, servers, Internet of Things devices, and virtual environments."
+> Link: https://csrc.nist.gov/glossary/term/endpoint
+
+## Related Terms
+- [device](device.md)
+- [access](access.md)
+- [digital-identity](digital-identity.md)
+- [network](network.md)
+- [internet-of-things-iot](internet-of-things-iot.md)
