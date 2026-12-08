@@ -36,7 +36,7 @@ Compensating controls
 Administrative, logical/technical, physical
 </details>
 
-7. Controls encompassing policies, procedures, disaster recovery plans, awareness training, security reviews and audits, background checks, reviews of vacation history, separation of duties, and job rotation to manage security risks
+7. Controls encompassing policies, procedures, disaster recovery plans, [awareness training](../terms/awareness-training.md), security reviews and audits, background checks, reviews of vacation history, [separation of duties](../terms/separation-of-duties.md), and job rotation to manage security risks
 <details>
   <summary>Show answer</summary>
 Administrative controls
@@ -54,7 +54,7 @@ Identification
 Logical/technical controls
 </details>
 
-10. Controls implemented to safeguard facilities housing information systems and prevent unauthorized access to tangible assets and infrastructure
+10. Controls implemented to safeguard facilities housing information systems and prevent [unauthorized access](../terms/unauthorized-access.md) to tangible assets and infrastructure
 <details>
   <summary>Show answer</summary>
 Physical control
@@ -99,7 +99,7 @@ Access permissions
 17. Repository containing Access Control Entries (ACEs) corresponding to specific access permissions granted or denied to subjects
 <details>
   <summary>Show answer</summary>
-Access control list (ACL)
+[Access control list (ACL)](../terms/access-control-list-acl.md)
 </details>
 
 18. Controls implemented to proactively prevent unauthorized activities or security breaches from occurring within the system

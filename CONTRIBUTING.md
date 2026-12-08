@@ -24,7 +24,7 @@ Content should be:
 
 * Accurate and technically sound.
 * Clear and understandable.
-* Relevant to information security management and governance.
+* Relevant to [information security](terms/information-security-infosec.md) management and governance.
 * Focused on risk, business impact, and security objectives where appropriate.
 * Useful for understanding concepts rather than simply memorizing definitions.
 * Consistent with established cybersecurity frameworks, standards, and terminology.

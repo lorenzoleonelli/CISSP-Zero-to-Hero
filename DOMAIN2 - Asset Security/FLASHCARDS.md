@@ -1,7 +1,7 @@
 
 1. What are the three main roles in data ownership?
 
-<details> <summary>Show answer</summary> Data owner, data custodian, and data user. </details>
+<details> <summary>Show answer</summary> [Data owner](../terms/data-owner.md), data custodian, and data user. </details>
 
 2. Who is responsible for classifying data?
 
@@ -19,7 +19,7 @@
 
 <details> <summary>Show answer</summary> Unclassified, confidential, secret, and top secret. </details>
 
-6. What role ensures security controls are applied correctly?
+6. What role ensures [security controls](../terms/security-controls.md) are applied correctly?
 
 <details> <summary>Show answer</summary> The data custodian. </details>
 
@@ -79,7 +79,7 @@
 
 <details> <summary>Show answer</summary> Replacing sensitive data with a non-sensitive equivalent. </details>
 
-21. What is masking in data security?
+21. What is masking in [data security](../terms/data-security.md)?
 
 <details> <summary>Show answer</summary> Hiding parts of data to protect sensitive information. </details>
 
@@ -87,7 +87,7 @@
 
 <details> <summary>Show answer</summary> It converts data into a fixed-length output that cannot be reversed. </details>
 
-23. What is the purpose of data loss prevention (DLP) tools?
+23. What is the purpose of [data loss prevention](../terms/data-loss-prevention.md) (DLP) tools?
 
 <details> <summary>Show answer</summary> To detect and prevent unauthorized data transfers. </details>
 
@@ -99,11 +99,11 @@
 
 <details> <summary>Show answer</summary> A method that allows computation on encrypted data without decrypting it. </details>
 
-26. How does a digital rights management (DRM) system protect data?
+26. How does a [digital rights management](../terms/digital-rights-management.md) (DRM) system protect data?
 
 <details> <summary>Show answer</summary> By controlling access and usage of digital assets. </details>
 
-27. What is an example of an access control model that protects data?
+27. What is an example of an [access control model](../terms/access-control-model.md) that protects data?
 
 <details> <summary>Show answer</summary> Role-based access control (RBAC). </details>
 
@@ -131,23 +131,23 @@
 
 <details> <summary>Show answer</summary> GDPR provision allowing individuals to request data deletion. </details>
 
-34. What compliance standard focuses on payment card security?
+34. What compliance standard focuses on [payment card](../terms/payment-card.md) security?
 
-<details> <summary>Show answer</summary> PCI DSS (Payment Card Industry Data Security Standard). </details>
+<details> <summary>Show answer</summary> [PCI DSS](../terms/pci-dss.md) ([Payment Card Industry Data Security Standard](../terms/payment-card-industry-data-security-standard.md)). </details>
 
-35. What is the purpose of a data breach response policy?
+35. What is the purpose of a [data breach](../terms/data-breach.md) response policy?
 
 <details> <summary>Show answer</summary> To define how an organization should respond to a data breach. </details>
 
-36. What is an Information Security Policy (ISP)?
+36. What is an [Information Security](../terms/information-security-infosec.md) Policy (ISP)?
 
 <details> <summary>Show answer</summary> A high-level document outlining security expectations and responsibilities. </details>
 
-37. What security control helps enforce separation of duties?
+37. What security control helps enforce [separation of duties](../terms/separation-of-duties.md)?
 
 <details> <summary>Show answer</summary> Role-based access control (RBAC). </details>
 
-38. An example of a risk management framework widely used for asset security?
+38. An example of a [risk management](../terms/risk-management.md) framework widely used for asset security?
 
 <details> <summary>Show answer</summary> NIST Risk Management Framework (RMF). </details>
 
@@ -173,7 +173,7 @@
 
 44. What is Secure Disposal?
 
-<details> <summary>Show answer</summary> The process of permanently destroying or erasing data to prevent unauthorized access or recovery. </details>
+<details> <summary>Show answer</summary> The process of permanently destroying or erasing data to prevent [unauthorized access](../terms/unauthorized-access.md) or recovery. </details>
 
 45. A minimum set of security controls required to protect a system, often customized for specific operating systems or applications.
 
@@ -191,7 +191,7 @@
 
 <details> <summary>Show answer</summary> Sensitivity </details>
 
-49. A method of physically destroying storage media by disintegrating it into small pieces to prevent data reconstruction.
+49. A method of physically destroying storage media by disintegrating it into small pieces to prevent [data reconstruction](../terms/data-reconstruction.md).
 
 <details> <summary>Show answer</summary> Shredding </details>
 
@@ -211,13 +211,13 @@
 
 <details> <summary>Show answer</summary> **Labeling** embeds machine-readable metadata so systems like DLP can enforce rules automatically; **Marking** places human-readable headers, footers, or physical stickers to alert users. </details>
 
-54. Which classification level should be applied to a server or storage medium holding multiple datasets of different sensitivity levels?
+54. Which [classification level](../terms/classification-level.md) should be applied to a server or storage medium holding multiple datasets of different sensitivity levels?
 
 <details> <summary>Show answer</summary> Always classify and protect the asset according to the **highest classification level** of the data it contains. </details>
 
 55. What is Controlled Unclassified Information (CUI)?
 
-<details> <summary>Show answer</summary> Sensitive government information that does not meet national security classification criteria (Confidential/Secret/Top Secret) but still requires mandatory safeguarding under law or policy. </details>
+<details> <summary>Show answer</summary> Sensitive government information that does not meet [national security](../terms/national-security.md) classification criteria (Confidential/Secret/Top Secret) but still requires mandatory safeguarding under law or policy. </details>
 
 56. What are the three sanitization categories defined in NIST SP 800-88?
 
@@ -229,7 +229,7 @@
 
 58. What is Cryptographic Erasure (Crypto-Shredding)?
 
-<details> <summary>Show answer</summary> A Purge sanitization technique that renders encrypted data permanently unrecoverable by destroying the cryptographic keys used to decrypt it—ideal for SSDs and multi-tenant cloud storage. </details>
+<details> <summary>Show answer</summary> A Purge [sanitization technique](../terms/sanitization-technique.md) that renders encrypted data permanently unrecoverable by destroying the cryptographic keys used to decrypt it—ideal for SSDs and multi-tenant cloud storage. </details>
 
 59. What happens when a Legal Hold (Litigation Hold) conflicts with an automated data retention destruction schedule?
 
@@ -239,7 +239,7 @@
 
 <details> <summary>Show answer</summary> Identification $\rightarrow$ Preservation $\rightarrow$ Collection $\rightarrow$ Processing $\rightarrow$ Review $\rightarrow$ Analysis $\rightarrow$ Production $\rightarrow$ Presentation. </details>
 
-61. What is slack space, and why is it a security concern?
+61. What is [slack space](../terms/slack-space.md), and why is it a security concern?
 
 <details> <summary>Show answer</summary> The unused space remaining inside an allocated disk cluster after a file is written; it can retain fragments of previously deleted files or memory contents (data remanence). </details>
 
@@ -247,7 +247,7 @@
 
 <details> <summary>Show answer</summary> **Data Localization** mandates storing/processing data physically within a country's borders; **Data Sovereignty** means data is subject to the laws of the nation where it is collected or governs citizens, regardless of storage location. </details>
 
-63. Under GDPR, how does pseudonymized data differ from anonymized data?
+63. Under GDPR, how does pseudonymized data differ from [anonymized data](../terms/anonymized-data.md)?
 
 <details> <summary>Show answer</summary> **Pseudonymized** data can still be re-identified using a separate key/table and remains regulated personal data; **Anonymized** data is irreversibly stripped of identifiers and falls outside GDPR. </details>
 
@@ -257,7 +257,7 @@
 
 65. Which technology protects Data in Use inside CPU memory?
 
-<details> <summary>Show answer</summary> **Trusted Execution Environments (TEEs)** / Confidential Computing (hardware-encrypted memory enclaves) and emerging **Homomorphic Encryption**. </details>
+<details> <summary>Show answer</summary> **Trusted Execution Environments (TEEs)** / [Confidential Computing](../terms/confidential-computing.md) (hardware-encrypted memory enclaves) and emerging **Homomorphic Encryption**. </details>
 
 66. What are the three deployment architectures for a Cloud Access Security Broker (CASB)?
 
@@ -271,7 +271,7 @@
 
 <details> <summary>Show answer</summary> **EOL** means the vendor stops selling/producing the product; **EOS** means the vendor stops providing security patches and technical support. </details>
 
-69. What is Data Poisoning in AI security, and how is it mitigated?
+69. What is [Data Poisoning](../terms/data-poisoning.md) in AI security, and how is it mitigated?
 
 <details> <summary>Show answer</summary> Injecting manipulated data into an AI training set to corrupt model behavior or insert backdoors; mitigated via strict **data provenance**, access controls, and cryptographic hashing of datasets. </details>
 

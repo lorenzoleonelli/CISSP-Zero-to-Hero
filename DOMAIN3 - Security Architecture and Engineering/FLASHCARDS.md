@@ -1,8 +1,8 @@
 ## Flashcards ##
 
-1. A security model where access is never automatically trusted and must always be verified.
+1. A [security model](../terms/security-model.md) where access is never automatically trusted and must always be verified.
 
-<details> <summary>Show answer</summary> Zero Trust </details>
+<details> <summary>Show answer</summary> [Zero Trust](../terms/zero-trust.md) </details>
 
 2. A principle ensuring privacy considerations are integrated into systems and processes from the outset.
 
@@ -16,19 +16,19 @@
 
 <details> <summary>Show answer</summary> Secure Access Service Edge (SASE) </details>
 
-5. A security model focused on maintaining data confidentiality by enforcing access control rules based on security levels.
+5. A security model focused on maintaining [data confidentiality](../terms/data-confidentiality.md) by enforcing access control rules based on security levels.
 
-<details> <summary>Show answer</summary> Bell-LaPadula Model </details>
+<details> <summary>Show answer</summary> [Bell-LaPadula Model](../terms/bell-lapadula-model.md) </details>
 
 6. A security model that enforces data integrity by preventing lower integrity levels from modifying higher integrity data.
 
-<details> <summary>Show answer</summary> Biba Model </details>
+<details> <summary>Show answer</summary> [Biba Model](../terms/biba-model.md) </details>
 
 7. A security model that integrates confidentiality and integrity rules for secure information flow.
 
 <details> <summary>Show answer</summary> Star Model </details>
 
-8. Techniques that prevent unauthorized access to memory regions to protect against exploits like buffer overflows.
+8. Techniques that prevent [unauthorized access](../terms/unauthorized-access.md) to memory regions to protect against exploits like buffer overflows.
 
 <details> <summary>Show answer</summary> Memory Protection </details>
 
@@ -64,9 +64,9 @@
 
 <details> <summary>Show answer</summary> Distributed Systems </details>
 
-17. Connected devices and sensors that require strong authentication, encryption, and security monitoring.
+17. Connected devices and sensors that require [strong authentication](../terms/strong-authentication.md), encryption, and security monitoring.
 
-<details> <summary>Show answer</summary> Internet of Things (IoT) </details>
+<details> <summary>Show answer</summary> [Internet of Things (IoT)](../terms/internet-of-things-iot.md) </details>
 
 18. A software architecture approach where applications are broken into smaller services, each with its security considerations.
 
@@ -84,7 +84,7 @@
 
 <details> <summary>Show answer</summary> Embedded Systems </details>
 
-22. Systems designed for large-scale computation, requiring robust security controls for data protection and processing integrity.
+22. Systems designed for large-scale computation, requiring robust [security controls](../terms/security-controls.md) for data protection and processing integrity.
 
 <details> <summary>Show answer</summary> High-Performance Computing </details>
 
@@ -96,7 +96,7 @@
 
 <details> <summary>Show answer</summary> Virtualized Systems </details>
 
-25. The process of key generation, use, storage, rotation, and eventual decommissioning in a cryptographic system.
+25. The process of key generation, use, storage, rotation, and eventual decommissioning in a [cryptographic system](../terms/cryptographic-system.md).
 
 <details> <summary>Show answer</summary> Cryptographic Life Cycle </details>
 
@@ -104,35 +104,35 @@
 
 <details> <summary>Show answer</summary> Symmetric Cryptography </details>
 
-27. An encryption method that uses a public-private key pair, providing stronger security for key exchange and authentication.
+27. An encryption method that uses a public-[private key](../terms/private-key.md) pair, providing stronger security for key exchange and authentication.
 
 <details> <summary>Show answer</summary> Asymmetric Cryptography </details>
 
 28. A type of asymmetric cryptography that provides strong security with smaller key sizes.
 
-<details> <summary>Show answer</summary> Elliptic Curve Cryptography (ECC) </details>
+<details> <summary>Show answer</summary> [Elliptic Curve Cryptography (ECC)](../terms/elliptic-curve-cryptography-ecc.md) </details>
 
-29. A cryptographic approach that leverages quantum mechanics to enhance security and key distribution.
+29. A cryptographic approach that leverages quantum mechanics to enhance security and [key distribution](../terms/key-distribution.md).
 
 <details> <summary>Show answer</summary> Quantum Cryptography </details>
 
 30. A framework for managing digital certificates and encryption keys, ensuring secure communication and authentication.
 
-<details> <summary>Show answer</summary> Public Key Infrastructure (PKI) </details>
+<details> <summary>Show answer</summary> [Public Key](../terms/public-key.md) Infrastructure (PKI) </details>
 
 31. A cryptanalytic method where an attacker systematically tries all possible keys or passwords to gain unauthorized access.
 
-<details> <summary>Show answer</summary> Brute Force Attack </details>
+<details> <summary>Show answer</summary> [Brute Force](../terms/brute-force.md) Attack </details>
 
 32. An attack where an adversary attempts to decrypt data without knowing the plaintext or encryption key.
 
-<details> <summary>Show answer</summary> Ciphertext-Only Attack </details>
+<details> <summary>Show answer</summary> [Ciphertext-Only Attack](../terms/ciphertext-only-attack.md) </details>
 
 33. An attack where the attacker has both plaintext and ciphertext pairs to analyze and deduce encryption methods.
 
 <details> <summary>Show answer</summary> Known Plaintext Attack </details>
 
-34. A cryptanalysis method that exploits unintended information leakage, such as power consumption or timing.
+34. A cryptanalysis method that exploits unintended [information leakage](../terms/information-leakage.md), such as power consumption or timing.
 
 <details> <summary>Show answer</summary> Side-Channel Attack </details>
 
@@ -152,7 +152,7 @@
 
 <details> <summary>Show answer</summary> Ransomware </details>
 
-39. Secured areas that house network equipment, requiring physical security to prevent unauthorized access.
+39. Secured areas that house network equipment, requiring [physical security](../terms/physical-security.md) to prevent unauthorized access.
 
 <details> <summary>Show answer</summary> Wiring Closets </details>
 
@@ -162,7 +162,7 @@
 
 41. The testing phase ensuring a system meets security requirements and functions as intended.
 
-<details> <summary>Show answer</summary> Verification and Validation </details>
+<details> <summary>Show answer</summary> [Verification and Validation](../terms/verification-and-validation.md) </details>
 
 42. The practice of integrating security into the software development lifecycle to prevent vulnerabilities.
 
@@ -170,7 +170,7 @@
 
 43. A concept that ensures different security domains operate independently, reducing the risk of unauthorized access between systems.
 
-<details> <summary>Show answer</summary> Security Domain Separation </details>
+<details> <summary>Show answer</summary> [Security Domain](../terms/security-domain.md) Separation </details>
 
 44. Technologies such as water sprinklers, gas-based suppression (FM-200, CO₂), and chemical agents used to protect critical infrastructure from fire damage.
 
@@ -180,7 +180,7 @@
 
 <details> <summary>Show answer</summary> Redundant Power Systems </details>
 
-46. A dedicated hardware device used to securely generate, store, and manage cryptographic keys.
+46. A dedicated [hardware device](../terms/hardware-device.md) used to securely generate, store, and manage cryptographic keys.
 
 <details> <summary>Show answer</summary> Hardware Security Module (HSM) </details>
 
@@ -194,7 +194,7 @@
 
 49. Strategies like flood barriers, earthquake-resistant structures, and fireproofing to protect IT infrastructure from natural disasters.
 
-<details> <summary>Show answer</summary> Environmental Risk Mitigation </details>
+<details> <summary>Show answer</summary> Environmental [Risk Mitigation](../terms/risk-mitigation.md) </details>
 
 50. The process of ensuring that new security controls, software, and hardware components are properly incorporated into an existing infrastructure without introducing vulnerabilities.
 

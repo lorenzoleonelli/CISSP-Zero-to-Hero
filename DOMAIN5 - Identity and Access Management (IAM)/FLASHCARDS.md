@@ -1,6 +1,6 @@
 ## Flashcards ##
 
-1. The purpose of Identity and Access Management (IAM) in cybersecurity.
+1. The purpose of [Identity and Access Management](../terms/identity-and-access-management.md) (IAM) in cybersecurity.
 
 <details> <summary>Show answer</summary> IAM ensures that only authorized users have access to systems and data while enforcing security policies and compliance requirements. </details>
 
@@ -10,13 +10,13 @@
 
 3. What Just-In-Time (JIT) access provisioning means.
 
-<details> <summary>Show answer</summary> A security approach where users receive access to systems only when needed, reducing the risk of unauthorized access. </details>
+<details> <summary>Show answer</summary> A security approach where users receive access to systems only when needed, reducing the risk of [unauthorized access](../terms/unauthorized-access.md). </details>
 
 4. The concept of step-up authentication.
 
-<details> <summary>Show answer</summary> A security mechanism that prompts users for additional authentication when accessing high-risk systems or performing sensitive actions. </details>
+<details> <summary>Show answer</summary> A [security mechanism](../terms/security-mechanism.md) that prompts users for additional authentication when accessing high-risk systems or performing sensitive actions. </details>
 
-5. How Identity as a Service (IDaaS) improves authentication security.
+5. How [Identity as a Service (IDaaS)](../terms/identity-as-a-service-idaas.md) improves authentication security.
 
 <details> <summary>Show answer</summary> It provides cloud-based identity management, integrating SSO, MFA, and identity governance for secure access control. </details>
 
@@ -60,13 +60,13 @@
 
 <details> <summary>Show answer</summary> Analyzing user access patterns to identify appropriate role-based access control (RBAC) policies. </details>
 
-16. The principle of Identity Federation.
+16. The principle of [Identity Federation](../terms/identity-federation.md).
 
 <details> <summary>Show answer</summary> It allows users to authenticate once and access multiple services across different organizations using the same identity. </details>
 
 17. What a privileged identity is.
 
-<details> <summary>Show answer</summary> A user or system account with elevated permissions that require strict monitoring and security controls. </details>
+<details> <summary>Show answer</summary> A user or system account with elevated permissions that require strict monitoring and [security controls](../terms/security-controls.md). </details>
 
 18. What an orphan account is.
 
@@ -84,11 +84,11 @@
 
 <details> <summary>Show answer</summary> The gradual accumulation of unnecessary privileges over time, increasing security risks. </details>
 
-22. How a bastion host enhances security in access control.
+22. How a [bastion host](../terms/bastion-host.md) enhances security in access control.
 
-<details> <summary>Show answer</summary> It acts as a hardened, controlled access point between secure and untrusted networks. </details>
+<details> <summary>Show answer</summary> It acts as a hardened, controlled [access point](../terms/access-point-ap.md) between secure and untrusted networks. </details>
 
-23. The purpose of an identity risk assessment.
+23. The purpose of an identity [risk assessment](../terms/risk-assessment.md).
 
 <details> <summary>Show answer</summary> Evaluating identity-related threats and vulnerabilities to improve access controls. </details>
 
@@ -110,7 +110,7 @@
 
 28. What an access entitlement review is.
 
-<details> <summary>Show answer</summary> A security audit to verify that users have appropriate access rights. </details>
+<details> <summary>Show answer</summary> A [security audit](../terms/security-audit.md) to verify that users have appropriate access rights. </details>
 
 29. The meaning of user provisioning in IAM.
 
@@ -124,11 +124,11 @@
 
 <details> <summary>Show answer</summary> A security mechanism that grants or restricts access based on predefined time periods. </details>
 
-32. The definition of biometric authentication.
+32. The definition of [biometric authentication](../terms/biometric-authentication.md).
 
 <details> <summary>Show answer</summary> A method of verifying identity based on unique biological characteristics such as fingerprints, iris scans, or facial recognition. </details>
 
-33. What an identity assurance level (IAL) represents.
+33. What an identity [assurance level](../terms/assurance-level.md) (IAL) represents.
 
 <details> <summary>Show answer</summary> A measure of confidence in the claimed identity of a user, often used in authentication frameworks like NIST 800-63. </details>
 
@@ -138,7 +138,7 @@
 
 35. The meaning of delegated authentication.
 
-<details> <summary>Show answer</summary> A process where one system or service relies on another trusted system to authenticate users. </details>
+<details> <summary>Show answer</summary> A process where one system or service relies on another [trusted system](../terms/trusted-system.md) to authenticate users. </details>
 
 36. What Just Enough Administration (JEA) is.
 
@@ -146,16 +146,16 @@
 
 37. The concept of policy-based access control (PBAC).
 
-<details> <summary>Show answer</summary> An access control model where permissions are granted based on dynamic policies rather than static roles or attributes. </details>
+<details> <summary>Show answer</summary> An [access control model](../terms/access-control-model.md) where permissions are granted based on dynamic policies rather than static roles or attributes. </details>
 
-38. The meaning of a trust framework in IAM.
+38. The meaning of a [trust framework](../terms/trust-framework.md) in IAM.
 
 <details> <summary>Show answer</summary> A set of agreed-upon standards and policies that enable interoperability between different identity providers and relying parties. </details>
 
-39. What an adaptive access control system does.
+39. What an adaptive [access control system](../terms/access-control-system.md) does.
 
 <details> <summary>Show answer</summary> A security mechanism that dynamically adjusts access permissions based on real-time risk assessments. </details>
 
-40. The concept of zero trust identity management.
+40. The concept of [zero trust](../terms/zero-trust.md) identity management.
 
-<details> <summary>Show answer</summary> A security model where no user or system is trusted by default, requiring continuous verification of identity and access permissions. </details>
+<details> <summary>Show answer</summary> A [security model](../terms/security-model.md) where no user or system is trusted by default, requiring continuous verification of identity and access permissions. </details>

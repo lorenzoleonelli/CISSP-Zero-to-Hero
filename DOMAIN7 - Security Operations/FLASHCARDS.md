@@ -1,18 +1,18 @@
 ## Flashcards ##
 
-1. What is the main goal of security operations?
+1. What is the main goal of [security operations](../terms/security-operations-secops.md)?
 
 <details> <summary>Show answer</summary> The main goal of security operations is to maintain the ongoing protection of an organization’s assets by detecting, responding to, and recovering from security incidents. </details>
 
-2. What is the purpose of a Security Operations Center (SOC)?
+2. What is the purpose of a [Security Operations Center (SOC)](../terms/security-operations-center-soc.md)?
 
 <details> <summary>Show answer</summary> A SOC monitors, analyzes, and responds to cybersecurity incidents in real time to protect the organization’s systems and data. </details>
 
-3. What does the principle of least privilege mean in operations?
+3. What does the principle of [least privilege](../terms/least-privilege.md) mean in operations?
 
 <details> <summary>Show answer</summary> It means users and processes are granted only the permissions they need to perform their tasks, minimizing potential misuse or compromise. </details>
 
-4. What is separation of duties?
+4. What is [separation of duties](../terms/separation-of-duties.md)?
 
 <details> <summary>Show answer</summary> A control ensuring that no single person has enough authority to complete a critical process alone, reducing the risk of fraud or errors. </details>
 
@@ -32,7 +32,7 @@
 
 <details> <summary>Show answer</summary> Change management ensures that system changes are planned, approved, tested, and documented to minimize disruptions and security risks. </details>
 
-9. What is an incident response plan (IRP)?
+9. What is an incident [response plan](../terms/response-plan.md) (IRP)?
 
 <details> <summary>Show answer</summary> An IRP defines how to identify, contain, eradicate, and recover from cybersecurity incidents. </details>
 
@@ -58,7 +58,7 @@
 
 15. What is the recovery phase of incident response?
 
-<details> <summary>Show answer</summary> Systems are restored to normal operation and monitored for signs of recurrence. </details>
+<details> <summary>Show answer</summary> Systems are restored to [normal operation](../terms/normal-operation.md) and monitored for signs of recurrence. </details>
 
 16. What is post-incident activity?
 
@@ -70,7 +70,7 @@
 
 18. What is a SIEM system used for?
 
-<details> <summary>Show answer</summary> A Security Information and Event Management (SIEM) system collects and correlates log data from multiple sources to detect anomalies. </details>
+<details> <summary>Show answer</summary> A [Security Information and Event Management (SIEM)](../terms/security-information-and-event-management-siem.md) system collects and correlates log data from multiple sources to detect anomalies. </details>
 
 19. What is vulnerability management?
 
@@ -80,9 +80,9 @@
 
 <details> <summary>Show answer</summary> The process of applying software updates to fix vulnerabilities and maintain system security. </details>
 
-21. What is digital forensics?
+21. What is [digital forensics](../terms/digital-forensics.md)?
 
-<details> <summary>Show answer</summary> The practice of collecting, preserving, and analyzing digital evidence in a legally defensible way. </details>
+<details> <summary>Show answer</summary> The practice of collecting, preserving, and analyzing [digital evidence](../terms/digital-evidence.md) in a legally defensible way. </details>
 
 22. What is chain of custody?
 
@@ -92,7 +92,7 @@
 
 <details> <summary>Show answer</summary> Ensuring that evidence remains unchanged from the time of collection to presentation. </details>
 
-24. What is volatile data?
+24. What is [volatile data](../terms/volatile-data.md)?
 
 <details> <summary>Show answer</summary> Data that is lost when power is removed, such as RAM contents or active network connections. </details>
 
@@ -130,7 +130,7 @@
 
 33. What is destruction in data sanitization?
 
-<details> <summary>Show answer</summary> Physically damaging the media to make data recovery impossible, such as shredding or melting disks. </details>
+<details> <summary>Show answer</summary> Physically damaging the media to make [data recovery](../terms/data-recovery.md) impossible, such as shredding or melting disks. </details>
 
 34. What is backup management?
 
@@ -166,7 +166,7 @@
 
 42. What is a hot site?
 
-<details> <summary>Show answer</summary> A fully operational backup facility with real-time data replication ready for immediate use. </details>
+<details> <summary>Show answer</summary> A fully operational [backup facility](../terms/backup-facility.md) with real-time data replication ready for immediate use. </details>
 
 43. What is a cold site?
 
@@ -182,11 +182,11 @@
 
 46. What is the purpose of continuous monitoring?
 
-<details> <summary>Show answer</summary> To maintain ongoing awareness of security controls and risks within an organization’s systems. </details>
+<details> <summary>Show answer</summary> To maintain ongoing awareness of [security controls](../terms/security-controls.md) and risks within an organization’s systems. </details>
 
-47. What is intrusion detection?
+47. What is [intrusion detection](../terms/intrusion-detection.md)?
 
-<details> <summary>Show answer</summary> The process of identifying unauthorized access or policy violations through IDS tools or monitoring. </details>
+<details> <summary>Show answer</summary> The process of identifying [unauthorized access](../terms/unauthorized-access.md) or policy violations through IDS tools or monitoring. </details>
 
 48. What is an intrusion prevention system (IPS)?
 

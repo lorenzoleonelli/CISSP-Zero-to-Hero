@@ -1,10 +1,11 @@
 import argparse
 from datetime import datetime
+import hashlib
 import json
+import os
 from os.path import relpath
 from pathlib import Path
 import re
-import shutil
 import yaml
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -12,7 +13,9 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 TERMS_DIR = REPO_ROOT / "terms"
 BACKUP_ROOT = SCRIPT_DIR / "output" / "backups"
 
-NOTES_DIRS = [REPO_ROOT / f"DOMAIN{i}" for i in range(1, 9)] + [
+NOTES_DIRS = sorted(
+    [p for p in REPO_ROOT.iterdir() if p.is_dir() and p.name.upper().startswith("DOMAIN")]
+) + [
     p
     for p in [
         REPO_ROOT / "README.md",
@@ -140,6 +143,13 @@ NOISE_SINGLE_WORDS = {
 }
 
 
+def _win_long_path(path: Path) -> str:
+    resolved = str(path.resolve())
+    if os.name == "nt" and not resolved.startswith("\\\\?\\"):
+        return "\\\\?\\" + resolved
+    return resolved
+
+
 def load_term_lookup(
     min_length: int = 6,
     multi_word_only: bool = True,
@@ -224,16 +234,24 @@ def create_backup(files_and_originals: list[tuple[Path, str]]) -> Path:
     """Saves exact pre-edit contents under scripts/output/backups/<timestamp>/."""
     stamp = datetime.now().strftime("%Y%m%d_%H%M%S")
     snap_dir = BACKUP_ROOT / stamp
+    blobs_dir = snap_dir / "blobs"
+    blobs_dir.mkdir(parents=True, exist_ok=True)
     manifest: list[dict[str, str]] = []
 
     for file_path, original_text in files_and_originals:
         rel_str = str(file_path.relative_to(REPO_ROOT)).replace("\\", "/")
-        backup_file = snap_dir / "files" / rel_str
-        backup_file.parent.mkdir(parents=True, exist_ok=True)
-        backup_file.write_text(original_text, encoding="utf-8")
-        manifest.append({"rel_path": rel_str, "backup_rel": f"files/{rel_str}"})
+        digest = hashlib.sha1(rel_str.encode("utf-8")).hexdigest()[:16]
+        blob_rel = f"blobs/{digest}.md"
+        backup_file = snap_dir / blob_rel
 
-    (snap_dir / "manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
+        with open(_win_long_path(backup_file), "w", encoding="utf-8") as out_f:
+            out_f.write(original_text)
+
+        manifest.append({"rel_path": rel_str, "backup_rel": blob_rel})
+
+    manifest_path = snap_dir / "manifest.json"
+    with open(_win_long_path(manifest_path), "w", encoding="utf-8") as mf:
+        json.dump(manifest, mf, indent=2)
     return snap_dir
 
 
@@ -245,13 +263,18 @@ def rollback_backup(timestamp: str) -> int:
         available = [p.name for p in BACKUP_ROOT.iterdir() if p.is_dir()] if BACKUP_ROOT.exists() else []
         raise FileNotFoundError(f"Backup '{timestamp}' not found. Available: {available}")
 
-    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    with open(_win_long_path(manifest_path), "r", encoding="utf-8") as mf:
+        manifest = json.load(mf)
+
     restored = 0
     for item in manifest:
         src = snap_dir / item["backup_rel"]
         dst = REPO_ROOT / item["rel_path"]
         dst.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(src, dst)
+        with open(_win_long_path(src), "r", encoding="utf-8") as sf, open(
+            _win_long_path(dst), "w", encoding="utf-8"
+        ) as df:
+            df.write(sf.read())
         restored += 1
     return restored
 
@@ -338,7 +361,8 @@ def main() -> None:
     if args.apply and changed:
         snap_dir = create_backup([(f, orig) for f, orig, _, _ in changed])
         for md_file, _, updated, _ in changed:
-            md_file.write_text(updated, encoding="utf-8")
+            with open(_win_long_path(md_file), "w", encoding="utf-8") as out_note:
+                out_note.write(updated)
         print(f"Backup saved to: {snap_dir}")
         print(f"To roll back anytime: python scripts/link_kb_terms.py --rollback {snap_dir.name}")
 

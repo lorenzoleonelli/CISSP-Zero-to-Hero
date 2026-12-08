@@ -2,7 +2,7 @@
 
 1. What is the primary focus of internal assessments in security audits?
 
-<details> <summary>Show answer</summary> Internal assessments focus on evaluating security controls, policies, and practices **within an organization** to ensure compliance, identify weaknesses, and improve overall security posture. </details>
+<details> <summary>Show answer</summary> Internal assessments focus on evaluating [security controls](../terms/security-controls.md), policies, and practices **within an organization** to ensure compliance, identify weaknesses, and improve overall security posture. </details>
 
 2. What distinguishes external audits from internal audits?
 
@@ -16,7 +16,7 @@
 
 <details> <summary>Show answer</summary> The "location" factor considers where assets and operations are managed—**on-premises, in the cloud, or hybrid**—and ensures security controls are tailored to the specific environment and its associated risks. </details>
 
-5. What is vulnerability assessment in the context of security testing?
+5. What is vulnerability assessment in the context of [security testing](../terms/security-testing.md)?
 
 <details> <summary>Show answer</summary> Vulnerability assessment involves **identifying, classifying, and prioritizing vulnerabilities** in systems, networks, or applications, so that risks can be mitigated before exploitation by attackers. </details>
 
@@ -62,7 +62,7 @@
 
 16. How does account management contribute to security?
 
-<details> <summary>Show answer</summary> Account management ensures **user accounts are properly created, maintained, and removed** according to security policies, reducing the risk of unauthorized access. </details>
+<details> <summary>Show answer</summary> Account management ensures **user accounts are properly created, maintained, and removed** according to security policies, reducing the risk of [unauthorized access](../terms/unauthorized-access.md). </details>
 
 17. What role does management review and approval play in security processes?
 
@@ -104,7 +104,7 @@
 
 <details> <summary>Show answer</summary> Internal audits help organizations **assess their own security measures** and identify improvement areas, ensuring compliance with policies and identifying potential weaknesses. </details>
 
-27. What is an external security audit, and who conducts it?
+27. What is an external [security audit](../terms/security-audit.md), and who conducts it?
 
 <details> <summary>Show answer</summary> An external audit is conducted by an **independent third party** to evaluate security practices and ensure compliance with regulations or industry standards. </details>
 

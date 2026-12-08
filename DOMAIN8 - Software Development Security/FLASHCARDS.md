@@ -1,6 +1,6 @@
 ## Flashcards ##
 
-1. What is the Software Development Life Cycle (SDLC)?
+1. What is the [Software Development Life Cycle](../terms/software-development-life-cycle.md) (SDLC)?
 
 <details> <summary>Show answer</summary> The SDLC is a structured process used by organizations to design, develop, test, and deploy high-quality software. </details>
 
@@ -8,7 +8,7 @@
 
 <details> <summary>Show answer</summary> DevSecOps integrates security practices, tools, and responsibilities into every phase of the DevOps pipeline, from planning to deployment. </details>
 
-3. What is Threat Modeling?
+3. What is [Threat Modeling](../terms/threat-modeling.md)?
 
 <details> <summary>Show answer</summary> A structured process used to identify potential security threats and vulnerabilities in an application's design phase, and then define countermeasures. </details>
 
@@ -24,11 +24,11 @@
 
 <details> <summary>Show answer</summary> To convert special characters into a safe format before rendering them in a user's browser, primarily to prevent Cross-Site Scripting (XSS) attacks. </details>
 
-7. What is a SQL Injection attack?
+7. What is a [SQL Injection](../terms/sql-injection.md) attack?
 
 <details> <summary>Show answer</summary> An attack technique where malicious SQL code is inserted into input fields, allowing an attacker to manipulate or access the backend database. </details>
 
-8. What is a Buffer Overflow vulnerability?
+8. What is a [Buffer Overflow](../terms/buffer-overflow.md) vulnerability?
 
 <details> <summary>Show answer</summary> A condition where a program writes data beyond the boundaries of its allocated memory buffer, potentially overwriting adjacent memory and causing crashes or code execution. </details>
 
@@ -36,7 +36,7 @@
 
 <details> <summary>Show answer</summary> A race condition vulnerability where an attacker manipulates the state of a resource (like a file) between the time the system checks it and the time it uses it. </details>
 
-10. What is Static Application Security Testing (SAST)?
+10. What is Static [Application Security](../terms/application-security-appsec.md) Testing (SAST)?
 
 <details> <summary>Show answer</summary> A "white-box" testing methodology that analyzes an application's source code, byte code, or binary code without executing it to find security vulnerabilities. </details>
 
@@ -44,7 +44,7 @@
 
 <details> <summary>Show answer</summary> A "black-box" testing methodology that tests a running application from the outside, probing its inputs and outputs to find vulnerabilities just as an attacker would. </details>
 
-12. What is Fuzz Testing (Fuzzing)?
+12. What is [Fuzz Testing](../terms/fuzz-testing.md) (Fuzzing)?
 
 <details> <summary>Show answer</summary> A testing technique that involves providing invalid, unexpected, or random data (known as "fuzz") to an application's inputs to discover errors and security flaws. </details>
 
@@ -70,21 +70,21 @@
 
 18. What is Software Composition Analysis (SCA)?
 
-<details> <summary>Show answer</summary> An automated process that scans an application to identify all open-source components, their license types, and any known security vulnerabilities. </details>
+<details> <summary>Show answer</summary> An [automated process](../terms/automated-process.md) that scans an application to identify all open-source components, their license types, and any known security vulnerabilities. </details>
 
 19. What is the primary security concern with Application Programming Interfaces (APIs)?
 
 <details> <summary>Show answer</summary> Improper authorization and authentication, which can lead to attackers accessing or manipulating data they shouldn't be able to. </details>
 
-20. What is a Maintenance Hook or Backdoor?
+20. What is a [Maintenance Hook](../terms/maintenance-hook.md) or Backdoor?
 
-<details> <summary>Show answer</summary> An unauthorized or undocumented entry point left in a program by a developer, which can be exploited by an attacker for unauthorized access. </details>
+<details> <summary>Show answer</summary> An unauthorized or undocumented entry point left in a program by a developer, which can be exploited by an attacker for [unauthorized access](../terms/unauthorized-access.md). </details>
 
 21. What is Acceptance Testing?
 
 <details> <summary>Show answer</summary> The final phase of testing where the software is validated against the business requirements to determine if it meets the criteria for delivery. </details>
 
-22. What is the Principle of Least Privilege in secure coding?
+22. What is the Principle of [Least Privilege](../terms/least-privilege.md) in secure coding?
 
 <details> <summary>Show answer</summary> It dictates that a process or application should run with only the minimum access rights and permissions necessary to perform its specific task. </details>
 
@@ -120,11 +120,11 @@
 
 <details> <summary>Show answer</summary> Using unique, unpredictable anti-CSRF tokens for each session or state-changing request, which the server validates before executing the action. </details>
 
-31. What is Code Signing?
+31. What is [Code Signing](../terms/code-signing.md)?
 
 <details> <summary>Show answer</summary> The process of using a digital signature to confirm the identity of the software publisher and guarantee that the code has not been tampered with since it was signed. </details>
 
-32. What is Software Assurance (SA)?
+32. What is [Software Assurance](../terms/software-assurance.md) (SA)?
 
 <details> <summary>Show answer</summary> The level of confidence that software functions as intended and is free of vulnerabilities, whether intentionally or unintentionally introduced. </details>
 
@@ -132,7 +132,7 @@
 
 <details> <summary>Show answer</summary> A standardized, hardened configuration for an operating system or application that is applied to all new deployments to ensure a consistent and secure starting point. </details>
 
-34. What is Infrastructure as Code (IaC)?
+34. What is [Infrastructure as Code (IaC)](../terms/infrastructure-as-code-iac.md)?
 
 <details> <summary>Show answer</summary> The process of managing and provisioning infrastructure (networks, VMs, load balancers) through machine-readable definition files (code), rather than manual configuration. </details>
 
@@ -146,7 +146,7 @@
 
 37. What is a key security challenge with Containers?
 
-<details> <summary>Show answer</summary> Using base images that contain unpatched vulnerabilities, or misconfiguring container runtime permissions, which could allow an attacker to "escape" the container. </details>
+<details> <summary>Show answer</summary> Using base images that contain unpatched vulnerabilities, or misconfiguring [container runtime](../terms/container-runtime.md) permissions, which could allow an attacker to "escape" the container. </details>
 
 38. What is Code Obfuscation?
 
@@ -164,7 +164,7 @@
 
 <details> <summary>Show answer</summary> A document that maps security requirements to the corresponding design, code, and test cases to ensure all security needs are explicitly met and verified. </details>
 
-42. What is Software Supply Chain Security?
+42. What is Software [Supply Chain](../terms/supply-chain.md) Security?
 
 <details> <summary>Show answer</summary> The process of managing and securing the entire "chain" of components, libraries, and tools used to build and deliver software, from development to the end-user. </details>
 

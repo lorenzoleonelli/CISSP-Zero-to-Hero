@@ -8,37 +8,37 @@
 
 <details> <summary>Show answer</summary> Packet switching </details>
 
-3. A tool or service that filters incoming and outgoing network traffic based on predetermined security rules to block malicious content or unauthorized access.
+3. A tool or service that filters incoming and outgoing [network traffic](../terms/network-traffic.md) based on predetermined security rules to block malicious content or [unauthorized access](../terms/unauthorized-access.md).
 
 <details> <summary>Show answer</summary> Firewall </details>
 
-4. A process that disguises IP addresses in a network by replacing them with a single IP address, often used to enable multiple devices to share one public address.
+4. A process that disguises IP addresses in a network by replacing them with a single [IP address](../terms/ip-address.md), often used to enable multiple devices to share one public address.
 
 <details> <summary>Show answer</summary> Network Address Translation (NAT) </details>
 
 5. A remote access solution that creates an encrypted tunnel between the user and a private network over the internet.
 
-<details> <summary>Show answer</summary> Virtual Private Network (VPN) </details>
+<details> <summary>Show answer</summary> [Virtual Private Network (VPN)](../terms/virtual-private-network-vpn.md) </details>
 
-6. A security mechanism that detects and prevents unauthorized access to or from a private network using a set of predefined rules.
+6. A [security mechanism](../terms/security-mechanism.md) that detects and prevents unauthorized access to or from a private network using a set of predefined rules.
 
 <details> <summary>Show answer</summary> Intrusion Prevention System (IPS) </details>
 
 7. A central system that logs, aggregates, and analyzes security events and logs from multiple sources across the network for real-time threat detection.
 
-<details> <summary>Show answer</summary> Security Information and Event Management (SIEM) </details>
+<details> <summary>Show answer</summary> [Security Information and Event Management (SIEM)](../terms/security-information-and-event-management-siem.md) </details>
 
 8. An encryption method that ensures secure web communications by encrypting data between a client and a server.
 
-<details> <summary>Show answer</summary> Transport Layer Security (TLS) </details>
+<details> <summary>Show answer</summary> [Transport Layer](../terms/transport-layer.md) Security (TLS) </details>
 
-9. A security protocol suite used to authenticate and encrypt IP packets in a network, commonly used for creating secure VPN tunnels.
+9. A security [protocol suite](../terms/protocol-suite.md) used to authenticate and encrypt IP packets in a network, commonly used for creating secure VPN tunnels.
 
 <details> <summary>Show answer</summary> IPsec </details>
 
 10. A concept where no entity, internal or external, is automatically trusted, and verification is required at every stage of digital interaction.
 
-<details> <summary>Show answer</summary> Zero Trust Architecture </details>
+<details> <summary>Show answer</summary> [Zero Trust](../terms/zero-trust.md) Architecture </details>
 
 11. A model that defines how data is moved through layers, from the physical transmission of bits to application-level interactions.
 
@@ -76,7 +76,7 @@
 
 <details> <summary>Show answer</summary> Quality of Service (QoS) </details>
 
-20. A security policy mechanism that limits the number of failed login attempts to prevent brute-force attacks.
+20. A [security policy](../terms/security-policy.md) mechanism that limits the number of failed login attempts to prevent brute-force attacks.
 
 <details> <summary>Show answer</summary> Account lockout policy </details>
 
@@ -96,7 +96,7 @@
 
 <details> <summary>Show answer</summary> Network segmentation </details>
 
-25. A security architecture where access to network resources is granted based on the user's role and least privilege principle.
+25. A security architecture where access to network resources is granted based on the user's role and [least privilege](../terms/least-privilege.md) principle.
 
 <details> <summary>Show answer</summary> Role-Based Access Control (RBAC) </details>
 
@@ -106,11 +106,11 @@
 
 27. A database system that translates domain names into IP addresses so browsers can load internet resources.
 
-<details> <summary>Show answer</summary> Domain Name System (DNS) </details>
+<details> <summary>Show answer</summary> [Domain Name System (DNS)](../terms/domain-name-system-dns.md) </details>
 
 28. A network system that identifies unauthorized changes or malicious behavior in traffic but doesn’t actively block it.
 
-<details> <summary>Show answer</summary> Intrusion Detection System (IDS) </details>
+<details> <summary>Show answer</summary> [Intrusion Detection System (IDS)](../terms/intrusion-detection-system-ids.md) </details>
 
 29. A tool or appliance that filters web traffic based on URL categories, keywords, or content.
 
@@ -130,7 +130,7 @@
 
 33. A method used to analyze and identify malicious behavior through deviations from a baseline of normal activity.
 
-<details> <summary>Show answer</summary> Anomaly detection </details>
+<details> <summary>Show answer</summary> [Anomaly detection](../terms/anomaly-detection.md) </details>
 
 34. A wireless encryption protocol developed to address weaknesses in WEP, using TKIP and later AES.
 
@@ -142,11 +142,11 @@
 
 36. A frequency-hopping technique used in wireless communication to avoid interference and reduce eavesdropping.
 
-<details> <summary>Show answer</summary> Spread spectrum </details>
+<details> <summary>Show answer</summary> [Spread spectrum](../terms/spread-spectrum.md) </details>
 
 37. A method to establish a secure connection at the beginning of a communication session by exchanging cryptographic keys.
 
-<details> <summary>Show answer</summary> Handshake protocol </details>
+<details> <summary>Show answer</summary> [Handshake protocol](../terms/handshake-protocol.md) </details>
 
 38. A type of firewall that monitors the state of active connections and makes decisions based on the context of traffic.
 
@@ -174,7 +174,7 @@
 
 44. A protocol used for synchronizing clocks across computer systems over packet-switched networks.
 
-<details> <summary>Show answer</summary> Network Time Protocol (NTP) </details>
+<details> <summary>Show answer</summary> [Network Time Protocol](../terms/network-time-protocol.md) (NTP) </details>
 
 45. A method used to reduce delays in transmission by temporarily storing data closer to users or services.
 
