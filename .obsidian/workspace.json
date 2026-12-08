@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DOMAIN1 - Security Governance and Risk Management/1.L.2 Risk Matrix and Risk Register.md",
+                "file": "DOMAIN8 - Software Development Security/8.1 Understand and integrate security in the Software Development Life Cycle (SDLC).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "1.L.2 Risk Matrix and Risk Register"
+              "title": "8.1 Understand and integrate security in the Software Development Life Cycle (SDLC)"
             }
           }
         ]
@@ -172,7 +172,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "DOMAIN1 - Security Governance and Risk Management/1.L.2 Risk Matrix and Risk Register.md",
+                "file": "DOMAIN8 - Software Development Security/8.1 Understand and integrate security in the Software Development Life Cycle (SDLC).md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -203,6 +203,10 @@
   },
   "active": "2429fc5219c2396b",
   "lastOpenFiles": [
+    "DOMAIN1 - Security Governance and Risk Management/1.1 Understand, adhere to, and promote professional ethics.md",
+    "DOMAIN7 - Security Operations/7.15 Address personnel safety and security concerns.md",
+    "DOMAIN8 - Software Development Security/8.1 Understand and integrate security in the Software Development Life Cycle (SDLC).md",
+    "DOMAIN1 - Security Governance and Risk Management/1.L.2 Risk Matrix and Risk Register.md",
     "DOMAIN1 - Security Governance and Risk Management/1.L.1 Github as a learning tool.md",
     "SUMMARY.md",
     "DOMAIN6 - Security Assessment and Testing/6.4 Analyze test output and generate report.md",
@@ -228,10 +232,6 @@
     "scripts/output/backups/20261208_164716/files/DOMAIN2 - Asset Security",
     "scripts/Dictionary Scripts — Quick User Manual.txt",
     "terms/risk-management.md",
-    "terms/penetration-test.md",
-    "DOMAIN1 - Security Governance and Risk Management/1.4 Understand legal,regulatory,compliance issues that pertain to infosec in a holistic context.md",
-    "DOMAIN1 - Security Governance and Risk Management/1.3 Evaluate, apply, and sustain security governance principles.md",
-    "DOMAIN1 - Security Governance and Risk Management/1.2 Understand and apply security concepts.md",
     "scripts/output/backups/20261208_165252/blobs",
     "scripts/output/backups/20261208_165252",
     "scripts/output/backups/20261208_164716/files/DOMAIN1 - Security Governance and Risk Management",
