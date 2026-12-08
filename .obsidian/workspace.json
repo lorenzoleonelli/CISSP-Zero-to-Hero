@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "terms/threat-modeling.md",
+                "file": "DOMAIN3 - Security Architecture and Engineering/3.3 Select Controls based upon system security requirements.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "threat-modeling"
+              "title": "3.3 Select Controls based upon system security requirements"
             }
           }
         ]
@@ -172,7 +172,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "terms/threat-modeling.md",
+                "file": "DOMAIN3 - Security Architecture and Engineering/3.3 Select Controls based upon system security requirements.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -203,7 +203,14 @@
   },
   "active": "2429fc5219c2396b",
   "lastOpenFiles": [
+    "DOMAIN3 - Security Architecture and Engineering/3.2 Understand the fundamental concepts of security models (e.g. Biba, Star Model, Bell Lapadula).md",
     "DOMAIN3 - Security Architecture and Engineering/3.1 Research, implement, and manage engineering processes using secure design principles.md",
+    "DOMAIN2 - Asset Security/2.1 Identify and classify information and assets.md",
+    "DOMAIN4 - Communication and Network Security/4.1 Apply secure design principles in network architectures.md",
+    "DOMAIN5 - Identity and Access Management (IAM)/5.2 Design identification and authentication strategy (e.g. people, devices and services).md",
+    "DOMAIN5 - Identity and Access Management (IAM)/5.1 Control Physical and logical access to assets.md",
+    "DOMAIN5 - Identity and Access Management (IAM)/5.0 Preface.md",
+    "terms/threat-modeling.md",
     "terms/root-certificate.md",
     "terms/sql-injection.md",
     "terms/access-control.md",
@@ -224,13 +231,6 @@
     "scripts/output/backups/20261208_200238/blobs/3e5d0b286823763f.md",
     "scripts/output/backups/20261208_200238/blobs",
     "scripts/output/backups/20261208_200238",
-    "terms/chief-information-officer-cio.md",
-    "terms/allowlist.md",
-    "terms/threat-modeling.md",
-    "terms/zombies.md",
-    "terms/zero-day-exploit.md",
-    "terms/zero-day-attack.md",
-    "terms/zero-day.md",
     "scripts/raw_sources/sans_glossary.txt",
     "scripts/raw_sources/SANS_GlossaryofCyberSecurityTerms.txt",
     "scripts/output/backups/20261208_190444/blobs",
