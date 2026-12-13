@@ -18,7 +18,7 @@
 
 ## Practice What You Learn: The Exam Simulator 
 Looking to test your managerial mindset under realistic exam conditions? 
-While this repository serves as your comprehensive study guide and core knowledge base, you can test your knowledge on **[TheInfoSecVault.com](https://www.theinfosecvault.com)**—the official interactive simulator built for this curriculum. 
+While this repository serves as your comprehensive study guide and core knowledge base, you can test your knowledge on **[TheInfoSecVault.com](https://www.theinfosecvault.com)**—the interactive simulator built for this curriculum. 
 
 * **1,250+ Scenario-Based Questions:** Built specifically to mirror the 2027 (ISC)² Computerized Adaptive Testing (CAT) exam logic. 
 * **Analytics:** Automatically track your domain accuracy and pinpoint exactly where to focus your study time. 
@@ -53,6 +53,3 @@ To provide a comprehensive learning experience, each domain is divided into four
 If this content helped you, consider a small donation ☕  
 👉 [Donate here](https://www.paypal.com/donate/?business=lorenzoleonelli@hotmail.com&currency_code=USD&item_name=Support+CISSP+Zero+to+Hero&amount=3.50)
 
----
-
-`#cissp`, `#cybersecurity`, `#infosec`, `#cissp-study-guide`, `#isc2`, `#security-governance`, `#cloud-security`
