@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "DOMAIN4 - Communication and Network Security/4.1 Apply secure design principles in network architectures.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "4.1 Apply secure design principles in network architectures"
             }
           }
         ]
@@ -172,7 +172,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "README.md",
+                "file": "DOMAIN4 - Communication and Network Security/4.1 Apply secure design principles in network architectures.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -201,8 +201,11 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "44e57a75713881b5",
+  "active": "2429fc5219c2396b",
   "lastOpenFiles": [
+    "DOMAIN3 - Security Architecture and Engineering/3.Q.1 Easy Questions.md",
+    "DOMAIN2 - Asset Security/2.Q.1 Easy Questions.md",
+    "README.md",
     "scripts/output/backups/20261208_165252/blobs/c9c2875149900f38.md",
     "scripts/output/backups/20261208_164716/files/DOMAIN1 - Security Governance and Risk Management/1.9 Understand and apply risk management concepts.md",
     "DOMAIN1 - Security Governance and Risk Management/1.9 Understand and apply risk management concepts.md",
@@ -226,9 +229,6 @@
     "DOMAIN2 - Asset Security/2.1 Identify and classify information and assets.md",
     "DOMAIN3 - Security Architecture and Engineering/3.4 Understand Security Capabilities of Information Systems (e.g., memory protection, Trusted Platform Module, ...).md",
     "DOMAIN3 - Security Architecture and Engineering/3.3 Select Controls based upon system security requirements.md",
-    "README.md",
-    "DOMAIN5 - Identity and Access Management (IAM)/5.2 Design identification and authentication strategy (e.g. people, devices and services).md",
-    "DOMAIN5 - Identity and Access Management (IAM)/5.1 Control Physical and logical access to assets.md",
     "scripts/output/backups/20261208_200238/blobs",
     "scripts/output/backups/20261208_200238",
     "scripts/raw_sources/sans_glossary.txt",
