@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DOMAIN2 - Asset Security/2.D.2 Mobile wallets (e.g., Apple Pay, Google Pay) - tokenization in action.md",
+                "file": "DOMAIN2 - Asset Security/2.L.1 Media Sanitization, Crypto-Shredding & Legal Hold Lab.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2.D.2 Mobile wallets (e.g., Apple Pay, Google Pay) - tokenization in action"
+              "title": "2.L.1 Media Sanitization, Crypto-Shredding & Legal Hold Lab"
             }
           }
         ]
@@ -172,7 +172,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "DOMAIN2 - Asset Security/2.D.2 Mobile wallets (e.g., Apple Pay, Google Pay) - tokenization in action.md",
+                "file": "DOMAIN2 - Asset Security/2.L.1 Media Sanitization, Crypto-Shredding & Legal Hold Lab.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -203,8 +203,11 @@
   },
   "active": "2429fc5219c2396b",
   "lastOpenFiles": [
-    "DOMAIN2 - Asset Security/2.6 Determine data security controls and compliance requirements.md",
+    "DOMAIN2 - Asset Security/2.L.2 Privacy Engineering.md",
+    "DOMAIN2 - Asset Security/2.L.1 Media Sanitization, Crypto-Shredding & Legal Hold Lab.md",
+    "DOMAIN2 - Asset Security/2.D.3 Digital Rights Management.md",
     "DOMAIN2 - Asset Security/2.D.2 Mobile wallets (e.g., Apple Pay, Google Pay) - tokenization in action.md",
+    "DOMAIN2 - Asset Security/2.6 Determine data security controls and compliance requirements.md",
     "DOMAIN2 - Asset Security/2.D.1 Mastering Configuration Management.md",
     "DOMAIN2 - Asset Security/2.Q.1 Easy Questions.md",
     "DOMAIN4 - Communication and Network Security/4.Q.1 Easy Questions.md",
@@ -226,9 +229,6 @@
     "DOMAIN3 - Security Architecture and Engineering/3.2 Understand the fundamental concepts of security models (e.g. Biba, Star Model, Bell Lapadula).md",
     "DOMAIN1 - Security Governance and Risk Management/1.1 Understand, adhere to, and promote professional ethics.md",
     "DOMAIN2 - Asset Security/FLASHCARDS.md",
-    "DOMAIN3 - Security Architecture and Engineering/FLASHCARDS.md",
-    "DOMAIN3 - Security Architecture and Engineering/3.1 Research, implement, and manage engineering processes using secure design principles.md",
-    "DOMAIN4 - Communication and Network Security/4.4 Securing AI Data in Motion and Intelligent Network Defense.md",
     "scripts/output/backups/20261208_200238/blobs",
     "scripts/output/backups/20261208_200238",
     "scripts/raw_sources/sans_glossary.txt",
