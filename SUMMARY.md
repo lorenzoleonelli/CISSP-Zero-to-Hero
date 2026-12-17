@@ -40,8 +40,6 @@
 
 - [1.Q.1 Easy Questions](DOMAIN1%20-%20Security%20Governance%20and%20Risk%20Management/1.Q.1%20Easy%20Questions.md)
 
-- [1.Q.2 Hard Questions](DOMAIN1%20-%20Security%20Governance%20and%20Risk%20Management/1.Q.2%20Hard%20Questions.md)
-
 - [1.S.1 Scenario 1](DOMAIN1%20-%20Security%20Governance%20and%20Risk%20Management/1.S.1%20Scenario%201.html)
 
 - [FLASHCARDS](DOMAIN1%20-%20Security%20Governance%20and%20Risk%20Management/FLASHCARDS.md)
@@ -68,8 +66,6 @@
 - [2.D.3 Digital Rights Management](DOMAIN2%20-%20Asset%20Security/2.D.3%20Digital%20Rights%20Management.md)
 
 - [2.Q.1 Easy Questions](DOMAIN2%20-%20Asset%20Security/2.Q.1%20Easy%20Questions.md)
-
-- [2.Q.2 Hard Questions](DOMAIN2%20-%20Asset%20Security/2.Q.2%20Hard%20Questions.md)
 
 - [FLASHCARDS](DOMAIN2%20-%20Asset%20Security/FLASHCARDS.md)
 
@@ -109,8 +105,6 @@
 
 - [3.Q.1 Easy Questions](DOMAIN3%20-%20Security%20Architecture%20and%20Engineering/3.Q.1%20Easy%20Questions.md)
 
-- [3.Q.2 Hard Questions](DOMAIN3%20-%20Security%20Architecture%20and%20Engineering/3.Q.2%20Hard%20Questions.md)
-
 - [FLASHCARDS](DOMAIN3%20-%20Security%20Architecture%20and%20Engineering/FLASHCARDS.md)
 
 ---
@@ -136,8 +130,6 @@
 - [4.L.3 Locking Down RDP - Expert-Level Setup, Ports, Authentication & Monitoring](DOMAIN4%20-%20Communication%20and%20Network%20Security/4.L.3%20Locking%20Down%20RDP%20-%20Expert-Level%20Setup,%20Ports,%20Authentication%20&%20Monitoring.md)
 
 - [4.Q.1 Easy Questions](DOMAIN4%20-%20Communication%20and%20Network%20Security/4.Q.1%20Easy%20Questions.md)
-
-- [4.Q.2 Hard Questions](DOMAIN4%20-%20Communication%20and%20Network%20Security/4.Q.2%20Hard%20Questions.md)
 
 - [FLASHCARDS](DOMAIN4%20-%20Communication%20and%20Network%20Security/FLASHCARDS.md)
 
@@ -167,8 +159,6 @@
 
 - [5.Q.1 Easy Questions](DOMAIN5%20-%20Identity%20and%20Access%20Management%20(IAM)/5.Q.1%20Easy%20Questions.md)
 
-- [5.Q.2 Hard Questions](DOMAIN5%20-%20Identity%20and%20Access%20Management%20(IAM)/5.Q.2%20Hard%20Questions.md)
-
 - [FLASHCARDS](DOMAIN5%20-%20Identity%20and%20Access%20Management%20(IAM)/FLASHCARDS.md)
 
 ---
@@ -192,8 +182,6 @@
 - [6.D.2 The Hidden Diary of Hackers - Understanding CVEs](DOMAIN6%20-%20Security%20Assessment%20and%20Testing/6.D.2%20The%20Hidden%20Diary%20of%20Hackers%20-%20Understanding%20CVEs.md)
 
 - [6.Q.1 Easy Questions](DOMAIN6%20-%20Security%20Assessment%20and%20Testing/6.Q.1%20Easy%20Questions.md)
-
-- [6.Q.2 Hard Questions](DOMAIN6%20-%20Security%20Assessment%20and%20Testing/6.Q.2%20Hard%20Questions.md)
 
 - [FLASHCARDS](DOMAIN6%20-%20Security%20Assessment%20and%20Testing/FLASHCARDS.md)
 
@@ -235,8 +223,6 @@
 
 - [7.Q.1 Easy Questions](DOMAIN7%20-%20Security%20Operations/7.Q.1%20Easy%20Questions.md)
 
-- [7.Q.2 Hard Questions](DOMAIN7%20-%20Security%20Operations/7.Q.2%20Hard%20Questions.md)
-
 - [FLASHCARDS](DOMAIN7%20-%20Security%20Operations/FLASHCARDS.md)
 
 ---
@@ -258,8 +244,6 @@
 - [8.D.1 Databases Basics](DOMAIN8%20-%20Software%20Development%20Security/8.D.1%20Databases%20Basics.md)
 
 - [8.Q.1 Easy Questions](DOMAIN8%20-%20Software%20Development%20Security/8.Q.1%20Easy%20Questions.md)
-
-- [8.Q.2 Hard Questions](DOMAIN8%20-%20Software%20Development%20Security/8.Q.2%20Hard%20Questions.md)
 
 - [FLASHCARDS](DOMAIN8%20-%20Software%20Development%20Security/FLASHCARDS.md)
 
