@@ -137,7 +137,7 @@
 
 - [5.0 Preface](DOMAIN5%20-%20Identity%20and%20Access%20Management%20(IAM)/5.0%20Preface.md)
 
-- [5.1 Control Physical and logical access to assets](DOMAIN5%20-%20Identity%20and%20Access%20Management%20(IAM)/5.1%20Control%20Physical%20and%20logical%20access%20to%20assets.md)
+- [5.1 Manage Physical and logical access to assets](DOMAIN5%20-%20Identity%20and%20Access%20Management%20(IAM)/5.1%20Manage%20Physical%20and%20logical%20access%20to%20assets.md)
 
 - [5.2 Design identification and authentication strategy (e.g. people, devices and services)](DOMAIN5%20-%20Identity%20and%20Access%20Management%20(IAM)/5.2%20Design%20identification%20and%20authentication%20strategy%20(e.g.%20people,%20devices%20and%20services).md)
 
