@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/resource_negotiation
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), built-in data management capabilities that provide the necessary support functions, such as operations management, workflow integration, security, governance, support for additional processing models, and controls for multi-tenant environments, providing higher availability and lower latency applications.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "Built-in data management capabilities that provide the necessary support functions, such as operations management, workflow integration, security, governance, support for additional processing models, and controls for multi-tenant environments, providing higher availability and lower latency applications."
 > Link: https://csrc.nist.gov/glossary/term/resource_negotiation

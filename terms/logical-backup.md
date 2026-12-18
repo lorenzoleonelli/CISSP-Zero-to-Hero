@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/logical_backup
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-86), a copy of the directories and files of a logical volume.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
 > "A copy of the directories and files of a logical volume."
 > Link: https://csrc.nist.gov/glossary/term/logical_backup

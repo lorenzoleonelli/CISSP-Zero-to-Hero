@@ -20,10 +20,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), the lowest security level supported by a system at a particular time or in a particular environment. (Compare: system high.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "The lowest security level supported by a system at a particular time or in a particular environment. (Compare: system high.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

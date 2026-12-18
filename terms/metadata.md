@@ -66,10 +66,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/metadata_implicit
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-150, NIST SP 800-53 Rev. 4), information describing the characteristics of data including, for example, structural metadata describing data structures (e.g., data format, syntax, and semantics) and descriptive metadata describing data contents (e.g., information security labels).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-150, NIST SP 800-53 Rev. 4)
 > "Information describing the characteristics of data including, for example, structural metadata describing data structures (e.g., data format, syntax, and semantics) and descriptive metadata describing data contents (e.g., information security labels)."
 > Link: https://csrc.nist.gov/glossary/term/metadata

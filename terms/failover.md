@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/failover
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4), the capability to switch over automatically (typically without human intervention or warning) to a redundant or standby information system upon the failure or abnormal termination of the previously active system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4)
 > "The capability to switch over automatically (typically without human intervention or warning) to a redundant or standby information system upon the failure or abnormal termination of the previously active system."
 > Link: https://csrc.nist.gov/glossary/term/failover

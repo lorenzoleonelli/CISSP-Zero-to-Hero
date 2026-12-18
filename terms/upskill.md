@@ -16,10 +16,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, to provide someone, such as an employee, with more advanced skills through additional education and training.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "To provide someone, such as an employee, with more advanced skills through additional education and training."
 > Link: https://www.cisa.gov/

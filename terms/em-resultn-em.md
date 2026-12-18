@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/resultn
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-20), block of data representing Plaintext n, if encryption state, or Ciphertext n, if decryption state.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-20)
 > "Block of data representing Plaintext n, if encryption state, or Ciphertext n, if decryption state"
 > Link: https://csrc.nist.gov/glossary/term/resultn

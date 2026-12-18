@@ -31,10 +31,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/test
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-137), a type of assessment method that is characterized by the process of exercising one or more assessment objects under specified conditions to compare actual with expected behavior, the results of which are used to support the determination of security control effectiveness over time.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-137)
 > "A type of assessment method that is characterized by the process of exercising one or more assessment objects under specified conditions to compare actual with expected behavior, the results of which are used to support the determination of security control effectiveness over time."
 > Link: https://csrc.nist.gov/glossary/term/test

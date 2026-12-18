@@ -35,10 +35,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (FIPS 201-3), an individual who possesses an issued PIV Card. Per IETF RFC 4949, 1. (I) An entity to whom or to which a card has been issued. Usage: Usually refers to a living human being, but might refer (a) to a position (see: billet, role) in an organization or (b) to an automated process. (Compare: user.) 2. (O) /SET/ "The holder of a valid payment card account and user of software supporting electronic commerce." [SET2] A cardholder is issued a payment card by an issuer. SET ensures that in the cardholder's interactions with merchants, the payment card account information remains confidential. [SET1].
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
 > "An individual who possesses an issued PIV Card."
 > Link: https://csrc.nist.gov/glossary/term/cardholder

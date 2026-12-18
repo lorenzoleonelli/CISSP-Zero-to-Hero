@@ -30,10 +30,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, separation of duties is the principle of splitting privileges among multiple individuals or systems. Per IETF RFC 4949 (Informational / Cross-reference), the practice of dividing the steps in a system process among different individual entities (i.e., different users or different roles) so as to prevent a single entity acting alone from being able to subvert the process. Usage: a.k.a. "separation of privilege". (See: administrative security, dual control.).
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Separation of duties is the principle of splitting privileges among multiple individuals or systems."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

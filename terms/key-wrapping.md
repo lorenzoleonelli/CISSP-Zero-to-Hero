@@ -58,10 +58,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_wrapping
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8547), a method of protecting secret keying material (along with associated integrity information) that provides both confidentiality and integrity protection when using symmetric-key algorithms.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8547)
 > "A method of protecting secret keying material (along with associated integrity information) that provides both confidentiality and integrity protection when using symmetric-key algorithms."
 > Link: https://csrc.nist.gov/glossary/term/key_wrapping

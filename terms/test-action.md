@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/test_action
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7692), the action to be performed based on the response to a particular question. Examples of test actions are asking another question or calculating a result.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7692)
 > "The action to be performed based on the response to a particular question. Examples of test actions are asking another question or calculating a result."
 > Link: https://csrc.nist.gov/glossary/term/test_action

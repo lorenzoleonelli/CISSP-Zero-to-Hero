@@ -28,10 +28,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/threat_information
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-137), analytical insights into trends, technologies, or tactics of an adversarial nature affecting information systems security.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-137)
 > "Analytical insights into trends, technologies, or tactics of an adversarial nature affecting information systems security."
 > Link: https://csrc.nist.gov/glossary/term/threat_information

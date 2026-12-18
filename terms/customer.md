@@ -32,10 +32,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/customer
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), organization or person that receives a product.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "Organization or person that receives a product."
 > Link: https://csrc.nist.gov/glossary/term/customer

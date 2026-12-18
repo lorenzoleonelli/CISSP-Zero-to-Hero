@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/host_operating_system
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-125), in a hosted virtualization solution, the OS that the hypervisor runs on top of.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-125)
 > "In a hosted virtualization solution, the OS that the hypervisor runs on top of."
 > Link: https://csrc.nist.gov/glossary/term/host_operating_system

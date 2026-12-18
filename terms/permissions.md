@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/permissions
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202, NISTIR 8301), allowable user actions (e.g., read, write, execute).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202, NISTIR 8301)
 > "Allowable user actions (e.g., read, write, execute)."
 > Link: https://csrc.nist.gov/glossary/term/permissions

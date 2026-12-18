@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/runs_test
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 6390, NISTIR 6483), the purpose of the runs test is to determine whether the number of runs of ones and zeros of various lengths is as expected for a random sequence. In particular, this test determines whether the oscillation between such substrings is too fast or too slow.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 6390, NISTIR 6483)
 > "The purpose of the runs test is to determine whether the number of runs of ones and zeros of various lengths is as expected for a random sequence. In particular, this test determines whether the oscillation between such substrings is too fast or too slow."
 > Link: https://csrc.nist.gov/glossary/term/runs_test

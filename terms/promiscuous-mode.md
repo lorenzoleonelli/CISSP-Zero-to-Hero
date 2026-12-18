@@ -19,10 +19,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, when a machine reads all packets off the network, regardless of who they are addressed to. This is used by network administrators to diagnose network problems, but also by unsavory characters who are trying to eavesdrop on network traffic (which might contain passwords or other information).
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "When a machine reads all packets off the network, regardless of who they are addressed to. This is used by network administrators to diagnose network problems, but also by unsavory characters who are trying to eavesdrop on network traffic (which might contain passwords or other information)."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

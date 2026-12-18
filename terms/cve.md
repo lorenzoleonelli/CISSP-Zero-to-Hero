@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cve
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-21B), a dictionary of common names for publicly known information system vulnerabilities.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-21B)
 > "A dictionary of common names for publicly known information system vulnerabilities."
 > Link: https://csrc.nist.gov/glossary/term/cve

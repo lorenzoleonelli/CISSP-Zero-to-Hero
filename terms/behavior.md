@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/behavior
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), the way that an entity functions as an action, reaction, or interaction.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "The way that an entity functions as an action, reaction, or interaction."
 > Link: https://csrc.nist.gov/glossary/term/behavior

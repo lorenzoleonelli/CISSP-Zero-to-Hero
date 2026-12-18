@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/tmovs
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-20), tDEA Modes of Operation Validation System.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-20)
 > "TDEA Modes of Operation Validation System"
 > Link: https://csrc.nist.gov/glossary/term/tmovs

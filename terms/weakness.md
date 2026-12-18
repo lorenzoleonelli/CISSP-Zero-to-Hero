@@ -19,10 +19,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a shortcoming or imperfection in software code, design, architecture, or deployment that, under proper conditions, could become a vulnerability or contribute to the introduction of vulnerabilities.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A shortcoming or imperfection in software code, design, architecture, or deployment that, under proper conditions, could become a vulnerability or contribute to the introduction of vulnerabilities."
 > Link: https://www.cisa.gov/

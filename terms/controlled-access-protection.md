@@ -23,10 +23,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Other / Non-security term), /TCSEC/ The level of evaluation criteria for a C2 computer system. Tutorial: The major features of the C2 level are individual accountability, audit, access control, and object reuse.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
 > "/TCSEC/ The level of evaluation criteria for a C2 computer system. Tutorial: The major features of the C2 level are individual accountability, audit, access control, and object reuse."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

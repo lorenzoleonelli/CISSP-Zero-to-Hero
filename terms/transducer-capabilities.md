@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/transducer_capabilities
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8228), capabilities that provide the ability for computing devices to interact directly with physical entities of interest. The two types of transducer capabilities are sensing and actuating.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8228)
 > "Capabilities that provide the ability for computing devices to interact directly with physical entities of interest. The two types of transducer capabilities are sensing and actuating."
 > Link: https://csrc.nist.gov/glossary/term/transducer_capabilities

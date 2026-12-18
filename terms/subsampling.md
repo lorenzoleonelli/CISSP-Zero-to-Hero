@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/subsampling
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-226), an algorithmic strategy where the query output is computed using only a fraction of the original data, selected at random.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-226)
 > "An algorithmic strategy where the query output is computed using only a fraction of the original data, selected at random."
 > Link: https://csrc.nist.gov/glossary/term/subsampling

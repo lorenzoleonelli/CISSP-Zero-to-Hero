@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/data_processing_ecosystem
 ---
 
-## Summary
-Per NIST CSRC (NIST Privacy Framework Version 1.0), the complex and interconnected relationships among entities involved in creating or deploying systems, products, or services or any components that process data.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST Privacy Framework Version 1.0)
 > "The complex and interconnected relationships among entities involved in creating or deploying systems, products, or services or any components that process data."
 > Link: https://csrc.nist.gov/glossary/term/data_processing_ecosystem

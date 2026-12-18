@@ -18,10 +18,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Normative / Defined term), "Cryptography engineered into an equipment or system whose basic function is not cryptographic." [C4009].
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
 > ""Cryptography engineered into an equipment or system whose basic function is not cryptographic." [C4009]"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

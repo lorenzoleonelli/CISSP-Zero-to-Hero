@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/intermittent_ad_hoc_connection
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-47 Rev. 1), a needs-based connection initiated for a specific time or purpose after which the connection is terminated. Intermittent connections are most often made via virtual connection.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-47 Rev. 1)
 > "A needs-based connection initiated for a specific time or purpose after which the connection is terminated. Intermittent connections are most often made via virtual connection."
 > Link: https://csrc.nist.gov/glossary/term/intermittent_ad_hoc_connection

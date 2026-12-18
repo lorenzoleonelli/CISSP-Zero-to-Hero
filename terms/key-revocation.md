@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_revocation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 3), a function in the lifecycle of keying material; a process whereby a notice is made available to affected entities that keying material should be removed from operational use prior to the end of the established cryptoperiod of that keying material.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 3)
 > "A function in the lifecycle of keying material; a process whereby a notice is made available to affected entities that keying material should be removed from operational use prior to the end of the established cryptoperiod of that keying material."
 > Link: https://csrc.nist.gov/glossary/term/key_revocation

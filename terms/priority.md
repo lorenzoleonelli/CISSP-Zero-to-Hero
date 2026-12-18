@@ -22,10 +22,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), /information system/ Precedence for processing an event or data object, determined by security importance or other factors. (See: precedence.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "/information system/ Precedence for processing an event or data object, determined by security importance or other factors. (See: precedence.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

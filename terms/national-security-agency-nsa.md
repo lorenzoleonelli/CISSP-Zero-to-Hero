@@ -37,10 +37,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per CISA, an intelligence agency of the United States Department of Defense responsible for global monitoring, collection, and processing of information for foreign intelligence and counterintelligence purposes, as well as protecting U.S. communications networks and information systems. Per IETF RFC 4949 (Normative / Defined term), a U.S. DoD organization that has primary U.S. Government responsibility for INFOSEC standards for classified information and for sensitive unclassified information handled by national security systems. (See: FORTEZZA, KEA, MISSI, national security system, NIAP, NIST, SKIPJACK.).
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "An intelligence agency of the United States Department of Defense responsible for global monitoring, collection, and processing of information for foreign intelligence and counterintelligence purposes, as well as protecting U.S. communications networks and information systems."
 > Link: https://www.cisa.gov/

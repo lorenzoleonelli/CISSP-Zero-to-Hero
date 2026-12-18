@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ata
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-88 Rev. 1), magnetic media interface specification. Also known as “IDE” –IntegratedDrive Electronics.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-88 Rev. 1)
 > "Magnetic media interface specification. Also known as “IDE” –IntegratedDrive Electronics."
 > Link: https://csrc.nist.gov/glossary/term/ata

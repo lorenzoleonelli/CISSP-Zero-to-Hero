@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/level_1
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8212), the risk management level that addresses overall risk strategy, policies, and procedures for the entire organization. Also refers to any element that is meant to be evaluated by Level 1 personnel.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8212)
 > "The risk management level that addresses overall risk strategy, policies, and procedures for the entire organization. Also refers to any element that is meant to be evaluated by Level 1 personnel."
 > Link: https://csrc.nist.gov/glossary/term/level_1

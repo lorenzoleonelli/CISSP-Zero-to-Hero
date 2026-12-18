@@ -23,10 +23,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Other / Non-security term), a PKI operated by the U.S. Government's General Services Administration in cooperation with industry partners. (See: CAM.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
 > "A PKI operated by the U.S. Government's General Services Administration in cooperation with industry partners. (See: CAM.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

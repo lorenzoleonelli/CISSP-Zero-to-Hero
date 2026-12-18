@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/controls
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4), policies, procedures, guidelines, practices, or organizational structures that manage security, privacy, and other risks.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
 > "Policies, procedures, guidelines, practices, or organizational structures that manage security, privacy, and other risks."
 > Link: https://csrc.nist.gov/glossary/term/controls

@@ -14,7 +14,7 @@ related_terms:
 - security-controls
 - privacy
 - negative-control-security
-- monitoring
+- continuous-monitoring
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/continuous_monitoring_program
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-37 Rev. 2), a program established to collect information in accordance with preestablished metrics, utilizing information readily available in part through implemented security controls. Note: Privacy and security continuous monitoring strategies and programs can be the same or different strategies and programs.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2)
 > "A program established to collect information in accordance with preestablished metrics, utilizing information readily available in part through implemented security controls. Note: Privacy and security continuous monitoring strategies and programs can be the same or different strategies and programs."
 > Link: https://csrc.nist.gov/glossary/term/continuous_monitoring_program
@@ -37,4 +33,4 @@ Per NIST CSRC (NIST SP 800-37 Rev. 2), a program established to collect informat
 - [security-controls](security-controls.md)
 - [privacy](privacy.md)
 - [negative-control-security](negative-control-security.md)
-- [monitoring](monitoring.md)
+- [continuous-monitoring](continuous-monitoring.md)

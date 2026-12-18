@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/commit_chain
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8301), a scheme that enables the off-chain processing of transactions by one or more operators with on-chain state update commitments that do not contain per-transaction data.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8301)
 > "A scheme that enables the off-chain processing of transactions by one or more operators with on-chain state update commitments that do not contain per-transaction data."
 > Link: https://csrc.nist.gov/glossary/term/commit_chain

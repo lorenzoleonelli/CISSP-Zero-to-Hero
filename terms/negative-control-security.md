@@ -34,10 +34,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), passive form of security monitoring where a specified action or event triggers an alarm; a lack of information indicates the item being monitored is secure.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "Passive form of security monitoring where a specified action or event triggers an alarm; a lack of information indicates the item being monitored is secure."
 > Link: https://csrc.nist.gov/glossary/term/negative_control

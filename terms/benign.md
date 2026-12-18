@@ -21,10 +21,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949, 1. (N) /COMSEC/ "Condition of cryptographic data [such] that [the data] cannot be compromised by human access [to the data]." [C4009] 2. (O) /COMPUSEC/ See: secondary definition under "trust".
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949
 > "1. (N) /COMSEC/ "Condition of cryptographic data [such] that [the data] cannot be compromised by human access [to the data]." [C4009] 2. (O) /COMPUSEC/ See: secondary definition under "trust"."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

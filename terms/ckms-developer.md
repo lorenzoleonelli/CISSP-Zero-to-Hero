@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ckms_developer
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), the entity that assembles a CKMS as designed by the CKMS designer.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "The entity that assembles a CKMS as designed by the CKMS designer."
 > Link: https://csrc.nist.gov/glossary/term/ckms_developer

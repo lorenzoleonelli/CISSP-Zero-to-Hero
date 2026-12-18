@@ -25,10 +25,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), any hardware, software, or firmware that is used to implement an FCKMS. Per IETF RFC 4949, see: system component.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "Any hardware, software, or firmware that is used to implement an FCKMS."
 > Link: https://csrc.nist.gov/glossary/term/fckms_component

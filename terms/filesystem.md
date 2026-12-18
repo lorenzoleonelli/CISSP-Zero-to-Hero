@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/filesystem
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-72), a software mechanism that defines the way that files are named, stored, organized, and accessed on logical volumes of partitioned memory.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-72)
 > "A software mechanism that defines the way that files are named, stored, organized, and accessed on logical volumes of partitioned memory."
 > Link: https://csrc.nist.gov/glossary/term/filesystem

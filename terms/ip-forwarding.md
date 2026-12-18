@@ -18,10 +18,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, iP forwarding is an Operating System option that allows a host to act as a router. A system that has more than 1 network interface card must have IP forwarding turned on in order for the system to be able to act as a router.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "IP forwarding is an Operating System option that allows a host to act as a router. A system that has more than 1 network interface card must have IP forwarding turned on in order for the system to be able to act as a router."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/container_runtime
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-190), the environment for each container; comprised of binaries coordinating multiple operating system components that isolate resources and resource usage for running containers.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-190)
 > "The environment for each container; comprised of binaries coordinating multiple operating system components that isolate resources and resource usage for running containers."
 > Link: https://csrc.nist.gov/glossary/term/container_runtime

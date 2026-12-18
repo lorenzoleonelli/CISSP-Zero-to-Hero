@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/exercise_briefing
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-84), material that is presented to participants during an exercise to outline the exercise’s agenda, objectives, scenario, and other relevant information.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-84)
 > "Material that is presented to participants during an exercise to outline the exercise’s agenda, objectives, scenario, and other relevant information."
 > Link: https://csrc.nist.gov/glossary/term/exercise_briefing

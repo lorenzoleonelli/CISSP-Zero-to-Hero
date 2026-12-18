@@ -38,10 +38,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/vrf
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-161, NISTIR 7622), confirmation, through the provision of objective evidence, that specified requirements have been fulfilled (e.g., an entity’s requirements have been correctly defined, or an entity’s attributes have been correctly presented; or a procedure or function performs as intended and leads to the expected outcome).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-161, NISTIR 7622)
 > "Confirmation, through the provision of objective evidence, that specified requirements have been fulfilled (e.g., an entity’s requirements have been correctly defined, or an entity’s attributes have been correctly presented; or a procedure or function performs as intended and leads to the expected outcome)."
 > Link: https://csrc.nist.gov/glossary/term/vrf

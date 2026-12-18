@@ -13,10 +13,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, broadcasting from one host to a given set of hosts.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Broadcasting from one host to a given set of hosts."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

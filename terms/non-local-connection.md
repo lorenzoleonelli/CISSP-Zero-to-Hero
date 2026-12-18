@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/non_local_connection
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8183, NISTIR 8183 Rev. 1), a connection to the manufacturing system affording the user access to system resources and system functionality while physically not present.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8183, NISTIR 8183 Rev. 1)
 > "A connection to the manufacturing system affording the user access to system resources and system functionality while physically not present."
 > Link: https://csrc.nist.gov/glossary/term/non_local_connection

@@ -50,10 +50,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/public_key_cryptography
 ---
 
-## Summary
-Per NIST CSRC (FIPS 204), cryptography that uses two separate keys to exchange data — one to encrypt or digitally sign the data and one to decrypt the data or verify the digital signature. Also known as public-key cryptography.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 204)
 > "Cryptography that uses two separate keys to exchange data — one to encrypt or digitally sign the data and one to decrypt the data or verify the digital signature. Also known as public-key cryptography."
 > Link: https://csrc.nist.gov/glossary/term/public_key_cryptography

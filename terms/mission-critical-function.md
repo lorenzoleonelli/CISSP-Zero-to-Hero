@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/mission_critical_function
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), any function that, if compromised, would degrade the system effectiveness in achieving the core mission for which it was designed.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "Any function that, if compromised, would degrade the system effectiveness in achieving the core mission for which it was designed."
 > Link: https://csrc.nist.gov/glossary/term/mission_critical_function

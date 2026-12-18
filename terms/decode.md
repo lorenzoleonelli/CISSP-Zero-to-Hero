@@ -29,10 +29,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per CISA, to convert encoded text to plain text by means of a code. Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), convert encoded data back to its original form of representation. Per IETF RFC 4949, 1. (I) Convert encoded data back to its original form of representation. (Compare: decrypt.) 2. (D) Synonym for "decrypt". Deprecated Definition: Encoding is not usually meant to conceal meaning. Therefore, IDOCs SHOULD NOT use this term as a synonym for "decrypt", because that would mix concepts in a potentially misleading way.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "To convert encoded text to plain text by means of a code."
 > Link: https://www.cisa.gov/

@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/data_use_agreement
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8053), executed agreement between a data provider and a data recipient that specifies the terms under which the data can be used.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8053)
 > "executed agreement between a data provider and a data recipient that specifies the terms under which the data can be used."
 > Link: https://csrc.nist.gov/glossary/term/data_use_agreement

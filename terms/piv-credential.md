@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/piv_credential
 ---
 
-## Summary
-Per NIST CSRC (FIPS 201-3), a credential that authoritatively binds an identity (and, optionally, additional attributes) to the authenticated cardholder that is issued, managed, and used in accordance with the PIV standards. These credentials include public key certificates stored on a PIV Card as well as other authenticators bound to a PIV identity account as derived PIV credentials.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
 > "A credential that authoritatively binds an identity (and, optionally, additional attributes) to the authenticated cardholder that is issued, managed, and used in accordance with the PIV standards. These credentials include public key certificates stored on a PIV Card as well as other authenticators bound to a PIV identity account as derived PIV credentials."
 > Link: https://csrc.nist.gov/glossary/term/piv_credential

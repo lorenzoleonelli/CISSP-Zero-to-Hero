@@ -13,10 +13,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/information_security_continuous_monitoring_iscm_strategy
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-137A), a strategy that establishes an ISCM program.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-137A)
 > "A strategy that establishes an ISCM program."
 > Link: https://csrc.nist.gov/glossary/term/information_security_continuous_monitoring_iscm_strategy

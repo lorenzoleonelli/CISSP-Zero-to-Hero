@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/third_party_testing
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), independent testing by an organization that was not involved in the design and implementation of the object being tested (e.g., a system or device) and is not intended as the eventual user of that object.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "Independent testing by an organization that was not involved in the design and implementation of the object being tested (e.g., a system or device) and is not intended as the eventual user of that object."
 > Link: https://csrc.nist.gov/glossary/term/third_party_testing

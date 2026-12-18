@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/bluetooth
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-101 Rev. 1), a wireless protocol that allows two similarly equipped devices to communicate with each other within a short distance (e.g., 30 ft.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1)
 > "A wireless protocol that allows two similarly equipped devices to communicate with each other within a short distance (e.g., 30 ft.)."
 > Link: https://csrc.nist.gov/glossary/term/bluetooth

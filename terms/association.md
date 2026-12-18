@@ -33,10 +33,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 2, NIST SP 800-57 Part 1 Rev. 3), a relationship for a particular purpose. For example, a key is associated with the application or process for which it will be used. Per IETF RFC 4949 (Informational / Cross-reference), a cooperative relationship between system entities, usually for the purpose of transferring information between them. (See: security association.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 2, NIST SP 800-57 Part 1 Rev. 3)
 > "A relationship for a particular purpose. For example, a key is associated with the application or process for which it will be used."
 > Link: https://csrc.nist.gov/glossary/term/association

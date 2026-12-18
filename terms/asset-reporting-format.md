@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/asset_reporting_format
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-128), sCAP data model for expressing the transport format of information about assets (components) and the relationships between assets and reports.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-128)
 > "SCAP data model for expressing the transport format of information about assets (components) and the relationships between assets and reports."
 > Link: https://csrc.nist.gov/glossary/term/asset_reporting_format

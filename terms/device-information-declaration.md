@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/device_information_declaration
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8350), a trusted digital assertion with information about the IoT device, such as the identity or certificate of the device owner and possibly the identities or certificates of any other entities that the device owner has authorized to onboard the device on its behalf.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8350)
 > "A trusted digital assertion with information about the IoT device, such as the identity or certificate of the device owner and possibly the identities or certificates of any other entities that the device owner has authorized to onboard the device on its behalf."
 > Link: https://csrc.nist.gov/glossary/term/device_information_declaration

@@ -28,10 +28,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), see: Internet Corporation for Assigned Names and Numbers.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "See: Internet Corporation for Assigned Names and Numbers."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

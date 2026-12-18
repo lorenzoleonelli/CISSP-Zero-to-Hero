@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/tta_supplied_info
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-102), additional information that is included in the timestamped_data by a TTA during the generation of a timestamp_signature.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-102)
 > "Additional information that is included in the timestamped_data by a TTA during the generation of a timestamp_signature."
 > Link: https://csrc.nist.gov/glossary/term/tta_supplied_info

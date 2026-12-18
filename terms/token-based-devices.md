@@ -18,10 +18,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, a token-based device is triggered by the time of day, so every minute the password changes, requiring the user to have the token with them when they log in.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A token-based device is triggered by the time of day, so every minute the password changes, requiring the user to have the token with them when they log in."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

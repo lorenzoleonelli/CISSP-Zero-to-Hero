@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/tw_s
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38F), the output of the wrapping function for TKW applied to the string S.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38F)
 > "The output of the wrapping function for TKW applied to the string S."
 > Link: https://csrc.nist.gov/glossary/term/tw_s

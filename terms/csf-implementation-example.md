@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/csf_implementation_example
 ---
 
-## Summary
-Per NIST CSRC (NIST Cybersecurity Framework 2.0), a concise, action-oriented, notional illustration of a way to help achieve a CSF Core outcome.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST Cybersecurity Framework 2.0)
 > "A concise, action-oriented, notional illustration of a way to help achieve a CSF Core outcome."
 > Link: https://csrc.nist.gov/glossary/term/csf_implementation_example

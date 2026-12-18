@@ -25,10 +25,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), the private extension defined by PKIX for X.509 certificates to indicate "how to access CA information and services for the issuer of the certificate in which the extension appears. Information and services may include on-line validation services and CA policy data." [R3280] (See: private extension.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "The private extension defined by PKIX for X.509 certificates to indicate "how to access CA information and services for the issuer of the certificate in which the extension appears. Information and services may include on-line validation services and CA policy data." [R3280] (See: private extension.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

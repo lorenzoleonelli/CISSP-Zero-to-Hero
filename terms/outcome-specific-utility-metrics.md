@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/outcome_specific_utility_metrics
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-226), a way of measuring the utility of data for answering a specific question or class of questions.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-226)
 > "A way of measuring the utility of data for answering a specific question or class of questions."
 > Link: https://csrc.nist.gov/glossary/term/outcome_specific_utility_metrics

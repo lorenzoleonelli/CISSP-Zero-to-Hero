@@ -24,7 +24,11 @@ summary: 'Per SANS, data exchanged between an HTTP server and a browser (a clien
   attacks during the establishment of a security association. 3. (D) /access control/
   Synonym for "capability token" or "ticket". Deprecated Definition: IDOCs SHOULD
   NOT use this term with definition 3; that would duplicate the meaning of better-
-  established terms and mix concepts in a potentially misleading way.'
+  established terms and mix concepts in a potentially misleading way. Per Huntress,
+  cookie is a small text file stored on a user’s browser by a website to remember
+  information such as login details, preferences, and browsing activity. Cookies enable
+  websites to recognize returning users, maintain sessions, and personalize experiences,
+  while also supporting analytics and targeted advertising.'
 aliases: []
 related_terms:
 - server
@@ -60,12 +64,11 @@ sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: Huntress
+  ref: Huntress Cybersecurity 101
+  url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 ---
 
-## Summary
-Per SANS, data exchanged between an HTTP server and a browser (a client of the server) to store state information on the client side and retrieve it later for server use. An HTTP server, when sending data to a client, may send along a cookie, which the client retains after the HTTP connection closes. A server can use this mechanism to maintain persistent client-side state information for HTTP-based applications, retrieving the state information in later connections. Per NIST CSRC (NIST IR 8459), a piece of state information supplied by a web server to a browser that is temporarily stored and returned to the server on any subsequent visits or requests. Per IETF RFC 4949, 1. (I) /HTTP/ Data exchanged between an HTTP server and a browser (a client of the server) to store state information on the client side and retrieve it later for server use. Tutorial: An HTTP server, when sending data to a client, may send along a cookie, which the client retains after the HTTP connection closes. A server can use this mechanism to maintain persistent client-side state information for HTTP-based applications, retrieving the state information in later connections. A cookie may include a description of the range of URLs for which the state is valid. Future requests made by the client in that range will also send the current value of the cookie to the server. Cookies can be used to generate profiles of web usage habits, and thus may infringe on personal privacy. 2. (I) /IPsec/ Data objects exchanged by ISAKMP to prevent certain denial-of-service attacks during the establishment of a security association. 3. (D) /access control/ Synonym for "capability token" or "ticket". Deprecated Definition: IDOCs SHOULD NOT use this term with definition 3; that would duplicate the meaning of better- established terms and mix concepts in a potentially misleading way.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Data exchanged between an HTTP server and a browser (a client of the server) to store state information on the client side and retrieve it later for server use. An HTTP server, when sending data to a client, may send along a cookie, which the client retains after the HTTP connection closes. A server can use this mechanism to maintain persistent client-side state information for HTTP-based applications, retrieving the state information in later connections."
 > Link: https://www.sans.org/security-resources/glossary-of-terms
@@ -93,6 +96,10 @@ Per SANS, data exchanged between an HTTP server and a browser (a client of the s
 ### IETF RFC 4949 — IETF RFC 4949
 > "1. (I) /HTTP/ Data exchanged between an HTTP server and a browser (a client of the server) to store state information on the client side and retrieve it later for server use. Tutorial: An HTTP server, when sending data to a client, may send along a cookie, which the client retains after the HTTP connection closes. A server can use this mechanism to maintain persistent client-side state information for HTTP-based applications, retrieving the state information in later connections. A cookie may include a description of the range of URLs for which the state is valid. Future requests made by the client in that range will also send the current value of the cookie to the server. Cookies can be used to generate profiles of web usage habits, and thus may infringe on personal privacy. 2. (I) /IPsec/ Data objects exchanged by ISAKMP to prevent certain denial-of-service attacks during the establishment of a security association. 3. (D) /access control/ Synonym for "capability token" or "ticket". Deprecated Definition: IDOCs SHOULD NOT use this term with definition 3; that would duplicate the meaning of better- established terms and mix concepts in a potentially misleading way."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
+
+### Huntress — Huntress Cybersecurity 101
+> "Cookie is a small text file stored on a user’s browser by a website to remember information such as login details, preferences, and browsing activity. Cookies enable websites to recognize returning users, maintain sessions, and personalize experiences, while also supporting analytics and targeted advertising."
+> Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
 - [server](server.md)

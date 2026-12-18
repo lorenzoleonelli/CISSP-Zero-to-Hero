@@ -37,10 +37,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/training
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-50r1), instruction or learning activity to enhance the employee’s capacity to perform specific job functions and tasks by focusing on skills, concepts, knowledge, and attitudes related to performing a job. It is designed to change what employees know and how they work.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-50r1)
 > "Instruction or learning activity to enhance the employee’s capacity to perform specific job functions and tasks by focusing on skills, concepts, knowledge, and attitudes related to performing a job. It is designed to change what employees know and how they work."
 > Link: https://csrc.nist.gov/glossary/term/training

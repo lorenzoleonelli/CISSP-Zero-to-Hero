@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/detailed_assessment
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8212), an assessment that contains all the elements (critical and non-critical) for a given breadth.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8212)
 > "An assessment that contains all the elements (critical and non-critical) for a given breadth."
 > Link: https://csrc.nist.gov/glossary/term/detailed_assessment

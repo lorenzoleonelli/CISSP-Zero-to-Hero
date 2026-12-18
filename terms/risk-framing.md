@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/risk_framing
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1), risk framing is the set of assumptions, constraints, risk tolerances, and priorities/trade-offs that shape an organization’s approach for managing risk.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1)
 > "Risk framing is the set of assumptions, constraints, risk tolerances, and priorities/trade-offs that shape an organization’s approach for managing risk."
 > Link: https://csrc.nist.gov/glossary/term/risk_framing

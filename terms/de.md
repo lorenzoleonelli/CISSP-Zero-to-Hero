@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/de
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-37 Rev. 2), develop and implement the appropriate activities to identify the occurrence of a cybersecurity event.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2)
 > "Develop and implement the appropriate activities to identify the occurrence of a cybersecurity event."
 > Link: https://csrc.nist.gov/glossary/term/de

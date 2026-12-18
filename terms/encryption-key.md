@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/encryption_key
 ---
 
-## Summary
-Per NIST CSRC (FIPS 203), a cryptographic key that is used with a PKE in order to encrypt plaintexts into ciphertexts. The encryption key can be made public.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 203)
 > "A cryptographic key that is used with a PKE in order to encrypt plaintexts into ciphertexts. The encryption key can be made public."
 > Link: https://csrc.nist.gov/glossary/term/encryption_key

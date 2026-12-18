@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/array
 ---
 
-## Summary
-Per NIST CSRC (FIPS 197), a fixed-size data structure that stores a collection of elements, where each element is identified by its integer index or indices.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 197)
 > "A fixed-size data structure that stores a collection of elements, where each element is identified by its integer index or indices."
 > Link: https://csrc.nist.gov/glossary/term/array

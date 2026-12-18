@@ -49,10 +49,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (FIPS 201-3), the process of providing sufficient information (e.g., identity history, credentials, documents) to establish an identity. Per IETF RFC 4949 (Informational / Cross-reference), a process that vets and verifies the information that is used to establish the identity of a system entity. (See: registration.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
 > "The process of providing sufficient information (e.g., identity history, credentials, documents) to establish an identity."
 > Link: https://csrc.nist.gov/glossary/term/identity_proofing

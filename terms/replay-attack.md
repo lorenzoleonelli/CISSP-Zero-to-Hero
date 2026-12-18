@@ -38,10 +38,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4), an attack in which the attacker is able to replay previously captured messages between a legitimate claimant and a verifier to masquerade as that claimant to the verifier or vice versa. Per IETF RFC 4949 (Informational / Cross-reference), an attack in which a valid data transmission is maliciously or fraudulently repeated, either by the originator or by a third party who intercepts the data and retransmits it, possibly as part of a masquerade attack. (See: active wiretapping, fresh, liveness, nonce. Compare: indirect attack, reflection attack.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
 > "An attack in which the attacker is able to replay previously captured messages between a legitimate claimant and a verifier to masquerade as that claimant to the verifier or vice versa."
 > Link: https://csrc.nist.gov/glossary/term/replay_attack

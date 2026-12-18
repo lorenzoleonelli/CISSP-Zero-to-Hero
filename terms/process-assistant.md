@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/process_assistant
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), an individual who provides support for the proofing process but does not support decision-making or risk-based evaluation (e.g., translation, transcription, or accessibility support).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
 > "An individual who provides support for the proofing process but does not support decision-making or risk-based evaluation (e.g., translation, transcription, or accessibility support)."
 > Link: https://csrc.nist.gov/glossary/term/process_assistant

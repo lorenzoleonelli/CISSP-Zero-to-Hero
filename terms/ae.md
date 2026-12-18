@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ae
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38D), the function of GCM in which the plaintext is encrypted into the ciphertext, and an authentication tag is generated on the AAD and the ciphertext.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38D)
 > "The function of GCM in which the plaintext is encrypted into the ciphertext, and an authentication tag is generated on the AAD and the ciphertext."
 > Link: https://csrc.nist.gov/glossary/term/ae

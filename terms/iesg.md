@@ -25,10 +25,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), see: Internet Engineering Steering Group.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "See: Internet Engineering Steering Group."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

@@ -20,10 +20,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), the act or process by which a digital certificate, that a CA has designated for revocation but not yet listed on a CRL, is returned to the valid state.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "The act or process by which a digital certificate, that a CA has designated for revocation but not yet listed on a CRL, is returned to the valid state."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

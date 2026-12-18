@@ -13,10 +13,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/alphabet
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90B), a finite set of two or more symbols.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90B)
 > "A finite set of two or more symbols."
 > Link: https://csrc.nist.gov/glossary/term/alphabet

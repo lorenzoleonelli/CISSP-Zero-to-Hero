@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/enhanced_messaging_service
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7250, NISTIR 7387), an improved message system for GSM mobile phones allowing picture, sound, animation and text elements to be conveyed through one or more concatenated SMS messages.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7250, NISTIR 7387)
 > "an improved message system for GSM mobile phones allowing picture, sound, animation and text elements to be conveyed through one or more concatenated SMS messages."
 > Link: https://csrc.nist.gov/glossary/term/ems

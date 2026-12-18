@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/read_only_memory
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-88r2), a pre-recorded ISM that can only be read from and not written to.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-88r2)
 > "A pre-recorded ISM that can only be read from and not written to."
 > Link: https://csrc.nist.gov/glossary/term/read_only_memory

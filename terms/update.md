@@ -34,10 +34,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-15B), new, improved, or fixed software, which replaces older versions of the same software. For example, updating an operating system brings it up-to-date with the latest drivers, system utilities, and security software. The software publisher often provides updates free of charge. Per IETF RFC 4949, see: "certificate update" and "key update".
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-15B)
 > "New, improved, or fixed software, which replaces older versions of the same software. For example, updating an operating system brings it up-to-date with the latest drivers, system utilities, and security software. The software publisher often provides updates free of charge."
 > Link: https://csrc.nist.gov/glossary/term/update

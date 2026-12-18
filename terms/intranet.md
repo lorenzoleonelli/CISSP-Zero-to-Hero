@@ -26,10 +26,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, a computer network, especially one based on Internet technology, that an organization uses for its own internal, and usually private, purposes and that is closed to outsiders. Per IETF RFC 4949 (Informational / Cross-reference), a computer network, especially one based on Internet technology, that an organization uses for its own internal (and usually private) purposes and that is closed to outsiders. (See: extranet, VPN.).
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A computer network, especially one based on Internet technology, that an organization uses for its own internal, and usually private, purposes and that is closed to outsiders."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

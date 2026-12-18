@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_inventory
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 5), information about each key that does not include the key itself (e.g., the key owner, key type, algorithm, application and expiration date).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 5)
 > "Information about each key that does not include the key itself (e.g., the key owner, key type, algorithm, application and expiration date)."
 > Link: https://csrc.nist.gov/glossary/term/key_inventory

@@ -13,7 +13,7 @@ related_terms:
 - ip-address
 - threat
 - detection
-- prevention
+- fraud-prevention
 - access-control
 - monitoring
 - login
@@ -25,10 +25,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a method of determining the geographic location of a device based on its IP address. GeoIP is used for threat detection, fraud prevention, access control, and monitoring suspicious login activity.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A method of determining the geographic location of a device based on its IP address. GeoIP is used for threat detection, fraud prevention, access control, and monitoring suspicious login activity."
 > Link: https://www.cisa.gov/
@@ -38,7 +34,7 @@ Per CISA, a method of determining the geographic location of a device based on i
 - [ip-address](ip-address.md)
 - [threat](threat.md)
 - [detection](detection.md)
-- [prevention](prevention.md)
+- [fraud-prevention](fraud-prevention.md)
 - [access-control](access-control.md)
 - [monitoring](monitoring.md)
 - [login](login.md)

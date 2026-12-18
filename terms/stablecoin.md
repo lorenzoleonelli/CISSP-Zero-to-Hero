@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/stablecoin
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8408), a cryptocurrency token that is a fungible unit of financial value pegged to a currency, some other asset, or index. It can be traded directly between parties and converted to other currencies or the pegged asset.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8408)
 > "A cryptocurrency token that is a fungible unit of financial value pegged to a currency, some other asset, or index. It can be traded directly between parties and converted to other currencies or the pegged asset."
 > Link: https://csrc.nist.gov/glossary/term/stablecoin

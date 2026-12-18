@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/identity_api
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4), a protected API that is accessed by an RP to retrieve the attributes of a specific subscriber.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
 > "A protected API that is accessed by an RP to retrieve the attributes of a specific subscriber."
 > Link: https://csrc.nist.gov/glossary/term/identity_api

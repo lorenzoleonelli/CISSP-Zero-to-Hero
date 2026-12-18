@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/engineered_team
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), the individuals on the systems engineering team with security responsibilities, systems security engineers that are part of the systems engineering team, or a combination thereof.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "The individuals on the systems engineering team with security responsibilities, systems security engineers that are part of the systems engineering team, or a combination thereof."
 > Link: https://csrc.nist.gov/glossary/term/engineered_team

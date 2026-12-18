@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/network_layer_onboarding
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8350), consists of the actions required to provide an IoT device with the network credentials (and possibly other information) it needs to connect securely to a network.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8350)
 > "Consists of the actions required to provide an IoT device with the network credentials (and possibly other information) it needs to connect securely to a network."
 > Link: https://csrc.nist.gov/glossary/term/network_layer_onboarding

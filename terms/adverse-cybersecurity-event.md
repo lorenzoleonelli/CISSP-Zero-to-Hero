@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/adverse_cybersecurity_event
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-61r3), any event with a potentially negative impact on cybersecurity.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-61r3)
 > "Any event with a potentially negative impact on cybersecurity."
 > Link: https://csrc.nist.gov/glossary/term/adverse_cybersecurity_event

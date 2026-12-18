@@ -60,10 +60,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8427), a measure of the randomness or uncertainty of a random variable. Per IETF RFC 4949, 1. (I) An information-theoretic measure (usually stated as a number of bits) of the amount of uncertainty that an attacker faces to determine the value of a secret. [SP63] (See: strength.) Example: If a password is said to contain at least 20 bits of entropy, that means that it must be as hard to find the password as to guess a 20-bit random number. 2. (I) An information-theoretic measure (usually stated as a number of bits) of the amount of information in a message; i.e., the minimum number of bits needed to encode all possible meanings of that message. [Schn] (See: uncertainty.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8427)
 > "A measure of the randomness or uncertainty of a random variable."
 > Link: https://csrc.nist.gov/glossary/term/entropy

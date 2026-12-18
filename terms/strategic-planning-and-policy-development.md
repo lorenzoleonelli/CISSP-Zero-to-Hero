@@ -18,10 +18,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, in the NICE Framework, cybersecurity work where a person: Applies knowledge of priorities to define an entity.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "In the NICE Framework, cybersecurity work where a person: Applies knowledge of priorities to define an entity."
 > Link: https://www.cisa.gov/

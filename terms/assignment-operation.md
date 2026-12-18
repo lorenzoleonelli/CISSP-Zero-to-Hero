@@ -28,10 +28,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/assignment_operation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53A Rev. 5), see organization-defined parameters&nbsp;and selection operation.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53A Rev. 5)
 > "See organization-defined parameters&nbsp;and selection operation."
 > Link: https://csrc.nist.gov/glossary/term/assignment_operation

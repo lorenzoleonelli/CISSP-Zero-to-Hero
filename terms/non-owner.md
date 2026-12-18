@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/non_owner
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8278r1), an OLIR produced by anyone other than the owner of the Reference Document.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8278r1)
 > "An OLIR produced by anyone other than the owner of the Reference Document."
 > Link: https://csrc.nist.gov/glossary/term/non_owner

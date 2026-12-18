@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/media_gateway
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-58), the interface between circuit switched networks and IP network. Media gateways handle analog/digital conversion, call origination and reception, and quality improvement functions such as compression or echo cancellation.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-58)
 > "the interface between circuit switched networks and IP network. Media gateways handle analog/digital conversion, call origination and reception, and quality improvement functions such as compression or echo cancellation."
 > Link: https://csrc.nist.gov/glossary/term/media_gateway

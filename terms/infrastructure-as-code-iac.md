@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/infrastructure_as_code
 ---
 
-## Summary
-Per CISA, a DevOps practice that manages and provisions IT infrastructure using machine-readable configuration files instead of physical hardware setup or manual console clicking. Per NIST CSRC (NIST SP 800-172), the process of managing and provisioning an organization’s IT infrastructure using machine-readable configuration files, rather than employing physical hardware configuration or interactive configuration tools.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A DevOps practice that manages and provisions IT infrastructure using machine-readable configuration files instead of physical hardware setup or manual console clicking."
 > Link: https://www.cisa.gov/

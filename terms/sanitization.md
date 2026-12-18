@@ -64,10 +64,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/sanitization
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-171r3), actions taken to render data written on media unrecoverable by ordinary and — for some forms of sanitization — extraordinary means.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-171r3)
 > "Actions taken to render data written on media unrecoverable by ordinary and — for some forms of sanitization — extraordinary means."
 > Link: https://csrc.nist.gov/glossary/term/sanitization

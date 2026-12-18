@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/telecommunications
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-59), the term 'telecommunications' means the transmission, between or among points specified by the user, of information of the user's choosing, without change in the form or content of the information as sent and received.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-59)
 > "The term 'telecommunications' means the transmission, between or among points specified by the user, of information of the user's choosing, without change in the form or content of the information as sent and received."
 > Link: https://csrc.nist.gov/glossary/term/telecommunications

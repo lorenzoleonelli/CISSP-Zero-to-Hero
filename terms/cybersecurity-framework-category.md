@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cybersecurity_framework_category
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-37 Rev. 2), the subdivision of a Function into groups of cybersecurity outcomes, closely tied to programmatic needs and particular activities.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2)
 > "The subdivision of a Function into groups of cybersecurity outcomes, closely tied to programmatic needs and particular activities."
 > Link: https://csrc.nist.gov/glossary/term/cybersecurity_framework_category

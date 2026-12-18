@@ -31,10 +31,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ap
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-121 Rev. 2, NIST SP 800-48 Rev. 1, NIST SP 800-121 Rev. 1), a device that logically connects wireless client devices operating in infrastructure to one another and provides access to a distribution system, if connected, which is typically an organization’s enterprise wired network.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-121 Rev. 2, NIST SP 800-48 Rev. 1, NIST SP 800-121 Rev. 1)
 > "A device that logically connects wireless client devices operating in infrastructure to one another and provides access to a distribution system, if connected, which is typically an organization’s enterprise wired network."
 > Link: https://csrc.nist.gov/glossary/term/access_point

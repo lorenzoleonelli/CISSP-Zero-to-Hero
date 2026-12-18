@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/global_structure_global_value
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-22 Rev. 1a), a structure/value that is available by all routines in the test code.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "A structure/value that is available by all routines in the test code."
 > Link: https://csrc.nist.gov/glossary/term/global_structure_global_value

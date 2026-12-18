@@ -18,10 +18,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a NICE Framework category consisting of specialty areas providing leadership, management, direction, and/or development and advocacy so that all individuals and the organization may effectively conduct cybersecurity work.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A NICE Framework category consisting of specialty areas providing leadership, management, direction, and/or development and advocacy so that all individuals and the organization may effectively conduct cybersecurity work."
 > Link: https://www.cisa.gov/

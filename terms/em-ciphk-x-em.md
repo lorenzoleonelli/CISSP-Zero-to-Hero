@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ciph_kx
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38A), the forward cipher function of the block cipher algorithm under the key K applied to the data block X.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38A)
 > "The forward cipher function of the block cipher algorithm under the key K applied to the data block X."
 > Link: https://csrc.nist.gov/glossary/term/ciph_kx

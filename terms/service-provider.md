@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/service_provider
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D), a provider of basic services or value-added services for operation of a network; generally refers to public carriers and other commercial enterprises.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D)
 > "A provider of basic services or value-added services for operation of a network; generally refers to public carriers and other commercial enterprises."
 > Link: https://csrc.nist.gov/glossary/term/service_provider

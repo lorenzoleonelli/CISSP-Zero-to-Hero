@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/abbreviated_dialing_numbers
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7250, NISTIR 7387), phone book entries kept on the SIM.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7250, NISTIR 7387)
 > "phone book entries kept on the SIM."
 > Link: https://csrc.nist.gov/glossary/term/abbreviated_dialing_numbers

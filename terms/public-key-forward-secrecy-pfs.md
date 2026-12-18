@@ -44,10 +44,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, for a key agreement protocol based on asymmetric cryptography, the property that ensures that a session key derived from a set of long-term public and private keys will not be compromised if one of the private keys is compromised in the future. Per NIST CSRC (NIST SP 800-77), an option available during quick mode that causes a new shared secret to be created through a Diffie-Hellman exchange for each IPsec SA. Per IETF RFC 4949 (Informational / Cross-reference), for a key-agreement protocol based on asymmetric cryptography, the property that ensures that a session key derived from a set of long-term public and private keys will not be compromised if one of the private keys is compromised in the future. (See: Usage note and other discussion under "perfect forward secrecy".).
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "For a key agreement protocol based on asymmetric cryptography, the property that ensures that a session key derived from a set of long-term public and private keys will not be compromised if one of the private keys is compromised in the future."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

@@ -27,10 +27,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/z_uppercase
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56A Rev. 2), a shared secret (represented as a byte string) that is used to derive secret keying material using a key derivation method.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56A Rev. 2)
 > "A shared secret (represented as a byte string) that is used to derive secret keying material using a key derivation method."
 > Link: https://csrc.nist.gov/glossary/term/z_uppercase

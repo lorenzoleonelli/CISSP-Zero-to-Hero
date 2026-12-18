@@ -28,10 +28,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), see: Domain Keys Identified Mail.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "See: Domain Keys Identified Mail."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

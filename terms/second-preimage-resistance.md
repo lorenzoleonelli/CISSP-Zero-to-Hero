@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/second_preimage_resistance
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-106), an expected property of a cryptographic hash function whereby it is computationally infeasible to find a second preimage of a known message digest, See “Second preimage”.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-106)
 > "An expected property of a cryptographic hash function whereby it is computationally infeasible to find a second preimage of a known message digest, See “Second preimage”."
 > Link: https://csrc.nist.gov/glossary/term/second_preimage_resistance

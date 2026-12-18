@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ccb
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-128), a group of qualified people with responsibility for the process of regulating and approving changes to hardware, firmware, software, and documentation throughout the development and operational life cycle of an information system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-128)
 > "A group of qualified people with responsibility for the process of regulating and approving changes to hardware, firmware, software, and documentation throughout the development and operational life cycle of an information system."
 > Link: https://csrc.nist.gov/glossary/term/ccb

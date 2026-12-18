@@ -23,10 +23,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Normative / Defined term), a mechanism for distributing notices of certificate revocations; uses a tree of hash results that is signed by the tree's issuer. Offers an alternative to issuing a CRL, but is not supported in X.509. (See: certificate status responder.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
 > "A mechanism for distributing notices of certificate revocations; uses a tree of hash results that is signed by the tree's issuer. Offers an alternative to issuing a CRL, but is not supported in X.509. (See: certificate status responder.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

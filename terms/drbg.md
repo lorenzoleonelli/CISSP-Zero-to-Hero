@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/drbg
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90A Rev. 1), an RBG that includes a DRBG mechanism and (at least initially) has access to a randomness source. The DRBG produces a sequence of bits from a secret initial value called a seed, along with other possible inputs. A DRBG is often called a Pseudorandom Number (or Bit) Generator. Contrast with NRBG.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90A Rev. 1)
 > "An RBG that includes a DRBG mechanism and (at least initially) has access to a randomness source. The DRBG produces a sequence of bits from a secret initial value called a seed, along with other possible inputs. A DRBG is often called a Pseudorandom Number (or Bit) Generator. Contrast with NRBG."
 > Link: https://csrc.nist.gov/glossary/term/drbg

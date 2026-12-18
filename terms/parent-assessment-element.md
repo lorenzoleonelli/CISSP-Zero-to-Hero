@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/parent_assessment_element
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-137A), the assessment element in a prior process step from which the current element was derived.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-137A)
 > "The assessment element in a prior process step from which the current element was derived."
 > Link: https://csrc.nist.gov/glossary/term/parent_assessment_element

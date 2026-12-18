@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/supplier_declaration_of_conformity
 ---
 
-## Summary
-Per NIST CSRC (Cybersecurity Labeling for Consumer IoT Products), declaration where the conformity assessment activity is performed by the person or organization that provides the ‘object’ (such as product, process, management system, person or body) and the supplier provides written confidence of conformity.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (Cybersecurity Labeling for Consumer IoT Products)
 > "Declaration where the conformity assessment activity is performed by the person or organization that provides the ‘object’ (such as product, process, management system, person or body) and the supplier provides written confidence of conformity."
 > Link: https://csrc.nist.gov/glossary/term/supplier_declaration_of_conformity

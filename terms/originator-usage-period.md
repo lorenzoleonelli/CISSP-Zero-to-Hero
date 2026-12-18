@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/originator_usage_period
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 5), the period of time in the cryptoperiod of a key during which cryptographic protection may be applied to data using that key.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 5)
 > "The period of time in the cryptoperiod of a key during which cryptographic protection may be applied to data using that key."
 > Link: https://csrc.nist.gov/glossary/term/originator_usage_period

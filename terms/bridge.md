@@ -28,10 +28,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, a product that connects a local area network (LAN) to another local area network that uses the same protocol (for example, Ethernet or token ring). Per IETF RFC 4949 (Informational / Cross-reference), a gateway for traffic flowing at OSIRM Layer 2 between two networks (usually two LANs). (Compare: bridge CA, router.).
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A product that connects a local area network (LAN) to another local area network that uses the same protocol (for example, Ethernet or token ring)."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

@@ -38,10 +38,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/non_discretionary_access_control
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53 Rev. 4), a means of restricting access to objects based on the sensitivity (as represented by a security label) of the information contained in the objects and the formal authorization (i.e., clearance, formal access approvals, and need-to-know) of subjects to access information of such sensitivity. Mandatory Access Control is a type of nondiscretionary access control.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
 > "A means of restricting access to objects based on the sensitivity (as represented by a security label) of the information contained in the objects and the formal authorization (i.e., clearance, formal access approvals, and need-to-know) of subjects to access information of such sensitivity. Mandatory Access Control is a type of nondiscretionary access control."
 > Link: https://csrc.nist.gov/glossary/term/non_discretionary_access_control

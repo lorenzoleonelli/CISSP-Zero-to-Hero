@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cyber_threat_intelligence
 ---
 
-## Summary
-Per CISA, the collecting, processing, organizing, and analyzing data into actionable information that relates to capabilities, opportunities, actions, and intent of adversaries in the cyber domain to meet a specific requirement determined by and informing decision-makers.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The collecting, processing, organizing, and analyzing data into actionable information that relates to capabilities, opportunities, actions, and intent of adversaries in the cyber domain to meet a specific requirement determined by and informing decision-makers."
 > Link: https://www.cisa.gov/

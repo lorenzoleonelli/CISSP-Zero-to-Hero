@@ -32,10 +32,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), result of measures used to obfuscate message externals to resist traffic analysis. Per IETF RFC 4949 (Normative / Defined term), "Concealing or altering of characteristic communications patterns to hide information that could be of value to an adversary." [C4009] (See: operations security, traffic-flow confidentiality, TRANSEC.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Result of measures used to obfuscate message externals to resist traffic analysis."
 > Link: https://csrc.nist.gov/glossary/term/communications_cover

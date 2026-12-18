@@ -32,10 +32,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/identity_management_system
 ---
 
-## Summary
-Per NIST CSRC (FIPS 201-3), one or more systems or applications that manage the identity proofing, registration, and issuance processes.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
 > "One or more systems or applications that manage the identity proofing, registration, and issuance processes."
 > Link: https://csrc.nist.gov/glossary/term/identity_management_system

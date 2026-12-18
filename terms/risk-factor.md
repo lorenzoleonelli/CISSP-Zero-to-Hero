@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/risk_factor
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1), a characteristic used in a risk model as an input for determining the level of risk in a risk assessment.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1)
 > "A characteristic used in a risk model as an input for determining the level of risk in a risk assessment."
 > Link: https://csrc.nist.gov/glossary/term/risk_factor

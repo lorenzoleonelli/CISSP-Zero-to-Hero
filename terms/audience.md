@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/audience
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8523), the application or system that is meant to receive an assertion.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8523)
 > "The application or system that is meant to receive an assertion."
 > Link: https://csrc.nist.gov/glossary/term/audience

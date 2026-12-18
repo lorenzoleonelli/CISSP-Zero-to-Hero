@@ -61,10 +61,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, a person responsible for enforcement or administration of the security policy that applies to the system. Per NIST CSRC (NIST SP 800-63-4), an authentication process by which one account and its authenticators are used to access multiple applications in a seamless manner, generally implemented with a federation protocol. Per IETF RFC 4949 (Informational / Cross-reference), see: system security officer.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A person responsible for enforcement or administration of the security policy that applies to the system."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

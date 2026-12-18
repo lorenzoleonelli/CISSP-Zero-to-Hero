@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/poaandm
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8170), a document that identifies tasks needing to be accomplished. It details resources required to accomplish the elements of the plan, any milestones in meeting the tasks, and scheduled completion dates for the milestones.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8170)
 > "A document that identifies tasks needing to be accomplished. It details resources required to accomplish the elements of the plan, any milestones in meeting the tasks, and scheduled completion dates for the milestones."
 > Link: https://csrc.nist.gov/glossary/term/poaandm

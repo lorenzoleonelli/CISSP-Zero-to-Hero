@@ -51,10 +51,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_derivation_function
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-108r1), a function that, with the input of a cryptographic key and other data, generates a bit string called the keying material, as defined in this Recommendation.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-108r1)
 > "A function that, with the input of a cryptographic key and other data, generates a bit string called the keying material, as defined in this Recommendation."
 > Link: https://csrc.nist.gov/glossary/term/key_derivation_function

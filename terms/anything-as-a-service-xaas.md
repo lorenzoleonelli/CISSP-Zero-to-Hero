@@ -10,7 +10,7 @@ aliases:
 related_terms:
 - category
 - cloud-computing
-- access
+- remote-access
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,10 +19,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a general category of services related to cloud computing and remote access.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A general category of services related to cloud computing and remote access."
 > Link: https://www.cisa.gov/
@@ -30,4 +26,4 @@ Per CISA, a general category of services related to cloud computing and remote a
 ## Related Terms
 - [category](category.md)
 - [cloud-computing](cloud-computing.md)
-- [access](access.md)
+- [remote-access](remote-access.md)

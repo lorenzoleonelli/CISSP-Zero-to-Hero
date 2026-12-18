@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/media_access_control
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-108, NIST SP 800-56C), message Authentication Code.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-108, NIST SP 800-56C)
 > "Message Authentication Code."
 > Link: https://csrc.nist.gov/glossary/term/media_access_control

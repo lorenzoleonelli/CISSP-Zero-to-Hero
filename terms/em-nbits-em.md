@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/nbits
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56B Rev. 2), the bit length of the RSA modulus n.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2)
 > "The bit length of the RSA modulus n."
 > Link: https://csrc.nist.gov/glossary/term/nbits

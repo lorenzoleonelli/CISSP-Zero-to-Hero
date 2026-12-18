@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/availability_breakdown
 ---
 
-## Summary
-Per NIST CSRC (NIST AI 100-2e2025), in the AML context, a disruption of the ability of other users or processes to obtain timely and reliable access to an AI system’s outputs or func­tionality.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > "In the AML context, a disruption of the ability of other users or processes to obtain timely and reliable access to an AI system’s outputs or func­tionality."
 > Link: https://csrc.nist.gov/glossary/term/availability_breakdown

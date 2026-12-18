@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/drm
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8278r1), a potential mapping between Reference Document Elements identified by finding elements from two or more Reference Documents that map to the same Focal Document Element.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8278r1)
 > "A potential mapping between Reference Document Elements identified by finding elements from two or more Reference Documents that map to the same Focal Document Element."
 > Link: https://csrc.nist.gov/glossary/term/drm

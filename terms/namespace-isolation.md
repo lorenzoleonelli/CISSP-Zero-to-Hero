@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/namespace_isolation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-190), a form of isolation that limits which resources a container may interact with.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-190)
 > "A form of isolation that limits which resources a container may interact with."
 > Link: https://csrc.nist.gov/glossary/term/namespace_isolation

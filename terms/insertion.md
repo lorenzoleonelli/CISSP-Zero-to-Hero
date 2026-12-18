@@ -18,10 +18,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949, 1. (I) /packet/ See: secondary definition under "stream integrity service". 2. (I) /threat action/ See: secondary definition under "falsification".
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949
 > "1. (I) /packet/ See: secondary definition under "stream integrity service". 2. (I) /threat action/ See: secondary definition under "falsification"."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

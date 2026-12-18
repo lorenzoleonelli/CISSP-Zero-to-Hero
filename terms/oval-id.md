@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/oval_id
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7511 Rev. 4), an identifier for a specific OVAL definition that conforms to the format for OVAL IDs.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7511 Rev. 4)
 > "An identifier for a specific OVAL definition that conforms to the format for OVAL IDs."
 > Link: https://csrc.nist.gov/glossary/term/oval_id

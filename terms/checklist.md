@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/checklist
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-70 Rev. 4), a document that contains instructions or procedures for configuring an IT product to an operational environment, for verifying that the product has been configured properly, and/or for identifying unauthorized configuration changes to the product. Also referred to as a security configuration checklist, lockdown guide, hardening guide, security guide, security technical implementation guide (STIG), or benchmark.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-70 Rev. 4)
 > "A document that contains instructions or procedures for configuring an IT product to an operational environment, for verifying that the product has been configured properly, and/or for identifying unauthorized configuration changes to the product. Also referred to as a security configuration checklist, lockdown guide, hardening guide, security guide, security technical implementation guide (STIG), or benchmark."
 > Link: https://csrc.nist.gov/glossary/term/checklist

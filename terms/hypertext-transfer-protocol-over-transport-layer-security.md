@@ -13,10 +13,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/hypertext_transfer_protocol_over_transport_layer_security
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-95), hTTP transmitted over TLS.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-95)
 > "HTTP transmitted over TLS."
 > Link: https://csrc.nist.gov/glossary/term/hypertext_transfer_protocol_over_transport_layer_security

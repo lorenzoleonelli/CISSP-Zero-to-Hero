@@ -16,7 +16,7 @@ related_terms:
 - trust
 - support
 - identification
-- implementation
+- dependencies
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -35,10 +35,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/erm
 ---
 
-## Summary
-Per CISA, a structured approach to identifying, assessing, and managing risks across an organization, including cybersecurity risks, to ensure business continuity and protect assets.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A structured approach to identifying, assessing, and managing risks across an organization, including cybersecurity risks, to ensure business continuity and protect assets."
 > Link: https://www.cisa.gov/
@@ -63,4 +59,4 @@ Per CISA, a structured approach to identifying, assessing, and managing risks ac
 - [trust](trust.md)
 - [support](support.md)
 - [identification](identification.md)
-- [implementation](implementation.md)
+- [dependencies](dependencies.md)

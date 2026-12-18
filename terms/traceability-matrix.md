@@ -27,10 +27,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/traceability_matrix
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), a matrix that records the relationship between two or more products of the development process (e.g., a matrix that records the relationship between the requirements and the design of a given software component).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "A matrix that records the relationship between two or more products of the development process (e.g., a matrix that records the relationship between the requirements and the design of a given software component)."
 > Link: https://csrc.nist.gov/glossary/term/traceability_matrix

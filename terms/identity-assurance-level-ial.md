@@ -34,10 +34,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/identity_assurance_level
 ---
 
-## Summary
-Per NIST CSRC (FIPS 201-3), a category that conveys the degree of confidence that a person’s claimed identity is their real identity, as defined in [NIST SP 800-63-3] in terms of three levels: IAL 1 (Some confidence), IAL 2 (High confidence), IAL 3 (Very high confidence).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
 > "A category that conveys the degree of confidence that a person’s claimed identity is their real identity, as defined in [NIST SP 800-63-3] in terms of three levels: IAL 1 (Some confidence), IAL 2 (High confidence), IAL 3 (Very high confidence)."
 > Link: https://csrc.nist.gov/glossary/term/identity_assurance_level

@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/log_clearing
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-92), removing all entries from a log that precede a certain date and time.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-92)
 > "Removing all entries from a log that precede a certain date and time."
 > Link: https://csrc.nist.gov/glossary/term/log_clearing

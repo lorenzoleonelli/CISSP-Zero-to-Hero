@@ -26,10 +26,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), a checksum that is computed on a block of bits by computing the binary sum of the individual bits in the block and then discarding all but the low-order bit of the sum. See checksum. Per IETF RFC 4949 (Informational / Cross-reference), a checksum that is computed on a block of bits by computing the binary sum of the individual bits in the block and then discarding all but the low-order bit of the sum. (See: checksum.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "A checksum that is computed on a block of bits by computing the binary sum of the individual bits in the block and then discarding all but the low-order bit of the sum. See checksum."
 > Link: https://csrc.nist.gov/glossary/term/parity_bit

@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/specification_limit
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8011 Vol. 1), a condition indicating that risk has exceeded acceptable levels and that immediate action is needed to reduce the risk, or the system/assessment object may need to be removed from production (lose authority to operate).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
 > "A condition indicating that risk has exceeded acceptable levels and that immediate action is needed to reduce the risk, or the system/assessment object may need to be removed from production (lose authority to operate)."
 > Link: https://csrc.nist.gov/glossary/term/specification_limit

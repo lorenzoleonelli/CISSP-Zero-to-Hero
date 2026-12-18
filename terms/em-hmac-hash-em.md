@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/hmac_hash
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-135 Rev. 1), the HMAC algorithm using the hash function, HASH (e.g., HASHcould be SHA-1). See FIPS 198-1 for the specification of the HMAC algorithm using one of the approved hash functions.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-135 Rev. 1)
 > "The HMAC algorithm using the hash function, HASH (e.g., HASHcould be SHA-1). See FIPS 198-1 for the specification of the HMAC algorithm using one of the approved hash functions."
 > Link: https://csrc.nist.gov/glossary/term/hmac_hash

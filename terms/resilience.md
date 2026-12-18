@@ -15,10 +15,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, the ability to adapt to changing conditions and prepare for, withstand, and rapidly recover from disruption.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The ability to adapt to changing conditions and prepare for, withstand, and rapidly recover from disruption."
 > Link: https://www.cisa.gov/

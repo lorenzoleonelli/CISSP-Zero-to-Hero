@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/benchmark_producer
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7275 Rev. 4), a product that generates XCCDF benchmark documents.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7275 Rev. 4)
 > "A product that generates XCCDF benchmark documents."
 > Link: https://csrc.nist.gov/glossary/term/benchmark_producer

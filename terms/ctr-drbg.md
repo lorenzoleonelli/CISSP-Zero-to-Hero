@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ctr_drbg
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-131A Rev.2), a DRBG specified in SP 800-90A based on a block cipher algorithm.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-131A Rev.2)
 > "A DRBG specified in SP 800-90A based on a block cipher algorithm."
 > Link: https://csrc.nist.gov/glossary/term/ctr_drbg

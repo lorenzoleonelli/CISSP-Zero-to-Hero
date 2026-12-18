@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/chief_data_officer
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-50r1), a senior executive responsible for the utilization and governance of data across the agency or organization.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-50r1)
 > "A senior executive responsible for the utilization and governance of data across the agency or organization."
 > Link: https://csrc.nist.gov/glossary/term/chief_data_officer

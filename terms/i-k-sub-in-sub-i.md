@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/k_sub_in
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-108r1), a key-derivation key used as input to a key-derivation function (along with other data) to derive the output keying material <i>K<sub>OUT</sub></i>.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-108r1)
 > "A key-derivation key used as input to a key-derivation function (along with other data) to derive the output keying material <i>K<sub>OUT</sub></i>."
 > Link: https://csrc.nist.gov/glossary/term/k_sub_in

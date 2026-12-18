@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/process_step
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-137A), a reference to one of the 6 steps in the ISCM process defined in NIST SP 800-137.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-137A)
 > "A reference to one of the 6 steps in the ISCM process defined in NIST SP 800-137."
 > Link: https://csrc.nist.gov/glossary/term/process_step

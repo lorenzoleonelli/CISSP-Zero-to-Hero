@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/fully_qualified_domain_name
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-27C), an unambiguous identifier that contains every domain level, including the top-level domain.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A Fully-Qualified Domain Name is a server name with a hostname followed by the full domain name."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

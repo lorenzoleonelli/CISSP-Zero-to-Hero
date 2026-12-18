@@ -19,10 +19,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), /verb/ To examine or evaluate thoroughly. (Compare: authenticate, identity proofing, validate, verify.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "/verb/ To examine or evaluate thoroughly. (Compare: authenticate, identity proofing, validate, verify.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

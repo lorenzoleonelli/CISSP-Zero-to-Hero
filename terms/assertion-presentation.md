@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/assertion_presentation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4), the method by which an assertion is transmitted to the RP.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
 > "The method by which an assertion is transmitted to the RP."
 > Link: https://csrc.nist.gov/glossary/term/assertion_presentation

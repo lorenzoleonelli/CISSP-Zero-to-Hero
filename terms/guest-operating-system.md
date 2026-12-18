@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/guest_operating_system
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-125), a virtual machine that runs an instance of an OS and its applications.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-125)
 > "A virtual machine that runs an instance of an OS and its applications."
 > Link: https://csrc.nist.gov/glossary/term/guest_operating_system

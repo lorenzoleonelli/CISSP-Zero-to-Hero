@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/tx_l
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-133 Rev. 2), truncation of the bit string x to the leftmost l bits of x, where l ≤ the length of x in bits.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-133 Rev. 2)
 > "Truncation of the bit string x to the leftmost l bits of x, where l ≤ the length of x in bits"
 > Link: https://csrc.nist.gov/glossary/term/tx_l

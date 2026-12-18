@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/idp_idr_idu_idv
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1), identifier bit strings for parties P, R, U, and V, respectively.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
 > "Identifier bit strings for parties P, R, U, and V, respectively."
 > Link: https://csrc.nist.gov/glossary/term/idp_idr_idu_idv

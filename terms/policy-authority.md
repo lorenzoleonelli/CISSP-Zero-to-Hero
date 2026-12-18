@@ -20,10 +20,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Deprecated usage), /PKI/ Synonym for "policy management authority". [PAG] Deprecated Term: IDOCs SHOULD NOT use this term as synonym for "policy management authority". The term is unnecessarily vague and thus may be confused with other PKI entities, such as CAs and RAs, that enforce of apply various aspects of PKI policy.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
 > "/PKI/ Synonym for "policy management authority". [PAG] Deprecated Term: IDOCs SHOULD NOT use this term as synonym for "policy management authority". The term is unnecessarily vague and thus may be confused with other PKI entities, such as CAs and RAs, that enforce of apply various aspects of PKI policy."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

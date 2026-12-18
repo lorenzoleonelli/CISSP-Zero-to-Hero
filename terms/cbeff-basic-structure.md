@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cbeff_basic_structure
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 6529-A), the basic CBEFF structure consists of a single Standard Biometric Header followed by a Biometric Data Block and an optional Signature Block.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 6529-A)
 > "The basic CBEFF structure consists of a single Standard Biometric Header followed by a Biometric Data Block and an optional Signature Block"
 > Link: https://csrc.nist.gov/glossary/term/cbeff_basic_structure

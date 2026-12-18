@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_agreement_transaction
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56A Rev. 2, NIST SP 800-56B Rev. 2), an execution of a key-agreement scheme.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56A Rev. 2, NIST SP 800-56B Rev. 2)
 > "An execution of a key-agreement scheme."
 > Link: https://csrc.nist.gov/glossary/term/key_agreement_transaction

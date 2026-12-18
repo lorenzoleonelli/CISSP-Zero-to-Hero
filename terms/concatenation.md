@@ -53,10 +53,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/concatenation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-108r1), the concatenation of bit strings <i>A</i> and <i>B.</i>.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-108r1)
 > "The concatenation of bit strings <i>A</i> and <i>B.</i>"
 > Link: https://csrc.nist.gov/glossary/term/concatenation

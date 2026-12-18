@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/w
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-108r1), the length of a key-derivation key in bits.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-108r1)
 > "The length of a key-derivation key in bits."
 > Link: https://csrc.nist.gov/glossary/term/w

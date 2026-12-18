@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/privacy_program_plan
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), a formal document that provides an overview of an agency's privacy program, including a description of the structure of the privacy program, the resources dedicated to the privacy program, the role of the Senior Agency Official for Privacy and other privacy officials and staff, the strategic goals and objectives of the privacy program, and the program management controls and common controls in place or planned for meeting applicable privacy requirements and managing privacy risks.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "A formal document that provides an overview of an agency's privacy program, including a description of the structure of the privacy program, the resources dedicated to the privacy program, the role of the Senior Agency Official for Privacy and other privacy officials and staff, the strategic goals and objectives of the privacy program, and the program management controls and common controls in place or planned for meeting applicable privacy requirements and managing privacy risks."
 > Link: https://csrc.nist.gov/glossary/term/privacy_program_plan

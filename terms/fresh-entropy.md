@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/fresh_entropy
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90A Rev. 1), a bitstring output from an entropy source, an NRBG or a DRBG that has access to a Live Entropy Source that is being used to provide prediction resistance.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90A Rev. 1)
 > "A bitstring output from an entropy source, an NRBG or a DRBG that has access to a Live Entropy Source that is being used to provide prediction resistance."
 > Link: https://csrc.nist.gov/glossary/term/fresh_entropy

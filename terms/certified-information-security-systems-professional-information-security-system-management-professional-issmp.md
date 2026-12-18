@@ -25,10 +25,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, certified Information Security Systems Professional - Information Security System Management Professional (-ISSMP) is an advanced ISC2 certification specializing in establishing, presenting, and governing enterprise-wide information security programs. It is a management-focused concentration for holders, concentrating on leadership, risk management, and strategic security planning.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Certified Information Security Systems Professional - Information Security System Management Professional (-ISSMP) is an advanced ISC2 certification specializing in establishing, presenting, and governing enterprise-wide information security programs. It is a management-focused concentration for holders, concentrating on leadership, risk management, and strategic security planning."
 > Link: https://www.cisa.gov/

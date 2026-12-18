@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/general_purpose_operating_system
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-190), a host operating system that can be used to run many kinds of applications, not just applications in containers.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-190)
 > "A host operating system that can be used to run many kinds of applications, not just applications in containers."
 > Link: https://csrc.nist.gov/glossary/term/general_purpose_operating_system

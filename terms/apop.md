@@ -15,10 +15,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), see: POP3 APOP.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "See: POP3 APOP."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

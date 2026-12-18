@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/comsec_assembly
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), group of parts, elements, subassemblies, or circuits that are removable items of COMSEC equipment. Rationale: The term falls under the broader term “COMSEC material”.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "Group of parts, elements, subassemblies, or circuits that are removable items of COMSEC equipment. Rationale: The term falls under the broader term “COMSEC material”."
 > Link: https://csrc.nist.gov/glossary/term/comsec_assembly

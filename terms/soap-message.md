@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/soap_message
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-95), the basic unit of communication between SOAP nodes.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-95)
 > "The basic unit of communication between SOAP nodes."
 > Link: https://csrc.nist.gov/glossary/term/soap_message

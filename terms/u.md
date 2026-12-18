@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/u
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1), one party in a key-establishment scheme.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
 > "One party in a key-establishment scheme."
 > Link: https://csrc.nist.gov/glossary/term/u

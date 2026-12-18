@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/c_cu_cv
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56B Rev. 2), ciphertext (expressed as a byte string).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2)
 > "Ciphertext (expressed as a byte string)."
 > Link: https://csrc.nist.gov/glossary/term/c_cu_cv

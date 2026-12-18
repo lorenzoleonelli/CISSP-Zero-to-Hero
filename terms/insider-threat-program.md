@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/insider_threat_program
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), a coordinated collection of capabilities authorized by the Department/Agency (D/A) that is organized to deter, detect, and mitigate the unauthorized disclosure of sensitive information.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "A coordinated collection of capabilities authorized by the Department/Agency (D/A) that is organized to deter, detect, and mitigate the unauthorized disclosure of sensitive information."
 > Link: https://csrc.nist.gov/glossary/term/insider_threat_program

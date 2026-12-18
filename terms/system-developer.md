@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/system_developer
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 4734), an individual group, or organization that develops hardware/software for distribution or sale.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 4734)
 > "An individual group, or organization that develops hardware/software for distribution or sale."
 > Link: https://csrc.nist.gov/glossary/term/system_developer

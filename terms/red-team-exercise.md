@@ -34,10 +34,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/red_team_exercise
 ---
 
-## Summary
-Per CISA, an exercise, reflecting real-world conditions, that is conducted as a simulated attempt by an adversary to attack or exploit vulnerabilities in an enterprise's information systems. Per NIST CSRC (NIST SP 800-53 Rev. 4, NIST SP 1800-21B), an exercise, reflecting real-world conditions, that is conducted as a simulated adversarial attempt to compromise organizational missions and/or business processes to provide a comprehensive assessment of the security capability of the information system and organization.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "An exercise, reflecting real-world conditions, that is conducted as a simulated attempt by an adversary to attack or exploit vulnerabilities in an enterprise's information systems."
 > Link: https://www.cisa.gov/

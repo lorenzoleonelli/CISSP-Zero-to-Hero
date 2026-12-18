@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/actual_residual_risk
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8286), the risk remaining after management has taken action to alter its severity.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8286)
 > "The risk remaining after management has taken action to alter its severity."
 > Link: https://csrc.nist.gov/glossary/term/actual_residual_risk

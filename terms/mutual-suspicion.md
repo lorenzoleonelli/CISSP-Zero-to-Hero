@@ -22,10 +22,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), the state that exists between two interacting system entities in which neither entity can trust the other to function correctly with regard to some security requirement.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "The state that exists between two interacting system entities in which neither entity can trust the other to function correctly with regard to some security requirement."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

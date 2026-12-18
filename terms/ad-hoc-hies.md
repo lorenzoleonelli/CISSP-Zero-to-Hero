@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ad_hoc_hies
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7497), an Ad Hoc HIE occurs when two healthcare organizations exchange health information, usually under the precondition of familiarity and trust, using existing and usual office infrastructure such as mail, fax, e-mail and phone calls.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7497)
 > "An Ad Hoc HIE occurs when two healthcare organizations exchange health information, usually under the precondition of familiarity and trust, using existing and usual office infrastructure such as mail, fax, e-mail and phone calls."
 > Link: https://csrc.nist.gov/glossary/term/ad_hoc_hies

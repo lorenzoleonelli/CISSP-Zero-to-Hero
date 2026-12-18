@@ -31,10 +31,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/service_level_agreement
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), defines the specific responsibilities of the service provider and sets the customer expectations.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Defines the specific responsibilities of the service provider and sets the customer expectations."
 > Link: https://csrc.nist.gov/glossary/term/service_level_agreement

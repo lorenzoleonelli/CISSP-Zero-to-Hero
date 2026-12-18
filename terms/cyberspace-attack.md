@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cyberspace_attack
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1), cyberspace actions that create various direct denial effects (i.e., degradation, disruption, or destruction) and manipulation that leads to denial and that is hidden or that manifests in the physical domains.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1)
 > "Cyberspace actions that create various direct denial effects (i.e., degradation, disruption, or destruction) and manipulation that leads to denial and that is hidden or that manifests in the physical domains."
 > Link: https://csrc.nist.gov/glossary/term/cyberspace_attack

@@ -27,10 +27,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/information_system_security_engineering
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-137), process that captures and refines information security requirements and ensures that their integration into information technology component products and information systems through purposeful security design or configuration.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-137)
 > "Process that captures and refines information security requirements and ensures that their integration into information technology component products and information systems through purposeful security design or configuration."
 > Link: https://csrc.nist.gov/glossary/term/information_system_security_engineering

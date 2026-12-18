@@ -17,10 +17,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, is an annual international campaign held every October to help individuals and organizations stay safe online.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Is an annual international campaign held every October to help individuals and organizations stay safe online."
 > Link: https://www.cisa.gov/

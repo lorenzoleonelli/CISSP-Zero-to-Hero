@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/core_baseline
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8425), a set of&nbsp;device cybersecurity capabilities and non-technical supporting capabilities needed to support common cybersecurity controls that protect the customer’s devices and device data, systems, and ecosystems.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8425)
 > "A set of&nbsp;device cybersecurity capabilities and non-technical supporting capabilities needed to support common cybersecurity controls that protect the customer’s devices and device data, systems, and ecosystems."
 > Link: https://csrc.nist.gov/glossary/term/core_baseline

@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/dp_acronym
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-188), a rigorous mathematical definition of disclosure that considers the risk that an individual's confidential data may be learned as a result of a mathematical analysis based on that data being made publicly available.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-188)
 > "A rigorous mathematical definition of disclosure that considers the risk that an individual's confidential data may be learned as a result of a mathematical analysis based on that data being made publicly available."
 > Link: https://csrc.nist.gov/glossary/term/dp_acronym

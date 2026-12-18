@@ -38,10 +38,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/comsec_demilitarization
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), the act of eliminating the functional capabilities and/or inherent military design features [from DoD personal property]. Methods and degree range from removal and destruction of critical features to total destruction by cutting, crushing, shredding, melting, burning, etc. Note: Demilitarization is required to prevent property from being used for its originally intended purpose and to prevent the release of inherent design information that could be used against the United States. Demilitarization applies to material in both serviceable and unserviceable condition.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "The act of eliminating the functional capabilities and/or inherent military design features [from DoD personal property]. Methods and degree range from removal and destruction of critical features to total destruction by cutting, crushing, shredding, melting, burning, etc. Note: Demilitarization is required to prevent property from being used for its originally intended purpose and to prevent the release of inherent design information that could be used against the United States. Demilitarization applies to material in both serviceable and unserviceable condition."
 > Link: https://csrc.nist.gov/glossary/term/comsec_demilitarization

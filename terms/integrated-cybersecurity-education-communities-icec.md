@@ -21,10 +21,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a collaborative framework that embeds cybersecurity training, awareness, and workforce development across multiple academic levels, technical and non-technical disciplines, and public-private partnerships.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A collaborative framework that embeds cybersecurity training, awareness, and workforce development across multiple academic levels, technical and non-technical disciplines, and public-private partnerships."
 > Link: https://www.cisa.gov/

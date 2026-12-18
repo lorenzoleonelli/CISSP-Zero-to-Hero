@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/gprs
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-101 Rev. 1, NISTIR 7250, NISTIR 7387), a packet switching enhancement to GSM and TDMA wireless networks to increase data transmission speeds.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1, NISTIR 7250, NISTIR 7387)
 > "A packet switching enhancement to GSM and TDMA wireless networks to increase data transmission speeds."
 > Link: https://csrc.nist.gov/glossary/term/general_packet_radio_service

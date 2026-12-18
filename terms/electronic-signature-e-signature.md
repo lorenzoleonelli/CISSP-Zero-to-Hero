@@ -28,10 +28,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per CISA, a digital method of signing documents or transactions electronically. It t ensures authenticity, integrity, and non-repudiation, often supported by cryptographic techniques.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A digital method of signing documents or transactions electronically. It t ensures authenticity, integrity, and non-repudiation, often supported by cryptographic techniques."
 > Link: https://www.cisa.gov/

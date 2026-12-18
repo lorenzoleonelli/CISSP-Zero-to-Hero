@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/control_effectiveness
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-37 Rev. 2), a measure of whether a given control is contributing to the reduction of information security or privacy risk.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2)
 > "A measure of whether a given control is contributing to the reduction of information security or privacy risk."
 > Link: https://csrc.nist.gov/glossary/term/control_effectiveness

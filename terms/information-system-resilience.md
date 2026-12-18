@@ -18,10 +18,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, the ability of an information system to: (1) continue to operate under adverse conditions or stress, even if in a degraded or debilitated state, while maintaining essential operational capabilities; and (2) recover effectively in a timely manner.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The ability of an information system to: (1) continue to operate under adverse conditions or stress, even if in a degraded or debilitated state, while maintaining essential operational capabilities; and (2) recover effectively in a timely manner."
 > Link: https://www.cisa.gov/

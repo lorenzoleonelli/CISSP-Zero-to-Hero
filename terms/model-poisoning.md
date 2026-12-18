@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/model_poisoning
 ---
 
-## Summary
-Per NIST CSRC (NIST AI 100-2e2025), a poisoning attack which operates through model control.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > "A poisoning attack which operates through model control."
 > Link: https://csrc.nist.gov/glossary/term/model_poisoning

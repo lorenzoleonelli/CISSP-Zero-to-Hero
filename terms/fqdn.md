@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/fqdn
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-27C), an unambiguous identifier that contains every domain level, including the top-level domain.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-27C)
 > "An unambiguous identifier that contains every domain level, including the top-level domain."
 > Link: https://csrc.nist.gov/glossary/term/fqdn

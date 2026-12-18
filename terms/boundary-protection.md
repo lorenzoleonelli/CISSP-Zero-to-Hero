@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/boundary_protection
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), monitoring and control of communications at the external boundary of an information system to prevent and detect malicious and other unauthorized communications, through the use of boundary protection devices (e.g. gateways, routers, firewalls, guards, encrypted tunnels).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "Monitoring and control of communications at the external boundary of an information system to prevent and detect malicious and other unauthorized communications, through the use of boundary protection devices (e.g. gateways, routers, firewalls, guards, encrypted tunnels)."
 > Link: https://csrc.nist.gov/glossary/term/boundary_protection

@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/pre_market_capability
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8228), a cybersecurity or privacy capability built into an IoT device. Pre-market capabilities are integrated into IoT devices by the manufacturer or vendor before they are shipped to customer organizations.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8228)
 > "A cybersecurity or privacy capability built into an IoT device. Pre-market capabilities are integrated into IoT devices by the manufacturer or vendor before they are shipped to customer organizations."
 > Link: https://csrc.nist.gov/glossary/term/pre_market_capability

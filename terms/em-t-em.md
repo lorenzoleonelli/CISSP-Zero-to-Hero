@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/t
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38B), the MAC.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38B)
 > "The MAC."
 > Link: https://csrc.nist.gov/glossary/term/t_uppercase

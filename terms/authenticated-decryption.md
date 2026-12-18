@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/authenticated_decryption
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38D), the function of GCM in which the ciphertext is decrypted into the plaintext, and the authenticity of the ciphertext and the AAD is verified.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38D)
 > "The function of GCM in which the ciphertext is decrypted into the plaintext, and the authenticity of the ciphertext and the AAD is verified."
 > Link: https://csrc.nist.gov/glossary/term/authenticated_decryption

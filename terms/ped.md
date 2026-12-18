@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ped
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16D, NIST SP 1800-16C), an electronic device used in a debit, credit, or smart card-based transaction to accept and encrypt the cardholder's personal identification number.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16D, NIST SP 1800-16C)
 > "An electronic device used in a debit, credit, or smart card-based transaction to accept and encrypt the cardholder's personal identification number."
 > Link: https://csrc.nist.gov/glossary/term/ped

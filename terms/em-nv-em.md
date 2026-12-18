@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/nv
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1), nonce contributed by party V; a byte string.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
 > "Nonce contributed by party V; a byte string."
 > Link: https://csrc.nist.gov/glossary/term/nv

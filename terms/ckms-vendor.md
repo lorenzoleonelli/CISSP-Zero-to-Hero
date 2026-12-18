@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ckms_vendor
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), the entity that markets the CKMS to CKMS service providers.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "The entity that markets the CKMS to CKMS service providers."
 > Link: https://csrc.nist.gov/glossary/term/ckms_vendor

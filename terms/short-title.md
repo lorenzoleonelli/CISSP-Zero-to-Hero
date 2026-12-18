@@ -19,10 +19,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Other / Non-security term), "Identifying combination of letters and numbers assigned to certain items of COMSEC material to facilitate handling, accounting, and controlling." [C4009] (Compare: KMID, long title.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
 > ""Identifying combination of letters and numbers assigned to certain items of COMSEC material to facilitate handling, accounting, and controlling." [C4009] (Compare: KMID, long title.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

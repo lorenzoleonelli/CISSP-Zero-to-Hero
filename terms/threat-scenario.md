@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/threat_scenario
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160 Vol. 2, NIST SP 800-161, NISTIR 7622, NIST SP 800-160 Vol. 2 Rev. 1, NIST SP 800-161r1-upd1), a set of discrete threat events, associated with a specific threat source or multiple threat sources, partially ordered in time.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 2, NIST SP 800-161, NISTIR 7622, NIST SP 800-160 Vol. 2 Rev. 1, NIST SP 800-161r1-upd1)
 > "A set of discrete threat events, associated with a specific threat source or multiple threat sources, partially ordered in time."
 > Link: https://csrc.nist.gov/glossary/term/threat_scenario

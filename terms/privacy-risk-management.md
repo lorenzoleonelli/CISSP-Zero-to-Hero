@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/privacy_risk_management
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-18r2), a cross-organizational set of processes for identifying, assessing, and responding to privacy risks.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-18r2)
 > "A cross-organizational set of processes for identifying, assessing, and responding to privacy risks."
 > Link: https://csrc.nist.gov/glossary/term/privacy_risk_management

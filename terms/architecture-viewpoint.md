@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/architecture_viewpoint
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1), a work product establishing the conventions for the construction, interpretation, and use of architecture views to frame specific system concerns.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
 > "A work product establishing the conventions for the construction, interpretation, and use of architecture views to frame specific system concerns."
 > Link: https://csrc.nist.gov/glossary/term/architecture_viewpoint

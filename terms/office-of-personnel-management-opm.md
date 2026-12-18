@@ -19,10 +19,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, an independent agency of the United States federal government that acts as its chief human resources department and personnel policy manager.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "An independent agency of the United States federal government that acts as its chief human resources department and personnel policy manager."
 > Link: https://www.cisa.gov/

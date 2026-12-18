@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/environment_conditions
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-162), dynamic factors, independent of subject and object, that may be used as attributes at decision time to influence an access decision.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-162)
 > "Dynamic factors, independent of subject and object, that may be used as attributes at decision time to influence an access decision."
 > Link: https://csrc.nist.gov/glossary/term/environment_conditions

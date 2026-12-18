@@ -64,10 +64,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/capability_manage_and_assess_risk
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-12 Rev. 1, NIST SP 800-128, NIST SP 800-137, NIST SP 800-161, NIST SP 800-30 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NISTIR 7621 Rev. 1), the program and supporting processes to manage information security risk to organizational operations (including mission, functions, image, reputation), organizational assets, individuals, other organizations, and the Nation, and includes: (i) establishing the context for risk-related activities; (ii) assessing risk; (iii) responding to risk once determined; and (iv) monitoring risk over time.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-12 Rev. 1, NIST SP 800-128, NIST SP 800-137, NIST SP 800-161, NIST SP 800-30 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NISTIR 7621 Rev. 1)
 > "The program and supporting processes to manage information security risk to organizational operations (including mission, functions, image, reputation), organizational assets, individuals, other organizations, and the Nation, and includes: (i) establishing the context for risk-related activities; (ii) assessing risk; (iii) responding to risk once determined; and (iv) monitoring risk over time."
 > Link: https://csrc.nist.gov/glossary/term/capability_manage_and_assess_risk

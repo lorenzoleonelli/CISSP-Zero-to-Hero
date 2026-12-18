@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/testresult
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7275 Rev. 4), the container for XCCDF results. May be the root node of an XCCDF results document.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7275 Rev. 4)
 > "The container for XCCDF results. May be the root node of an XCCDF results document."
 > Link: https://csrc.nist.gov/glossary/term/testresult

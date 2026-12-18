@@ -19,10 +19,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a design and programming philosophy that focuses on formally correct and verifiable input handling throughout all phases of the software development lifecycle.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A design and programming philosophy that focuses on formally correct and verifiable input handling throughout all phases of the software development lifecycle."
 > Link: https://www.cisa.gov/

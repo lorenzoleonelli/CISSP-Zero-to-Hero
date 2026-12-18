@@ -47,10 +47,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, discretionary Access Control consists of something the user can manage, such as a document password. Per NIST CSRC (NIST SP 800-53 Rev. 4), an access control policy that is enforced over all subjects and objects in an information system where the policy specifies that a subject that has been granted access to information can do one or more of the following: (i) pass the information to other subjects or objects; (ii) grant its privileges to other subjects; (iii) change security attributes on subjects, objects, information systems, or system components; (iv) choose the security attributes to be associated with newly-created or revised objects; or (v) change the rules governing access control. Mandatory access controls restrict this capability. Per IETF RFC 4949 (Normative / Defined term), see: Data Authentication Code, discretionary access control. Deprecated Usage: IDOCs that use this term SHOULD state a definition for it because this abbreviation is ambiguous.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Discretionary Access Control consists of something the user can manage, such as a document password."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

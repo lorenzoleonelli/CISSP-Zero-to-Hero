@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/certificate_inventory_management
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 5), see Key-inventory management.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 5)
 > "See Key-inventory management."
 > Link: https://csrc.nist.gov/glossary/term/certificate_inventory_management

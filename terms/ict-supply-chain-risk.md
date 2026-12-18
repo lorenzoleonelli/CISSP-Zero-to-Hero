@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ict_supply_chain_risk
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-161, NISTIR 7622), risks that arise from the loss of confidentiality, integrity, or availability of information or information systems and reflect the potential adverse impacts to organizational operations (including mission, functions, image, or reputation), organizational assets, individuals, other organizations, and the Nation.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-161, NISTIR 7622)
 > "Risks that arise from the loss of confidentiality, integrity, or availability of information or information systems and reflect the potential adverse impacts to organizational operations (including mission, functions, image, or reputation), organizational assets, individuals, other organizations, and the Nation."
 > Link: https://csrc.nist.gov/glossary/term/ict_supply_chain_risk

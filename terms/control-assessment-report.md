@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/control_assessment_report
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53A Rev. 5), documentation of the results of security and privacy control assessments, including information based on assessor findings and recommendations for correcting deficiencies in the implemented controls.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53A Rev. 5)
 > "Documentation of the results of security and privacy control assessments, including information based on assessor findings and recommendations for correcting deficiencies in the implemented controls."
 > Link: https://csrc.nist.gov/glossary/term/control_assessment_report

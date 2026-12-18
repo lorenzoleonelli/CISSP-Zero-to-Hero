@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/candidate_checklist
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-70 Rev. 4), checklist that has been screened and approved by NIST for public review.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-70 Rev. 4)
 > "Checklist that has been screened and approved by NIST for public review."
 > Link: https://csrc.nist.gov/glossary/term/candidate_checklist

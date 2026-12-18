@@ -90,10 +90,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/risk_executive
 ---
 
-## Summary
-Per NIST CSRC (NIST Privacy Framework Version 1.0), develop and implement appropriate activities to enable organizations and individuals to have a reliable understanding and engage in a dialogue about how data are processed and associated privacy risks.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST Privacy Framework Version 1.0)
 > "Develop and implement appropriate activities to enable organizations and individuals to have a reliable understanding and engage in a dialogue about how data are processed and associated privacy risks."
 > Link: https://csrc.nist.gov/glossary/term/communicate_pf

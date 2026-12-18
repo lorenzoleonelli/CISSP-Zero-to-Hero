@@ -30,10 +30,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022, NIST SP 800-12 Rev. 1), a piece of code intentionally inserted into a software system that will set off a malicious function when specified conditions are met. Per IETF RFC 4949 (Informational / Cross-reference), malicious logic that activates when specified conditions are met. Usually intended to cause denial of service or otherwise damage system resources. (See: Trojan horse, virus, worm.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022, NIST SP 800-12 Rev. 1)
 > "A piece of code intentionally inserted into a software system that will set off a malicious function when specified conditions are met."
 > Link: https://csrc.nist.gov/glossary/term/logic_bomb

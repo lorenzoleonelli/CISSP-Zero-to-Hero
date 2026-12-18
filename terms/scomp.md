@@ -20,10 +20,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Normative / Defined term), secure COMmunications Processor; an enhanced, MLS version of the Honeywell Level 6 minicomputer. It was the first system to be rated in TCSEC Class A1. (See: KSOS.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
 > "Secure COMmunications Processor; an enhanced, MLS version of the Honeywell Level 6 minicomputer. It was the first system to be rated in TCSEC Class A1. (See: KSOS.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

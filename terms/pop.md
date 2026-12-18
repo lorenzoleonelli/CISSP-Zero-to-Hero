@@ -41,10 +41,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/post_office_protocol
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-16D), a mailbox access protocol defined by IETF RFC 1939. POP is one of the most commonly used mailbox access protocols.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-16D)
 > "A mailbox access protocol defined by IETF RFC 1939. POP is one of the most commonly used mailbox access protocols."
 > Link: https://csrc.nist.gov/glossary/term/pop

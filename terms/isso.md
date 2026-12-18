@@ -32,10 +32,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/isso
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-37 Rev. 1, NIST SP 800-53 Rev. 4), individual with assigned responsibility for maintaining the appropriate operational security posture for an information system or program.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 1, NIST SP 800-53 Rev. 4)
 > "Individual with assigned responsibility for maintaining the appropriate operational security posture for an information system or program."
 > Link: https://csrc.nist.gov/glossary/term/isso

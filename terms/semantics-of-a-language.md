@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/semantics_of_a_language
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), the meanings of all the language's acceptable sentences.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "The meanings of all the language's acceptable sentences."
 > Link: https://csrc.nist.gov/glossary/term/semantics_of_a_language

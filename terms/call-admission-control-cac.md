@@ -33,10 +33,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per SANS, the inspection and control all inbound and outbound voice network activity by a voice firewall based on user-defined policies. Per CISA, common Access Card (CAC) is the standard, credit-card-sized smart card identification. It uses an embedded chip for two-factor authentication, physical access to facilities, and digital access to secure computer networks.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "The inspection and control all inbound and outbound voice network activity by a voice firewall based on user-defined policies."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

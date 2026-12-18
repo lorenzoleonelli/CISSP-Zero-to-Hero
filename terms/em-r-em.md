@@ -36,10 +36,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/r
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-108r1), an integer that is less than or equal to 32, whose value is the bit length of the agreed-upon binary encoding of a counter <i>i</i> used as input during invocations of the PRF employed by a KDF.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-108r1)
 > "An integer that is less than or equal to 32, whose value is the bit length of the agreed-upon binary encoding of a counter <i>i</i> used as input during invocations of the PRF employed by a KDF."
 > Link: https://csrc.nist.gov/glossary/term/r_lowercase

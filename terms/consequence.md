@@ -31,10 +31,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/consequence
 ---
 
-## Summary
-Per CISA, the effect of an event, incident, or occurrence. In cybersecurity, the effect of a loss of confidentiality, integrity or availability of information or an information system on an organization's operations, its assets, on individuals, other organizations, or on national interests. Per NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1), effect (change or non-change), usually associated with an event or condition or with the system and usually allowed, facilitated, caused, prevented, changed, or contributed to by the event, condition, or system.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The effect of an event, incident, or occurrence. In cybersecurity, the effect of a loss of confidentiality, integrity or availability of information or an information system on an organization's operations, its assets, on individuals, other organizations, or on national interests."
 > Link: https://www.cisa.gov/

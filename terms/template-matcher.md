@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/template_matcher
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-85B), in the PIV context a matcher is a software library providing for the comparison of images conformant to FINGSTD and templates conformant to MINUSTD. The output of the matcher, a similarity score, will be the basis of accept or reject decision.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-85B)
 > "In the PIV context a matcher is a software library providing for the comparison of images conformant to FINGSTD and templates conformant to MINUSTD. The output of the matcher, a similarity score, will be the basis of accept or reject decision."
 > Link: https://csrc.nist.gov/glossary/term/template_matcher

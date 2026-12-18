@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/keydata
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1), keying material other than that which is used for the MacKey employed in key confirmation.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
 > "Keying material other than that which is used for the MacKey employed in key confirmation."
 > Link: https://csrc.nist.gov/glossary/term/keydata

@@ -24,10 +24,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, a one way cryptographic hash function. Also see "hash functions" and "sha1". Per IETF RFC 4949 (Normative / Defined term), a cryptographic hash [R1321] that produces a 128-bit hash result and was designed by Ron Rivest to be an improved version of MD4. (See: Derivation under "MD2".).
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A one way cryptographic hash function. Also see "hash functions" and "sha1""
 > Link: https://www.sans.org/security-resources/glossary-of-terms

@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_management_planning_documentation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 2 Rev.1), the Key Management Specification, CKMS Security Policy and CKMS Practice Statement.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
 > "The Key Management Specification, CKMS Security Policy and CKMS Practice Statement"
 > Link: https://csrc.nist.gov/glossary/term/key_management_planning_documentation

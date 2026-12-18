@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ghash_x
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38D), the output of the GHASH function under the hash subkey H applied to the bit string X.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38D)
 > "The output of the GHASH function under the hash subkey H applied to the bit string X."
 > Link: https://csrc.nist.gov/glossary/term/ghash_x

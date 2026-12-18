@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/tunnel_vpn
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-113), an SSL connection that allows a remote user to securely access a wide variety of protocols and applications, through a tunnel that is running under SSL, via a Web browser, generally augmented by a client application or plug-in.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-113)
 > "An SSL connection that allows a remote user to securely access a wide variety of protocols and applications, through a tunnel that is running under SSL, via a Web browser, generally augmented by a client application or plug-in.."
 > Link: https://csrc.nist.gov/glossary/term/tunnel_vpn

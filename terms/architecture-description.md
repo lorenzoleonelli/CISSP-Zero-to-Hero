@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/architecture_description
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1), a work product used to express an architecture.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
 > "A work product used to express an architecture."
 > Link: https://csrc.nist.gov/glossary/term/architecture_description

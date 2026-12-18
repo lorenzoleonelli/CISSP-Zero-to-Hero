@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/block_frequency_test
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 6390, NISTIR 6483), the purpose of the block frequency test is to determine whether the number of ones and zeros in each of M non-overlapping blocks created from a sequence appear to have a random distribution.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 6390, NISTIR 6483)
 > "The purpose of the block frequency test is to determine whether the number of ones and zeros in each of M non-overlapping blocks created from a sequence appear to have a random distribution."
 > Link: https://csrc.nist.gov/glossary/term/block_frequency_test

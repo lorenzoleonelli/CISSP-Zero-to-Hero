@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/traceability
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), discernible association among two or more logical entities, such as requirements, system elements, verifications, or tasks.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "Discernible association among two or more logical entities, such as requirements, system elements, verifications, or tasks."
 > Link: https://csrc.nist.gov/glossary/term/traceability

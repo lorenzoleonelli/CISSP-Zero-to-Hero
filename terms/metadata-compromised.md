@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/metadata_compromised
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), sensitive metadata that has been disclosed to or modified by an unauthorized entity.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "Sensitive metadata that has been disclosed to or modified by an unauthorized entity."
 > Link: https://csrc.nist.gov/glossary/term/metadata_compromised

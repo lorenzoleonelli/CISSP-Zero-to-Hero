@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/effective_period
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), time span during which each COMSEC key edition (i.e., multiple key segments) remains in effect.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Time span during which each COMSEC key edition (i.e., multiple key segments) remains in effect."
 > Link: https://csrc.nist.gov/glossary/term/effective_period

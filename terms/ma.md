@@ -32,10 +32,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ma
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3), any act that either prevents the failure or malfunction of equipment or restores its operating capability.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3)
 > "Any act that either prevents the failure or malfunction of equipment or restores its operating capability."
 > Link: https://csrc.nist.gov/glossary/term/ma

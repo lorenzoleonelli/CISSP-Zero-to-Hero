@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/common_vulnerabilities_and_exposures_identifiers
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7511 Rev. 4), an identifier for a specific software flaw defined within the official CVE Dictionary and that conforms to the CVE specification.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7511 Rev. 4)
 > "An identifier for a specific software flaw defined within the official CVE Dictionary and that conforms to the CVE specification."
 > Link: https://csrc.nist.gov/glossary/term/common_vulnerabilities_and_exposures_identifiers

@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/access_control_model
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-192), formal presentations of the security policies enforced by AC systems, and are useful for proving theoretical limitations of systems. AC models bridge the gap in abstraction between policy and mechanism.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-192)
 > "Formal presentations of the security policies enforced by AC systems, and are useful for proving theoretical limitations of systems. AC models bridge the gap in abstraction between policy and mechanism."
 > Link: https://csrc.nist.gov/glossary/term/access_control_model

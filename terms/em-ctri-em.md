@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ctri
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38C), the ith counter block.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38C)
 > "The ith counter block."
 > Link: https://csrc.nist.gov/glossary/term/ctri

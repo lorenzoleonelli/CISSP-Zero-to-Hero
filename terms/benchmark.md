@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/benchmark
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7275 Rev. 4), the root node of an XCCDF benchmark document; may also be the root node of an XCCDF results document (the results of evaluating the XCCDF benchmark document).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7275 Rev. 4)
 > "The root node of an XCCDF benchmark document; may also be the root node of an XCCDF results document (the results of evaluating the XCCDF benchmark document)."
 > Link: https://csrc.nist.gov/glossary/term/benchmark

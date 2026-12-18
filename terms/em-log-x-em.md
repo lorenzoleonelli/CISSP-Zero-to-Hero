@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/log_x
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-22 Rev. 1a), the natural logarithm of x: log(x) = loge(x) = ln(x).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "The natural logarithm of x: log(x) = loge(x) = ln(x)."
 > Link: https://csrc.nist.gov/glossary/term/log_x

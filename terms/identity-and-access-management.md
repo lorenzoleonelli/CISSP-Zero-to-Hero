@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/identity_and_access_management
 ---
 
-## Summary
-Per CISA, the methods and processes used to manage subjects and their authentication and authorizations to access specific objects. Per NIST CSRC (NIST SP 800-175A), broadly refers to the administration of individual identities within a system, such as a company, a network or even a country. In enterprise IT, identity management is about establishing and managing the roles and access privileges of individual network users.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The methods and processes used to manage subjects and their authentication and authorizations to access specific objects."
 > Link: https://www.cisa.gov/

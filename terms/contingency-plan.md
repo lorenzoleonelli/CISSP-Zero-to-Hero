@@ -12,7 +12,7 @@ related_terms:
 - reference
 - emergency-response
 - backup
-- recovery
+- disaster-recovery-plan
 - negative-control-security
 - critical
 - continuity
@@ -24,10 +24,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), a plan for emergency response, backup operations, and post- disaster recovery in a system as part of a security program to ensure availability of critical system resources and facilitate continuity of operations in a crisis. [NCS04] (See: availability.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "A plan for emergency response, backup operations, and post- disaster recovery in a system as part of a security program to ensure availability of critical system resources and facilitate continuity of operations in a crisis. [NCS04] (See: availability.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
@@ -37,7 +33,7 @@ Per IETF RFC 4949 (Informational / Cross-reference), a plan for emergency respon
 - [reference](reference.md)
 - [emergency-response](emergency-response.md)
 - [backup](backup.md)
-- [recovery](recovery.md)
+- [disaster-recovery-plan](disaster-recovery-plan.md)
 - [negative-control-security](negative-control-security.md)
 - [critical](critical.md)
 - [continuity](continuity.md)

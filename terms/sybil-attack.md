@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/sybil_attack
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8301), a cybersecurity attack wherein an attacker creates multiple accounts and pretends to be many persons at once.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8301)
 > "A cybersecurity attack wherein an attacker creates multiple accounts and pretends to be many persons at once."
 > Link: https://csrc.nist.gov/glossary/term/sybil_attack

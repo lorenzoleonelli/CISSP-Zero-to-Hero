@@ -17,10 +17,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, the main center of operations, administrative hub, or home base from which an organization, corporation, government agency, or military unit is directed and managed.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The main center of operations, administrative hub, or home base from which an organization, corporation, government agency, or military unit is directed and managed."
 > Link: https://www.cisa.gov/

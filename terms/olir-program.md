@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/olir_program
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8204), nIST’s Cybersecurity Framework (CSF) Online Informative References Program.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8204)
 > "NIST’s Cybersecurity Framework (CSF) Online Informative References Program."
 > Link: https://csrc.nist.gov/glossary/term/olir_program

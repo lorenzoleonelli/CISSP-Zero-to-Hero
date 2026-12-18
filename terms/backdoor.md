@@ -29,10 +29,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per SANS, a backdoor is a tool installed after a compromise to give an attacker easier access to the compromised system around any security mechanisms that are in place. Per CISA, backdoor refers to any method by which authorized and unauthorized users are able to get around normal security measures and gain high level user access (aka root access) on a computer system, network, or software application.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A backdoor is a tool installed after a compromise to give an attacker easier access to the compromised system around any security mechanisms that are in place."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

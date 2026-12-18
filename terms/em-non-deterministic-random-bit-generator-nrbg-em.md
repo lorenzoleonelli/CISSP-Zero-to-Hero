@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/non_deterministic_random_bit_generator
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90A Rev. 1), an RBG that always has access to an entropy source and (when working properly) produces output bitstrings that have full entropy. Often called a True Random Number (or Bit) Generator. (Contrast with a deterministic random bit generator).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90A Rev. 1)
 > "An RBG that always has access to an entropy source and (when working properly) produces output bitstrings that have full entropy. Often called a True Random Number (or Bit) Generator. (Contrast with a deterministic random bit generator)."
 > Link: https://csrc.nist.gov/glossary/term/non_deterministic_random_bit_generator

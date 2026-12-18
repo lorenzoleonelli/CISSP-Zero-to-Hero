@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cshake
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-185), the customizable SHAKE function.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-185)
 > "The customizable SHAKE function."
 > Link: https://csrc.nist.gov/glossary/term/cshake

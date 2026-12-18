@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/public_information
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-59), the term 'public information' means any information, regardless of form or format, that an agency discloses, disseminates, or makes available to the public.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-59)
 > "The term 'public information' means any information, regardless of form or format, that an agency discloses, disseminates, or makes available to the public."
 > Link: https://csrc.nist.gov/glossary/term/public_information

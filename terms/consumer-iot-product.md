@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/consumer_iot_product
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8425), ioT products that are intended for personal, family, or household use.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8425)
 > "IoT products that are intended for personal, family, or household use."
 > Link: https://csrc.nist.gov/glossary/term/consumer_iot_product

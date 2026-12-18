@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/deployment_stage
 ---
 
-## Summary
-Per NIST CSRC (NIST AI 100-2e2025), the stage of the machine learning pipeline in which a model is deployed into a live or real-world environment for use, such as being integrated into an en­terprise application or made available to end users through an API.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > "The stage of the machine learning pipeline in which a model is deployed into a live or real-world environment for use, such as being integrated into an en­terprise application or made available to end users through an API."
 > Link: https://csrc.nist.gov/glossary/term/deployment_stage

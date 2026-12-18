@@ -6,7 +6,9 @@ summary: Per NIST CSRC (NIST SP 1800-15B), a broadcast domain that is partitione
   and isolated within a network at the data link layer. A single physical local area
   network (LAN) can be logically partitioned into multiple, independent VLANs; a group
   of devices on one or more physical LANs can be configured to communicate within
-  the same VLAN, as if they were attached to the same physical LAN.
+  the same VLAN, as if they were attached to the same physical LAN. Per Huntress,
+  a Virtual Local Area Network (VLAN) is a virtual partioning of one physical network
+  into multiple, logical networks.
 aliases: []
 related_terms:
 - broadcast
@@ -25,12 +27,11 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 1800-15C)
   url: https://csrc.nist.gov/glossary/term/virtual_local_area_network
+- name: Huntress
+  ref: Huntress Cybersecurity 101
+  url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-15B), a broadcast domain that is partitioned and isolated within a network at the data link layer. A single physical local area network (LAN) can be logically partitioned into multiple, independent VLANs; a group of devices on one or more physical LANs can be configured to communicate within the same VLAN, as if they were attached to the same physical LAN.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-15B)
 > "A broadcast domain that is partitioned and isolated within a network at the data link layer. A single physical local area network (LAN) can be logically partitioned into multiple, independent VLANs; a group of devices on one or more physical LANs can be configured to communicate within the same VLAN, as if they were attached to the same physical LAN."
 > Link: https://csrc.nist.gov/glossary/term/virtual_local_area_network
@@ -38,6 +39,10 @@ Per NIST CSRC (NIST SP 1800-15B), a broadcast domain that is partitioned and iso
 ### NIST CSRC — NIST CSRC (NIST SP 1800-15C)
 > "A broadcast domain that is partitioned and isolated within a network at the data link layer. A single physical local area network (LAN) can be logically partitioned into multiple, independent VLANs; a group of devices on one or more physical LANs can be configured to communicate within the same VLAN as if they were attached to the same physical LAN."
 > Link: https://csrc.nist.gov/glossary/term/virtual_local_area_network
+
+### Huntress — Huntress Cybersecurity 101
+> "A Virtual Local Area Network (VLAN) is a virtual partioning of one physical network into multiple, logical networks."
+> Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
 - [broadcast](broadcast.md)

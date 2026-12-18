@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/matchobserved
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-22 Rev. 1a), a measure of how well the observed values match the expected value. See Sections 2.11 and 3.11.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "A measure of how well the observed values match the expected value. See Sections 2.11 and 3.11."
 > Link: https://csrc.nist.gov/glossary/term/matchobserved

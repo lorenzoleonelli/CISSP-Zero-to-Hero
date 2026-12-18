@@ -37,11 +37,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, an incident as an adverse network event in an information system or network or the threat of the occurrence of such an event. Per CISA, an occurrence that actually or potentially results in adverse consequences to (adverse effects on) (poses a threat to) an information system or the information that the system processes, stores, or transmits and that may require a response action to mitigate the consequences.
-An occurrence that constitutes a violation or imminent threat of violation of security policies, security procedures, or acceptable use policies. Per IETF RFC 4949, see: security incident.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "An incident as an adverse network event in an information system or network or the threat of the occurrence of such an event."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

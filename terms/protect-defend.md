@@ -19,10 +19,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a NICE Framework category consisting of specialty areas responsible for the identification, analysis, and mitigation of threats to internal IT systems or networks.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A NICE Framework category consisting of specialty areas responsible for the identification, analysis, and mitigation of threats to internal IT systems or networks."
 > Link: https://www.cisa.gov/

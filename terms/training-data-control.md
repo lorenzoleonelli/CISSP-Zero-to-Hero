@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/training_data_control
 ---
 
-## Summary
-Per NIST CSRC (NIST AI 100-2e2025), a capability in which an attacker controls some or all of the training data of a machine learning model.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > "A capability in which an attacker controls some or all of the training data of a machine learning model."
 > Link: https://csrc.nist.gov/glossary/term/training_data_control

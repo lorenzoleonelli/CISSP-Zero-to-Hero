@@ -16,10 +16,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, an individual who participates in cyberwarfare, motivated either by personal, patriotic, or religious reasons, but not due to professional requirement.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "An individual who participates in cyberwarfare, motivated either by personal, patriotic, or religious reasons, but not due to professional requirement"
 > Link: https://www.cisa.gov/

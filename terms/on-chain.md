@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/on_chain
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8301), refers to data that is stored or a process that is implemented and executed within a blockchain system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8301)
 > "Refers to data that is stored or a process that is implemented and executed within a blockchain system."
 > Link: https://csrc.nist.gov/glossary/term/on_chain

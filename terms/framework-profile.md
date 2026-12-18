@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/framework_profile
 ---
 
-## Summary
-Per NIST CSRC (NIST Cybersecurity Framework Version 1.1), a representation of the outcomes that a particular system or organization has selected from the Framework Categories and Subcategories.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST Cybersecurity Framework Version 1.1)
 > "A representation of the outcomes that a particular system or organization has selected from the Framework Categories and Subcategories."
 > Link: https://csrc.nist.gov/glossary/term/framework_profile

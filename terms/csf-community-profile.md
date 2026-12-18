@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/csf_community_profile
 ---
 
-## Summary
-Per NIST CSRC (NIST Cybersecurity Framework 2.0), a baseline of CSF outcomes that is created and published to address shared interests and goals among a number of organizations. A Community Profile is typically developed for a particular sector, subsector, technology, threat type, or other use case. An organization can use a Community Profile as the basis for its own Target Profile.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST Cybersecurity Framework 2.0)
 > "A baseline of CSF outcomes that is created and published to address shared interests and goals among a number of organizations. A Community Profile is typically developed for a particular sector, subsector, technology, threat type, or other use case. An organization can use a Community Profile as the basis for its own Target Profile."
 > Link: https://csrc.nist.gov/glossary/term/csf_community_profile

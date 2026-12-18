@@ -71,10 +71,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/information_system_user
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8278r1, NIST IR 8278Ar1), a person, team, or organization that accesses or otherwise uses an OLIR.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8278r1, NIST IR 8278Ar1)
 > "A person, team, or organization that accesses or otherwise uses an OLIR."
 > Link: https://csrc.nist.gov/glossary/term/information_system_user

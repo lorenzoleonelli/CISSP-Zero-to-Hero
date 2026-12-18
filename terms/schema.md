@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/schema
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), an object's defined organization and structure, including the syntax, semantics, and metadata about each field in the structure.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "An object's defined organization and structure, including the syntax, semantics, and metadata about each field in the structure."
 > Link: https://csrc.nist.gov/glossary/term/schema

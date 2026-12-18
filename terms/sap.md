@@ -33,10 +33,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53 Rev. 4), a program established for a specific class of classified information that imposes safeguarding and access requirements that exceed those normally required for information at the same classification level. Per IETF RFC 4949 (Other / Non-security term), see: special access program.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
 > "A program established for a specific class of classified information that imposes safeguarding and access requirements that exceed those normally required for information at the same classification level."
 > Link: https://csrc.nist.gov/glossary/term/sap

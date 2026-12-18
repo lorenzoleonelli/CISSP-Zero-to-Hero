@@ -81,10 +81,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_transport_automated
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-227), a (pair-wise) key-establishment procedure whereby one party (i.e., the sender) selects a value for the secret keying material and then securely distributes the value to another party (i.e., the receiver). Contrast with key agreement.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-227)
 > "A (pair-wise) key-establishment procedure whereby one party (i.e., the sender) selects a value for the secret keying material and then securely distributes the value to another party (i.e., the receiver). Contrast with key agreement."
 > Link: https://csrc.nist.gov/glossary/term/key_transport

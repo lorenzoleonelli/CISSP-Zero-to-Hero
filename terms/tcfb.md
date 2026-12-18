@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/tcfb
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-20), tDEA Cipher Feedback Mode of Operation.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-20)
 > "TDEA Cipher Feedback Mode of Operation"
 > Link: https://csrc.nist.gov/glossary/term/tcfb

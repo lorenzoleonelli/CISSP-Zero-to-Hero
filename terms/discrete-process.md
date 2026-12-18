@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/discrete_process
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3), a type of process where a specified quantity of material moves as a unit (part or group of parts) between work stations and each unit maintains its unique identity.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3)
 > "A type of process where a specified quantity of material moves as a unit (part or group of parts) between work stations and each unit maintains its unique identity."
 > Link: https://csrc.nist.gov/glossary/term/discrete_process

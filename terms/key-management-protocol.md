@@ -29,10 +29,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 2 Rev.1), documented and coordinated rules for exchanging keys and metadata (e.g., X.509 certificates). Per IETF RFC 4949 (Normative / Defined term), a protocol to establish a shared symmetric key between a pair (or a group) of users. (One version of KMP was developed by SDNS, and another by SILS.) Superseded by ISAKMP and IKE.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
 > "Documented and coordinated rules for exchanging keys and metadata (e.g., X.509 certificates)."
 > Link: https://csrc.nist.gov/glossary/term/key_management_protocol

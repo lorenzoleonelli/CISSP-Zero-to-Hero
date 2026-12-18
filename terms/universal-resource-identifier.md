@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/universal_resource_identifier
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-15), a uniform resource identifier, or URI, is a short string containing a name or address which refers to an object in the "web.".
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-15)
 > "A uniform resource identifier, or URI, is a short string containing a name or address which refers to an object in the "web.""
 > Link: https://csrc.nist.gov/glossary/term/universal_resource_identifier

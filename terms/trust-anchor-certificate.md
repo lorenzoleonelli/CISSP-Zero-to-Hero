@@ -23,10 +23,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), a public-key certificate that is used to provide the first public key in a certification path. (See: root certificate, trust anchor, trusted certificate.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "A public-key certificate that is used to provide the first public key in a certification path. (See: root certificate, trust anchor, trusted certificate.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

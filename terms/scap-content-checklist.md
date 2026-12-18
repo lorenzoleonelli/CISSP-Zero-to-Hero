@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/scap_content_checklist
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-70 Rev. 4), an automated checklist that adheres to the SCAP specification in NIST SP 800-126 for documenting security settings in machine-readable standardized SCAP formats.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-70 Rev. 4)
 > "An automated checklist that adheres to the SCAP specification in NIST SP 800-126 for documenting security settings in machine-readable standardized SCAP formats."
 > Link: https://csrc.nist.gov/glossary/term/scap_content_checklist

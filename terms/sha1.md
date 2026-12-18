@@ -14,10 +14,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, a one way cryptographic hash function. Also see "MD5".
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A one way cryptographic hash function. Also see "MD5""
 > Link: https://www.sans.org/security-resources/glossary-of-terms

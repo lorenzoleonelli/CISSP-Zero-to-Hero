@@ -35,10 +35,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), a security service that verifies an identity claimed by or for a system entity in an association. Per IETF RFC 4949 (Informational / Cross-reference), a security service that verifies an identity claimed by or for a system entity in an association. (See: authentication, authentication service.) Tutorial: This service is used at the establishment of, or at times during, an association to confirm the identity of one entity to another, thus protecting against a masquerade by the first entity. However, unlike data origin authentication service, this service requires an association to exist between the two entities, and the corroboration provided by the service is valid only at the current time that the service is provided. (See: "relationship between data integrity service and authentication services" under "data integrity service").
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "A security service that verifies an identity claimed by or for a system entity in an association."
 > Link: https://csrc.nist.gov/glossary/term/peer_entity_authentication_service

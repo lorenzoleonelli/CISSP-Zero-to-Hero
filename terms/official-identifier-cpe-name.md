@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/official_identifier_cpe_name
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7697), any bound representation of a CPE WFN that uniquely identifies a single product class and is contained within the Official CPE Dictionary.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7697)
 > "Any bound representation of a CPE WFN that uniquely identifies a single product class and is contained within the Official CPE Dictionary."
 > Link: https://csrc.nist.gov/glossary/term/official_identifier_cpe_name

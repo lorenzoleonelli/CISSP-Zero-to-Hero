@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/pi
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-188), information with the purpose of uniquely identifying a person within a given context.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-188)
 > "Information with the purpose of uniquely identifying a person within a given context."
 > Link: https://csrc.nist.gov/glossary/term/pi

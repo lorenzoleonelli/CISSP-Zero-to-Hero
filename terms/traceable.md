@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/traceable
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-122), information that is sufficient to make a determination about a specific aspect of an individual's activities or status.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-122)
 > "Information that is sufficient to make a determination about a specific aspect of an individual's activities or status."
 > Link: https://csrc.nist.gov/glossary/term/traceable

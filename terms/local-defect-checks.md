@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/local_defect_checks
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8011 Vol. 1), the defect checks that an organization adds to Foundational defect checks based on an assessment of its own needs and risk tolerance. A local defect check supports or strengthens the Foundational defect checks. Agencies might choose not to apply a given local defect check in cases where the supporting controls have not been selected/implemented.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
 > "The defect checks that an organization adds to Foundational defect checks based on an assessment of its own needs and risk tolerance. A local defect check supports or strengthens the Foundational defect checks. Agencies might choose not to apply a given local defect check in cases where the supporting controls have not been selected/implemented."
 > Link: https://csrc.nist.gov/glossary/term/local_defect_checks

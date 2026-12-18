@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/hostname
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-16B), hostnames are most commonly defined and used in the context of DNS. The hostname of a system typically refers to the fully qualified DNS domain name of that system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-16B)
 > "Hostnames are most commonly defined and used in the context of DNS. The hostname of a system typically refers to the fully qualified DNS domain name of that system."
 > Link: https://csrc.nist.gov/glossary/term/hostname

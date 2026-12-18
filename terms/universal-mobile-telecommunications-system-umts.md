@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/universal_mobile_telecommunications_system
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-101 Rev. 1), a third-generation (3G) mobile phone technology standardized by the 3GPP as the successor to GSM.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1)
 > "A third-generation (3G) mobile phone technology standardized by the 3GPP as the successor to GSM."
 > Link: https://csrc.nist.gov/glossary/term/universal_mobile_telecommunications_system

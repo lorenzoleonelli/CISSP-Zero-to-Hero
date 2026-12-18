@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/assessment_element_attribute
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-137A), an item of information that is specifically applicable to an assessment element, such as the source for the assessment element or risk management level to which the element applies.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-137A)
 > "An item of information that is specifically applicable to an assessment element, such as the source for the assessment element or risk management level to which the element applies."
 > Link: https://csrc.nist.gov/glossary/term/assessment_element_attribute

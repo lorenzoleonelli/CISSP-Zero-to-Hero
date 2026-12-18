@@ -21,10 +21,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, in the NICE Framework, cybersecurity work where a person: Develops and conducts tests of systems to evaluate compliance with specifications and requirements by applying principles and methods for cost-effective planning, evaluating, verifying, and validating of technical, functional, and performance characteristics (including interoperability) of systems or elements of systems incorporating information technology.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "In the NICE Framework, cybersecurity work where a person: Develops and conducts tests of systems to evaluate compliance with specifications and requirements by applying principles and methods for cost-effective planning, evaluating, verifying, and validating of technical, functional, and performance characteristics (including interoperability) of systems or elements of systems incorporating information technology."
 > Link: https://www.cisa.gov/

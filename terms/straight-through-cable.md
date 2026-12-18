@@ -16,10 +16,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, a straight-through cable is where the pins on one side of the connector are wired to the same pins on the other end. It is used for interconnecting nodes on the network.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A straight-through cable is where the pins on one side of the connector are wired to the same pins on the other end. It is used for interconnecting nodes on the network."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

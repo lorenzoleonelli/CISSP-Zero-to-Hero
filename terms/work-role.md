@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/work_role
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-181 Rev. 1), a way of describing a grouping of work for which someone is responsible or accountable.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-181 Rev. 1)
 > "A way of describing a grouping of work for which someone is responsible or accountable."
 > Link: https://csrc.nist.gov/glossary/term/work_role

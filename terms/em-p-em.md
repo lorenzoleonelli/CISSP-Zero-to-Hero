@@ -32,10 +32,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/p_lowercase
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56A Rev. 2), an FFC domain parameter; an odd prime number that determines the size of the finite field <i>GF</i>(<i>p</i>).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56A Rev. 2)
 > "An FFC domain parameter; an odd prime number that determines the size of the finite field <i>GF</i>(<i>p</i>)."
 > Link: https://csrc.nist.gov/glossary/term/p_lowercase

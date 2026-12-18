@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/product_owner
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-216), person or organization responsible for the development, modification, operation, and/or final disposition of software or hardware used in an information system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-216)
 > "Person or organization responsible for the development, modification, operation, and/or final disposition of software or hardware used in an information system."
 > Link: https://csrc.nist.gov/glossary/term/product_owner

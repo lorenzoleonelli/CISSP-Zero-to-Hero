@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/specialized_security_limited_functionality_environment
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-70 Rev. 4), a Custom environment that is highly restrictive and secure; it is usually reserved for systems that have the highest threats and associated impacts.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-70 Rev. 4)
 > "A Custom environment that is highly restrictive and secure; it is usually reserved for systems that have the highest threats and associated impacts."
 > Link: https://csrc.nist.gov/glossary/term/specialized_security_limited_functionality_environment

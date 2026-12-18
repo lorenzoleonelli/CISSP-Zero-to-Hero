@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/hash_algorithm
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-107 Rev. 1), see hash function. “Hash algorithm” and “hash function” are used interchangeably in this Recommendation.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-107 Rev. 1)
 > "See hash function. “Hash algorithm” and “hash function” are used interchangeably in this Recommendation."
 > Link: https://csrc.nist.gov/glossary/term/hash_algorithm

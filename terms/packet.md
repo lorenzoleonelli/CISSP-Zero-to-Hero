@@ -28,10 +28,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-86), the logical unit of network communications produced by the transport layer. Per IETF RFC 4949 (Informational / Cross-reference), a block of data that is carried from a source to a destination through a communication channel or, more generally, across a network. (Compare: datagram, PDU.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
 > "The logical unit of network communications produced by the transport layer."
 > Link: https://csrc.nist.gov/glossary/term/packet

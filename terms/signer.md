@@ -19,10 +19,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Normative / Defined term), a human being or organization entity that uses a private key to sign (i.e., create a digital signature on) a data object. [DSG].
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
 > "A human being or organization entity that uses a private key to sign (i.e., create a digital signature on) a data object. [DSG]"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

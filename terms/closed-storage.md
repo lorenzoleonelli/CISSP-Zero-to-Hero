@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/closed_storage
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), the storage of classified information in properly secured General Services Administration-approved security containers.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "The storage of classified information in properly secured General Services Administration-approved security containers."
 > Link: https://csrc.nist.gov/glossary/term/closed_storage

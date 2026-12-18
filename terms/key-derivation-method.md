@@ -37,10 +37,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_derivation_method
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56C Rev. 2), as used in this Recommendation, a process that derives secret keying material from a shared secret. This Recommendation specifies both one-step and two-step key-derivation methods.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56C Rev. 2)
 > "As used in this Recommendation, a process that derives secret keying material from a shared secret. This Recommendation specifies both one-step and two-step key-derivation methods."
 > Link: https://csrc.nist.gov/glossary/term/key_derivation_method

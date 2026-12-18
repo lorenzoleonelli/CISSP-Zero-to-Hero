@@ -34,10 +34,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/enabling_system
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1), a system that provides support to the life cycle activities associated with the system of interest. Enabling systems are not necessarily delivered with the system of interest and do not necessarily exist in the operational environment of the system of interest.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1)
 > "A system that provides support to the life cycle activities associated with the system of interest. Enabling systems are not necessarily delivered with the system of interest and do not necessarily exist in the operational environment of the system of interest."
 > Link: https://csrc.nist.gov/glossary/term/enabling_system

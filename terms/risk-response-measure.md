@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/risk_response_measure
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-30 Rev. 1, NIST SP 800-39), a specific action taken to respond to an identified risk.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-30 Rev. 1, NIST SP 800-39)
 > "A specific action taken to respond to an identified risk."
 > Link: https://csrc.nist.gov/glossary/term/risk_response_measure

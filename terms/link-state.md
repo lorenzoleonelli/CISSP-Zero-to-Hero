@@ -17,10 +17,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, with link state, routes maintain information about all routers and router-to-router links within a geographic area, and creates a table of best routes with that information.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "With link state, routes maintain information about all routers and router-to-router links within a geographic area, and creates a table of best routes with that information."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

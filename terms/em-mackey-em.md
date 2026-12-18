@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/mackey
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1), key used to compute the MAC; a byte string.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
 > "Key used to compute the MAC; a byte string."
 > Link: https://csrc.nist.gov/glossary/term/mackey

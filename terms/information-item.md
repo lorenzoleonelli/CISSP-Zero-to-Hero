@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/information_item
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), separately identifiable body of information that is produced, stored, and delivered for human use.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "Separately identifiable body of information that is produced, stored, and delivered for human use."
 > Link: https://csrc.nist.gov/glossary/term/information_item

@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/access_vector
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7864), reflects the access required to exploit the vulnerability.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7864)
 > "reflects the access required to exploit the vulnerability."
 > Link: https://csrc.nist.gov/glossary/term/access_vector

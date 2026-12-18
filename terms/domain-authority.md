@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/domain_authority
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), an FCKMS role that is responsible for determining whether another domain’s FCKMS Security Policy is equivalent to or compatible with its own domain policy. The FCKMS system authority often performs this role.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "An FCKMS role that is responsible for determining whether another domain’s FCKMS Security Policy is equivalent to or compatible with its own domain policy. The FCKMS system authority often performs this role."
 > Link: https://csrc.nist.gov/glossary/term/domain_authority

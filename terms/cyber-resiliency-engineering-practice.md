@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cyber_resiliency_engineering_practice
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1), a method, process, modeling technique, or analytical technique used to identify and analyze cyber resiliency solutions.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1)
 > "A method, process, modeling technique, or analytical technique used to identify and analyze cyber resiliency solutions."
 > Link: https://csrc.nist.gov/glossary/term/cyber_resiliency_engineering_practice

@@ -31,10 +31,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/l
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-108r1), an integer specifying the length of the derived keying material <i>K<sub>OUT&nbsp;</sub></i>in bits, which is represented as a bit string when it is an input to a key-derivation function.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-108r1)
 > "An integer specifying the length of the derived keying material <i>K<sub>OUT&nbsp;</sub></i>in bits, which is represented as a bit string when it is an input to a key-derivation function."
 > Link: https://csrc.nist.gov/glossary/term/l

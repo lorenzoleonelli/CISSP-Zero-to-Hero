@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/unbounded_differential_privacy
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-226), a unit of privacy variant that calls two datasets <em>D</em><sub>1</sub> and <i>D</i><sub>2</sub> neighbors if it is possible to construct <i>D</i><sub>2</sub> from <i>D</i><sub>1</sub> by adding or removing one person’s data. Under unbounded differential privacy, neighboring datasets have different sizes.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-226)
 > "A unit of privacy variant that calls two datasets <em>D</em><sub>1</sub> and <i>D</i><sub>2</sub> neighbors if it is possible to construct <i>D</i><sub>2</sub> from <i>D</i><sub>1</sub> by adding or removing one person’s data. Under unbounded differential privacy, neighboring datasets have different sizes."
 > Link: https://csrc.nist.gov/glossary/term/unbounded_differential_privacy

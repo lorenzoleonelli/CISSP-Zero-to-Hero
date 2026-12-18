@@ -24,10 +24,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949, 1. (I) An authentication process that uses a password as the information needed to verify an identity claimed for an entity. (Compare: strong authentication.) 2. (O) "Authentication by means of simple password arrangements." [X509].
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949
 > "1. (I) An authentication process that uses a password as the information needed to verify an identity claimed for an entity. (Compare: strong authentication.) 2. (O) "Authentication by means of simple password arrangements." [X509]"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

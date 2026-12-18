@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/mgfseed
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1), string from which a mask is derived; a byte string.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
 > "String from which a mask is derived; a byte string."
 > Link: https://csrc.nist.gov/glossary/term/mgfseed

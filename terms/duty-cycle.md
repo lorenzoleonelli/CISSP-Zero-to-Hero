@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/duty_cycle
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-98), the percentage of time that a device is operating over a specified period. For example, a reader that is emitting energy to communicate with tags for 15 seconds every minute has a duty cycle of 25%.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-98)
 > "The percentage of time that a device is operating over a specified period. For example, a reader that is emitting energy to communicate with tags for 15 seconds every minute has a duty cycle of 25%."
 > Link: https://csrc.nist.gov/glossary/term/duty_cycle

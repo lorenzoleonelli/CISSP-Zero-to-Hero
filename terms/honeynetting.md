@@ -16,10 +16,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a network set up with intentional vulnerabilities hosted on a decoy server to attract hackers.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "a network set up with intentional vulnerabilities hosted on a decoy server to attract hackers"
 > Link: https://www.cisa.gov/

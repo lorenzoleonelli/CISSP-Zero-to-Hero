@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/fea
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53 Rev. 4), a business-based framework for governmentwide improvement developed by the Office of Management and Budget that is intended to facilitate efforts to transform the federal government to one that is citizen-centered, results-oriented, and market-based.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
 > "A business-based framework for governmentwide improvement developed by the Office of Management and Budget that is intended to facilitate efforts to transform the federal government to one that is citizen-centered, results-oriented, and market-based."
 > Link: https://csrc.nist.gov/glossary/term/fea

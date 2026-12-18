@@ -26,10 +26,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), an implementation approach that places a network security mechanism outside of the system that is to be protected. (Compare: bump-in-the-stack.) Example: IPsec can be implemented outboard, in a physically separate device, so that the system that receives the IPsec protection does not need to be modified at all [R4301]. Military- grade link encryption has mainly been implemented as bump-in-the- wire devices.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "An implementation approach that places a network security mechanism outside of the system that is to be protected. (Compare: bump-in-the-stack.) Example: IPsec can be implemented outboard, in a physically separate device, so that the system that receives the IPsec protection does not need to be modified at all [R4301]. Military- grade link encryption has mainly been implemented as bump-in-the- wire devices."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

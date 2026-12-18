@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/expectation_over_transformation
 ---
 
-## Summary
-Per NIST CSRC (NIST AI 100-2e2025), a method for strengthening adversarial examples to re­main adversarial under image transformations that occur in the real world, such as angle and viewpoint changes. EOT models these perturbations within the opti­mization procedure. Rather than optimizing the log-likelihood of a single example, EOT uses a chosen distribution of transformation functions that take an input con­trolled by the adversary to the “true” input perceived by the classifier.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > "A method for strengthening adversarial examples to re­main adversarial under image transformations that occur in the real world, such as angle and viewpoint changes. EOT models these perturbations within the opti­mization procedure. Rather than optimizing the log-likelihood of a single example, EOT uses a chosen distribution of transformation functions that take an input con­trolled by the adversary to the “true” input perceived by the classifier."
 > Link: https://csrc.nist.gov/glossary/term/expectation_over_transformation

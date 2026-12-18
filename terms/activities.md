@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/activities
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53A Rev. 5), an assessment object that includes specific protection-related pursuits or actions supporting a system that involves people (e.g., conducting system backup operations, monitoring network traffic).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53A Rev. 5)
 > "An assessment object that includes specific protection-related pursuits or actions supporting a system that involves people (e.g., conducting system backup operations, monitoring network traffic)."
 > Link: https://csrc.nist.gov/glossary/term/activities

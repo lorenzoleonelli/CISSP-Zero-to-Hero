@@ -16,10 +16,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, the level of confidence that software is free from vulnerabilities, either intentionally designed into the software or accidentally inserted at any time during its lifecycle, and that the software functions in the intended manner.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The level of confidence that software is free from vulnerabilities, either intentionally designed into the software or accidentally inserted at any time during its lifecycle, and that the software functions in the intended manner."
 > Link: https://www.cisa.gov/

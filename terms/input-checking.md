@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/input_checking
 ---
 
-## Summary
-Per NIST CSRC (FIPS 203), examination of a potential input to an algorithm for the purpose of determining whether it conforms to certain requirements.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 203)
 > "Examination of a potential input to an algorithm for the purpose of determining whether it conforms to certain requirements."
 > Link: https://csrc.nist.gov/glossary/term/input_checking

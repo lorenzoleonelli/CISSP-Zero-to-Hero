@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/telecommunications_security_nomenclature
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), the National Security Agency (NSA) system for identifying the type and purpose of certain items of COMSEC material.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "The National Security Agency (NSA) system for identifying the type and purpose of certain items of COMSEC material."
 > Link: https://csrc.nist.gov/glossary/term/telecommunications_security_nomenclature

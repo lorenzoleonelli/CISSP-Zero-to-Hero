@@ -40,10 +40,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, an attack that attempts to cause a failure in (especially, in the security of) a computer system or other data processing entity by providing more input than the entity can process properly. Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), an attack that attempts to cause a failure in a system by providing more input than the system can process properly. Per IETF RFC 4949, 1. (I) An attack that attempts to cause a failure in a system by providing more input than the system can process properly. (See: denial of service, fairness. Compare: jamming.) Tutorial: Flooding uses "overload" as a type of "obstruction" intended to cause "disruption". 2. (I) The process of delivering data or control messages to every node of a network. (RFC 3753).
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "An attack that attempts to cause a failure in (especially, in the security of) a computer system or other data processing entity by providing more input than the entity can process properly."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/jth_plaintext_segment
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38A), the jth plaintext segment.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38A)
 > "The jth plaintext segment."
 > Link: https://csrc.nist.gov/glossary/term/jth_plaintext_segment

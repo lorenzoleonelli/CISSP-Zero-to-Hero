@@ -74,10 +74,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, ciphertext is the encrypted form of the message being sent. Per CISA, ciphertext is the unreadable, encrypted form of data (plaintext) created by applying an encryption algorithm, designed to ensure confidentiality during storage or transmission. It remains unintelligible without the correct decryption key. Ciphertext is critical for securing data at rest and in transit. Per NIST CSRC (FIPS 203), a bit string that is produced by encapsulation and used as an input to decapsulation. Per IETF RFC 4949, 1. (O) /noun/ Synonym for "cipher text" [I7498-2]. 2. (I) /adjective/ Referring to cipher text. Usage: Commonly used instead of "cipher-text". (Compare: cleartext, plaintext.).
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Ciphertext is the encrypted form of the message being sent."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

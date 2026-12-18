@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/personalization_string
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90A Rev. 1), an optional string of bits that is combined with a secret entropy input and (possibly) a nonce to produce a seed.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90A Rev. 1)
 > "An optional string of bits that is combined with a secret entropy input and (possibly) a nonce to produce a seed."
 > Link: https://csrc.nist.gov/glossary/term/personalization_string

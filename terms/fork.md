@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/fork
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202), a change to blockchain network’s software (usually the consensus algorithm). The changes may be backwards compatible - see Soft Fork, or the changes may not be backwards compatible - see Hard Fork.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "A change to blockchain network’s software (usually the consensus algorithm). The changes may be backwards compatible - see Soft Fork, or the changes may not be backwards compatible - see Hard Fork."
 > Link: https://csrc.nist.gov/glossary/term/fork

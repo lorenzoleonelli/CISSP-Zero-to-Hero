@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/mission_objective
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8406), a high-level goal that must be achieved for an organization to succeed at its primary mission or purpose.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8406)
 > "A high-level goal that must be achieved for an organization to succeed at its primary mission or purpose."
 > Link: https://csrc.nist.gov/glossary/term/mission_objective

@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/e_commerce
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-32), the use of network technology (especially the internet) to buy or sell goods and services.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-32)
 > "The use of network technology (especially the internet) to buy or sell goods and services."
 > Link: https://csrc.nist.gov/glossary/term/e_commerce

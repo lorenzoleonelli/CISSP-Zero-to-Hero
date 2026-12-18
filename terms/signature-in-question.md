@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/signature_in_question
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-89), the digital signature to be verified and validated.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-89)
 > "The digital signature to be verified and validated."
 > Link: https://csrc.nist.gov/glossary/term/signature_in_question

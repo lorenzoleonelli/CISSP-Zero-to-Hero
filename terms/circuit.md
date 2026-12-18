@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/circuit
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7693), a dedicated single connection between two endpoints on a network.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7693)
 > "A dedicated single connection between two endpoints on a network."
 > Link: https://csrc.nist.gov/glossary/term/circuit

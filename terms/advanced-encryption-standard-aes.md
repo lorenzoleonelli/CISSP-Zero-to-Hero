@@ -14,7 +14,11 @@ summary: 'Per SANS, an encryption standard being developed by NIST. Intended to 
   sensitive data. Tutorial: Rijndael was designed to handle additional block sizes
   and key lengths that were not adopted in the AES. Rijndael was selected by NIST
   through a public competition that was held to find a successor to the DEA; the other
-  finalists were MARS, RC6, Serpent, and Twofish.'
+  finalists were MARS, RC6, Serpent, and Twofish. Per Huntress, the Advanced Encryption
+  Standard (AES) is a powerful encryption algorithm designed to protect sensitive
+  data through symmetric keys, ensuring confidentiality and integrity. Developed by
+  the U.S. National Institute of Standards and Technology (NIST) in 2001, it has become
+  the global standard for securing digital information.'
 aliases:
 - Advanced Encryption Standard
 - AES
@@ -49,12 +53,11 @@ sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Normative / Defined term)
   url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: Huntress
+  ref: Huntress Cybersecurity 101
+  url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 ---
 
-## Summary
-Per SANS, an encryption standard being developed by NIST. Intended to specify an unclassified, publicly-disclosed, symmetric encryption algorithm. Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), a U.S. Government-approved cryptographic algorithm that can be used to protect electronic data. The AES algorithm is a symmetric block cipher that can encrypt (encipher) and decrypt (decipher) information. Per IETF RFC 4949 (Normative / Defined term), a U.S. Government standard [FP197] (the successor to DES) that (a) specifies "the AES algorithm", which is a symmetric block cipher that is based on Rijndael and uses key sizes of 128, 192, or 256 bits to operate on a 128-bit block, and (b) states policy for using that algorithm to protect unclassified, sensitive data. Tutorial: Rijndael was designed to handle additional block sizes and key lengths that were not adopted in the AES. Rijndael was selected by NIST through a public competition that was held to find a successor to the DEA; the other finalists were MARS, RC6, Serpent, and Twofish.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "An encryption standard being developed by NIST. Intended to specify an unclassified, publicly-disclosed, symmetric encryption algorithm."
 > Link: https://www.sans.org/security-resources/glossary-of-terms
@@ -78,6 +81,10 @@ Per SANS, an encryption standard being developed by NIST. Intended to specify an
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
 > "See: Advanced Encryption Standard."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
+
+### Huntress — Huntress Cybersecurity 101
+> "The Advanced Encryption Standard (AES) is a powerful encryption algorithm designed to protect sensitive data through symmetric keys, ensuring confidentiality and integrity. Developed by the U.S. National Institute of Standards and Technology (NIST) in 2001, it has become the global standard for securing digital information."
+> Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
 - [encryption](encryption.md)

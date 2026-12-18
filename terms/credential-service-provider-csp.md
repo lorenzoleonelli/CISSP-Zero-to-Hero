@@ -44,10 +44,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/csp
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), a trusted entity whose functions include identity proofing applicants to the identity service and registering authenticators to subscriber accounts. A CSP may be an independent third party.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
 > "A trusted entity whose functions include identity proofing applicants to the identity service and registering authenticators to subscriber accounts. A CSP may be an independent third party."
 > Link: https://csrc.nist.gov/glossary/term/credential_service_provider

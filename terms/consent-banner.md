@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/consent_banner
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), see security banner (also known as notice and consent banners).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "See security banner (also known as notice and consent banners)"
 > Link: https://csrc.nist.gov/glossary/term/consent_banner

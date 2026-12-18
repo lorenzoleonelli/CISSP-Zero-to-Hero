@@ -16,10 +16,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a non-profit organization which specializes in training and professional certifications for cybersecurity professionals.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A non-profit organization which specializes in training and professional certifications for cybersecurity professionals."
 > Link: https://www.cisa.gov/

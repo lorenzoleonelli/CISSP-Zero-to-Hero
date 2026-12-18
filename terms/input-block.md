@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/input_block
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38A), a data block that is an input to either the forward cipher function or the inverse cipher function of the block cipher algorithm.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38A)
 > "A data block that is an input to either the forward cipher function or the inverse cipher function of the block cipher algorithm."
 > Link: https://csrc.nist.gov/glossary/term/input_block

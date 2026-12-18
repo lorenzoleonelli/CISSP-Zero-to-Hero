@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/msl
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53 Rev. 4), capability of an information system that is trusted to contain, and maintain separation between, resources (particularly stored data) of different security domains.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
 > "Capability of an information system that is trusted to contain, and maintain separation between, resources (particularly stored data) of different security domains."
 > Link: https://csrc.nist.gov/glossary/term/msl

@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/erfc
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-22 Rev. 1a), see Erfc.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "See Erfc."
 > Link: https://csrc.nist.gov/glossary/term/erfc

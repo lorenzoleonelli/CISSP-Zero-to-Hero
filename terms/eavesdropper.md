@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/eavesdropper
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-98), a party that secretly receives communications intended for others.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-98)
 > "A party that secretly receives communications intended for others."
 > Link: https://csrc.nist.gov/glossary/term/eavesdropper

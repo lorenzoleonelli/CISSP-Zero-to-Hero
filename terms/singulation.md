@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/singulation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-98), a function performed by a reader to individually identify any tags in the reader’s operating range.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-98)
 > "A function performed by a reader to individually identify any tags in the reader’s operating range."
 > Link: https://csrc.nist.gov/glossary/term/singulation

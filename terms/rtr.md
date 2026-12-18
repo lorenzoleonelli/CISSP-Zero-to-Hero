@@ -36,10 +36,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/rtr
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3, NISTIR 8183, NISTIR 8183A Vol. 1, NISTIR 8183A Vol. 2, NISTIR 8183A Vol. 3, NISTIR 8183 Rev. 1), a computer that is a gateway between two networks at OSI layer 3 and that relays and directs data packets through that inter-network. The most common form of router operates on IP packets.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3, NISTIR 8183, NISTIR 8183A Vol. 1, NISTIR 8183A Vol. 2, NISTIR 8183A Vol. 3, NISTIR 8183 Rev. 1)
 > "A computer that is a gateway between two networks at OSI layer 3 and that relays and directs data packets through that inter-network. The most common form of router operates on IP packets."
 > Link: https://csrc.nist.gov/glossary/term/rtr

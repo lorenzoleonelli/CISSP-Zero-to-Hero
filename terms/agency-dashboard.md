@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/agency_dashboard
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8011 Vol. 1), an organizational-level dashboard that: a) collects data from a collection system; and b) shows detailed assessment object-level data and assessment object-level defects to organizationally authorized personnel.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
 > "An organizational-level dashboard that: a) collects data from a collection system; and b) shows detailed assessment object-level data and assessment object-level defects to organizationally authorized personnel."
 > Link: https://csrc.nist.gov/glossary/term/agency_dashboard

@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/machine_unlearning
 ---
 
-## Summary
-Per NIST CSRC (NIST AI 100-2e2025), a technique that involves selectively removing the influences of spe­cific training data points from a trained machine learning model, such as to remove unwanted capabilities or knowledge in a foundation model, or to enable a user to request the removal of their records from a model. Efficient approximate unlearn­ing techniques may not require retraining the ML model from scratch.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > "A technique that involves selectively removing the influences of spe­cific training data points from a trained machine learning model, such as to remove unwanted capabilities or knowledge in a foundation model, or to enable a user to request the removal of their records from a model. Efficient approximate unlearn­ing techniques may not require retraining the ML model from scratch."
 > Link: https://csrc.nist.gov/glossary/term/machine_unlearning

@@ -7,7 +7,7 @@ summary: Per NIST CSRC (NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5), the requ
   which personally identifiable information can be processed.
 aliases: []
 related_terms:
-- information
+- personal-identifying-information-personally-identifiable-information-pii
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -16,13 +16,9 @@ sources:
   url: https://csrc.nist.gov/glossary/term/personally_identifiable_information_processing_permissions
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5), the requirements for how personally identifiable information can be processed or the conditions under which personally identifiable information can be processed.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5)
 > "The requirements for how personally identifiable information can be processed or the conditions under which personally identifiable information can be processed."
 > Link: https://csrc.nist.gov/glossary/term/personally_identifiable_information_processing_permissions
 
 ## Related Terms
-- [information](information.md)
+- [personal-identifying-information-personally-identifiable-information-pii](personal-identifying-information-personally-identifiable-information-pii.md)

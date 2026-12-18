@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/indirect_identifier
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8053), information that can be used to identify an individual through association with other information.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8053)
 > "information that can be used to identify an individual through association with other information"
 > Link: https://csrc.nist.gov/glossary/term/indirect_identifier

@@ -75,10 +75,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (FIPS 201-3), a list of revoked public key certificates&nbsp;created and digitally signed by a certification&nbsp;authority. Per IETF RFC 4949, 1. (I) A data structure that enumerates digital certificates that have been invalidated by their issuer prior to when they were scheduled to expire. (See: certificate expiration, delta CRL, X.509 certificate revocation list.) 2. (O) "A signed list indicating a set of certificates that are no longer considered valid by the certificate issuer. In addition to the generic term CRL, some specific CRL types are defined for CRLs that cover particular scopes." [X509].
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
 > "A list of revoked public key certificates&nbsp;created and digitally signed by a certification&nbsp;authority."
 > Link: https://csrc.nist.gov/glossary/term/certificate_revocation_list

@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/finite_field_cryptography
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56A Rev. 2), finite Field Cryptography, the public-key cryptographic methods using operations in a multiplicative group of a finite field.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56A Rev. 2)
 > "Finite Field Cryptography, the public-key cryptographic methods using operations in a multiplicative group of a finite field."
 > Link: https://csrc.nist.gov/glossary/term/finite_field_cryptography

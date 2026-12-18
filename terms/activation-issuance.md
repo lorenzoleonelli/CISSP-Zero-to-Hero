@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/activation_issuance
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-79-2), a process that includes the procurement of FIPS-approved blank PIV Cards or hardware/software tokens (for Derived PIV Credential), initializing them using appropriate software and data elements, personalization of these cards/tokens with the identity credentials of authorized subjects, and pick-up/delivery of the personalized cards/tokens to the authorized subjects, along with appropriate instructions for protection and use.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-79-2)
 > "A process that includes the procurement of FIPS-approved blank PIV Cards or hardware/software tokens (for Derived PIV Credential), initializing them using appropriate software and data elements, personalization of these cards/tokens with the identity credentials of authorized subjects, and pick-up/delivery of the personalized cards/tokens to the authorized subjects, along with appropriate instructions for protection and use."
 > Link: https://csrc.nist.gov/glossary/term/activation_issuance

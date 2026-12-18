@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/collection
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-86), the first phase of the computer and network forensics process, which involves identifying, labeling, recording, and acquiring data from the possible sources of relevant data, while following guidelines and procedures that preserve the integrity of the data.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
 > "The first phase of the computer and network forensics process, which involves identifying, labeling, recording, and acquiring data from the possible sources of relevant data, while following guidelines and procedures that preserve the integrity of the data."
 > Link: https://csrc.nist.gov/glossary/term/collection

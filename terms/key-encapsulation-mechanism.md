@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_encapsulation_mechanism
 ---
 
-## Summary
-Per NIST CSRC (FIPS 203, NIST IR 8547), a set of three cryptographic algorithms (KeyGen, Encaps, and Decaps) that can be used by two parties to establish a shared secret key over a public channel.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 203, NIST IR 8547)
 > "A set of three cryptographic algorithms (KeyGen, Encaps, and Decaps) that can be used by two parties to establish a shared secret key over a public channel."
 > Link: https://csrc.nist.gov/glossary/term/key_encapsulation_mechanism

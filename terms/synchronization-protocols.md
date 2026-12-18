@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/synchronization_protocols
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-101 Rev. 1), protocols that allow users to view, modify, and transfer/update data between a cell phone and personal computer.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1)
 > "Protocols that allow users to view, modify, and transfer/update data between a cell phone and personal computer."
 > Link: https://csrc.nist.gov/glossary/term/synchronization_protocols

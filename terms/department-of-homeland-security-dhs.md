@@ -20,10 +20,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a cabinet-level executive department of the U.S. federal government responsible for public security, border control, emergency response, and cybersecurity.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A cabinet-level executive department of the U.S. federal government responsible for public security, border control, emergency response, and cybersecurity."
 > Link: https://www.cisa.gov/

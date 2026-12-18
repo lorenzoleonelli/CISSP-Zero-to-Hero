@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/gxy
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-135 Rev. 1), diffie-Hellman (DH) key exchange value, also called a DH shared secret (in IKE version 1).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-135 Rev. 1)
 > "Diffie-Hellman (DH) key exchange value, also called a DH shared secret (in IKE version 1)."
 > Link: https://csrc.nist.gov/glossary/term/gxy

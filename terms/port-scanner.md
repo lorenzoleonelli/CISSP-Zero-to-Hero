@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/port_scanner
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-115), a program that can remotely determine which ports on a system are open (e.g., whether systems allow connections through those ports).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-115)
 > "A program that can remotely determine which ports on a system are open (e.g., whether systems allow connections through those ports)."
 > Link: https://csrc.nist.gov/glossary/term/port_scanner

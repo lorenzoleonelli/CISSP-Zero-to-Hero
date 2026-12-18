@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/temporal_metrics
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7864), describe the characteristics of misuse vulnerabilities that can change over time but remain constant across user environments.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7864)
 > "describe the characteristics of misuse vulnerabilities that can change over time but remain constant across user environments."
 > Link: https://csrc.nist.gov/glossary/term/temporal_metrics

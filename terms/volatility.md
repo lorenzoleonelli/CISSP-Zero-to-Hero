@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/volatility
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), the potential, tendency, or susceptibility of data, systems, system components, or entities to change over time, change in response to environmental input, or change without a known cause.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "The potential, tendency, or susceptibility of data, systems, system components, or entities to change over time, change in response to environmental input, or change without a known cause."
 > Link: https://csrc.nist.gov/glossary/term/volatility

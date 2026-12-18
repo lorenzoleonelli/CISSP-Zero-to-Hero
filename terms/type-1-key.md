@@ -23,10 +23,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Other / Non-security term), /cryptography, U.S. Government/ "Generated and distributed under the auspices of NSA for use in a cryptographic device for the protection of classified and sensitive national security information." [C4009].
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
 > "/cryptography, U.S. Government/ "Generated and distributed under the auspices of NSA for use in a cryptographic device for the protection of classified and sensitive national security information." [C4009]"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

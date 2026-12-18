@@ -27,10 +27,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/olir_template
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8278Ar1), a spreadsheet that contains the fields necessary for creating a well-formed OLIR for submission to the OLIR Program. It serves as the starting point for the Developer.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8278Ar1)
 > "A spreadsheet that contains the fields necessary for creating a well-formed OLIR for submission to the OLIR Program. It serves as the starting point for the Developer."
 > Link: https://csrc.nist.gov/glossary/term/olir_template

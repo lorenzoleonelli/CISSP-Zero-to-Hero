@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/web_portal
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-95), provides a single point of entry into the SOA for requester entities, enabling them to access Web services transparently from any device at virtually any location.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-95)
 > "Provides a single point of entry into the SOA for requester entities, enabling them to access Web services transparently from any device at virtually any location."
 > Link: https://csrc.nist.gov/glossary/term/web_portal

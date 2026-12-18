@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/xml_encryption
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-95), a process/mechanism for encrypting and decrypting XML documents or parts of documents. World Wide Web Consortium (W3C) XML Encryption Syntax and Processing, http://www.w3.org/TR/xmlenc-core.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-95)
 > "A process/mechanism for encrypting and decrypting XML documents or parts of documents. World Wide Web Consortium (W3C) XML Encryption Syntax and Processing, http://www.w3.org/TR/xmlenc-core"
 > Link: https://csrc.nist.gov/glossary/term/xml_encryption

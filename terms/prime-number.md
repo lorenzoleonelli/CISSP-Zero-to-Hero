@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/prime_number
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56B Rev. 2), an integer greater than 1 that has no positive integer factors other than 1 and itself.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2)
 > "An integer greater than 1 that has no positive integer factors other than 1 and itself."
 > Link: https://csrc.nist.gov/glossary/term/prime_number

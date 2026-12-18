@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/trusted_compute_pool
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-19B), a physical or logical grouping of computing hardware in a data center that is tagged with specific and varying security policies. Within a trusted compute pool, the access and execution of applications and workloads are monitored, controlled, audited, etc.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-19B)
 > "A physical or logical grouping of computing hardware in a data center that is tagged with specific and varying security policies. Within a trusted compute pool, the access and execution of applications and workloads are monitored, controlled, audited, etc."
 > Link: https://csrc.nist.gov/glossary/term/trusted_compute_pool

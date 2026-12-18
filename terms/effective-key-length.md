@@ -19,10 +19,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Other / Non-security term), "A measure of strength of a cryptographic algorithm, regardless of actual key length." [IATF] (See: work factor.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
 > ""A measure of strength of a cryptographic algorithm, regardless of actual key length." [IATF] (See: work factor.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/entity_authentication
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 2 Rev.1), the process of providing assurance about the identity of an entity interacting with a system (e.g., to access a resource). Also see Source authentication.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
 > "The process of providing assurance about the identity of an entity interacting with a system (e.g., to access a resource). Also see Source authentication."
 > Link: https://csrc.nist.gov/glossary/term/entity_authentication

@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/biometric_verification_decision
 ---
 
-## Summary
-Per NIST CSRC (FIPS 201-3), a determination of whether biometric probe(s) and biometric reference(s) have the same biometric source based on comparison score(s) during a biometric verification transaction.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
 > "A determination of whether biometric probe(s) and biometric reference(s) have the same biometric source based on comparison score(s) during a biometric verification transaction."
 > Link: https://csrc.nist.gov/glossary/term/biometric_verification_decision

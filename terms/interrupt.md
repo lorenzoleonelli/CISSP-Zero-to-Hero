@@ -14,10 +14,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, an Interrupt is a signal that informs the OS that something has occurred.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "An Interrupt is a signal that informs the OS that something has occurred."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

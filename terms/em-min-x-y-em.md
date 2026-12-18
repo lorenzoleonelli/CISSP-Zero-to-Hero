@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/min_x_y
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-107 Rev. 1), the minimum ofx and y. For example, if x < y, then min(x, y) = x.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-107 Rev. 1)
 > "The minimum ofx and y. For example, if x < y, then min(x, y) = x."
 > Link: https://csrc.nist.gov/glossary/term/min_x_y

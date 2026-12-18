@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/inspection
 ---
 
-## Summary
-Per NIST CSRC (Cybersecurity Labeling for Consumer IoT Products), examination of an object of conformity assessment and determination of its conformity with detailed requirements or, on the basis of professional judgement, with general requirements.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (Cybersecurity Labeling for Consumer IoT Products)
 > "Examination of an object of conformity assessment and determination of its conformity with detailed requirements or, on the basis of professional judgement, with general requirements."
 > Link: https://csrc.nist.gov/glossary/term/inspection

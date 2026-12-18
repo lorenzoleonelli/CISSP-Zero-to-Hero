@@ -20,10 +20,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Deprecated usage), synonym for "digital certificate". Deprecated Term: IDOCs SHOULD NOT use this term. It is a service mark of a commercial firm, and it unnecessarily duplicates the meaning of a better-established term. (See: credential.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
 > "Synonym for "digital certificate". Deprecated Term: IDOCs SHOULD NOT use this term. It is a service mark of a commercial firm, and it unnecessarily duplicates the meaning of a better-established term. (See: credential.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

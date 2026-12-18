@@ -35,10 +35,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ir
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-61r3), the remediation or mitigation of violations of security policies and recommended practices.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-61r3)
 > "The remediation or mitigation of violations of security policies and recommended practices."
 > Link: https://csrc.nist.gov/glossary/term/ir

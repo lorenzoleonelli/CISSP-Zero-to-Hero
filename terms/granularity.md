@@ -21,10 +21,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949, 1. (N) /access control/ Relative fineness to which an access control mechanism can be adjusted. 2. (N) /data security/ "The size of the smallest protectable unit of information" in a trusted system. [Huff].
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949
 > "1. (N) /access control/ Relative fineness to which an access control mechanism can be adjusted. 2. (N) /data security/ "The size of the smallest protectable unit of information" in a trusted system. [Huff]"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

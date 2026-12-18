@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/upgrade_management_system
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7823), the hardware and software used to communicate and manage the Upgrade Process. The Upgrade Management System may be included in the Network Management System.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7823)
 > "The hardware and software used to communicate and manage the Upgrade Process. The Upgrade Management System may be included in the Network Management System."
 > Link: https://csrc.nist.gov/glossary/term/upgrade_management_system

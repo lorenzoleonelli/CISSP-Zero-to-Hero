@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_certification
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 2 Rev.1), in a Public Key Infrastructure (PKI), a process that permits keys or key components to be unambiguously associated with their certificate sources (e.g., using digital signatures to associate public-key certificates with the certification authorities that issued them).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
 > "In a Public Key Infrastructure (PKI), a process that permits keys or key components to be unambiguously associated with their certificate sources (e.g., using digital signatures to associate public-key certificates with the certification authorities that issued them)."
 > Link: https://csrc.nist.gov/glossary/term/key_certification

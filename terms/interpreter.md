@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/interpreter
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-28 Version 2), a program that processes a script or other program expression and carries out the requested action, in accordance with the language definition.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-28 Version 2)
 > "A program that processes a script or other program expression and carries out the requested action, in accordance with the language definition."
 > Link: https://csrc.nist.gov/glossary/term/interpreter

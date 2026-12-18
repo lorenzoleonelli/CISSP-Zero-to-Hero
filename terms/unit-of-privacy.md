@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/unit_of_privacy
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-226), the choice of definition for neighboring datasets.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-226)
 > "The choice of definition for neighboring datasets."
 > Link: https://csrc.nist.gov/glossary/term/unit_of_privacy

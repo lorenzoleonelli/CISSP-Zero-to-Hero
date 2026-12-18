@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/operation
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 6192), the set of access modes or types permitted on objects of the system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 6192)
 > "the set of access modes or types permitted on objects of the system."
 > Link: https://csrc.nist.gov/glossary/term/operation

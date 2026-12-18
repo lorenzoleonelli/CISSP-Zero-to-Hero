@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/unmanaged_device
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-21B, NISTIR 8011 Vol. 1), a device inside the assessment boundary that is either unauthorized or, if authorized, not assigned to a person to administer.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-21B, NISTIR 8011 Vol. 1)
 > "A device inside the assessment boundary that is either unauthorized or, if authorized, not assigned to a person to administer."
 > Link: https://csrc.nist.gov/glossary/term/unmanaged_device

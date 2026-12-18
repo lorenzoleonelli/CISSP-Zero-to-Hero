@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/word
 ---
 
-## Summary
-Per NIST CSRC (FIPS 197), a group of 32 bits that is treated either as a single entity or as an array of 4 bytes.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 197)
 > "A group of 32 bits that is treated either as a single entity or as an array of 4 bytes."
 > Link: https://csrc.nist.gov/glossary/term/word

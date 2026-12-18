@@ -35,10 +35,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/client
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-146), a machine or software application that accesses a cloud over a network connection, perhaps on behalf of a consumer; and.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-146)
 > "a machine or software application that accesses a cloud over a network connection, perhaps on behalf of a consumer; and"
 > Link: https://csrc.nist.gov/glossary/term/client

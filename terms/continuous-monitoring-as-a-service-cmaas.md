@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cmaas
 ---
 
-## Summary
-Per CISA, continuous Monitoring as a Service (CMaaS) is a cloud-based, outsourced cybersecurity solution that provides real-time, automated oversight of an organization's IT infrastructure, security controls, and compliance status. Per NIST CSRC (NISTIR 8011 Vol. 1), see Continuous Monitoring as a Service.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Continuous Monitoring as a Service (CMaaS) is a cloud-based, outsourced cybersecurity solution that provides real-time, automated oversight of an organization's IT infrastructure, security controls, and compliance status."
 > Link: https://www.cisa.gov/

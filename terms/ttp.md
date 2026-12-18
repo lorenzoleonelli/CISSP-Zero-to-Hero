@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ttp
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-89), an entity other than the owner and verifier that is trusted by the owner, the verifier or both to provide certain services.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-89)
 > "An entity other than the owner and verifier that is trusted by the owner, the verifier or both to provide certain services."
 > Link: https://csrc.nist.gov/glossary/term/ttp

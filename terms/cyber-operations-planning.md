@@ -24,10 +24,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, in the NICE Framework, cybersecurity work where a person: Performs in-depth joint targeting and cyber planning process. Gathers information and develops detailed Operational Plans and Orders supporting requirements. Conducts strategic and operational-level planning across the full range of operations for integrated information and cyberspace operations.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "in the NICE Framework, cybersecurity work where a person: Performs in-depth joint targeting and cyber planning process. Gathers information and develops detailed Operational Plans and Orders supporting requirements. Conducts strategic and operational-level planning across the full range of operations for integrated information and cyberspace operations."
 > Link: https://www.cisa.gov/

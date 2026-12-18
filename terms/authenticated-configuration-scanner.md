@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/authenticated_configuration_scanner
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7511 Rev. 4), a product that runs with administrative or root privileges on a target system to conduct its assessment.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7511 Rev. 4)
 > "A product that runs with administrative or root privileges on a target system to conduct its assessment."
 > Link: https://csrc.nist.gov/glossary/term/authenticated_configuration_scanner

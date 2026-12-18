@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/training_stage
 ---
 
-## Summary
-Per NIST CSRC (NIST AI 100-2e2025), the stage of a machine learning pipeline in which a model learns parameters that minimize its error against an objective function based on training data.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > "The stage of a machine learning pipeline in which a model learns parameters that minimize its error against an objective function based on training data."
 > Link: https://csrc.nist.gov/glossary/term/training_stage

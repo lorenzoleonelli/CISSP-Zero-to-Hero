@@ -13,7 +13,7 @@ related_terms:
 - unauthorized-disclosure
 - person
 - authorized-user
-- information
+- personal-identifying-information-personally-identifiable-information-pii
 - authorized
 - unauthorized-access
 - access
@@ -35,10 +35,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/breach
 ---
 
-## Summary
-Per NIST CSRC, the loss of control, compromise, unauthorized disclosure, unauthorized acquisition, or any similar occurrence where (1) a person other than an authorized user accesses or potentially accesses personally identifiable information or (2) an authorized user accesses personally identifiable information for an other than authorized purpose.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC
 > "The loss of control, compromise, unauthorized disclosure, unauthorized acquisition, or any similar occurrence where (1) a person other than an authorized user accesses or potentially accesses personally identifiable information or (2) an authorized user accesses personally identifiable information for an other than authorized purpose."
 > Link: https://csrc.nist.gov/glossary/term/breach
@@ -60,7 +56,7 @@ Per NIST CSRC, the loss of control, compromise, unauthorized disclosure, unautho
 - [unauthorized-disclosure](unauthorized-disclosure.md)
 - [person](person.md)
 - [authorized-user](authorized-user.md)
-- [information](information.md)
+- [personal-identifying-information-personally-identifiable-information-pii](personal-identifying-information-personally-identifiable-information-pii.md)
 - [authorized](authorized.md)
 - [unauthorized-access](unauthorized-access.md)
 - [access](access.md)

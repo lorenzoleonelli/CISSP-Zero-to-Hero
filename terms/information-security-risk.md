@@ -40,10 +40,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/information_security_risk
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), the risk to organizational operations (including mission, functions, image, reputation), organizational assets, individuals, other organizations, and the Nation due to the potential for unauthorized access, use, disclosure, disruption, modification, or destruction of information and/or information systems. See risk.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "The risk to organizational operations (including mission, functions, image, reputation), organizational assets, individuals, other organizations, and the Nation due to the potential for unauthorized access, use, disclosure, disruption, modification, or destruction of information and/or information systems. See risk."
 > Link: https://csrc.nist.gov/glossary/term/information_security_risk

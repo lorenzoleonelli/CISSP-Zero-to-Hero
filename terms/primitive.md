@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/primitive
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56B Rev. 2), a low-level cryptographic algorithm that is used as a basic building block for higher-level cryptographic operations or schemes.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2)
 > "A low-level cryptographic algorithm that is used as a basic building block for higher-level cryptographic operations or schemes."
 > Link: https://csrc.nist.gov/glossary/term/primitive

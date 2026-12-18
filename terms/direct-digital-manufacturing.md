@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/direct_digital_manufacturing
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8041), fabricating physical objects from a data file using computer-controlled processes with little to no human intervention. It includes Additive Manufacturing (AM), 3D printing, and rapid prototyping.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8041)
 > "fabricating physical objects from a data file using computer-controlled processes with little to no human intervention. It includes Additive Manufacturing (AM), 3D printing, and rapid prototyping."
 > Link: https://csrc.nist.gov/glossary/term/direct_digital_manufacturing

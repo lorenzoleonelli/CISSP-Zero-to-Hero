@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cui_categories
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-172A), those types of information for which laws, regulations, or government-wide policies require or permit agencies to exercise safeguarding or dissemination controls, and which the CUI Executive Agent has approved and listed in the CUI Registry.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-172A)
 > "Those types of information for which laws, regulations, or government-wide policies require or permit agencies to exercise safeguarding or dissemination controls, and which the CUI Executive Agent has approved and listed in the CUI Registry."
 > Link: https://csrc.nist.gov/glossary/term/cui_categories

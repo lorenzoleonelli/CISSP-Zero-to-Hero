@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/pnt_data
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8323, NIST IR 8323r1), all information used to form or disseminate PNT solutions, including signals, waveforms, and network packets.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8323, NIST IR 8323r1)
 > "All information used to form or disseminate PNT solutions, including signals, waveforms, and network packets."
 > Link: https://csrc.nist.gov/glossary/term/pnt_data

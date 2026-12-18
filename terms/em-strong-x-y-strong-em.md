@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/x_y_block_product
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38D), the product of two blocks, X and Y, regarded as elements of a certain binary Galois field.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38D)
 > "The product of two blocks, X and Y, regarded as elements of a certain binary Galois field."
 > Link: https://csrc.nist.gov/glossary/term/x_y_block_product

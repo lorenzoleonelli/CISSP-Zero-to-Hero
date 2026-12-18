@@ -10,7 +10,7 @@ related_terms:
 - individual
 - internet
 - intent
-- information
+- personal-identifying-information-personally-identifiable-information-pii
 - aggregation
 - subject
 review_status: needs_review
@@ -25,10 +25,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, search for and publish private or identifying information about (a particular individual) on the internet, typically with malicious intent.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "search for and publish private or identifying information about (a particular individual) on the internet, typically with malicious intent."
 > Link: https://www.cisa.gov/
@@ -43,6 +39,6 @@ The aggregation and provision of previously published material is generally lega
 - [individual](individual.md)
 - [internet](internet.md)
 - [intent](intent.md)
-- [information](information.md)
+- [personal-identifying-information-personally-identifiable-information-pii](personal-identifying-information-personally-identifiable-information-pii.md)
 - [aggregation](aggregation.md)
 - [subject](subject.md)

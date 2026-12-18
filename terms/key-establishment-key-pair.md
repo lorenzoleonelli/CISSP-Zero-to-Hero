@@ -48,10 +48,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_establishment_key_pair
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 2), a public key and its corresponding private key; a key pair is used with a public key algorithm.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 2)
 > "A public key and its corresponding private key; a key pair is used with a public key algorithm."
 > Link: https://csrc.nist.gov/glossary/term/key_establishment_key_pair

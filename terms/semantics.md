@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/semantics
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), the intended meaning of acceptable sentences of a language.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "The intended meaning of acceptable sentences of a language."
 > Link: https://csrc.nist.gov/glossary/term/semantics

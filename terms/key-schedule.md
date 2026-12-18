@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_schedule
 ---
 
-## Summary
-Per NIST CSRC (FIPS 197), the sequence of round keys that are generated from the key by KEYEXPANSION.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 197)
 > "The sequence of round keys that are generated from the key by KEYEXPANSION."
 > Link: https://csrc.nist.gov/glossary/term/key_schedule

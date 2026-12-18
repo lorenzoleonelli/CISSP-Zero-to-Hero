@@ -16,10 +16,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a five-level alert system used by the United States Armed Forces to signal the risk of military action.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A five-level alert system used by the United States Armed Forces to signal the risk of military action."
 > Link: https://www.cisa.gov/

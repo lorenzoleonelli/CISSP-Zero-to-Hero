@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/hspd_12
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-79-2), homeland Security Presidential Directive; HSPD-12 established the policy for which FIPS 201-2 was developed.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-79-2)
 > "Homeland Security Presidential Directive; HSPD-12 established the policy for which FIPS 201-2 was developed."
 > Link: https://csrc.nist.gov/glossary/term/hspd_12

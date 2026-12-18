@@ -25,10 +25,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), a security service that protects data against unauthorized disclosure. (See: access control, data confidentiality, datagram confidentiality service, flow control, inference control.) Deprecated Usage: IDOCs SHOULD NOT use this term as a synonym for "privacy", which is a different concept.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "A security service that protects data against unauthorized disclosure. (See: access control, data confidentiality, datagram confidentiality service, flow control, inference control.) Deprecated Usage: IDOCs SHOULD NOT use this term as a synonym for "privacy", which is a different concept."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

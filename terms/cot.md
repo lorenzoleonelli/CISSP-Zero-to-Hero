@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cot
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8320), a method for maintaining valid trust boundaries by applying a principle of transitive trust, where each software module in a system boot process is required to measure the next module before transitioning control.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8320)
 > "A method for maintaining valid trust boundaries by applying a principle of transitive trust, where each software module in a system boot process is required to measure the next module before transitioning control."
 > Link: https://csrc.nist.gov/glossary/term/cot

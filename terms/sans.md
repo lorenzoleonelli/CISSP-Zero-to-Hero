@@ -25,10 +25,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per SANS, sysAdmin, Audit, Network, Security. Per CISA, a global leader in cybersecurity training, hands-on labs, and professional certifications.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "SysAdmin, Audit, Network, Security"
 > Link: https://www.sans.org/security-resources/glossary-of-terms

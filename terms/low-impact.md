@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/low_impact
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-175A), the loss of confidentiality, integrity, or availability could be expected to have a limited adverse effect on organizational operations, organizational assets, or individuals.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-175A)
 > "The loss of confidentiality, integrity, or availability could be expected to have a limited adverse effect on organizational operations, organizational assets, or individuals."
 > Link: https://csrc.nist.gov/glossary/term/low_impact

@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/active_security_testing
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-115), security testing that involves direct interaction with a target, such as sending packets to a target.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-115)
 > "Security testing that involves direct interaction with a target, such as sending packets to a target."
 > Link: https://csrc.nist.gov/glossary/term/active_security_testing

@@ -21,10 +21,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, inetd (or Internet Daemon) is an application that controls smaller internet services like telnet, ftp, and POP.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Inetd (or Internet Daemon) is an application that controls smaller internet services like telnet, ftp, and POP."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

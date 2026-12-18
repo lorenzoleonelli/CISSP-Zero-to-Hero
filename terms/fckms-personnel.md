@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/fckms_personnel
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), the individuals of an FCKMS service-providing organization that are authorized to assume the supported roles of the FCKMS.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "The individuals of an FCKMS service-providing organization that are authorized to assume the supported roles of the FCKMS."
 > Link: https://csrc.nist.gov/glossary/term/fckms_personnel

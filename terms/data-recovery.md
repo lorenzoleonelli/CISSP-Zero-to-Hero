@@ -24,10 +24,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949, 1. (I) /cryptanalysis/ A process for learning, from some cipher text, the plain text that was previously encrypted to produce the cipher text. (See: recovery.) 2. (I) /system integrity/ The process of restoring information following damage or destruction.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949
 > "1. (I) /cryptanalysis/ A process for learning, from some cipher text, the plain text that was previously encrypted to produce the cipher text. (See: recovery.) 2. (I) /system integrity/ The process of restoring information following damage or destruction."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/rag
 ---
 
-## Summary
-Per NIST CSRC (NIST AI 100-2e2025), a type of GenAI system in which a model is paired with a separate information retrieval system (or ”knowledge base”). Based on a user query, the RAG system identifies relevant information within the knowledge base and provides it to the GenAI model in context for the model to use in formu­lating its response. RAG systems allow the internal knowledge of a GenAI model to be modified without the need for retraining.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > "A type of GenAI system in which a model is paired with a separate information retrieval system (or ”knowledge base”). Based on a user query, the RAG system identifies relevant information within the knowledge base and provides it to the GenAI model in context for the model to use in formu­lating its response. RAG systems allow the internal knowledge of a GenAI model to be modified without the need for retraining."
 > Link: https://csrc.nist.gov/glossary/term/rag

@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/information_management_policy
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), the high-level policy of an organization that specifies what information is to be collected or created, and how it is to be managed.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "The high-level policy of an organization that specifies what information is to be collected or created, and how it is to be managed."
 > Link: https://csrc.nist.gov/glossary/term/information_management_policy

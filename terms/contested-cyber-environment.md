@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/contested_cyber_environment
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1), an environment in which APT actors, competing entities, and entities with similar resource needs contend for control or use of cyber resources.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1)
 > "An environment in which APT actors, competing entities, and entities with similar resource needs contend for control or use of cyber resources."
 > Link: https://csrc.nist.gov/glossary/term/contested_cyber_environment

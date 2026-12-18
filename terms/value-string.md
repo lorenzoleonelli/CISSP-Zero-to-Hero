@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/value_string
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7696), a value assigned to an attribute of a WFN. It must be a non-empty contiguous string of bytes encoded using printable Unicode Transformation Format-8 (UTF-8) characters with hexadecimal values between x00 and x7F.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7696)
 > "A value assigned to an attribute of a WFN. It must be a non-empty contiguous string of bytes encoded using printable Unicode Transformation Format-8 (UTF-8) characters with hexadecimal values between x00 and x7F."
 > Link: https://csrc.nist.gov/glossary/term/value_string

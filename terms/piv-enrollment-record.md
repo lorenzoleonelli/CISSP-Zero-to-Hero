@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/piv_enrollment_record
 ---
 
-## Summary
-Per NIST CSRC (FIPS 201-3), a sequence of related enrollment data sets that is created and maintained by PIV Card issuers. The PIV enrollment record typically contains data collected at each step of the PIV identity proofing, registration, and issuance processes.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
 > "A sequence of related enrollment data sets that is created and maintained by PIV Card issuers. The PIV enrollment record typically contains data collected at each step of the PIV identity proofing, registration, and issuance processes."
 > Link: https://csrc.nist.gov/glossary/term/piv_enrollment_record

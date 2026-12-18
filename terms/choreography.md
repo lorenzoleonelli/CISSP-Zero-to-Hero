@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/choreography
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-95), defines the requirements and sequences through which multiple Web services interact.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-95)
 > "Defines the requirements and sequences through which multiple Web services interact."
 > Link: https://csrc.nist.gov/glossary/term/choreography

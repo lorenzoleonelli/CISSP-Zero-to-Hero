@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/quasi_identifier
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-188), a variable that can be used to identify an individual through association with another variable.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-188)
 > "A variable that can be used to identify an individual through association with another variable."
 > Link: https://csrc.nist.gov/glossary/term/quasi_identifier

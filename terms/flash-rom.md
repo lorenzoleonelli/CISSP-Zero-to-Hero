@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/flash_rom
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72), non-volatile memory that is writable.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72)
 > "Non-volatile memory that is writable."
 > Link: https://csrc.nist.gov/glossary/term/flash_rom

@@ -37,10 +37,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/accuracy_relative
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-188), closeness of computations or estimates to the exact or true values that the statistics were intended to measure.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-188)
 > "Closeness of computations or estimates to the exact or true values that the statistics were intended to measure."
 > Link: https://csrc.nist.gov/glossary/term/accuracy

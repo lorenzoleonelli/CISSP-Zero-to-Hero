@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/foundational_defect_checks
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8011 Vol. 1), defect checks that expose ineffectiveness of controls that are fundamental to the purposes of the capability (e.g., HWAM, or SWAM, or Configuration Setting Management) in which the defect check appears.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
 > "Defect checks that expose ineffectiveness of controls that are fundamental to the purposes of the capability (e.g., HWAM, or SWAM, or Configuration Setting Management) in which the defect check appears."
 > Link: https://csrc.nist.gov/glossary/term/foundational_defect_checks

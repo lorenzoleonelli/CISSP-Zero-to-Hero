@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/transaction_fee
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202, NISTIR 8301), an amount of cryptocurrency charged to process a blockchain transaction. Given to publishing nodes to include the transaction within a block.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202, NISTIR 8301)
 > "An amount of cryptocurrency charged to process a blockchain transaction. Given to publishing nodes to include the transaction within a block."
 > Link: https://csrc.nist.gov/glossary/term/transaction_fee

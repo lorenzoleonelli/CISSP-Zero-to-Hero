@@ -25,10 +25,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, in the NICE Framework, cybersecurity work where a person: Manages information security (e.g., information security) implications within the organization, specific program, or other area of responsibility, to include strategic, personnel, infrastructure, policy enforcement, emergency planning, security awareness, and other resources (e.g., the role of a Chief Information Security Officer).
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "In the NICE Framework, cybersecurity work where a person: Manages information security (e.g., information security) implications within the organization, specific program, or other area of responsibility, to include strategic, personnel, infrastructure, policy enforcement, emergency planning, security awareness, and other resources (e.g., the role of a Chief Information Security Officer)."
 > Link: https://www.cisa.gov/

@@ -19,10 +19,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), a technique that disperses a single, logically related set of tasks among a group of geographically separate yet cooperating computers. (See: distributed attack.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "A technique that disperses a single, logically related set of tasks among a group of geographically separate yet cooperating computers. (See: distributed attack.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

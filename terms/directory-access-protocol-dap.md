@@ -12,11 +12,11 @@ related_terms:
 - lightweight-directory-access-protocol-ldap
 - protocol
 - directory
-- agent
+- user-agent
 - x-500
 - client
 - backup
-- server
+- agent
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,10 +25,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Normative / Defined term), an OSI protocol [X519] for communication between a Directory User Agent (a type of X.500 client) and a Directory System Agent (a type of X.500 server). (See: LDAP.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
 > "An OSI protocol [X519] for communication between a Directory User Agent (a type of X.500 client) and a Directory System Agent (a type of X.500 server). (See: LDAP.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
@@ -37,8 +33,8 @@ Per IETF RFC 4949 (Normative / Defined term), an OSI protocol [X519] for communi
 - [lightweight-directory-access-protocol-ldap](lightweight-directory-access-protocol-ldap.md)
 - [protocol](protocol.md)
 - [directory](directory.md)
-- [agent](agent.md)
+- [user-agent](user-agent.md)
 - [x-500](x-500.md)
 - [client](client.md)
 - [backup](backup.md)
-- [server](server.md)
+- [agent](agent.md)

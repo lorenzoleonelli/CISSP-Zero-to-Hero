@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/identity_key
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7966), a private key that is used for authentication in the SSH protocol; grants access to the accounts for which the corresponding public key has been configured as an authorized key.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7966)
 > "A private key that is used for authentication in the SSH protocol; grants access to the accounts for which the corresponding public key has been configured as an authorized key."
 > Link: https://csrc.nist.gov/glossary/term/identity_key

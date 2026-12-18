@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/inverse_cipher_operation_inverse_transformation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-67 Rev. 2, NIST SP 800-67 Rev. 1), the block cipher algorithm function that is the inverse of the forward cipher function. The term “inverse cipher operation” is used for TDEA, while the term “inverse transformation” is used for DEA.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-67 Rev. 2, NIST SP 800-67 Rev. 1)
 > "The block cipher algorithm function that is the inverse of the forward cipher function. The term “inverse cipher operation” is used for TDEA, while the term “inverse transformation” is used for DEA."
 > Link: https://csrc.nist.gov/glossary/term/inverse_cipher_operation_inverse_transformation

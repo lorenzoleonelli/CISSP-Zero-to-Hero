@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/comsec_service_authority
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), see service authority.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "See service authority."
 > Link: https://csrc.nist.gov/glossary/term/comsec_service_authority

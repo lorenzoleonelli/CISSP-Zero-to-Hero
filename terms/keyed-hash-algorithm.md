@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/keyed_hash_algorithm
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-77), algorithm that creates a hash based on both a message and a secret key; also known as a hash message authentication code algorithm.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-77)
 > "Algorithm that creates a hash based on both a message and a secret key; also known as a hash message authentication code algorithm."
 > Link: https://csrc.nist.gov/glossary/term/keyed_hash_algorithm

@@ -40,10 +40,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/memorandum_of_understanding_or_agreement
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), used to document agreements and execute or deliver support with or without reimbursement between any two or more parties. When a support agreement involves reimbursement, an MOA can be used to further detail terms and conditions in addition to the FS Form 7600A.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Used to document agreements and execute or deliver support with or without reimbursement between any two or more parties. When a support agreement involves reimbursement, an MOA can be used to further detail terms and conditions in addition to the FS Form 7600A."
 > Link: https://csrc.nist.gov/glossary/term/memorandum_of_understanding_or_agreement

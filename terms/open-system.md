@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/open_system
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-98), a system that allows entities from different enterprises to access information related to tags used in the system. Open systems use an inter-enterprise subsystem to share information between entities.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-98)
 > "A system that allows entities from different enterprises to access information related to tags used in the system. Open systems use an inter-enterprise subsystem to share information between entities."
 > Link: https://csrc.nist.gov/glossary/term/open_system

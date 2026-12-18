@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/mode_of_iteration
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-108r1), a method for iterating the multiple invocations of a pseudorandom function in order to derive the keying material with a required length.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-108r1)
 > "A method for iterating the multiple invocations of a pseudorandom function in order to derive the keying material with a required length."
 > Link: https://csrc.nist.gov/glossary/term/mode_of_iteration

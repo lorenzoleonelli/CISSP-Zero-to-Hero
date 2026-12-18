@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/interoperating_system
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), system that exchanges information with the system of interest and uses the information that has been exchanged.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "System that exchanges information with the system of interest and uses the information that has been exchanged."
 > Link: https://csrc.nist.gov/glossary/term/interoperating_system

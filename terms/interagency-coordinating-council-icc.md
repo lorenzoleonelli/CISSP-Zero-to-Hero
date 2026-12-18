@@ -20,10 +20,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a federally mandated advisory body established under Part C of the Individuals with Disabilities Education Act (IDEA) to help states and territories coordinate early intervention services for infants and toddlers (birth to age 3) with developmental delays or disabilities and their families.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A federally mandated advisory body established under Part C of the Individuals with Disabilities Education Act (IDEA) to help states and territories coordinate early intervention services for infants and toddlers (birth to age 3) with developmental delays or disabilities and their families."
 > Link: https://www.cisa.gov/

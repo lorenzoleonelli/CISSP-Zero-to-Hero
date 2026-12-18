@@ -40,10 +40,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cyber_attack
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-82r3), an attempt to gain unauthorized access to system services, resources, or information, or an attempt to compromise system integrity, availability, or confidentiality.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A cyber- attack is any unauthorized attempt to access, disrupt, steal, or damage computer systems, networks, or data. Learn more."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

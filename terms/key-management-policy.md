@@ -9,6 +9,7 @@ summary: Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4), a high-level statement of
 aliases: []
 related_terms:
 - key-management
+- dependencies
 - negative-control-security
 review_status: needs_review
 review_reasons:
@@ -31,10 +32,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_management_policy
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4), a high-level statement of organizational key management policies that identifies a high-level structure, responsibilities, governing standards, organizational dependencies and other relationships, and security policies.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 4)
 > "A high-level statement of organizational key management policies that identifies a high-level structure, responsibilities, governing standards, organizational dependencies and other relationships, and security policies."
 > Link: https://csrc.nist.gov/glossary/term/key_management_policy
@@ -57,4 +54,5 @@ Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4), a high-level statement of organiza
 
 ## Related Terms
 - [key-management](key-management.md)
+- [dependencies](dependencies.md)
 - [negative-control-security](negative-control-security.md)

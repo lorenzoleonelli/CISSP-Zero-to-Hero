@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/agreement
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-161r1-upd1), mutual acknowledgement of terms and conditions under which a working relationship is conducted, or goods are transferred between parties. EXAMPLE: contract, memorandum, or agreement.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-161r1-upd1)
 > "Mutual acknowledgement of terms and conditions under which a working relationship is conducted, or goods are transferred between parties. EXAMPLE: contract, memorandum, or agreement"
 > Link: https://csrc.nist.gov/glossary/term/agreement

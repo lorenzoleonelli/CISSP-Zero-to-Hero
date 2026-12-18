@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_establishment_transaction
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56A Rev. 2), an execution of a key-establishment scheme. It can be either a key-agreement transaction or a key-transport transaction.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56A Rev. 2)
 > "An execution of a key-establishment scheme. It can be either a key-agreement transaction or a key-transport transaction."
 > Link: https://csrc.nist.gov/glossary/term/key_establishment_transaction

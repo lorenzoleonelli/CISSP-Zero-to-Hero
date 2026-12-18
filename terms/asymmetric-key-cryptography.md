@@ -28,10 +28,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/asymmetric_key_cryptography
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202), a cryptographic system where users have a private key that is kept secret and used to generate a public key (which is freely provided to others). Users can digitally sign data with their private key and the resulting signature can be verified by anyone using the corresponding public key. Also known as a Public-key cryptography.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "A cryptographic system where users have a private key that is kept secret and used to generate a public key (which is freely provided to others). Users can digitally sign data with their private key and the resulting signature can be verified by anyone using the corresponding public key. Also known as a Public-key cryptography."
 > Link: https://csrc.nist.gov/glossary/term/asymmetric_key_cryptography

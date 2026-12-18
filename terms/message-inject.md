@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/message_inject
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-84), a pre-scripted message that will be given to participants during the course of an exercise.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-84)
 > "A pre-scripted message that will be given to participants during the course of an exercise."
 > Link: https://csrc.nist.gov/glossary/term/message_inject

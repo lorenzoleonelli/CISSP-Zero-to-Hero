@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/safety_requirements
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-192), aC properties, business requirements, specifications of expected/unexpected system security features, or directly translation of policy values. Safety requirements can also include privilege inheritance.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-192)
 > "AC properties, business requirements, specifications of expected/unexpected system security features, or directly translation of policy values. Safety requirements can also include privilege inheritance."
 > Link: https://csrc.nist.gov/glossary/term/safety_requirements

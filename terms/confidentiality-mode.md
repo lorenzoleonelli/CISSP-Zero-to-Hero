@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/confidentiality_mode
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38A), a mode that is used to encipher plaintext and decipher ciphertext. The confidentiality modes in this recommendation are the ECB, CBC, CFB, OFB, and CTR modes.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38A)
 > "A mode that is used to encipher plaintext and decipher ciphertext. The confidentiality modes in this recommendation are the ECB, CBC, CFB, OFB, and CTR modes."
 > Link: https://csrc.nist.gov/glossary/term/confidentiality_mode

@@ -31,10 +31,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/rmf
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8401), a disciplined and structured process that integrates information security and risk management activities into the system development life cycle.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8401)
 > "A disciplined and structured process that integrates information security and risk management activities into the system development life cycle."
 > Link: https://csrc.nist.gov/glossary/term/rmf

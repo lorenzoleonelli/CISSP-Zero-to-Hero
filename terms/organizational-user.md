@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/organizational_user
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-161r1-upd1), an organizational employee or an individual the organization deemed to have similar status of an employee including, for example, contractor, guest researcher, or individual detailed from another organization.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-161r1-upd1)
 > "An organizational employee or an individual the organization deemed to have similar status of an employee including, for example, contractor, guest researcher, or individual detailed from another organization."
 > Link: https://csrc.nist.gov/glossary/term/organizational_user

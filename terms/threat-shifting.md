@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/threat_shifting
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-150), the response of actors to perceived safeguards and/or countermeasures (i.e., security controls), in which actors change some characteristic of their intent/targeting in order to avoid and/or overcome those safeguards/countermeasures.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-150)
 > "The response of actors to perceived safeguards and/or countermeasures (i.e., security controls), in which actors change some characteristic of their intent/targeting in order to avoid and/or overcome those safeguards/countermeasures."
 > Link: https://csrc.nist.gov/glossary/term/threat_shifting

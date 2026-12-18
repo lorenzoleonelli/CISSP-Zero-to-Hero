@@ -22,10 +22,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, the formal, evidence-based process used to evaluate an information system's security and privacy controls, determine residual risk, and grant operational approval.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The formal, evidence-based process used to evaluate an information system's security and privacy controls, determine residual risk, and grant operational approval."
 > Link: https://www.cisa.gov/

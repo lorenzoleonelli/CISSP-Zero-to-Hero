@@ -17,10 +17,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, reverse proxies take public HTTP requests and pass them to back-end webservers to send the content to it, so the proxy can then send the content to the end-user.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Reverse proxies take public HTTP requests and pass them to back-end webservers to send the content to it, so the proxy can then send the content to the end-user."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

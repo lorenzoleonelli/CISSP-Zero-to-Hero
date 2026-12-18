@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/credible_source
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), an entity that can provide or validate the accuracy of identity evidence and attribute information. A credible source has access to attribute information that was validated through an identity proofing process or that can be traced to an authoritative source, or it maintains identity attribute information obtained from multiple sources that is checked for data correlation for accuracy, consistency, and currency.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
 > "An entity that can provide or validate the accuracy of identity evidence and attribute information. A credible source has access to attribute information that was validated through an identity proofing process or that can be traced to an authoritative source, or it maintains identity attribute information obtained from multiple sources that is checked for data correlation for accuracy, consistency, and currency."
 > Link: https://csrc.nist.gov/glossary/term/credible_source

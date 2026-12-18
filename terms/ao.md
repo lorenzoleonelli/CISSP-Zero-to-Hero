@@ -39,10 +39,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ao
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-128, NIST SP 800-37 Rev. 1, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4), a senior (federal) official or executive with the authority to formally assume responsibility for operating an information system at an acceptable level of risk to organizational operations (including mission, functions, image, or reputation), organizational assets, individuals, other organizations, and the Nation.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-128, NIST SP 800-37 Rev. 1, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4)
 > "A senior (federal) official or executive with the authority to formally assume responsibility for operating an information system at an acceptable level of risk to organizational operations (including mission, functions, image, or reputation), organizational assets, individuals, other organizations, and the Nation."
 > Link: https://csrc.nist.gov/glossary/term/ao

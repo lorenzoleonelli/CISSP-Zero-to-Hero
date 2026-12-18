@@ -15,10 +15,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Normative / Defined term), see: Counter with Cipher Block Chaining-Message Authentication Code.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
 > "See: Counter with Cipher Block Chaining-Message Authentication Code."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/hsn
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8441), an integrated terrestrial and space infrastructure comprised of independently owned and operated segments, parts, or systems that collectively create or perform as a singular space system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8441)
 > "An integrated terrestrial and space infrastructure comprised of independently owned and operated segments, parts, or systems that collectively create or perform as a singular space system."
 > Link: https://csrc.nist.gov/glossary/term/hsn

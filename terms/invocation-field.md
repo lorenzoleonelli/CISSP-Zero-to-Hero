@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/invocation_field
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38D), in the deterministic construction of IVs, the field that identifies the sets of inputs to the authenticated encryption function in a particular device or context.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38D)
 > "In the deterministic construction of IVs, the field that identifies the sets of inputs to the authenticated encryption function in a particular device or context."
 > Link: https://csrc.nist.gov/glossary/term/invocation_field

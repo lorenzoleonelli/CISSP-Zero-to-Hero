@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/station
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-48 Rev. 1), a client device in a wireless network.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-48 Rev. 1)
 > "A client device in a wireless network."
 > Link: https://csrc.nist.gov/glossary/term/station

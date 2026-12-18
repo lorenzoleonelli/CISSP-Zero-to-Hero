@@ -18,10 +18,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, the longest-standing working scientific conference in information systems and information technology management.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The longest-standing working scientific conference in information systems and information technology management."
 > Link: https://www.cisa.gov/

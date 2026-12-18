@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/average_query
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-226), a query that determines the mean of some set of values.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-226)
 > "A query that determines the mean of some set of values."
 > Link: https://csrc.nist.gov/glossary/term/average_query

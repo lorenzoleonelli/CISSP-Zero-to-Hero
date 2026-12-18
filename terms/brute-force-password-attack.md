@@ -31,10 +31,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/brute_force_password_attack
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-188), in cryptography, an attack that involves trying all possible combinations to find a match.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-188)
 > "In cryptography, an attack that involves trying all possible combinations to find a match."
 > Link: https://csrc.nist.gov/glossary/term/brute_force_password_attack

@@ -30,10 +30,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-77 Rev. 1), a list or table of all IPsec SAs, including those that are still being negotiated. Per IETF RFC 4949 (Informational / Cross-reference), see: Security Association Database.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-77 Rev. 1)
 > "A list or table of all IPsec SAs, including those that are still being negotiated."
 > Link: https://csrc.nist.gov/glossary/term/security_association_database

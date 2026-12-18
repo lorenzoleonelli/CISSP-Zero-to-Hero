@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/linear_complexity_test
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 6390, NISTIR 6483), the purpose of this test is to determine whether or not the sequence is complex enough to be considered random.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 6390, NISTIR 6483)
 > "The purpose of this test is to determine whether or not the sequence is complex enough to be considered random."
 > Link: https://csrc.nist.gov/glossary/term/linear_complexity_test

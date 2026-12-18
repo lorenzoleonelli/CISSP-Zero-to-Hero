@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/trust_management
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8011 Vol. 1), an ISCM capability that ensures that untrustworthy persons are prevented from being trusted with network access (to prevent insider attacks).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
 > "An ISCM capability that ensures that untrustworthy persons are prevented from being trusted with network access (to prevent insider attacks)."
 > Link: https://csrc.nist.gov/glossary/term/trust_management

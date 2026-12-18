@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/pairwise_trust
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-95), establishment of trust by two entities that have direct business agreements with each other.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-95)
 > "Establishment of trust by two entities that have direct business agreements with each other."
 > Link: https://csrc.nist.gov/glossary/term/pairwise_trust

@@ -13,10 +13,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ledger
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202), a record of transactions.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "A record of transactions."
 > Link: https://csrc.nist.gov/glossary/term/ledger

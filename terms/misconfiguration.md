@@ -11,7 +11,7 @@ related_terms:
 - computer
 - policy
 - behavior
-- negative-control-security
+- security-posture
 - backup
 - vulnerability
 review_status: needs_review
@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/misconfiguration
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-128), an incorrect or subobtimal configuration of an information system or system component that may lead to vulnerabilities.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-128)
 > "An incorrect or subobtimal configuration of an information system or system component that may lead to vulnerabilities."
 > Link: https://csrc.nist.gov/glossary/term/misconfiguration
@@ -52,6 +48,6 @@ NOTE: NIST generally defines vulnerability as including both software flaws and 
 - [computer](computer.md)
 - [policy](policy.md)
 - [behavior](behavior.md)
-- [negative-control-security](negative-control-security.md)
+- [security-posture](security-posture.md)
 - [backup](backup.md)
 - [vulnerability](vulnerability.md)

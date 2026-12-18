@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cryptographic_binding
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), associating two or more related elements of information using cryptographic techniques.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Associating two or more related elements of information using cryptographic techniques."
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_binding

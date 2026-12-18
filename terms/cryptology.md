@@ -44,10 +44,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per CISA, the mathematical science that deals with cryptanalysis and cryptography. Per NIST CSRC (NIST SP 800-59), originally the field encompassing both cryptography and cryptanalysis. Today, cryptology in the U.S. Government is the collection and/or exploitation of foreign communications and non- communications emitters, known as SIGINT; and solutions, products, and services, to ensure the availability, integrity, authentication, confidentiality, and non-repudiation of national security telecommunications and information systems, known as IA. Per IETF RFC 4949 (Informational / Cross-reference), the science of secret communication, which includes both cryptography and cryptanalysis. Tutorial: Sometimes the term is used more broadly to denote activity that includes both rendering signals secure (see: signal security) and extracting information from signals (see: signal intelligence) [Kahn].
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The mathematical science that deals with cryptanalysis and cryptography."
 > Link: https://www.cisa.gov/

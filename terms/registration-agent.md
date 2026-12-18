@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/registration_agent
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), an FCKMS role that is responsible for registering new entities and perhaps other selected information.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "An FCKMS role that is responsible for registering new entities and perhaps other selected information."
 > Link: https://csrc.nist.gov/glossary/term/registration_agent

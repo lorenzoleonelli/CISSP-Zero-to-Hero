@@ -24,11 +24,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, to revoke the authentication of; to cause no longer to be authenticated.
-A deauthentication attack is a type of Denial of Service (DoS) attack and refers to an unauthorized disruption of the connection between a wireless device and its access point.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "To revoke the authentication of; to cause no longer to be authenticated.
 A deauthentication attack is a type of Denial of Service (DoS) attack and refers to an unauthorized disruption of the connection between a wireless device and its access point."

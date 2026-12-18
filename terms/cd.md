@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cd
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-88 Rev. 1), a Compact Disc(CD)is a class of media from which data are readby optical means.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-88 Rev. 1)
 > "A Compact Disc(CD)is a class of media from which data are readby optical means."
 > Link: https://csrc.nist.gov/glossary/term/cd

@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/inheritance
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), a situation in which an information system or application receives protection from security controls (or portions of security controls) that are developed, implemented, and assessed, authorized, and monitored by entities other than those responsible for the system or application; entities either internal or external to the organization where the system or application resides. See common control.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "A situation in which an information system or application receives protection from security controls (or portions of security controls) that are developed, implemented, and assessed, authorized, and monitored by entities other than those responsible for the system or application; entities either internal or external to the organization where the system or application resides. See common control."
 > Link: https://csrc.nist.gov/glossary/term/inheritance

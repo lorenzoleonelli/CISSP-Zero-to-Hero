@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/information_exchange_agreement
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-47 Rev. 1), a document specifying protection requirements and responsibilities for information being exchanged outside of system authorization boundaries. Similar to the interconnection security agreement but does not include technical details associated with an interconnection.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-47 Rev. 1)
 > "A document specifying protection requirements and responsibilities for information being exchanged outside of system authorization boundaries. Similar to the interconnection security agreement but does not include technical details associated with an interconnection."
 > Link: https://csrc.nist.gov/glossary/term/information_exchange_agreement

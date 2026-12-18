@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/anonymization
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-188), a process that removes the association between the identifying dataset and the data subject.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-188)
 > "A process that removes the association between the identifying dataset and the data subject."
 > Link: https://csrc.nist.gov/glossary/term/anonymization

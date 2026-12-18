@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/technical_profile
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4), a fully conformant subset of functionality of a protocol or standard. Technical profiles are used to enhance interoperability.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
 > "A fully conformant subset of functionality of a protocol or standard. Technical profiles are used to enhance interoperability."
 > Link: https://csrc.nist.gov/glossary/term/technical_profile

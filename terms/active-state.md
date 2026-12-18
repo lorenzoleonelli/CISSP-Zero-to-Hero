@@ -28,10 +28,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/active_state
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), a lifecycle state for a key in which the key may be used to cryptographically protect information (e.g., encrypt plaintext or generate a digital signature), to cryptographically process previously protected information (e.g., decrypt ciphertext or verify a digital signature) or both.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "A lifecycle state for a key in which the key may be used to cryptographically protect information (e.g., encrypt plaintext or generate a digital signature), to cryptographically process previously protected information (e.g., decrypt ciphertext or verify a digital signature) or both."
 > Link: https://csrc.nist.gov/glossary/term/active_state

@@ -19,10 +19,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, the inability of a system or component to perform its required functions within specified performance requirements, that can lead to vulnerabilities, system outages, or security breaches if protections do not work as designed.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The inability of a system or component to perform its required functions within specified performance requirements, that can lead to vulnerabilities, system outages, or security breaches if protections do not work as designed."
 > Link: https://www.cisa.gov/

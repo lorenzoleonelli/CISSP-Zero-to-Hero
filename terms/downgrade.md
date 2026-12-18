@@ -20,10 +20,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), /data security/ Reduce the security level of data (especially the classification level) without changing the information content of the data. (Compare: downgrade.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "/data security/ Reduce the security level of data (especially the classification level) without changing the information content of the data. (Compare: downgrade.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

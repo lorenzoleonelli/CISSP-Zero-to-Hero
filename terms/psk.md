@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/psk
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-77 Rev. 1), a single secret key used by IPsec endpoints to authenticate endpoints to each other.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-77 Rev. 1)
 > "A single secret key used by IPsec endpoints to authenticate endpoints to each other."
 > Link: https://csrc.nist.gov/glossary/term/psk

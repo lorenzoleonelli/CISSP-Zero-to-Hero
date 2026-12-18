@@ -38,10 +38,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/requester
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-162), the entity requesting to perform an operation upon the object.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-162)
 > "The entity requesting to perform an operation upon the object."
 > Link: https://csrc.nist.gov/glossary/term/requester

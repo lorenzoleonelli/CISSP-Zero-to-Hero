@@ -44,10 +44,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/mechanism
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), a process or system that is used to produce a particular result.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "A process or system that is used to produce a particular result."
 > Link: https://csrc.nist.gov/glossary/term/mechanism

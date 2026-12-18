@@ -21,10 +21,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a proactive engineering approach that integrates security controls into hardware, software, or system architecture from the very beginning of the development lifecycle rather than adding them as a patch or afterthought.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A proactive engineering approach that integrates security controls into hardware, software, or system architecture from the very beginning of the development lifecycle rather than adding them as a patch or afterthought."
 > Link: https://www.cisa.gov/

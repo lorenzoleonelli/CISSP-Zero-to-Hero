@@ -19,10 +19,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), an authorized process by which information is declassified. (Compare: classification.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "An authorized process by which information is declassified. (Compare: classification.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

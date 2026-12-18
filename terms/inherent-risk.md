@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/inherent_risk
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8286), the risk to an entity in the absence of any direct or focused actions by management to alter its severity.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8286)
 > "The risk to an entity in the absence of any direct or focused actions by management to alter its severity."
 > Link: https://csrc.nist.gov/glossary/term/inherent_risk

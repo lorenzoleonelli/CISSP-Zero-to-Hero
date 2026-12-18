@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cryptographic_system_evaluation
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), process of determining vulnerabilities of a cryptographic system and recommending countermeasures.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Process of determining vulnerabilities of a cryptographic system and recommending countermeasures."
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_system_evaluation

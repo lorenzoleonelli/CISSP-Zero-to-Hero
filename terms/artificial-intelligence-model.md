@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/artificial_intelligence_model
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-218A), a component of an information system that implements AI technology and uses computational, statistical, or machine-learning techniques to produce outputs from a given set of inputs.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-218A)
 > "A component of an information system that implements AI technology and uses computational, statistical, or machine-learning techniques to produce outputs from a given set of inputs."
 > Link: https://csrc.nist.gov/glossary/term/artificial_intelligence_model

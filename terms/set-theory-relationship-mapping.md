@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/set_theory_relationship_mapping
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8477), a concept relationship style derived from the branch of mathematics known as set theory.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8477)
 > "A concept relationship style derived from the branch of mathematics known as set theory."
 > Link: https://csrc.nist.gov/glossary/term/set_theory_relationship_mapping

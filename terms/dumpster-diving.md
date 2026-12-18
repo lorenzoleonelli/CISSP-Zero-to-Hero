@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, dumpster Diving is obtaining passwords and corporate directories by searching through discarded media.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Dumpster Diving is obtaining passwords and corporate directories by searching through discarded media."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

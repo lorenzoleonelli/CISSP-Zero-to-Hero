@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, a program infector is a piece of malware that attaches itself to existing program files.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A program infector is a piece of malware that attaches itself to existing program files."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

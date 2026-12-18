@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/scsi
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-88 Rev. 1), a magnetic media interface specification. Small Computer System Interface.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-88 Rev. 1)
 > "A magnetic media interface specification. Small Computer System Interface."
 > Link: https://csrc.nist.gov/glossary/term/scsi

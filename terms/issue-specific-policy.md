@@ -18,10 +18,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, an Issue-Specific Policy is intended to address specific needs within an organization, such as a password policy.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "An Issue-Specific Policy is intended to address specific needs within an organization, such as a password policy."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

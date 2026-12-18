@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/test_training_and_exercise_policy
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-84), a policy that outlines an organization’s internal and external requirements associated with training personnel, exercising IT plans, and testing IT components and systems.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-84)
 > "A policy that outlines an organization’s internal and external requirements associated with training personnel, exercising IT plans, and testing IT components and systems."
 > Link: https://csrc.nist.gov/glossary/term/test_training_and_exercise_policy

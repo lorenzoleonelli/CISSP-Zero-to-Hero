@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/event_aggregation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-92), see “Event Aggregation”.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-92)
 > "See “Event Aggregation”."
 > Link: https://csrc.nist.gov/glossary/term/event_aggregation

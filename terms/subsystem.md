@@ -40,10 +40,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-30 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4, NIST SP 800-53 Rev. 5), a major subdivision or component of an information system consisting of information, information technology, and personnel that performs one or more specific functions. Per IETF RFC 4949 (Informational / Cross-reference), a collection of related system components that together perform a system function or deliver a system service.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-30 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4, NIST SP 800-53 Rev. 5)
 > "A major subdivision or component of an information system consisting of information, information technology, and personnel that performs one or more specific functions."
 > Link: https://csrc.nist.gov/glossary/term/subsystem

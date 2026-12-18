@@ -59,10 +59,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/module
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), program unit that is discrete and identifiable with respect to compiling, combining with other units, and loading.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "Program unit that is discrete and identifiable with respect to compiling, combining with other units, and loading."
 > Link: https://csrc.nist.gov/glossary/term/module

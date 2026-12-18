@@ -26,11 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/isu
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-128), individual, or (system) process acting on behalf of an individual, authorized to access an information system.
-[Note: With respect to SecCM, an information system user is an individual who uses the information system functions, initiates change requests, and assists with functional testing.].
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-128)
 > "Individual, or (system) process acting on behalf of an individual, authorized to access an information system.
 [Note: With respect to SecCM, an information system user is an individual who uses the information system functions, initiates change requests, and assists with functional testing.]"

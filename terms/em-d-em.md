@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/d_lowercase
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-102), a payload of data that is assembled and transmitted by the message signatory, which includes (at least) the message and a digital signature, and may also include one or more timestamps.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-102)
 > "A payload of data that is assembled and transmitted by the message signatory, which includes (at least) the message and a digital signature, and may also include one or more timestamps."
 > Link: https://csrc.nist.gov/glossary/term/d_uppercase

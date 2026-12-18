@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, a Data Custodian is the entity currently using or manipulating the data, and therefore, temporarily taking responsibility for the data.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A Data Custodian is the entity currently using or manipulating the data, and therefore, temporarily taking responsibility for the data."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

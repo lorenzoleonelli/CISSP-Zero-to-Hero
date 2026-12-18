@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/metacharacter
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7711), a character that has some special meaning to a computer program and therefore will not be interpreted properly as part of a literal string.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7711)
 > "A character that has some special meaning to a computer program and therefore will not be interpreted properly as part of a literal string."
 > Link: https://csrc.nist.gov/glossary/term/metacharacter

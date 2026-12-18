@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/relationship
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8278Ar1), the type of logical comparison that the Reference Document Developer asserts compared to the Focal Document within a set theory relationship mapping. This will be one of the following: subset of, intersects with, equal to, superset of, or not related to.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8278Ar1)
 > "The type of logical comparison that the Reference Document Developer asserts compared to the Focal Document within a set theory relationship mapping. This will be one of the following: subset of, intersects with, equal to, superset of, or not related to."
 > Link: https://csrc.nist.gov/glossary/term/relationship

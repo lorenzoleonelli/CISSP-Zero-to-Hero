@@ -44,10 +44,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4), access control based on user roles (i.e., a collection of access authorizations a user receives based on an explicit or implicit assumption of a given role). Role permissions may be inherited through a role hierarchy and typically reflect the permissions needed to perform defined functions within an organization. A given role may apply to a single individual or to several individuals. Per IETF RFC 4949 (Normative / Defined term), see: role-based access control, rule-based access control. Deprecated Usage: IDOCs that use this term SHOULD state a definition for it because the abbreviation is ambiguous.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4)
 > "Access control based on user roles (i.e., a collection of access authorizations a user receives based on an explicit or implicit assumption of a given role). Role permissions may be inherited through a role hierarchy and typically reflect the permissions needed to perform defined functions within an organization. A given role may apply to a single individual or to several individuals."
 > Link: https://csrc.nist.gov/glossary/term/rbac

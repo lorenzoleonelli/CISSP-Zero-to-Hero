@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/monobit_test
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 6390, NISTIR 6483), the purpose of this test is to determine whether the number of ones and zeros in a sequence are approximately the same as would be expected for a truly random sequence.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 6390, NISTIR 6483)
 > "The purpose of this test is to determine whether the number of ones and zeros in a sequence are approximately the same as would be expected for a truly random sequence."
 > Link: https://csrc.nist.gov/glossary/term/monobit_test

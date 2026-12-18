@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_recovery_agent
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), an FCKMS role that assists in the key-recovery/metadata-recovery process.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "An FCKMS role that assists in the key-recovery/metadata-recovery process."
 > Link: https://csrc.nist.gov/glossary/term/key_recovery_agent

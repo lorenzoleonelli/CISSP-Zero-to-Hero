@@ -38,10 +38,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, the set of markup symbols or codes inserted in a file intended for display on a World Wide Web browser page. Per CISA, is the standard markup language used to create and structure content on the World Wide Web. It serves as the fundamental structural skeleton for nearly every website, instructing web browsers on how to display text, images, multimedia, and hyperlinks. Per IETF RFC 4949 (Informational / Cross-reference), see: Hypertext Markup Language.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "The set of markup symbols or codes inserted in a file intended for display on a World Wide Web browser page."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

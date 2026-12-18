@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/blockchain_technology
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202), a term to describe the technology in the most generic form.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "a term to describe the technology in the most generic form."
 > Link: https://csrc.nist.gov/glossary/term/blockchain_technology

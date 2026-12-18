@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/minimization
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), a privacy principle (FIPP) that limits an organization's creation, collection, use, processing, storage, maintaining, disseminating, or disclosing of PII to activities that are directly relevant and necessary to accomplish a legally authorized purpose, and to only maintain PII for as long as is necessary to accomplish the purpose.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "A privacy principle (FIPP) that limits an organization's creation, collection, use, processing, storage, maintaining, disseminating, or disclosing of PII to activities that are directly relevant and necessary to accomplish a legally authorized purpose, and to only maintain PII for as long as is necessary to accomplish the purpose."
 > Link: https://csrc.nist.gov/glossary/term/minimization

@@ -42,10 +42,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-20), the algorithm specified in FIPS PUB 46-3, Data Encryption Algorithm (DEA). Per IETF RFC 4949 (Normative / Defined term), a symmetric block cipher, defined in the U.S. Government's DES. DEA uses a 64-bit key, of which 56 bits are independently chosen and 8 are parity bits, and maps a 64-bit block into another 64-bit block. [FP046] (See: AES, symmetric cryptography.) Usage: This algorithm is usually referred to as "DES". The algorithm has also been adopted in standards outside the Government (e.g., [A3092]).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-20)
 > "The algorithm specified in FIPS PUB 46-3, Data Encryption Algorithm (DEA)."
 > Link: https://csrc.nist.gov/glossary/term/data_encryption_algorithm

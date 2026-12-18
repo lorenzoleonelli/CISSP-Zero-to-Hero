@@ -13,10 +13,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a natural or man-made source or cause of harm or difficulty.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A natural or man-made source or cause of harm or difficulty."
 > Link: https://www.cisa.gov/

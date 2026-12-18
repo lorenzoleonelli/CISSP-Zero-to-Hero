@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/variable
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7692), a logical entity that holds a single value.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7692)
 > "A logical entity that holds a single value."
 > Link: https://csrc.nist.gov/glossary/term/variable

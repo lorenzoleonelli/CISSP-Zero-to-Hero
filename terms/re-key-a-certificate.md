@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/re_key_certificate
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), the process of creating a new certificate with a new validity period, serial number, and public key while retaining all other Subscriber information in the original certificate.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "The process of creating a new certificate with a new validity period, serial number, and public key while retaining all other Subscriber information in the original certificate."
 > Link: https://csrc.nist.gov/glossary/term/re_key_certificate

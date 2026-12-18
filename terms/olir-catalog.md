@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/olir_catalog
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8204), the Online Informative References (OLIR) Catalog, which provides information about the Informative References submitted to and accepted by NIST.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8204)
 > "The Online Informative References (OLIR) Catalog, which provides information about the Informative References submitted to and accepted by NIST."
 > Link: https://csrc.nist.gov/glossary/term/olir_catalog

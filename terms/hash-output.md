@@ -35,10 +35,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/hash_output
 ---
 
-## Summary
-Per NIST CSRC (FIPS 204), the result of applying a hash function to a message. Also known as a "hash value.".
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 204)
 > "The result of applying a hash function to a message. Also known as a "hash value.""
 > Link: https://csrc.nist.gov/glossary/term/hash_output

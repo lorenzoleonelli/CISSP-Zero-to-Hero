@@ -22,10 +22,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949, 1. (N) A CA that issues attribute certificates. 2. (O) "An authority [that] assigns privileges by issuing attribute certificates." [X509] Deprecated Usage: The abbreviation "AA" SHOULD NOT be used in an IDOC unless it is first defined in the IDOC.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949
 > "1. (N) A CA that issues attribute certificates. 2. (O) "An authority [that] assigns privileges by issuing attribute certificates." [X509] Deprecated Usage: The abbreviation "AA" SHOULD NOT be used in an IDOC unless it is first defined in the IDOC."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

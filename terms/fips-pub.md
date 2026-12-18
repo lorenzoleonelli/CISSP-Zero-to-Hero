@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/fips_pub
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-20), federal Information Processing Standard Publication.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-20)
 > "Federal Information Processing Standard Publication"
 > Link: https://csrc.nist.gov/glossary/term/fips_pub

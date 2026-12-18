@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/security_automation_domain
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-137), an information security area that includes a grouping of tools, technologies, and data.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-137)
 > "An information security area that includes a grouping of tools, technologies, and data."
 > Link: https://csrc.nist.gov/glossary/term/security_automation_domain

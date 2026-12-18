@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/asset_identification
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-128, NIST SP 800-128), sCAP constructs to uniquely identify assets (components) based on known identifiers and/or known information about the assets.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-128, NIST SP 800-128)
 > "SCAP constructs to uniquely identify assets (components) based on known identifiers and/or known information about the assets."
 > Link: https://csrc.nist.gov/glossary/term/asset_identification

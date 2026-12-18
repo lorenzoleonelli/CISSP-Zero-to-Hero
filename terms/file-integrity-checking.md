@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/file_integrity_checking
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-115, NIST SP 1800-10B), software that generates, stores, and compares message digests for files to detect changes made to the files.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-115, NIST SP 1800-10B)
 > "Software that generates, stores, and compares message digests for files to detect changes made to the files."
 > Link: https://csrc.nist.gov/glossary/term/file_integrity_checking

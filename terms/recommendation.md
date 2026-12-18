@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/recommendation
 ---
 
-## Summary
-Per NIST CSRC (FIPS 201-3), a special publication of the ITL that stipulates specific characteristics of the technology to use or the procedures to follow to achieve a common level of quality or level of interoperability.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
 > "A special publication of the ITL that stipulates specific characteristics of the technology to use or the procedures to follow to achieve a common level of quality or level of interoperability."
 > Link: https://csrc.nist.gov/glossary/term/recommendation

@@ -17,10 +17,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, the automated, on-the-fly changes of an information system's characteristics to thwart actions of an adversary.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The automated, on-the-fly changes of an information system's characteristics to thwart actions of an adversary."
 > Link: https://www.cisa.gov/

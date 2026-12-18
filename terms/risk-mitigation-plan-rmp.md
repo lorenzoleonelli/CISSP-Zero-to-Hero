@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/risk_mitigation_plan
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), a plan that describes the risks to a mission arising from an asset's operational factors and the decisions that balance risk cost with mission benefits.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "A plan that describes the risks to a mission arising from an asset's operational factors and the decisions that balance risk cost with mission benefits."
 > Link: https://csrc.nist.gov/glossary/term/risk_mitigation_plan

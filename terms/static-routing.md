@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, static routing means that routing table entries contain information that does not change.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Static routing means that routing table entries contain information that does not change."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

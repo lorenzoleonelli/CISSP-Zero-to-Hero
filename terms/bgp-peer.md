@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/bgp_peer
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-54), a router running the BGP protocol that has an established BGP session active.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-54)
 > "A router running the BGP protocol that has an established BGP session active."
 > Link: https://csrc.nist.gov/glossary/term/bgp_peer

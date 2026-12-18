@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/scalability_testing
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), testing the ability of a system to handle an increasing amount of work correctly.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "Testing the ability of a system to handle an increasing amount of work correctly."
 > Link: https://csrc.nist.gov/glossary/term/scalability_testing

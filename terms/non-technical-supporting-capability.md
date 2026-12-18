@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/non_technical_supporting_capability
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8425), non-technical supporting capabilities are actions an organization performs in support of the cybersecurity of an IoT device.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8425)
 > "Non-technical supporting capabilities are actions an organization performs in support of the cybersecurity of an IoT device."
 > Link: https://csrc.nist.gov/glossary/term/non_technical_supporting_capability

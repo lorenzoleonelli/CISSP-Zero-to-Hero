@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/computer_security_log_management
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-92), log management for computer security log data only.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-92)
 > "Log management for computer security log data only."
 > Link: https://csrc.nist.gov/glossary/term/computer_security_log_management

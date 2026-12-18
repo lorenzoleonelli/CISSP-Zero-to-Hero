@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/intended_owner
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-89), an entity that intends to act as a signatory but has not yet obtained a private key that will be used to generate digital signatures.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-89)
 > "An entity that intends to act as a signatory but has not yet obtained a private key that will be used to generate digital signatures."
 > Link: https://csrc.nist.gov/glossary/term/intended_owner

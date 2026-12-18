@@ -22,10 +22,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Deprecated usage), synonym for "certification". Deprecated Definition: IDOCs SHOULD NOT use this definition unless the context is not sufficient to distinguish between digital certification and another kind of certification, in which case it would be better to use "public-key certification" or another phrase that indicates what is being certified.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
 > "Synonym for "certification". Deprecated Definition: IDOCs SHOULD NOT use this definition unless the context is not sufficient to distinguish between digital certification and another kind of certification, in which case it would be better to use "public-key certification" or another phrase that indicates what is being certified."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

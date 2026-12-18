@@ -33,10 +33,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/visibility
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-161r1-upd1), amount of information that can be gathered about a supplier, product, or service and how far through the supply chain this information can be obtained.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-161r1-upd1)
 > "Amount of information that can be gathered about a supplier, product, or service and how far through the supply chain this information can be obtained."
 > Link: https://csrc.nist.gov/glossary/term/visibility

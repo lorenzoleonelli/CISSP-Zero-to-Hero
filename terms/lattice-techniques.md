@@ -17,10 +17,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, lattice Techniques use security designations to determine access to information.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Lattice Techniques use security designations to determine access to information."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

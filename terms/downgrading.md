@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/downgrading
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), an authorized reduction in the level of protection to be provided to specified information, e.g., from a Moderate impact-level down to a Low impact-level.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "An authorized reduction in the level of protection to be provided to specified information, e.g., from a Moderate impact-level down to a Low impact-level."
 > Link: https://csrc.nist.gov/glossary/term/downgrading

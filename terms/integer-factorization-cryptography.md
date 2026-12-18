@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/integer_factorization_cryptography
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56C), integer factorization cryptography.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56C)
 > "Integer factorization cryptography"
 > Link: https://csrc.nist.gov/glossary/term/integer_factorization_cryptography

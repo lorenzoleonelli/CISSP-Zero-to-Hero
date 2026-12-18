@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/rv_substring
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-106), for bit string rv, rv[0…b] is a substring consisting of the leftmost b+1 bit(s) of rv, where b ≥ 0.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-106)
 > "For bit string rv, rv[0…b] is a substring consisting of the leftmost b+1 bit(s) of rv, where b ≥ 0."
 > Link: https://csrc.nist.gov/glossary/term/rv_substring

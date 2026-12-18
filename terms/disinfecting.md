@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/disinfecting
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-83 Rev. 1), removing malware from within a file.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-83 Rev. 1)
 > "Removing malware from within a file."
 > Link: https://csrc.nist.gov/glossary/term/disinfecting

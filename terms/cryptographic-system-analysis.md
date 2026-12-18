@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cryptographic_system_analysis
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), process of establishing the exploitability of a cryptographic system, normally by reviewing transmitted traffic protected or secured by the system under study.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Process of establishing the exploitability of a cryptographic system, normally by reviewing transmitted traffic protected or secured by the system under study."
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_system_analysis

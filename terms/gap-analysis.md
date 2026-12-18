@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/gap_analysis
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-50r1), the process of comparing current learning program or activity performance with the desired, expected performance.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-50r1)
 > "The process of comparing current learning program or activity performance with the desired, expected performance."
 > Link: https://csrc.nist.gov/glossary/term/gap_analysis

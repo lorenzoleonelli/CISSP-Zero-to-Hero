@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/confidentiality_impact
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7864), measures the potential impact on confidentiality of a successfully exploited misuse vulnerability. Confidentiality refers to limiting information access and disclosure and system access to only authorized users, as well as preventing access by, or disclosure to, unauthorized parties.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7864)
 > "measures the potential impact on confidentiality of a successfully exploited misuse vulnerability. Confidentiality refers to limiting information access and disclosure and system access to only authorized users, as well as preventing access by, or disclosure to, unauthorized parties."
 > Link: https://csrc.nist.gov/glossary/term/confidentiality_impact

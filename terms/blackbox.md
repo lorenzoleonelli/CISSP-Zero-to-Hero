@@ -18,10 +18,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, black Box refers to penetration testing methodology where testers have no prior system knowledge, simulating real-world attacks.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Black Box refers to penetration testing methodology where testers have no prior system knowledge, simulating real-world attacks"
 > Link: https://www.cisa.gov/

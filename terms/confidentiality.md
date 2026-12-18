@@ -32,10 +32,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, confidentiality is the need to ensure that information is disclosed only to those who are authorized to view it. Per CISA, a property that information is not disclosed to users, processes, or devices unless they have been authorized to access the information. Preserving authorized restrictions on information access and disclosure, including means for protecting personal privacy and proprietary information. Per IETF RFC 4949, see: data confidentiality.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Confidentiality is the need to ensure that information is disclosed only to those who are authorized to view it."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/probability_model
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90B), a mathematical representation of a random phenomenon.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90B)
 > "A mathematical representation of a random phenomenon."
 > Link: https://csrc.nist.gov/glossary/term/probability_model

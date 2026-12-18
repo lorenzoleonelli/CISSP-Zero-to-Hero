@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/bgp_secure_routing_extension
 ---
 
-## Summary
-Per NIST CSRC (NIST TN 2060), bGP Secure Routing Extension consisting of multiple software modules that implement Route Origin Validation as well as BGPsec Path Validation.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST TN 2060)
 > "BGP Secure Routing Extension consisting of multiple software modules that implement Route Origin Validation as well as BGPsec Path Validation."
 > Link: https://csrc.nist.gov/glossary/term/bgp_secure_routing_extension

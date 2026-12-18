@@ -27,10 +27,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/identity_service_provider
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-17c), a trusted entity that issues or registers subscriber authenticators and issues electronic credentials to subscribers. A CSP may be an independent third party or issue credentials for its own use.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-17c)
 > "A trusted entity that issues or registers subscriber authenticators and issues electronic credentials to subscribers. A CSP may be an independent third party or issue credentials for its own use."
 > Link: https://csrc.nist.gov/glossary/term/identity_service_provider

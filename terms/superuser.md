@@ -41,10 +41,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-172A), a user who is authorized (and, therefore, trusted) to perform security-relevant functions that ordinary users are not authorized to perform. Per IETF RFC 4949 (Informational / Cross-reference), /UNIX/ Synonym for "root".
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-172A)
 > "A user who is authorized (and, therefore, trusted) to perform security-relevant functions that ordinary users are not authorized to perform."
 > Link: https://csrc.nist.gov/glossary/term/superuser

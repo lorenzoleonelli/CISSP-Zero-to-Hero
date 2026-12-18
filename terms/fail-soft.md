@@ -19,10 +19,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), selective termination of affected, non-essential system functions when a failure occurs or is detected in the system. (See: failure control.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "Selective termination of affected, non-essential system functions when a failure occurs or is detected in the system. (See: failure control.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

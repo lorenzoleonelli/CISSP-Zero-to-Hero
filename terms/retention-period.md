@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/retention_period
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4), the minimum amount of time that a key or other cryptographically related information should be retained in an archive.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 4)
 > "The minimum amount of time that a key or other cryptographically related information should be retained in an archive."
 > Link: https://csrc.nist.gov/glossary/term/retention_period

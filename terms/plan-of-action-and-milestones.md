@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/plan_of_action_and_milestones
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), a tool that identifies tasks that need to be accomplished. It details resources required to accomplish the elements of the plan, any milestones in meeting the tasks, and scheduled completion dates for the milestones.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "A tool that identifies tasks that need to be accomplished. It details resources required to accomplish the elements of the plan, any milestones in meeting the tasks, and scheduled completion dates for the milestones."
 > Link: https://csrc.nist.gov/glossary/term/plan_of_action_and_milestones

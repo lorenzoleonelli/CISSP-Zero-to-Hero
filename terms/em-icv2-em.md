@@ -13,10 +13,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/icv2
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38F), the 32-bit default ICV for KWP:0xA65959A6.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38F)
 > "The 32-bit default ICV for KWP:0xA65959A6."
 > Link: https://csrc.nist.gov/glossary/term/icv2

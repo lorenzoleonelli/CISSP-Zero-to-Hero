@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/hash_chain
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202), an append-only data structure where data is bundled into data blocks that include a hash of the previous data block’s data within the newest data block. This data structure provides evidence of tampering because any modification to a data block will change the hash digest recorded by the following data block.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "An append-only data structure where data is bundled into data blocks that include a hash of the previous data block’s data within the newest data block. This data structure provides evidence of tampering because any modification to a data block will change the hash digest recorded by the following data block."
 > Link: https://csrc.nist.gov/glossary/term/hash_chain

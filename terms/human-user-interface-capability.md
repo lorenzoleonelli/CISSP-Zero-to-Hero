@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/human_user_interface_capability
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8228), the ability for an IoT device to communicate directly with people.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8228)
 > "The ability for an IoT device to communicate directly with people."
 > Link: https://csrc.nist.gov/glossary/term/human_user_interface_capability

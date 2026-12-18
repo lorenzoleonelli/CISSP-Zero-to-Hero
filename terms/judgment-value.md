@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/judgment_value
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-137A), predefined values that represent the possible choices that an assessor makes in judging whether or how well the gathered information satisfies an assessment element.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-137A)
 > "Predefined values that represent the possible choices that an assessor makes in judging whether or how well the gathered information satisfies an assessment element."
 > Link: https://csrc.nist.gov/glossary/term/judgment_value

@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/variablen
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-20), block of data representing the value of VARIABLE for the nth iteration.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-20)
 > "Block of data representing the value of VARIABLE for the nth iteration"
 > Link: https://csrc.nist.gov/glossary/term/variablen

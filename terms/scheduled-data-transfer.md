@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/scheduled_data_transfer
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-47 Rev. 1), a connection used to transfer data on a regular, recurring basis.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-47 Rev. 1)
 > "A connection used to transfer data on a regular, recurring basis."
 > Link: https://csrc.nist.gov/glossary/term/scheduled_data_transfer

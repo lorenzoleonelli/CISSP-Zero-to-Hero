@@ -25,10 +25,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Deprecated usage), see: key-auto-key. (Compare: KEK.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
 > "See: key-auto-key. (Compare: KEK.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

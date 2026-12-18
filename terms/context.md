@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/context
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8062), the circumstances surrounding the system's processing of PII.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8062)
 > "The circumstances surrounding the system's processing of PII."
 > Link: https://csrc.nist.gov/glossary/term/context

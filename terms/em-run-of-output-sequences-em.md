@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/run_of_output_sequences
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90B), a sequence of identical values.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90B)
 > "A sequence of identical values."
 > Link: https://csrc.nist.gov/glossary/term/run_of_output_sequences

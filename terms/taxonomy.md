@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/taxonomy
 ---
 
-## Summary
-Per NIST CSRC (NIST Cybersecurity Framework Version 1.1), a scheme of classification.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST Cybersecurity Framework Version 1.1)
 > "A scheme of classification."
 > Link: https://csrc.nist.gov/glossary/term/taxonomy

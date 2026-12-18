@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/authorized_id
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), the key management entity (KME) authorized to order against a traditional short title.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "The key management entity (KME) authorized to order against a traditional short title."
 > Link: https://csrc.nist.gov/glossary/term/authorized_id

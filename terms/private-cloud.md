@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/private_cloud
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-145), the cloud infrastructure is provisioned for exclusive use by a single organization comprising multiple consumers (e.g., business units). It may be owned, managed, and operated by the organization, a third party, or some combination of them, and it may exist on or off premises.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-145)
 > "The cloud infrastructure is provisioned for exclusive use by a single organization comprising multiple consumers (e.g., business units). It may be owned, managed, and operated by the organization, a third party, or some combination of them, and it may exist on or off premises."
 > Link: https://csrc.nist.gov/glossary/term/private_cloud

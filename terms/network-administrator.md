@@ -28,10 +28,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/network_administrator
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-44 Version 2), a person who manages a local area network (LAN) within an organization. Responsibilities include ensuring network security, installing new applications, distributing software upgrades, monitoring daily activity, enforcing licensing agreements, developing a storage management program, and providing for routine backups.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-44 Version 2)
 > "A person who manages a local area network (LAN) within an organization. Responsibilities include ensuring network security, installing new applications, distributing software upgrades, monitoring daily activity, enforcing licensing agreements, developing a storage management program, and providing for routine backups."
 > Link: https://csrc.nist.gov/glossary/term/network_administrator

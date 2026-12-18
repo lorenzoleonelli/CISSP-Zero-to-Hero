@@ -32,10 +32,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/system_interconnection
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), the direct connection of two or more information systems for the purpose of sharing data and other information resources.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "The direct connection of two or more information systems for the purpose of sharing data and other information resources."
 > Link: https://csrc.nist.gov/glossary/term/system_interconnection

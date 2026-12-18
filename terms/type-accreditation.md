@@ -27,10 +27,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/type_accreditation
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), a form of accreditation that is used to authorize multiple instances of a major application or general support system for operation at approved locations with the same type of computing environment. In situations where a major application or general support system is installed at multiple locations, a type accreditation will satisfy Certification and Accreditation (C&A) requirements only if the application or system consists of a common set of tested and approved hardware, software, and firmware. See type authorization.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "A form of accreditation that is used to authorize multiple instances of a major application or general support system for operation at approved locations with the same type of computing environment. In situations where a major application or general support system is installed at multiple locations, a type accreditation will satisfy Certification and Accreditation (C&A) requirements only if the application or system consists of a common set of tested and approved hardware, software, and firmware. See type authorization."
 > Link: https://csrc.nist.gov/glossary/term/type_accreditation

@@ -36,10 +36,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ephemeral_key
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-227), a cryptographic key that is generated for each execution of a cryptographic process (e.g., key establishment) and meets other requirements of the key type (e.g., unique to each message or session).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-227)
 > "A cryptographic key that is generated for each execution of a cryptographic process (e.g., key establishment) and meets other requirements of the key type (e.g., unique to each message or session)."
 > Link: https://csrc.nist.gov/glossary/term/ephemeral_key

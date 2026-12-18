@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/nonce_respecting
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-232), a setting in which a nonce is never repeated for the encryption algorithm under a given key.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-232)
 > "A setting in which a nonce is never repeated for the encryption algorithm under a given key."
 > Link: https://csrc.nist.gov/glossary/term/nonce_respecting

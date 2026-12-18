@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/international_mobile_equipment_identity
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7250, NISTIR 7387), a unique number programmed into GSM and UMTS mobile phones.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7250, NISTIR 7387)
 > "a unique number programmed into GSM and UMTS mobile phones."
 > Link: https://csrc.nist.gov/glossary/term/imei

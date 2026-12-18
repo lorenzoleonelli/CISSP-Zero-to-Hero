@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/digital_infrastructure
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-175A), the ability to store and exchange data through a centralized communication system. Data communication and exchange are all simplified with the right software and hardware equipment.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-175A)
 > "The ability to store and exchange data through a centralized communication system. Data communication and exchange are all simplified with the right software and hardware equipment."
 > Link: https://csrc.nist.gov/glossary/term/digital_infrastructure

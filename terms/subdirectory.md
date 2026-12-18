@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/subdirectory
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-86), a directory contained within another directory.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
 > "A directory contained within another directory."
 > Link: https://csrc.nist.gov/glossary/term/subdirectory

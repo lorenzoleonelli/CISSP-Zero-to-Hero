@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/mackeybits
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56B Rev. 2), the bit length of MacKey such that MacKeyBits = 8 ´ MacKeyLen.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2)
 > "The bit length of MacKey such that MacKeyBits = 8 ´ MacKeyLen."
 > Link: https://csrc.nist.gov/glossary/term/mackeybits

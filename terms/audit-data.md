@@ -35,10 +35,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), examination of data for quality and accuracy. Per IETF RFC 4949, see: security audit.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "Examination of data for quality and accuracy."
 > Link: https://csrc.nist.gov/glossary/term/audit_parens_data

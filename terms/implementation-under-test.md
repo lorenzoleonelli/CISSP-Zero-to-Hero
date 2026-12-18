@@ -13,10 +13,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/implementation_under_test
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-20), implementation Under Test.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-20)
 > "Implementation Under Test"
 > Link: https://csrc.nist.gov/glossary/term/implementation_under_test

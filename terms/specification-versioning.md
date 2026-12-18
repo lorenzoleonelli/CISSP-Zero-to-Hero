@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/specification_versioning
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-126A), the process of denoting a revision to a specification by changing its version number.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-126A)
 > "The process of denoting a revision to a specification by changing its version number."
 > Link: https://csrc.nist.gov/glossary/term/specification_versioning

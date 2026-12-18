@@ -16,10 +16,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, log clipping is the selective removal of log entries from a system log to hide a compromise.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Log clipping is the selective removal of log entries from a system log to hide a compromise."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

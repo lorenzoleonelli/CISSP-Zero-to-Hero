@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/focal_document_element
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8278r1, NIST IR 8278Ar1), a discrete section, sentence, phrase, or other identifiable piece of content from a Focal Document.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8278r1, NIST IR 8278Ar1)
 > "A discrete section, sentence, phrase, or other identifiable piece of content from a Focal Document."
 > Link: https://csrc.nist.gov/glossary/term/focal_document_element

@@ -21,10 +21,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Normative / Defined term), "The assurance of the legitimate participants in a key agreement [i.e., in a key-agreement protocol] that no non- legitimate party possesses the shared symmetric key." [A9042].
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
 > ""The assurance of the legitimate participants in a key agreement [i.e., in a key-agreement protocol] that no non- legitimate party possesses the shared symmetric key." [A9042]"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/assessment_plan
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-37 Rev. 2), the objectives for the control assessments and a detailed roadmap of how to conduct such assessments.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2)
 > "The objectives for the control assessments and a detailed roadmap of how to conduct such assessments."
 > Link: https://csrc.nist.gov/glossary/term/assessment_plan

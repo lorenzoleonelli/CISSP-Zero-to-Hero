@@ -20,10 +20,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, additional or alternative systems, sub-systems, assets, or processes that maintain a degree of overall functionality in case of loss or failure of another system, sub-system, asset, or process.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Additional or alternative systems, sub-systems, assets, or processes that maintain a degree of overall functionality in case of loss or failure of another system, sub-system, asset, or process."
 > Link: https://www.cisa.gov/

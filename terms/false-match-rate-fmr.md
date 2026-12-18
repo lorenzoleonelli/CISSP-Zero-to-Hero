@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/false_match_rate
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-76-2), false Match Rate (defined over single comparisons).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-76-2)
 > "False Match Rate (defined over single comparisons)"
 > Link: https://csrc.nist.gov/glossary/term/false_match_rate

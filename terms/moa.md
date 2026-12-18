@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/moa
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-32), memorandum of Agreement (as used in the context of this CP, between an Agency and the FPKIPA allowing interoperation between the FBCA and Agency Principal CA).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-32)
 > "Memorandum of Agreement (as used in the context of this CP, between an Agency and the FPKIPA allowing interoperation between the FBCA and Agency Principal CA)"
 > Link: https://csrc.nist.gov/glossary/term/moa

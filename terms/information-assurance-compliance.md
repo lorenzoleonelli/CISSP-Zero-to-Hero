@@ -24,10 +24,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, in the NICE Framework, cybersecurity work where a person: Oversees, evaluates, and supports the documentation, validation, and accreditation processes necessary to assure that new IT systems meet the organization's information assurance and security requirements; ensures appropriate treatment of risk, compliance, and assurance from internal and external perspectives.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "In the NICE Framework, cybersecurity work where a person: Oversees, evaluates, and supports the documentation, validation, and accreditation processes necessary to assure that new IT systems meet the organization's information assurance and security requirements; ensures appropriate treatment of risk, compliance, and assurance from internal and external perspectives."
 > Link: https://www.cisa.gov/

@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/pairing_code
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-73pt1-5), an 8-digit code used to establish a relationship between the PIV Card and a device for the purpose of creating the virtual contact interface after secure messaging has been established.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-73pt1-5)
 > "An 8-digit code used to establish a relationship between the PIV Card and a device for the purpose of creating the virtual contact interface after secure messaging has been established."
 > Link: https://csrc.nist.gov/glossary/term/pairing_code

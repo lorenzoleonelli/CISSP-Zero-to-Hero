@@ -22,10 +22,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, the process of gathering information about a target system, network, or organization, often as a preliminary step in a cyberattack. It can include collecting domain data, IP ranges, employee details, and technology stacks.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The process of gathering information about a target system, network, or organization, often as a preliminary step in a cyberattack. It can include collecting domain data, IP ranges, employee details, and technology stacks."
 > Link: https://www.cisa.gov/

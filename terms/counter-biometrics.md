@@ -17,10 +17,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, refers to the methods used to bypass or spoof biometric security systems.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Refers to the methods used to bypass or spoof biometric security systems."
 > Link: https://www.cisa.gov/

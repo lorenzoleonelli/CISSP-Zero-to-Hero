@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/industrial_security
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-161, NISTIR 7622), the portion of internal security that refers to the protection of industrial installations, resources, utilities, materials, and classified information essential to protect from loss or damage.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-161, NISTIR 7622)
 > "The portion of internal security that refers to the protection of industrial installations, resources, utilities, materials, and classified information essential to protect from loss or damage."
 > Link: https://csrc.nist.gov/glossary/term/industrial_security

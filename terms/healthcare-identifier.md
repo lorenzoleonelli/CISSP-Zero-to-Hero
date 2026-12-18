@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/healthcare_identifier
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8053), identifier of a person for exclusive use by a healthcare system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8053)
 > "identifier of a person for exclusive use by a healthcare system"
 > Link: https://csrc.nist.gov/glossary/term/healthcare_identifier

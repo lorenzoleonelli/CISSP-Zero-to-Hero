@@ -59,10 +59,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cio
 ---
 
-## Summary
-Per CISA, the Chief Information Officer (CIO) drives cybersecurity strategy, governance, and risk management, embedding security into IT infrastructure while aligning it with business goals. While often partnering with a Chief Information Security Officer (CISO) for operational security, the CIO manages vendor security, compliance, and technological resilience.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The Chief Information Officer (CIO) drives cybersecurity strategy, governance, and risk management, embedding security into IT infrastructure while aligning it with business goals. While often partnering with a Chief Information Security Officer (CISO) for operational security, the CIO manages vendor security, compliance, and technological resilience"
 > Link: https://www.cisa.gov/

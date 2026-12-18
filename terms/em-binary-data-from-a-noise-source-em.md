@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/binary_data
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90B), digitized output from a noise source that consists of a single bit; that is, each sampled output value is represented as either 0 or 1.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90B)
 > "Digitized output from a noise source that consists of a single bit; that is, each sampled output value is represented as either 0 or 1."
 > Link: https://csrc.nist.gov/glossary/term/binary_data

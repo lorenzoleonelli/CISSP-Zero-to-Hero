@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/extensible_hypertext_markup_language
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7250, NISTIR 7387), a unifying standard that brings the XML benefits of easy validation and troubleshooting to HTML.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7250, NISTIR 7387)
 > "a unifying standard that brings the XML benefits of easy validation and troubleshooting to HTML."
 > Link: https://csrc.nist.gov/glossary/term/extensible_hypertext_markup_language

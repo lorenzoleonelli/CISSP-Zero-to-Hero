@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/bit_error
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8459), the substitution of a ‘0’ bit for a ‘1’ bit, or vice versa.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8459)
 > "The substitution of a ‘0’ bit for a ‘1’ bit, or vice versa."
 > Link: https://csrc.nist.gov/glossary/term/bit_error

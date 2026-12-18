@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/fungible
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8301), refers to something that is replaceable or interchangeable (i.e., not uniquely identifiable).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8301)
 > "Refers to something that is replaceable or interchangeable (i.e., not uniquely identifiable)."
 > Link: https://csrc.nist.gov/glossary/term/fungible

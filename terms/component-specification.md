@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/component_specification
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2), one of the individual specifications that comprises SCAP.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2)
 > "One of the individual specifications that comprises SCAP."
 > Link: https://csrc.nist.gov/glossary/term/component_specification

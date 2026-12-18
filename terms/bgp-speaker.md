@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/bgp_speaker
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-54), any router running the BGP protocol.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-54)
 > "Any router running the BGP protocol."
 > Link: https://csrc.nist.gov/glossary/term/bgp_speaker

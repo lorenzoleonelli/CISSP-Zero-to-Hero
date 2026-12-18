@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/depth
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-137, NIST SP 800-53A Rev. 4), an attribute associated with an assessment method that addresses the rigor and level of detail associated with the application of the method. The values for the depth attribute, hierarchically from less depth to more depth, are basic, focused, and comprehensive.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-137, NIST SP 800-53A Rev. 4)
 > "An attribute associated with an assessment method that addresses the rigor and level of detail associated with the application of the method. The values for the depth attribute, hierarchically from less depth to more depth, are basic, focused, and comprehensive."
 > Link: https://csrc.nist.gov/glossary/term/depth

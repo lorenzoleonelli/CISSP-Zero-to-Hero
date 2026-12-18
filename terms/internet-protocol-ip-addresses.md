@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/internet_protocol_ip_addresses
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-21C), standard protocol for transmission of data from source to destinations in packet-switched communications networks and interconnected systems of such networks.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-21C)
 > "Standard protocol for transmission of data from source to destinations in packet-switched communications networks and interconnected systems of such networks."
 > Link: https://csrc.nist.gov/glossary/term/internet_protocol_ip_addresses

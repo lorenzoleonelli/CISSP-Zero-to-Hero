@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/specific
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-106), the desired security strength for a digital signature.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-106)
 > "The desired security strength for a digital signature."
 > Link: https://csrc.nist.gov/glossary/term/specific

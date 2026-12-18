@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/outcome
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), result of the performance (or non-performance) of a function or process(es).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "Result of the performance (or non-performance) of a function or process(es)."
 > Link: https://csrc.nist.gov/glossary/term/outcome

@@ -15,10 +15,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Normative / Defined term), see: "International Committee for Information Technology Standardization" under "ANSI".
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
 > "See: "International Committee for Information Technology Standardization" under "ANSI"."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

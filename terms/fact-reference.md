@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/fact_reference
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7698), an expression that refers to a bound CPE name.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7698)
 > "An expression that refers to a bound CPE name."
 > Link: https://csrc.nist.gov/glossary/term/fact_reference

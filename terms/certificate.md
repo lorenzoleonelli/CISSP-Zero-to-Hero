@@ -22,10 +22,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949, 1. (I) /general English/ A document that attests to the truth of something or the ownership of something. 2. (I) /general security/ See: capability token, digital certificate. 3. (I) /PKI/ See: attribute certificate, public-key certificate.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949
 > "1. (I) /general English/ A document that attests to the truth of something or the ownership of something. 2. (I) /general security/ See: capability token, digital certificate. 3. (I) /PKI/ See: attribute certificate, public-key certificate."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

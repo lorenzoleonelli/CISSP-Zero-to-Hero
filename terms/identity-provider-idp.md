@@ -35,10 +35,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/identity_provider
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), the party in a federation transaction that creates an assertion for the subscriber and transmits the assertion to the RP.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
 > "The party in a federation transaction that creates an assertion for the subscriber and transmits the assertion to the RP."
 > Link: https://csrc.nist.gov/glossary/term/identity_provider

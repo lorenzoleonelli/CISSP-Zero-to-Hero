@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/public_channel
 ---
 
-## Summary
-Per NIST CSRC (FIPS 203), a communication channel between two parties. Such a channel can be observed and possibly also corrupted by third parties.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 203)
 > "A communication channel between two parties. Such a channel can be observed and possibly also corrupted by third parties."
 > Link: https://csrc.nist.gov/glossary/term/public_channel

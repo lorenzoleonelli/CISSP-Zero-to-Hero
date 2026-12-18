@@ -48,10 +48,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/categorization
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-175A), the process of determining the security category for information or an information system. Security categorization methodologies are described in CNSS Instruction 1253 for national security systems and in FIPS Publication 199 for other than national security systems.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-175A)
 > "The process of determining the security category for information or an information system. Security categorization methodologies are described in CNSS Instruction 1253 for national security systems and in FIPS Publication 199 for other than national security systems."
 > Link: https://csrc.nist.gov/glossary/term/categorization

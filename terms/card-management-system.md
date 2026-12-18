@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/card_management_system
 ---
 
-## Summary
-Per NIST CSRC (FIPS 201-3), the system that manages the lifecycle of a PIV Card application.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
 > "The system that manages the lifecycle of a PIV Card application."
 > Link: https://csrc.nist.gov/glossary/term/card_management_system

@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/sampling
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-55v1), the process of taking samples of something for the purpose of analysis.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-55v1)
 > "The process of taking samples of something for the purpose of analysis."
 > Link: https://csrc.nist.gov/glossary/term/sampling

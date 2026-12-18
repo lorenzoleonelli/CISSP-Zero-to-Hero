@@ -52,10 +52,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/public_key_cryptography
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-12 Rev. 1), encryption system that uses a public-private key pair for encryption and/or digital signature.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-12 Rev. 1)
 > "Encryption system that uses a public-private key pair for encryption and/or digital signature."
 > Link: https://csrc.nist.gov/glossary/term/pkc

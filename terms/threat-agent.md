@@ -28,10 +28,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per CISA, an individual, group, organization, or government that conducts or has the intent to conduct detrimental activities. Per IETF RFC 4949 (Informational / Cross-reference), a system entity that performs a threat action, or an event that results in a threat action.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "An individual, group, organization, or government that conducts or has the intent to conduct detrimental activities."
 > Link: https://www.cisa.gov/

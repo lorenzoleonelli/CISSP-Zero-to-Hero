@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/access_complexity
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7864), reflects the complexity of the attack required to exploit the software feature misuse vulnerability.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7864)
 > "reflects the complexity of the attack required to exploit the software feature misuse vulnerability."
 > Link: https://csrc.nist.gov/glossary/term/access_complexity

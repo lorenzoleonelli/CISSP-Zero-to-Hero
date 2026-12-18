@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/log_archival
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-92), retaining logs for an extended period of time, typically on removable media, a storage area network (SAN), or a specialized log archival appliance or server.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-92)
 > "Retaining logs for an extended period of time, typically on removable media, a storage area network (SAN), or a specialized log archival appliance or server."
 > Link: https://csrc.nist.gov/glossary/term/log_archival

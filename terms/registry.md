@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/registry
 ---
 
-## Summary
-Per SANS, the Registry in Windows operating systems in the central set of settings and information required to run the Windows computer. Per NIST CSRC (NIST SP 800-190), a service that allows developers to easily store images as they are created, tag and catalog images for identification and version control to aid in discovery and reuse, and find and download images that others have created.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "The Registry in Windows operating systems in the central set of settings and information required to run the Windows computer."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

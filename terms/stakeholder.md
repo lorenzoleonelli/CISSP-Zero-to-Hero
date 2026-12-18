@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/stakeholder
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1), individual or organization having a right, share, claim, or interest in a system or in its possession of characteristics that meet their needs and expectations.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
 > "Individual or organization having a right, share, claim, or interest in a system or in its possession of characteristics that meet their needs and expectations."
 > Link: https://csrc.nist.gov/glossary/term/stakeholder

@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_expansion
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56C Rev. 2), the second step in the key-derivation procedure specified in this Recommendation in which a key-derivation key is used to derive secret keying material having the desired length.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56C Rev. 2)
 > "The second step in the key-derivation procedure specified in this Recommendation in which a key-derivation key is used to derive secret keying material having the desired length."
 > Link: https://csrc.nist.gov/glossary/term/key_expansion

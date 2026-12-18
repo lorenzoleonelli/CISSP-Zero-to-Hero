@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/personal_firewall_appliance
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-41 Rev. 1), a device that performs functions similar to a personal firewall for a group of computers on a home network.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-41 Rev. 1)
 > "A device that performs functions similar to a personal firewall for a group of computers on a home network."
 > Link: https://csrc.nist.gov/glossary/term/personal_firewall_appliance

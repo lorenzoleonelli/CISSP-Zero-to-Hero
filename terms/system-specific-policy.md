@@ -18,10 +18,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, a System-specific policy is a policy written for a specific system or device.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A System-specific policy is a policy written for a specific system or device."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

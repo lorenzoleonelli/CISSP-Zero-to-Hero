@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/relationship_identifier
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7693), identifying information where the value is a relationship to another asset.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7693)
 > "Identifying information where the value is a relationship to another asset."
 > Link: https://csrc.nist.gov/glossary/term/relationship_identifier

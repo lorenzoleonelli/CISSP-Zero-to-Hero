@@ -43,10 +43,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/information_type
 ---
 
-## Summary
-Per NIST CSRC (FIPS 200), a specific category of information (e.g., privacy, medical, proprietary, financial, investigative, contractor sensitive, security management), defined by an organization or, in some instances, by a specific law, Executive Order, directive, policy, or regulation.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 200)
 > "A specific category of information (e.g., privacy, medical, proprietary, financial, investigative, contractor sensitive, security management), defined by an organization or, in some instances, by a specific law, Executive Order, directive, policy, or regulation."
 > Link: https://csrc.nist.gov/glossary/term/information_type

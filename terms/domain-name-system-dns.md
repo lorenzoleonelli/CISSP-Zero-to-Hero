@@ -41,10 +41,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, the domain name system (DNS) is the way that Internet domain names are located and translated into Internet Protocol addresses. A domain name is a meaningful and easy-to-remember "handle" for an Internet address. Per NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16D), the system by which Internet domain names and addresses are tracked and regulated as defined by IETF RFC 1034 and other related RFCs. Per IETF RFC 4949 (Informational / Cross-reference), see: Domain Name System.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "The domain name system (DNS) is the way that Internet domain names are located and translated into Internet Protocol addresses. A domain name is a meaningful and easy-to-remember "handle" for an Internet address."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

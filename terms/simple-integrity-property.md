@@ -16,10 +16,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, in Simple Integrity Property a user cannot write data to a higher integrity level than their own.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "In Simple Integrity Property a user cannot write data to a higher integrity level than their own."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

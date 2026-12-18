@@ -27,10 +27,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/attribute_value
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4), a complete statement that asserts an identity attribute of a subscriber, independent of format. For example, for the attribute “birthday,” a value could be “12/1/1980” or “December 1, 1980.”.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
 > "A complete statement that asserts an identity attribute of a subscriber, independent of format. For example, for the attribute “birthday,” a value could be “12/1/1980” or “December 1, 1980.”"
 > Link: https://csrc.nist.gov/glossary/term/attribute_value

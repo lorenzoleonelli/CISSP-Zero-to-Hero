@@ -18,10 +18,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), the material physical components of an information system. (See: firmware, software.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "The material physical components of an information system. (See: firmware, software.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

@@ -31,10 +31,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per SANS, a Risk Assessment is the process by which risks are identified and the impact of those risks determined. Per CISA, the product or process which collects information and assigns values to risks for the purpose of informing priorities, developing or comparing courses of action, and informing decision making. The appraisal of the risks facing an entity, asset, system, or network, organizational operations, individuals, geographic area, other organizations, or society, and includes determining the extent to which adverse circumstances or events could result in harmful consequences.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A Risk Assessment is the process by which risks are identified and the impact of those risks determined."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

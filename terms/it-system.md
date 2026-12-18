@@ -55,10 +55,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/it_system
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-12 Rev. 1), any organized assembly of resources and procedures united and regulated by interaction or interdependence to accomplish a set of specific functions. Note: Systems also include specialized systems such as industrial/process controls systems, telephone switching and private branch exchange (PBX) systems, and environmental control systems.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-12 Rev. 1)
 > "Any organized assembly of resources and procedures united and regulated by interaction or interdependence to accomplish a set of specific functions. Note: Systems also include specialized systems such as industrial/process controls systems, telephone switching and private branch exchange (PBX) systems, and environmental control systems."
 > Link: https://csrc.nist.gov/glossary/term/it_system

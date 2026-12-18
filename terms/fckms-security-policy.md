@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/fckms_security_policy
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), a security policy specific to an FCKMS.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "A security policy specific to an FCKMS."
 > Link: https://csrc.nist.gov/glossary/term/fckms_security_policy

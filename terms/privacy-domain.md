@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/privacy_domain
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53 Rev. 5), a domain that implements a privacy policy.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 5)
 > "A domain that implements a privacy policy."
 > Link: https://csrc.nist.gov/glossary/term/privacy_domain

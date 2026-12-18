@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/identified_information
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8053), information that explicitly identifies an individual.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8053)
 > "information that explicitly identifies an individual"
 > Link: https://csrc.nist.gov/glossary/term/identified_information

@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/probative_data
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72), information that reveals the truth of an allegation.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72)
 > "Information that reveals the truth of an allegation."
 > Link: https://csrc.nist.gov/glossary/term/probative_data

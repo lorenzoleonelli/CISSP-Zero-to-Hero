@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/xccdf_content
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7511 Rev. 4), a file conforming to the XCCDF schema.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7511 Rev. 4)
 > "A file conforming to the XCCDF schema."
 > Link: https://csrc.nist.gov/glossary/term/xccdf_content

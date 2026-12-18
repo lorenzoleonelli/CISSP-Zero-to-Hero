@@ -41,10 +41,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-137, NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4), the individual, group, or organization responsible for conducting a security control assessment. Per IETF RFC 4949 (Informational / Cross-reference), see: subordinate certification authority.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-137, NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4)
 > "The individual, group, or organization responsible for conducting a security control assessment."
 > Link: https://csrc.nist.gov/glossary/term/sca

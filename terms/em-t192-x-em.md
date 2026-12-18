@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/t_192_x
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-208), a truncation function that outputs the most significant (i.e., leftmost) 192 bits of the input bit string X.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-208)
 > "A truncation function that outputs the most significant (i.e., leftmost) 192 bits of the input bit string X."
 > Link: https://csrc.nist.gov/glossary/term/t_192_x

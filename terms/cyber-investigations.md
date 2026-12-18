@@ -19,10 +19,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, the systematic process of identifying, collecting, preserving, analyzing, and presenting digital evidence to detect, understand, and prosecute crimes or security incidents conducted via the internet, computers, or networks.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The systematic process of identifying, collecting, preserving, analyzing, and presenting digital evidence to detect, understand, and prosecute crimes or security incidents conducted via the internet, computers, or networks."
 > Link: https://www.cisa.gov/

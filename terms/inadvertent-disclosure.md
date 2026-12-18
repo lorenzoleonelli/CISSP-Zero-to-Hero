@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/inadvertent_disclosure
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), type of incident involving accidental exposure of information to an individual not authorized access.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Type of incident involving accidental exposure of information to an individual not authorized access."
 > Link: https://csrc.nist.gov/glossary/term/inadvertent_disclosure

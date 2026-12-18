@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/fipps
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53 Rev. 4), principles that are widely accepted in the United States and internationally as a general framework for privacy and that are reflected in various federal and international laws and policies. In a number of organizations, the principles serve as the basis for analyzing privacy risks and determining appropriate mitigation strategies.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
 > "Principles that are widely accepted in the United States and internationally as a general framework for privacy and that are reflected in various federal and international laws and policies. In a number of organizations, the principles serve as the basis for analyzing privacy risks and determining appropriate mitigation strategies."
 > Link: https://csrc.nist.gov/glossary/term/fipps

@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/dictionary_creator
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7697), an organization that instantiates a CPE dictionary that conforms to the guidance within this specification. A dictionary creator is the organization that is ultimately responsible for the dictionary.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7697)
 > "An organization that instantiates a CPE dictionary that conforms to the guidance within this specification. A dictionary creator is the organization that is ultimately responsible for the dictionary."
 > Link: https://csrc.nist.gov/glossary/term/dictionary_creator

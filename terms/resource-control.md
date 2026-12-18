@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/resource_control
 ---
 
-## Summary
-Per NIST CSRC (NIST AI 100-2e2025), a capability in which an attacker controls one or more external resources consumed by a machine learning model at inference time, particularly for GenAI systems such as retrieval-augmented generation applications.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > "A capability in which an attacker controls one or more external resources consumed by a machine learning model at inference time, particularly for GenAI systems such as retrieval-augmented generation applications."
 > Link: https://csrc.nist.gov/glossary/term/resource_control

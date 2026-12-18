@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/customer_others_in_iot_product_ecosystem
 ---
 
-## Summary
-Per NIST CSRC (Cybersecurity Labeling for Consumer IoT Products), the person receiving a product or service and third-parties (e.g., other IoT product developers, independent researchers, media and consumer organizations) who have an interest in the IoT product, its components, data, use, assumptions, risks, vulnerabilities, assessments, and/or mitigations.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (Cybersecurity Labeling for Consumer IoT Products)
 > "The person receiving a product or service and third-parties (e.g., other IoT product developers, independent researchers, media and consumer organizations) who have an interest in the IoT product, its components, data, use, assumptions, risks, vulnerabilities, assessments, and/or mitigations."
 > Link: https://csrc.nist.gov/glossary/term/customer_others_in_iot_product_ecosystem

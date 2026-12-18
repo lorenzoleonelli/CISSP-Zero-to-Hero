@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/testing_laboratory
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90B), an accredited cryptographic security testing laboratory.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90B)
 > "An accredited cryptographic security testing laboratory."
 > Link: https://csrc.nist.gov/glossary/term/testing_laboratory

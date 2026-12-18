@@ -16,10 +16,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, a patch is a small update released by a software manufacturer to fix bugs in existing programs.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A patch is a small update released by a software manufacturer to fix bugs in existing programs."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

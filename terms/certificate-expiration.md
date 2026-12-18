@@ -23,10 +23,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), the event that occurs when a certificate ceases to be valid because its assigned lifetime has been exceeded. (See: certificate revocation, expire.) Tutorial: The assigned lifetime of an X.509 certificate is stated in the certificate itself. (See: validity period.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "The event that occurs when a certificate ceases to be valid because its assigned lifetime has been exceeded. (See: certificate revocation, expire.) Tutorial: The assigned lifetime of an X.509 certificate is stated in the certificate itself. (See: validity period.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

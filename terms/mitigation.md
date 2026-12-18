@@ -34,11 +34,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/mitigation
 ---
 
-## Summary
-Per CISA, the application of one or more measures to reduce the likelihood of an unwanted occurrence and/or lessen its consequences.
-Implementing appropriate risk-reduction controls based on risk management priorities and analysis of alternatives. Per NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1), a decision, action, or practice intended to reduce the level of risk associated with one or more threat events, threat scenarios, or vulnerabilities.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The application of one or more measures to reduce the likelihood of an unwanted occurrence and/or lessen its consequences.
 Implementing appropriate risk-reduction controls based on risk management priorities and analysis of alternatives."

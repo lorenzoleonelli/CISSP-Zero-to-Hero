@@ -19,10 +19,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, the use of a single, shared secret key to both encrypt plaintext and decrypt ciphertext.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The use of a single, shared secret key to both encrypt plaintext and decrypt ciphertext."
 > Link: https://www.cisa.gov/

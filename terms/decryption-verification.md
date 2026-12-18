@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/decryption_verification
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38C), the process of CCM in which a purported ciphertext is decrypted and the authenticity of the resulting payload and the associated data is verified.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38C)
 > "The process of CCM in which a purported ciphertext is decrypted and the authenticity of the resulting payload and the associated data is verified."
 > Link: https://csrc.nist.gov/glossary/term/decryption_verification

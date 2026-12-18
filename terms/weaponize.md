@@ -18,10 +18,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, to develop an exploit against a vulnerability into an attack tool that can be deployed against a target.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "To develop an exploit against a vulnerability into an attack tool that can be deployed against a target."
 > Link: https://www.cisa.gov/

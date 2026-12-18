@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/authentication_event
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4), an attempt by a user to authenticate to an online service that ends in overall success or failure.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
 > "An attempt by a user to authenticate to an online service that ends in overall success or failure."
 > Link: https://csrc.nist.gov/glossary/term/authentication_event

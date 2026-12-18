@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/end_item_accounting
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), accounting for all the accountable components of a COMSEC equipment configuration by a single short title.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "Accounting for all the accountable components of a COMSEC equipment configuration by a single short title."
 > Link: https://csrc.nist.gov/glossary/term/end_item_accounting

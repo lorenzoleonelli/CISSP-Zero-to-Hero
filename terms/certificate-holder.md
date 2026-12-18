@@ -26,10 +26,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Deprecated usage), synonym for the "subject" of a digital certificate. (Compare: certificate owner, certificate user.) Deprecated Definition: IDOCs SHOULD NOT use this term as a synonym for the subject of a digital certificate; the term is potentially ambiguous. For example, the term could be misunderstood as referring to a system entity or component, such as a repository, that simply has possession of a copy of the certificate.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
 > "Synonym for the "subject" of a digital certificate. (Compare: certificate owner, certificate user.) Deprecated Definition: IDOCs SHOULD NOT use this term as a synonym for the subject of a digital certificate; the term is potentially ambiguous. For example, the term could be misunderstood as referring to a system entity or component, such as a repository, that simply has possession of a copy of the certificate."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

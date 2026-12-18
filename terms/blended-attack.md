@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/blended_attack
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), deliberate, aggressive action that causes harm to both cyber and physical systems.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "Deliberate, aggressive action that causes harm to both cyber and physical systems."
 > Link: https://csrc.nist.gov/glossary/term/blended_attack

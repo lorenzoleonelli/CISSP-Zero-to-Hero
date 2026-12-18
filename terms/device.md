@@ -31,10 +31,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/fckms_device
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), a combination of components that function together to serve a specific purpose.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "A combination of components that function together to serve a specific purpose."
 > Link: https://csrc.nist.gov/glossary/term/device

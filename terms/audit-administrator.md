@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/audit_administrator
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), an FCKMS role that is responsible for establishing and reviewing an audit log, assuring that the log is reviewed periodically and after any security-compromise-relevant event, and providing audit reports to FCKMS managers.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "An FCKMS role that is responsible for establishing and reviewing an audit log, assuring that the log is reviewed periodically and after any security-compromise-relevant event, and providing audit reports to FCKMS managers."
 > Link: https://csrc.nist.gov/glossary/term/audit_administrator

@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/query_access
 ---
 
-## Summary
-Per NIST CSRC (NIST AI 100-2e2025), a capability with which an attacker can issue queries to a trained machine learning model and obtain predictions or generations.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > "A capability with which an attacker can issue queries to a trained machine learning model and obtain predictions or generations."
 > Link: https://csrc.nist.gov/glossary/term/query_access

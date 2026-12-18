@@ -20,10 +20,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, any hardware, software, cloud resource, data set, or digital component that provides business value and requires tracking and management throughout its lifecycle.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Any hardware, software, cloud resource, data set, or digital component that provides business value and requires tracking and management throughout its lifecycle."
 > Link: https://www.cisa.gov/

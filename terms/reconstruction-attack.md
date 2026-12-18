@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/reconstruction_attack
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-226), a privacy attack that uses published statistics to reconstruct individual data points from the original private dataset.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-226)
 > "A privacy attack that uses published statistics to reconstruct individual data points from the original private dataset."
 > Link: https://csrc.nist.gov/glossary/term/reconstruction_attack

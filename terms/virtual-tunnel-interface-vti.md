@@ -20,10 +20,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a logical interface that enables route-based IPsec VPNs without needing complex, policy-based access control lists (ACLs).
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A logical interface that enables route-based IPsec VPNs without needing complex, policy-based access control lists (ACLs)."
 > Link: https://www.cisa.gov/

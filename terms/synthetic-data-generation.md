@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/synthetic_data_generation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-188), a process in which seed data are used to create artificial data that have some of the statistical characteristics of the seed data.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-188)
 > "A process in which seed data are used to create artificial data that have some of the statistical characteristics of the seed data."
 > Link: https://csrc.nist.gov/glossary/term/synthetic_data_generation

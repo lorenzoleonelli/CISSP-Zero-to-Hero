@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/timestamp_time
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-89), the time provided in a timestamp.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-89)
 > "The time provided in a timestamp."
 > Link: https://csrc.nist.gov/glossary/term/timestamp_time

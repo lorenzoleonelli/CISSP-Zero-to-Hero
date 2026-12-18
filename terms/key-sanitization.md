@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_sanitization
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-88r2), a technique for zeroization (e.g., overwriting with all zeros, all ones, or random data) of the target cryptographic keys.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-88r2)
 > "A technique for zeroization (e.g., overwriting with all zeros, all ones, or random data) of the target cryptographic keys."
 > Link: https://csrc.nist.gov/glossary/term/key_sanitization

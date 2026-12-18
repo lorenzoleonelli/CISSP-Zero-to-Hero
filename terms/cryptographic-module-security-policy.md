@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cryptographic_module_security_policy
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), a specification of the security rules under which a cryptographic module is designed to operate.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "A specification of the security rules under which a cryptographic module is designed to operate."
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_module_security_policy

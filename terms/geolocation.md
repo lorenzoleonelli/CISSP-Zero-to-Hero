@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/geolocation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-19B), determining the approximate physical location of an object, such as a cloud computing server.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-19B)
 > "Determining the approximate physical location of an object, such as a cloud computing server."
 > Link: https://csrc.nist.gov/glossary/term/geolocation

@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/identifiable_person
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8053), one who can be identified, directly or indirectly, in particular by reference to an identification number or to one or more factors specific to his physical, physiological, mental, economic, cultural or social identity.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8053)
 > "one who can be identified, directly or indirectly, in particular by reference to an identification number or to one or more factors specific to his physical, physiological, mental, economic, cultural or social identity"
 > Link: https://csrc.nist.gov/glossary/term/identifiable_person

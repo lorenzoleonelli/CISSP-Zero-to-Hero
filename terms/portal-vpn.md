@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/portal_vpn
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-113), a single standard SSL connection to a Web site (the portal) that allows a remote user to securely access multiple network services via a standard Web browser.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-113)
 > "A single standard SSL connection to a Web site (the portal) that allows a remote user to securely access multiple network services via a standard Web browser."
 > Link: https://csrc.nist.gov/glossary/term/portal_vpn

@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/flapping
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-54), a situation in which BGP sessions are repeatedly dropped and restarted, normally as a result of line or router problems.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-54)
 > "A situation in which BGP sessions are repeatedly dropped and restarted, normally as a result of line or router problems."
 > Link: https://csrc.nist.gov/glossary/term/flapping

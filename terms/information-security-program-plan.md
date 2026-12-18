@@ -27,10 +27,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/information_security_program_plan
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-18r2), formal document that provides an overview of the security requirements for an organization-wide information security program and describes the program management controls and common controls in place or planned for meeting those requirements. [SP800‑37] from [OMBA‑130].
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-18r2)
 > "Formal document that provides an overview of the security requirements for an organization-wide information security program and describes the program management controls and common controls in place or planned for meeting those requirements. [SP800‑37] from [OMBA‑130]"
 > Link: https://csrc.nist.gov/glossary/term/information_security_program_plan

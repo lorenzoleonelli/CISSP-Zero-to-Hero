@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, to compile an electronic inventory of the systems and the services on your network.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "To compile an electronic inventory of the systems and the services on your network."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

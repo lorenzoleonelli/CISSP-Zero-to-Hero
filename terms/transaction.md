@@ -50,10 +50,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4), a discrete digital event between a user and a system that supports a business or programmatic purpose. Per IETF RFC 4949, 1. (I) A unit of interaction between an external entity and a system, or between components within a system, that involves a series of system actions or events. 2. (O) "A discrete event between user and systems that supports a business or programmatic purpose." [M0404] Tutorial: To maintain secure state, transactions need to be processed coherently and reliably. Usually, they need to be designed to be atomic, consistent, isolated, and durable [Gray]: - "Atomic": All actions and events that comprise the transaction are guaranteed to be completed successfully, or else the result is as if none at all were executed. - "Consistent": The transaction satisfies correctness constraints defined for the data that is being processed. - "Isolated": If two transactions are performed concurrently, they do not interfere with each other, and it appears as though the system performs one at a time. - "Durable": System state and transaction semantics survive system failures.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
 > "A discrete digital event between a user and a system that supports a business or programmatic purpose."
 > Link: https://csrc.nist.gov/glossary/term/transaction

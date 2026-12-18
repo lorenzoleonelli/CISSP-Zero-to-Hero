@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/parenths_n_e
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1), rSA public key.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
 > "RSA public key."
 > Link: https://csrc.nist.gov/glossary/term/parenths_n_e

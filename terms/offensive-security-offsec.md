@@ -17,10 +17,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, the proactive approach to securing networks and systems from attacks by actively seeking out vulnerabilities and weaknesses.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The proactive approach to securing networks and systems from attacks by actively seeking out vulnerabilities and weaknesses."
 > Link: https://www.cisa.gov/

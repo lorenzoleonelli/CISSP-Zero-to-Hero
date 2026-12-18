@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/fckms_module
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), a device that performs a set of key and metadata-management functions for at least one FCKMS and is associated with a cryptographic module. The device may be implemented as hardware, software, and/or firmware.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "A device that performs a set of key and metadata-management functions for at least one FCKMS and is associated with a cryptographic module. The device may be implemented as hardware, software, and/or firmware."
 > Link: https://csrc.nist.gov/glossary/term/fckms_module

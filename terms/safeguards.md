@@ -58,10 +58,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/safeguards
 ---
 
-## Summary
-Per NIST CSRC (FIPS 200), actions, devices, procedures, techniques, or other measures that reduce the vulnerability of an information system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 200)
 > "Actions, devices, procedures, techniques, or other measures that reduce the vulnerability of an information system."
 > Link: https://csrc.nist.gov/glossary/term/safeguards

@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/fiscal_optimization
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8286B-upd1), a straightforward ranking of risks in descending order from most impactful to least. Risk managers tally the total risk response costs until funding is exhausted.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8286B-upd1)
 > "A straightforward ranking of risks in descending order from most impactful to least. Risk managers tally the total risk response costs until funding is exhausted."
 > Link: https://csrc.nist.gov/glossary/term/fiscal_optimization

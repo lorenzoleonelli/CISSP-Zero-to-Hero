@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/international_mobile_equipment_identity
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-101 Rev. 1), a unique identification number programmed into GSM and UMTS mobile devices.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1)
 > "A unique identification number programmed into GSM and UMTS mobile devices."
 > Link: https://csrc.nist.gov/glossary/term/international_mobile_equipment_identity

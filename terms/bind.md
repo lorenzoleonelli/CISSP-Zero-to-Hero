@@ -37,10 +37,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, bIND stands for Berkeley Internet Name Domain and is an implementation of DNS. DNS is used for domain name to IP address resolution. Per NIST CSRC (NISTIR 7695), to deterministically transform a logical construct into a machine-readable representation suitable for machine interchange and processing. The result of this transformation is called a binding. A binding may also be referred to as the “bound form” of its associated logical construct. Per IETF RFC 4949 (Informational / Cross-reference), to inseparably associate by applying some security mechanism. Example: A CA creates a public-key certificate by using a digital signature to bind together (a) a subject name, (b) a public key, and usually (c) some additional data items (e.g., "X.509 public- key certificate").
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "BIND stands for Berkeley Internet Name Domain and is an implementation of DNS. DNS is used for domain name to IP address resolution."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

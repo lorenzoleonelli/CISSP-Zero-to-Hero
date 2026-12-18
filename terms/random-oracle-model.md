@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/random_oracle_model
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-88 Rev. 1), see Read-Only Memory.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-88 Rev. 1)
 > "See Read-Only Memory."
 > Link: https://csrc.nist.gov/glossary/term/random_oracle_model

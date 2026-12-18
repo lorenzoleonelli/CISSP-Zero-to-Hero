@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/sidechain
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8301), a blockchain with its own consensus mechanism and set of nodes that is connected to another blockchain through a two-way bridge.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8301)
 > "A blockchain with its own consensus mechanism and set of nodes that is connected to another blockchain through a two-way bridge."
 > Link: https://csrc.nist.gov/glossary/term/sidechain

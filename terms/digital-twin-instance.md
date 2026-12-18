@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/digital_twin_instance
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8356), a digital data structure, object, or entity in a computer software environment that represents a specific physical instance of a real-world object whose type or class is given by an associated digital twin definition.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8356)
 > "A digital data structure, object, or entity in a computer software environment that represents a specific physical instance of a real-world object whose type or class is given by an associated digital twin definition."
 > Link: https://csrc.nist.gov/glossary/term/digital_twin_instance

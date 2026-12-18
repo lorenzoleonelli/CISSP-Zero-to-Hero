@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cbeff_client
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 6529-A), an entity that defines a biometric data block (BDB) structure (e.g., a BDB format owner) that is CBEFF com­ pliant. This would include any vendor, standards body, working group, or industry consortium that has regis­ tered itself with IBIA and has defined one or more BDB format types.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 6529-A)
 > "An entity that defines a biometric data block (BDB) structure (e.g., a BDB format owner) that is CBEFF com­ pliant. This would include any vendor, standards body, working group, or industry consortium that has regis­ tered itself with IBIA and has defined one or more BDB format types."
 > Link: https://csrc.nist.gov/glossary/term/cbeff_client

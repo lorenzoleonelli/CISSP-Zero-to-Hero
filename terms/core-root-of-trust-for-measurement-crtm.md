@@ -27,10 +27,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/core_root_of_trust_for_measurement
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-147), the first piece of BIOS code that executes on the main processor during the boot process. On a system with a Trusted Platform Module the CRTM is implicitly trusted to bootstrap the process of building a measurement chain for subsequent attestation of other firmware and software that is executed on the computer system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-147)
 > "The first piece of BIOS code that executes on the main processor during the boot process. On a system with a Trusted Platform Module the CRTM is implicitly trusted to bootstrap the process of building a measurement chain for subsequent attestation of other firmware and software that is executed on the computer system."
 > Link: https://csrc.nist.gov/glossary/term/core_root_of_trust_for_measurement

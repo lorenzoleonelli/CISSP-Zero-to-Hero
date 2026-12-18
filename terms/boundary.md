@@ -36,10 +36,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/boundary
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1), a physical or logical perimeter of a system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1)
 > "A physical or logical perimeter of a system."
 > Link: https://csrc.nist.gov/glossary/term/boundary

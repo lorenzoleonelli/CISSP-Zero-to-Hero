@@ -30,10 +30,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, a system entity that requests and uses a service provided by another system entity, called a "server." In some cases, the server may itself be a client of some other server. Per IETF RFC 4949 (Informational / Cross-reference), a system entity that requests and uses a service provided by another system entity, called a "server". (See: server.) Tutorial: Usually, it is understood that the client and server are automated components of the system, and the client makes the request on behalf of a human user. In some cases, the server may itself be a client of some other server.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A system entity that requests and uses a service provided by another system entity, called a "server." In some cases, the server may itself be a client of some other server."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

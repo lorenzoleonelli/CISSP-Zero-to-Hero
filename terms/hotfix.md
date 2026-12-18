@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/hotfix
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-44 Version 2), microsoft’s term for “patch.”.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-44 Version 2)
 > "Microsoft’s term for “patch.”"
 > Link: https://csrc.nist.gov/glossary/term/hotfix

@@ -17,10 +17,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Normative / Defined term), an electrical device that can degauss magnetic storage media.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
 > "An electrical device that can degauss magnetic storage media."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

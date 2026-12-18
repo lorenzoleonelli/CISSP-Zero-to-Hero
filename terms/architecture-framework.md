@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/architecture_framework
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1), conventions, principles, and practices for the description of architectures established within a specific domain of application and/or community of stakeholders.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
 > "Conventions, principles, and practices for the description of architectures established within a specific domain of application and/or community of stakeholders."
 > Link: https://csrc.nist.gov/glossary/term/architecture_framework

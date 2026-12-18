@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/risk_profile
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8286), a prioritized inventory of the most significant risks identified and assessed through the risk assessment process versus a complete inventory of risks.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8286)
 > "A prioritized inventory of the most significant risks identified and assessed through the risk assessment process versus a complete inventory of risks."
 > Link: https://csrc.nist.gov/glossary/term/risk_profile

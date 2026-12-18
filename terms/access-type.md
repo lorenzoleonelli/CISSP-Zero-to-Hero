@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/access_type
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), the nature of an access right to a particular device, program, or file (e.g., read, write, execute, append, modify, delete, or create).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "The nature of an access right to a particular device, program, or file (e.g., read, write, execute, append, modify, delete, or create)."
 > Link: https://csrc.nist.gov/glossary/term/access_type

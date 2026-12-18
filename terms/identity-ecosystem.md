@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/identity_ecosystem
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8149), an online environment where individuals can choose from a variety of credentials to use in lieu of passwords for interactions conducted across the internet.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8149)
 > "An online environment where individuals can choose from a variety of credentials to use in lieu of passwords for interactions conducted across the internet."
 > Link: https://csrc.nist.gov/glossary/term/identity_ecosystem

@@ -27,10 +27,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/normalization
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-55v1), the conversion of information into consistent representations and categorization.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-55v1)
 > "The conversion of information into consistent representations and categorization."
 > Link: https://csrc.nist.gov/glossary/term/normalization

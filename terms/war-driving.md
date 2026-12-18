@@ -17,10 +17,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, war driving is the process of traveling around looking for wireless access point signals that can be used to get network access.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "War driving is the process of traveling around looking for wireless access point signals that can be used to get network access."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

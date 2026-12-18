@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/meter
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38C), the number of blocks in the formatted payload.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38C)
 > "The number of blocks in the formatted payload."
 > Link: https://csrc.nist.gov/glossary/term/meter

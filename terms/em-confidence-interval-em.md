@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/confidence_interval
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90B), an interval estimate [low, high] of a population parameter. If the population is repeatedly sampled, and confidence intervals are computed for each sample with significance level α, approximately 100(1− α) % of the intervals are expected to contain the true population parameter.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90B)
 > "An interval estimate [low, high] of a population parameter. If the population is repeatedly sampled, and confidence intervals are computed for each sample with significance level α, approximately 100(1− α) % of the intervals are expected to contain the true population parameter."
 > Link: https://csrc.nist.gov/glossary/term/confidence_interval

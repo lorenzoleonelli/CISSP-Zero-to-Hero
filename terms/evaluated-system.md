@@ -21,10 +21,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), a system that has been evaluated against security criteria (for example, against the TCSEC or against a profile based on the Common Criteria).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "A system that has been evaluated against security criteria (for example, against the TCSEC or against a profile based on the Common Criteria)."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

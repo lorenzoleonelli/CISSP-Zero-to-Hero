@@ -44,10 +44,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/biometrics
 ---
 
-## Summary
-Per SANS, biometrics use physical characteristics of the users to determine access. Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), automated recognition of individuals based on their biological or behavioral characteristics. Biological characteristics include but are not limited to fingerprints, palm prints, facial features, iris and retina patterns, voice prints, and vein patterns. Behavioral characteristics include keystroke cadence, the angle of holding a smartphone, screen pressure, typing speed, mouse or mobile phone movements, and gyroscope position, among others.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Biometrics use physical characteristics of the users to determine access."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

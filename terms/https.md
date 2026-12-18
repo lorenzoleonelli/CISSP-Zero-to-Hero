@@ -39,10 +39,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, when used in the first part of a URL (the part that precedes the colon and specifies an access scheme or protocol), this term specifies the use of HTTP enhanced by a security mechanism, which is usually SSL. Per NIST CSRC (NIST SP 1800-16B), a standard method for communication between clients and Web servers. Per IETF RFC 4949 (Informational / Cross-reference), when used in the first part of a URL (the part that precedes the colon and specifies an access scheme or protocol), this term specifies the use of HTTP enhanced by a security mechanism, which is usually SSL. (Compare: S-HTTP.).
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "When used in the first part of a URL (the part that precedes the colon and specifies an access scheme or protocol), this term specifies the use of HTTP enhanced by a security mechanism, which is usually SSL."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

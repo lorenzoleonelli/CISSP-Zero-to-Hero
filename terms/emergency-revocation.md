@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/emergency_revocation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 2 Rev.1), a revocation of keying material that is effected in response to an actual or suspected compromise of a key.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
 > "A revocation of keying material that is effected in response to an actual or suspected compromise of a key."
 > Link: https://csrc.nist.gov/glossary/term/emergency_revocation

@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/model_privacy_attacks
 ---
 
-## Summary
-Per NIST CSRC (NIST AI 100-2e2025), an attack against machine learning models to extract sensitive in­formation about the model.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > "An attack against machine learning models to extract sensitive in­formation about the model."
 > Link: https://csrc.nist.gov/glossary/term/model_privacy_attacks

@@ -16,10 +16,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Normative / Defined term), expressed in natural language. [CCIB] (Compare: formal, semiformal.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
 > "Expressed in natural language. [CCIB] (Compare: formal, semiformal.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

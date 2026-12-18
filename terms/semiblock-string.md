@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/semiblock_string
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38F), for a given block size, a string that can be represented as the concatenation of semiblocks.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38F)
 > "For a given block size, a string that can be represented as the concatenation of semiblocks."
 > Link: https://csrc.nist.gov/glossary/term/semiblock_string

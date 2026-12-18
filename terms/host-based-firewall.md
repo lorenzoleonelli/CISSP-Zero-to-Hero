@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/host_based_firewall
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-41 Rev. 1), a software-based firewall installed on a server to monitor and control its incoming and outgoing network traffic.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-41 Rev. 1)
 > "A software-based firewall installed on a server to monitor and control its incoming and outgoing network traffic."
 > Link: https://csrc.nist.gov/glossary/term/host_based_firewall

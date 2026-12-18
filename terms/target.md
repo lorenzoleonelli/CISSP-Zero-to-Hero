@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/target
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-70 Rev. 4), the set of specific IT systems or applications for which a checklist has been created.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-70 Rev. 4)
 > "The set of specific IT systems or applications for which a checklist has been created."
 > Link: https://csrc.nist.gov/glossary/term/target

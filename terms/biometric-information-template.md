@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/biometric_information_template
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-76-2), biometric Information Template – a [CARD-BIO] data structure indicating Card capability.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-76-2)
 > "Biometric Information Template – a [CARD-BIO] data structure indicating Card capability"
 > Link: https://csrc.nist.gov/glossary/term/biometric_information_template

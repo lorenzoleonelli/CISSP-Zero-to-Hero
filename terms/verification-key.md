@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/verification_key
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4), the cryptographic key used to verify a signature. In asymmetric cryptography, the verification key refers to the public key of the cryptographic key pair. In symmetric cryptography, the verification key is the symmetric key.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
 > "The cryptographic key used to verify a signature. In asymmetric cryptography, the verification key refers to the public key of the cryptographic key pair. In symmetric cryptography, the verification key is the symmetric key."
 > Link: https://csrc.nist.gov/glossary/term/verification_key

@@ -35,10 +35,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/information_security_architecture
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-30 Rev. 1), a description of the structure and behavior for an enterprise’s security processes, information security systems, personnel and organizational sub-units, showing their alignment with the enterprise’s mission and strategic plans.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-30 Rev. 1)
 > "A description of the structure and behavior for an enterprise’s security processes, information security systems, personnel and organizational sub-units, showing their alignment with the enterprise’s mission and strategic plans."
 > Link: https://csrc.nist.gov/glossary/term/information_security_architecture

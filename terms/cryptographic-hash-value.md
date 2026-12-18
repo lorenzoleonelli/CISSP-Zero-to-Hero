@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cryptographic_hash_value
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8011 Vol. 3), the result of applying a cryptographic hash function to data (e.g., a message).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 3)
 > "The result of applying a cryptographic hash function to data (e.g., a message)."
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_hash_value

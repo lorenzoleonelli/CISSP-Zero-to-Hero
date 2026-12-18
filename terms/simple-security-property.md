@@ -29,10 +29,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, in Simple Security Property a user cannot read data of a higher classification than their own. Per IETF RFC 4949 (Normative / Defined term), /formal model/ Property of a system whereby a subject has read access to an object only if the clearance of the subject dominates the classification of the object. See: Bell-LaPadula model.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "In Simple Security Property a user cannot read data of a higher classification than their own."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

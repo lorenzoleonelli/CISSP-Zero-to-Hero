@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/randomness_extraction
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56C Rev. 2), the first step in the two-step key-derivation procedure specified in this Recommendation; during this step, a key-derivation key is produced from a shared secret.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56C Rev. 2)
 > "The first step in the two-step key-derivation procedure specified in this Recommendation; during this step, a key-derivation key is produced from a shared secret."
 > Link: https://csrc.nist.gov/glossary/term/randomness_extraction

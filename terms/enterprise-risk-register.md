@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/enterprise_risk_register
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8286), a risk register at the enterprise level that contains normalized and aggregated inputs from subordinate organizations’ risk registers and profiles.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8286)
 > "A risk register at the enterprise level that contains normalized and aggregated inputs from subordinate organizations’ risk registers and profiles."
 > Link: https://csrc.nist.gov/glossary/term/enterprise_risk_register

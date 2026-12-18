@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/privacy_event
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-50r1), the occurrence or potential occurrence of problematic data actions.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-50r1)
 > "The occurrence or potential occurrence of problematic data actions."
 > Link: https://csrc.nist.gov/glossary/term/privacy_event

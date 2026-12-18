@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/international_mobile_subscriber_identity
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-101 Rev. 1), a unique number associated with every GSM mobile phone subscriber, which is maintained on a (U)SIM.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1)
 > "A unique number associated with every GSM mobile phone subscriber, which is maintained on a (U)SIM."
 > Link: https://csrc.nist.gov/glossary/term/international_mobile_subscriber_identity

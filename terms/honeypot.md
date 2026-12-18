@@ -28,10 +28,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/honeypot
 ---
 
-## Summary
-Per CISA, a computer security mechanism set to detect, deflect, or, in some manner, counteract attempts at unauthorized use of information. Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), a system (e.g., a web server) or system resource (e.g., a file on a server) that is designed to be attractive to potential crackers and intruders, like honey is attractive to bears.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A computer security mechanism set to detect, deflect, or, in some manner, counteract attempts at unauthorized use of information."
 > Link: https://www.cisa.gov/

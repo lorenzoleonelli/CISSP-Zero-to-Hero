@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cpe_name_matching
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7696), a one-to-one source-to-target comparison of CPE names. CPE name matching has two phases.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7696)
 > "A one-to-one source-to-target comparison of CPE names. CPE name matching has two phases"
 > Link: https://csrc.nist.gov/glossary/term/cpe_name_matching

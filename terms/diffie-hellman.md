@@ -33,10 +33,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/diffie_hellman
 ---
 
-## Summary
-Per SANS, a key agreement algorithm published in 1976 by Whitfield Diffie and Martin Hellman. Diffie-Hellman does key establishment, not encryption. However, the key that it produces may be used for encryption, for further key management operations, or for any other cryptography. Per NIST CSRC (NIST SP 800-113), a method used to securely exchange or establish secret keys across an insecure network. Ephemeral Diffie-Hellman is used to create temporary or single-use secret keys.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A key agreement algorithm published in 1976 by Whitfield Diffie and Martin Hellman. Diffie-Hellman does key establishment, not encryption. However, the key that it produces may be used for encryption, for further key management operations, or for any other cryptography."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

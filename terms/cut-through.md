@@ -16,10 +16,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, cut-Through is a method of switching where only the header of a packet is read before it is forwarded to its destination.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Cut-Through is a method of switching where only the header of a packet is read before it is forwarded to its destination."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

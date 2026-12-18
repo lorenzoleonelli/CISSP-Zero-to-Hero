@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/capacity
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-232), the width of the underlying permutation minus the rate.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-232)
 > "The width of the underlying permutation minus the rate."
 > Link: https://csrc.nist.gov/glossary/term/capacity

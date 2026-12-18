@@ -8,6 +8,7 @@ summary: Per CISA, a type of cybercrime that involves the unauthorized use of a 
 aliases: []
 related_terms:
 - target
+- cybercriminals
 - cryptocurrency
 review_status: sourced_draft
 review_reasons: []
@@ -17,14 +18,11 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a type of cybercrime that involves the unauthorized use of a target's devices (computers, smartphones, tablets, or even servers) by cybercriminals to mine for cryptocurrency.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A type of cybercrime that involves the unauthorized use of a target's devices (computers, smartphones, tablets, or even servers) by cybercriminals to mine for cryptocurrency."
 > Link: https://www.cisa.gov/
 
 ## Related Terms
 - [target](target.md)
+- [cybercriminals](cybercriminals.md)
 - [cryptocurrency](cryptocurrency.md)

@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/computerized_telephone_system
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), a generic term used to describe any telephone system that uses centralized stored program computer technology to provide switched telephone networking features and/or VoIP services.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "A generic term used to describe any telephone system that uses centralized stored program computer technology to provide switched telephone networking features and/or VoIP services."
 > Link: https://csrc.nist.gov/glossary/term/computerized_telephone_system

@@ -17,10 +17,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, the use of information technology in place of manual processes for cyber incident response and management.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The use of information technology in place of manual processes for cyber incident response and management."
 > Link: https://www.cisa.gov/

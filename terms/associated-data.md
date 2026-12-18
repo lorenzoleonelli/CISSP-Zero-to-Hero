@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/associated_data
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8459), data that is authenticated but not encrypted.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8459)
 > "Data that is authenticated but not encrypted."
 > Link: https://csrc.nist.gov/glossary/term/associated_data

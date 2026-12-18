@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/v
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1), another party in a key-establishment scheme.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
 > "Another party in a key-establishment scheme."
 > Link: https://csrc.nist.gov/glossary/term/v

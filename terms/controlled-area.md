@@ -27,10 +27,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/controlled_area
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), any area or space for which the organization has confidence that the physical and procedural protections provided are sufficient to meet the requirements established for protecting the information and/or information system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "Any area or space for which the organization has confidence that the physical and procedural protections provided are sufficient to meet the requirements established for protecting the information and/or information system."
 > Link: https://csrc.nist.gov/glossary/term/controlled_area

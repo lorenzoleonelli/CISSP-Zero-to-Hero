@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/control_enhancement
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-37 Rev. 2), augmentation of a control to build in additional, but related, functionality to the control; increase the strength of the control; or add assurance to the control.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2)
 > "Augmentation of a control to build in additional, but related, functionality to the control; increase the strength of the control; or add assurance to the control."
 > Link: https://csrc.nist.gov/glossary/term/control_enhancement

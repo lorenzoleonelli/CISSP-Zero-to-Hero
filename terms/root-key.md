@@ -21,10 +21,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), /PKI/ A public key for which the matching private key is held by a root. (See: trust anchor key, trusted key.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "/PKI/ A public key for which the matching private key is held by a root. (See: trust anchor key, trusted key.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

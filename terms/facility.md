@@ -38,10 +38,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/facility
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), physical means or equipment for facilitating the performance of an action (e.g., buildings, instruments, tools).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "Physical means or equipment for facilitating the performance of an action (e.g., buildings, instruments, tools)."
 > Link: https://csrc.nist.gov/glossary/term/facility

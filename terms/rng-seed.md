@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/rng_seed
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 3), a seed that is used to initialize a deterministic random bit generator. Also called an RBG seed.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 3)
 > "A seed that is used to initialize a deterministic random bit generator. Also called an RBG seed."
 > Link: https://csrc.nist.gov/glossary/term/rng_seed

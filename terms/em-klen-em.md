@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/k_len
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38C), the bit length of the block cipher key.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38C)
 > "The bit length of the block cipher key."
 > Link: https://csrc.nist.gov/glossary/term/klen

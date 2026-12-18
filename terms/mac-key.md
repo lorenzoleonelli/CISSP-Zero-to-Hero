@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/mac_key
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-133 Rev. 2), a symmetric key used as input to a security function to produce a message authentication code (MAC).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-133 Rev. 2)
 > "A symmetric key used as input to a security function to produce a message authentication code (MAC)."
 > Link: https://csrc.nist.gov/glossary/term/mac_key

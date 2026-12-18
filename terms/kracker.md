@@ -15,10 +15,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Other / Non-security term), old spelling for "cracker".
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
 > "Old spelling for "cracker"."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

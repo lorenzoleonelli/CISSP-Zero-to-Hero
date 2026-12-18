@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/update_server
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-15B), a server that provides patches and other software updates to IoT devices.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-15B)
 > "A server that provides patches and other software updates to IoT devices."
 > Link: https://csrc.nist.gov/glossary/term/update_server

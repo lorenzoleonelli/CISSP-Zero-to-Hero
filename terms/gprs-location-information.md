@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/gprs_location_information
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7250, NISTIR 7387), the Routing Area Information (RAI), Routing Area update status, and other location information maintained on the SIM.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7250, NISTIR 7387)
 > "the Routing Area Information (RAI), Routing Area update status, and other location information maintained on the SIM."
 > Link: https://csrc.nist.gov/glossary/term/gprs_location_information

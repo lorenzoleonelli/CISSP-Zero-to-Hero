@@ -7,7 +7,7 @@ summary: Per NIST CSRC (NISTIR 8011 Vol. 1), the degree to which the continuous 
   frequency).
 aliases: []
 related_terms:
-- monitoring
+- continuous-monitoring
 - negative-control-security
 - information
 - frequency
@@ -19,16 +19,12 @@ sources:
   url: https://csrc.nist.gov/glossary/term/assessment_timeliness
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8011 Vol. 1), the degree to which the continuous monitoring-generated, security-related information is collected within the specified period of time (or frequency).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
 > "The degree to which the continuous monitoring-generated, security-related information is collected within the specified period of time (or frequency)."
 > Link: https://csrc.nist.gov/glossary/term/assessment_timeliness
 
 ## Related Terms
-- [monitoring](monitoring.md)
+- [continuous-monitoring](continuous-monitoring.md)
 - [negative-control-security](negative-control-security.md)
 - [information](information.md)
 - [frequency](frequency.md)

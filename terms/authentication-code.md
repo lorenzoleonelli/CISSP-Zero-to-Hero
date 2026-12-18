@@ -41,10 +41,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4), a keyed cryptographic checksum based on an approved security function (also known as a Message Authentication Code). Per IETF RFC 4949 (Deprecated usage), synonym for a checksum based on cryptography. (Compare: Data Authentication Code, Message Authentication Code.) Deprecated Term: IDOCs SHOULD NOT use this uncapitalized term as a synonym for any kind of checksum, regardless of whether or not the checksum is cryptographic. Instead, use "checksum", "Data Authentication Code", "error detection code", "hash", "keyed hash", "Message Authentication Code", "protected checksum", or some other recommended term, depending on what is meant. The term mixes concepts in a potentially misleading way. The word "authentication" is misleading because the checksum may be used to perform a data integrity function rather than a data origin authentication function.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 4)
 > "A keyed cryptographic checksum based on an approved security function (also known as a Message Authentication Code)."
 > Link: https://csrc.nist.gov/glossary/term/authentication_code

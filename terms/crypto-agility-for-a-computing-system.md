@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/crypto_agility_for_a_computing_system
 ---
 
-## Summary
-Per NIST CSRC (NIST CSWP 39-upd1), the ability to adopt new cryptographic algorithms and stop the use of vulnerable algorithms in applications without disrupting the running system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST CSWP 39-upd1)
 > "The ability to adopt new cryptographic algorithms and stop the use of vulnerable algorithms in applications without disrupting the running system."
 > Link: https://csrc.nist.gov/glossary/term/crypto_agility_for_a_computing_system

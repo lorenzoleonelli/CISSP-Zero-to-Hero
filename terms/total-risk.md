@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/total_risk
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-16), the potential for the occurrence of an adverse event if no mitigating action istaken (i.e., the potential for any applicable threat to exploit a system vulnerability). (See Acceptable Risk, Residual Risk, and Minimum Level of Protection.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-16)
 > "the potential for the occurrence of an adverse event if no mitigating action istaken (i.e., the potential for any applicable threat to exploit a system vulnerability). (See Acceptable Risk, Residual Risk, and Minimum Level of Protection.)"
 > Link: https://csrc.nist.gov/glossary/term/total_risk

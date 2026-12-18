@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cooperative_remote_rekeying
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), synonymous with manual remote rekeying.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "Synonymous with manual remote rekeying."
 > Link: https://csrc.nist.gov/glossary/term/cooperative_remote_rekeying

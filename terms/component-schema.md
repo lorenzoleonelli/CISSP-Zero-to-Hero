@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/component_schema
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2), the schema for an SCAP component specification (e.g. XCCDF, CPE, CVSS). Within this document, this term is distinct from “OVAL component schema”, which is defined by the OVAL specification.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2)
 > "The schema for an SCAP component specification (e.g. XCCDF, CPE, CVSS). Within this document, this term is distinct from “OVAL component schema”, which is defined by the OVAL specification."
 > Link: https://csrc.nist.gov/glossary/term/component_schema

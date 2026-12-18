@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/internal_state
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90A Rev. 1), the collection of stored information about a DRBG instantiation. This can include both secret and non-secret information. Compare to working state.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90A Rev. 1)
 > "The collection of stored information about a DRBG instantiation. This can include both secret and non-secret information. Compare to working state."
 > Link: https://csrc.nist.gov/glossary/term/internal_state

@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/national_checklist_program_repository
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7511 Rev. 4), a NIST-maintained repository, which is a publicly available resource that contains information on a variety of security configuration checklists for specific IT products or categories of IT products.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7511 Rev. 4)
 > "A NIST-maintained repository, which is a publicly available resource that contains information on a variety of security configuration checklists for specific IT products or categories of IT products."
 > Link: https://csrc.nist.gov/glossary/term/national_checklist_program_repository

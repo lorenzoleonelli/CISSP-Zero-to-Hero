@@ -18,10 +18,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Other / Non-security term), /ITSEC/ A property of a TOE representing how well it provides security in the context of its actual or proposed operational use.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
 > "/ITSEC/ A property of a TOE representing how well it provides security in the context of its actual or proposed operational use."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

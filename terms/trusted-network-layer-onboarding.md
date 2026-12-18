@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/trusted_network_layer_onboarding
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8350), a network-layer onboarding process that: provides each device with unique network credentials, provides the device and the network an opportunity to mutually authenticate, is performed over an encrypted channel (to protect network credential confidentiality), does not provide anyone with access to the network credentials, and can be performed repeatedly throughout the device lifecycle (to enable network credentials to be replaced).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8350)
 > "A network-layer onboarding process that: provides each device with unique network credentials, provides the device and the network an opportunity to mutually authenticate, is performed over an encrypted channel (to protect network credential confidentiality), does not provide anyone with access to the network credentials, and can be performed repeatedly throughout the device lifecycle (to enable network credentials to be replaced)."
 > Link: https://csrc.nist.gov/glossary/term/trusted_network_layer_onboarding

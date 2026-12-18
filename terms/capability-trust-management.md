@@ -38,10 +38,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/capability_trust_management
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-95), the willingness to take actions expecting beneficial outcomes, based on assertions by other parties.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-95)
 > "The willingness to take actions expecting beneficial outcomes, based on assertions by other parties."
 > Link: https://csrc.nist.gov/glossary/term/capability_trust_management

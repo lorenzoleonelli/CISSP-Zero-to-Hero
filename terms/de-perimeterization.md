@@ -8,7 +8,7 @@ summary: Per CISA, an information security strategy to strengthens an organizati
 aliases: []
 related_terms:
 - information-security
-- negative-control-security
+- security-posture
 - protection
 - computer
 - encryption
@@ -21,17 +21,13 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, an information security strategy to strengthens an organization's security posture by implementing multiple levels of protection, including inherently secure computer systems and protocols, high-level encryption, and authentication.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "An information security strategy to strengthens an organization's security posture by implementing multiple levels of protection, including inherently secure computer systems and protocols, high-level encryption, and authentication."
 > Link: https://www.cisa.gov/
 
 ## Related Terms
 - [information-security](information-security.md)
-- [negative-control-security](negative-control-security.md)
+- [security-posture](security-posture.md)
 - [protection](protection.md)
 - [computer](computer.md)
 - [encryption](encryption.md)

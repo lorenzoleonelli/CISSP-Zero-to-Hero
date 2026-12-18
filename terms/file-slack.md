@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/file_slack
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-72), space between the logical end of the file and the end of the last allocation unit for that file.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-72)
 > "Space between the logical end of the file and the end of the last allocation unit for that file."
 > Link: https://csrc.nist.gov/glossary/term/file_slack

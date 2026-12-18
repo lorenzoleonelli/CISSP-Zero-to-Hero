@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_states
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), a categorization of the states that a key can assume during its lifetime. See [NIST SP 800-57 Part 1].
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "A categorization of the states that a key can assume during its lifetime. See [NIST SP 800-57 Part 1]."
 > Link: https://csrc.nist.gov/glossary/term/key_states

@@ -34,10 +34,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/secure_channel
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), a MACsec security relationship used to provide security guarantees for frames transmitted from one member of a Connectivity Association (CA) to the others. An SC is supported by a sequence of Secure Associations (SAs) thus allowing the periodic use of fresh keys without terminating the relationship.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "A MACsec security relationship used to provide security guarantees for frames transmitted from one member of a Connectivity Association (CA) to the others. An SC is supported by a sequence of Secure Associations (SAs) thus allowing the periodic use of fresh keys without terminating the relationship."
 > Link: https://csrc.nist.gov/glossary/term/secure_channel

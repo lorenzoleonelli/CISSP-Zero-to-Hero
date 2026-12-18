@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/opportunity
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8286), a condition that may result in a beneficial outcome.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8286)
 > "A condition that may result in a beneficial outcome."
 > Link: https://csrc.nist.gov/glossary/term/opportunity

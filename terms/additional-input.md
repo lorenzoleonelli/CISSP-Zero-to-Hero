@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/additional_input
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56B Rev. 2), information known by two parties that is cryptographically bound to the secret keying material being protected using the encryption operation.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2)
 > "Information known by two parties that is cryptographically bound to the secret keying material being protected using the encryption operation."
 > Link: https://csrc.nist.gov/glossary/term/additional_input

@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/test_training_and_exercise_program
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-84), a means for ensuring that personnel are trained in their IT plan roles and responsibilities; IT plans are exercised to validate their viability; and IT components or systems are tested to validate their operability.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-84)
 > "A means for ensuring that personnel are trained in their IT plan roles and responsibilities; IT plans are exercised to validate their viability; and IT components or systems are tested to validate their operability."
 > Link: https://csrc.nist.gov/glossary/term/test_training_and_exercise_program

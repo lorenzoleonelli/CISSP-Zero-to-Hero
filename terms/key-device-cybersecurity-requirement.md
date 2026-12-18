@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_device_cybersecurity_requirement
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-213), a device cybersecurity requirement that if lacking from an IoT device (in the case of a device cybersecurity capability) or manufacturer or supporting entity (in the case of a non-technical supporting capability) will result in unacceptable risk to the organization.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-213)
 > "A device cybersecurity requirement that if lacking from an IoT device (in the case of a device cybersecurity capability) or manufacturer or supporting entity (in the case of a non-technical supporting capability) will result in unacceptable risk to the organization."
 > Link: https://csrc.nist.gov/glossary/term/key_device_cybersecurity_requirement

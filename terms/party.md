@@ -103,10 +103,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/party
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-108r1), an individual (person), organization, device, or a combination thereof. In this Recommendation, an entity may be a functional unit that executes certain processes.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-108r1)
 > "An individual (person), organization, device, or a combination thereof. In this Recommendation, an entity may be a functional unit that executes certain processes."
 > Link: https://csrc.nist.gov/glossary/term/party

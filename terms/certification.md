@@ -58,10 +58,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (Cybersecurity Labeling for Consumer IoT Products), third-party attestation related to an object of conformity assessment, with the exception of accreditation. Per IETF RFC 4949, 1. (I) /information system/ Comprehensive evaluation (usually made in support of an accreditation action) of an information system's technical security features and other safeguards to establish the extent to which the system's design and implementation meet a set of specified security requirements. [C4009, FP102, SP37] (See: accreditation. Compare: evaluation.) 2. (I) /digital certificate/ The act or process of vouching for the truth and accuracy of the binding between data items in a certificate. (See: certify.) 3. (I) /PKI/ The act or process of vouching for the ownership of a public key by issuing a public-key certificate that binds the key to the name of the entity that possesses the matching private key. Besides binding a key with a name, a public-key certificate may bind those items with other restrictive or explanatory data items. (See: X.509 public-key certificate.) 4. (O) /SET/ "The process of ascertaining that a set of requirements or criteria has been fulfilled and attesting to that fact to others, usually with some written instrument. A system that has been inspected and evaluated as fully compliant with the SET protocol by duly authorized parties and process would be said to have been certified compliant." [SET2].
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (Cybersecurity Labeling for Consumer IoT Products)
 > "Third-party attestation related to an object of conformity assessment, with the exception of accreditation."
 > Link: https://csrc.nist.gov/glossary/term/certification

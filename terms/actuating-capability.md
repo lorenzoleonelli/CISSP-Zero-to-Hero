@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/actuating_capability
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8228), the ability to change something in the physical world.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8228)
 > "The ability to change something in the physical world."
 > Link: https://csrc.nist.gov/glossary/term/actuating_capability

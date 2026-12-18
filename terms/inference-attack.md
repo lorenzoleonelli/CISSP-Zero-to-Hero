@@ -16,10 +16,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, inference Attacks rely on the user to make logical connections between seemingly unrelated pieces of information.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Inference Attacks rely on the user to make logical connections between seemingly unrelated pieces of information."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

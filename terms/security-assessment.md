@@ -47,10 +47,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/security_assessment
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-137, NIST SP 800-37 Rev. 1), the testing and/or evaluation of the management, operational, and technical security controls in an information system to determine the extent to which the controls are implemented correctly, operating as intended, and producing the desired outcome with respect to meeting the security requirements for the system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-137, NIST SP 800-37 Rev. 1)
 > "The testing and/or evaluation of the management, operational, and technical security controls in an information system to determine the extent to which the controls are implemented correctly, operating as intended, and producing the desired outcome with respect to meeting the security requirements for the system."
 > Link: https://csrc.nist.gov/glossary/term/security_assessment

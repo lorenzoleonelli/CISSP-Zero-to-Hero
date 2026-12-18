@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/trusted_data_recipient
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8053), an entity that has limited access to the data that it receives as a result of being bound by some administrative control such as a law, regulation, or data use agreement.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8053)
 > "an entity that has limited access to the data that it receives as a result of being bound by some administrative control such as a law, regulation, or data use agreement"
 > Link: https://csrc.nist.gov/glossary/term/trusted_data_recipient

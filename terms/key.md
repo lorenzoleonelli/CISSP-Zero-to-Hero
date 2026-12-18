@@ -25,6 +25,7 @@ related_terms:
 - initialization-value-iv
 - frequency-hopping
 - spread-spectrum
+- brute-force-attack
 - cryptanalysis
 - strength
 - parameter
@@ -130,10 +131,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (FIPS 201-3), a parameter used in conjunction with a cryptographic algorithm that determines the specific operation of that algorithm. Per IETF RFC 4949, 1a. (I) /cryptography/ An input parameter used to vary a transformation function performed by a cryptographic algorithm. (See: private key, public key, storage key, symmetric key, traffic key. Compare: initialization value.) 1b. (O) /cryptography/ Used in singular form as a collective noun referring to keys or keying material. Example: A fill device can be used transfer key between two cryptographic devices. 2. (I) /anti-jam/ An input parameter used to vary a process that determines patterns for an anti-jam measure. (See: frequency hopping, spread spectrum.) Tutorial: A key is usually specified as a sequence of bits or other symbols. If a key value needs to be kept secret, the sequence of symbols that comprise it should be random, or at least pseudorandom, because that makes the key harder for an adversary to guess. (See: brute-force attack, cryptanalysis, strength.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
 > "A parameter used in conjunction with a cryptographic algorithm that determines the specific operation of that algorithm."
 > Link: https://csrc.nist.gov/glossary/term/key
@@ -272,6 +269,7 @@ See also Asymmetric Keys, Symmetric Key."
 - [initialization-value-iv](initialization-value-iv.md)
 - [frequency-hopping](frequency-hopping.md)
 - [spread-spectrum](spread-spectrum.md)
+- [brute-force-attack](brute-force-attack.md)
 - [cryptanalysis](cryptanalysis.md)
 - [strength](strength.md)
 - [parameter](parameter.md)

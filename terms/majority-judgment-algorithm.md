@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/majority_judgment_algorithm
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8212), an inter-level judgment conflict resolution algorithm where the judgment that occurs most frequently is taken as the result. If more than one judgment occurs the greatest number of times, then the weakest such judgment is the result.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8212)
 > "An inter-level judgment conflict resolution algorithm where the judgment that occurs most frequently is taken as the result. If more than one judgment occurs the greatest number of times, then the weakest such judgment is the result."
 > Link: https://csrc.nist.gov/glossary/term/majority_judgment_algorithm

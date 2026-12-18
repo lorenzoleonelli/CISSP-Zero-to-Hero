@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/extension_identifier
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7693), any piece of identifying information provided in an asset identification element that is not explicitly defined in the Asset Identification schema.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7693)
 > "Any piece of identifying information provided in an asset identification element that is not explicitly defined in the Asset Identification schema."
 > Link: https://csrc.nist.gov/glossary/term/extension_identifier

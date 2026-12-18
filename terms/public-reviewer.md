@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/public_reviewer
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-70 Rev. 4), a member of the general public who reviews a candidate checklist and sends comments to NIST.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-70 Rev. 4)
 > "A member of the general public who reviews a candidate checklist and sends comments to NIST."
 > Link: https://csrc.nist.gov/glossary/term/public_reviewer

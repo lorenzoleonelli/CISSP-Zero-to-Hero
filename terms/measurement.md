@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/measurement
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-55v1, NIST SP 800-55v2), the process of obtaining quantitative values using quantitative methods.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-55v1, NIST SP 800-55v2)
 > "The process of obtaining quantitative values using quantitative methods."
 > Link: https://csrc.nist.gov/glossary/term/measurement

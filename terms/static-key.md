@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/static_key
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-227), a key that is intended for use for a relatively long period of time and is typically intended for use in many instances of a cryptographic key-establishment scheme. Contrast with ephemeral key.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-227)
 > "A key that is intended for use for a relatively long period of time and is typically intended for use in many instances of a cryptographic key-establishment scheme. Contrast with ephemeral key."
 > Link: https://csrc.nist.gov/glossary/term/static_key

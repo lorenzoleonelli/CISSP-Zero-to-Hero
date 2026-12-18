@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/joint_authorization
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-37 Rev. 1), security authorization involving multiple authorizing officials.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-37 Rev. 1)
 > "Security authorization involving multiple authorizing officials."
 > Link: https://csrc.nist.gov/glossary/term/joint_authorization

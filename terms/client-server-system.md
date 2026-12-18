@@ -23,10 +23,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), a distributed system in which one or more entities, called clients, request a specific service from one or more other entities, called servers, that provide the service to the clients. Example: The Word Wide Web, in which component servers provide information that is requested by component clients called "browsers".
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "A distributed system in which one or more entities, called clients, request a specific service from one or more other entities, called servers, that provide the service to the clients. Example: The Word Wide Web, in which component servers provide information that is requested by component clients called "browsers"."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ethernet_data_encryption_cis
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), a standard defining the requirements for Ethernet encryption, similar to HAIPE but for layer 2 Ethernet devices.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "A standard defining the requirements for Ethernet encryption, similar to HAIPE but for layer 2 Ethernet devices."
 > Link: https://csrc.nist.gov/glossary/term/ethernet_data_encryption_cis

@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/qualitative_assessment
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-55v1, NIST SP 800-55v2), the use of a set of methods, principles, or rules for assessing risk based on nonnumerical categories or levels.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-55v1, NIST SP 800-55v2)
 > "The use of a set of methods, principles, or rules for assessing risk based on nonnumerical categories or levels."
 > Link: https://csrc.nist.gov/glossary/term/qualitative_assessment

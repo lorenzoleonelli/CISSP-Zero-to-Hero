@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/legacy_environment
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-70 Rev. 4), a Custom environment containing older systems or applications that may need to be secured to meet today’s threats, but often use older, less secure communication mechanisms and need to be able to communicate with other systems.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-70 Rev. 4)
 > "A Custom environment containing older systems or applications that may need to be secured to meet today’s threats, but often use older, less secure communication mechanisms and need to be able to communicate with other systems."
 > Link: https://csrc.nist.gov/glossary/term/legacy_environment

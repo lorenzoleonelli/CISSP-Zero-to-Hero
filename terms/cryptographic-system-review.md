@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cryptographic_system_review
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), examination of a cryptographic system by the controlling authority ensuring its adequacy of design and content, continued need, and proper distribution.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Examination of a cryptographic system by the controlling authority ensuring its adequacy of design and content, continued need, and proper distribution."
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_system_review

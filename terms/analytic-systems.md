@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/analytic_systems
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-98), iT systems that process the information outputs produced by middleware. Analytic systems may be comprised of databases, data processing software, and Web services.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-98)
 > "IT systems that process the information outputs produced by middleware. Analytic systems may be comprised of databases, data processing software, and Web services."
 > Link: https://csrc.nist.gov/glossary/term/analytic_systems

@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/tw_1_c
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38F), the output of the unwrapping function for TKW applied to the string C.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38F)
 > "The output of the unwrapping function for TKW applied to the string C."
 > Link: https://csrc.nist.gov/glossary/term/tw_1_c

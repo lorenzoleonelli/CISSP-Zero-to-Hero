@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/decapsulation_key
 ---
 
-## Summary
-Per NIST CSRC (FIPS 203), a cryptographic key produced by a KEM during key generation and used during the decapsulation process. The decapsulation key must be kept private and must be destroyed after it is no longer needed.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 203)
 > "A cryptographic key produced by a KEM during key generation and used during the decapsulation process. The decapsulation key must be kept private and must be destroyed after it is no longer needed."
 > Link: https://csrc.nist.gov/glossary/term/decapsulation_key

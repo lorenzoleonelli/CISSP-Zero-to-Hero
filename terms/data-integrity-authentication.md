@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/data_integrity_authentication
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-175B Rev. 1), the process of determining the integrity of the data; also called integrity authentication or integrity verification.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-175B Rev. 1)
 > "The process of determining the integrity of the data; also called integrity authentication or integrity verification."
 > Link: https://csrc.nist.gov/glossary/term/data_integrity_authentication

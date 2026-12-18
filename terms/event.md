@@ -61,10 +61,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/event
 ---
 
-## Summary
-Per SANS, an event is an observable occurrence in a system or network. Per CISA, any observable occurrence within a system or network, such as a login attempt, file access, or system alert. Events may be benign or may indicate potential security incidents. Per NIST CSRC (NIST SP 800-61r3), any observable occurrence involving computing assets, including physical and virtual platforms, networks, services, and cloud environments.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "An event is an observable occurrence in a system or network."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

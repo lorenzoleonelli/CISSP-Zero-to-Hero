@@ -39,10 +39,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/internet_message_access_protocol
 ---
 
-## Summary
-Per SANS, a protocol that defines how a client should fetch mail from and return mail to a mail server. IMAP is intended as a replacement for or extension to the Post Office Protocol (POP). It is defined in RFC 1203 (v3) and RFC 2060 (v4). Per NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D, NISTIR 7387), a method of communication used to read electronic mail stored in a remote server.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A protocol that defines how a client should fetch mail from and return mail to a mail server. IMAP is intended as a replacement for or extension to the Post Office Protocol (POP). It is defined in RFC 1203 (v3) and RFC 2060 (v4)."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

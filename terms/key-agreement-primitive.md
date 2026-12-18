@@ -32,10 +32,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_agreement_primitive
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-133), a primitive algorithm used in a key-agreement scheme specified in [NIST SP 800-56A], or in [NIST SP 800-56B].
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-133)
 > "A primitive algorithm used in a key-agreement scheme specified in [NIST SP 800-56A], or in [NIST SP 800-56B]."
 > Link: https://csrc.nist.gov/glossary/term/key_agreement_primitive

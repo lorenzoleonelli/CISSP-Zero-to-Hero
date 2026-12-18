@@ -15,10 +15,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Normative / Defined term), acronym for French translation of International Telephone and Telegraph Consultative Committee. Now renamed ITU-T.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
 > "Acronym for French translation of International Telephone and Telegraph Consultative Committee. Now renamed ITU-T."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

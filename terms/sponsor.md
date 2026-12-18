@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/sponsor
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-12b), submits a Derived PIV Credential request on behalf of the applicant.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-12b)
 > "Submits a Derived PIV Credential request on behalf of the applicant."
 > Link: https://csrc.nist.gov/glossary/term/sponsor

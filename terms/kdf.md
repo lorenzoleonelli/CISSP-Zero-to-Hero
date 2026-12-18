@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/kdf
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-108), key Derivation Function.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-108)
 > "Key Derivation Function."
 > Link: https://csrc.nist.gov/glossary/term/kdf

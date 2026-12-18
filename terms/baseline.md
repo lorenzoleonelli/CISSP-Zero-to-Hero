@@ -48,10 +48,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/baseline
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-161r1-upd1), hardware, software, databases, and relevant documentation for an information system at a given point in time.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-161r1-upd1)
 > "Hardware, software, databases, and relevant documentation for an information system at a given point in time."
 > Link: https://csrc.nist.gov/glossary/term/baseline

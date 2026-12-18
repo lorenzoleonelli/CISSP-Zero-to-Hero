@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/on_demand_scanning
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-69), launching scans of a computer manually as needed.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-69)
 > "Launching scans of a computer manually as needed."
 > Link: https://csrc.nist.gov/glossary/term/on_demand_scanning

@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/special_character
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), any non-alphanumeric character that can be rendered on a standard, American-English keyboard. Use of a specific special character may be application dependent. The list of 7-bit ASCII special characters follows: ` ~! @ # $ % ^ & * _ + | } { “:? > < [ ] \; ’,. / - =.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Any non-alphanumeric character that can be rendered on a standard, American-English keyboard. Use of a specific special character may be application dependent. The list of 7-bit ASCII special characters follows: ` ~! @ # $ % ^ & * _ + | } { “:? > < [ ] \; ’,. / - ="
 > Link: https://csrc.nist.gov/glossary/term/special_character

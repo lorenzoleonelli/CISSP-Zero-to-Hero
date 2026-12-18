@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/mactaglen
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56B Rev. 2), the byte length of MacTag.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2)
 > "The byte length of MacTag."
 > Link: https://csrc.nist.gov/glossary/term/mactaglen

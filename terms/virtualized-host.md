@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/virtualized_host
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-125A), the physical host on which the virtualization software such as the Hypervisor is installed. Usually, the virtualized host will contain a special hardware platform that assists virtualization - specifically Instruction Set and Memory virtualization.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-125A)
 > "The physical host on which the virtualization software such as the Hypervisor is installed. Usually, the virtualized host will contain a special hardware platform that assists virtualization - specifically Instruction Set and Memory virtualization."
 > Link: https://csrc.nist.gov/glossary/term/virtualized_host

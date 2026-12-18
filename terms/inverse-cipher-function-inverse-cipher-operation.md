@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/inverse_cipher_function
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38A), the function that reverses the transformation of the forward cipher function when the same cryptographic key is used.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38A)
 > "The function that reverses the transformation of the forward cipher function when the same cryptographic key is used."
 > Link: https://csrc.nist.gov/glossary/term/inverse_cipher_function

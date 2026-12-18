@@ -36,10 +36,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per CISA, to convert plaintext into ciphertext using a cryptographic algorithm and key. It is essentially synonymous with encryption but is more commonly used in classical cryptography contexts. Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), cryptographically transform data to produce cipher text. Per IETF RFC 4949 (Deprecated usage), synonym for "encrypt". Deprecated Definition: IDOCs SHOULD NOT use this term as a synonym for "encrypt". However, see Usage note under "encryption".
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "To convert plaintext into ciphertext using a cryptographic algorithm and key. It is essentially synonymous with encryption but is more commonly used in classical cryptography contexts."
 > Link: https://www.cisa.gov/

@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/notary
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8301), a trusted entity that submits transactions across blockchains on behalf of users, often with respect to tokens the users have previously locked up.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8301)
 > "A trusted entity that submits transactions across blockchains on behalf of users, often with respect to tokens the users have previously locked up."
 > Link: https://csrc.nist.gov/glossary/term/notary

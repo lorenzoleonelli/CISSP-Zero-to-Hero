@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/test_training_and_exercise_program_coordinator
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-84), a person who is responsible for developing a TT&E plan and coordinating TT&E events.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-84)
 > "A person who is responsible for developing a TT&E plan and coordinating TT&E events."
 > Link: https://csrc.nist.gov/glossary/term/test_training_and_exercise_program_coordinator

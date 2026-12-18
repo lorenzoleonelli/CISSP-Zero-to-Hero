@@ -17,10 +17,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, polymorphism is the process by which malicious software changes its underlying code to avoid detection.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Polymorphism is the process by which malicious software changes its underlying code to avoid detection."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

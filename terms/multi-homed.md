@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, you are "multi-homed" if your network is directly connected to two or more ISP's.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "You are "multi-homed" if your network is directly connected to two or more ISP's."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

@@ -56,10 +56,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8459), an algorithm for the cryptographic transformation of data that is based on a block cipher.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8459)
 > "An algorithm for the cryptographic transformation of data that is based on a block cipher."
 > Link: https://csrc.nist.gov/glossary/term/mode_of_operation

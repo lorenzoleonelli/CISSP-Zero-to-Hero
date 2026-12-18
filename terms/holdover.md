@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/holdover
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8323, NIST IR 8323r1), an operating condition of a clock which has lost its controlling reference input, is using its local oscillator, and can be augmented with stored data acquired while locked to the reference input or a frequency reference to control its output.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8323, NIST IR 8323r1)
 > "An operating condition of a clock which has lost its controlling reference input, is using its local oscillator, and can be augmented with stored data acquired while locked to the reference input or a frequency reference to control its output."
 > Link: https://csrc.nist.gov/glossary/term/holdover

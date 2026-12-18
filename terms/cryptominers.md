@@ -17,10 +17,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, cryptomining is an online threat that hides on a computer or mobile device and uses the machine’s resources to "mine" cryptocurrencies.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Cryptomining is an online threat that hides on a computer or mobile device and uses the machine’s resources to "mine" cryptocurrencies."
 > Link: https://www.cisa.gov/

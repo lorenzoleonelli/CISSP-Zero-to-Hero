@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/aggregate
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-54), to combine several more-specific prefixes into a less-specific prefix.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-54)
 > "To combine several more-specific prefixes into a less-specific prefix."
 > Link: https://csrc.nist.gov/glossary/term/aggregate

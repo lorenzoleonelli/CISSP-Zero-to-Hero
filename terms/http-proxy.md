@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, an HTTP Proxy is a server that acts as a middleman in the communication between HTTP clients and servers.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "An HTTP Proxy is a server that acts as a middleman in the communication between HTTP clients and servers."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

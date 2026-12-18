@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/control_inheritance
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-37 Rev. 2), a situation in which a system or application receives protection from controls (or portions of controls) that are developed, implemented, assessed, authorized, and monitored by entities other than those responsible for the system or application; entities either internal or external to the organization where the system or application resides.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2)
 > "A situation in which a system or application receives protection from controls (or portions of controls) that are developed, implemented, assessed, authorized, and monitored by entities other than those responsible for the system or application; entities either internal or external to the organization where the system or application resides."
 > Link: https://csrc.nist.gov/glossary/term/control_inheritance

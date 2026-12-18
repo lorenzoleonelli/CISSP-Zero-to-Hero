@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/electronic_product_code_identifier
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-98), one of the available formats for encoding identifiers on RFID tags. The EPC is a globally unique number that identifies a specific item in the supply chain. This number may be used to identify a container, pallet, case or individual unit.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-98)
 > "One of the available formats for encoding identifiers on RFID tags. The EPC is a globally unique number that identifies a specific item in the supply chain. This number may be used to identify a container, pallet, case or individual unit."
 > Link: https://csrc.nist.gov/glossary/term/electronic_product_code_identifier

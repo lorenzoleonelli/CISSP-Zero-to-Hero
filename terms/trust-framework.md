@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/trust_framework
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8149), the “rules” underpinning federated identity management, typically consisting of: system, legal, conformance, and recognition.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8149)
 > "The “rules” underpinning federated identity management, typically consisting of: system, legal, conformance, and recognition."
 > Link: https://csrc.nist.gov/glossary/term/trust_framework

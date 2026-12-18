@@ -29,11 +29,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per SANS, a response is information sent that is responding to some stimulus. Per CISA, the activities that address the short-term, direct effects of an incident and may also support short-term recovery.
-In cybersecurity, response encompasses both automated and manual activities.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A response is information sent that is responding to some stimulus."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

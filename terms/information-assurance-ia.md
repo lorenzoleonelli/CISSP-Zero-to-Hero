@@ -38,10 +38,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ia
 ---
 
-## Summary
-Per CISA, the strategic and operational practice of managing risks to information and information systems to ensure trustworthiness across their entire lifecycle. Per NIST CSRC (NIST SP 800-59, NISTIR 7622), measures that protect and defend information and information systems by ensuring their availability, integrity, authentication, confidentiality, and non-repudiation. These measures include providing for restoration of information systems by incorporating protection, detection, and reaction capabilities.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The strategic and operational practice of managing risks to information and information systems to ensure trustworthiness across their entire lifecycle."
 > Link: https://www.cisa.gov/

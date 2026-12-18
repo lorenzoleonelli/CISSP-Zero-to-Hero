@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/galois_counter_mode_algorithm
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38D), galois/Counter Mode.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38D)
 > "Galois/Counter Mode"
 > Link: https://csrc.nist.gov/glossary/term/galois_counter_mode_algorithm

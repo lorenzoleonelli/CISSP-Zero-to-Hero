@@ -39,10 +39,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/privacy_control_assessor
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53A Rev. 5), the individual, group, or organization responsible for conducting a security or privacy control assessment.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53A Rev. 5)
 > "The individual, group, or organization responsible for conducting a security or privacy control assessment."
 > Link: https://csrc.nist.gov/glossary/term/privacy_control_assessor

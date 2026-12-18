@@ -21,10 +21,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, an algorithm that employs the science of cryptography, including encryption algorithms, cryptographic hash algorithms, digital signature algorithms, and key agreement algorithms.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "An algorithm that employs the science of cryptography, including encryption algorithms, cryptographic hash algorithms, digital signature algorithms, and key agreement algorithms."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

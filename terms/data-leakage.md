@@ -22,10 +22,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, the accidental exposure of sensitive corporate or personal data in cybersecurity, or the improper inclusion of future or test-set information during model training in machine learning.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The accidental exposure of sensitive corporate or personal data in cybersecurity, or the improper inclusion of future or test-set information during model training in machine learning."
 > Link: https://www.cisa.gov/

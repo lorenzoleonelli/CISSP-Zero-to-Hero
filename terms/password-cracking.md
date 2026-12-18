@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/password_cracking
 ---
 
-## Summary
-Per SANS, password cracking is the process of attempting to guess passwords, given the password file information. Per NIST CSRC (NIST SP 800-115), the process of recovering secret passwords stored in a computer system or transmitted over a network.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Password cracking is the process of attempting to guess passwords, given the password file information."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/solid_state_drive
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-88r2), a storage device that uses solid-state memory to store persistent data.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-88r2)
 > "A storage device that uses solid-state memory to store persistent data."
 > Link: https://csrc.nist.gov/glossary/term/solid_state_drive

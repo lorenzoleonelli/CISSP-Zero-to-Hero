@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/tee
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8320), an area or enclave protected by a system processor.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8320)
 > "An area or enclave protected by a system processor."
 > Link: https://csrc.nist.gov/glossary/term/tee

@@ -19,10 +19,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, an authentication method in which a user can log in to a computer system without the entering a password or any other knowledge-based secret.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "An authentication method in which a user can log in to a computer system without the entering a password or any other knowledge-based secret"
 > Link: https://www.cisa.gov/

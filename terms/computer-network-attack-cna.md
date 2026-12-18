@@ -32,10 +32,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/computer_network_attack
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-30 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 1800-10B), an attack, via cyberspace, targeting an enterprise’s use of cyberspace for the purpose of disrupting, disabling, destroying, or maliciously controlling a computing environment/infrastructure; or destroying the integrity of the data or stealing controlled information.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-30 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 1800-10B)
 > "An attack, via cyberspace, targeting an enterprise’s use of cyberspace for the purpose of disrupting, disabling, destroying, or maliciously controlling a computing environment/infrastructure; or destroying the integrity of the data or stealing controlled information."
 > Link: https://csrc.nist.gov/glossary/term/computer_network_attack

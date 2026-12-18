@@ -49,17 +49,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ic
 ---
 
-## Summary
-Per CISA, a cooperative federation of 18 federal agencies and organizations. Per NIST CSRC (NIST SP 800-59), the term 'intelligence community' refers to the following agencies or organizations:
-(1) The Central Intelligence Agency (CIA);
-(2) The National Security Agency (NSA);
-(3) The Defense Intelligence Agency (DIA);
-(4) The offices within the Department of Defense for the collection of specialized national foreign intelligence through reconnaissance programs;
-(5) The Bureau of Intelligence and Research of the Department of State;
-(6) The int elligence elements of the Army, Navy, Air Force, and Marine Corps, the Federal Bureau of Investigation (FBI), the Department of the Treasury, and the Department of Energy; and
-(7) The staff elements of the Director of Central Intelligence.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A cooperative federation of 18 federal agencies and organizations."
 > Link: https://www.cisa.gov/

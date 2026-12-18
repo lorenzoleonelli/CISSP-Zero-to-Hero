@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/formal_methods
 ---
 
-## Summary
-Per NIST CSRC (NIST AI 100-2e2025), a mathematically rigorous technique for the specification, development, and verification of software systems.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > "A mathematically rigorous technique for the specification, development, and verification of software systems."
 > Link: https://csrc.nist.gov/glossary/term/formal_methods

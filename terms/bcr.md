@@ -27,10 +27,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Other / Non-security term), see: BLACK/Crypto/RED.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
 > "See: BLACK/Crypto/RED."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

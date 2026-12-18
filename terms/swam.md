@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/swam
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8011 Vol. 1), see Capability, Software Asset Management.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
 > "See Capability, Software Asset Management."
 > Link: https://csrc.nist.gov/glossary/term/swam

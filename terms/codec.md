@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/codec
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-58), coder/decoder, which converts analog voice into digital data and back again, and may also compress and decompress the data for more efficient transmission.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-58)
 > "coder/decoder, which converts analog voice into digital data and back again, and may also compress and decompress the data for more efficient transmission."
 > Link: https://csrc.nist.gov/glossary/term/codec

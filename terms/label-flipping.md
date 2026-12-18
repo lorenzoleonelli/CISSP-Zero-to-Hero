@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/label_flipping
 ---
 
-## Summary
-Per NIST CSRC (NIST AI 100-2e2025), a type of data poisoning attack in which an adversary is restricted to changing the training labels.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > "A type of data poisoning attack in which an adversary is restricted to changing the training labels."
 > Link: https://csrc.nist.gov/glossary/term/label_flipping

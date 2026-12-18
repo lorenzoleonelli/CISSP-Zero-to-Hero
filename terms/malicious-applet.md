@@ -17,10 +17,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a small application program that is automatically downloaded and executed and that performs an unauthorized function on an information system.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A small application program that is automatically downloaded and executed and that performs an unauthorized function on an information system."
 > Link: https://www.cisa.gov/

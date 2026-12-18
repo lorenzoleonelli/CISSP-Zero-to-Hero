@@ -33,10 +33,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/extended_validation_certificate
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-16B), a certificate used for HTTPS websites and software that includes identity information that has been subjected to an identity verification process standardized by the CA Browser Forum in its Baseline Requirements that verifies that the identified owner of the website for which the certificate has been issued has exclusive rights to use the domain; exists legally, operationally, and physically; and has authorized the issuance of the certificate.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-16B)
 > "A certificate used for HTTPS websites and software that includes identity information that has been subjected to an identity verification process standardized by the CA Browser Forum in its Baseline Requirements that verifies that the identified owner of the website for which the certificate has been issued has exclusive rights to use the domain; exists legally, operationally, and physically; and has authorized the issuance of the certificate."
 > Link: https://csrc.nist.gov/glossary/term/extended_validation_certificate

@@ -37,10 +37,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/authentication_protocol
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4), a defined sequence of messages between a claimant and a verifier that demonstrates that the claimant has possession and control of one or more valid authenticators to establish their identity and, optionally, demonstrates that the claimant is communicating with the intended verifier.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
 > "A defined sequence of messages between a claimant and a verifier that demonstrates that the claimant has possession and control of one or more valid authenticators to establish their identity and, optionally, demonstrates that the claimant is communicating with the intended verifier."
 > Link: https://csrc.nist.gov/glossary/term/authentication_protocol

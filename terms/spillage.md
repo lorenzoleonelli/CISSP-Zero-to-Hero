@@ -23,10 +23,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a security incident where sensitive, proprietary, or classified information is transferred onto an information system, network, or environment that is not authorized to store or process it.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A security incident where sensitive, proprietary, or classified information is transferred onto an information system, network, or environment that is not authorized to store or process it."
 > Link: https://www.cisa.gov/

@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/enrollment_data_set
 ---
 
-## Summary
-Per NIST CSRC (FIPS 201-3), a record that includes information about a biometric enrollment (i.e., name and role of the acquiring agent, office and organization, time, place, and acquisition method).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
 > "A record that includes information about a biometric enrollment (i.e., name and role of the acquiring agent, office and organization, time, place, and acquisition method)."
 > Link: https://csrc.nist.gov/glossary/term/enrollment_data_set

@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/skimming
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-98), the unauthorized use of a reader to read tags without the authorization or knowledge of tag’s owner or the individual in possession of the tag.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-98)
 > "The unauthorized use of a reader to read tags without the authorization or knowledge of tag’s owner or the individual in possession of the tag."
 > Link: https://csrc.nist.gov/glossary/term/skimming

@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/stream_component
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2), a major element of a data stream, such as an XCCDF benchmark or a set of OVAL definitions.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2)
 > "A major element of a data stream, such as an XCCDF benchmark or a set of OVAL definitions."
 > Link: https://csrc.nist.gov/glossary/term/stream_component

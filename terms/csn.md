@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/csn
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), the Key Management Infrastructure core node that provides central security management and data management services.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "The Key Management Infrastructure core node that provides central security management and data management services."
 > Link: https://csrc.nist.gov/glossary/term/csn

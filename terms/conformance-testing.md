@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/conformance_testing
 ---
 
-## Summary
-Per NIST CSRC (FIPS 201-3), a process established by NIST within its responsibilities of developing, promulgating, and supporting a FIPS for testing specific characteristics of components, products, services, people, and organizations for compliance with the FIPS.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
 > "A process established by NIST within its responsibilities of developing, promulgating, and supporting a FIPS for testing specific characteristics of components, products, services, people, and organizations for compliance with the FIPS."
 > Link: https://csrc.nist.gov/glossary/term/conformance_testing

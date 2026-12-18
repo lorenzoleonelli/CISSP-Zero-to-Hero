@@ -28,10 +28,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/zero_trust
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-207), a collection of concepts and ideas designed to minimize uncertainty in enforcing accurate, least privilege per-request access decisions in information systems and services in the face of a network viewed as compromised.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Is a security model that requires strict identity verification for every user and device trying to access network resources, never trusting anything by default."
 > Link: https://www.cisa.gov/

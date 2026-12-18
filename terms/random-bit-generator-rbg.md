@@ -48,10 +48,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/random_bit_generator
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-107 Rev. 1), a device or algorithm that can produce a sequence of bits that appear to be both statistically independent and unbiased.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-107 Rev. 1)
 > "A device or algorithm that can produce a sequence of bits that appear to be both statistically independent and unbiased."
 > Link: https://csrc.nist.gov/glossary/term/random_bit_generator

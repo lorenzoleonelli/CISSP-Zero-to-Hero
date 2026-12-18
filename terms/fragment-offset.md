@@ -16,10 +16,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, the fragment offset field tells the sender where a particular fragment falls in relation to other fragments in the original larger packet.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "The fragment offset field tells the sender where a particular fragment falls in relation to other fragments in the original larger packet."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

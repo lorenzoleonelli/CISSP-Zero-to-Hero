@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/bgpsec
 ---
 
-## Summary
-Per NIST CSRC (NIST TN 2060), security extension to the BGP protocol. It allows to digitally sign path information that can be independently verified and therefore eliminate the possibility to alter path information without notice.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST TN 2060)
 > "Security extension to the BGP protocol. It allows to digitally sign path information that can be independently verified and therefore eliminate the possibility to alter path information without notice."
 > Link: https://csrc.nist.gov/glossary/term/bgpsec

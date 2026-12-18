@@ -31,10 +31,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/trustworthiness_system
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-37 Rev. 2), the degree to which an information system (including the information technology components that are used to build the system) can be expected to preserve the confidentiality, integrity, and availability of the information being processed, stored, or transmitted by the system across the full range of threats and individuals’ privacy.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2)
 > "The degree to which an information system (including the information technology components that are used to build the system) can be expected to preserve the confidentiality, integrity, and availability of the information being processed, stored, or transmitted by the system across the full range of threats and individuals’ privacy."
 > Link: https://csrc.nist.gov/glossary/term/trustworthiness_system

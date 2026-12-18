@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/brace_ai
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90A Rev. 1), the internal state of the DRBG at a point in time. The types and number of the ai values depends on the specific DRBG mechanism.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90A Rev. 1)
 > "The internal state of the DRBG at a point in time. The types and number of the ai values depends on the specific DRBG mechanism."
 > Link: https://csrc.nist.gov/glossary/term/brace_ai

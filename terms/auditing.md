@@ -18,10 +18,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, auditing is the information gathering and analysis of assets to ensure such things as policy compliance and security from vulnerabilities.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Auditing is the information gathering and analysis of assets to ensure such things as policy compliance and security from vulnerabilities."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

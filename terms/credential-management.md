@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/credential_management
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7497), to manage the life cycle of entity credentials used for authentication.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7497)
 > "To manage the life cycle of entity credentials used for authentication."
 > Link: https://csrc.nist.gov/glossary/term/credential_management

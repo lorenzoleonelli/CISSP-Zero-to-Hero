@@ -38,10 +38,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ics
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-10B), an information system used to control industrial processes such as manufacturing, product handling, production, and distribution.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-10B)
 > "An information system used to control industrial processes such as manufacturing, product handling, production, and distribution."
 > Link: https://csrc.nist.gov/glossary/term/ics

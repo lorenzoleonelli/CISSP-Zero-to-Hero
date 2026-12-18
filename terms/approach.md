@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/approach
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160 Vol. 2, NIST SP 800-160 Vol. 2 Rev. 1), see cyber resiliency implementation approach.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 2, NIST SP 800-160 Vol. 2 Rev. 1)
 > "See cyber resiliency implementation approach."
 > Link: https://csrc.nist.gov/glossary/term/approach

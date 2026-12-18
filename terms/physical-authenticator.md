@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/physical_authenticator
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4), an authenticator that the claimant proves possession of as part of an authentication process.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
 > "An authenticator that the claimant proves possession of as part of an authentication process."
 > Link: https://csrc.nist.gov/glossary/term/physical_authenticator

@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_and_metadata_management_functions
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), functions performed by a CKMS or FCKMS in order to manage keys and metadata.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "Functions performed by a CKMS or FCKMS in order to manage keys and metadata."
 > Link: https://csrc.nist.gov/glossary/term/key_and_metadata_management_functions

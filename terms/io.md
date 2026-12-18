@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/io
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-82r3), a general term for the equipment that is used to communicate with a computer as well as the data involved in the communications.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-82r3)
 > "A general term for the equipment that is used to communicate with a computer as well as the data involved in the communications."
 > Link: https://csrc.nist.gov/glossary/term/io

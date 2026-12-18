@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/error
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), the difference between desired and actual performance or behavior of a system or system element.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "The difference between desired and actual performance or behavior of a system or system element."
 > Link: https://csrc.nist.gov/glossary/term/error

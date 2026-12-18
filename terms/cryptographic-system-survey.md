@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cryptographic_system_survey
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), management technique in which actual holders of a cryptographic system express opinions on the system's suitability and provide usage information for technical evaluations.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Management technique in which actual holders of a cryptographic system express opinions on the system's suitability and provide usage information for technical evaluations."
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_system_survey

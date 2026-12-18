@@ -29,11 +29,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, an electronic information and communications systems and services and the information contained therein.
-The information and communications systems and services composed of all hardware and software that process, store, and communicate information, or any combination of all of these elements: Processing includes the creation, access, modification, and destruction of information. • Storage includes paper, magnetic, electronic, and all other media types. • Communications include sharing and distribution of information.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "An electronic information and communications systems and services and the information contained therein.
 The information and communications systems and services composed of all hardware and software that process, store, and communicate information, or any combination of all of these elements: Processing includes the creation, access, modification, and destruction of information. • Storage includes paper, magnetic, electronic, and all other media types. • Communications include sharing and distribution of information."

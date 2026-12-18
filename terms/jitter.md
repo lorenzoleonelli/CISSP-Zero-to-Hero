@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/jitter
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-127), as it relates to queuing, the difference in latency of packets.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-127)
 > "As it relates to queuing, the difference in latency of packets."
 > Link: https://csrc.nist.gov/glossary/term/jitter

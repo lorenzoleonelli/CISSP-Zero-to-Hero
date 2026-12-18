@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, role based access control assigns users to roles based on their organizational functions and determines authorization based on those roles.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Role based access control assigns users to roles based on their organizational functions and determines authorization based on those roles."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

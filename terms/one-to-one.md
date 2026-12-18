@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/one_to_one
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), the process in which a biometric sample from an individual is compared to a biometric reference to produce a comparison score.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
 > "The process in which a biometric sample from an individual is compared to a biometric reference to produce a comparison score."
 > Link: https://csrc.nist.gov/glossary/term/one_to_one

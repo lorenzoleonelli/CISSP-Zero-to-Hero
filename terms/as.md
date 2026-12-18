@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/autonomous_system
 ---
 
-## Summary
-Per NIST CSRC (NIST TN 2060), an Autonomous System specifies a network, mostly an organization that can own or announce network addresses to the Internet.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST TN 2060)
 > "An Autonomous System specifies a network, mostly an organization that can own or announce network addresses to the Internet."
 > Link: https://csrc.nist.gov/glossary/term/as

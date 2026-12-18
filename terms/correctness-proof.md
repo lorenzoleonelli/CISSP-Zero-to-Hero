@@ -29,10 +29,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), formal technique used to prove mathematically that a computer program satisfies its specified requirements. Per IETF RFC 4949 (Informational / Cross-reference), a mathematical proof of consistency between a specification for system security and the implementation of that specification. (See: correctness, formal specification.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Formal technique used to prove mathematically that a computer program satisfies its specified requirements."
 > Link: https://csrc.nist.gov/glossary/term/correctness_proof

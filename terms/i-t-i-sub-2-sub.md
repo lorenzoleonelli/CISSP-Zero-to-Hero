@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/bracket_t_sub_2
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-108r1), a binary representation for the integer <i>T</i> (using an agreed-upon length and bit order).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-108r1)
 > "A binary representation for the integer <i>T</i> (using an agreed-upon length and bit order)."
 > Link: https://csrc.nist.gov/glossary/term/bracket_t_sub_2

@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/bgp
 ---
 
-## Summary
-Per SANS, an inter-autonomous system routing protocol. BGP is used to exchange routing information for the Internet and is the protocol used between Internet service providers (ISP). Per NIST CSRC (NIST TN 2060), the Border Gateway Protocol is a protocol designed by the Internet Engineering Task Force (IETF) to exchange routing information between autonomous systems.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "An inter-autonomous system routing protocol. BGP is used to exchange routing information for the Internet and is the protocol used between Internet service providers (ISP)."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

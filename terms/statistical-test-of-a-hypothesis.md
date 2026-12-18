@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/statistical_test
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-22 Rev. 1a), a function of the data (binary stream) which is computed and used to decide whether or not to reject the null hypothesis. A systematic statistical rule whose purpose is to generate a conclusion regarding whether the experimenter should accept or reject the null hypothesis Ho.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "A function of the data (binary stream) which is computed and used to decide whether or not to reject the null hypothesis. A systematic statistical rule whose purpose is to generate a conclusion regarding whether the experimenter should accept or reject the null hypothesis Ho."
 > Link: https://csrc.nist.gov/glossary/term/statistical_test

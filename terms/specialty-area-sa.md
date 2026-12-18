@@ -55,10 +55,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/security_association
 ---
 
-## Summary
-Per CISA, a foundational taxonomy for organizing security teams and careers, or a specific control family within government risk management frameworks. Per NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D), individual responsible for the installation and maintenance of an information system, providing effective information system utilization, adequate security parameters, and sound implementation of established CS policy and procedures.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A foundational taxonomy for organizing security teams and careers, or a specific control family within government risk management frameworks."
 > Link: https://www.cisa.gov/

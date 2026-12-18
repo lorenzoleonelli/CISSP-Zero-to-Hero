@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/permissioned
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202, NISTIR 8301), a system where every node, and every user must be granted permissions to utilize the system (generally assigned by an administrator or consortium).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202, NISTIR 8301)
 > "A system where every node, and every user must be granted permissions to utilize the system (generally assigned by an administrator or consortium)."
 > Link: https://csrc.nist.gov/glossary/term/permissioned

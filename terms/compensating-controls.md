@@ -32,10 +32,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/compensating_controls
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4), alternative controls to the normative controls for the assessed and selected xALs of an organization based on that organization’s mission, risk tolerance, business processes, risk assessments, and considerations for the privacy, usability, and customer experience of the populations served by the online service.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
 > "Alternative controls to the normative controls for the assessed and selected xALs of an organization based on that organization’s mission, risk tolerance, business processes, risk assessments, and considerations for the privacy, usability, and customer experience of the populations served by the online service."
 > Link: https://csrc.nist.gov/glossary/term/compensating_controls

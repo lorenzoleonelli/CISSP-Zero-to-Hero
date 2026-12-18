@@ -29,10 +29,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per CISA, to convert enciphered text to plain text by means of a cryptographic system. Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), convert enciphered text to plain text by means of a cryptographic system. Per IETF RFC 4949 (Deprecated usage), synonym for "decrypt". Deprecated Definition: IDOCs SHOULD NOT use this term as a synonym for "decrypt". However, see usage note under "encryption".
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "To convert enciphered text to plain text by means of a cryptographic system."
 > Link: https://www.cisa.gov/

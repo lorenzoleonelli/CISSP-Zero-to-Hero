@@ -15,10 +15,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a general term encompassing all types of malicious software on computers and electronic devices.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A general term encompassing all types of malicious software on computers and electronic devices."
 > Link: https://www.cisa.gov/

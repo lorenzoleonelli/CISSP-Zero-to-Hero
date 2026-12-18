@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_management_service
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 2), a key management service is a function performed for or by an.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 2)
 > "A key management service is a function performed for or by an"
 > Link: https://csrc.nist.gov/glossary/term/key_management_service

@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/claimed_signatory
 ---
 
-## Summary
-Per NIST CSRC (FIPS 204, FIPS 205), from the verifier’s perspective, the claimed signatory is the entity that purportedly generated a digital signature.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 204, FIPS 205)
 > "From the verifier’s perspective, the claimed signatory is the entity that purportedly generated a digital signature."
 > Link: https://csrc.nist.gov/glossary/term/claimed_signatory

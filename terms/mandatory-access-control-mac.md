@@ -128,10 +128,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, mandatory Access Control controls is where the system controls access to resources based on classification levels assigned to both the objects and the users. These controls cannot be changed by anyone. Per NIST CSRC (NIST SP 800-108r1), a family of secret-key cryptographic algorithms acting on input data of arbitrary length to produce an output value of a specified length (called the MAC of the input data). The MAC can be employed to provide an authentication of the origin of data and/or data-integrity protection. In this Recommendation, approved MAC algorithms are used to determine families of pseudorandom functions (indexed by the choice of key) that are employed during key derivation. Per IETF RFC 4949 (Normative / Defined term), see: mandatory access control, Message Authentication Code. Deprecated Usage: IDOCs that use this term SHOULD state a definition for it because this abbreviation is ambiguous.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Mandatory Access Control controls is where the system controls access to resources based on classification levels assigned to both the objects and the users. These controls cannot be changed by anyone."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

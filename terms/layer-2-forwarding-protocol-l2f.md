@@ -31,10 +31,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, an Internet protocol (originally developed by Cisco Corporation) that uses tunneling of PPP over IP to create a virtual extension of a dial-up link across a network, initiated by the dial-up server and transparent to the dial-up user. Per IETF RFC 4949 (Normative / Defined term), see: Layer 2 Forwarding Protocol.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "An Internet protocol (originally developed by Cisco Corporation) that uses tunneling of PPP over IP to create a virtual extension of a dial-up link across a network, initiated by the dial-up server and transparent to the dial-up user."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

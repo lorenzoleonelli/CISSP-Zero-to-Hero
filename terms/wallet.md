@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/wallet
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202), software used to store and manage asymmetric-keys and addresses used for transactions.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "Software used to store and manage asymmetric-keys and addresses used for transactions."
 > Link: https://csrc.nist.gov/glossary/term/wallet

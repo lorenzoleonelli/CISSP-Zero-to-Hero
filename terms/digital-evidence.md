@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/digital_evidence
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72), electronic information stored or transmitted in binary form.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72)
 > "Electronic information stored or transmitted in binary form."
 > Link: https://csrc.nist.gov/glossary/term/digital_evidence

@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/disk_to_file_copy
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-86), copying the contents of media to a single logical data file.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
 > "Copying the contents of media to a single logical data file."
 > Link: https://csrc.nist.gov/glossary/term/disk_to_file_copy

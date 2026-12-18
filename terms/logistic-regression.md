@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/logistic_regression
 ---
 
-## Summary
-Per NIST CSRC (NIST AI 100-2e2025), a type of linear classifier that predicts the probability of an observation being part of a class.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > "A type of linear classifier that predicts the probability of an observation being part of a class."
 > Link: https://csrc.nist.gov/glossary/term/logistic_regression

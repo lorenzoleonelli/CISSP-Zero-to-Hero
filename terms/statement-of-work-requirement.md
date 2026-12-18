@@ -6,7 +6,7 @@ summary: Per NIST CSRC (NIST SP 800-37 Rev. 2), a type of requirement that repre
   an action that is performed operationally or during system development.
 aliases: []
 related_terms:
-- backup
+- system-development
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -15,13 +15,9 @@ sources:
   url: https://csrc.nist.gov/glossary/term/statement_of_work_requirement
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-37 Rev. 2), a type of requirement that represents an action that is performed operationally or during system development.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2)
 > "A type of requirement that represents an action that is performed operationally or during system development."
 > Link: https://csrc.nist.gov/glossary/term/statement_of_work_requirement
 
 ## Related Terms
-- [backup](backup.md)
+- [system-development](system-development.md)

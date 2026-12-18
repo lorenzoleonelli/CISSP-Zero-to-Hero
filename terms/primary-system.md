@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/primary_system
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), an FCKMS module that is currently active. Contrast with Backup (system).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "An FCKMS module that is currently active. Contrast with Backup (system)."
 > Link: https://csrc.nist.gov/glossary/term/primary_system

@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/igamc
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-22 Rev. 1a), the incomplete gamma function Q(a,x) is defined in Section 5.5.3.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "The incomplete gamma function Q(a,x) is defined in Section 5.5.3."
 > Link: https://csrc.nist.gov/glossary/term/igamc

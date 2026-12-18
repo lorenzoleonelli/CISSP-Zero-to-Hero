@@ -27,10 +27,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/bit_length
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56C Rev. 2), the number of bits in a bit string (e.g., the bit length of the string 0110010101000011 is sixteen bits). The bit length of the empty (i.e., null) string is zero.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56C Rev. 2)
 > "The number of bits in a bit string (e.g., the bit length of the string 0110010101000011 is sixteen bits). The bit length of the empty (i.e., null) string is zero."
 > Link: https://csrc.nist.gov/glossary/term/bit_length

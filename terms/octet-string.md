@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/octet_string
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38C), an ordered sequence of octets.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38C)
 > "An ordered sequence of octets."
 > Link: https://csrc.nist.gov/glossary/term/octet_string

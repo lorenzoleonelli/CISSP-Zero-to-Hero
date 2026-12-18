@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/core
 ---
 
-## Summary
-Per NIST CSRC (NIST Privacy Framework Version 1.0), a set of privacy protection activities and outcomes. The Framework Core comprises three elements: Functions, Categories, and Subcategories.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST Privacy Framework Version 1.0)
 > "A set of privacy protection activities and outcomes. The Framework Core comprises three elements: Functions, Categories, and Subcategories."
 > Link: https://csrc.nist.gov/glossary/term/core

@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cots
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), a product that is commercially available.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "A product that is commercially available."
 > Link: https://csrc.nist.gov/glossary/term/cots

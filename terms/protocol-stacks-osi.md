@@ -17,10 +17,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, a set of network protocol layers that work together.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A set of network protocol layers that work together."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

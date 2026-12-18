@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/rtu
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3), a computer with radio interfacing used in remote situations where communications via wire is unavailable. Usually used to communicate with remote field equipment. PLCs with radio communication capabilities are also used in place of RTUs.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3)
 > "A computer with radio interfacing used in remote situations where communications via wire is unavailable. Usually used to communicate with remote field equipment. PLCs with radio communication capabilities are also used in place of RTUs."
 > Link: https://csrc.nist.gov/glossary/term/rtu

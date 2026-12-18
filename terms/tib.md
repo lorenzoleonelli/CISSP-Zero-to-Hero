@@ -13,10 +13,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/tib
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8459), 2<sup>40</sup> bytes.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8459)
 > "2<sup>40</sup> bytes."
 > Link: https://csrc.nist.gov/glossary/term/tib

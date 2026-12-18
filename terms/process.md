@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/process
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), set of interrelated or interacting activities that use inputs to deliver an intended result.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "Set of interrelated or interacting activities that use inputs to deliver an intended result."
 > Link: https://csrc.nist.gov/glossary/term/process

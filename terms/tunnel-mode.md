@@ -35,10 +35,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-77), iPsec mode that creates a new IP header for each protected packet. Per IETF RFC 4949 (Informational / Cross-reference), one of two ways to apply the IPsec protocols (AH and ESP) to protect data packets; in this mode, the IPsec protocol encapsulates (i.e., the protection applies to) IP packets, rather than the packets of higher-layer protocols. (See: tunnel. Compare: transport mode.) Tutorial: Each end of a tunnel-mode security association may be either a host or a security gateway. Whenever either end of an IPsec security association is a security gateway, the association is required to be in tunnel mode.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-77)
 > "IPsec mode that creates a new IP header for each protected packet."
 > Link: https://csrc.nist.gov/glossary/term/tunnel_mode

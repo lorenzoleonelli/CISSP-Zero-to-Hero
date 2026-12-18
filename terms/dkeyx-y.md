@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ekeyy
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-20), decrypt Y with the key KEYx.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-20)
 > "Decrypt Y with the key KEYx"
 > Link: https://csrc.nist.gov/glossary/term/dkeyy

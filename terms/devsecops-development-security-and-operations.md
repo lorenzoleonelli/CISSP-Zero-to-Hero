@@ -19,10 +19,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a software engineering approach that integrates security practices, testing, and compliance into every stage of the software development lifecycle (SDLC).
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A software engineering approach that integrates security practices, testing, and compliance into every stage of the software development lifecycle (SDLC)."
 > Link: https://www.cisa.gov/

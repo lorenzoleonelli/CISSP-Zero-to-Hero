@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/hwam
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8011 Vol. 1), see Capability, Hardware Asset Management.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
 > "See Capability, Hardware Asset Management."
 > Link: https://csrc.nist.gov/glossary/term/hwam

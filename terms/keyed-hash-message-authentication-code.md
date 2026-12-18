@@ -28,10 +28,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/keyed_hash_message_authentication_code
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), a message authentication code that uses a cryptographic key in conjunction with a hash function.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "A message authentication code that uses a cryptographic key in conjunction with a hash function."
 > Link: https://csrc.nist.gov/glossary/term/keyed_hash_message_authentication_code

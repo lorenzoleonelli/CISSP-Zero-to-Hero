@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/well_formed
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2), an SCAP-conformant data stream or stream component.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2)
 > "An SCAP-conformant data stream or stream component."
 > Link: https://csrc.nist.gov/glossary/term/well_formed

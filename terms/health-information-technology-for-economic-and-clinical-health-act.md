@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/health_information_technology_for_economic_and_clinical_health_act
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8053), a 2009 law designed to stimulate the adoption of electronic health records (HER) in the United States.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8053)
 > "a 2009 law designed to stimulate the adoption of electronic health records (HER) in the United States"
 > Link: https://csrc.nist.gov/glossary/term/health_information_technology_for_economic_and_clinical_health_act

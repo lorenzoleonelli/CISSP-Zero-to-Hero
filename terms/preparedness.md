@@ -15,10 +15,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, the activities to build, sustain, and improve readiness capabilities to prevent, protect against, respond to, and recover from natural or manmade incidents.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The activities to build, sustain, and improve readiness capabilities to prevent, protect against, respond to, and recover from natural or manmade incidents."
 > Link: https://www.cisa.gov/

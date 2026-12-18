@@ -31,10 +31,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, a security protocol for wireless local area networks defined in the standard IEEE 802.11b. Per IETF RFC 4949 (Normative / Defined term), see: Wired Equivalency Protocol.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A security protocol for wireless local area networks defined in the standard IEEE 802.11b."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

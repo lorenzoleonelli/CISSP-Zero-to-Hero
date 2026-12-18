@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_owner_representative
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 5), see Sponsor (of a key).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 5)
 > "See Sponsor (of a key)."
 > Link: https://csrc.nist.gov/glossary/term/key_owner_representative

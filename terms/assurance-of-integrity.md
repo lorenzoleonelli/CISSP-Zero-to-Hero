@@ -57,10 +57,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/assurance_of_integrity
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), quality of being complete and unaltered.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "Quality of being complete and unaltered."
 > Link: https://csrc.nist.gov/glossary/term/assurance_of_integrity

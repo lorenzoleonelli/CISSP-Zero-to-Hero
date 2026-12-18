@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/basic_assessment
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8212), an assessment that includes only critical elements.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8212)
 > "An assessment that includes only critical elements."
 > Link: https://csrc.nist.gov/glossary/term/basic_assessment

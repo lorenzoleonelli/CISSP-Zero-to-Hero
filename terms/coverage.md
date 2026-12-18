@@ -33,10 +33,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/coverage
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8323r1), the surface area or space volume in which the signals are adequate to permit the user to determine a position to a specified level of accuracy. Coverage is influenced by system geometry, signal power levels, receiver sensitivity, atmospheric noise conditions, and other factors that affect signal availability.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8323r1)
 > "The surface area or space volume in which the signals are adequate to permit the user to determine a position to a specified level of accuracy. Coverage is influenced by system geometry, signal power levels, receiver sensitivity, atmospheric noise conditions, and other factors that affect signal availability."
 > Link: https://csrc.nist.gov/glossary/term/coverage

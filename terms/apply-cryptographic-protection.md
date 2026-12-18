@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/apply_cryptographic_protection
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-131A Rev.2), depending on the algorithm, to encrypt or sign data, generate a hash function or Message Authentication Code (MAC), or establish keys (including wrapping and deriving keys).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-131A Rev.2)
 > "Depending on the algorithm, to encrypt or sign data, generate a hash function or Message Authentication Code (MAC), or establish keys (including wrapping and deriving keys)."
 > Link: https://csrc.nist.gov/glossary/term/apply_cryptographic_protection

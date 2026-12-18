@@ -37,10 +37,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38A, NIST SP 800-38B, NIST SP 800-38C, NIST SP 800-38D, NIST SP 800-38F), the right-most bit(s) of a bit string.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38A, NIST SP 800-38B, NIST SP 800-38C, NIST SP 800-38D, NIST SP 800-38F)
 > "The right-most bit(s) of a bit string."
 > Link: https://csrc.nist.gov/glossary/term/least_significant_bits

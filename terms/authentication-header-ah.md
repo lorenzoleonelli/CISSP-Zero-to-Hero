@@ -33,10 +33,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-77 Rev. 1), a deprecated IPsec security protocol that provides integrity protection (but not confidentiality) for packet headers and data. Per IETF RFC 4949 (Informational / Cross-reference), see: Authentication Header.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-77 Rev. 1)
 > "A deprecated IPsec security protocol that provides integrity protection (but not confidentiality) for packet headers and data."
 > Link: https://csrc.nist.gov/glossary/term/authentication_header

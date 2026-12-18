@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/disk_to_disk_copy
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-86), copying the contents of media directly to another media.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
 > "Copying the contents of media directly to another media."
 > Link: https://csrc.nist.gov/glossary/term/disk_to_disk_copy

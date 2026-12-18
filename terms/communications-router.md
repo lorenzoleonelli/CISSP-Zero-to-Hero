@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/communications_router
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3), a communications device that transfers messages between two networks. Common uses for routers include connecting a LAN to a WAN, and connecting MTUs and RTUs to a long-distance network medium for SCADA communication.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3)
 > "A communications device that transfers messages between two networks. Common uses for routers include connecting a LAN to a WAN, and connecting MTUs and RTUs to a long-distance network medium for SCADA communication."
 > Link: https://csrc.nist.gov/glossary/term/communications_router

@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/breakdown_structure
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), framework for efficiently controlling some aspect of the activities for a program or project.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "Framework for efficiently controlling some aspect of the activities for a program or project."
 > Link: https://csrc.nist.gov/glossary/term/breakdown_structure

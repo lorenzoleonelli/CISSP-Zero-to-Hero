@@ -35,10 +35,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cp
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), a named set of rules that indicates the applicability of a certificate to a particular community and/or class of application with common security requirements. For example, a particular CP might indicate applicability of a type of certificate to the authentication of parties engaging in business-to-business transactions for the trading of goods or services within a given price range.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "A named set of rules that indicates the applicability of a certificate to a particular community and/or class of application with common security requirements. For example, a particular CP might indicate applicability of a type of certificate to the authentication of parties engaging in business-to-business transactions for the trading of goods or services within a given price range."
 > Link: https://csrc.nist.gov/glossary/term/cp

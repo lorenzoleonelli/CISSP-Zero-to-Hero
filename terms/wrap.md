@@ -25,10 +25,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949, 1. (N) To use cryptography to provide data confidentiality service for keying material. (See: encrypt, wrapping algorithm, wrapping key. Compare: seal, shroud.) 2. (D) To use cryptography to provide data confidentiality service for data in general. Deprecated Usage: IDOCs SHOULD NOT use this term with definition 2 because that duplicates the meaning of the more widely understood "encrypt".
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949
 > "1. (N) To use cryptography to provide data confidentiality service for keying material. (See: encrypt, wrapping algorithm, wrapping key. Compare: seal, shroud.) 2. (D) To use cryptography to provide data confidentiality service for data in general. Deprecated Usage: IDOCs SHOULD NOT use this term with definition 2 because that duplicates the meaning of the more widely understood "encrypt"."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

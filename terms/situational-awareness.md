@@ -12,7 +12,7 @@ summary: 'Per CISA, comprehending information about the current and developing s
 aliases: []
 related_terms:
 - information
-- negative-control-security
+- security-posture
 - analysis
 - knowledge
 - cybersecurity
@@ -27,11 +27,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, comprehending information about the current and developing security posture and risks, based on information gathered, observation and analysis, and knowledge or experience.
-In cybersecurity, comprehending the current status and security posture with respect to availability, confidentiality, and integrity of networks, systems, users, and data, as well as projecting future states of these.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Comprehending information about the current and developing security posture and risks, based on information gathered, observation and analysis, and knowledge or experience.
 In cybersecurity, comprehending the current status and security posture with respect to availability, confidentiality, and integrity of networks, systems, users, and data, as well as projecting future states of these."
@@ -39,7 +34,7 @@ In cybersecurity, comprehending the current status and security posture with res
 
 ## Related Terms
 - [information](information.md)
-- [negative-control-security](negative-control-security.md)
+- [security-posture](security-posture.md)
 - [analysis](analysis.md)
 - [knowledge](knowledge.md)
 - [cybersecurity](cybersecurity.md)

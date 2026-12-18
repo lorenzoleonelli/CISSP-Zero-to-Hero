@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/push_to_talk
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-101 Rev. 1), a method of communicating on half-duplex communication lines, including two-way radio, using a “walkie-talkie” button to switch from voice reception to transmit mode.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1)
 > "A method of communicating on half-duplex communication lines, including two-way radio, using a “walkie-talkie” button to switch from voice reception to transmit mode."
 > Link: https://csrc.nist.gov/glossary/term/push_to_talk

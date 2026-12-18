@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/tcbc_i
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-20), tDEA Cipher Block Chaining Mode of Operation - Interleaved.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-20)
 > "TDEA Cipher Block Chaining Mode of Operation - Interleaved"
 > Link: https://csrc.nist.gov/glossary/term/tcbc_i

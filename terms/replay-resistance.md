@@ -31,10 +31,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/replay_resistance
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4), the property of an authentication process to resist replay attacks, typically by the use of an authenticator output that is only valid for a specific authentication.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
 > "The property of an authentication process to resist replay attacks, typically by the use of an authenticator output that is only valid for a specific authentication."
 > Link: https://csrc.nist.gov/glossary/term/replay_resistance

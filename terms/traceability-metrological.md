@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/traceability_metrological
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8323, NIST IR 8323r1), property of a measurement result whereby the result can be related to a reference through a documented, unbroken chain of calibrations, each contributing to the measurement uncertainty.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8323, NIST IR 8323r1)
 > "Property of a measurement result whereby the result can be related to a reference through a documented, unbroken chain of calibrations, each contributing to the measurement uncertainty."
 > Link: https://csrc.nist.gov/glossary/term/traceability_metrological

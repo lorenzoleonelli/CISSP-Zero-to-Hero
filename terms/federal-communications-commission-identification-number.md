@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/federal_communications_commission_identification_number
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7250, NISTIR 7387), an identifier found on all wireless phones legally sold in the US, which is issued by the FCC.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7250, NISTIR 7387)
 > "an identifier found on all wireless phones legally sold in the US, which is issued by the FCC."
 > Link: https://csrc.nist.gov/glossary/term/federal_communications_commission_identification_number

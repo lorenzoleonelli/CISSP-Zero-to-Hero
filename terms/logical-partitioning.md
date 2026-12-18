@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/logical_partitioning
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-125), the hypervisor allowing multiple guest OSs to share the same physical resources.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-125)
 > "The hypervisor allowing multiple guest OSs to share the same physical resources."
 > Link: https://csrc.nist.gov/glossary/term/logical_partitioning

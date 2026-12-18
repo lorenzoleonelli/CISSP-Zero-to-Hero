@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/account_linking
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4), the association of multiple federated identifiers with a single RP subscriber account or the management of those associations.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
 > "The association of multiple federated identifiers with a single RP subscriber account or the management of those associations."
 > Link: https://csrc.nist.gov/glossary/term/account_linking

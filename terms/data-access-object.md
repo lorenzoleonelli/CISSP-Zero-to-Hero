@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/data_access_object
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-79-2), designated Authorizing Official; A senior organization official that has been given the authorization to authorize the reliability of an issuer.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-79-2)
 > "Designated Authorizing Official; A senior organization official that has been given the authorization to authorize the reliability of an issuer."
 > Link: https://csrc.nist.gov/glossary/term/data_access_object

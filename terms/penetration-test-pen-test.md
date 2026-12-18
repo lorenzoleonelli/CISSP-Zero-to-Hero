@@ -21,10 +21,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, an authorized, simulated cyberattack on a computer system, network, or application designed to evaluate security defenses and find exploitable weaknesses before malicious hackers can use them.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "An authorized, simulated cyberattack on a computer system, network, or application designed to evaluate security defenses and find exploitable weaknesses before malicious hackers can use them."
 > Link: https://www.cisa.gov/

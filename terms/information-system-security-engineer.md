@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/information_system_security_engineer
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-137, NIST SP 800-37 Rev. 1), individual assigned responsibility for conducting information system security engineering activities.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-137, NIST SP 800-37 Rev. 1)
 > "Individual assigned responsibility for conducting information system security engineering activities."
 > Link: https://csrc.nist.gov/glossary/term/information_system_security_engineer

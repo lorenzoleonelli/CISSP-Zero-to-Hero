@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/catalog
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-137A), the collection of all assessment elements.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-137A)
 > "The collection of all assessment elements."
 > Link: https://csrc.nist.gov/glossary/term/catalog

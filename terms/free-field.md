@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/free_field
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38D), in the RBG-based construction of IVs, the field whose contents are not restricted.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38D)
 > "In the RBG-based construction of IVs, the field whose contents are not restricted."
 > Link: https://csrc.nist.gov/glossary/term/free_field

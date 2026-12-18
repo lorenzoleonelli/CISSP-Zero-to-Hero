@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/prf_s_x
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-108, NIST SP 800-108r1), a pseudorandom function with seed <i>s</i> and input data <i>x</i>.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-108, NIST SP 800-108r1)
 > "A pseudorandom function with seed <i>s</i> and input data <i>x</i>."
 > Link: https://csrc.nist.gov/glossary/term/prf_s_x

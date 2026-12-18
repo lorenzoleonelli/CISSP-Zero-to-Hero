@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/lower_case_c
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-20), ciphertext.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-20)
 > "Ciphertext"
 > Link: https://csrc.nist.gov/glossary/term/c

@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/partition
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-86), a logical portion of a media that functions as though it were physically separate from other logical portions of the media.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
 > "A logical portion of a media that functions as though it were physically separate from other logical portions of the media."
 > Link: https://csrc.nist.gov/glossary/term/partition

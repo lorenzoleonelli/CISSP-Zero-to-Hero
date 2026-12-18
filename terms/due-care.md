@@ -16,10 +16,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, due care ensures that a minimal level of protection is in place in accordance with the best practice in the industry.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Due care ensures that a minimal level of protection is in place in accordance with the best practice in the industry."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

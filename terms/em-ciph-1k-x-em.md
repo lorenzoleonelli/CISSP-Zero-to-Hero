@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ciph_1kx
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38A), the inverse cipher function of the block cipher algorithm under the key K applied to the data block X.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38A)
 > "The inverse cipher function of the block cipher algorithm under the key K applied to the data block X."
 > Link: https://csrc.nist.gov/glossary/term/ciph_1kx

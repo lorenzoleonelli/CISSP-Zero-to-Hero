@@ -17,10 +17,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a serious crime and form of sexual blackmail where an offender threatens to share private, intimate photos or videos unless the victim gives them money, gift cards, more explicit images, or sexual favors.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A serious crime and form of sexual blackmail where an offender threatens to share private, intimate photos or videos unless the victim gives them money, gift cards, more explicit images, or sexual favors."
 > Link: https://www.cisa.gov/

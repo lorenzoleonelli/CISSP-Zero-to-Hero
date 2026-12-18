@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/x__1_mod_n
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56B Rev. 2), the multiplicative inverse of the integer x modulo the positive integer n. This quantity is defined if and only if x is relatively prime to n. For the purposes of this Recommendation, y = x-1 mod n is the unique integer satisfying the following two conditions:.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2)
 > "The multiplicative inverse of the integer x modulo the positive integer n. This quantity is defined if and only if x is relatively prime to n. For the purposes of this Recommendation, y = x-1 mod n is the unique integer satisfying the following two conditions:"
 > Link: https://csrc.nist.gov/glossary/term/x__1_mod_n

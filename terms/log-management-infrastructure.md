@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/log_management_infrastructure
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-92), the hardware, software, networks, and media used to generate, transmit, store, analyze, and dispose of log data.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-92)
 > "The hardware, software, networks, and media used to generate, transmit, store, analyze, and dispose of log data."
 > Link: https://csrc.nist.gov/glossary/term/log_management_infrastructure

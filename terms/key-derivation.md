@@ -64,10 +64,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_derivation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-108r1), the process by which keying material is derived from 1) either a cryptographic key or a shared secret produced during a key-agreement scheme and 2) other data. This Recommendation specifies key derivation from an existing cryptographic key and other data.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-108r1)
 > "The process by which keying material is derived from 1) either a cryptographic key or a shared secret produced during a key-agreement scheme and 2) other data. This Recommendation specifies key derivation from an existing cryptographic key and other data."
 > Link: https://csrc.nist.gov/glossary/term/key_derivation

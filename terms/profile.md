@@ -15,10 +15,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949, see: certificate profile, protection profile.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949
 > "See: certificate profile, protection profile."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

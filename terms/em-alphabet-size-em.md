@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/alphabet_size
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90B), the number of distinct symbols that the noise source produces.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90B)
 > "The number of distinct symbols that the noise source produces."
 > Link: https://csrc.nist.gov/glossary/term/alphabet_size

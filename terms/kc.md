@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/kc
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-227), a procedure that provides assurance to one party (i.e., key-confirmation recipient) that another party (i.e., key-confirmation provider) possesses the correct secret keying material and/or shared secret from which that secret keying material is derived.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-227)
 > "A procedure that provides assurance to one party (i.e., key-confirmation recipient) that another party (i.e., key-confirmation provider) possesses the correct secret keying material and/or shared secret from which that secret keying material is derived."
 > Link: https://csrc.nist.gov/glossary/term/kc

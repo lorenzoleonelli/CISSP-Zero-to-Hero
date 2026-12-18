@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/manufacturing_operations
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8183, NISTIR 8183A Vol. 1, NISTIR 8183A Vol. 2, NISTIR 8183A Vol. 3, NISTIR 8183 Rev. 1), activities concerning the facility operation, system processes, materials input/output, maintenance, supply and distribution, health, and safety, emergency response, human resources, security, information technology and other contributing measures to the manufacturing enterprise.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8183, NISTIR 8183A Vol. 1, NISTIR 8183A Vol. 2, NISTIR 8183A Vol. 3, NISTIR 8183 Rev. 1)
 > "Activities concerning the facility operation, system processes, materials input/output, maintenance, supply and distribution, health, and safety, emergency response, human resources, security, information technology and other contributing measures to the manufacturing enterprise."
 > Link: https://csrc.nist.gov/glossary/term/manufacturing_operations

@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/machine_readable
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-18r2), when used with respect to data, means data in a format that can be easily processed by a computer without human intervention while ensuring no semantic meaning is lost.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-18r2)
 > "When used with respect to data, means data in a format that can be easily processed by a computer without human intervention while ensuring no semantic meaning is lost."
 > Link: https://csrc.nist.gov/glossary/term/machine_readable

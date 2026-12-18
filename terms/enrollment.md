@@ -58,10 +58,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/enrollment
 ---
 
-## Summary
-Per NIST CSRC (FIPS 201-3), the process of making a person’s identity known to the PIV system, associating a unique identifier with that identity, and collecting and recording the person’s relevant attributes into the system. In some other NIST documents, such as [NIST SP 800-63A], identity registration is referred to as enrollment.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
 > "The process of making a person’s identity known to the PIV system, associating a unique identifier with that identity, and collecting and recording the person’s relevant attributes into the system. In some other NIST documents, such as [NIST SP 800-63A], identity registration is referred to as enrollment."
 > Link: https://csrc.nist.gov/glossary/term/enrollment

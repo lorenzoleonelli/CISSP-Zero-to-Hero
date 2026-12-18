@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/one_source_mapping
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8477), a mapping between concepts within a single concept source.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8477)
 > "A mapping between concepts within a single concept source."
 > Link: https://csrc.nist.gov/glossary/term/one_source_mapping

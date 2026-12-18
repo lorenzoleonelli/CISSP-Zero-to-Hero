@@ -47,10 +47,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/verifier
 ---
 
-## Summary
-Per NIST CSRC (FIPS 204), the entity that verifies the authenticity of a digital signature using the public key of the signatory.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 204)
 > "The entity that verifies the authenticity of a digital signature using the public key of the signatory."
 > Link: https://csrc.nist.gov/glossary/term/verifier

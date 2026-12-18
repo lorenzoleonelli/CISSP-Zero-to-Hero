@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/security_life_of_data
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 5, NIST SP 800-57 Part 1 Rev. 3), the time period during which the security of the data needs to be protected (e.g., its confidentiality, integrity or availability).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 5, NIST SP 800-57 Part 1 Rev. 3)
 > "The time period during which the security of the data needs to be protected (e.g., its confidentiality, integrity or availability)."
 > Link: https://csrc.nist.gov/glossary/term/security_life_of_data

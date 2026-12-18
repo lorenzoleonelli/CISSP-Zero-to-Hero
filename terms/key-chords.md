@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_chords
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-101 Rev. 1), specific hardware keys pressed in a particular sequence on a mobile device.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1)
 > "Specific hardware keys pressed in a particular sequence on a mobile device."
 > Link: https://csrc.nist.gov/glossary/term/key_chords

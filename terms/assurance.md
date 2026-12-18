@@ -65,10 +65,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/assurance
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53A Rev. 5), grounds for justified confidence that a [security or privacy] claim has been or will be achieved.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53A Rev. 5)
 > "Grounds for justified confidence that a [security or privacy] claim has been or will be achieved."
 > Link: https://csrc.nist.gov/glossary/term/assurance

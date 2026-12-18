@@ -73,10 +73,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/trustworthiness_system
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-161r1-upd1), the interdependent combination of attributes of a person, system, or enterprise that provides confidence to others of the qualifications, capabilities, and reliability of that entity to perform specific tasks and fulfill assigned responsibilities. The degree to which a system (including the technology components that are used to build the system) can be expected to preserve the confidentiality, integrity, and availability of the information being processed, stored, or transmitted by the system across the full range of threats.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-161r1-upd1)
 > "The interdependent combination of attributes of a person, system, or enterprise that provides confidence to others of the qualifications, capabilities, and reliability of that entity to perform specific tasks and fulfill assigned responsibilities. The degree to which a system (including the technology components that are used to build the system) can be expected to preserve the confidentiality, integrity, and availability of the information being processed, stored, or transmitted by the system across the full range of threats."
 > Link: https://csrc.nist.gov/glossary/term/trustworthiness

@@ -33,10 +33,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/nist_special_publication
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-19), include proceedings of conferences sponsored by NIST, NIST annual reports, and other special publications appropriate to this grouping such as wall charts, pocket cards, and bibliographies.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-19)
 > "Include proceedings of conferences sponsored by NIST, NIST annual reports, and other special publications appropriate to this grouping such as wall charts, pocket cards, and bibliographies."
 > Link: https://csrc.nist.gov/glossary/term/nist_special_publication

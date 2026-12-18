@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/point_order
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-186), smallest non-zero multiple of a group element that results in the group’s identity element.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-186)
 > "Smallest non-zero multiple of a group element that results in the group’s identity element."
 > Link: https://csrc.nist.gov/glossary/term/point_order

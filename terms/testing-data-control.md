@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/testing_data_control
 ---
 
-## Summary
-Per NIST CSRC (NIST AI 100-2e2025), a capability with which an attacker controls the testing data input to the machine learning model.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > "A capability with which an attacker controls the testing data input to the machine learning model."
 > Link: https://csrc.nist.gov/glossary/term/testing_data_control

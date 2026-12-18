@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/enterprise_subsystem
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-98), the portion of the RFID system that analyzes, processes, and stores information collected by the RF subsystem. The primary role of the enterprise subsystem is to make the data collected by the RF subsystem useful for a supporting business process. An enterprise subsystem is made up of middleware, analytic systems, and network infrastructure.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-98)
 > "The portion of the RFID system that analyzes, processes, and stores information collected by the RF subsystem. The primary role of the enterprise subsystem is to make the data collected by the RF subsystem useful for a supporting business process. An enterprise subsystem is made up of middleware, analytic systems, and network infrastructure."
 > Link: https://csrc.nist.gov/glossary/term/enterprise_subsystem

@@ -34,10 +34,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), any appropriately cleared individual with a requirement to access an information system (IS) for performing or assisting in a lawful and authorized government function. Per IETF RFC 4949 (Informational / Cross-reference), /access control/ A system entity that accesses a system resource for which the entity has received an authorization. (Compare: insider, outsider, unauthorized user.) Deprecated Usage: IDOCs that use this term SHOULD state a definition for it because the term is used in many ways and could easily be misunderstood.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Any appropriately cleared individual with a requirement to access an information system (IS) for performing or assisting in a lawful and authorized government function."
 > Link: https://csrc.nist.gov/glossary/term/authorized_user

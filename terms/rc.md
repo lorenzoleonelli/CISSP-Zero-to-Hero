@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/rc
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-37 Rev. 2), develop and implement the appropriate activities to maintain plans for resilience and to restore any capabilities or services that were impaired due to a cybersecurity event.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2)
 > "Develop and implement the appropriate activities to maintain plans for resilience and to restore any capabilities or services that were impaired due to a cybersecurity event."
 > Link: https://csrc.nist.gov/glossary/term/rc

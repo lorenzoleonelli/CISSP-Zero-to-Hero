@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_bundle
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-67 Rev. 2), the three DEA cryptographic keys (Key1, Key2, Key3) that are used with a TDEA mode.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-67 Rev. 2)
 > "The three DEA cryptographic keys (Key1, Key2, Key3) that are used with a TDEA mode."
 > Link: https://csrc.nist.gov/glossary/term/key_bundle

@@ -34,10 +34,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/forward_cipher_function
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38A), one of the two functions of the block cipher algorithm that is selected by the cryptographic key.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38A)
 > "One of the two functions of the block cipher algorithm that is selected by the cryptographic key."
 > Link: https://csrc.nist.gov/glossary/term/forward_cipher_function

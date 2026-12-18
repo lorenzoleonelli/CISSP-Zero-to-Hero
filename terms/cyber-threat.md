@@ -5,7 +5,11 @@ manual_locked: false
 summary: Per NIST CSRC (NIST SP 1800-30B), any circumstance or event with the potential
   to adversely impact organizational operations and assets, individuals, other organizations,
   or the Nation through an information system via unauthorized access, destruction,
-  disclosure, or modification of information, and/or denial of service.
+  disclosure, or modification of information, and/or denial of service. Per Huntress,
+  a cyber threat is any shady move in cyberspace to damage, disrupt, steal, or get
+  unauthorized access to computer networks or systems. It’s any potential danger posed
+  by hackers, viruses, insider risks, or badly managed software that compromises security
+  controls.
 aliases: []
 related_terms:
 - event
@@ -120,12 +124,11 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160 Vol. 1)
   url: https://csrc.nist.gov/glossary/term/cyber_threat
+- name: Huntress
+  ref: Huntress Cybersecurity 101
+  url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-30B), any circumstance or event with the potential to adversely impact organizational operations and assets, individuals, other organizations, or the Nation through an information system via unauthorized access, destruction, disclosure, or modification of information, and/or denial of service.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-30B)
 > "Any circumstance or event with the potential to adversely impact organizational operations and assets, individuals, other organizations, or the Nation through an information system via unauthorized access, destruction, disclosure, or modification of information, and/or denial of service."
 > Link: https://csrc.nist.gov/glossary/term/cyber_threat
@@ -253,6 +256,10 @@ Per NIST CSRC (NIST SP 1800-30B), any circumstance or event with the potential t
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
 > "An event or condition that has the potential for causing asset loss and the undesirable consequences or impact from such loss. Note: The specific causes of asset loss, and for which the consequences of asset loss are assessed, can arise from a variety of conditions and events related to adversity, typically referred to as disruptions, hazards, or threats. Regardless of the specific term used, the basis of asset loss constitutes all forms of intentional, unintentional, accidental, incidental, misuse, abuse, error, weakness, defect, fault, and/or failure events and associated conditions."
 > Link: https://csrc.nist.gov/glossary/term/cyber_threat
+
+### Huntress — Huntress Cybersecurity 101
+> "A cyber threat is any shady move in cyberspace to damage, disrupt, steal, or get unauthorized access to computer networks or systems. It’s any potential danger posed by hackers, viruses, insider risks, or badly managed software that compromises security controls."
+> Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
 - [event](event.md)

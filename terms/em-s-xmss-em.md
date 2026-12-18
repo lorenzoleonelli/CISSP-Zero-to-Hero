@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/s_xmss
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-208), a secret random value used for pseudorandom key generation in XMSS.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-208)
 > "A secret random value used for pseudorandom key generation in XMSS."
 > Link: https://csrc.nist.gov/glossary/term/s_xmss

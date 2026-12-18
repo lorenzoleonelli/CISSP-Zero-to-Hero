@@ -38,10 +38,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38D), for a newly generated key, the property of being unequal to any previously used key. Per IETF RFC 4949 (Informational / Cross-reference), recently generated; not replayed from some earlier interaction of the protocol. Usage: Describes data contained in a PDU that is received and processed for the first time. (See: liveness, nonce, replay attack.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38D)
 > "For a newly generated key, the property of being unequal to any previously used key."
 > Link: https://csrc.nist.gov/glossary/term/fresh

@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/time_bomb
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), resident computer program that triggers an unauthorized act at a predefined time.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Resident computer program that triggers an unauthorized act at a predefined time."
 > Link: https://csrc.nist.gov/glossary/term/time_bomb

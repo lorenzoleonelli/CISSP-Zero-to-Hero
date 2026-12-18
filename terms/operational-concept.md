@@ -28,10 +28,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/operational_concept
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), verbal and graphic statement, in broad outline, of an organization’s assumptions or intent in regard to an operation or series of operations of new, modified, or existing organizational systems.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "Verbal and graphic statement, in broad outline, of an organization’s assumptions or intent in regard to an operation or series of operations of new, modified, or existing organizational systems."
 > Link: https://csrc.nist.gov/glossary/term/operational_concept

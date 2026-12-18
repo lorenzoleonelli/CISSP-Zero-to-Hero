@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/discovery
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-95), the act of locating a machine-processable description of a Web service-related resource that may have been previously unknown and that meets certain functional criteria. It involves matching a set of functional and other criteria with a set of resource descriptions. The goal is to find an appropriate Web service-related resource.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-95)
 > "The act of locating a machine-processable description of a Web service-related resource that may have been previously unknown and that meets certain functional criteria. It involves matching a set of functional and other criteria with a set of resource descriptions. The goal is to find an appropriate Web service-related resource."
 > Link: https://csrc.nist.gov/glossary/term/discovery

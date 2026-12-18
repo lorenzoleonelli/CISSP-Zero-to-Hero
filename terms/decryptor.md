@@ -17,10 +17,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a tool, or set of tools, used to decrypt encrypted files. Either for recovery or anti-ransomware purposes.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A tool, or set of tools, used to decrypt encrypted files. Either for recovery or anti-ransomware purposes."
 > Link: https://www.cisa.gov/

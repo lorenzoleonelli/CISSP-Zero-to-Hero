@@ -19,10 +19,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), a PKI architecture based on a certification hierarchy. (Compare: mesh PKI, trust-file PKI.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "A PKI architecture based on a certification hierarchy. (Compare: mesh PKI, trust-file PKI.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

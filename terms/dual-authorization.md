@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/dual_authorization
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-172r3), a system of storage and handling that is designed to prohibit individual access to certain resources by requiring the presence and actions of at least two authorized persons, each capable of detecting incorrect or unauthorized security procedures with respect to the task being performed.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-172r3)
 > "A system of storage and handling that is designed to prohibit individual access to certain resources by requiring the presence and actions of at least two authorized persons, each capable of detecting incorrect or unauthorized security procedures with respect to the task being performed."
 > Link: https://csrc.nist.gov/glossary/term/dual_authorization

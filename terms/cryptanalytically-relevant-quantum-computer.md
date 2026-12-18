@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cryptanalytically_relevant_quantum_computer
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-227), a device capable of using quantum algorithms to break a cryptosystem that is secure against classical (i.e., non-quantum) computers.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-227)
 > "A device capable of using quantum algorithms to break a cryptosystem that is secure against classical (i.e., non-quantum) computers."
 > Link: https://csrc.nist.gov/glossary/term/cryptanalytically_relevant_quantum_computer

@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/nonfungible
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8301), refers to something that is uniquely identifiable (i.e., not replaceable or interchangeable).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8301)
 > "Refers to something that is uniquely identifiable (i.e., not replaceable or interchangeable)."
 > Link: https://csrc.nist.gov/glossary/term/nonfungible

@@ -28,10 +28,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per CISA, an occurrence or sign that an incident may have occurred or may be in progress. Per IETF RFC 4949 (Normative / Defined term), an action -- either specific, generalized, or theoretical -- that an adversary might be expected to take in preparation for an attack. [C4009] (See: "attack sensing, warning, and response". Compare: message indicator.).
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "An occurrence or sign that an incident may have occurred or may be in progress."
 > Link: https://www.cisa.gov/

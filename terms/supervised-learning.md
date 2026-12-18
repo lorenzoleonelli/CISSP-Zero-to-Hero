@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/supervised_learning
 ---
 
-## Summary
-Per NIST CSRC (NIST AI 100-2e2025), a type of machine learning in which a model learns to predict explicit (often human-generated) labels or output values for data.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > "A type of machine learning in which a model learns to predict explicit (often human-generated) labels or output values for data."
 > Link: https://csrc.nist.gov/glossary/term/supervised_learning

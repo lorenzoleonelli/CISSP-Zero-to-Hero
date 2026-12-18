@@ -26,10 +26,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, attempt by an unauthorized entity to gain access to a system by posing as an authorized user. Per IETF RFC 4949 (Informational / Cross-reference), /threat action/ See: secondary definition under "masquerade".
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Attempt by an unauthorized entity to gain access to a system by posing as an authorized user."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

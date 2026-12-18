@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/iot_product
 ---
 
-## Summary
-Per NIST CSRC (Cybersecurity Labeling for Consumer IoT Products), an IoT device and any other product components necessary to use the IoT device.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (Cybersecurity Labeling for Consumer IoT Products)
 > "An IoT device and any other product components necessary to use the IoT device."
 > Link: https://csrc.nist.gov/glossary/term/iot_product

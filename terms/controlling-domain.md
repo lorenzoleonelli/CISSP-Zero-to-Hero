@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/controlling_domain
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), the domain that assumes the greater risk and thus enforces the most restrictive policy.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "The domain that assumes the greater risk and thus enforces the most restrictive policy."
 > Link: https://csrc.nist.gov/glossary/term/controlling_domain

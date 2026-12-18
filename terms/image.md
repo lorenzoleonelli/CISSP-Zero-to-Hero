@@ -27,10 +27,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/image
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72), an exact bit-stream copy of all electronic data on a device, performed in a manner that ensures the information is not altered.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72)
 > "An exact bit-stream copy of all electronic data on a device, performed in a manner that ensures the information is not altered."
 > Link: https://csrc.nist.gov/glossary/term/image

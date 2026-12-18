@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/concept_type
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8477), a category of concepts found within a particular domain.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8477)
 > "A category of concepts found within a particular domain."
 > Link: https://csrc.nist.gov/glossary/term/concept_type

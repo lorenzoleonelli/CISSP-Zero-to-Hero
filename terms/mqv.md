@@ -26,10 +26,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56A Rev. 2), the Menezes-Qu-Vanstone key-agreement primitive. Per IETF RFC 4949 (Normative / Defined term), a key-agreement protocol [Mene] that was proposed by A.J. Menezes, M. Qu, and S.A. Vanstone in 1995 and is based on the Diffie-Hellman-Merkle algorithm.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56A Rev. 2)
 > "The Menezes-Qu-Vanstone key-agreement primitive."
 > Link: https://csrc.nist.gov/glossary/term/mqv

@@ -36,10 +36,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/attribute_based_access_control
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-162), an access control method where subject requests to perform operations on objects are granted or denied based on assigned attributes of the subject, assigned attributes of the object, environment conditions, and a set of policies that are specified in terms of those attributes and conditions.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-162)
 > "An access control method where subject requests to perform operations on objects are granted or denied based on assigned attributes of the subject, assigned attributes of the object, environment conditions, and a set of policies that are specified in terms of those attributes and conditions."
 > Link: https://csrc.nist.gov/glossary/term/attribute_based_access_control

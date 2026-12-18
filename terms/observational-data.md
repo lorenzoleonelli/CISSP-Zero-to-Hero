@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/observational_data
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-55v1), data captured through the observation of an activity or behavior without the direct involvement of the subject.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-55v1)
 > "Data captured through the observation of an activity or behavior without the direct involvement of the subject."
 > Link: https://csrc.nist.gov/glossary/term/observational_data

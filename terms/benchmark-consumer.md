@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/benchmark_consumer
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7275 Rev. 4), a product that accepts an existing XCCDF benchmark document, processes it, and produces an XCCDF results document.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7275 Rev. 4)
 > "A product that accepts an existing XCCDF benchmark document, processes it, and produces an XCCDF results document."
 > Link: https://csrc.nist.gov/glossary/term/benchmark_consumer

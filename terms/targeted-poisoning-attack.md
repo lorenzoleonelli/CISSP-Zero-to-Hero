@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/targeted_poisoning_attack
 ---
 
-## Summary
-Per NIST CSRC (NIST AI 100-2e2025), a poisoning attack that changes the prediction on a small num­ber of targeted samples.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > "A poisoning attack that changes the prediction on a small num­ber of targeted samples."
 > Link: https://csrc.nist.gov/glossary/term/targeted_poisoning_attack

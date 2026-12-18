@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/fault_tolerance
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), the ability of a system to continue to run when one or more component(s) of the system fails.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "The ability of a system to continue to run when one or more component(s) of the system fails."
 > Link: https://csrc.nist.gov/glossary/term/fault_tolerance

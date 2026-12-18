@@ -46,10 +46,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/attribute_validation
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8401, NIST IR 8323r1), confirmation (through the provision of strong, sound, and objective evidence and demonstration) that requirements for a specific intended use or application have been fulfilled and that the system, while in use, fulfills its mission or business objectives while being able to provide adequate protection for stakeholder and mission or business assets, minimize or contain asset loss and associated consequences, and achieve its intended use in its intended operational environment with the desired level of trustworthiness.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8401, NIST IR 8323r1)
 > "Confirmation (through the provision of strong, sound, and objective evidence and demonstration) that requirements for a specific intended use or application have been fulfilled and that the system, while in use, fulfills its mission or business objectives while being able to provide adequate protection for stakeholder and mission or business assets, minimize or contain asset loss and associated consequences, and achieve its intended use in its intended operational environment with the desired level of trustworthiness."
 > Link: https://csrc.nist.gov/glossary/term/attribute_validation

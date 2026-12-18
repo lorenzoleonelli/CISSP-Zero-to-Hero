@@ -51,10 +51,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/applicant
 ---
 
-## Summary
-Per NIST CSRC (FIPS 201-3), an individual applying for a <i>PIV Card</i> or <i>derived PIV credential</i>. The applicant may be a current or prospective federal hire, a federal employee, or a contractor.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
 > "An individual applying for a <i>PIV Card</i> or <i>derived PIV credential</i>. The applicant may be a current or prospective federal hire, a federal employee, or a contractor."
 > Link: https://csrc.nist.gov/glossary/term/applicant

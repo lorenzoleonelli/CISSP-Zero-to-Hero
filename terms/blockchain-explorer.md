@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/blockchain_explorer
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8301), a software for visualizing blocks, transactions, and blockchain network metrics (e.g., average transaction fees, hashrates, block size, block difficulty).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8301)
 > "A software for visualizing blocks, transactions, and blockchain network metrics (e.g., average transaction fees, hashrates, block size, block difficulty)."
 > Link: https://csrc.nist.gov/glossary/term/blockchain_explorer

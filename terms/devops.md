@@ -33,10 +33,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/development_operations
 ---
 
-## Summary
-Per CISA, a cultural philosophy, set of practices, and toolset that unites software development (Dev) and IT operations (Ops) into a single, continuous workflow. Per NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D), a set of practices for automating the processes between software development and information technology operations teams so that they can build, test, and release software faster and more reliably. The goal is to shorten the systems development life cycle and improve reliability while delivering features, fixes, and updates frequently in close alignment with business objectives.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A cultural philosophy, set of practices, and toolset that unites software development (Dev) and IT operations (Ops) into a single, continuous workflow."
 > Link: https://www.cisa.gov/

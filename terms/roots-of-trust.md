@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/roots_of_trust
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8320), a starting point that is implicitly trusted.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8320)
 > "A starting point that is implicitly trusted."
 > Link: https://csrc.nist.gov/glossary/term/roots_of_trust

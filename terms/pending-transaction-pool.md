@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/pending_transaction_pool
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202), a distributed queue where candidate transactions wait until they are added to the blockchain. Also known as memory pool, or mempool.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "A distributed queue where candidate transactions wait until they are added to the blockchain. Also known as memory pool, or mempool."
 > Link: https://csrc.nist.gov/glossary/term/pending_transaction_pool

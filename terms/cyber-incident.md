@@ -72,10 +72,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cyber_incident
 ---
 
-## Summary
-Per CISA, any unexpected or malicious event that actually or imminently threatens the confidentiality, integrity, or availability of a computer system, network, or digital data. Per NIST CSRC (NIST SP 800-61r3), any observable occurrence involving computing assets, including physical and virtual platforms, networks, services, and cloud environments.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Any unexpected or malicious event that actually or imminently threatens the confidentiality, integrity, or availability of a computer system, network, or digital data."
 > Link: https://www.cisa.gov/

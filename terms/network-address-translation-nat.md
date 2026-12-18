@@ -38,10 +38,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/network_address_translation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-41 Rev. 1), a routing technology used by many firewalls to hide internal system addresses from an external network through use of an addressing schema.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-41 Rev. 1)
 > "A routing technology used by many firewalls to hide internal system addresses from an external network through use of an addressing schema."
 > Link: https://csrc.nist.gov/glossary/term/network_address_translation

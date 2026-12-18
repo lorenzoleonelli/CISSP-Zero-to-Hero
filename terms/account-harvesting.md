@@ -17,10 +17,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, account Harvesting is the process of collecting all the legitimate account names on a system.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Account Harvesting is the process of collecting all the legitimate account names on a system."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

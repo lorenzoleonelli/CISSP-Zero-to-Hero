@@ -18,10 +18,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, refers to the user-facing part of a website, software application, or computer system that people see and interact with directly.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Refers to the user-facing part of a website, software application, or computer system that people see and interact with directly."
 > Link: https://www.cisa.gov/

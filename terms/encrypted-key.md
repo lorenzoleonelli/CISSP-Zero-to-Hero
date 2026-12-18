@@ -35,10 +35,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/encrypted_key
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), key that has been encrypted in a system approved by the National Security Agency (NSA) for key encryption.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Key that has been encrypted in a system approved by the National Security Agency (NSA) for key encryption."
 > Link: https://csrc.nist.gov/glossary/term/encrypted_key

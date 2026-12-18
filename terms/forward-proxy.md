@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, forward Proxies are designed to be the server through which all requests are made.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Forward Proxies are designed to be the server through which all requests are made."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

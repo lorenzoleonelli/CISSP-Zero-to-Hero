@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/check_fact_reference
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7698), an expression that refers to a check (e.g., OVAL check, OCIL check).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7698)
 > "An expression that refers to a check (e.g., OVAL check, OCIL check)."
 > Link: https://csrc.nist.gov/glossary/term/check_fact_reference

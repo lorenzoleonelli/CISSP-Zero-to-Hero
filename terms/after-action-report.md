@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/after_action_report
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-84), a document containing findings and recommendations from an exercise or a test.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-84)
 > "A document containing findings and recommendations from an exercise or a test."
 > Link: https://csrc.nist.gov/glossary/term/after_action_report

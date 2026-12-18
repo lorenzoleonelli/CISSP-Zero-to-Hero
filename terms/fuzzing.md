@@ -19,10 +19,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, the use of special regression testing tools to generate out-of-spec input for an application in order to find security vulnerabilities. Also see "regression testing".
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "The use of special regression testing tools to generate out-of-spec input for an application in order to find security vulnerabilities. Also see "regression testing"."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/supplemental_controls
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), controls that may be added to address specific threats or attacks in addition to those controls specified in the assurance levels in these guidelines.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
 > "Controls that may be added to address specific threats or attacks in addition to those controls specified in the assurance levels in these guidelines."
 > Link: https://csrc.nist.gov/glossary/term/supplemental_controls

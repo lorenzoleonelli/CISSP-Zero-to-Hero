@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/root_cause_analysis
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-30 Rev. 1, NIST SP 800-39), a principle-based, systems approach for the identification of underlying causes associated with a particular set of risks.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-30 Rev. 1, NIST SP 800-39)
 > "A principle-based, systems approach for the identification of underlying causes associated with a particular set of risks."
 > Link: https://csrc.nist.gov/glossary/term/root_cause_analysis

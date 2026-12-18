@@ -72,10 +72,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/hash_value
 ---
 
-## Summary
-Per NIST CSRC (FIPS 186-5), the result of applying a hash function to a message. Also known as a “hash value.”.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 186-5)
 > "The result of applying a hash function to a message. Also known as a “hash value.”"
 > Link: https://csrc.nist.gov/glossary/term/hash_value

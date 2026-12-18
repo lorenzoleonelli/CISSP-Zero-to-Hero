@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/overlay_network
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-190), a software-defined networking component included in most orchestrators that can be used to isolate communication between applications that share the same physical network.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-190)
 > "A software-defined networking component included in most orchestrators that can be used to isolate communication between applications that share the same physical network."
 > Link: https://csrc.nist.gov/glossary/term/overlay_network

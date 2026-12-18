@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/system_management_mode
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-147, NIST SP 800-147B), a high-privilege operating mode found in x86-compatible processors used for low-level system management functions. System Management Mode is only entered after the system generates a System Management Interrupt and only executes code from a segregated block of memory.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-147, NIST SP 800-147B)
 > "A high-privilege operating mode found in x86-compatible processors used for low-level system management functions. System Management Mode is only entered after the system generates a System Management Interrupt and only executes code from a segregated block of memory."
 > Link: https://csrc.nist.gov/glossary/term/system_management_mode

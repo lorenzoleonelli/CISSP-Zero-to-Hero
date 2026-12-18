@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/interface_device
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-73pt3-5), an electronic device that connects an integrated circuit card and the card applications therein to a client application.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-73pt3-5)
 > "An electronic device that connects an integrated circuit card and the card applications therein to a client application."
 > Link: https://csrc.nist.gov/glossary/term/interface_device

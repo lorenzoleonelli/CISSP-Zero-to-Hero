@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/assurance_of_validity
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56A Rev. 2), confidence that either a key or a set of domain parameters is arithmetically correct.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56A Rev. 2)
 > "Confidence that either a key or a set of domain parameters is arithmetically correct."
 > Link: https://csrc.nist.gov/glossary/term/assurance_of_validity

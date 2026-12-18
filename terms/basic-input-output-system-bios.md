@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/basic_input_output_system
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-147), in this publication, refers collectively to boot firmware based on the conventional BIOS, Extensible Firmware Interface (EFI), and the Unified Extensible Firmware Interface (UEFI).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-147)
 > "In this publication, refers collectively to boot firmware based on the conventional BIOS, Extensible Firmware Interface (EFI), and the Unified Extensible Firmware Interface (UEFI)."
 > Link: https://csrc.nist.gov/glossary/term/basic_input_output_system

@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/assessment_objective
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-137), a set of determination statements that expresses the desired outcome for the assessment of a security control or control enhancement.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-137)
 > "A set of determination statements that expresses the desired outcome for the assessment of a security control or control enhancement."
 > Link: https://csrc.nist.gov/glossary/term/assessment_objective

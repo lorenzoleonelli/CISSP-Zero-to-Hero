@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/mesh
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 2 Rev.1), a key management architecture in which key processing facilities may interact with each other with no concept of dominance implied by the interaction.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
 > "A key management architecture in which key processing facilities may interact with each other with no concept of dominance implied by the interaction."
 > Link: https://csrc.nist.gov/glossary/term/mesh

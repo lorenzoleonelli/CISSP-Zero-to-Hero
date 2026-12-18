@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/secondary_market
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-161, NISTIR 7622, NIST SP 800-161r1-upd1), an unofficial, unauthorized, or unintended distribution channel.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-161, NISTIR 7622, NIST SP 800-161r1-upd1)
 > "An unofficial, unauthorized, or unintended distribution channel."
 > Link: https://csrc.nist.gov/glossary/term/secondary_market

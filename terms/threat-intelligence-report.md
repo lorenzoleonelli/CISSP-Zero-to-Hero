@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/threat_intelligence_report
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-150), a prose document that describes TTPs, actors, types of systems and information being targeted, and other threat-related information.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-150)
 > "A prose document that describes TTPs, actors, types of systems and information being targeted, and other threat-related information."
 > Link: https://csrc.nist.gov/glossary/term/threat_intelligence_report

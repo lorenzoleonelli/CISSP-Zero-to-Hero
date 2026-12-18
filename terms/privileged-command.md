@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/privileged_command
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4), a human-initiated command executed on an information system involving the control, monitoring, or administration of the system including security functions and associated security-relevant information.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4)
 > "A human-initiated command executed on an information system involving the control, monitoring, or administration of the system including security functions and associated security-relevant information."
 > Link: https://csrc.nist.gov/glossary/term/privileged_command

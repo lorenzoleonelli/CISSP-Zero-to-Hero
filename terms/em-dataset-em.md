@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/dataset
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-188), a collection of data.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-188)
 > "A collection of data."
 > Link: https://csrc.nist.gov/glossary/term/dataset

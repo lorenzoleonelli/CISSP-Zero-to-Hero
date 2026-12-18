@@ -17,10 +17,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, the process where hackers familiarize themselves with their targets in order to obtain credentials based on their activity.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The process where hackers familiarize themselves with their targets in order to obtain credentials based on their activity."
 > Link: https://www.cisa.gov/

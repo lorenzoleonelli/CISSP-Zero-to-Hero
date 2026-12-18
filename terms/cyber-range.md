@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cyber_range
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-50r1), this technique provides a safe environment (i.e., “sandbox”) to deliver hands-on realistic training, scenarios, challenges, and exercises in an easy-to-access web-based environment.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-50r1)
 > "This technique provides a safe environment (i.e., “sandbox”) to deliver hands-on realistic training, scenarios, challenges, and exercises in an easy-to-access web-based environment."
 > Link: https://csrc.nist.gov/glossary/term/cyber_range

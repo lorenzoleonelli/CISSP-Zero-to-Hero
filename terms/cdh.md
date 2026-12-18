@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cdh
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56A Rev. 2), the cofactor ECC Diffie-Hellman key-agreement primitive.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56A Rev. 2)
 > "The cofactor ECC Diffie-Hellman key-agreement primitive."
 > Link: https://csrc.nist.gov/glossary/term/cdh

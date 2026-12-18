@@ -22,10 +22,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a CISA-supported collaboration with the Center for Internet Security designed to serve as the central cybersecurity resource for the nation's State, Local, Territorial, Tribal (SLTT) governments.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A CISA-supported collaboration with the Center for Internet Security designed to serve as the central cybersecurity resource for the nation's State, Local, Territorial, Tribal (SLTT) governments."
 > Link: https://www.cisa.gov/

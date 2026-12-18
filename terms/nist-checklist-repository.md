@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/nist_checklist_repository
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-70 Rev. 4), the website that maintains the checklists, the descriptions of the checklists, and other information regarding the National Checklist Program. Also known as the repository. https://checklists.nist.gov.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-70 Rev. 4)
 > "The website that maintains the checklists, the descriptions of the checklists, and other information regarding the National Checklist Program. Also known as the repository. https://checklists.nist.gov"
 > Link: https://csrc.nist.gov/glossary/term/nist_checklist_repository

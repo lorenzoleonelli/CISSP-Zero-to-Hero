@@ -35,10 +35,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, a computer program that can run independently, can propagate a complete working version of itself onto other hosts on a network, and may consume computer resources destructively. Per CISA, a self-replicating, self-propagating, self-contained program that uses networking mechanisms to spread itself. Per IETF RFC 4949 (Informational / Cross-reference), a computer program that can run independently, can propagate a complete working version of itself onto other hosts on a network, and may consume system resources destructively. (See: mobile code, Morris Worm, virus.).
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A computer program that can run independently, can propagate a complete working version of itself onto other hosts on a network, and may consume computer resources destructively."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

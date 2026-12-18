@@ -34,10 +34,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/computer_forensics
 ---
 
-## Summary
-Per CISA, the practice of collecting, preserving, analyzing, and presenting digital evidence from computers and storage media in a way that is legally admissible in a court of law. Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), in its strictest connotation, the application of computer science and investigative procedures involving the examination of digital evidence - following proper search authority, chain of custody, validation with mathematics, use of validated tools, repeatability, reporting, and possibly expert testimony.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The practice of collecting, preserving, analyzing, and presenting digital evidence from computers and storage media in a way that is legally admissible in a court of law."
 > Link: https://www.cisa.gov/

@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/kbps
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56B Rev. 1), length in bits of the keying material.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 1)
 > "Length in bits of the keying material."
 > Link: https://csrc.nist.gov/glossary/term/kbps

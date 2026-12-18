@@ -13,10 +13,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/leftmost
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90A Rev. 1), the leftmost a bits of V.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90A Rev. 1)
 > "The leftmost a bits of V."
 > Link: https://csrc.nist.gov/glossary/term/leftmost

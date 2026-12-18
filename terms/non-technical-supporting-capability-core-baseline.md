@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/non_technical_supporting_capability_core_baseline
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8259B, NIST SP 800-213), the non-technical supporting capability core baseline is a set of non-technical supporting capabilities generally needed from manufacturers or other third parties to support common cybersecurity controls that protect an organization’s devices as well as device data, systems, and ecosystems.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8259B, NIST SP 800-213)
 > "The non-technical supporting capability core baseline is a set of non-technical supporting capabilities generally needed from manufacturers or other third parties to support common cybersecurity controls that protect an organization’s devices as well as device data, systems, and ecosystems."
 > Link: https://csrc.nist.gov/glossary/term/non_technical_supporting_capability_core_baseline

@@ -34,10 +34,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, an organization that studies computer and network INFOSEC in order to provide incident response services to victims of attacks, publish alerts concerning vulnerabilities and threats, and offer other information to help improve computer and network security. Per IETF RFC 4949 (Informational / Cross-reference), see: computer emergency response team.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "An organization that studies computer and network INFOSEC in order to provide incident response services to victims of attacks, publish alerts concerning vulnerabilities and threats, and offer other information to help improve computer and network security."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

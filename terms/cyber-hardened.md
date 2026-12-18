@@ -17,10 +17,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a system, network, or device that has been strictly secured to minimize vulnerabilities and resist cyberattacks.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "a system, network, or device that has been strictly secured to minimize vulnerabilities and resist cyberattacks"
 > Link: https://www.cisa.gov/

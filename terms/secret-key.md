@@ -99,11 +99,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per CISA, a cryptographic key that is used for both encryption and decryption, enabling the operation of a symmetric key cryptography scheme.
-Also, a cryptographic algorithm that uses a single key (i.e., a secret key) for both encryption of plaintext and decryption of ciphertext. Per NIST CSRC (NIST SP 800-56C Rev. 2), a single cryptographic key that is used with a symmetric-key algorithm; also called a secret key. A symmetric-key algorithm is a cryptographic algorithm that uses the same secret key for an operation and its complement (e.g., encryption and decryption). Per IETF RFC 4949 (Deprecated usage), a key that is kept secret or needs to be kept secret. Deprecated Term: IDOCs SHOULD NOT use this term; it mixes concepts in a potentially misleading way. In the context of asymmetric cryptography, IDOCs SHOULD use "private key". In the context of symmetric cryptography, the adjective "secret" is unnecessary because all keys must be kept secret.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A cryptographic key that is used for both encryption and decryption, enabling the operation of a symmetric key cryptography scheme.
 Also, a cryptographic algorithm that uses a single key (i.e., a secret key) for both encryption of plaintext and decryption of ciphertext."

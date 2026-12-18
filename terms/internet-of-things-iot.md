@@ -32,10 +32,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/iot
 ---
 
-## Summary
-Per CISA, the Internet of Things (IoT) connects physical objects - embedded with sensors, software, and processing power - to the internet, allowing them to exchange data, automate tasks, and improve efficiency. Key components include smart devices, connectivity (Wi-Fi/5G), data processing, and user interfaces. While providing benefits like enhanced convenience and predictive maintenance, IoT faces significant security, privacy, and interoperability challenges.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The Internet of Things (IoT) connects physical objects - embedded with sensors, software, and processing power - to the internet, allowing them to exchange data, automate tasks, and improve efficiency. Key components include smart devices, connectivity (Wi-Fi/5G), data processing, and user interfaces. While providing benefits like enhanced convenience and predictive maintenance, IoT faces significant security, privacy, and interoperability challenges"
 > Link: https://www.cisa.gov/

@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/elephant_diffuser
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8459), a (now deprecated) component in BitLocker Drive Encryption to increase resistance against ciphertext modification.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8459)
 > "A (now deprecated) component in BitLocker Drive Encryption to increase resistance against ciphertext modification."
 > Link: https://csrc.nist.gov/glossary/term/elephant_diffuser

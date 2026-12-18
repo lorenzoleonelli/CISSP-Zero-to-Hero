@@ -55,10 +55,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), fundamental concepts or properties related to a system in its environment embodied in its elements, relationships, and in the principles of its design and evolution. Per IETF RFC 4949 (Informational / Cross-reference), a plan and set of principles that describe (a) the security services that a system is required to provide to meet the needs of its users, (b) the system components required to implement the services, and (c) the performance levels required in the components to deal with the threat environment (e.g., [R2179]). (See: defense in depth, IATF, OSIRM Security Architecture, security controls, Tutorial under "security policy".) Tutorial: A security architecture is the result of applying the system engineering process. A complete system security architecture includes administrative security, communication security, computer security, emanations security, personnel security, and physical security. A complete security architecture needs to deal with both intentional, intelligent threats and accidental threats.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "Fundamental concepts or properties related to a system in its environment embodied in its elements, relationships, and in the principles of its design and evolution."
 > Link: https://csrc.nist.gov/glossary/term/security_architecture

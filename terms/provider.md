@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/provider
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-95), the entity (person or organization) that provides an appropriate agent, referred to as the “provider agent” to implement a particular Web service. It will use the provider agent to exchange messages with the requester’s requester agent. “Provider” is also used as a shorthand to refer to the provider agent acting on the provider’s behalf.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-95)
 > "The entity (person or organization) that provides an appropriate agent, referred to as the “provider agent” to implement a particular Web service. It will use the provider agent to exchange messages with the requester’s requester agent. “Provider” is also used as a shorthand to refer to the provider agent acting on the provider’s behalf."
 > Link: https://csrc.nist.gov/glossary/term/provider

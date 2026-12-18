@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/rest
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D), a software architectural style that defines a common method for defining APIs for Web services.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D)
 > "A software architectural style that defines a common method for defining APIs for Web services."
 > Link: https://csrc.nist.gov/glossary/term/representational_state_transfer

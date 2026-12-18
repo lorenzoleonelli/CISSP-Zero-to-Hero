@@ -16,10 +16,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, certificate-Based Authentication is the use of SSL and certificates to authenticate and encrypt HTTP traffic.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Certificate-Based Authentication is the use of SSL and certificates to authenticate and encrypt HTTP traffic."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

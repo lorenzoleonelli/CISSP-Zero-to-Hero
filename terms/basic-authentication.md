@@ -17,10 +17,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, basic Authentication is the simplest web-based authentication scheme that works by sending the username and password with each request.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Basic Authentication is the simplest web-based authentication scheme that works by sending the username and password with each request."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

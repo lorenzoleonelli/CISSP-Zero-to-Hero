@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/application_translation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-113), a function that converts information from one protocol to another.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-113)
 > "A function that converts information from one protocol to another."
 > Link: https://csrc.nist.gov/glossary/term/application_translation

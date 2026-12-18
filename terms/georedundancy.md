@@ -10,7 +10,7 @@ aliases: []
 related_terms:
 - availability
 - resilience
-- recovery
+- disaster-recovery-plan
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,10 +19,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, the practice of distributing data, systems, or infrastructure across multiple geographic locations to ensure availability and resilience. Georedundancy supports disaster recovery and protects against outages, attacks, or natural disasters affecting a single region.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The practice of distributing data, systems, or infrastructure across multiple geographic locations to ensure availability and resilience. Georedundancy supports disaster recovery and protects against outages, attacks, or natural disasters affecting a single region."
 > Link: https://www.cisa.gov/
@@ -30,4 +26,4 @@ Per CISA, the practice of distributing data, systems, or infrastructure across m
 ## Related Terms
 - [availability](availability.md)
 - [resilience](resilience.md)
-- [recovery](recovery.md)
+- [disaster-recovery-plan](disaster-recovery-plan.md)

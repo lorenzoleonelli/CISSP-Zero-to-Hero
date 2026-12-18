@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/information_security_continuous_monitoring_program
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), a program established to collect information in accordance with pre-established metrics, utilizing information readily available in part through implemented security controls.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "A program established to collect information in accordance with pre-established metrics, utilizing information readily available in part through implemented security controls."
 > Link: https://csrc.nist.gov/glossary/term/information_security_continuous_monitoring_program

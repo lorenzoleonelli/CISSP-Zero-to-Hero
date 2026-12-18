@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/console
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-27B), a visually oriented input and output device used to interact with a computational resource.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-27B)
 > "A visually oriented input and output device used to interact with a computational resource."
 > Link: https://csrc.nist.gov/glossary/term/console

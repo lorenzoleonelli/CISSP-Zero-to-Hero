@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/provable_prime
 ---
 
-## Summary
-Per NIST CSRC (FIPS 186-5), an integer that is either constructed to be prime or is demonstrated to be prime using a primality-proving algorithm.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 186-5)
 > "An integer that is either constructed to be prime or is demonstrated to be prime using a primality-proving algorithm."
 > Link: https://csrc.nist.gov/glossary/term/provable_prime

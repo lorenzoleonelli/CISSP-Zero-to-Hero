@@ -20,10 +20,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per CISA, an Executive branch agency of the federal government that coordinates and oversees the United States Armed Forces.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "An Executive branch agency of the federal government that coordinates and oversees the United States Armed Forces."
 > Link: https://www.cisa.gov/

@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/syntonization
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8323, NIST IR 8323r1), the process of setting two or more oscillators to the same frequency.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8323, NIST IR 8323r1)
 > "The process of setting two or more oscillators to the same frequency."
 > Link: https://csrc.nist.gov/glossary/term/syntonization

@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, distributed Scans are scans that use multiple source addresses to gather information.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Distributed Scans are scans that use multiple source addresses to gather information."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

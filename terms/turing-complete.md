@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/turing_complete
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202), a system (computer system, programming language, etc.) that can be used for any algorithm, regardless of complexity, to find a solution.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "A system (computer system, programming language, etc.) that can be used for any algorithm, regardless of complexity, to find a solution."
 > Link: https://csrc.nist.gov/glossary/term/turing_complete

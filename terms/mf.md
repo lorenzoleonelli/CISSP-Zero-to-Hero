@@ -32,11 +32,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/mf
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-3), a characteristic of an authentication system or an authenticator that requires more than one distinct authentication factor for successful authentication. MFA can be performed using a single authenticator that provides more than one factor or by a combination of authenticators that provide different factors.
-The three authentication factors are something you know, something you have, and something you are.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-3)
 > "A characteristic of an authentication system or an authenticator that requires more than one distinct authentication factor for successful authentication. MFA can be performed using a single authenticator that provides more than one factor or by a combination of authenticators that provide different factors.
 The three authentication factors are something you know, something you have, and something you are."

@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/privacy_capability
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53A Rev. 5), see capability.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53A Rev. 5)
 > "See capability."
 > Link: https://csrc.nist.gov/glossary/term/privacy_capability

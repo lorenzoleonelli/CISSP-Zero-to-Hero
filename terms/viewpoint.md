@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/viewpoint
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), specification of the conventions for constructing and using a view.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "Specification of the conventions for constructing and using a view."
 > Link: https://csrc.nist.gov/glossary/term/viewpoint

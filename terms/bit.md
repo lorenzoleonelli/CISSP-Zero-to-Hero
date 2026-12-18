@@ -54,10 +54,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, the smallest unit of information storage; a contraction of the term "binary digit;" one of two symbolsN"0" (zero) and "1" (one) - that are used to represent binary numbers. Per NIST CSRC (NIST SP 800-232), a binary digit, 0 or 1. In this standard, bits are indicated in the Courier New font. Per IETF RFC 4949 (Informational / Cross-reference), a contraction of the term "binary digit"; the smallest unit of information storage, which has two possible states or values. The values usually are represented by the symbols "0" (zero) and "1" (one). (See: block, byte, nibble, word.).
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "The smallest unit of information storage; a contraction of the term "binary digit;" one of two symbolsN"0" (zero) and "1" (one) - that are used to represent binary numbers."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

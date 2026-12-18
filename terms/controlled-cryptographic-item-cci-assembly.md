@@ -28,10 +28,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/controlled_cryptographic_item_assembly
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), a device approved by the National Security Agency (NSA) as a controlled cryptographic item, that embodies a cryptographic logic or other cryptographic design, and performs the entire COMSEC function, but is dependent upon the host equipment to operate.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "A device approved by the National Security Agency (NSA) as a controlled cryptographic item, that embodies a cryptographic logic or other cryptographic design, and performs the entire COMSEC function, but is dependent upon the host equipment to operate."
 > Link: https://csrc.nist.gov/glossary/term/controlled_cryptographic_item_assembly

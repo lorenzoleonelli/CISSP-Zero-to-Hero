@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/education
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-50), the ‘Education’ level integrates all of the security skills and competencies of the various functional specialties into a common body of knowledge, adds a multidisciplinary study of concepts, issues, and principles (technological and social), and strives to produce IT security specialists and professionals capable of vision and pro-active response.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-50)
 > "The ‘Education’ level integrates all of the security skills and competencies of the various functional specialties into a common body of knowledge, adds a multidisciplinary study of concepts, issues, and principles (technological and social), and strives to produce IT security specialists and professionals capable of vision and pro-active response."
 > Link: https://csrc.nist.gov/glossary/term/education

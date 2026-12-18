@@ -39,10 +39,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/security_authorization_to_operate
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), the official management decision given by a senior organizational official to authorize operation of an information system and to explicitly accept the risk to organizational operations (including mission, functions, image, or reputation), organizational assets, individuals, other organizations, and the Nation based on the implementation of an agreed-upon set of security controls.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "The official management decision given by a senior organizational official to authorize operation of an information system and to explicitly accept the risk to organizational operations (including mission, functions, image, or reputation), organizational assets, individuals, other organizations, and the Nation based on the implementation of an agreed-upon set of security controls."
 > Link: https://csrc.nist.gov/glossary/term/security_authorization_to_operate

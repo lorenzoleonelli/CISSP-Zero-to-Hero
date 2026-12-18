@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/decentralized_network
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202), a network configuration where there are multiple authorities that serve as a centralized hub for a subsection of participants. Since some participants are behind a centralized hub, the loss of that hub will prevent those participants from communicating.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "A network configuration where there are multiple authorities that serve as a centralized hub for a subsection of participants. Since some participants are behind a centralized hub, the loss of that hub will prevent those participants from communicating."
 > Link: https://csrc.nist.gov/glossary/term/decentralized_network

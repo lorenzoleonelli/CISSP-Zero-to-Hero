@@ -31,10 +31,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/signature_validation
 ---
 
-## Summary
-Per NIST CSRC (FIPS 186-5), the (mathematical) verification of the digital signature and obtaining the appropriate assurances (e.g., public key validity, private key possession, etc.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 186-5)
 > "The (mathematical) verification of the digital signature and obtaining the appropriate assurances (e.g., public key validity, private key possession, etc.)."
 > Link: https://csrc.nist.gov/glossary/term/signature_validation

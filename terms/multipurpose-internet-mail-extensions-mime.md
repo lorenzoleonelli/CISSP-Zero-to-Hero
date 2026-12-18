@@ -32,10 +32,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-45 Version 2), a protocol that makes use of the headers in an IETF RFC 2822 message to describe the structure of rich message content. Per IETF RFC 4949 (Informational / Cross-reference), see: Multipurpose Internet Mail Extensions.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-45 Version 2)
 > "A protocol that makes use of the headers in an IETF RFC 2822 message to describe the structure of rich message content."
 > Link: https://csrc.nist.gov/glossary/term/multipurpose_internet_mail_extensions

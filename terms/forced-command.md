@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/forced_command
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7966), a restriction configured for an authorized key that prevents executing commands other than the specified command when logging in using the key. In some SSH implementations, forced command can be configured by using a "command=" restriction in an authorized keys file.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7966)
 > "A restriction configured for an authorized key that prevents executing commands other than the specified command when logging in using the key. In some SSH implementations, forced command can be configured by using a "command=" restriction in an authorized keys file."
 > Link: https://csrc.nist.gov/glossary/term/forced_command

@@ -21,10 +21,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, security measures designed to detect and deny unauthorized access and permit authorized access to an information system or a physical facility.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Security measures designed to detect and deny unauthorized access and permit authorized access to an information system or a physical facility."
 > Link: https://www.cisa.gov/

@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/proof_of_stake_consensus_model
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202), a consensus model where the blockchain network is secured by users locking an amount of cryptocurrency into the blockchain network, a process called staking. Participants with more stake in the system are more likely to want it to succeed and to not be subverted, which gives them more weight during consensus.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "A consensus model where the blockchain network is secured by users locking an amount of cryptocurrency into the blockchain network, a process called staking. Participants with more stake in the system are more likely to want it to succeed and to not be subverted, which gives them more weight during consensus."
 > Link: https://csrc.nist.gov/glossary/term/proof_of_stake_consensus_model

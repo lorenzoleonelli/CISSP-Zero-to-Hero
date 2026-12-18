@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/blockchain_implementation
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202), a specific blockchain.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "a specific blockchain."
 > Link: https://csrc.nist.gov/glossary/term/blockchain_implementation

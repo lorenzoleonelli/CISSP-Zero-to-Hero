@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, malicious or misleading data from a remote name server is saved [cached] by another name server. Typically used with DNS cache poisoning attacks.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Malicious or misleading data from a remote name server is saved [cached] by another name server. Typically used with DNS cache poisoning attacks."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

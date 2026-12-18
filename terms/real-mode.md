@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/real_mode
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-147), a legacy high-privilege operating mode in x86-compatible processors.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-147)
 > "A legacy high-privilege operating mode in x86-compatible processors."
 > Link: https://csrc.nist.gov/glossary/term/real_mode

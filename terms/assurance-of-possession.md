@@ -28,10 +28,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/assurance_of_possession
 ---
 
-## Summary
-Per NIST CSRC (FIPS 186-5), confidence that an entity possesses a private key and any associated keying material.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 186-5)
 > "Confidence that an entity possesses a private key and any associated keying material."
 > Link: https://csrc.nist.gov/glossary/term/assurance_of_possession

@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/permissionless
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202, NISTIR 8301), a system where all users’ permissions are equal and not set by any administrator or consortium.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202, NISTIR 8301)
 > "A system where all users’ permissions are equal and not set by any administrator or consortium."
 > Link: https://csrc.nist.gov/glossary/term/permissionless

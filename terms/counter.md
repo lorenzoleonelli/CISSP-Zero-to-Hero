@@ -15,10 +15,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949, 1. (N) /noun/ See: counter mode. 2. (I) /verb/ See: countermeasure.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949
 > "1. (N) /noun/ See: counter mode. 2. (I) /verb/ See: countermeasure."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

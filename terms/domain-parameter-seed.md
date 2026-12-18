@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/domain_parameter_seed
 ---
 
-## Summary
-Per NIST CSRC (FIPS 186-5), a string of bits that is used as input for a domain parameter generation or validation process.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 186-5)
 > "A string of bits that is used as input for a domain parameter generation or validation process."
 > Link: https://csrc.nist.gov/glossary/term/domain_parameter_seed

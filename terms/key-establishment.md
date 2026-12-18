@@ -75,10 +75,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_establishment
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-108r1), a procedure conducted by two or more participants, after which the resultant keying material is shared by all participants.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-108r1)
 > "A procedure conducted by two or more participants, after which the resultant keying material is shared by all participants."
 > Link: https://csrc.nist.gov/glossary/term/key_establishment

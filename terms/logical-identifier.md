@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/logical_identifier
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8259A), a device identifier that is expressed logically by the device’s software. An example is a media access control (MAC) address assigned to a network interface.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8259A)
 > "A device identifier that is expressed logically by the device’s software. An example is a media access control (MAC) address assigned to a network interface."
 > Link: https://csrc.nist.gov/glossary/term/logical_identifier

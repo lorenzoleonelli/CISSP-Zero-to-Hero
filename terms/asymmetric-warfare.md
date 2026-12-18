@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, asymmetric warfare is the fact that a small investment, properly leveraged, can yield incredible results.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Asymmetric warfare is the fact that a small investment, properly leveraged, can yield incredible results."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

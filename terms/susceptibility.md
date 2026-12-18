@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/susceptibility
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), the inability to avoid adversity.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "The inability to avoid adversity."
 > Link: https://csrc.nist.gov/glossary/term/susceptibility

@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/db
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3), a repository of information that usually holds plant-wide information including process data, recipes, personnel data, and financial data.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3)
 > "A repository of information that usually holds plant-wide information including process data, recipes, personnel data, and financial data."
 > Link: https://csrc.nist.gov/glossary/term/db

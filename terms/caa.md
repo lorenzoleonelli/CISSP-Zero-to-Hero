@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/caa
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C), a record associated with a Domain Name Server (DNS) entry that specifies the CAs that are authorized to issue certificates for that domain.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C)
 > "A record associated with a Domain Name Server (DNS) entry that specifies the CAs that are authorized to issue certificates for that domain."
 > Link: https://csrc.nist.gov/glossary/term/caa

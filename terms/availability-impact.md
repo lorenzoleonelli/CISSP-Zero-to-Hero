@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/availability_impact
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7864), measures the potential impact to availability of a successfully exploited misuse vulnerability. Availability refers to the accessibility of information resources.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7864)
 > "measures the potential impact to availability of a successfully exploited misuse vulnerability. Availability refers to the accessibility of information resources."
 > Link: https://csrc.nist.gov/glossary/term/availability_impact

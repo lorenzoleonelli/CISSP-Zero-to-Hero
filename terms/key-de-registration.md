@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_de_registration
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 3), a function in the lifecycle of keying material; the marking of all keying material records and associations to indicate that the key is no longer in use.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 3)
 > "A function in the lifecycle of keying material; the marking of all keying material records and associations to indicate that the key is no longer in use."
 > Link: https://csrc.nist.gov/glossary/term/key_de_registration

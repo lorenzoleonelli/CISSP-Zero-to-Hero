@@ -18,10 +18,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a National Science Foundation (NSF) Advanced Technological Education (ATE) Regional Center of Excellence led by the University of Tulsa.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A National Science Foundation (NSF) Advanced Technological Education (ATE) Regional Center of Excellence led by the University of Tulsa."
 > Link: https://www.cisa.gov/

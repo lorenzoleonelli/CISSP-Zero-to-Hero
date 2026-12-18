@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, gateway A network point that acts as an entrance to another network.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Gateway A network point that acts as an entrance to another network."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

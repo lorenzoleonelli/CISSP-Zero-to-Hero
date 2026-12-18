@@ -40,10 +40,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/security_control_baseline
 ---
 
-## Summary
-Per NIST CSRC (FIPS 200, NIST SP 800-18 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 5, NIST SP 800-53B, NIST SP 800-53A Rev. 5), the set of minimum security controls defined for a low-impact, moderate-impact, or high-impact information system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 200, NIST SP 800-18 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 5, NIST SP 800-53B, NIST SP 800-53A Rev. 5)
 > "The set of minimum security controls defined for a low-impact, moderate-impact, or high-impact information system."
 > Link: https://csrc.nist.gov/glossary/term/security_control_baseline

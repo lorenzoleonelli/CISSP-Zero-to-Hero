@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/operational_phase
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 3), a phase in the lifecycle of keying material whereby keying material is used for standard cryptographic purposes.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 3)
 > "A phase in the lifecycle of keying material whereby keying material is used for standard cryptographic purposes."
 > Link: https://csrc.nist.gov/glossary/term/operational_phase

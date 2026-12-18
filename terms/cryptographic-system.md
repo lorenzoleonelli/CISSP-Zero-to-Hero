@@ -28,10 +28,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949, 1. (I) A set of cryptographic algorithms together with the key management processes that support use of the algorithms in some application context. Usage: IDOCs SHOULD use definition 1 because it covers a wider range of algorithms than definition 2. 2. (O) "A collection of transformations from plain text into cipher text and vice versa [which would exclude digital signature, cryptographic hash, and key-agreement algorithms], the particular transformation(s) to be used being selected by keys. The transformations are normally defined by a mathematical algorithm." [X509].
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949
 > "1. (I) A set of cryptographic algorithms together with the key management processes that support use of the algorithms in some application context. Usage: IDOCs SHOULD use definition 1 because it covers a wider range of algorithms than definition 2. 2. (O) "A collection of transformations from plain text into cipher text and vice versa [which would exclude digital signature, cryptographic hash, and key-agreement algorithms], the particular transformation(s) to be used being selected by keys. The transformations are normally defined by a mathematical algorithm." [X509]"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/systems_privacy_engineering
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-18r2), a specialty engineering discipline of systems engineering. It applies scientific, mathematical, engineering, and measurement concepts, principles, and methods to deliver, consistent with defined constraints and necessary trade-offs, a trustworthy asset protection capability that satisfies stakeholder requirements; is seamlessly integrated into the delivered system; and presents residual risk that is deemed acceptable and manageable to stakeholders.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-18r2)
 > "A specialty engineering discipline of systems engineering. It applies scientific, mathematical, engineering, and measurement concepts, principles, and methods to deliver, consistent with defined constraints and necessary trade-offs, a trustworthy asset protection capability that satisfies stakeholder requirements; is seamlessly integrated into the delivered system; and presents residual risk that is deemed acceptable and manageable to stakeholders."
 > Link: https://csrc.nist.gov/glossary/term/systems_privacy_engineering

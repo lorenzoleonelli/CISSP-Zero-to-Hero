@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/privileged_account
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), an information system account with approved authorizations of a privileged user.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "An information system account with approved authorizations of a privileged user."
 > Link: https://csrc.nist.gov/glossary/term/privileged_account

@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/approved_security_function
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), a security function (e.g., cryptographic algorithm, cryptographic key management technique, or authentication technique) that is either a) Specified in an Approved standard, b) Adopted in an Approved standard and specified either in an appendix of the Approved standard or in a document referenced by the Approved standard, or c) Specified in the list of Approved security functions.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "A security function (e.g., cryptographic algorithm, cryptographic key management technique, or authentication technique) that is either a) Specified in an Approved standard, b) Adopted in an Approved standard and specified either in an appendix of the Approved standard or in a document referenced by the Approved standard, or c) Specified in the list of Approved security functions."
 > Link: https://csrc.nist.gov/glossary/term/approved_security_function

@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/learners
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8355), individuals who perform cybersecurity work, including students, job seekers, and employees.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8355)
 > "Individuals who perform cybersecurity work, including students, job seekers, and employees."
 > Link: https://csrc.nist.gov/glossary/term/learners

@@ -26,10 +26,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per CISA, a generic term encompassing decode and decipher. Per IETF RFC 4949 (Informational / Cross-reference), cryptographically restore cipher text to the plaintext form it had before encryption.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A generic term encompassing decode and decipher."
 > Link: https://www.cisa.gov/

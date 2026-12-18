@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/integrated_circuit_card_identification
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7250, NISTIR 7387), a unique and immutable identifier maintained within the SIM.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7250, NISTIR 7387)
 > "a unique and immutable identifier maintained within the SIM."
 > Link: https://csrc.nist.gov/glossary/term/integrated_circuit_card_identification

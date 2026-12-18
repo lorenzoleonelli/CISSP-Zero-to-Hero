@@ -20,10 +20,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Normative / Defined term), secret data, other than keys, that is required to access a cryptographic module. (See: CIK. Compare: initialization value.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
 > "Secret data, other than keys, that is required to access a cryptographic module. (See: CIK. Compare: initialization value.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

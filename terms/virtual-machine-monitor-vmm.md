@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/virtual_machine_monitor
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-125), see “hypervisor”.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-125)
 > "See “hypervisor”."
 > Link: https://csrc.nist.gov/glossary/term/virtual_machine_monitor

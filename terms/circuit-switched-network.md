@@ -16,10 +16,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, a circuit switched network is where a single continuous physical circuit connected two endpoints where the route was immutable once set up.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A circuit switched network is where a single continuous physical circuit connected two endpoints where the route was immutable once set up."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

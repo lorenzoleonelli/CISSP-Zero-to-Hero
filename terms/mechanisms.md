@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/mechanisms
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53A Rev. 5), an assessment object that includes specific protection-related items (e.g., hardware, software, or firmware).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53A Rev. 5)
 > "An assessment object that includes specific protection-related items (e.g., hardware, software, or firmware)."
 > Link: https://csrc.nist.gov/glossary/term/mechanisms

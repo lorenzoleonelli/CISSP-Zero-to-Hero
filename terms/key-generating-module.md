@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_generating_module
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-133, NIST SP 800-133 Rev.1, NIST SP 800-133 Rev. 2), a cryptographic module in which a given key is generated.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-133, NIST SP 800-133 Rev.1, NIST SP 800-133 Rev. 2)
 > "A cryptographic module in which a given key is generated."
 > Link: https://csrc.nist.gov/glossary/term/key_generating_module

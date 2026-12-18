@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/subscriber_controlled_wallet
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4), a type of IdP that is issued attribute bundles by the CSP. The subscriber-controlled wallet that is either housed on a subscriber-controlled device (sometimes known as a digital wallet) or as a remote service (sometimes known as a cloud wallet).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
 > "A type of IdP that is issued attribute bundles by the CSP. The subscriber-controlled wallet that is either housed on a subscriber-controlled device (sometimes known as a digital wallet) or as a remote service (sometimes known as a cloud wallet)."
 > Link: https://csrc.nist.gov/glossary/term/subscriber_controlled_wallet

@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/csa
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-32), a trusted entity that provides on-line verification to a relying party of a subject certificate's trustworthiness, and may also provide additional attribute information for the subject certificate.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-32)
 > "A trusted entity that provides on-line verification to a relying party of a subject certificate's trustworthiness, and may also provide additional attribute information for the subject certificate."
 > Link: https://csrc.nist.gov/glossary/term/csa

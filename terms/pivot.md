@@ -12,7 +12,7 @@ related_terms:
 - metadata-compromised
 - backup
 - pivoting
-- advanced-persistent-threat
+- advanced-persistent-threat-apt
 - trust
 review_status: sourced_draft
 review_reasons: []
@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/pivot
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7966), the act of an attacker moving from one compromised system to one or more other systems within the same or other organizations. Pivoting is fundamental to the success of advanced persistent threat (APT) attacks. SSH trust relationships may more readily allow an attacker to pivot.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7966)
 > "The act of an attacker moving from one compromised system to one or more other systems within the same or other organizations. Pivoting is fundamental to the success of advanced persistent threat (APT) attacks. SSH trust relationships may more readily allow an attacker to pivot."
 > Link: https://csrc.nist.gov/glossary/term/pivot
@@ -35,5 +31,5 @@ Per NIST CSRC (NISTIR 7966), the act of an attacker moving from one compromised 
 - [metadata-compromised](metadata-compromised.md)
 - [backup](backup.md)
 - [pivoting](pivoting.md)
-- [advanced-persistent-threat](advanced-persistent-threat.md)
+- [advanced-persistent-threat-apt](advanced-persistent-threat-apt.md)
 - [trust](trust.md)

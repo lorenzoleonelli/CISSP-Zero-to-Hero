@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_component
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 3), see Cryptographic key component.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 3)
 > "See Cryptographic key component."
 > Link: https://csrc.nist.gov/glossary/term/key_component

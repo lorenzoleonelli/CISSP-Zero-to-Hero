@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/re_identification_probability
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-188), the probability that an individual’s identity will be correctly inferred by an outside party using information contained in a de-identified dataset.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-188)
 > "The probability that an individual’s identity will be correctly inferred by an outside party using information contained in a de-identified dataset."
 > Link: https://csrc.nist.gov/glossary/term/re_identification_probability

@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ebgp
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-54), a BGP operation communicating routing information between two or more ASes.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-54)
 > "A BGP operation communicating routing information between two or more ASes."
 > Link: https://csrc.nist.gov/glossary/term/ebgp

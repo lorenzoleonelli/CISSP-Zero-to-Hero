@@ -35,10 +35,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/computer_network_defense
 ---
 
-## Summary
-Per CISA, the actions taken to defend against unauthorized activity within computer networks. Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), actions taken within protected cyberspace to defeat specific threats that have breached or are threatening to breach cyberspace security measures and include actions to detect, characterize, counter, and mitigate threats, including malware or the unauthorized activities of users, and to restore the system to a secure configuration.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The actions taken to defend against unauthorized activity within computer networks."
 > Link: https://www.cisa.gov/

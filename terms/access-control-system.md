@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/access_control_system
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), a set of procedures and/or processes, normally automated, which allows access to a controlled area or to information to be controlled, in accordance with pre-established policies and rules.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "A set of procedures and/or processes, normally automated, which allows access to a controlled area or to information to be controlled, in accordance with pre-established policies and rules."
 > Link: https://csrc.nist.gov/glossary/term/access_control_system

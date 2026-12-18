@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/privacy_budget
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-226), an upper bound on allowable cumulative privacy loss across all analyses that process a single dataset.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-226)
 > "An upper bound on allowable cumulative privacy loss across all analyses that process a single dataset."
 > Link: https://csrc.nist.gov/glossary/term/privacy_budget

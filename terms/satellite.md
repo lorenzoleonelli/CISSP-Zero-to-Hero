@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/satellite
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8270), bus and payload combined into one operational asset.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8270)
 > "Bus and payload combined into one operational asset."
 > Link: https://csrc.nist.gov/glossary/term/satellite

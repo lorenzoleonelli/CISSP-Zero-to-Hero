@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/security_control_provider
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), an organizational official responsible for the development, implementation, assessment, and monitoring of common controls (i.e., security controls inherited by information systems). See common control provider.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "An organizational official responsible for the development, implementation, assessment, and monitoring of common controls (i.e., security controls inherited by information systems). See common control provider."
 > Link: https://csrc.nist.gov/glossary/term/security_control_provider

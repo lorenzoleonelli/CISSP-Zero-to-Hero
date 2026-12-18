@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/authentication_key
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4), a private or symmetric key used by an authenticator to generate the authenticator output.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
 > "A private or symmetric key used by an authenticator to generate the authenticator output."
 > Link: https://csrc.nist.gov/glossary/term/authentication_key

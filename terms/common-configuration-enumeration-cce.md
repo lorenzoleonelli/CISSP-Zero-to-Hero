@@ -8,10 +8,10 @@ aliases:
 - common configuration enumeration
 - CCE
 related_terms:
-- software
-- negative-control-security
+- software-security
 - specification
 - hardware
+- software
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/common_configuration_enumeration
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), a nomenclature and dictionary of software security configurations.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "A nomenclature and dictionary of software security configurations."
 > Link: https://csrc.nist.gov/glossary/term/common_configuration_enumeration
@@ -37,7 +33,7 @@ Per NIST CSRC (CNSSI 4009-2015), a nomenclature and dictionary of software secur
 > Link: https://csrc.nist.gov/glossary/term/common_configuration_enumeration
 
 ## Related Terms
-- [software](software.md)
-- [negative-control-security](negative-control-security.md)
+- [software-security](software-security.md)
 - [specification](specification.md)
 - [hardware](hardware.md)
+- [software](software.md)

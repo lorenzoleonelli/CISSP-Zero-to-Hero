@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/anonymous_identifier
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8053), identifier of a person which does not allow the unambiguous identification of the natural person.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8053)
 > "identifier of a person which does not allow the unambiguous identification of the natural person"
 > Link: https://csrc.nist.gov/glossary/term/anonymous_identifier

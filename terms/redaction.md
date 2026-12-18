@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/redaction
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-188), the removal of information from a document or dataset for legal or security purposes.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-188)
 > "The removal of information from a document or dataset for legal or security purposes."
 > Link: https://csrc.nist.gov/glossary/term/redaction

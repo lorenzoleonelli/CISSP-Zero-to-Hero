@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/log_normalization
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-92), converting each log data field to a particular data representation and categorizing it consistently.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-92)
 > "Converting each log data field to a particular data representation and categorizing it consistently."
 > Link: https://csrc.nist.gov/glossary/term/log_normalization

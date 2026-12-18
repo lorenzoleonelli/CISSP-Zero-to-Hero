@@ -42,10 +42,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/configuration_management
 ---
 
-## Summary
-Per SANS, establish a known baseline condition and manage it. Per NIST CSRC (CNSSI 4009-2022), a management process for establishing and maintaining consistency of a product's performance, functional, and physical attributes with its requirements, design and operational information throughout its life.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Establish a known baseline condition and manage it."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

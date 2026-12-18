@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/fckms_functions
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), functions that perform cryptographic key and metadata management operations (see Section 6.4 for examples).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "Functions that perform cryptographic key and metadata management operations (see Section 6.4 for examples)."
 > Link: https://csrc.nist.gov/glossary/term/fckms_functions

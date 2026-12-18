@@ -27,10 +27,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/protection_needs
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), informal statement or expression of the stakeholder security requirements focused on protecting information, systems, and services associated with mission and business functions throughout the system life cycle.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "Informal statement or expression of the stakeholder security requirements focused on protecting information, systems, and services associated with mission and business functions throughout the system life cycle."
 > Link: https://csrc.nist.gov/glossary/term/protection_needs

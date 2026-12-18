@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/engineered_system
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), a system designed or adapted to interact with an anticipated operational environment to achieve one or more intended purposes while complying with applicable constraints.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "A system designed or adapted to interact with an anticipated operational environment to achieve one or more intended purposes while complying with applicable constraints."
 > Link: https://csrc.nist.gov/glossary/term/engineered_system

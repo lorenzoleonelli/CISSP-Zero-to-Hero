@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/standard_operating_procedures
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-127), a set of instructions used to describe a process or procedure that performs an explicit operation or explicit reaction to a given event.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-127)
 > "A set of instructions used to describe a process or procedure that performs an explicit operation or explicit reaction to a given event."
 > Link: https://csrc.nist.gov/glossary/term/standard_operating_procedures

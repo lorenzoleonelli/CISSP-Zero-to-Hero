@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/iris_segmentation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-76-2), segmentation is the automated (and possibly manually reviewed) detection of the iris-sclera and iris-pupil boundaries. This localizes the iris texture that is used for actual recognition.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-76-2)
 > "Segmentation is the automated (and possibly manually reviewed) detection of the iris-sclera and iris-pupil boundaries. This localizes the iris texture that is used for actual recognition."
 > Link: https://csrc.nist.gov/glossary/term/iris_segmentation

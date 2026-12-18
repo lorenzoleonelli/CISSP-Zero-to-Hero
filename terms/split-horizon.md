@@ -16,10 +16,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, split horizon is a algorithm for avoiding problems caused by including routes in updates sent to the gateway from which they were learned.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Split horizon is a algorithm for avoiding problems caused by including routes in updates sent to the gateway from which they were learned."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

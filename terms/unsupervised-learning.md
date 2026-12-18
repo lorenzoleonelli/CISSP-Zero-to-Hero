@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/unsupervised_learning
 ---
 
-## Summary
-Per NIST CSRC (NIST AI 100-2e2025), a type of machine learning in which a model learns based on pat­terns in unlabeled data, such as learning a function to cluster or group data points.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > "A type of machine learning in which a model learns based on pat­terns in unlabeled data, such as learning a function to cluster or group data points."
 > Link: https://csrc.nist.gov/glossary/term/unsupervised_learning

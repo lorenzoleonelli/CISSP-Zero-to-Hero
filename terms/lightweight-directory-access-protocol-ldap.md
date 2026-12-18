@@ -45,10 +45,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, a software protocol for enabling anyone to locate organizations, individuals, and other resources such as files and devices in a network, whether on the public Internet or on a corporate Intranet. Per NIST CSRC (NIST SP 800-15), the Lightweight Directory Access Protocol, or LDAP, is a directory access protocol. In this document, LDAP refers to the protocol defined by RFC 1777, which is also known as LDAP V2. LDAP V2 describes unauthenticated retrieval mechanisms. Per IETF RFC 4949 (Informational / Cross-reference), see: Lightweight Directory Access Protocol.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A software protocol for enabling anyone to locate organizations, individuals, and other resources such as files and devices in a network, whether on the public Internet or on a corporate Intranet."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

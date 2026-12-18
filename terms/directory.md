@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/directory
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-86), organizational structures that are used to group files together.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
 > "Organizational structures that are used to group files together."
 > Link: https://csrc.nist.gov/glossary/term/directory

@@ -33,10 +33,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, an Internet Standard protocol that is used to report error conditions during IP datagram processing and to exchange other information concerning the state of the IP network. Per IETF RFC 4949 (Informational / Cross-reference), see: Internet Control Message Protocol.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "An Internet Standard protocol that is used to report error conditions during IP datagram processing and to exchange other information concerning the state of the IP network."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

@@ -37,10 +37,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 2 Rev.1), the human(s) responsible for the management of a given certificate. Per IETF RFC 4949 (Deprecated usage), synonym for the "subject" of a digital certificate. (Compare: certificate holder, certificate user.) Deprecated Definition: IDOCs SHOULD NOT use this term as a synonym for the subject of a digital certificate; the term is potentially ambiguous. For example, the term could refer to a system entity, such as a corporation, that has purchased a certificate to operate equipment, such as a Web server.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
 > "The human(s) responsible for the management of a given certificate."
 > Link: https://csrc.nist.gov/glossary/term/certificate_owner

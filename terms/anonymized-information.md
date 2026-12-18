@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/anonymized_information
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-122), previously identifiable information that has been de-identified and for which a code or other association for re-identification no longer exists.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-122)
 > "Previously identifiable information that has been de-identified and for which a code or other association for re-identification no longer exists."
 > Link: https://csrc.nist.gov/glossary/term/anonymized_information

@@ -45,10 +45,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/specification
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53A Rev. 5), an assessment object that includes document-based artifacts (e.g., policies, procedures, plans, system security requirements, functional specifications, architectural designs) associated with a system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53A Rev. 5)
 > "An assessment object that includes document-based artifacts (e.g., policies, procedures, plans, system security requirements, functional specifications, architectural designs) associated with a system."
 > Link: https://csrc.nist.gov/glossary/term/specification

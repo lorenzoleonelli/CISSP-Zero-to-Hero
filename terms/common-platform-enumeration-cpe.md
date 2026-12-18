@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/common_platform_enumeration
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), a nomenclature and dictionary of hardware, operating systems, and applications.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "A nomenclature and dictionary of hardware, operating systems, and applications."
 > Link: https://csrc.nist.gov/glossary/term/common_platform_enumeration

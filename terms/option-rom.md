@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/option_rom
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-147, NIST SP 800-147B), firmware that is called by the system BIOS. Option ROMs include BIOS firmware on add-on cards (e.g., video card, hard drive controller, network card) as well as modules which extend the capabilities of the system BIOS.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-147, NIST SP 800-147B)
 > "Firmware that is called by the system BIOS. Option ROMs include BIOS firmware on add-on cards (e.g., video card, hard drive controller, network card) as well as modules which extend the capabilities of the system BIOS."
 > Link: https://csrc.nist.gov/glossary/term/option_rom

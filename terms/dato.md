@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/dato
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-79-2), denial of Authorization to Operate; issued by a DAO to an issuer that is not authorized as being reliable for the issuance of PIV Cards or Derived PIV Credentials.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-79-2)
 > "Denial of Authorization to Operate; issued by a DAO to an issuer that is not authorized as being reliable for the issuance of PIV Cards or Derived PIV Credentials."
 > Link: https://csrc.nist.gov/glossary/term/dato

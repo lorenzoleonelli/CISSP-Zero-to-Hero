@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/enrollment_manager
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), the management role that is responsible for assigning user identities to management and non-management roles.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "The management role that is responsible for assigning user identities to management and non-management roles."
 > Link: https://csrc.nist.gov/glossary/term/enrollment_manager

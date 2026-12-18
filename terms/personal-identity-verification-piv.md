@@ -31,10 +31,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/derived_personal_identity_verification
 ---
 
-## Summary
-Per CISA, an identification card issued by a federal agency that contains a computer chip, which allows it to receive, store, recall, and send information in a secure method.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "An identification card issued by a federal agency that contains a computer chip, which allows it to receive, store, recall, and send information in a secure method"
 > Link: https://www.cisa.gov/

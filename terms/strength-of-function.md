@@ -27,10 +27,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/strength_of_function
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), criterion expressing the minimum efforts assumed necessary to defeat the specified security behavior of an implemented security function by directly attacking its underlying security mechanisms.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "Criterion expressing the minimum efforts assumed necessary to defeat the specified security behavior of an implemented security function by directly attacking its underlying security mechanisms."
 > Link: https://csrc.nist.gov/glossary/term/strength_of_function

@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/thread
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-72), a defined group of instructions executing apart from other similarly defined groups, but sharing memory and resources of the process to which they belong.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-72)
 > "A defined group of instructions executing apart from other similarly defined groups, but sharing memory and resources of the process to which they belong."
 > Link: https://csrc.nist.gov/glossary/term/thread

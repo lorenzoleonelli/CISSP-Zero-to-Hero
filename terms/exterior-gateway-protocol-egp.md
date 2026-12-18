@@ -18,10 +18,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, a protocol which distributes routing information to the routers which connect autonomous systems.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A protocol which distributes routing information to the routers which connect autonomous systems."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

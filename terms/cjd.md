@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cjd
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), a process that is responsible for receiving and securely wrapping the content filtered by the CDS and dispatching it for storage and remote transfer. This daemon is also used to send quarantined data (e.g., data that failed filtering) to an external system for analysis.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "A process that is responsible for receiving and securely wrapping the content filtered by the CDS and dispatching it for storage and remote transfer. This daemon is also used to send quarantined data (e.g., data that failed filtering) to an external system for analysis."
 > Link: https://csrc.nist.gov/glossary/term/cjd

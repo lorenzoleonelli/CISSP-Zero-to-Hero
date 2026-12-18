@@ -13,10 +13,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/keccak_message_authentication_code
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-185), kECCAK Message Authentication Code.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-185)
 > "KECCAK Message Authentication Code."
 > Link: https://csrc.nist.gov/glossary/term/keccak_message_authentication_code

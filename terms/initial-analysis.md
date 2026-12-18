@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/initial_analysis
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8246), internal phase within the NVD where an NVD Analyst begins to review a CVE and adds the appropriate metadata.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8246)
 > "Internal phase within the NVD where an NVD Analyst begins to review a CVE and adds the appropriate metadata."
 > Link: https://csrc.nist.gov/glossary/term/initial_analysis

@@ -18,10 +18,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, jitter Jitter or Noise is the modification of fields in a database while preserving the aggregate characteristics of that make the database useful in the first place.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Jitter Jitter or Noise is the modification of fields in a database while preserving the aggregate characteristics of that make the database useful in the first place."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

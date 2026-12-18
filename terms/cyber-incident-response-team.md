@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cyber_incident_response_team
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), group of individuals usually consisting of security analysts organized to develop, recommend, and coordinate immediate mitigation actions for containment, eradication, and recovery resulting from CS incidents. Note: Also called a "Computer Incident Response Team," "Computer Security Incident Response Team (CSIRT)," or a "CIRC (Computer Incident Response Center or a Computer Incident Response Capability)".
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "Group of individuals usually consisting of security analysts organized to develop, recommend, and coordinate immediate mitigation actions for containment, eradication, and recovery resulting from CS incidents. Note: Also called a "Computer Incident Response Team," "Computer Security Incident Response Team (CSIRT)," or a "CIRC (Computer Incident Response Center or a Computer Incident Response Capability)"."
 > Link: https://csrc.nist.gov/glossary/term/cyber_incident_response_team

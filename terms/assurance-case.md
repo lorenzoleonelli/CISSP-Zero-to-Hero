@@ -31,10 +31,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/assurance_case
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53A Rev. 5), a structured set of arguments and a body of evidence showing that a system satisfies specific claims with respect to a given quality attribute.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53A Rev. 5)
 > "A structured set of arguments and a body of evidence showing that a system satisfies specific claims with respect to a given quality attribute."
 > Link: https://csrc.nist.gov/glossary/term/assurance_case

@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, the socket tells a host's IP stack where to plug in a data stream so that it connects to the right application.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "The socket tells a host's IP stack where to plug in a data stream so that it connects to the right application."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

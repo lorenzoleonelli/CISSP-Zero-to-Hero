@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/dictionary_user
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7697), an organization, individual, product, or service that consumes a CPE dictionary for any purpose.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7697)
 > "An organization, individual, product, or service that consumes a CPE dictionary for any purpose."
 > Link: https://csrc.nist.gov/glossary/term/dictionary_user

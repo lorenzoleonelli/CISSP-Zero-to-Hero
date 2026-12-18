@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/commercial_solutions_for_classified
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), a COTS end-to-end strategy and process in which two or more COTS products can be combined into a solution to protect classified information.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "A COTS end-to-end strategy and process in which two or more COTS products can be combined into a solution to protect classified information."
 > Link: https://csrc.nist.gov/glossary/term/commercial_solutions_for_classified

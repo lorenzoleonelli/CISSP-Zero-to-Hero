@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/bitwise_exclusive_or
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90A Rev. 1), an operation on two bitstrings of equal length that combines corresponding bits of each bitstring using an exclusive-or operation.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90A Rev. 1)
 > "An operation on two bitstrings of equal length that combines corresponding bits of each bitstring using an exclusive-or operation."
 > Link: https://csrc.nist.gov/glossary/term/bitwise_exclusive_or

@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/assurance__signature
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-89), a digital signature on a private-key-possession assurance message.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-89)
 > "A digital signature on a private-key-possession assurance message."
 > Link: https://csrc.nist.gov/glossary/term/assurance__signature

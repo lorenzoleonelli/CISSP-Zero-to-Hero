@@ -16,10 +16,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, steganalysis is the process of detecting and defeating the use of steganography.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Steganalysis is the process of detecting and defeating the use of steganography."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

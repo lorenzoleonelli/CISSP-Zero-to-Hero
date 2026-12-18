@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/critical_program_or_technology
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-172r3), a program which significantly increases capability, mission effectiveness, or extends the expected effective life of an essential system/capability.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-172r3)
 > "A program which significantly increases capability, mission effectiveness, or extends the expected effective life of an essential system/capability."
 > Link: https://csrc.nist.gov/glossary/term/critical_program_or_technology

@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/acceptable_use_agreement
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-47 Rev. 1), see user agreement.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-47 Rev. 1)
 > "See user agreement."
 > Link: https://csrc.nist.gov/glossary/term/acceptable_use_agreement

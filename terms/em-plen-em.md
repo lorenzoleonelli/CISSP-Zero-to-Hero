@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/p_len
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38C), the bit length of the payload.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38C)
 > "The bit length of the payload."
 > Link: https://csrc.nist.gov/glossary/term/p_len

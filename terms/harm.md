@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/harm
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-188), any adverse effects that would be experienced by an individual (i.e., that may be socially, physically, or financially damaging) or an organization if the confidentiality of PII were breached.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-188)
 > "Any adverse effects that would be experienced by an individual (i.e., that may be socially, physically, or financially damaging) or an organization if the confidentiality of PII were breached."
 > Link: https://csrc.nist.gov/glossary/term/harm

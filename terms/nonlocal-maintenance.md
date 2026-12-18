@@ -31,10 +31,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/nonlocal_maintenance
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-171r3), maintenance activities conducted by individuals communicating through an external network (e.g., the internet) or an internal network.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-171r3)
 > "Maintenance activities conducted by individuals communicating through an external network (e.g., the internet) or an internal network."
 > Link: https://csrc.nist.gov/glossary/term/nonlocal_maintenance

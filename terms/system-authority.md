@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/system_authority
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), an FCKMS role that is responsible to executive-level management (e.g., the Chief Information Officer) for the overall operation and security of an FCKMS. A system authority manages all operational FCKMS roles.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "An FCKMS role that is responsible to executive-level management (e.g., the Chief Information Officer) for the overall operation and security of an FCKMS. A system authority manages all operational FCKMS roles."
 > Link: https://csrc.nist.gov/glossary/term/system_authority

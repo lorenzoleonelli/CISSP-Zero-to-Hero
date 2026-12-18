@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/actual_state
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8011 Vol. 1), the observable state or behavior of an assessment object (device, software, person, credential, account, etc.) at the point in time when the collector generates security-related information. In particular, the actual state includes the states or behaviors that might indicate the presence of security defects.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
 > "The observable state or behavior of an assessment object (device, software, person, credential, account, etc.) at the point in time when the collector generates security-related information. In particular, the actual state includes the states or behaviors that might indicate the presence of security defects."
 > Link: https://csrc.nist.gov/glossary/term/actual_state

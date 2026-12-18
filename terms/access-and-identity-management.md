@@ -17,10 +17,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, the methods and processes used to manage subjects and their authentication and authorizations to access specific objects.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The methods and processes used to manage subjects and their authentication and authorizations to access specific objects."
 > Link: https://www.cisa.gov/

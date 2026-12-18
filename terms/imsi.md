@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/international_mobile_subscriber_identity
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7250, NISTIR 7387), a unique number associated with every GSM mobile phone user.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7250, NISTIR 7387)
 > "a unique number associated with every GSM mobile phone user."
 > Link: https://csrc.nist.gov/glossary/term/imsi

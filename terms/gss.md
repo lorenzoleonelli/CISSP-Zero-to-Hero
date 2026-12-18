@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/gss
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-18 Rev. 1, NIST SP 800-60 Vol. 1 Rev. 1, NIST SP 800-60 Vol. 2 Rev. 1), an interconnected set of information resources under the same direct management control that shares common functionality. It normally includes hardware, software, information, data, applications, communications, and people.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-18 Rev. 1, NIST SP 800-60 Vol. 1 Rev. 1, NIST SP 800-60 Vol. 2 Rev. 1)
 > "An interconnected set of information resources under the same direct management control that shares common functionality. It normally includes hardware, software, information, data, applications, communications, and people."
 > Link: https://csrc.nist.gov/glossary/term/gss

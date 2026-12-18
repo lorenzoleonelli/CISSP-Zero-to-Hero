@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/qualification
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1), process of demonstrating whether an entity is capable of fulfilling specified requirements.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
 > "Process of demonstrating whether an entity is capable of fulfilling specified requirements."
 > Link: https://csrc.nist.gov/glossary/term/qualification

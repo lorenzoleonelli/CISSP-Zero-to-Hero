@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/tainting
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-172, NIST SP 800-172r3), the process of embedding covert capabilities in information, systems, or system components to allow organizations to be alerted to the exfiltration of information.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-172, NIST SP 800-172r3)
 > "The process of embedding covert capabilities in information, systems, or system components to allow organizations to be alerted to the exfiltration of information."
 > Link: https://csrc.nist.gov/glossary/term/tainting

@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ict_ot_related_service_providers
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-161r1-upd1), any organization or individual providing services which may include authorized access to an ICT or OT system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-161r1-upd1)
 > "Any organization or individual providing services which may include authorized access to an ICT or OT system."
 > Link: https://csrc.nist.gov/glossary/term/ict_ot_related_service_providers

@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/breadth
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5), an attribute associated with an assessment method that addresses the scope or coverage of the assessment objects included with the assessment.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5)
 > "An attribute associated with an assessment method that addresses the scope or coverage of the assessment objects included with the assessment."
 > Link: https://csrc.nist.gov/glossary/term/breadth

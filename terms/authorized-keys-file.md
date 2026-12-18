@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/authorized_keys_file
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7966), the file associated with a specific account where one or more authorized keys and optional restrictions are stored. Each account for which public key authentication is allowed on an SSH server has a unique authorized keys file.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7966)
 > "The file associated with a specific account where one or more authorized keys and optional restrictions are stored. Each account for which public key authentication is allowed on an SSH server has a unique authorized keys file."
 > Link: https://csrc.nist.gov/glossary/term/authorized_keys_file

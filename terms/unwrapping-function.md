@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/unwrapping_function
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38F), the inverse of the wrapping function.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38F)
 > "The inverse of the wrapping function."
 > Link: https://csrc.nist.gov/glossary/term/unwrapping_function

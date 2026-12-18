@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cloud_provider
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8006), the entity (a person or an organization) responsible for making a service available to interested parties.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8006)
 > "The entity (a person or an organization) responsible for making a service available to interested parties"
 > Link: https://csrc.nist.gov/glossary/term/cloud_provider

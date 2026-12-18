@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/post_market_capability
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8228), a cybersecurity or privacy capability an organization selects, acquires, and deploys itself; any capability that is not pre-market.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8228)
 > "A cybersecurity or privacy capability an organization selects, acquires, and deploys itself; any capability that is not pre-market."
 > Link: https://csrc.nist.gov/glossary/term/post_market_capability

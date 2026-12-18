@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/risk_reserve
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8286), a types of management reserve where funding or labor hours are set aside and employed if a risk is triggered to ensure the opportunity is realized or threat is avoided.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8286)
 > "A types of management reserve where funding or labor hours are set aside and employed if a risk is triggered to ensure the opportunity is realized or threat is avoided."
 > Link: https://csrc.nist.gov/glossary/term/risk_reserve

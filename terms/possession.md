@@ -14,10 +14,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, possession is the holding, control, and ability to use information.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Possession is the holding, control, and ability to use information."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

@@ -26,10 +26,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, gaining direct knowledge of communicated data by monitoring and resolving a signal that is emitted by a system and that contains the data but is not intended to communicate the data. Per IETF RFC 4949 (Informational / Cross-reference), /threat action/ See: secondary definition under "interception".
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Gaining direct knowledge of communicated data by monitoring and resolving a signal that is emitted by a system and that contains the data but is not intended to communicate the data."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

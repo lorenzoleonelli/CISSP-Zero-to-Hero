@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/content_type
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-70 Rev. 4), the form of the checklist content in terms of the degree of automation and standardization. Examples include Prose, Automated, and SCAP Content.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-70 Rev. 4)
 > "The form of the checklist content in terms of the degree of automation and standardization. Examples include Prose, Automated, and SCAP Content."
 > Link: https://csrc.nist.gov/glossary/term/content_type

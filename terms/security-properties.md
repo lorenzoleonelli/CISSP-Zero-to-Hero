@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/security_properties
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56B Rev. 2), the security features (e.g., replay protection, or key confirmation) that a cryptographic scheme may, or may not, provide.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2)
 > "The security features (e.g., replay protection, or key confirmation) that a cryptographic scheme may, or may not, provide."
 > Link: https://csrc.nist.gov/glossary/term/security_properties

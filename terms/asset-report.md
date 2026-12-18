@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/asset_report
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7694), a collection of content (or link to content) about an asset.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7694)
 > "A collection of content (or link to content) about an asset."
 > Link: https://csrc.nist.gov/glossary/term/asset_report

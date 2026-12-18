@@ -63,10 +63,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/information_system_component
 ---
 
-## Summary
-Per NIST CSRC (FIPS 201-3), an element of a large system—such as an identity card, issuer, card reader, or identity verification support—within the PIV system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
 > "An element of a large system—such as an identity card, issuer, card reader, or identity verification support—within the PIV system."
 > Link: https://csrc.nist.gov/glossary/term/information_system_component

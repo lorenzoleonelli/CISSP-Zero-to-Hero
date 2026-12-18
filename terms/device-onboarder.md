@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/device_onboarder
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8350), the person or a proxy that is performing onboarding.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8350)
 > "The person or a proxy that is performing onboarding."
 > Link: https://csrc.nist.gov/glossary/term/device_onboarder

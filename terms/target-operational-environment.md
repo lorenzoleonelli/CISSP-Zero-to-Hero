@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/target_operational_environment
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-70 Rev. 4), the IT product’s operational environment, such as Standalone, Managed, or Custom (with description, such as Specialized Security-Limited Functionality, Legacy, or United States Government). Generally only applicable for security compliance/vulnerability checklists.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-70 Rev. 4)
 > "The IT product’s operational environment, such as Standalone, Managed, or Custom (with description, such as Specialized Security-Limited Functionality, Legacy, or United States Government). Generally only applicable for security compliance/vulnerability checklists."
 > Link: https://csrc.nist.gov/glossary/term/target_operational_environment

@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/data_segment
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38A), in the CFB mode, a sequence of bits whose length is a parameter that does not exceed the block size.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38A)
 > "In the CFB mode, a sequence of bits whose length is a parameter that does not exceed the block size."
 > Link: https://csrc.nist.gov/glossary/term/data_segment

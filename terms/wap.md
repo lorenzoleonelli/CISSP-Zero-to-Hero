@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/wap
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7250, NISTIR 7387), a standard that defines the way in which Internet communications and other advanced services are provided on wireless mobile devices.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7250, NISTIR 7387)
 > "A standard that defines the way in which Internet communications and other advanced services are provided on wireless mobile devices."
 > Link: https://csrc.nist.gov/glossary/term/wap

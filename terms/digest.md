@@ -24,10 +24,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-232), output of a hash function or XOF. Per IETF RFC 4949, see: message digest.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-232)
 > "Output of a hash function or XOF."
 > Link: https://csrc.nist.gov/glossary/term/digest

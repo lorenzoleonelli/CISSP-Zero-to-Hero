@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/web_services_security
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-95), a mechanism for incorporating security information into SOAP messages. WS-Security uses binary tokens for authentication, digital signatures for integrity, and content-level encryption for confidentiality.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-95)
 > "A mechanism for incorporating security information into SOAP messages. WS-Security uses binary tokens for authentication, digital signatures for integrity, and content-level encryption for confidentiality."
 > Link: https://csrc.nist.gov/glossary/term/web_services_security

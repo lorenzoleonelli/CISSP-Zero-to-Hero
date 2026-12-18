@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/approved_entropy_source
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90A Rev. 1), an entropy source that has been validated as conforming to [NIST SP 800-90B].
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90A Rev. 1)
 > "An entropy source that has been validated as conforming to [NIST SP 800-90B]."
 > Link: https://csrc.nist.gov/glossary/term/approved_entropy_source

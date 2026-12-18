@@ -36,10 +36,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per CISA, the measures that protect and defend information and information systems by ensuring their availability, integrity, and confidentiality. Per IETF RFC 4949 (Normative / Defined term), /U.S. Government/ "Measures that protect and defend information and information systems by ensuring their availability integrity, authentication, confidentiality, and non-repudiation. These measures include providing for restoration of information systems by incorporating protection, detection, and reaction capabilities." [C4009].
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The measures that protect and defend information and information systems by ensuring their availability, integrity, and confidentiality."
 > Link: https://www.cisa.gov/

@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/risk_governance
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-221), the process by which risk management evaluation, decisions, and actions are connected to enterprise strategy and objectives. Risk governance provides the transparency, responsibility, and accountability that enables managers to acceptably manage risk.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-221)
 > "The process by which risk management evaluation, decisions, and actions are connected to enterprise strategy and objectives. Risk governance provides the transparency, responsibility, and accountability that enables managers to acceptably manage risk."
 > Link: https://csrc.nist.gov/glossary/term/risk_governance

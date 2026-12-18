@@ -33,10 +33,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/shake256_256_m
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-208), sHA-256 hash function as specified in [3].
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-208)
 > "SHA-256 hash function as specified in [3]."
 > Link: https://csrc.nist.gov/glossary/term/sha_256_m

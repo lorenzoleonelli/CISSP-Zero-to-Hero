@@ -40,10 +40,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ci
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-128, NIST SP 800-53 Rev. 4), an aggregation of information system components that is designated for configuration management and treated as a single entity in the configuration management process.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-128, NIST SP 800-53 Rev. 4)
 > "An aggregation of information system components that is designated for configuration management and treated as a single entity in the configuration management process."
 > Link: https://csrc.nist.gov/glossary/term/ci

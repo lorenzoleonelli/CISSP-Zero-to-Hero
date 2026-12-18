@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/system_life_cycle
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), period that begins when a system is conceived and ends when the system is no longer available for use.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "Period that begins when a system is conceived and ends when the system is no longer available for use."
 > Link: https://csrc.nist.gov/glossary/term/system_life_cycle

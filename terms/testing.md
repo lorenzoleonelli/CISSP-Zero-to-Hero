@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/testing
 ---
 
-## Summary
-Per NIST CSRC (Cybersecurity Labeling for Consumer IoT Products), determination of one or more characteristics of an object of conformity assessment, according to a procedure.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (Cybersecurity Labeling for Consumer IoT Products)
 > "Determination of one or more characteristics of an object of conformity assessment, according to a procedure."
 > Link: https://csrc.nist.gov/glossary/term/testing

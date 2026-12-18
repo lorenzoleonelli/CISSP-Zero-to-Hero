@@ -52,10 +52,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/security_requirement
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53A Rev. 5, NIST SP 800-53 Rev. 5, NIST SP 800-53B), a requirement levied on an information system or an organization that is derived from applicable laws, executive orders, directives, regulations, policies, standards, procedures, or mission/business needs to ensure the confidentiality, integrity, and availability of information that is being processed, stored, or transmitted.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53A Rev. 5, NIST SP 800-53 Rev. 5, NIST SP 800-53B)
 > "A requirement levied on an information system or an organization that is derived from applicable laws, executive orders, directives, regulations, policies, standards, procedures, or mission/business needs to ensure the confidentiality, integrity, and availability of information that is being processed, stored, or transmitted."
 > Link: https://csrc.nist.gov/glossary/term/security_requirement

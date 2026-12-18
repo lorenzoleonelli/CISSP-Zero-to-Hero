@@ -28,10 +28,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, a cryptographic key that is divided into two or more separate data items that individually convey no knowledge of the whole key that results from combining the items. Per IETF RFC 4949 (Informational / Cross-reference), a cryptographic key that is generated and distributed as two or more separate data items that individually convey no knowledge of the whole key that results from combining the items. (See: dual control, split knowledge.).
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A cryptographic key that is divided into two or more separate data items that individually convey no knowledge of the whole key that results from combining the items."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

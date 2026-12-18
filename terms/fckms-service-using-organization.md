@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/fckms_service_using_organization
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), a Federal organization or contractor that has selected an FCKMS service provider to provide key-management services.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "A Federal organization or contractor that has selected an FCKMS service provider to provide key-management services."
 > Link: https://csrc.nist.gov/glossary/term/fckms_service_using_organization

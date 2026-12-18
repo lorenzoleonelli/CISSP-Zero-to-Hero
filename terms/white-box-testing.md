@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/white_box_testing
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-137, NIST SP 800-53A Rev. 4), a test methodology that assumes explicit and substantial knowledge of the internal structure and implementation detail of the assessment object. Also known as white box testing.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-137, NIST SP 800-53A Rev. 4)
 > "A test methodology that assumes explicit and substantial knowledge of the internal structure and implementation detail of the assessment object. Also known as white box testing."
 > Link: https://csrc.nist.gov/glossary/term/white_box_testing

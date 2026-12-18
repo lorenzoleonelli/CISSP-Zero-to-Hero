@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/hardware_enabled_security
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8320), security with its basis in the hardware platform.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8320)
 > "Security with its basis in the hardware platform."
 > Link: https://csrc.nist.gov/glossary/term/hardware_enabled_security

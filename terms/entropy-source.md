@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/entropy_source
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8427), the combination of a noise source, health tests, and optional conditioning component that produce bitstrings containing entropy.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8427)
 > "The combination of a noise source, health tests, and optional conditioning component that produce bitstrings containing entropy."
 > Link: https://csrc.nist.gov/glossary/term/entropy_source

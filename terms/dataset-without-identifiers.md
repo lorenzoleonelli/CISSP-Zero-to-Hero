@@ -13,10 +13,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/dataset_without_identifiers
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-188), a dataset that does not contain direct identifiers.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-188)
 > "A dataset that does not contain direct identifiers."
 > Link: https://csrc.nist.gov/glossary/term/dataset_without_identifiers

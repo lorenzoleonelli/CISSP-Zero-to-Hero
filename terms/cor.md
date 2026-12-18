@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cor
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), the entity that keeps records of accountable COMSEC material held by COMSEC accounts subject to its oversight.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "The entity that keeps records of accountable COMSEC material held by COMSEC accounts subject to its oversight."
 > Link: https://csrc.nist.gov/glossary/term/cor

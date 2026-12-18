@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/satisfaction
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8040), freedom from discomfort, and positive attitudes towards the use of the product.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8040)
 > "Freedom from discomfort, and positive attitudes towards the use of the product."
 > Link: https://csrc.nist.gov/glossary/term/satisfaction

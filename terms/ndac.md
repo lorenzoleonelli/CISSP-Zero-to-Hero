@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ndac
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), see mandatory access control (MAC).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "See mandatory access control (MAC)."
 > Link: https://csrc.nist.gov/glossary/term/ndac

@@ -31,10 +31,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/data_mining
 ---
 
-## Summary
-Per SANS, data Mining is a technique used to analyze existing information, usually with the intention of pursuing new avenues to pursue business. Per CISA, the process or techniques used to analyze large sets of existing information to discover previously unrevealed patterns or correlations. Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 5, NIST SP 800-53 Rev. 4), an analytical process that attempts to find correlations or patterns in large data sets for the purpose of data or knowledge discovery.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Data Mining is a technique used to analyze existing information, usually with the intention of pursuing new avenues to pursue business."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/integrity_verification
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), obtaining assurance that information has not been altered in an unauthorized manner since it was created, transmitted or stored.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "Obtaining assurance that information has not been altered in an unauthorized manner since it was created, transmitted or stored."
 > Link: https://csrc.nist.gov/glossary/term/integrity_verification

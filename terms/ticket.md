@@ -31,10 +31,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per CISA, in access control, data that authenticates the identity of a client or a service and, together with a temporary encryption key (a session key), forms a credential. Per IETF RFC 4949 (Informational / Cross-reference), synonym for "capability token". Tutorial: A ticket is usually granted by a centralized access control server (ticket-granting agent) to authorize access to a system resource for a limited time. Tickets can be implemented with either symmetric cryptography (see: Kerberos) or asymmetric cryptography (see: attribute certificate).
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "In access control, data that authenticates the identity of a client or a service and, together with a temporary encryption key (a session key), forms a credential."
 > Link: https://www.cisa.gov/

@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/lagging_indicator
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-55v1), a metric that tracks the outcome of events or trends.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-55v1)
 > "A metric that tracks the outcome of events or trends."
 > Link: https://csrc.nist.gov/glossary/term/lagging_indicator

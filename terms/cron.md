@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, cron is a Unix application that runs jobs for users and administrators at scheduled times of the day.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Cron is a Unix application that runs jobs for users and administrators at scheduled times of the day."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

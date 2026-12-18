@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/fresh_random_value
 ---
 
-## Summary
-Per NIST CSRC (FIPS 203), an output that was produced by a random bit generator and has not been previously used.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 203)
 > "An output that was produced by a random bit generator and has not been previously used."
 > Link: https://csrc.nist.gov/glossary/term/fresh_random_value

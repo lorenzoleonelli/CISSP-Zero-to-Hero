@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/network_time_protocol
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), used in networks of all types and sizes for time synchronization of servers, workstations, and other networked equipment.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "Used in networks of all types and sizes for time synchronization of servers, workstations, and other networked equipment."
 > Link: https://csrc.nist.gov/glossary/term/network_time_protocol

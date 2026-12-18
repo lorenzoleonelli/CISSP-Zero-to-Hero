@@ -23,10 +23,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), a computer system in which the operating system and application system software and files have been freshly installed from trusted software distribution media. (Compare: secure state.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "A computer system in which the operating system and application system software and files have been freshly installed from trusted software distribution media. (Compare: secure state.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

@@ -27,10 +27,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ps
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-171 Rev. 2, NIST SP 800-172, NIST SP 800-172A, NIST SP 800-171r3, NIST SP 800-172r3), the discipline of assessing the conduct, integrity, judgment, loyalty, reliability, and stability of individuals for duties and responsibilities requiring trustworthiness.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-171 Rev. 2, NIST SP 800-172, NIST SP 800-172A, NIST SP 800-171r3, NIST SP 800-172r3)
 > "The discipline of assessing the conduct, integrity, judgment, loyalty, reliability, and stability of individuals for duties and responsibilities requiring trustworthiness."
 > Link: https://csrc.nist.gov/glossary/term/ps

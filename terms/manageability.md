@@ -10,7 +10,7 @@ related_terms:
 - deletion
 - disclosure
 - personal-information
-- information
+- personal-identifying-information-personally-identifiable-information-pii
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -38,10 +38,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/manageability
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-50r1), providing the capability for the granular administration of data, including alteration, deletion, and selective disclosure.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-50r1)
 > "Providing the capability for the granular administration of data, including alteration, deletion, and selective disclosure."
 > Link: https://csrc.nist.gov/glossary/term/manageability
@@ -75,4 +71,4 @@ Per NIST CSRC (NIST SP 800-50r1), providing the capability for the granular admi
 - [deletion](deletion.md)
 - [disclosure](disclosure.md)
 - [personal-information](personal-information.md)
-- [information](information.md)
+- [personal-identifying-information-personally-identifiable-information-pii](personal-identifying-information-personally-identifiable-information-pii.md)

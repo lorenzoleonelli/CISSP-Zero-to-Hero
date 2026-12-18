@@ -36,10 +36,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/information_security_policy
 ---
 
-## Summary
-Per CISA, an aggregate of directives, regulations, rules, and practices that prescribe how an organization manages, protects, and distributes information. Per NIST CSRC (NIST SP 800-12 Rev. 1, NIST SP 800-128, NIST SP 800-18 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-53 Rev. 4, NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5), aggregate of directives, regulations, rules, and practices that prescribes how an organization manages, protects, and distributes information.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "An aggregate of directives, regulations, rules, and practices that prescribe how an organization manages, protects, and distributes information."
 > Link: https://www.cisa.gov/

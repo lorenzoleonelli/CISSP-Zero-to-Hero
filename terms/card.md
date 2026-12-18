@@ -28,10 +28,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-12b, NIST SP 800-73-4, NIST SP 800-73pt1-5, NIST SP 800-73pt2-5, NIST SP 800-73pt3-5), an integrated circuit card. Per IETF RFC 4949, see: cryptographic card, FORTEZZA, payment card, PC card, smart card, token.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-12b, NIST SP 800-73-4, NIST SP 800-73pt1-5, NIST SP 800-73pt2-5, NIST SP 800-73pt3-5)
 > "An integrated circuit card."
 > Link: https://csrc.nist.gov/glossary/term/card

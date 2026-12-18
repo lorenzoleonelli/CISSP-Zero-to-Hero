@@ -14,10 +14,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a shared, immersive, persistent, 3D virtual space where humans experience life in ways they could not in the physical world.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A shared, immersive, persistent, 3D virtual space where humans experience life in ways they could not in the physical world"
 > Link: https://www.cisa.gov/

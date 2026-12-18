@@ -88,10 +88,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-137, NIST SP 1800-21B), the process of identifying risks to organizational operations (including mission, functions, image, reputation), organizational assets, individuals, other organizations, and the Nation, resulting from the operation of an information system. Part of risk management, incorporates threat and vulnerability analyses, and considers mitigations provided by security controls planned or in place. Synonymous with risk analysis. Per IETF RFC 4949 (Informational / Cross-reference), see: registration authority.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-137, NIST SP 1800-21B)
 > "The process of identifying risks to organizational operations (including mission, functions, image, reputation), organizational assets, individuals, other organizations, and the Nation, resulting from the operation of an information system. Part of risk management, incorporates threat and vulnerability analyses, and considers mitigations provided by security controls planned or in place. Synonymous with risk analysis."
 > Link: https://csrc.nist.gov/glossary/term/ra

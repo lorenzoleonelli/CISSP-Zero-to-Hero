@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/system_related_privacy_risk
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53A Rev. 5), those risks that arise from the likelihood that a given operation the system is taking when processing PII could create an adverse effect on individuals—and the potential impact on individuals.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53A Rev. 5)
 > "Those risks that arise from the likelihood that a given operation the system is taking when processing PII could create an adverse effect on individuals—and the potential impact on individuals."
 > Link: https://csrc.nist.gov/glossary/term/system_related_privacy_risk

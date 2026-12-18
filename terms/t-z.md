@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, t1, T3 A digital circuit using TDM (Time-Division Multiplexing).
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "T1, T3 A digital circuit using TDM (Time-Division Multiplexing)."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

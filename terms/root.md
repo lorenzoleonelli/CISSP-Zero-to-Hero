@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, root is the name of the administrator account in Unix systems.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Root is the name of the administrator account in Unix systems."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

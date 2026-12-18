@@ -41,10 +41,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/collision
 ---
 
-## Summary
-Per SANS, a collision occurs when multiple systems transmit simultaneously on the same wire. Per NIST CSRC (NIST IR 8459), for a given function, a pair of distinct input values that yield the same output value.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A collision occurs when multiple systems transmit simultaneously on the same wire."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

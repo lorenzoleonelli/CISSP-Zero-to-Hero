@@ -167,10 +167,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per CISA, authenticate is the critical process of verifying the identity of a user, device, or system before granting access to resources. It acts as the first line of defense against unauthorized access by requiring proof - such as passwords, biometric scans, or tokens - ensuring that only legitimate users enter. Per NIST CSRC (FIPS 201-3), the process of establishing confidence of authenticity; in this case, the validity of a person’s identity and an authenticator (e.g., PIV Card or derived PIV credential). Per IETF RFC 4949 (Informational / Cross-reference), verify (i.e., establish the truth of) an attribute value claimed by or for a system entity or system resource. (See: authentication, validate vs. verify, "relationship between data integrity service and authentication services" under "data integrity service".) Deprecated Usage: In general English usage, this term is used with the meaning "to prove genuine" (e.g., an art expert authenticates a Michelangelo painting); but IDOCs should restrict usage as follows: - IDOCs SHOULD NOT use this term to refer to proving or checking that data has not been changed, destroyed, or lost in an unauthorized or accidental manner. Instead, use "verify". - IDOCs SHOULD NOT use this term to refer to proving the truth or accuracy of a fact or value such as a digital signature. Instead, use "verify". - IDOCs SHOULD NOT use this term to refer to establishing the soundness or correctness of a construct, such as a digital certificate. Instead, use "validate".
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Authenticate is the critical process of verifying the identity of a user, device, or system before granting access to resources. It acts as the first line of defense against unauthorized access by requiring proof - such as passwords, biometric scans, or tokens - ensuring that only legitimate users enter"
 > Link: https://www.cisa.gov/

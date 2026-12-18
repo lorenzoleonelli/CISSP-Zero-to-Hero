@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/otherinput
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56B Rev. 2), other information for key derivation; a bit string.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2)
 > "Other information for key derivation; a bit string."
 > Link: https://csrc.nist.gov/glossary/term/otherinput

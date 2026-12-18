@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/csf_organizational_profile
 ---
 
-## Summary
-Per NIST CSRC (NIST Cybersecurity Framework 2.0), a mechanism for describing an organization’s current and/or target cybersecurity posture in terms of the CSF Core’s outcomes.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST Cybersecurity Framework 2.0)
 > "A mechanism for describing an organization’s current and/or target cybersecurity posture in terms of the CSF Core’s outcomes."
 > Link: https://csrc.nist.gov/glossary/term/csf_organizational_profile

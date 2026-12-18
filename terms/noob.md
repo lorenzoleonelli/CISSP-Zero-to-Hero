@@ -16,10 +16,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a person who is inexperienced in a particular sphere or activity, especially as related to computing.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A person who is inexperienced in a particular sphere or activity, especially as related to computing"
 > Link: https://www.cisa.gov/

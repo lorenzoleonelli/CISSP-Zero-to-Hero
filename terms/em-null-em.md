@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/null_symbol
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56A Rev. 2), the empty bit string.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56A Rev. 2)
 > "The empty bit string"
 > Link: https://csrc.nist.gov/glossary/term/null_symbol

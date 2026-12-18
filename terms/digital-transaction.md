@@ -32,10 +32,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/digital_transaction
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4), a discrete digital event between a user and a system that supports a business or programmatic purpose.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
 > "A discrete digital event between a user and a system that supports a business or programmatic purpose."
 > Link: https://csrc.nist.gov/glossary/term/digital_transaction

@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/non_technology_based_input_product
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8183 Rev. 1), manufactured component parts or materials used in the organization manufacturing process that do not incorporate information technology and are provided by third-parties.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8183 Rev. 1)
 > "Manufactured component parts or materials used in the organization manufacturing process that do not incorporate information technology and are provided by third-parties."
 > Link: https://csrc.nist.gov/glossary/term/non_technology_based_input_product

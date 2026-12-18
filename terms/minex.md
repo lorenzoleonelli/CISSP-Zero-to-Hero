@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/minex
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-76-2), minutia Exchange – the NIST program supporting minutia-based biometrics.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-76-2)
 > "Minutia Exchange – the NIST program supporting minutia-based biometrics"
 > Link: https://csrc.nist.gov/glossary/term/minex

@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/examination
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-101 Rev. 1), a technical review that makes the evidence visible and suitable for analysis; as well as tests performed on the evidence to determine the presence or absence of specific data.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1)
 > "A technical review that makes the evidence visible and suitable for analysis; as well as tests performed on the evidence to determine the presence or absence of specific data."
 > Link: https://csrc.nist.gov/glossary/term/examination

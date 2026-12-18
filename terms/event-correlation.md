@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/event_correlation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-92), see “Event Correlation”.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-92)
 > "See “Event Correlation”."
 > Link: https://csrc.nist.gov/glossary/term/event_correlation

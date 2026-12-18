@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/shadow_stack
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8320), a parallel hardware stack that applications can utilize to store a copy of return addresses that are checked against the normal program stack on return operations.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8320)
 > "A parallel hardware stack that applications can utilize to store a copy of return addresses that are checked against the normal program stack on return operations."
 > Link: https://csrc.nist.gov/glossary/term/shadow_stack

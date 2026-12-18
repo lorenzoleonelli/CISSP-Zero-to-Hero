@@ -16,10 +16,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, a hop is each exchange with a gateway a packet takes on its way to the destination.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A hop is each exchange with a gateway a packet takes on its way to the destination."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

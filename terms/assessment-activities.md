@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/assessment_activities
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), an assessment object that includes specific protection related pursuits or actions supporting an information system that involve people (e.g., conducting system backup operations, monitoring network traffic).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "An assessment object that includes specific protection related pursuits or actions supporting an information system that involve people (e.g., conducting system backup operations, monitoring network traffic)."
 > Link: https://csrc.nist.gov/glossary/term/assessment_activities

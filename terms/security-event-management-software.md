@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/security_event_management_software
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-86), software that imports security event information from multiple data sources, normalizes the data, and correlates events among the data sources.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
 > "Software that imports security event information from multiple data sources, normalizes the data, and correlates events among the data sources."
 > Link: https://csrc.nist.gov/glossary/term/security_event_management_software

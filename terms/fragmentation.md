@@ -17,10 +17,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, the process of storing a data file in several "chunks" or fragments rather than in a single contiguous sequence of bits in one place on the storage medium.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "The process of storing a data file in several "chunks" or fragments rather than in a single contiguous sequence of bits in one place on the storage medium."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

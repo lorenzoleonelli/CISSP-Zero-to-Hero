@@ -27,10 +27,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/deactivated_state
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), a lifecycle state of a key whereby the key is no longer to be used for applying cryptographic protection. Processing already protected information may still be performed.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "A lifecycle state of a key whereby the key is no longer to be used for applying cryptographic protection. Processing already protected information may still be performed."
 > Link: https://csrc.nist.gov/glossary/term/deactivated_state

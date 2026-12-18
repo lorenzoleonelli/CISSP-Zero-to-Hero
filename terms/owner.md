@@ -65,10 +65,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/owner
 ---
 
-## Summary
-Per NIST CSRC (FIPS 186-5), a key pair owner is the entity authorized to use the private key of a key pair.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 186-5)
 > "A key pair owner is the entity authorized to use the private key of a key pair."
 > Link: https://csrc.nist.gov/glossary/term/owner

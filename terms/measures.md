@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/measures
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-55v1, NIST SP 800-55v2), quantifiable and objective values that result from measurement.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-55v1, NIST SP 800-55v2)
 > "Quantifiable and objective values that result from measurement."
 > Link: https://csrc.nist.gov/glossary/term/measures

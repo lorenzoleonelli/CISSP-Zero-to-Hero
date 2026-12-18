@@ -20,10 +20,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Normative / Defined term), the trust anchor that is superior to all other trust anchors in a particular system or context. (See: trust anchor, top CA.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
 > "The trust anchor that is superior to all other trust anchors in a particular system or context. (See: trust anchor, top CA.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

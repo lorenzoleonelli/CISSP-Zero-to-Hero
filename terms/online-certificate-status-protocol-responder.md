@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/online_certificate_status_protocol_responder
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 2 Rev.1), a PKI entity that verifies the revocation status of certificates following the Online Certificate Status Protocol (specified in RFC 6960).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
 > "A PKI entity that verifies the revocation status of certificates following the Online Certificate Status Protocol (specified in RFC 6960)."
 > Link: https://csrc.nist.gov/glossary/term/online_certificate_status_protocol_responder

@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/destroyed_state
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), a lifecycle state of a key whereby the key is no longer available and cannot be reconstructed.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "A lifecycle state of a key whereby the key is no longer available and cannot be reconstructed."
 > Link: https://csrc.nist.gov/glossary/term/destroyed_state

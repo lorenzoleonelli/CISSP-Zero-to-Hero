@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/regrader
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), a trusted process explicitly authorized to re-classify and re-label data in accordance with a defined policy exception. Untrusted /Unauthorized processes are such actions by the security policy.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "A trusted process explicitly authorized to re-classify and re-label data in accordance with a defined policy exception. Untrusted /Unauthorized processes are such actions by the security policy."
 > Link: https://csrc.nist.gov/glossary/term/regrader

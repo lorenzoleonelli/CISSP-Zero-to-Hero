@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/final_checklist
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-70 Rev. 4), a checklist that has completed public review, has had all issues addressed by the checklist developer and NIST, and has been approved by NIST for listing on the repository.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-70 Rev. 4)
 > "A checklist that has completed public review, has had all issues addressed by the checklist developer and NIST, and has been approved by NIST for listing on the repository."
 > Link: https://csrc.nist.gov/glossary/term/final_checklist

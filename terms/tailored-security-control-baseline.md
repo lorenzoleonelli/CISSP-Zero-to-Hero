@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/tailored_security_control_baseline
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39, NIST SP 800-53A Rev. 4), a set of security controls resulting from the application of tailoring guidance to the security control baseline. See Tailoring.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39, NIST SP 800-53A Rev. 4)
 > "A set of security controls resulting from the application of tailoring guidance to the security control baseline. See Tailoring."
 > Link: https://csrc.nist.gov/glossary/term/tailored_security_control_baseline

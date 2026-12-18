@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ws
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3), a computer used for tasks such as programming, engineering, and design.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3)
 > "A computer used for tasks such as programming, engineering, and design."
 > Link: https://csrc.nist.gov/glossary/term/ws

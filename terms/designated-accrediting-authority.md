@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/designated_accrediting_authority
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), synonymous with designated accrediting authority (DAA).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "Synonymous with designated accrediting authority (DAA)."
 > Link: https://csrc.nist.gov/glossary/term/designated_accrediting_authority

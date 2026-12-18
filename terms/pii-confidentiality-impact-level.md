@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/pii_confidentiality_impact_level
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-122), the PII confidentiality impact level—low, moderate, or high— indicates the potential harm that could result to the subject individuals and/or the organization if PII were inappropriately accessed, used, or disclosed.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-122)
 > "The PII confidentiality impact level—low, moderate, or high— indicates the potential harm that could result to the subject individuals and/or the organization if PII were inappropriately accessed, used, or disclosed."
 > Link: https://csrc.nist.gov/glossary/term/pii_confidentiality_impact_level

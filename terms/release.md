@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/release
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7695), a collection of new and/or changed configuration items which are tested and introduced into a production environment together.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7695)
 > "A collection of new and/or changed configuration items which are tested and introduced into a production environment together."
 > Link: https://csrc.nist.gov/glossary/term/release

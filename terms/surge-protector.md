@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/surge_protector
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7621 Rev. 1), a device designed to protect electrical devices from voltage spikes or dips.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7621 Rev. 1)
 > "A device designed to protect electrical devices from voltage spikes or dips."
 > Link: https://csrc.nist.gov/glossary/term/surge_protector

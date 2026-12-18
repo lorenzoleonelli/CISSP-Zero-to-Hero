@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/jwt
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8301), a data exchange format made of a header, payload, and signature where the header and the payload take the form of JSON objects. They are encoded and concatenated with the aggregate being signed to generate a signature.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8301)
 > "A data exchange format made of a header, payload, and signature where the header and the payload take the form of JSON objects. They are encoded and concatenated with the aggregate being signed to generate a signature."
 > Link: https://csrc.nist.gov/glossary/term/jwt

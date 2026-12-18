@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/hybrid_security_control
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-137, NIST SP 800-37 Rev. 1), a security control that is implemented in an information system in part as a common control and in part as a system-specific control. See Common Control and System-Specific Security Control.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-137, NIST SP 800-37 Rev. 1)
 > "A security control that is implemented in an information system in part as a common control and in part as a system-specific control. See Common Control and System-Specific Security Control."
 > Link: https://csrc.nist.gov/glossary/term/hybrid_security_control

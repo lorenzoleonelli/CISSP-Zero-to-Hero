@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/constraints
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), limitation on the system, its design, its implementation, or the process used to develop or modify a system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "Limitation on the system, its design, its implementation, or the process used to develop or modify a system."
 > Link: https://csrc.nist.gov/glossary/term/constraints

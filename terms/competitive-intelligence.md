@@ -14,10 +14,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, competitive Intelligence is espionage using legal, or at least not obviously illegal, means.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Competitive Intelligence is espionage using legal, or at least not obviously illegal, means."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

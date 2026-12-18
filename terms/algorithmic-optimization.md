@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/algorithmic_optimization
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8286B-upd1), the application of mathematical formulae to calculate the aggregate cost-benefit to the enterprise, given the estimated costs, in a purely mechanical approach.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8286B-upd1)
 > "The application of mathematical formulae to calculate the aggregate cost-benefit to the enterprise, given the estimated costs, in a purely mechanical approach."
 > Link: https://csrc.nist.gov/glossary/term/algorithmic_optimization

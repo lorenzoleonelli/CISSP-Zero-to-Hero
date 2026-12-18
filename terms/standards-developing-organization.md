@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/standards_developing_organization
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8074 Vol. 2), any organization that develops and approves standards using various methods to establish consensus among its participants. Such organizations may be: accredited, such as ANSI -accredited IEEE; international treaty based, such as the ITU- T; private sector based, such as ISO/IEC; an international consortium, such as OASIS or IETF; or a government agency.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8074 Vol. 2)
 > "any organization that develops and approves standards using various methods to establish consensus among its participants. Such organizations may be: accredited, such as ANSI -accredited IEEE; international treaty based, such as the ITU- T; private sector based, such as ISO/IEC; an international consortium, such as OASIS or IETF; or a government agency."
 > Link: https://csrc.nist.gov/glossary/term/standards_developing_organization

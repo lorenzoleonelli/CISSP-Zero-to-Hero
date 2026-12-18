@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/exercise_director
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-84), a person responsible for all aspects of an exercise, including staffing, development, conduct, and logistics.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-84)
 > "A person responsible for all aspects of an exercise, including staffing, development, conduct, and logistics."
 > Link: https://csrc.nist.gov/glossary/term/exercise_director

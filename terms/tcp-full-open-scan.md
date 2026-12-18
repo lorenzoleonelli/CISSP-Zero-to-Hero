@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, tCP Full Open scans check each port by performing a full three-way handshake on each port to determine if it was open.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "TCP Full Open scans check each port by performing a full three-way handshake on each port to determine if it was open."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

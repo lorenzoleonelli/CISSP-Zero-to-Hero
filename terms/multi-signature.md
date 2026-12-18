@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/multi_signature
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8301), a cryptographic signature scheme where the process of signing information (e.g., a transaction) is distributed among multiple private keys.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8301)
 > "A cryptographic signature scheme where the process of signing information (e.g., a transaction) is distributed among multiple private keys."
 > Link: https://csrc.nist.gov/glossary/term/multi_signature

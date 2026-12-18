@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/high_availability
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-113), a failover feature to ensure availability during device or component interruptions.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-113)
 > "A failover feature to ensure availability during device or component interruptions."
 > Link: https://csrc.nist.gov/glossary/term/high_availability

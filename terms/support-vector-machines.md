@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/support_vector_machines
 ---
 
-## Summary
-Per NIST CSRC (NIST AI 100-2e2025), models that implement a decision function in the form of a hy­perplane that serves to separate (i.e., classify) observations that belong to one class from another based on patterns of information about those observations (i.e., features).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > "Models that implement a decision function in the form of a hy­perplane that serves to separate (i.e., classify) observations that belong to one class from another based on patterns of information about those observations (i.e., features)."
 > Link: https://csrc.nist.gov/glossary/term/support_vector_machines

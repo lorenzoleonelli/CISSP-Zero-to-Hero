@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ui
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), the physical or logical means by which users interact with a system, device or process.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "The physical or logical means by which users interact with a system, device or process."
 > Link: https://csrc.nist.gov/glossary/term/ui

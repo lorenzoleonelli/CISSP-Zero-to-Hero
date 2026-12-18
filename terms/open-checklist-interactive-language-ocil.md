@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/open_checklist_interactive_language
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-128), sCAP language for expressing security checks that cannot be evaluated without some human interaction or feedback.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-128)
 > "SCAP language for expressing security checks that cannot be evaluated without some human interaction or feedback."
 > Link: https://csrc.nist.gov/glossary/term/open_checklist_interactive_language

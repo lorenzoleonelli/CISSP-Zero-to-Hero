@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/accounting_number
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), a number assigned to an individual item of COMSEC material at its point of origin to facilitate its handling and accounting.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "A number assigned to an individual item of COMSEC material at its point of origin to facilitate its handling and accounting."
 > Link: https://csrc.nist.gov/glossary/term/accounting_number

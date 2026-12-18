@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/non_vendor_directed
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7511 Rev. 4), this term is used to indicate that any sample chosen for testing is selected by the testing laboratory without the input or knowledge of the product vendor.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7511 Rev. 4)
 > "This term is used to indicate that any sample chosen for testing is selected by the testing laboratory without the input or knowledge of the product vendor."
 > Link: https://csrc.nist.gov/glossary/term/non_vendor_directed

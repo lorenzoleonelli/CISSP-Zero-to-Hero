@@ -27,10 +27,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), see: The Exponential Encryption System.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "See: The Exponential Encryption System."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

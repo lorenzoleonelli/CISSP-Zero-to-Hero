@@ -16,10 +16,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, windump is a freeware tool for Windows that is a protocol analyzer that can monitor network traffic on a wire.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Windump is a freeware tool for Windows that is a protocol analyzer that can monitor network traffic on a wire."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

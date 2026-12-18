@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/obligation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-95), an operation specified in a policy or policy set that should be performed by the PEP in conjunction with the enforcement of an authorization decision.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-95)
 > "An operation specified in a policy or policy set that should be performed by the PEP in conjunction with the enforcement of an authorization decision."
 > Link: https://csrc.nist.gov/glossary/term/obligation

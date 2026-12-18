@@ -17,10 +17,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, a program policy is a high-level policy that sets the overall tone of an organization's security approach.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A program policy is a high-level policy that sets the overall tone of an organization's security approach."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

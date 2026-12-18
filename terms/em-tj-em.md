@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/t_sub_j
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38A), the jth counter block.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38A)
 > "The jth counter block."
 > Link: https://csrc.nist.gov/glossary/term/t_sub_j

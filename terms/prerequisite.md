@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/prerequisite
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38F), a required input to an algorithm that has been established prior to the invocation of the algorithm.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38F)
 > "A required input to an algorithm that has been established prior to the invocation of the algorithm."
 > Link: https://csrc.nist.gov/glossary/term/prerequisite

@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/architecture_design_principles
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7497), best practices derived from large-scale information-sharing implementations that serve as the overall guidance for building security and privacy services for HIEs.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7497)
 > "Best practices derived from large-scale information-sharing implementations that serve as the overall guidance for building security and privacy services for HIEs."
 > Link: https://csrc.nist.gov/glossary/term/architecture_design_principles

@@ -41,10 +41,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/resource
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-162), an entity to be protected from unauthorized use.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-162)
 > "An entity to be protected from unauthorized use."
 > Link: https://csrc.nist.gov/glossary/term/resource

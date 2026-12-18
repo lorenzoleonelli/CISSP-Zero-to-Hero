@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/menezes_qu_vanstone
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56A Rev. 2), the Menezes-Qu-Vanstone key-agreement primitive.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56A Rev. 2)
 > "The Menezes-Qu-Vanstone key-agreement primitive."
 > Link: https://csrc.nist.gov/glossary/term/menezes_qu_vanstone

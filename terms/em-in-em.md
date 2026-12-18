@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/input_block_n
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-20), block of data representing the Input Block n.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-20)
 > "Block of data representing the Input Block n"
 > Link: https://csrc.nist.gov/glossary/term/input_block_n

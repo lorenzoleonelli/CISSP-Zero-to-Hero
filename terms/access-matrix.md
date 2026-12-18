@@ -14,10 +14,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, an Access Matrix uses rows to represent subjects and columns to represent objects with privileges listed in each cell.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "An Access Matrix uses rows to represent subjects and columns to represent objects with privileges listed in each cell."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

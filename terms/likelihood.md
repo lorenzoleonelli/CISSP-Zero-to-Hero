@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/likelihood
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-161), a weighted factor based on a subjective analysis of the probability that a given threat is capable of exploiting a given vulnerability.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-161)
 > "A weighted factor based on a subjective analysis of the probability that a given threat is capable of exploiting a given vulnerability"
 > Link: https://csrc.nist.gov/glossary/term/likelihood

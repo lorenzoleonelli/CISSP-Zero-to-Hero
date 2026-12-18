@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/comsec_training
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), teaching of skills relating to COMSEC accounting and the use of COMSEC aids.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Teaching of skills relating to COMSEC accounting and the use of COMSEC aids."
 > Link: https://csrc.nist.gov/glossary/term/comsec_training

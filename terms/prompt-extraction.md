@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/prompt_extraction
 ---
 
-## Summary
-Per NIST CSRC (NIST AI 100-2e2025), an attack that tries to divulge the system prompt or other information in the context of a large language model that would normally be hidden from a user.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > "An attack that tries to divulge the system prompt or other information in the context of a large language model that would normally be hidden from a user."
 > Link: https://csrc.nist.gov/glossary/term/prompt_extraction

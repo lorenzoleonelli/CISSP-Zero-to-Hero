@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/sentences_formal
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), the entire set of sentences that can be created or recognized as being valid using the formal syntax specifications of a formal language.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "The entire set of sentences that can be created or recognized as being valid using the formal syntax specifications of a formal language."
 > Link: https://csrc.nist.gov/glossary/term/sentences_formal

@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/free_and_open_source_software
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), software that is liberally licensed to grant users the right to use, copy, study, change, and improve its design through the availability of its source code. In the context of free and open source software, free refers to the freedom to copy and reuse the software. FOSS is an inclusive term that covers both free software and open source software.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "Software that is liberally licensed to grant users the right to use, copy, study, change, and improve its design through the availability of its source code. In the context of free and open source software, free refers to the freedom to copy and reuse the software. FOSS is an inclusive term that covers both free software and open source software."
 > Link: https://csrc.nist.gov/glossary/term/free_and_open_source_software

@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/authentication_assurance_level
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), a category that describes the strength of the authentication process.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
 > "A category that describes the strength of the authentication process."
 > Link: https://csrc.nist.gov/glossary/term/authentication_assurance_level

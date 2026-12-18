@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/acm
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-192), implementations of formal AC policy such as AC model. Access control mechanisms can be designed to adhere to the properties of the model by machine implementation using protocols, architecture, or formal languages such as program code.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-192)
 > "Implementations of formal AC policy such as AC model. Access control mechanisms can be designed to adhere to the properties of the model by machine implementation using protocols, architecture, or formal languages such as program code."
 > Link: https://csrc.nist.gov/glossary/term/acm

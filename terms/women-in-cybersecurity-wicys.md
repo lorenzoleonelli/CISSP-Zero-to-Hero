@@ -17,10 +17,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, women make up a growing yet underrepresented part of the cybersecurity workforce, facing a global industry gap estimated at 4 million open roles.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Women make up a growing yet underrepresented part of the cybersecurity workforce, facing a global industry gap estimated at 4 million open roles."
 > Link: https://www.cisa.gov/

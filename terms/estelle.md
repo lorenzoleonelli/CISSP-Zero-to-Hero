@@ -16,10 +16,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Normative / Defined term), a language (ISO 9074-1989) for formal specification of computer network protocols.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
 > "A language (ISO 9074-1989) for formal specification of computer network protocols."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

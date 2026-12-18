@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cald
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), a process that is responsible for receiving audit and log events from system components, syntactically and semantically filtering the audit/log events, and dispatching to the appropriate processes for storage, remote transfer, performance analysis, and system monitoring and remediation.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "A process that is responsible for receiving audit and log events from system components, syntactically and semantically filtering the audit/log events, and dispatching to the appropriate processes for storage, remote transfer, performance analysis, and system monitoring and remediation."
 > Link: https://csrc.nist.gov/glossary/term/cald

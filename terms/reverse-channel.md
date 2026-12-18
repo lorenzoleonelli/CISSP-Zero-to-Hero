@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/reverse_channel
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-98), see back channel.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-98)
 > "See back channel"
 > Link: https://csrc.nist.gov/glossary/term/reverse_channel

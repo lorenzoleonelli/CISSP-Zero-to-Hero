@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/risk_aggregation
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8286B-upd1), the combination of several risks into one risk to develop a more complete understanding of the overall risk.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8286B-upd1)
 > "The combination of several risks into one risk to develop a more complete understanding of the overall risk."
 > Link: https://csrc.nist.gov/glossary/term/risk_aggregation

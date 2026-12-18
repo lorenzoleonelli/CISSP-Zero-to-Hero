@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/preimage
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-106), a message Ms that produces a given message digest when it is processed by a hash function.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-106)
 > "A message Ms that produces a given message digest when it is processed by a hash function."
 > Link: https://csrc.nist.gov/glossary/term/preimage

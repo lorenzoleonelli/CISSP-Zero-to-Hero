@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/timestamp_signaturetta
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-102), a digital signature that is generated using a TTA’s private signature key.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-102)
 > "A digital signature that is generated using a TTA’s private signature key."
 > Link: https://csrc.nist.gov/glossary/term/timestamp_signaturetta

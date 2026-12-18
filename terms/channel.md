@@ -25,10 +25,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 5153), an information transfer path within a system. May also refer to the mechanism by which the path is effected. Per IETF RFC 4949, 1. (I) An information transfer path within a system. (See: covert channel.) 2. (O) "A subdivision of the physical medium allowing possibly shared independent uses of the medium." (RFC 3753).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 5153)
 > "An information transfer path within a system. May also refer to the mechanism by which the path is effected."
 > Link: https://csrc.nist.gov/glossary/term/channel

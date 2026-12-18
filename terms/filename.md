@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/filename
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-86), a unique name used to reference a file.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
 > "A unique name used to reference a file."
 > Link: https://csrc.nist.gov/glossary/term/filename

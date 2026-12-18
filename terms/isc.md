@@ -31,10 +31,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/isc
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53 Rev. 4), a discrete, identifiable information technology asset (e.g., hardware, software, firmware) that represents a building block of an information system. Information system components include commercial information technology products.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
 > "A discrete, identifiable information technology asset (e.g., hardware, software, firmware) that represents a building block of an information system. Information system components include commercial information technology products."
 > Link: https://csrc.nist.gov/glossary/term/isc

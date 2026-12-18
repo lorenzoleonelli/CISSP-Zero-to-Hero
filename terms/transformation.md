@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/transformation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-55v1), the conversion of one state or format into another state or format.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-55v1)
 > "The conversion of one state or format into another state or format."
 > Link: https://csrc.nist.gov/glossary/term/transformation

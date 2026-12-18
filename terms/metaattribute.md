@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/metaattribute
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-162), information about attributes necessary to implement metapolicy and digital policy processing within an access control mechanism.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-162)
 > "Information about attributes necessary to implement metapolicy and digital policy processing within an access control mechanism."
 > Link: https://csrc.nist.gov/glossary/term/metaattribute

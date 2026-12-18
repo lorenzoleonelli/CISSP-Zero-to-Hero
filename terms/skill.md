@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/skill
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-181 Rev. 1, NIST IR 8355), the capacity to perform an observable action.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-181 Rev. 1, NIST IR 8355)
 > "The capacity to perform an observable action."
 > Link: https://csrc.nist.gov/glossary/term/skill

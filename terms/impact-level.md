@@ -47,10 +47,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/impact_level
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), the assessed potential impact resulting from a compromise of the confidentiality, integrity, or availability of an information type, expressed as a value of low, moderate, or high.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "The assessed potential impact resulting from a compromise of the confidentiality, integrity, or availability of an information type, expressed as a value of low, moderate, or high."
 > Link: https://csrc.nist.gov/glossary/term/impact_level

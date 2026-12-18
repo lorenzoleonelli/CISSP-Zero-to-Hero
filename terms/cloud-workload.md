@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cloud_workload
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-19B), a logical bundle of software and data that is present in, and processed by, a cloud computing technology.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-19B)
 > "A logical bundle of software and data that is present in, and processed by, a cloud computing technology."
 > Link: https://csrc.nist.gov/glossary/term/cloud_workload

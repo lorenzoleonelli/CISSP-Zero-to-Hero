@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/metrics
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-55v1, NIST SP 800-55v2), measures and assessment results designed to track progress, facilitate decision-making, and improve performance with respect to a set target.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-55v1, NIST SP 800-55v2)
 > "Measures and assessment results designed to track progress, facilitate decision-making, and improve performance with respect to a set target."
 > Link: https://csrc.nist.gov/glossary/term/metrics

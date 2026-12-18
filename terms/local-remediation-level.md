@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/local_remediation_level
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7864), measures the level of protection against a misuse vulnerability within the local IT environment and captures both how widespread mitigation implementation is and how effective such mitigation is.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7864)
 > "measures the level of protection against a misuse vulnerability within the local IT environment and captures both how widespread mitigation implementation is and how effective such mitigation is."
 > Link: https://csrc.nist.gov/glossary/term/local_remediation_level

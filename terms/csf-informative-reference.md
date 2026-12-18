@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/csf_informative_reference
 ---
 
-## Summary
-Per NIST CSRC (NIST Cybersecurity Framework 2.0), a mapping that indicates a relationship between a CSF Core outcome and an existing standard, guideline, regulation, or other content.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST Cybersecurity Framework 2.0)
 > "A mapping that indicates a relationship between a CSF Core outcome and an existing standard, guideline, regulation, or other content."
 > Link: https://csrc.nist.gov/glossary/term/csf_informative_reference

@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/evaluating_authority
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), the official responsible for evaluating a reported COMSEC incident for the possibility of compromise.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "The official responsible for evaluating a reported COMSEC incident for the possibility of compromise."
 > Link: https://csrc.nist.gov/glossary/term/evaluating_authority

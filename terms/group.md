@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/group
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 5153), a named collection of userIDs.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 5153)
 > "A named collection of userIDs."
 > Link: https://csrc.nist.gov/glossary/term/group

@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/secure_digital_extended_capacity
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-101 Rev. 1), supports cards up to 2 TB, compared to a limit of 32 GB for SDHC cards in the SD 2.0 specification.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1)
 > "Supports cards up to 2 TB, compared to a limit of 32 GB for SDHC cards in the SD 2.0 specification."
 > Link: https://csrc.nist.gov/glossary/term/secure_digital_extended_capacity

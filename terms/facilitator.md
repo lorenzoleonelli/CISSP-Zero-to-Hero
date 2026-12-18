@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/facilitator
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-84), a person that leads a discussion among exercise participants.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-84)
 > "A person that leads a discussion among exercise participants."
 > Link: https://csrc.nist.gov/glossary/term/facilitator

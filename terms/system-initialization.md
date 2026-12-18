@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/system_initialization
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 3), a function in the lifecycle of keying material; setting up and configuring a system for secure operation.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 3)
 > "A function in the lifecycle of keying material; setting up and configuring a system for secure operation."
 > Link: https://csrc.nist.gov/glossary/term/system_initialization

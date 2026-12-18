@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/observable
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-150), an event (benign or malicious) on a network or system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-150)
 > "An event (benign or malicious) on a network or system."
 > Link: https://csrc.nist.gov/glossary/term/observable

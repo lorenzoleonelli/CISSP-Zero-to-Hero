@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/uninterruptible_power_supply
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7621 Rev. 1), a device with an internal battery that allows connected devices to run for at least a short time when the primary power source is lost.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7621 Rev. 1)
 > "A device with an internal battery that allows connected devices to run for at least a short time when the primary power source is lost."
 > Link: https://csrc.nist.gov/glossary/term/uninterruptible_power_supply

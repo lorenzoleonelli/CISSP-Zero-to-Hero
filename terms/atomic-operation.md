@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/atomic_operation
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8459), an atomic operation is effectively executed as a single step, no other process can read or modify the internal state while the atomic operation is executed.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8459)
 > "An atomic operation is effectively executed as a single step, no other process can read or modify the internal state while the atomic operation is executed."
 > Link: https://csrc.nist.gov/glossary/term/atomic_operation

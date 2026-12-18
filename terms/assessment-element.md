@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/assessment_element
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-137A, NISTIR 8212), a specific ISCM concept to be evaluated in the context of a specific ISCM Process Step.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-137A, NISTIR 8212)
 > "A specific ISCM concept to be evaluated in the context of a specific ISCM Process Step."
 > Link: https://csrc.nist.gov/glossary/term/assessment_element

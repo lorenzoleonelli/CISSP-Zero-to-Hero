@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/literacy
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-50r1), an individual’s familiarity with a basic set of knowledge.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-50r1)
 > "An individual’s familiarity with a basic set of knowledge."
 > Link: https://csrc.nist.gov/glossary/term/literacy

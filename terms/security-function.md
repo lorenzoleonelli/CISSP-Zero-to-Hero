@@ -41,10 +41,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160 Vol. 2, NIST SP 800-160 Vol. 1, NIST SP 800-160 Vol. 2 Rev. 1, NIST SP 800-160v1r1), the capability provided by the system or a system element. The capability may be expressed generally as a concept or specified precisely in requirements. Per IETF RFC 4949 (Informational / Cross-reference), a function in a system that is relevant to the security of the system; i.e., a system function that must operate correctly to ensure adherence to the system's security policy.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 2, NIST SP 800-160 Vol. 1, NIST SP 800-160 Vol. 2 Rev. 1, NIST SP 800-160v1r1)
 > "The capability provided by the system or a system element. The capability may be expressed generally as a concept or specified precisely in requirements."
 > Link: https://csrc.nist.gov/glossary/term/security_function

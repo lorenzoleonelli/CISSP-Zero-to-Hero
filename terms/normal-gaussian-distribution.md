@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/normal_distribution
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-22 Rev. 1a), a continuous distribution whose density function is given by f(x;μ;σ)=1/√(〖2πσ〗^2 ) e^(-〖1/2 ((x-μ)/σ)〗^2 ), where μ and σ are location and scale parameters.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "A continuous distribution whose density function is given by f(x;μ;σ)=1/√(〖2πσ〗^2 ) e^(-〖1/2 ((x-μ)/σ)〗^2 ), where μ and σ are location and scale parameters."
 > Link: https://csrc.nist.gov/glossary/term/normal_distribution

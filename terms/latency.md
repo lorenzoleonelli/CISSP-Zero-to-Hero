@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/latency
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), the delay in processing or in availability.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "The delay in processing or in availability."
 > Link: https://csrc.nist.gov/glossary/term/latency

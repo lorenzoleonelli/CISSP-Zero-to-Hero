@@ -27,10 +27,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/application_level_gateway
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-58), application Level Gateways (ALGs) are application specific translation agents that allow an application (like VOIP) on a host in one address realm to connect to its counterpart running on a host in different realm transparently. An ALG may interact with NAT to set up state, use NAT state information, modify application specific payload and perform whatever else is necessary to get the application running across disparate address realms.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-58)
 > "Application Level Gateways (ALGs) are application specific translation agents that allow an application (like VOIP) on a host in one address realm to connect to its counterpart running on a host in different realm transparently. An ALG may interact with NAT to set up state, use NAT state information, modify application specific payload and perform whatever else is necessary to get the application running across disparate address realms."
 > Link: https://csrc.nist.gov/glossary/term/application_level_gateway

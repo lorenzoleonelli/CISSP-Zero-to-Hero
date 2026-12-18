@@ -34,10 +34,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, the protocol governing network management and the monitoring of network devices and their functions. A set of protocols for managing complex networks. Per IETF RFC 4949 (Informational / Cross-reference), a (usually) UDP-based, Application-Layer, Internet Standard protocol (RFCs 3410-3418) for conveying management information between system components that act as managers and agents.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "The protocol governing network management and the monitoring of network devices and their functions. A set of protocols for managing complex networks."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

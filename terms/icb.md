@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/icb
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38D), initial Counter Block.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38D)
 > "Initial Counter Block"
 > Link: https://csrc.nist.gov/glossary/term/icb

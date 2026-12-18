@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/collision_resistance
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-106), an expected property of a cryptographic hash function whereby it is computationally infeasible to find a collision, See “Collision”.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-106)
 > "An expected property of a cryptographic hash function whereby it is computationally infeasible to find a collision, See “Collision”."
 > Link: https://csrc.nist.gov/glossary/term/collision_resistance

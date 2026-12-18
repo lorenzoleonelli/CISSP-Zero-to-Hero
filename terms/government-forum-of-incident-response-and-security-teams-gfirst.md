@@ -20,10 +20,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a U.S. government community that promotes collaboration, information sharing, and best practices among incident response and cybersecurity professionals across federal agencies.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A U.S. government community that promotes collaboration, information sharing, and best practices among incident response and cybersecurity professionals across federal agencies."
 > Link: https://www.cisa.gov/

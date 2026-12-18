@@ -20,10 +20,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Normative / Defined term), a proprietary, variable-key-length stream cipher invented by Ron Rivest for RSA Data Security, Inc.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
 > "A proprietary, variable-key-length stream cipher invented by Ron Rivest for RSA Data Security, Inc."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

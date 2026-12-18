@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/linkable_information
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-122), information about or related to an individual for which there is a possibility of logical association with other information about the individual.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-122)
 > "Information about or related to an individual for which there is a possibility of logical association with other information about the individual."
 > Link: https://csrc.nist.gov/glossary/term/linkable_information

@@ -17,10 +17,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), synonym for "root" in a certification hierarchy. (See: apex trust anchor.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "Synonym for "root" in a certification hierarchy. (See: apex trust anchor.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

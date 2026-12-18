@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/smart_data
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), association of authority, access requirements, retention provenance and any additional information with a data object; smart data includes data provenance and data tagging.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Association of authority, access requirements, retention provenance and any additional information with a data object; smart data includes data provenance and data tagging."
 > Link: https://csrc.nist.gov/glossary/term/smart_data

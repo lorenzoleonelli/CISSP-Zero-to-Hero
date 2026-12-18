@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/epsilon
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8427), a positive constant that is assumed to be no greater than&nbsp;<span class="math-tex">\(2^{-32}\)</span>.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8427)
 > "A positive constant that is assumed to be no greater than&nbsp;<span class="math-tex">\(2^{-32}\)</span>"
 > Link: https://csrc.nist.gov/glossary/term/epsilon

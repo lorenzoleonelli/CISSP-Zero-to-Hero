@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/forward_channel
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-98), the channel on which a reader transmits its signals.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-98)
 > "The channel on which a reader transmits its signals."
 > Link: https://csrc.nist.gov/glossary/term/forward_channel

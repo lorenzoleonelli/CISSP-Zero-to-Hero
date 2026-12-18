@@ -13,10 +13,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, uDP scans perform scans to determine which UDP ports are open.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "UDP scans perform scans to determine which UDP ports are open."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

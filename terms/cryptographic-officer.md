@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cryptographic_officer
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), an FCKMS role that is responsible for and authorized to initialize and manage all cryptographic services, functions, and keys of the FCKMS.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "An FCKMS role that is responsible for and authorized to initialize and manage all cryptographic services, functions, and keys of the FCKMS."
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_officer

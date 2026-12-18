@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/nsi
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-18 Rev. 1, NIST SP 800-60 Vol. 1 Rev. 1, NIST SP 800-60 Vol. 2 Rev. 1, NIST SP 800-53A Rev. 4), information that has been determined pursuant to Executive Order 12958 as amended by Executive Order 13292, or any predecessor order, or by the Atomic Energy Act of 1954, as amended, to require protection against unauthorized disclosure and is marked to indicate its classified status.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-18 Rev. 1, NIST SP 800-60 Vol. 1 Rev. 1, NIST SP 800-60 Vol. 2 Rev. 1, NIST SP 800-53A Rev. 4)
 > "Information that has been determined pursuant to Executive Order 12958 as amended by Executive Order 13292, or any predecessor order, or by the Atomic Energy Act of 1954, as amended, to require protection against unauthorized disclosure and is marked to indicate its classified status."
 > Link: https://csrc.nist.gov/glossary/term/nsi

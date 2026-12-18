@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/quantitative_assessment
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-55v1, NIST SP 800-55v2), the use of a set of methods, principles, or rules for assessing risk based on numbers where the meanings and proportionality of values are maintained inside and outside of the context of the assessment.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-55v1, NIST SP 800-55v2)
 > "The use of a set of methods, principles, or rules for assessing risk based on numbers where the meanings and proportionality of values are maintained inside and outside of the context of the assessment."
 > Link: https://csrc.nist.gov/glossary/term/quantitative_assessment

@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/script
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-28 Version 2), a sequence of instructions, ranging from a simple list of operating system commands to full-blown programming language statements, which can be executed automatically by an interpreter.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-28 Version 2)
 > "A sequence of instructions, ranging from a simple list of operating system commands to full-blown programming language statements, which can be executed automatically by an interpreter."
 > Link: https://csrc.nist.gov/glossary/term/script

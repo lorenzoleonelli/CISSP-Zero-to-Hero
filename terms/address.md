@@ -34,10 +34,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/address
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38C), the associated data string.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38C)
 > "The associated data string."
 > Link: https://csrc.nist.gov/glossary/term/address

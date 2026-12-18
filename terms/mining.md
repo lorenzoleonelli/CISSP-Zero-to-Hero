@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/mining
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202), the data structure where the data is hashed and combined until there is a singular root hash that represents the entire structure.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "The data structure where the data is hashed and combined until there is a singular root hash that represents the entire structure."
 > Link: https://csrc.nist.gov/glossary/term/mining

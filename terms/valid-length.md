@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/valid_length
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38F), a length for a plaintext or ciphertext input that is allowed for an implementation of the authenticated-encryption function or the authenticated-decryption function.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38F)
 > "A length for a plaintext or ciphertext input that is allowed for an implementation of the authenticated-encryption function or the authenticated-decryption function."
 > Link: https://csrc.nist.gov/glossary/term/valid_length

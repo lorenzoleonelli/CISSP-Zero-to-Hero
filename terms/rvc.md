@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/rvc
 ---
 
-## Summary
-Per NIST CSRC (NIST TN 2060), rPKI Validation Cache provides Validated ROA Payload (VRP) and public router keys.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST TN 2060)
 > "RPKI Validation Cache provides Validated ROA Payload (VRP) and public router keys."
 > Link: https://csrc.nist.gov/glossary/term/rvc

@@ -35,10 +35,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/information_owner
 ---
 
-## Summary
-Per NIST CSRC (FIPS 200, NIST SP 800-137, NIST SP 800-18 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4, NIST SP 800-60 Vol. 1 Rev. 1, NIST SP 800-60 Vol. 2 Rev. 1, NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5), official with statutory or operational authority for specified information and responsibility for establishing the controls for its generation, collection, processing, dissemination, and disposal.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 200, NIST SP 800-137, NIST SP 800-18 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4, NIST SP 800-60 Vol. 1 Rev. 1, NIST SP 800-60 Vol. 2 Rev. 1, NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5)
 > "Official with statutory or operational authority for specified information and responsibility for establishing the controls for its generation, collection, processing, dissemination, and disposal."
 > Link: https://csrc.nist.gov/glossary/term/information_owner

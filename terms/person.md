@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/person
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7693), any person considered as an asset by the management domain.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7693)
 > "Any person considered as an asset by the management domain."
 > Link: https://csrc.nist.gov/glossary/term/person

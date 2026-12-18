@@ -28,10 +28,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/universal_description_discovery_and_integration
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-95), an XML-based lookup service for locating Web services in an Internet Topology. UDDI provides a platform-independent way of describing and discovering Web services and Web service providers. The UDDI data structures provide a framework for the description of basic service information, and an extensible mechanism to specify detailed service access information using any standard description language.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-95)
 > "An XML-based lookup service for locating Web services in an Internet Topology. UDDI provides a platform-independent way of describing and discovering Web services and Web service providers. The UDDI data structures provide a framework for the description of basic service information, and an extensible mechanism to specify detailed service access information using any standard description language."
 > Link: https://csrc.nist.gov/glossary/term/universal_description_discovery_and_integration

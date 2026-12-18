@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/short_message_service_chat
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7250, NISTIR 7387), a facility for exchanging messages between mobile phone users in real-time via SMS text messaging, which allows previous messages from the same conversation to be viewed.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7250, NISTIR 7387)
 > "a facility for exchanging messages between mobile phone users in real-time via SMS text messaging, which allows previous messages from the same conversation to be viewed."
 > Link: https://csrc.nist.gov/glossary/term/short_message_service_chat

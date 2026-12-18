@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/staking
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8301), protocol-defined token collateralization earning yields and/or providing privileges, either at the base layer (in proof-of-stake consensus models) or at the smart contract layer.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8301)
 > "Protocol-defined token collateralization earning yields and/or providing privileges, either at the base layer (in proof-of-stake consensus models) or at the smart contract layer."
 > Link: https://csrc.nist.gov/glossary/term/staking

@@ -38,10 +38,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, password Authentication Protocol is a simple, weak authentication mechanism where a user enters the password and it is then sent across the network, usually in the clear. Per NIST CSRC (NIST SP 800-162), provides a user interface for creating, managing, testing, and debugging digital policies and metapolicies, and storing these policies in the appropriate repository. Per IETF RFC 4949 (Informational / Cross-reference), see: Password Authentication Protocol.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Password Authentication Protocol is a simple, weak authentication mechanism where a user enters the password and it is then sent across the network, usually in the clear."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

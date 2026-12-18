@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/passphrase
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4), a password that consists of a sequence of words or other text that a claimant uses to authenticate their identity. A passphrase is similar to a password in usage but is generally longer for added security.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
 > "A password that consists of a sequence of words or other text that a claimant uses to authenticate their identity. A passphrase is similar to a password in usage but is generally longer for added security."
 > Link: https://csrc.nist.gov/glossary/term/passphrase

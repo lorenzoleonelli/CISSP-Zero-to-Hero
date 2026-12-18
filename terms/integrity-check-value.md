@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/integrity_check_value
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), see checksum.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "See checksum."
 > Link: https://csrc.nist.gov/glossary/term/integrity_check_value

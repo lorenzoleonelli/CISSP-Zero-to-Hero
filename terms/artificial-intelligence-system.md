@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/artificial_intelligence_system
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-218A), any data system, software, hardware, application, tool, or utility that operates in whole or in part using AI.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-218A)
 > "Any data system, software, hardware, application, tool, or utility that operates in whole or in part using AI."
 > Link: https://csrc.nist.gov/glossary/term/artificial_intelligence_system

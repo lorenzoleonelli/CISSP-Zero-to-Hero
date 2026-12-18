@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/dataset_with_identifiers
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-188), a dataset that contains information that directly identifies individuals.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-188)
 > "A dataset that contains information that directly identifies individuals."
 > Link: https://csrc.nist.gov/glossary/term/dataset_with_identifiers

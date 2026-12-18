@@ -28,10 +28,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), highest security level supported by an information system. Per IETF RFC 4949 (Informational / Cross-reference), the highest security level at which a system operates, or is capable of operating, at a particular time or in a particular environment. (See: system-high security mode.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Highest security level supported by an information system."
 > Link: https://csrc.nist.gov/glossary/term/system_high

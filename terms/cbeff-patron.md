@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cbeff_patron
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 6529-A), an organization that has defined a standard or specification incorporating biometric data objects that is CBEFF compliant.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 6529-A)
 > "An organization that has defined a standard or specification incorporating biometric data objects that is CBEFF compliant"
 > Link: https://csrc.nist.gov/glossary/term/cbeff_patron

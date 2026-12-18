@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/distributed_self_assessment
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-137A), the least formal type of assessment; the element judgments are based on the evaluations by small groups that work in parallel.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-137A)
 > "The least formal type of assessment; the element judgments are based on the evaluations by small groups that work in parallel."
 > Link: https://csrc.nist.gov/glossary/term/distributed_self_assessment

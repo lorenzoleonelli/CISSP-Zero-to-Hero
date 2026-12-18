@@ -34,10 +34,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-137, NIST SP 800-37 Rev. 1, NIST SP 800-53 Rev. 4), a boundary with a set of mechanisms that enforces the security policies and controls the flow of information between interconnected information systems. Per IETF RFC 4949 (Informational / Cross-reference), a mechanism that facilitates the adjudication of the different security policies of interconnected systems. (See: domain, guard.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-137, NIST SP 800-37 Rev. 1, NIST SP 800-53 Rev. 4)
 > "A boundary with a set of mechanisms that enforces the security policies and controls the flow of information between interconnected information systems."
 > Link: https://csrc.nist.gov/glossary/term/controlled_interface

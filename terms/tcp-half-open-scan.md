@@ -16,10 +16,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, tCP Half Open scans work by performing the first half of a three-way handshake to determine if a port is open.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "TCP Half Open scans work by performing the first half of a three-way handshake to determine if a port is open."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

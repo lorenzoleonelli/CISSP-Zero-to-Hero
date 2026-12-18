@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/online_service
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), a service that is accessed remotely via a network, typically the internet.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
 > "A service that is accessed remotely via a network, typically the internet."
 > Link: https://csrc.nist.gov/glossary/term/online_service

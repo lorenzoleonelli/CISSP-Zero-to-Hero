@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/syntax
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), the rules for constructing or recognizing the acceptable sentences of a language.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "The rules for constructing or recognizing the acceptable sentences of a language."
 > Link: https://csrc.nist.gov/glossary/term/syntax

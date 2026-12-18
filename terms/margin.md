@@ -28,10 +28,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/margin
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), the margin allocated during design based on assessments of uncertainty and unknowns. This margin is often consumed as the design matures.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "The margin allocated during design based on assessments of uncertainty and unknowns. This margin is often consumed as the design matures."
 > Link: https://csrc.nist.gov/glossary/term/margin

@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/volatile_memory
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72), memory that loses its content when power is turned off or lost.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72)
 > "Memory that loses its content when power is turned off or lost."
 > Link: https://csrc.nist.gov/glossary/term/volatile_memory

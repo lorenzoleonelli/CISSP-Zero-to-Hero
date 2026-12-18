@@ -52,10 +52,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/it
 ---
 
-## Summary
-Per CISA, the use of computers, software, networks, and electronic devices to create, process, store, retrieve, and transmit information.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The use of computers, software, networks, and electronic devices to create, process, store, retrieve, and transmit information."
 > Link: https://www.cisa.gov/

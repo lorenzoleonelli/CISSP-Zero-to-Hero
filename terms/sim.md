@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/subscriber_identity_module
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7250, NISTIR 7387), a smart card chip specialized for use in GSM equipment.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7250, NISTIR 7387)
 > "A smart card chip specialized for use in GSM equipment."
 > Link: https://csrc.nist.gov/glossary/term/sim

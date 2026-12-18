@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/perceived_target_value
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7864), measures the likelihood of attack using the misuse vulnerability in an environment relative to vulnerable systems in other environments.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7864)
 > "measures the likelihood of attack using the misuse vulnerability in an environment relative to vulnerable systems in other environments."
 > Link: https://csrc.nist.gov/glossary/term/perceived_target_value

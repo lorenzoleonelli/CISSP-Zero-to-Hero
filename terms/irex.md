@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/irex
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-76-2), iris Exchange – the NIST program supporting iris-based biometrics.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-76-2)
 > "Iris Exchange – the NIST program supporting iris-based biometrics"
 > Link: https://csrc.nist.gov/glossary/term/irex

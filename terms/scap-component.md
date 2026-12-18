@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/scap_component
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2), a logical unit of data expressed using one or more of the SCAP component specifications.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2)
 > "A logical unit of data expressed using one or more of the SCAP component specifications."
 > Link: https://csrc.nist.gov/glossary/term/scap_component

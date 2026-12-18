@@ -47,10 +47,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/master_key
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56C Rev. 2), as used in this Recommendation, a key that is used during the key-expansion step of a key-derivation procedure to derive the secret output keying material. This key-derivation key is obtained from a shared secret during the randomness-extraction step.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56C Rev. 2)
 > "As used in this Recommendation, a key that is used during the key-expansion step of a key-derivation procedure to derive the secret output keying material. This key-derivation key is obtained from a shared secret during the randomness-extraction step."
 > Link: https://csrc.nist.gov/glossary/term/master_key

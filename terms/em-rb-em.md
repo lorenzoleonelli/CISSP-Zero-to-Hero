@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/r_sub_b
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38B), the constant string for subkey generation for a cipher with block size b.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38B)
 > "The constant string for subkey generation for a cipher with block size b."
 > Link: https://csrc.nist.gov/glossary/term/r_sub_b

@@ -16,7 +16,11 @@ summary: 'Per CISA, software that is secretly or surreptitiously installed into 
   of the types of data that might be gathered by spyware are application files, passwords,
   email addresses, usage histories, and keystrokes. Some examples of motivations for
   gathering the data are blackmail, financial fraud, identity theft, industrial espionage,
-  market research, and voyeurism.'
+  market research, and voyeurism. Per Huntress, spyware is a type of malicious software
+  that secretly installs on a device to monitor user activity and collect sensitive
+  information—such as passwords, financial data, and browsing behavior—without the
+  user’s knowledge. It operates in the background and transmits the stolen data to
+  attackers, often leading to privacy violations, identity theft, or financial loss.'
 aliases: []
 related_terms:
 - malicious-logic
@@ -59,12 +63,11 @@ sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Deprecated usage)
   url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: Huntress
+  ref: Huntress Cybersecurity 101
+  url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 ---
 
-## Summary
-Per CISA, software that is secretly or surreptitiously installed into an information system without the knowledge of the system user or owner. Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-128, NIST SP 800-53 Rev. 5, NIST SP 800-128, NIST SP 800-53 Rev. 4), software that is secretly or surreptitiously installed into an information system to gather information on individuals or organizations without their knowledge; a type of malicious code. Per IETF RFC 4949 (Deprecated usage), /slang/ Software that an intruder has installed surreptitiously on a networked computer to gather data from that computer and send it through the network to the intruder or some other interested party. (See: malicious logic, Trojan horse.) Deprecated Usage: IDOCs that use this term SHOULD state a definition for it because the term is used in many ways and could easily be misunderstood. Tutorial: Some examples of the types of data that might be gathered by spyware are application files, passwords, email addresses, usage histories, and keystrokes. Some examples of motivations for gathering the data are blackmail, financial fraud, identity theft, industrial espionage, market research, and voyeurism.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Software that is secretly or surreptitiously installed into an information system without the knowledge of the system user or owner."
 > Link: https://www.cisa.gov/
@@ -100,6 +103,10 @@ Per CISA, software that is secretly or surreptitiously installed into an informa
 ### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
 > "/slang/ Software that an intruder has installed surreptitiously on a networked computer to gather data from that computer and send it through the network to the intruder or some other interested party. (See: malicious logic, Trojan horse.) Deprecated Usage: IDOCs that use this term SHOULD state a definition for it because the term is used in many ways and could easily be misunderstood. Tutorial: Some examples of the types of data that might be gathered by spyware are application files, passwords, email addresses, usage histories, and keystrokes. Some examples of motivations for gathering the data are blackmail, financial fraud, identity theft, industrial espionage, market research, and voyeurism."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
+
+### Huntress — Huntress Cybersecurity 101
+> "Spyware is a type of malicious software that secretly installs on a device to monitor user activity and collect sensitive information—such as passwords, financial data, and browsing behavior—without the user’s knowledge. It operates in the background and transmits the stolen data to attackers, often leading to privacy violations, identity theft, or financial loss."
+> Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
 - [malicious-logic](malicious-logic.md)

@@ -30,10 +30,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4), the length of a key in bits; used interchangeably with “Key size”. Per IETF RFC 4949 (Informational / Cross-reference), the number of symbols (usually stated as a number of bits) needed to be able to represent any of the possible values of a cryptographic key. (See: key space.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 4)
 > "The length of a key in bits; used interchangeably with “Key size”."
 > Link: https://csrc.nist.gov/glossary/term/key_length

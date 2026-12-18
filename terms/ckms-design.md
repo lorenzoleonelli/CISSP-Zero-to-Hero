@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ckms_design
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), the capabilities that were selected and specified by a CKMS designer to be implemented and supported in a CKMS product.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "The capabilities that were selected and specified by a CKMS designer to be implemented and supported in a CKMS product."
 > Link: https://csrc.nist.gov/glossary/term/ckms_design

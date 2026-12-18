@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/dh
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-113), a method used to securely exchange or establish secret keys across an insecure network. Ephemeral Diffie-Hellman is used to create temporary or single-use secret keys.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-113)
 > "A method used to securely exchange or establish secret keys across an insecure network. Ephemeral Diffie-Hellman is used to create temporary or single-use secret keys."
 > Link: https://csrc.nist.gov/glossary/term/dh

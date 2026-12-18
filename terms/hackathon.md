@@ -16,10 +16,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a gathering of individuals from various backgrounds and different stages in their careers (hobbyist to professionals) to solve problems of common interest.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A gathering of individuals from various backgrounds and different stages in their careers (hobbyist to professionals) to solve problems of common interest."
 > Link: https://www.cisa.gov/

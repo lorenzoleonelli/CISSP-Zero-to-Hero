@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cloud_auditor
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8006), a party that can conduct an independent assessment of cloud services, information system operations, performance, and security of the cloud implementation.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8006)
 > "A party that can conduct an independent assessment of cloud services, information system operations, performance, and security of the cloud implementation"
 > Link: https://csrc.nist.gov/glossary/term/cloud_auditor

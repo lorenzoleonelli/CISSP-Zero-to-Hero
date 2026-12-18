@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/physical_non_deterministic_random_bit_generator
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90B), an entropy source that uses dedicated hardware or uses a physical experiment (noisy diode(s), oscillators, event sampling like radioactive decay, etc.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90B)
 > "An entropy source that uses dedicated hardware or uses a physical experiment (noisy diode(s), oscillators, event sampling like radioactive decay, etc.)"
 > Link: https://csrc.nist.gov/glossary/term/physical_non_deterministic_random_bit_generator

@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/functional_exercise
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-84), an exercise that allows personnel with operational responsibilities to validate their IT plans and their operational readiness for emergencies in a simulated operational environment.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-84)
 > "An exercise that allows personnel with operational responsibilities to validate their IT plans and their operational readiness for emergencies in a simulated operational environment."
 > Link: https://csrc.nist.gov/glossary/term/functional_exercise

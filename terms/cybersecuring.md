@@ -18,10 +18,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, the process of hardening technologies, processes, and controls to protect systems, networks, programs, devices and data from cyber attacks.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The process of hardening technologies, processes, and controls to protect systems, networks, programs, devices and data from cyber attacks."
 > Link: https://www.cisa.gov/

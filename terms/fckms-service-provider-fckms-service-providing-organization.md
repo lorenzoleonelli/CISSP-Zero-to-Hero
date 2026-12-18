@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/fckms_service_provider
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), an entity that provides FCKMS key-management services to one or more FCKMS service-using organizations in accordance with their respective FCKMS Security Policies.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "An entity that provides FCKMS key-management services to one or more FCKMS service-using organizations in accordance with their respective FCKMS Security Policies."
 > Link: https://csrc.nist.gov/glossary/term/fckms_service_provider

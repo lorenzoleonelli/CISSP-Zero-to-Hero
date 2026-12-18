@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/body
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-45 Version 2), the section of an email message that contains the actual content of the message.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-45 Version 2)
 > "The section of an email message that contains the actual content of the message."
 > Link: https://csrc.nist.gov/glossary/term/body

@@ -18,10 +18,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a documented, written set of instructions and procedures that helps an organization detect, respond to, and recover from cybersecurity attacks, data breaches, and network disruption.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A documented, written set of instructions and procedures that helps an organization detect, respond to, and recover from cybersecurity attacks, data breaches, and network disruption."
 > Link: https://www.cisa.gov/

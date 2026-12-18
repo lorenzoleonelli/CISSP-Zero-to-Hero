@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/simple_object_access_protocol
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-95), an XML-based protocol for exchanging structured information in a decentralized, distributed environment.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-95)
 > "An XML-based protocol for exchanging structured information in a decentralized, distributed environment."
 > Link: https://csrc.nist.gov/glossary/term/simple_object_access_protocol

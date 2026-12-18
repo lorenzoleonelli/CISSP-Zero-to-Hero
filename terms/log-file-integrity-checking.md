@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/log_file_integrity_checking
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-92), comparing the current message digest for a log file to the original message digest to determine if the log file has been modified.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-92)
 > "Comparing the current message digest for a log file to the original message digest to determine if the log file has been modified."
 > Link: https://csrc.nist.gov/glossary/term/log_file_integrity_checking

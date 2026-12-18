@@ -17,10 +17,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a form of access control technology to protect and manage use of digital content or devices in accordance with the content or device provider's intentions.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A form of access control technology to protect and manage use of digital content or devices in accordance with the content or device provider's intentions."
 > Link: https://www.cisa.gov/

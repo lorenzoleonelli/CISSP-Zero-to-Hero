@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/security_control_extension
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), a statement, used in security control overlays, that extends the basic capability of a security control by specifying additional functionality, altering the strength mechanism, or adding or limiting implementation options.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "A statement, used in security control overlays, that extends the basic capability of a security control by specifying additional functionality, altering the strength mechanism, or adding or limiting implementation options."
 > Link: https://csrc.nist.gov/glossary/term/security_control_extension

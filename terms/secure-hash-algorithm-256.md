@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/secure_hash_algorithm_256
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D), a hash algorithm that can be used to generate digests of messages. The digests are used to detect whether messages have been changed since the digests were generated.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D)
 > "A hash algorithm that can be used to generate digests of messages. The digests are used to detect whether messages have been changed since the digests were generated."
 > Link: https://csrc.nist.gov/glossary/term/secure_hash_algorithm_256

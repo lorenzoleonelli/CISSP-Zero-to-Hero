@@ -34,10 +34,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, synchronization is the signal made up of a distinctive pattern of bits that network hardware looks for to signal that start of a frame. Per NIST CSRC (NISTIR 8323, NIST IR 8323r1), the process of setting two or more clocks to the same time. Per IETF RFC 4949 (Informational / Cross-reference), any technique by which a receiving (decrypting) cryptographic process attains an internal state that matches the transmitting (encrypting) process, i.e., has the appropriate keying material to process the cipher text and is correctly initialized to do so.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Synchronization is the signal made up of a distinctive pattern of bits that network hardware looks for to signal that start of a frame."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

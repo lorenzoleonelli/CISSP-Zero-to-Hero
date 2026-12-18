@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/bgp_session
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-54), a TCP session in which both ends are operating BGP and have successfully processed an OPEN message from the other end.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-54)
 > "A TCP session in which both ends are operating BGP and have successfully processed an OPEN message from the other end."
 > Link: https://csrc.nist.gov/glossary/term/bgp_session

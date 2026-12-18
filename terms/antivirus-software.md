@@ -33,10 +33,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/antivirus_software
 ---
 
-## Summary
-Per CISA, antivirus software is a security program designed to detect, prevent, and remove malicious software (malware) - including viruses, ransomware, spyware, and Trojans - from computers, laptops, and mobile devices. Per NIST CSRC (NIST SP 800-69), a program specifically designed to detect many forms of malware and prevent them from infecting computers, as well as cleaning computers that have already been infected.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Antivirus software is a security program designed to detect, prevent, and remove malicious software (malware) - including viruses, ransomware, spyware, and Trojans - from computers, laptops, and mobile devices."
 > Link: https://www.cisa.gov/

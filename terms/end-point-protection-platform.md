@@ -11,6 +11,8 @@ related_terms:
 - safeguards
 - software
 - attack
+- antivirus-av
+- adware
 - personal-firewalls
 - intrusion-detection
 - prevention
@@ -22,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/end_point_protection_platform
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-128), safeguards implemented through software to protect end-user machines such as workstations and laptops against attack (e.g., antivirus, antispyware, anti-adware, personal firewalls, host-based intrusion detection and prevention systems, etc.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-128)
 > "Safeguards implemented through software to protect end-user machines such as workstations and laptops against attack (e.g., antivirus, antispyware, anti-adware, personal firewalls, host-based intrusion detection and prevention systems, etc.)."
 > Link: https://csrc.nist.gov/glossary/term/end_point_protection_platform
@@ -34,6 +32,8 @@ Per NIST CSRC (NIST SP 800-128), safeguards implemented through software to prot
 - [safeguards](safeguards.md)
 - [software](software.md)
 - [attack](attack.md)
+- [antivirus-av](antivirus-av.md)
+- [adware](adware.md)
 - [personal-firewalls](personal-firewalls.md)
 - [intrusion-detection](intrusion-detection.md)
 - [prevention](prevention.md)

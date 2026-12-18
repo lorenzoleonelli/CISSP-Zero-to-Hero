@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/environmental_testing
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), evaluating the behavior of a device or system to obtain assurance that it will not be compromised by environmental conditions or fluctuations when operating outside the normal environmental operating range.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "Evaluating the behavior of a device or system to obtain assurance that it will not be compromised by environmental conditions or fluctuations when operating outside the normal environmental operating range."
 > Link: https://csrc.nist.gov/glossary/term/environmental_testing

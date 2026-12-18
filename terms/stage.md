@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/stage
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1), period within the life cycle of an entity that relates to the state of its description or realization.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
 > "Period within the life cycle of an entity that relates to the state of its description or realization."
 > Link: https://csrc.nist.gov/glossary/term/stage

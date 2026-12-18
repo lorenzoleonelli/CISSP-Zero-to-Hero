@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/actor
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-221), the source of risk that can result in harmful impact.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-221)
 > "The source of risk that can result in harmful impact."
 > Link: https://csrc.nist.gov/glossary/term/actor

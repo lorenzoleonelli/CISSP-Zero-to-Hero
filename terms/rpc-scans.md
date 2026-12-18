@@ -13,10 +13,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, rPC scans determine which RPC services are running on a machine.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "RPC scans determine which RPC services are running on a machine."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

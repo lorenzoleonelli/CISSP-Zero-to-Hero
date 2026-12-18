@@ -10,7 +10,7 @@ related_terms:
 - negative-control-security
 - security-assessment
 - authorization
-- monitoring
+- continuous-monitoring
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,10 +19,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, refers to cloud services that meet the security requirements established by FedRAMP, a U.S. government program that standardizes security assessment, authorization, and continuous monitoring for cloud products.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Refers to cloud services that meet the security requirements established by FedRAMP, a U.S. government program that standardizes security assessment, authorization, and continuous monitoring for cloud products."
 > Link: https://www.cisa.gov/
@@ -31,4 +27,4 @@ Per CISA, refers to cloud services that meet the security requirements establish
 - [negative-control-security](negative-control-security.md)
 - [security-assessment](security-assessment.md)
 - [authorization](authorization.md)
-- [monitoring](monitoring.md)
+- [continuous-monitoring](continuous-monitoring.md)

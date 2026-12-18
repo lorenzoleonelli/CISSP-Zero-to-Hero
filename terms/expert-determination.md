@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/expert_determination
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-188), within the context of de-identification, refers to the Expert Determination method for de-identifying protected health information in accordance with the HIPAA Privacy Rule de-identification standard.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-188)
 > "Within the context of de-identification, refers to the Expert Determination method for de-identifying protected health information in accordance with the HIPAA Privacy Rule de-identification standard."
 > Link: https://csrc.nist.gov/glossary/term/expert_determination

@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/memory_scavenging
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), the collection of residual information from data storage.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "The collection of residual information from data storage."
 > Link: https://csrc.nist.gov/glossary/term/memory_scavenging

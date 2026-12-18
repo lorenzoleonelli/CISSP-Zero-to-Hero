@@ -13,10 +13,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/crosslinks
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8270), communication between satellites.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8270)
 > "Communication between satellites."
 > Link: https://csrc.nist.gov/glossary/term/crosslinks

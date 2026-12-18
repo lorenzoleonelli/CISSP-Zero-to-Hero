@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ibgp
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-54), a BGP operation communicating routing information within an AS.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-54)
 > "A BGP operation communicating routing information within an AS."
 > Link: https://csrc.nist.gov/glossary/term/ibgp

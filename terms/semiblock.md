@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/semiblock
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38F), given a block cipher, a bit string whose length is half of the block size.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38F)
 > "Given a block cipher, a bit string whose length is half of the block size."
 > Link: https://csrc.nist.gov/glossary/term/semiblock

@@ -8,7 +8,9 @@ summary: 'Per NIST CSRC (NIST SP 800-108r1), a bit string that is used as an ini
   value". Deprecated Term: To avoid international misunderstanding, IDOCs SHOULD NOT
   use this term in the context of cryptography because most dictionary definitions
   of "vector" includes a concept of direction or magnitude, which are irrelevant to
-  cryptographic use.'
+  cryptographic use. Per Huntress, an initialization vector (IV) is a random or pseudorandom
+  value used in encryption algorithms to ensure that identical plaintext inputs yield
+  unique ciphertext outputs, even when encrypted with the same key.'
 aliases:
 - Initialization Vector
 - IV
@@ -67,12 +69,11 @@ sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Informational / Cross-reference)
   url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: Huntress
+  ref: Huntress Cybersecurity 101
+  url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-108r1), a bit string that is used as an initial value in computing the first iteration of the PRF in feedback mode. It may be an empty string. Per IETF RFC 4949 (Deprecated usage), /cryptography/ Synonym for "initialization value". Deprecated Term: To avoid international misunderstanding, IDOCs SHOULD NOT use this term in the context of cryptography because most dictionary definitions of "vector" includes a concept of direction or magnitude, which are irrelevant to cryptographic use.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-108r1)
 > "A bit string that is used as an initial value in computing the first iteration of the PRF in feedback mode. It may be an empty string."
 > Link: https://csrc.nist.gov/glossary/term/initialization_vector
@@ -124,6 +125,10 @@ Per NIST CSRC (NIST SP 800-108r1), a bit string that is used as an initial value
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "See: initialization value."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
+
+### Huntress — Huntress Cybersecurity 101
+> "An initialization vector (IV) is a random or pseudorandom value used in encryption algorithms to ensure that identical plaintext inputs yield unique ciphertext outputs, even when encrypted with the same key."
+> Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
 - [activation-data](activation-data.md)

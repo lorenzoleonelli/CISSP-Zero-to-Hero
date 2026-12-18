@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/network_based_intrusion_detection_and_prevention_system
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-128, NIST SP 800-128), an intrusion detection and prevention system that monitors network traffic for particular network segments or devices and analyzes the network and application protocol activity to identify and stop suspicious activity.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-128, NIST SP 800-128)
 > "An intrusion detection and prevention system that monitors network traffic for particular network segments or devices and analyzes the network and application protocol activity to identify and stop suspicious activity."
 > Link: https://csrc.nist.gov/glossary/term/network_based_intrusion_detection_and_prevention_system

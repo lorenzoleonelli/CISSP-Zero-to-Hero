@@ -16,10 +16,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, form-Based Authentication uses forms on a webpage to ask a user to input username and password information.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Form-Based Authentication uses forms on a webpage to ask a user to input username and password information."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

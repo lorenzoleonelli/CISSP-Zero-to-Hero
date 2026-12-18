@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/degraded_cybersecurity_state
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8259A), a cybersecurity state that indicates the device’s cybersecurity has been significantly negatively impacted, such as the device being unable to operate as expected, or the integrity of the device’s software being violated.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8259A)
 > "A cybersecurity state that indicates the device’s cybersecurity has been significantly negatively impacted, such as the device being unable to operate as expected, or the integrity of the device’s software being violated."
 > Link: https://csrc.nist.gov/glossary/term/degraded_cybersecurity_state

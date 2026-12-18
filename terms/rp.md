@@ -31,10 +31,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/rp
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-17b, NIST SP 1800-17c), an entity that relies upon the subscriber’s authenticator(s) and credentials or a verifier’s assertion of a claimant’s identity, typically to process a transaction or grant access to information or a system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-17b, NIST SP 1800-17c)
 > "An entity that relies upon the subscriber’s authenticator(s) and credentials or a verifier’s assertion of a claimant’s identity, typically to process a transaction or grant access to information or a system."
 > Link: https://csrc.nist.gov/glossary/term/rp

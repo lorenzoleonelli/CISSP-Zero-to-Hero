@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/non_deterministic_noise
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-188), a random value that cannot be predicted.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-188)
 > "A random value that cannot be predicted."
 > Link: https://csrc.nist.gov/glossary/term/non_deterministic_noise

@@ -10,12 +10,12 @@ aliases: []
 related_terms:
 - saiso
 - chief-information-officer-cio
-- federal-information-security-modernization-act-fisma
+- federal-information-security-management-act-fisma
 - information-system
 - negative-control-security
-- information-security
 - information-security-infosec
 - security-configuration-management-seccm
+- individual
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -55,10 +55,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/chief_information_security_officer
 ---
 
-## Summary
-Per NIST CSRC (FIPS 200, NIST SP 800-137, NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4, NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5), see Senior Agency Information Security Officer.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 200, NIST SP 800-137, NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4, NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5)
 > "See Senior Agency Information Security Officer."
 > Link: https://csrc.nist.gov/glossary/term/chief_information_security_officer
@@ -105,9 +101,9 @@ Note: Organizations subordinate to federal agencies may use the term Senior Info
 ## Related Terms
 - [saiso](saiso.md)
 - [chief-information-officer-cio](chief-information-officer-cio.md)
-- [federal-information-security-modernization-act-fisma](federal-information-security-modernization-act-fisma.md)
+- [federal-information-security-management-act-fisma](federal-information-security-management-act-fisma.md)
 - [information-system](information-system.md)
 - [negative-control-security](negative-control-security.md)
-- [information-security](information-security.md)
 - [information-security-infosec](information-security-infosec.md)
 - [security-configuration-management-seccm](security-configuration-management-seccm.md)
+- [individual](individual.md)

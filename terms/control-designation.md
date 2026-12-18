@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/control_designation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-37 Rev. 2), the process of assigning a control to one of three control types: common, hybrid, or system-specific.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2)
 > "The process of assigning a control to one of three control types: common, hybrid, or system-specific."
 > Link: https://csrc.nist.gov/glossary/term/control_designation

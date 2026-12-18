@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/matching
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7693), the process of determining whether two or more asset identification expressions refer to the same asset.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7693)
 > "The process of determining whether two or more asset identification expressions refer to the same asset."
 > Link: https://csrc.nist.gov/glossary/term/matching

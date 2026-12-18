@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/statistical_bias
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-226), a form of bias that occurs when the expected value of a released statistic does not match the true statistic.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-226)
 > "A form of bias that occurs when the expected value of a released statistic does not match the true statistic."
 > Link: https://csrc.nist.gov/glossary/term/statistical_bias

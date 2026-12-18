@@ -36,10 +36,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, a TCP/IP protocol specifying the transfer of text or binary files across the network. Per IETF RFC 4949 (Informational / Cross-reference), a TCP-based, Application-Layer, Internet Standard protocol (RFC 959) for moving data files from one computer to another.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A TCP/IP protocol specifying the transfer of text or binary files across the network."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

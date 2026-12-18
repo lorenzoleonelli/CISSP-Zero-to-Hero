@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/classified_national_security_information
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-39), information that has been determined pursuant to Executive Order 13526 or any predecessor order to require protection against unauthorized disclosure and is marked to indicate its classified status when in documentary form.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-39)
 > "Information that has been determined pursuant to Executive Order 13526 or any predecessor order to require protection against unauthorized disclosure and is marked to indicate its classified status when in documentary form."
 > Link: https://csrc.nist.gov/glossary/term/classified_national_security_information

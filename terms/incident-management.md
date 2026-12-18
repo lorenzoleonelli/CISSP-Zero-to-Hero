@@ -19,10 +19,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, the management and coordination of activities associated with an actual or potential occurrence of an event that may result in adverse consequences to information or information systems.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The management and coordination of activities associated with an actual or potential occurrence of an event that may result in adverse consequences to information or information systems."
 > Link: https://www.cisa.gov/

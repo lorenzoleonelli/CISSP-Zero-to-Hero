@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/traffic_filter
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-15B, NIST SP 1800-15C), an entry in an access control list that is installed on the router or switch to enforce access controls on the network.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-15B, NIST SP 1800-15C)
 > "An entry in an access control list that is installed on the router or switch to enforce access controls on the network."
 > Link: https://csrc.nist.gov/glossary/term/traffic_filter

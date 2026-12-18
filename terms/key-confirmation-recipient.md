@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_confirmation_recipient
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-227), the party that receives assurance from the other party (i.e., the provider) that the two parties have indeed established a shared secret key or other keying material.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-227)
 > "The party that receives assurance from the other party (i.e., the provider) that the two parties have indeed established a shared secret key or other keying material."
 > Link: https://csrc.nist.gov/glossary/term/key_confirmation_recipient

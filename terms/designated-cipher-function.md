@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/designated_cipher_function
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38F), as part of the choice of the underlying block cipher with a KEK, either the forward transformation or the inverse transformation.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38F)
 > "As part of the choice of the underlying block cipher with a KEK, either the forward transformation or the inverse transformation."
 > Link: https://csrc.nist.gov/glossary/term/designated_cipher_function

@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/view
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), representation of a whole system from the perspective of a related set of concerns.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "Representation of a whole system from the perspective of a related set of concerns."
 > Link: https://csrc.nist.gov/glossary/term/view

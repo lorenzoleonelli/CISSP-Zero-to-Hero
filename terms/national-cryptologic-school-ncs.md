@@ -20,10 +20,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, the official education and training institution of the National Security Agency (NSA) and Central Security Service (CSS).
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The official education and training institution of the National Security Agency (NSA) and Central Security Service (CSS)."
 > Link: https://www.cisa.gov/

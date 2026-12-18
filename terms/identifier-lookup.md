@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/identifier_lookup
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7697), the process of determining if a single identifier name exists in a CPE dictionary.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7697)
 > "The process of determining if a single identifier name exists in a CPE dictionary."
 > Link: https://csrc.nist.gov/glossary/term/identifier_lookup

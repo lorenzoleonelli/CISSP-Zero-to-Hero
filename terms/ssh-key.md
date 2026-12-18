@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ssh_key
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7966), a term that is generally used to refer to an identity and authorized keys. The term may also be occasionally used to refer to host or server private keys.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7966)
 > "A term that is generally used to refer to an identity and authorized keys. The term may also be occasionally used to refer to host or server private keys."
 > Link: https://csrc.nist.gov/glossary/term/ssh_key

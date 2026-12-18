@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/non_fungible_token
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8472), an owned, transferable, and indivisible data record that is a digital representation of a physical or virtual linked asset. The data record is created and managed by a smart contract on a blockchain.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8472)
 > "An owned, transferable, and indivisible data record that is a digital representation of a physical or virtual linked asset. The data record is created and managed by a smart contract on a blockchain."
 > Link: https://csrc.nist.gov/glossary/term/non_fungible_token

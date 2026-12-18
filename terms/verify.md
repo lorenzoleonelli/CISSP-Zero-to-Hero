@@ -21,10 +21,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), to test or prove the truth or accuracy of a fact or value. (See: validate vs. verify, verification. Compare: authenticate.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "To test or prove the truth or accuracy of a fact or value. (See: validate vs. verify, verification. Compare: authenticate.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

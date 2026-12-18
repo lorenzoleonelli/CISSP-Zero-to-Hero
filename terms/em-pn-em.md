@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/p_sub_n
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-20), block of data representing Plaintext n.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-20)
 > "Block of data representing Plaintext n"
 > Link: https://csrc.nist.gov/glossary/term/p_sub_n

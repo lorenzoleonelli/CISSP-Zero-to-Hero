@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/k2
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38B), the second subkey.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38B)
 > "The second subkey."
 > Link: https://csrc.nist.gov/glossary/term/k2

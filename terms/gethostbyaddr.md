@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, the gethostbyaddr DNS query is when the address of a machine is known and the name is needed.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "The gethostbyaddr DNS query is when the address of a machine is known and the name is needed."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/genomic_information
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-188), information based on an individual's genome, such as a sequence of DNA or the results of genetic testing.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-188)
 > "Information based on an individual's genome, such as a sequence of DNA or the results of genetic testing."
 > Link: https://csrc.nist.gov/glossary/term/genomic_information

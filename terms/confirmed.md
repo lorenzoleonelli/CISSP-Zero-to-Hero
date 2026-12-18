@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/confirmed
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202), state of a transaction or block when consensus has been reached about its status of inclusion into the blockchain.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "State of a transaction or block when consensus has been reached about its status of inclusion into the blockchain."
 > Link: https://csrc.nist.gov/glossary/term/confirmed

@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/capability_software_asset_management
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8011 Vol. 1), an ISCM capability that identifies unauthorized software on devices that is likely to be used by attackers as a platform from which to extend compromise of the network to be mitigated.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
 > "An ISCM capability that identifies unauthorized software on devices that is likely to be used by attackers as a platform from which to extend compromise of the network to be mitigated."
 > Link: https://csrc.nist.gov/glossary/term/capability_software_asset_management

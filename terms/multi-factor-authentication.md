@@ -5,8 +5,16 @@ manual_locked: false
 summary: Per NIST CSRC (NIST SP 800-172A), authentication using two or more different
   factors to achieve authentication. Factors include something you know (e.g., PIN,
   password), something you have (e.g., cryptographic identification device, token),
-  or something you are (e.g., biometric).
-aliases: []
+  or something you are (e.g., biometric). Per Huntress, an authentication method that
+  requires users to provide two or more verification factors before granting access
+  or signing in. These factors can include something only the user would know (e.g.,
+  password/PIN), something only the user would have (e.g., token) or something only
+  the user is (e.g., biometric). MFA then uses these factors to confirm the identity
+  of someone who is requesting access to an application, website or another resource.
+  MFA is a key factor in account takeover defense.
+aliases:
+- Multi-Factor Authentication (MFA)
+- MFA
 related_terms:
 - authentication
 - password
@@ -15,7 +23,7 @@ related_terms:
 - device
 - token
 - biometric
-- personal-identification-number-pin
+- verification
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -80,12 +88,11 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-171 Rev. 1)
   url: https://csrc.nist.gov/glossary/term/multi_factor_authentication
+- name: Huntress
+  ref: Huntress Cybersecurity 101
+  url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-172A), authentication using two or more different factors to achieve authentication. Factors include something you know (e.g., PIN, password), something you have (e.g., cryptographic identification device, token), or something you are (e.g., biometric).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-172A)
 > "Authentication using two or more different factors to achieve authentication. Factors include something you know (e.g., PIN, password), something you have (e.g., cryptographic identification device, token), or something you are (e.g., biometric)."
 > Link: https://csrc.nist.gov/glossary/term/multi_factor_authentication
@@ -166,6 +173,10 @@ Per NIST CSRC (NIST SP 800-172A), authentication using two or more different fac
 > "Authentication using two or more different factors to achieve authentication. Factors include something you know (e.g., PIN, password); something you have (e.g., cryptographic identification device, token); or something you are (e.g., biometric). See also Authenticator."
 > Link: https://csrc.nist.gov/glossary/term/multi_factor_authentication
 
+### Huntress — Huntress Cybersecurity 101
+> "An authentication method that requires users to provide two or more verification factors before granting access or signing in. These factors can include something only the user would know (e.g., password/PIN), something only the user would have (e.g., token) or something only the user is (e.g., biometric). MFA then uses these factors to confirm the identity of someone who is requesting access to an application, website or another resource. MFA is a key factor in account takeover defense."
+> Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
+
 ## Related Terms
 - [authentication](authentication.md)
 - [password](password.md)
@@ -174,4 +185,4 @@ Per NIST CSRC (NIST SP 800-172A), authentication using two or more different fac
 - [device](device.md)
 - [token](token.md)
 - [biometric](biometric.md)
-- [personal-identification-number-pin](personal-identification-number-pin.md)
+- [verification](verification.md)

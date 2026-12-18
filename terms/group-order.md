@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/group_order
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-186), cardinality of the group.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-186)
 > "Cardinality of the group."
 > Link: https://csrc.nist.gov/glossary/term/group_order

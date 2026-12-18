@@ -36,10 +36,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-161r1-upd1), organization or entity that acquires or procures a product or service. Per IETF RFC 4949, 1. (O) /SET/ "The financial institution that establishes an account with a merchant and processes payment card authorizations and payments." [SET1] 2. (O) /SET/ "The institution (or its agent) that acquires from the card acceptor the financial data relating to the transaction and initiates that data into an interchange system." [SET2].
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-161r1-upd1)
 > "Organization or entity that acquires or procures a product or service."
 > Link: https://csrc.nist.gov/glossary/term/acquirer

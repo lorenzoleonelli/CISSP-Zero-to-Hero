@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/systems_security_officer
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), see information systems security officer (ISSO).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "See information systems security officer (ISSO)."
 > Link: https://csrc.nist.gov/glossary/term/systems_security_officer

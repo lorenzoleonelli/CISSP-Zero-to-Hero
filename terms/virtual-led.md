@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/virtual_led
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-50r1), when instruction occurs in a virtual or simulated environment and is presented or facilitated by an instructor in real time.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-50r1)
 > "When instruction occurs in a virtual or simulated environment and is presented or facilitated by an instructor in real time."
 > Link: https://csrc.nist.gov/glossary/term/virtual_led

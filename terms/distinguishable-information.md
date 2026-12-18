@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/distinguishable_information
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-122), information that can be used to identify an individual.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-122)
 > "Information that can be used to identify an individual."
 > Link: https://csrc.nist.gov/glossary/term/distinguishable_information

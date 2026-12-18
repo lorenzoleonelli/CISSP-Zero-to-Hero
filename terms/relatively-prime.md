@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/relatively_prime
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1), two positive integers are relatively prime if their greatest common divisor is 1.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
 > "Two positive integers are relatively prime if their greatest common divisor is 1."
 > Link: https://csrc.nist.gov/glossary/term/relatively_prime

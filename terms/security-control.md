@@ -58,10 +58,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/security_control
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-175A), a safeguard or countermeasure prescribed for an information system or an organization designed to protect the confidentiality, integrity, and availability of its information and to meet a set of defined security requirements.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-175A)
 > "A safeguard or countermeasure prescribed for an information system or an organization designed to protect the confidentiality, integrity, and availability of its information and to meet a set of defined security requirements."
 > Link: https://csrc.nist.gov/glossary/term/security_control

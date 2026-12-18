@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/aspect
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), the parts, features, and characteristics used to describe, consider, interpret, or assess something.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "The parts, features, and characteristics used to describe, consider, interpret, or assess something."
 > Link: https://csrc.nist.gov/glossary/term/aspect

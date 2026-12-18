@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/issuance
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7682), agreeing on the type of token that will be used for future authentication.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7682)
 > "Agreeing on the type of token that will be used for future authentication"
 > Link: https://csrc.nist.gov/glossary/term/issuance

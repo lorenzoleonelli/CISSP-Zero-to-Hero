@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/bridging
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), facilitating interoperation by the act of transforming the syntax and semantics of data and control from one type of access control system to another.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "Facilitating interoperation by the act of transforming the syntax and semantics of data and control from one type of access control system to another."
 > Link: https://csrc.nist.gov/glossary/term/bridging

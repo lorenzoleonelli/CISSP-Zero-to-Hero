@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/te
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-12 Rev. 1, NIST SP 800-161, NIST SP 800-30 Rev. 1, NIST SP 800-82 Rev. 2), an event or situation that has the potential for causing undesirable consequences or impact.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-12 Rev. 1, NIST SP 800-161, NIST SP 800-30 Rev. 1, NIST SP 800-82 Rev. 2)
 > "An event or situation that has the potential for causing undesirable consequences or impact."
 > Link: https://csrc.nist.gov/glossary/term/te

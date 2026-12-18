@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/u_lowercase
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38A), the number of bits in the last plaintext or ciphertext block.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38A)
 > "The number of bits in the last plaintext or ciphertext block."
 > Link: https://csrc.nist.gov/glossary/term/u_lowercase

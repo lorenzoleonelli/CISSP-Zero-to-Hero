@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/component_test
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-84), a test of individual hardware and software components or groups of related components.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-84)
 > "A test of individual hardware and software components or groups of related components."
 > Link: https://csrc.nist.gov/glossary/term/component_test

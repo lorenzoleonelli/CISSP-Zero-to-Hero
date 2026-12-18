@@ -27,10 +27,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/platform
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7695), a computer or hardware device and/or associated operating system, or a virtual environment, on which software can be installed or run. Examples of platforms include Linux™, Microsoft Windows Vista®, and Java™.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7695)
 > "A computer or hardware device and/or associated operating system, or a virtual environment, on which software can be installed or run. Examples of platforms include Linux™, Microsoft Windows Vista®, and Java™."
 > Link: https://csrc.nist.gov/glossary/term/platform

@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/proof_of_work_consensus_model
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202), a consensus model where a publishing node wins the right to publish the next block by expending time, energy, and computational cycles to solve a hard-to-solve, but easy-to-verify problem (e.g., finding the nonce which, when combined with the data to be added to the block, will result in a specific output pattern).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "A consensus model where a publishing node wins the right to publish the next block by expending time, energy, and computational cycles to solve a hard-to-solve, but easy-to-verify problem (e.g., finding the nonce which, when combined with the data to be added to the block, will result in a specific output pattern)."
 > Link: https://csrc.nist.gov/glossary/term/proof_of_work_consensus_model

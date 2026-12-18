@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/authenticator_binding
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4), the establishment of an association between a specific authenticator and a subscriber account that allows the authenticator to authenticate the subscriber associated with the account, possibly in conjunction with other authenticators.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
 > "The establishment of an association between a specific authenticator and a subscriber account that allows the authenticator to authenticate the subscriber associated with the account, possibly in conjunction with other authenticators."
 > Link: https://csrc.nist.gov/glossary/term/authenticator_binding

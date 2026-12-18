@@ -28,10 +28,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/block_cipher_mode_of_operation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-55v1), the value of the random sample that occurs with the greatest frequency. This value is not necessarily unique.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-55v1)
 > "The value of the random sample that occurs with the greatest frequency. This value is not necessarily unique."
 > Link: https://csrc.nist.gov/glossary/term/block_cipher_mode_of_operation

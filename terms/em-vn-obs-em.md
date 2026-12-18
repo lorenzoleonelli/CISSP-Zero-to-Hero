@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/vnobs
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-22 Rev. 1a), the observed number of runs in a sequence of length n. See Sections 2.3 and 3.3.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "The observed number of runs in a sequence of length n. See Sections 2.3 and 3.3."
 > Link: https://csrc.nist.gov/glossary/term/vnobs

@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/user_agreement
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-47 Rev. 1), a user-based agreement that is similar to rules of behavior. It specifies user responsibilities when exchanging information or accessing information or systems that contain the exchanged information. Also known as access agreement or acceptable use agreement.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-47 Rev. 1)
 > "A user-based agreement that is similar to rules of behavior. It specifies user responsibilities when exchanging information or accessing information or systems that contain the exchanged information. Also known as access agreement or acceptable use agreement."
 > Link: https://csrc.nist.gov/glossary/term/user_agreement

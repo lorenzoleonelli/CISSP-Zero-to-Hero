@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/variability
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), changes in dataset, whether data flow rate, format/structure, semantics, and/or quality that impact the analytics application.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "Changes in dataset, whether data flow rate, format/structure, semantics, and/or quality that impact the analytics application."
 > Link: https://csrc.nist.gov/glossary/term/variability

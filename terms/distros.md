@@ -20,10 +20,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a Linux distribution is an operating system made from a software collection that includes the Linux kernel and often a package management system.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A Linux distribution is an operating system made from a software collection that includes the Linux kernel and often a package management system."
 > Link: https://www.cisa.gov/

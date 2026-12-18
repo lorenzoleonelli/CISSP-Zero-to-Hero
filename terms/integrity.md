@@ -36,11 +36,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, integrity is the need to ensure that information has not been changed accidentally or deliberately, and that it is accurate and complete. Per CISA, the property whereby information, an information system, or a component of a system has not been modified or destroyed in an unauthorized manner.
-A state in which information has remained unaltered from the point it was produced by a source, during transmission, storage, and eventual receipt by the destination. Per IETF RFC 4949, see: data integrity, datagram integrity service, correctness integrity, source integrity, stream integrity service, system integrity.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Integrity is the need to ensure that information has not been changed accidentally or deliberately, and that it is accurate and complete."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

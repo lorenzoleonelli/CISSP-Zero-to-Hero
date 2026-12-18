@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/network_layer
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-113, NIST SP 1800-21B), layer of the TCP/IP protocol stack that is responsible for routing packets across networks.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-113, NIST SP 1800-21B)
 > "Layer of the TCP/IP protocol stack that is responsible for routing packets across networks."
 > Link: https://csrc.nist.gov/glossary/term/network_layer

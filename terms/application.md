@@ -43,10 +43,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/application
 ---
 
-## Summary
-Per NIST CSRC (FIPS 201-3), a hardware/software system implemented to satisfy a particular set of requirements. In this context, an application incorporates a system used to satisfy a subset of requirements related to the verification or identification of an end user’s <i>identity</i> so that the end user’s <i>identifier</i> can be used to facilitate the end user’s interaction with the system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
 > "A hardware/software system implemented to satisfy a particular set of requirements. In this context, an application incorporates a system used to satisfy a subset of requirements related to the verification or identification of an end user’s <i>identity</i> so that the end user’s <i>identifier</i> can be used to facilitate the end user’s interaction with the system."
 > Link: https://csrc.nist.gov/glossary/term/application

@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/derived_test_requirement
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7511 Rev. 4), a statement of requirement, needed information, and associated test procedures necessary to test a specific SCAP feature.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7511 Rev. 4)
 > "A statement of requirement, needed information, and associated test procedures necessary to test a specific SCAP feature."
 > Link: https://csrc.nist.gov/glossary/term/derived_test_requirement

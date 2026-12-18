@@ -17,10 +17,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, traceroute is a tool the maps the route a packet takes from the local machine to a remote destination.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Traceroute is a tool the maps the route a packet takes from the local machine to a remote destination."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

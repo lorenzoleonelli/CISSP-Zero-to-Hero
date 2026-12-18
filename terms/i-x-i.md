@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/brace_x
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-108, NIST SP 800-108r1), used to indicate that data X is an optional input to the key derivation function.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-108, NIST SP 800-108r1)
 > "Used to indicate that data X is an optional input to the key derivation function."
 > Link: https://csrc.nist.gov/glossary/term/brace_x

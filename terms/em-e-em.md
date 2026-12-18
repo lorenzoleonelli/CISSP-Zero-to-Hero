@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/expected_value_of_random_value
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-22 Rev. 1a), the original input string of zero and one bits to be tested.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "The original input string of zero and one bits to be tested."
 > Link: https://csrc.nist.gov/glossary/term/e

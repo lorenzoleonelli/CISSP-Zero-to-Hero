@@ -80,10 +80,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (FIPS 203, NIST IR 8547), the set of hardware, software, and/or firmware that implements approved cryptographic functions (including key generation) that are contained within the cryptographic boundary of the module. Per IETF RFC 4949 (Informational / Cross-reference), a set of hardware, software, firmware, or some combination thereof that implements cryptographic logic or processes, including cryptographic algorithms, and is contained within the module's "cryptographic boundary", which is an explicitly defined contiguous perimeter that establishes the physical bounds of the module. [FP140].
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 203, NIST IR 8547)
 > "The set of hardware, software, and/or firmware that implements approved cryptographic functions (including key generation) that are contained within the cryptographic boundary of the module."
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_module

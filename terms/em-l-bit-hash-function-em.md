@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/l_bit_hash_function
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-107 Rev. 1), a hash function for which the length of the output is L bits.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-107 Rev. 1)
 > "A hash function for which the length of the output is L bits."
 > Link: https://csrc.nist.gov/glossary/term/l_bit_hash_function

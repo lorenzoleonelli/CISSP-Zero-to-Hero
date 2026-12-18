@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/kmn
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-12 Rev. 1), the activities involving the handling of cryptographic keys and other related security parameters (e.g., initialization vectors) during the entire lifecycle of the keys, including their generation, storage, establishment, entry and output, use and destruction.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-12 Rev. 1)
 > "The activities involving the handling of cryptographic keys and other related security parameters (e.g., initialization vectors) during the entire lifecycle of the keys, including their generation, storage, establishment, entry and output, use and destruction."
 > Link: https://csrc.nist.gov/glossary/term/kmn

@@ -16,10 +16,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, cyber law is the legal framework that governs the use of computers, digital networks, and the internet.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Cyber law is the legal framework that governs the use of computers, digital networks, and the internet"
 > Link: https://www.cisa.gov/

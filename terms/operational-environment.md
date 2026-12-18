@@ -31,10 +31,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/operational_environment
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), context determining the setting and circumstance of all influences on a delivered system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "Context determining the setting and circumstance of all influences on a delivered system."
 > Link: https://csrc.nist.gov/glossary/term/operational_environment

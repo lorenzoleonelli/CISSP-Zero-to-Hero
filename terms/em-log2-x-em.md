@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/log2_x
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-22 Rev. 1a), defined as ln(x)/ln(2), where ln is the natural logarithm.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "Defined as ln(x)/ln(2), where ln is the natural logarithm."
 > Link: https://csrc.nist.gov/glossary/term/log2_x

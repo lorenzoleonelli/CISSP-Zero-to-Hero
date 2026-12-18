@@ -18,10 +18,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), a security model that is formal. Example: Bell-LaPadula model. [Land] (See: formal, security model.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "A security model that is formal. Example: Bell-LaPadula model. [Land] (See: formal, security model.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

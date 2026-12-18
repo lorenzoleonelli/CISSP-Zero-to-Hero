@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cce_id
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7511 Rev. 4), an identifier for a specific configuration defined within the official CCE Dictionary and that conforms to the CCE specification.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7511 Rev. 4)
 > "An identifier for a specific configuration defined within the official CCE Dictionary and that conforms to the CCE specification."
 > Link: https://csrc.nist.gov/glossary/term/cce_id

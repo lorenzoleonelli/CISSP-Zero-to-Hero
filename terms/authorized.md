@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/authorized
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 5153), entitled to a specific mode of access.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 5153)
 > "Entitled to a specific mode of access."
 > Link: https://csrc.nist.gov/glossary/term/authorized

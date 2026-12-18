@@ -37,10 +37,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, a web of trust is the trust that naturally evolves as a user starts to trust other's signatures, and the signatures that they trust. Per IETF RFC 4949 (Deprecated usage), /PGP/ A PKI architecture in which each certificate user defines their own trust anchor(s) by depending on personal relationships. (See: trust anchor. Compare: hierarchical PKI, mesh PKI.) Deprecated Usage: IDOCs SHOULD NOT use this term except with reference to PGP. This term mixes concepts in potentially misleading ways; e.g., this architecture does not depend on World Wide Web technology. Instead of this term, IDOCs MAY use "trust- file PKI". (See: web, Web). Tutorial: This type of architecture does not usually include public repositories of certificates. Instead, each certificate user builds their own, private repository of trusted public keys by making personal judgments about being able to trust certain people to be holding properly certified keys of other people. It is this set of person-to-person relationships from which the architecture gets its name.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A web of trust is the trust that naturally evolves as a user starts to trust other's signatures, and the signatures that they trust."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

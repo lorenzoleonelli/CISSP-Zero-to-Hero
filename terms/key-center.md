@@ -32,10 +32,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 2 Rev.1), a common central source of the keys or key components that are necessary to support cryptographically protected exchanges within one or more communicating groups. Per IETF RFC 4949 (Informational / Cross-reference), a centralized, key-distribution process (used in symmetric cryptography), usually a separate computer system, that uses master keys (i.e., KEKs) to encrypt and distribute session keys needed by a community of users. Tutorial: An ANSI standard [A9017] defines two types of key center: "key distribution center" and "key translation center".
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
 > "A common central source of the keys or key components that are necessary to support cryptographically protected exchanges within one or more communicating groups."
 > Link: https://csrc.nist.gov/glossary/term/key_center

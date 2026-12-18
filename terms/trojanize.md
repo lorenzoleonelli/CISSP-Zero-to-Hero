@@ -14,10 +14,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, to convert into a Trojan.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "To convert into a Trojan"
 > Link: https://www.cisa.gov/

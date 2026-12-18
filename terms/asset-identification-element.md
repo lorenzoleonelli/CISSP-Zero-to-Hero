@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/asset_identification_element
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7693), a complete, bound expression of an asset identification using the constructs defined in this specification.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7693)
 > "A complete, bound expression of an asset identification using the constructs defined in this specification."
 > Link: https://csrc.nist.gov/glossary/term/asset_identification_element

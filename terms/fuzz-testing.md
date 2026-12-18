@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/fuzz_testing
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-95), similar to fault injection in that invalid data is input into the application via the environment, or input by one process into another process. Fuzz testing is implemented by tools called fuzzers, which are programs or script that submit some combination of inputs to the test target to reveal how it responds.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-95)
 > "Similar to fault injection in that invalid data is input into the application via the environment, or input by one process into another process. Fuzz testing is implemented by tools called fuzzers, which are programs or script that submit some combination of inputs to the test target to reveal how it responds."
 > Link: https://csrc.nist.gov/glossary/term/fuzz_testing

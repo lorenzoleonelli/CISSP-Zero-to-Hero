@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/closed_source_operating_system
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-101 Rev. 1), source code for an operating system is not publically available.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1)
 > "Source code for an operating system is not publically available."
 > Link: https://csrc.nist.gov/glossary/term/closed_source_operating_system

@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/macdata
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1), a byte string input to the MacTag computation.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
 > "A byte string input to the MacTag computation."
 > Link: https://csrc.nist.gov/glossary/term/macdata

@@ -36,10 +36,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/interface
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-213), a boundary between the IoT device and entities where interactions take place. There are two types of interfaces: network and local.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-213)
 > "A boundary between the IoT device and entities where interactions take place. There are two types of interfaces: network and local."
 > Link: https://csrc.nist.gov/glossary/term/interface

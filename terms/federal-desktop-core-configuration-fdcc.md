@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/federal_desktop_core_configuration
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-128), oMB-mandated set of security configurations for all federal workstation and laptop devices that run either Windows XP or Vista.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-128)
 > "OMB-mandated set of security configurations for all federal workstation and laptop devices that run either Windows XP or Vista."
 > Link: https://csrc.nist.gov/glossary/term/federal_desktop_core_configuration

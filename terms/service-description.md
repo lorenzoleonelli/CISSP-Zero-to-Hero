@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/service_description
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-95), a set of documents that describe the interface to and semantics of a service.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-95)
 > "A set of documents that describe the interface to and semantics of a service."
 > Link: https://csrc.nist.gov/glossary/term/service_description

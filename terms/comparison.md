@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/comparison
 ---
 
-## Summary
-Per NIST CSRC (FIPS 201-3), estimation, calculation, or measurement of similarity or dissimilarity between biometric probe(s) and biometric reference(s).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
 > "Estimation, calculation, or measurement of similarity or dissimilarity between biometric probe(s) and biometric reference(s)."
 > Link: https://csrc.nist.gov/glossary/term/comparison

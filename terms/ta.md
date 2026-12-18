@@ -36,10 +36,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ta
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-32), entity authorized to act as a representative of an Agency in confirming Subscriber identification during the registration process. Trusted Agents do not have automated interfaces with Certification Authorities.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-32)
 > "Entity authorized to act as a representative of an Agency in confirming Subscriber identification during the registration process. Trusted Agents do not have automated interfaces with Certification Authorities."
 > Link: https://csrc.nist.gov/glossary/term/ta

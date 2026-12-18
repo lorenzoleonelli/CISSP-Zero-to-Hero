@@ -31,10 +31,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, a collection of host computers together with the sub-network or inter-network through which they can exchange data. Per IETF RFC 4949 (Informational / Cross-reference), a collection of host computers together with the subnetwork or internetwork through which they can exchange data. Usage: This definition is intended to cover systems of all sizes and types, ranging from the complex Internet to a simple system composed of a personal computer dialing in as a remote terminal of another computer.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A collection of host computers together with the sub-network or inter-network through which they can exchange data."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

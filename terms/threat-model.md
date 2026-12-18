@@ -17,10 +17,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, a threat model is used to describe a given threat and the harm it could to do a system if it has a vulnerability.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A threat model is used to describe a given threat and the harm it could to do a system if it has a vulnerability."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

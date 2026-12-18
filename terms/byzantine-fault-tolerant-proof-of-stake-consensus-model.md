@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/byzantine_fault_tolerant_proof_of_stake_consensus_model
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202), a proof of stake consensus model where the blockchain decides the next block by allowing all staked members to “vote” on which submitted block to include next.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "A proof of stake consensus model where the blockchain decides the next block by allowing all staked members to “vote” on which submitted block to include next."
 > Link: https://csrc.nist.gov/glossary/term/byzantine_fault_tolerant_proof_of_stake_consensus_model

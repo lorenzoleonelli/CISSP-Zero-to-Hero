@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/system_or_device_certificate
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), the system or device whose name appears as the subject in a certificate.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "The system or device whose name appears as the subject in a certificate."
 > Link: https://csrc.nist.gov/glossary/term/system_or_device_certificate

@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, an echo request is an ICMP message sent to a machine to determine if it is online and how long traffic takes to get to it.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "An echo request is an ICMP message sent to a machine to determine if it is online and how long traffic takes to get to it."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

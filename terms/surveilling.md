@@ -12,6 +12,7 @@ related_terms:
 - computer
 - context
 - cybersecurity
+- continuous-monitoring
 - network
 review_status: sourced_draft
 review_reasons: []
@@ -21,10 +22,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, the practice of monitoring computer networks and systems for threats, while surveillance is the act of observing them. In the context of cybersecurity, "surveillance" refers to the continuous monitoring of a network to detect and respond to cyberattacks.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The practice of monitoring computer networks and systems for threats, while surveillance is the act of observing them. In the context of cybersecurity, "surveillance" refers to the continuous monitoring of a network to detect and respond to cyberattacks."
 > Link: https://www.cisa.gov/
@@ -34,4 +31,5 @@ Per CISA, the practice of monitoring computer networks and systems for threats, 
 - [computer](computer.md)
 - [context](context.md)
 - [cybersecurity](cybersecurity.md)
+- [continuous-monitoring](continuous-monitoring.md)
 - [network](network.md)

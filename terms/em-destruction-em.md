@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/destruction
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 2), the process of overwriting, erasing, or physically destroying a key so that it cannot be recovered.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 2)
 > "The process of overwriting, erasing, or physically destroying a key so that it cannot be recovered."
 > Link: https://csrc.nist.gov/glossary/term/destruction

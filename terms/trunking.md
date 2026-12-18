@@ -16,10 +16,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, trunking is connecting switched together so that they can share VLAN information between them.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Trunking is connecting switched together so that they can share VLAN information between them."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

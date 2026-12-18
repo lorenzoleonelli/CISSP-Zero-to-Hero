@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/risk_detail_report
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8286), a report listing detailed risk scenario information supporting the contents of a risk register entry including, but not limited to, risk history information, risk analysis data, and information about individual and organizational accountability.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8286)
 > "A report listing detailed risk scenario information supporting the contents of a risk register entry including, but not limited to, risk history information, risk analysis data, and information about individual and organizational accountability."
 > Link: https://csrc.nist.gov/glossary/term/risk_detail_report

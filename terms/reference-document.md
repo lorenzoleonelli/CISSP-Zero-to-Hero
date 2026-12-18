@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/reference_document
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8278r1, NIST IR 8278Ar1), a document being compared to a Focal Document, such as traditional documents, products, services, education materials, and training.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8278r1, NIST IR 8278Ar1)
 > "A document being compared to a Focal Document, such as traditional documents, products, services, education materials, and training."
 > Link: https://csrc.nist.gov/glossary/term/reference_document

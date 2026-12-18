@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/consuming_application
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90A Rev. 1), the application (including middleware) that uses random numbers or bits obtained from an approved random bit generator.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90A Rev. 1)
 > "The application (including middleware) that uses random numbers or bits obtained from an approved random bit generator."
 > Link: https://csrc.nist.gov/glossary/term/consuming_application

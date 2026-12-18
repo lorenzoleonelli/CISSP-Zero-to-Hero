@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cumulative_distribution_function
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-22 Rev. 1a), a function giving the probability that the random variable X is less than or equal to x, for every value x. That is, F(x) = P(X £ x).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "A function giving the probability that the random variable X is less than or equal to x, for every value x. That is, F(x) = P(X £ x)."
 > Link: https://csrc.nist.gov/glossary/term/cumulative_distribution_function

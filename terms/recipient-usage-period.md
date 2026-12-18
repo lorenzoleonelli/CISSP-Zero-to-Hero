@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/recipient_usage_period
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4), the period of time during which the protected information is processed (e.g., decrypted).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 4)
 > "The period of time during which the protected information is processed (e.g., decrypted)."
 > Link: https://csrc.nist.gov/glossary/term/recipient_usage_period

@@ -35,10 +35,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), cOMSEC facility generating and distributing key in electronic form. Per IETF RFC 4949 (Informational / Cross-reference), see: Key Distribution Center.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "COMSEC facility generating and distributing key in electronic form."
 > Link: https://csrc.nist.gov/glossary/term/key_distribution_center

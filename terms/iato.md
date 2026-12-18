@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/iato
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-79-2), interim Authorization to Operate; issued by a DAO to an issuer who is not satisfactorily performing PIV Card and/or Derived PIV Credential specified services (e.g., identity proofing/registration (if applicable)), card/token production, activation/issuance and maintenance).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-79-2)
 > "Interim Authorization to Operate; issued by a DAO to an issuer who is not satisfactorily performing PIV Card and/or Derived PIV Credential specified services (e.g., identity proofing/registration (if applicable)), card/token production, activation/issuance and maintenance)."
 > Link: https://csrc.nist.gov/glossary/term/iato

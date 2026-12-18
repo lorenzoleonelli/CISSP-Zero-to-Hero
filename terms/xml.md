@@ -27,10 +27,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7250, NISTIR 7387), a flexible text format designed to describe data for electronic publishing. Per IETF RFC 4949 (Normative / Defined term), a version of Standard Generalized Markup Language (ISO 8879) that separately represents a document's content and its structure. XML was designed by W3C for use on the World Wide Web.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7250, NISTIR 7387)
 > "a flexible text format designed to describe data for electronic publishing."
 > Link: https://csrc.nist.gov/glossary/term/xml

@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/mlen
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38B), the bit length of the message.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38B)
 > "The bit length of the message."
 > Link: https://csrc.nist.gov/glossary/term/mlen

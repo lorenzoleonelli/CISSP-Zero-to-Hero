@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/dlc
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56A Rev. 2), discrete Logarithm Cryptography, which is comprised of both Finite Field Cryptography (FFC) and Elliptic Curve Cryptography (ECC).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56A Rev. 2)
 > "Discrete Logarithm Cryptography, which is comprised of both Finite Field Cryptography (FFC) and Elliptic Curve Cryptography (ECC)."
 > Link: https://csrc.nist.gov/glossary/term/dlc

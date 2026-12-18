@@ -17,10 +17,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, intentionally taking over the account of an owner or maintainer who hosts a repository.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Intentionally taking over the account of an owner or maintainer who hosts a repository."
 > Link: https://www.cisa.gov/

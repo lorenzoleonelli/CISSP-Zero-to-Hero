@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/web_browser
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-28 Version 2), client software used to view Web content.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-28 Version 2)
 > "Client software used to view Web content."
 > Link: https://csrc.nist.gov/glossary/term/web_browser

@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/protecting_application
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), an application that controls access to protected resources.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "An application that controls access to protected resources."
 > Link: https://csrc.nist.gov/glossary/term/protecting_application

@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cloud_consumer
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8006), a person or organization that maintains a business relationship with and uses service from Cloud Providers.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8006)
 > "A person or organization that maintains a business relationship with and uses service from Cloud Providers"
 > Link: https://csrc.nist.gov/glossary/term/cloud_consumer

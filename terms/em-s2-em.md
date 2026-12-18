@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/s2
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-22 Rev. 1a), the variance of a random variable = (standard deviation)2.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "The variance of a random variable = (standard deviation)2."
 > Link: https://csrc.nist.gov/glossary/term/s2

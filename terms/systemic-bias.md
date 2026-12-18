@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/systemic_bias
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-226), a form of bias that results from rules, processes, or norms that advantage certain social groups and disadvantages others.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-226)
 > "A form of bias that results from rules, processes, or norms that advantage certain social groups and disadvantages others."
 > Link: https://csrc.nist.gov/glossary/term/systemic_bias

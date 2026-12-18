@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/equivalent_security_domains
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), two or more security domains that have FCKMS security policies that have been determined to provide equivalent protection for the information.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "Two or more security domains that have FCKMS security policies that have been determined to provide equivalent protection for the information."
 > Link: https://csrc.nist.gov/glossary/term/equivalent_security_domains

@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/quarantining
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-83 Rev. 1), storing files containing malware in isolation for future disinfection or examination.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-83 Rev. 1)
 > "Storing files containing malware in isolation for future disinfection or examination."
 > Link: https://csrc.nist.gov/glossary/term/quarantining

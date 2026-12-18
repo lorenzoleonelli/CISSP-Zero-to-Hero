@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/discussion
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-172r3), statements used to provide additional explanatory information for controls, control enhancements, security requirements, or enhanced security requirements.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-172r3)
 > "Statements used to provide additional explanatory information for controls, control enhancements, security requirements, or enhanced security requirements."
 > Link: https://csrc.nist.gov/glossary/term/discussion

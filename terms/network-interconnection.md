@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/network_interconnection
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-47 Rev. 1), a physical or virtual communications link between two or more networks operated by different organizations or operated within the same organization but within different authorization boundaries.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-47 Rev. 1)
 > "A physical or virtual communications link between two or more networks operated by different organizations or operated within the same organization but within different authorization boundaries."
 > Link: https://csrc.nist.gov/glossary/term/network_interconnection

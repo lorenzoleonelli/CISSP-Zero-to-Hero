@@ -49,10 +49,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-188), any information relating to an identified or identifiable natural person (data subject). Per IETF RFC 4949 (Informational / Cross-reference), information about a particular person, especially information of an intimate or critical nature, that could cause harm or pain to that person if disclosed to unauthorized parties. Examples: medical record, arrest record, credit report, academic transcript, training report, job application, credit card number, Social Security number. (See: privacy.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-188)
 > "Any information relating to an identified or identifiable natural person (data subject)."
 > Link: https://csrc.nist.gov/glossary/term/personal_information

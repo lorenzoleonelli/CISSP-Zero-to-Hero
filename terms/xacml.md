@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/xacml
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7316), a general purpose language for specifying access control policies.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7316)
 > "A general purpose language for specifying access control policies."
 > Link: https://csrc.nist.gov/glossary/term/xacml

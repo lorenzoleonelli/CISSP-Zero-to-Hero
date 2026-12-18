@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/state
 ---
 
-## Summary
-Per NIST CSRC (FIPS 197), intermediate result of the AES block cipher that is represented as a two-dimensional array of bytes with four rows and&nbsp;<span class="math-tex">\(Nb\)</span>&nbsp;columns.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 197)
 > "Intermediate result of the AES block cipher that is represented as a two-dimensional array of bytes with four rows and&nbsp;<span class="math-tex">\(Nb\)</span>&nbsp;columns."
 > Link: https://csrc.nist.gov/glossary/term/state

@@ -25,10 +25,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a bot herder (or botmaster) is a cybercriminal who controls a botnet - a network of compromised internet-connected devices (computers, smartphones, IoT gadgets). These devices, known as "bots" or "zombies," are infected with malware that allows the bot herder to remotely command them to perform large-scale malicious activities, often without the owners' knowledge.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A bot herder (or botmaster) is a cybercriminal who controls a botnet - a network of compromised internet-connected devices (computers, smartphones, IoT gadgets). These devices, known as "bots" or "zombies," are infected with malware that allows the bot herder to remotely command them to perform large-scale malicious activities, often without the owners' knowledge"
 > Link: https://www.cisa.gov/

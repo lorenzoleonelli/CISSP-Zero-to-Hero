@@ -14,10 +14,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, distance vectors measure the cost of routes to determine the best route to all known networks.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Distance vectors measure the cost of routes to determine the best route to all known networks."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/de_registration_of_a_key
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 2 Rev.1), the inactivation of the records of a key that was registered by a registration authority.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
 > "The inactivation of the records of a key that was registered by a registration authority."
 > Link: https://csrc.nist.gov/glossary/term/de_registration_of_a_key

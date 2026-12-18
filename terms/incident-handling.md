@@ -41,10 +41,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/incident_handling
 ---
 
-## Summary
-Per SANS, incident Handling is an action plan for dealing with intrusions, cyber-theft, denial of service, fire, floods, and other security-related events. It is comprised of a six step process: Preparation, Identification, Containment, Eradication, Recovery, and Lessons Learned. Per NIST CSRC (NIST SP 800-61r3), the remediation or mitigation of violations of security policies and recommended practices.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Incident Handling is an action plan for dealing with intrusions, cyber-theft, denial of service, fire, floods, and other security-related events. It is comprised of a six step process: Preparation, Identification, Containment, Eradication, Recovery, and Lessons Learned."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

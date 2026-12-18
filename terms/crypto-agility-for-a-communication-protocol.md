@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/crypto_agility_for_a_communication_protocol
 ---
 
-## Summary
-Per NIST CSRC (NIST CSWP 39-upd1), the ability to maintain interoperability when introducing new cryptographic algorithms and preventing the use of vulnerable algorithms.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST CSWP 39-upd1)
 > "The ability to maintain interoperability when introducing new cryptographic algorithms and preventing the use of vulnerable algorithms."
 > Link: https://csrc.nist.gov/glossary/term/crypto_agility_for_a_communication_protocol

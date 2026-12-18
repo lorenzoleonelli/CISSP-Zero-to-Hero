@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/physical_security_compromise
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), the unauthorized access to sensitive data, hardware, and/or software by physical means.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "The unauthorized access to sensitive data, hardware, and/or software by physical means."
 > Link: https://csrc.nist.gov/glossary/term/physical_security_compromise

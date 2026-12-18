@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/sector
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-86), the smallest unit that can be accessed on media.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
 > "The smallest unit that can be accessed on media."
 > Link: https://csrc.nist.gov/glossary/term/sector

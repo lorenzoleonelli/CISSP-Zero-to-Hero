@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/int_x
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38D), the integer for which the bit string X is a binary representation. len(X) The bit length of the bit string X.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38D)
 > "The integer for which the bit string X is a binary representation. len(X) The bit length of the bit string X."
 > Link: https://csrc.nist.gov/glossary/term/int_x

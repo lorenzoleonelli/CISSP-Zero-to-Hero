@@ -14,10 +14,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a professional player of computer games.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A professional player of computer games"
 > Link: https://www.cisa.gov/

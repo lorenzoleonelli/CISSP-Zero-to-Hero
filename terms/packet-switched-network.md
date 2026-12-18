@@ -17,10 +17,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, a packet switched network is where individual packets each follow their own paths through the network from one endpoint to another.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A packet switched network is where individual packets each follow their own paths through the network from one endpoint to another."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/pivoting
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C), a process where an attacker uses one compromised system to move to another system within an organization.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C)
 > "A process where an attacker uses one compromised system to move to another system within an organization."
 > Link: https://csrc.nist.gov/glossary/term/pivoting

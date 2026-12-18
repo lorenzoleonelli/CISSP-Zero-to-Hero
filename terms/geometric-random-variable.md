@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/geometric_random_variable
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-22 Rev. 1a), a random variable that takes the value k, a non-negative integer with probability pk(1-p). The random variable x is the number of successes before a failure in an infinite series of Bernoulli trials.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "A random variable that takes the value k, a non-negative integer with probability pk(1-p). The random variable x is the number of successes before a failure in an infinite series of Bernoulli trials."
 > Link: https://csrc.nist.gov/glossary/term/geometric_random_variable

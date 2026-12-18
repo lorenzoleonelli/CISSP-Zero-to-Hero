@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/central_limit_theorem
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-22 Rev. 1a), for a random sample of size n from a population with meanm and variance s2, the distribution of the sample means is approximately normal with mean m and variance s2/n as the sample size increases.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "For a random sample of size n from a population with meanm and variance s2, the distribution of the sample means is approximately normal with mean m and variance s2/n as the sample size increases."
 > Link: https://csrc.nist.gov/glossary/term/central_limit_theorem

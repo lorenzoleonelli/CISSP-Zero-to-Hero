@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/anticipated_re_identification_rate
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-188), when an organization contemplates performing re-identification, the re-identification rate that the resulting de-identified data are likely to have.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-188)
 > "When an organization contemplates performing re-identification, the re-identification rate that the resulting de-identified data are likely to have."
 > Link: https://csrc.nist.gov/glossary/term/anticipated_re_identification_rate

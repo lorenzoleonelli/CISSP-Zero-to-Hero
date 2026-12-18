@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/password_protected
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-101 Rev. 1), the ability to protect the contents of a file or device from being accessed until the correct password is entered.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1)
 > "The ability to protect the contents of a file or device from being accessed until the correct password is entered."
 > Link: https://csrc.nist.gov/glossary/term/password_protected

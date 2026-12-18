@@ -16,7 +16,9 @@ summary: 'Per IETF RFC 4949 (Other / Non-security term), attempting to maintain 
   by obscurity" also applies to security mechanisms other than cryptography. For example,
   if the design and implementation of a protocol for access control are strong, then
   reading the protocol''s source code should not enable you to find a way to evade
-  the protection and penetrate the system.'
+  the protection and penetrate the system. Per Huntress, security by Obscurity is
+  a controversial security practice that relies on keeping the inner workings, flaws,
+  or implementation details of a system hidden as the primary means of protection.'
 aliases: []
 related_terms:
 - negative-control-security
@@ -27,21 +29,25 @@ related_terms:
 - approach
 - cryptography
 - algorithm
-review_status: sourced_draft
-review_reasons: []
+review_status: needs_review
+review_reasons:
+- multiple_source_definitions
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Other / Non-security term)
   url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: Huntress
+  ref: Huntress Cybersecurity 101
+  url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 ---
 
-## Summary
-Per IETF RFC 4949 (Other / Non-security term), attempting to maintain or increase security of a system by keeping secret the design or construction of a security mechanism. Tutorial: This approach has long been discredited in cryptography, where the phrase refers to trying to keep an algorithm secret, rather than just concealing the keys [Schn]. One must assume that mass-produced or widely fielded cryptographic devices eventually will be lost or stolen and, therefore, that the algorithms will be reverse engineered and become known to the adversary. Thus, one should rely on only those algorithms and protocols that are strong enough to have been published widely, and have been peer reviewed for long enough that their flaws have been found and removed. For example, NIST used a long, public process to select AES to replace DES. In computer and network security, the principle of "no security by obscurity" also applies to security mechanisms other than cryptography. For example, if the design and implementation of a protocol for access control are strong, then reading the protocol's source code should not enable you to find a way to evade the protection and penetrate the system.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
 > "Attempting to maintain or increase security of a system by keeping secret the design or construction of a security mechanism. Tutorial: This approach has long been discredited in cryptography, where the phrase refers to trying to keep an algorithm secret, rather than just concealing the keys [Schn]. One must assume that mass-produced or widely fielded cryptographic devices eventually will be lost or stolen and, therefore, that the algorithms will be reverse engineered and become known to the adversary. Thus, one should rely on only those algorithms and protocols that are strong enough to have been published widely, and have been peer reviewed for long enough that their flaws have been found and removed. For example, NIST used a long, public process to select AES to replace DES. In computer and network security, the principle of "no security by obscurity" also applies to security mechanisms other than cryptography. For example, if the design and implementation of a protocol for access control are strong, then reading the protocol's source code should not enable you to find a way to evade the protection and penetrate the system."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
+
+### Huntress — Huntress Cybersecurity 101
+> "Security by Obscurity is a controversial security practice that relies on keeping the inner workings, flaws, or implementation details of a system hidden as the primary means of protection."
+> Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
 - [negative-control-security](negative-control-security.md)

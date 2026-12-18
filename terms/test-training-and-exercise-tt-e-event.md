@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/test_training_and_exercise_event
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-84), an event used to support the maintenance of an IT plan by allowing organizations to identify problems related to an IT plan and implement solutions before an adverse situation occurs.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-84)
 > "An event used to support the maintenance of an IT plan by allowing organizations to identify problems related to an IT plan and implement solutions before an adverse situation occurs."
 > Link: https://csrc.nist.gov/glossary/term/test_training_and_exercise_event

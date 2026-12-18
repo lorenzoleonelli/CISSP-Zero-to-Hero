@@ -16,10 +16,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, an echo reply is the response a machine that has received an echo request sends over ICMP.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "An echo reply is the response a machine that has received an echo request sends over ICMP."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

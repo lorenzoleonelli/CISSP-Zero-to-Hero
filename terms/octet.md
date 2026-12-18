@@ -35,10 +35,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, a sequence of eight bits. An octet is an eight-bit byte. Per NIST CSRC (NIST SP 800-38C), a string of eight bits. Per IETF RFC 4949 (Informational / Cross-reference), a data unit of eight bits. (Compare: byte.) Usage: This term is used in networking (especially in OSI standards) in preference to "byte", because some systems use "byte" for data storage units of a size other than eight bits.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A sequence of eight bits. An octet is an eight-bit byte."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

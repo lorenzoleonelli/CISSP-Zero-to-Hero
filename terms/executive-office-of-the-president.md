@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/executive_office_of_the_president
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-175A), the President's immediate staff, along with entities such as the Office of Management and Budget, the National Security Staff, the Office of Science and Technology Policy, and the Office of Personnel Management.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-175A)
 > "The President's immediate staff, along with entities such as the Office of Management and Budget, the National Security Staff, the Office of Science and Technology Policy, and the Office of Personnel Management."
 > Link: https://csrc.nist.gov/glossary/term/executive_office_of_the_president

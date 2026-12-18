@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/indicator_of_compromise
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-61r3), technical artifacts or observables that suggest that an attack is imminent or is currently underway or that a compromise may have already occurred.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-61r3)
 > "Technical artifacts or observables that suggest that an attack is imminent or is currently underway or that a compromise may have already occurred."
 > Link: https://csrc.nist.gov/glossary/term/indicator_of_compromise

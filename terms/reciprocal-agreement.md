@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/reciprocal_agreement
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-34 Rev. 1), an agreement that allows two organizations to back up each other.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-34 Rev. 1)
 > "An agreement that allows two organizations to back up each other."
 > Link: https://csrc.nist.gov/glossary/term/reciprocal_agreement

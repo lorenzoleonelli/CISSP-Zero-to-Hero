@@ -14,10 +14,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, see Honeymonkey.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "see Honeymonkey."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

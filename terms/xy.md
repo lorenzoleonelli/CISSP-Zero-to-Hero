@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/xy
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56B Rev. 2), the product of x and y.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2)
 > "The product of x and y."
 > Link: https://csrc.nist.gov/glossary/term/xy

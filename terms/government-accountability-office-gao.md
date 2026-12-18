@@ -9,7 +9,7 @@ aliases:
 - Government Accountability Office
 - GAO
 related_terms:
-- negative-control-security
+- security-posture
 - information
 review_status: sourced_draft
 review_reasons: []
@@ -19,14 +19,10 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, an independent U.S. government agency that audits, evaluates, and provides oversight of federal programs. They assess federal agencies' security posture, identifies weaknesses, and reports on risks to information systems.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "An independent U.S. government agency that audits, evaluates, and provides oversight of federal programs. They assess federal agencies' security posture, identifies weaknesses, and reports on risks to information systems."
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
+- [security-posture](security-posture.md)
 - [information](information.md)

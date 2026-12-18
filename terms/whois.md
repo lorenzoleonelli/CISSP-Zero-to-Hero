@@ -14,10 +14,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, an IP for finding information about resources on networks.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "An IP for finding information about resources on networks."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

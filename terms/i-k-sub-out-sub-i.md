@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/k_sub_out
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-108r1), output keying material that is derived from the key-derivation key <i>K<sub>IN</sub></i> and other data that were used as input to a key-derivation function.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-108r1)
 > "Output keying material that is derived from the key-derivation key <i>K<sub>IN</sub></i> and other data that were used as input to a key-derivation function."
 > Link: https://csrc.nist.gov/glossary/term/k_sub_out

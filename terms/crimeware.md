@@ -9,6 +9,7 @@ summary: Per SANS, a type of malware used by cyber criminals. The malware is des
 aliases: []
 related_terms:
 - malware
+- cyber-criminals
 - cyber
 - backup
 - denial-of-service
@@ -24,10 +25,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per SANS, a type of malware used by cyber criminals. The malware is designed to enable the cyber criminal to make money off of the infected system (such as harvesting key strokes, using the infected systems to launch Denial of Service Attacks, etc.). Per CISA, a class of malware designed specifically to automate cybercrime.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A type of malware used by cyber criminals. The malware is designed to enable the cyber criminal to make money off of the infected system (such as harvesting key strokes, using the infected systems to launch Denial of Service Attacks, etc.)."
 > Link: https://www.sans.org/security-resources/glossary-of-terms
@@ -38,6 +35,7 @@ Per SANS, a type of malware used by cyber criminals. The malware is designed to 
 
 ## Related Terms
 - [malware](malware.md)
+- [cyber-criminals](cyber-criminals.md)
 - [cyber](cyber.md)
 - [backup](backup.md)
 - [denial-of-service](denial-of-service.md)

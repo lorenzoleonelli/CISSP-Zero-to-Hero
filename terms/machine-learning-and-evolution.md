@@ -19,10 +19,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a field concerned with designing and developing artificial intelligence algorithms for automated knowledge discovery and innovation by information systems.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A field concerned with designing and developing artificial intelligence algorithms for automated knowledge discovery and innovation by information systems."
 > Link: https://www.cisa.gov/

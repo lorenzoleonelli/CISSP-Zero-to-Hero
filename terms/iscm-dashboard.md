@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/iscm_dashboard
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8011 Vol. 1), a hierarchy of dashboards to facilitate reporting of appropriate security-related information at multiple organizational levels.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
 > "A hierarchy of dashboards to facilitate reporting of appropriate security-related information at multiple organizational levels."
 > Link: https://csrc.nist.gov/glossary/term/iscm_dashboard

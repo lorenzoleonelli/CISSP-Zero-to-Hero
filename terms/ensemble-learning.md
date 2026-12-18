@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ensemble_learning
 ---
 
-## Summary
-Per NIST CSRC (NIST AI 100-2e2025), a type of a meta machine learning approach that combines the predic­tions of several models to improve performance.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > "A type of a meta machine learning approach that combines the predic­tions of several models to improve performance."
 > Link: https://csrc.nist.gov/glossary/term/ensemble_learning

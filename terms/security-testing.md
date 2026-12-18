@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/security_testing
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), testing that attempts to verify that an implementation protects data and maintains functionality as intended.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "Testing that attempts to verify that an implementation protects data and maintains functionality as intended."
 > Link: https://csrc.nist.gov/glossary/term/security_testing

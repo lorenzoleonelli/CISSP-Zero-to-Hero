@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/chief_information_officers_cio_council
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-21B), the CIO Council is the principal interagency forum for improving agency practices related to the design, acquisition, development, modernization, use, sharing, and performance of Federal information resources.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-21B)
 > "The CIO Council is the principal interagency forum for improving agency practices related to the design, acquisition, development, modernization, use, sharing, and performance of Federal information resources."
 > Link: https://csrc.nist.gov/glossary/term/chief_information_officers_cio_council

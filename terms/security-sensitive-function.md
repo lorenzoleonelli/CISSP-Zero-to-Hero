@@ -16,10 +16,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Deprecated usage), synonym for "security function". Deprecated Term: IDOCs SHOULD NOT use this term; it is wordy.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
 > "Synonym for "security function". Deprecated Term: IDOCs SHOULD NOT use this term; it is wordy."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

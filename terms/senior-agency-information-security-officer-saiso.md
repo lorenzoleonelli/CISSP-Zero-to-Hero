@@ -13,13 +13,13 @@ aliases:
 - SAISO
 related_terms:
 - chief-information-officer-cio
-- federal-information-security-modernization-act-fisma
+- federal-information-security-management-act-fisma
 - information-system
 - negative-control-security
 - saiso
-- information-security
 - information-security-infosec
 - security-configuration-management-seccm
+- individual
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -67,10 +67,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/senior_agency_information_security_officer
 ---
 
-## Summary
-Per NIST CSRC (FIPS 200, NIST SP 800-18 Rev. 1, NIST SP 800-60 Vol. 1 Rev. 1, NIST SP 800-60 Vol. 2 Rev. 1, NIST SP 800-37 Rev. 2, NIST SP 800-53A Rev. 5), official responsible for carrying out the Chief Information Officer responsibilities under FISMA and serving as the Chief Information Officer’s primary liaison to the agency’s authorizing officials, information system owners, and information system security officers.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 200, NIST SP 800-18 Rev. 1, NIST SP 800-60 Vol. 1 Rev. 1, NIST SP 800-60 Vol. 2 Rev. 1, NIST SP 800-37 Rev. 2, NIST SP 800-53A Rev. 5)
 > "Official responsible for carrying out the Chief Information Officer responsibilities under FISMA and serving as the Chief Information Officer’s primary liaison to the agency’s authorizing officials, information system owners, and information system security officers."
 > Link: https://csrc.nist.gov/glossary/term/senior_agency_information_security_officer
@@ -124,10 +120,10 @@ Note: Organizations subordinate to federal agencies may use the term Senior Info
 
 ## Related Terms
 - [chief-information-officer-cio](chief-information-officer-cio.md)
-- [federal-information-security-modernization-act-fisma](federal-information-security-modernization-act-fisma.md)
+- [federal-information-security-management-act-fisma](federal-information-security-management-act-fisma.md)
 - [information-system](information-system.md)
 - [negative-control-security](negative-control-security.md)
 - [saiso](saiso.md)
-- [information-security](information-security.md)
 - [information-security-infosec](information-security-infosec.md)
 - [security-configuration-management-seccm](security-configuration-management-seccm.md)
+- [individual](individual.md)

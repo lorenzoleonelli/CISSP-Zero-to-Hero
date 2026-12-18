@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/trusted_party
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-226), a party that can be expected to keep sensitive data safe and not disclose it to others.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-226)
 > "A party that can be expected to keep sensitive data safe and not disclose it to others."
 > Link: https://csrc.nist.gov/glossary/term/trusted_party

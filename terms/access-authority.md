@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/access_authority
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), an entity responsible for monitoring and granting access privileges for other authorized entities.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "An entity responsible for monitoring and granting access privileges for other authorized entities."
 > Link: https://csrc.nist.gov/glossary/term/access_authority

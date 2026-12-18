@@ -27,10 +27,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/pep
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-162), enforces policy decisions in response to a request from a subject requesting access to a protected object; the access control decisions are made by the policy decision point.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-162)
 > "Enforces policy decisions in response to a request from a subject requesting access to a protected object; the access control decisions are made by the policy decision point."
 > Link: https://csrc.nist.gov/glossary/term/pep

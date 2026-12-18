@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, configures the switch to behave like a hub for a specific port.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Configures the switch to behave like a hub for a specific port."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

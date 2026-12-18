@@ -13,10 +13,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, broadcasting from host to host.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Broadcasting from host to host."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

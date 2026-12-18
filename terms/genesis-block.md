@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/genesis_block
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202), the first block of a blockchain network; it records the initial state of the system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "The first block of a blockchain network; it records the initial state of the system."
 > Link: https://csrc.nist.gov/glossary/term/genesis_block

@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/suspended_state
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), a lifecycle state of a key whereby the use of the key for applying cryptographic protection has been temporarily suspended.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "A lifecycle state of a key whereby the use of the key for applying cryptographic protection has been temporarily suspended."
 > Link: https://csrc.nist.gov/glossary/term/suspended_state

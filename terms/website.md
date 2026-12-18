@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/website
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7693), a set of related web pages that are prepared and maintained as a collection in support of a single purpose.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7693)
 > "A set of related web pages that are prepared and maintained as a collection in support of a single purpose."
 > Link: https://csrc.nist.gov/glossary/term/website

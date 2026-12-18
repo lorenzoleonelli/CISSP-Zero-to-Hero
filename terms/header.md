@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/header
 ---
 
-## Summary
-Per SANS, a header is the extra information in a packet that is needed for the protocol stack to process the packet. Per NIST CSRC (NIST SP 800-113), a portion of a packet that contains layer-specific information such as addresses.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A header is the extra information in a packet that is needed for the protocol stack to process the packet."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

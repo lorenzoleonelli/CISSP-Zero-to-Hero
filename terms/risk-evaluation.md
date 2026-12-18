@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/risk_evaluation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), process of comparing the results of risk analysis with risk criteria to determine whether the risk and/or its magnitude is/are acceptable or tolerable.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "Process of comparing the results of risk analysis with risk criteria to determine whether the risk and/or its magnitude is/are acceptable or tolerable."
 > Link: https://csrc.nist.gov/glossary/term/risk_evaluation

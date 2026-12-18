@@ -16,10 +16,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, to simultaneously send the same message to multiple recipients. One host to all hosts on network.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "To simultaneously send the same message to multiple recipients. One host to all hosts on network."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

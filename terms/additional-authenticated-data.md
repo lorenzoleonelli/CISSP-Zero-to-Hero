@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/additional_authenticated_data
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38D), the input data to the authenticated encryption function that is authenticated but not encrypted.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38D)
 > "The input data to the authenticated encryption function that is authenticated but not encrypted."
 > Link: https://csrc.nist.gov/glossary/term/additional_authenticated_data

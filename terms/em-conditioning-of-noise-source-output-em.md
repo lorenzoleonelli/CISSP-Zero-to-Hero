@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/conditioning
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90B), a method of processing the raw data to reduce bias and/or ensure that the entropy rate of the conditioned output is no less than some specified amount.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90B)
 > "A method of processing the raw data to reduce bias and/or ensure that the entropy rate of the conditioned output is no less than some specified amount."
 > Link: https://csrc.nist.gov/glossary/term/conditioning

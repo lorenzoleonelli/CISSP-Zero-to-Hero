@@ -39,10 +39,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, a system entity that provides a service in response to requests from other system entities called clients. Per NIST CSRC (NIST SP 800-32), a system entity that provides a service in response to requests from clients. Per IETF RFC 4949 (Informational / Cross-reference), a system entity that provides a service in response to requests from other system entities called clients.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A system entity that provides a service in response to requests from other system entities called clients."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

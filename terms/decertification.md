@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/decertification
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), revocation of the certification of an information system item or equipment for cause.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Revocation of the certification of an information system item or equipment for cause."
 > Link: https://csrc.nist.gov/glossary/term/decertification

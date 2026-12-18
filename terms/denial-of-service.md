@@ -66,10 +66,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, the prevention of authorized access to a system resource or the delaying of system operations and functions. Per CISA, an attack that prevents or impairs the authorized use of information system resources or services. Per NIST CSRC (NIST SP 800-82r3), the prevention of authorized access to a system resource or the delaying of system operations and functions. Per IETF RFC 4949 (Informational / Cross-reference), the prevention of authorized access to a system resource or the delaying of system operations and functions. (See: availability, critical, flooding.) Tutorial: A denial-of-service attack can prevent the normal conduct of business on the Internet. There are four types of solutions to this security problem: - Awareness: Maintaining cognizance of security threats and vulnerabilities. (See: CERT.) - Detection: Finding attacks on end systems and subnetworks. (See: intrusion detection.) - Prevention: Following defensive practices on network-connected systems. (See: [R2827].) - Response: Reacting effectively when attacks occur. (See: CSIRT, contingency plan.).
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "The prevention of authorized access to a system resource or the delaying of system operations and functions."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

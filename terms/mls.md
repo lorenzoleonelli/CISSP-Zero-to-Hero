@@ -34,10 +34,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53 Rev. 4), concept of processing information with different classifications and categories that simultaneously permits access by users with different security clearances and denies access to users who lack authorization. Per IETF RFC 4949 (Informational / Cross-reference), see: multilevel secure.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
 > "Concept of processing information with different classifications and categories that simultaneously permits access by users with different security clearances and denies access to users who lack authorization."
 > Link: https://csrc.nist.gov/glossary/term/mls

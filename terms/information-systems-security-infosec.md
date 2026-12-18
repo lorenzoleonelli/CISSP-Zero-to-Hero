@@ -31,10 +31,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/information_systems_security
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), the protection of information systems against unauthorized access to or modification of information, whether in storage, processing or transit, and against the denial of service to authorized users, including those measures necessary to detect, document, and counter such threats. See information assurance (IA).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "The protection of information systems against unauthorized access to or modification of information, whether in storage, processing or transit, and against the denial of service to authorized users, including those measures necessary to detect, document, and counter such threats. See information assurance (IA)."
 > Link: https://csrc.nist.gov/glossary/term/information_systems_security

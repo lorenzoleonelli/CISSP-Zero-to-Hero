@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/self_dual_key
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-20), a key with the property that when you encrypt twice with this key, the result is the initial input.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-20)
 > "A key with the property that when you encrypt twice with this key, the result is the initial input."
 > Link: https://csrc.nist.gov/glossary/term/self_dual_key

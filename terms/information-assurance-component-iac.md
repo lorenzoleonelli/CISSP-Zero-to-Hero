@@ -34,10 +34,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/iac
 ---
 
-## Summary
-Per CISA, is built on core pillars and technical, administrative, and strategic components that protect data and systems. Per NIST CSRC (NIST SP 800-172), the process of managing and provisioning an organization’s IT infrastructure using machine-readable configuration files, rather than employing physical hardware configuration or interactive configuration tools.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Is built on core pillars and technical, administrative, and strategic components that protect data and systems."
 > Link: https://www.cisa.gov/

@@ -50,10 +50,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/records
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-171r3), the recordings (automated and/or manual) of evidence of activities performed or results achieved (e.g., forms, reports, test results) that serve as a basis for verifying that the organization and the system are performing as intended. Also used to refer to units of related data fields (i.e., groups of data fields that can be accessed by a program and that contain a complete set of information on particular items).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-171r3)
 > "The recordings (automated and/or manual) of evidence of activities performed or results achieved (e.g., forms, reports, test results) that serve as a basis for verifying that the organization and the system are performing as intended. Also used to refer to units of related data fields (i.e., groups of data fields that can be accessed by a program and that contain a complete set of information on particular items)."
 > Link: https://csrc.nist.gov/glossary/term/records

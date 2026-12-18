@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/corporate_owned_personally_enabled
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-21B, NIST SP 1800-21C), a device owned by an enterprise and issued to an employee. Both the enterprise and the employee can install applications onto the device.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-21B, NIST SP 1800-21C)
 > "A device owned by an enterprise and issued to an employee. Both the enterprise and the employee can install applications onto the device."
 > Link: https://csrc.nist.gov/glossary/term/corporate_owned_personally_enabled

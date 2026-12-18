@@ -48,10 +48,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (FIPS 204, NIST SP 800-227), a bit string used as input to a pseudorandom process. Per IETF RFC 4949 (Informational / Cross-reference), a value that is an input to a pseudorandom number generator.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 204, NIST SP 800-227)
 > "A bit string used as input to a pseudorandom process."
 > Link: https://csrc.nist.gov/glossary/term/seed

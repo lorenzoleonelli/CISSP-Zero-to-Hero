@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/macoutputbits
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56B Rev. 2), the bit length of the MAC output block such that MacOutputBits = 8 ´ MacOutputLen.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2)
 > "The bit length of the MAC output block such that MacOutputBits = 8 ´ MacOutputLen."
 > Link: https://csrc.nist.gov/glossary/term/macoutputbits

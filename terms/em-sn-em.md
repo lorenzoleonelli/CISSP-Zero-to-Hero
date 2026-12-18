@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/s_sub_n
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-22 Rev. 1a), the nth partial sum for values Xi = {-1, +1}; i.e., the sum of the first n values of Xi.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "The nth partial sum for values Xi = {-1, +1}; i.e., the sum of the first n values of Xi."
 > Link: https://csrc.nist.gov/glossary/term/s_sub_n

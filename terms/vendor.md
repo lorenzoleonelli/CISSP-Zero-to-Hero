@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/vendor
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 4734), a commercial supplier of software or hardware.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 4734)
 > "A commercial supplier of software or hardware."
 > Link: https://csrc.nist.gov/glossary/term/vendor

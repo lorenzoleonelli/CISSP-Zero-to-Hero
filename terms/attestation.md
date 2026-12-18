@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/attestation
 ---
 
-## Summary
-Per NIST CSRC (Software Supply Chain Security Guidance EO 14028), the issue of a statement, based on a decision, that fulfillment of specified requirements has been demonstrated.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (Software Supply Chain Security Guidance EO 14028)
 > "The issue of a statement, based on a decision, that fulfillment of specified requirements has been demonstrated."
 > Link: https://csrc.nist.gov/glossary/term/attestation

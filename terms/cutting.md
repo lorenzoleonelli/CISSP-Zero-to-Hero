@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cutting
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-88r2), the use of a tool or physical technique to break the surface of electronic storage media, potentially breaking the media into two or more pieces and making it difficult or infeasible to recover the data using state-of-the-art laboratory techniques.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-88r2)
 > "The use of a tool or physical technique to break the surface of electronic storage media, potentially breaking the media into two or more pieces and making it difficult or infeasible to recover the data using state-of-the-art laboratory techniques."
 > Link: https://csrc.nist.gov/glossary/term/cutting

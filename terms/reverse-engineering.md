@@ -25,10 +25,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, acquiring sensitive data by disassembling and analyzing the design of a system component. Per IETF RFC 4949 (Informational / Cross-reference), /threat action/ See: secondary definition under "intrusion".
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Acquiring sensitive data by disassembling and analyzing the design of a system component."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

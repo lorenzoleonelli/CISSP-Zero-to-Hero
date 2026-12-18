@@ -28,10 +28,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per CISA, a passive information system-related entity containing or receiving information. Per IETF RFC 4949 (Informational / Cross-reference), /formal model/ Trusted-system modeling usage: A system component that contains or receives information. (See: Bell- LaPadula model, object reuse, trusted system.).
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A passive information system-related entity containing or receiving information."
 > Link: https://www.cisa.gov/

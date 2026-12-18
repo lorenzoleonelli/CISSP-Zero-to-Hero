@@ -17,10 +17,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, using search techniques to hack into vulnerable sites or search for information that is not available in public search results.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Using search techniques to hack into vulnerable sites or search for information that is not available in public search results."
 > Link: https://www.cisa.gov/

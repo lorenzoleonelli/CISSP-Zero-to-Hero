@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/chief_financial_officer
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-50r1), a senior member responsible for managing the financial actions of an agency or organization.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-50r1)
 > "A senior member responsible for managing the financial actions of an agency or organization."
 > Link: https://csrc.nist.gov/glossary/term/chief_financial_officer

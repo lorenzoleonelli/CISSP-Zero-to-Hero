@@ -16,10 +16,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, the result of unintentionally or accidentally deleting data, forgetting where it is stored, or exposure to an unauthorized party.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The result of unintentionally or accidentally deleting data, forgetting where it is stored, or exposure to an unauthorized party."
 > Link: https://www.cisa.gov/

@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/conflict
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202), one or more participants disagree on the state of the system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "One or more participants disagree on the state of the system."
 > Link: https://csrc.nist.gov/glossary/term/conflict

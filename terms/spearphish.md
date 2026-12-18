@@ -8,6 +8,7 @@ summary: Per CISA, a malicious attack, spear phishing is a targeted form of phis
 aliases: []
 related_terms:
 - attack
+- spear-phishing
 - phishing
 - specific
 - individual
@@ -21,16 +22,13 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a malicious attack, spear phishing is a targeted form of phishing that uses personalized emails or messages to trick a specific individual or organization into revealing sensitive information or downloading malware.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A malicious attack, spear phishing is a targeted form of phishing that uses personalized emails or messages to trick a specific individual or organization into revealing sensitive information or downloading malware"
 > Link: https://www.cisa.gov/
 
 ## Related Terms
 - [attack](attack.md)
+- [spear-phishing](spear-phishing.md)
 - [phishing](phishing.md)
 - [specific](specific.md)
 - [individual](individual.md)

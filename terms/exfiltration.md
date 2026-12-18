@@ -28,10 +28,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/exfiltration
 ---
 
-## Summary
-Per CISA, the unauthorized transfer of data from a system or network to an external destination. It is commonly associated with data breaches and espionage activities. Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4), the unauthorized transfer of information from an information system.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The unauthorized transfer of data from a system or network to an external destination. It is commonly associated with data breaches and espionage activities."
 > Link: https://www.cisa.gov/

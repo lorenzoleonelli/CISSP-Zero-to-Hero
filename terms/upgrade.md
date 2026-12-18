@@ -22,10 +22,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), /data security/ Increase the classification level of data without changing the information content of the data. (See: classify, downgrade, regrade.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "/data security/ Increase the classification level of data without changing the information content of the data. (See: classify, downgrade, regrade.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

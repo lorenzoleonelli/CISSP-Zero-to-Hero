@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/privacy_loss_budget
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-188), an upper bound on the cumulative total privacy loss for individuals.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-188)
 > "An upper bound on the cumulative total privacy loss for individuals."
 > Link: https://csrc.nist.gov/glossary/term/privacy_loss_budget

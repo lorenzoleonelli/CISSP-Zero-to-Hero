@@ -33,10 +33,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/risk_adaptive_adaptable_access_control
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-95), in RAdAC, access privileges are granted based on a combination of a user’s identity, mission need, and the level of security risk that exists between the system being accessed and a user. RAdAC will use security metrics, such as the strength of the authentication method, the level of assurance of the session connection between the system and a user, and the physical location of a user, to make its risk determination.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-95)
 > "In RAdAC, access privileges are granted based on a combination of a user’s identity, mission need, and the level of security risk that exists between the system being accessed and a user. RAdAC will use security metrics, such as the strength of the authentication method, the level of assurance of the session connection between the system and a user, and the physical location of a user, to make its risk determination."
 > Link: https://csrc.nist.gov/glossary/term/risk_adaptive_adaptable_access_control

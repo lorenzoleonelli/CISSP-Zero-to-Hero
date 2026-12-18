@@ -51,10 +51,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/destroy
 ---
 
-## Summary
-Per NIST CSRC (FIPS 186-5), an action applied to a key or a piece of secret data. After a key or a piece of secret data is destroyed, no information about its value can be recovered.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 186-5)
 > "An action applied to a key or a piece of secret data. After a key or a piece of secret data is destroyed, no information about its value can be recovered."
 > Link: https://csrc.nist.gov/glossary/term/destroy

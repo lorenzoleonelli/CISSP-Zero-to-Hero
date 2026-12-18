@@ -20,10 +20,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Deprecated usage), /slang/ Synonym for "shielded enclosure" in the context of electromagnetic emanations. (See: EMSEC, TEMPEST.) Deprecated Term: To avoid international misunderstanding, IDOCs SHOULD NOT use this term.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
 > "/slang/ Synonym for "shielded enclosure" in the context of electromagnetic emanations. (See: EMSEC, TEMPEST.) Deprecated Term: To avoid international misunderstanding, IDOCs SHOULD NOT use this term."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

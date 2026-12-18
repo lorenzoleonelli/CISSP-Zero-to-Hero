@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/submitter
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90B), the party that submits the entire entropy source and output from its components for validation. The submitter can be any entity that can provide validation information as required by this Recommendation (e.g., developer, designer, vendor or any organization).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90B)
 > "The party that submits the entire entropy source and output from its components for validation. The submitter can be any entity that can provide validation information as required by this Recommendation (e.g., developer, designer, vendor or any organization)."
 > Link: https://csrc.nist.gov/glossary/term/submitter

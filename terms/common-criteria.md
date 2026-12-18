@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/common_criteria
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5, CNSSI 4009-2022, NIST SP 800-53 Rev. 4), governing document that provides a comprehensive, rigorous method for specifying security function and assurance requirements for products and systems.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5, CNSSI 4009-2022, NIST SP 800-53 Rev. 4)
 > "Governing document that provides a comprehensive, rigorous method for specifying security function and assurance requirements for products and systems."
 > Link: https://csrc.nist.gov/glossary/term/common_criteria

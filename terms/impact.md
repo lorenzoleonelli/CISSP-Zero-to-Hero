@@ -16,10 +16,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, the measurable effects of any operation or attach on an information system.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The measurable effects of any operation or attach on an information system."
 > Link: https://www.cisa.gov/

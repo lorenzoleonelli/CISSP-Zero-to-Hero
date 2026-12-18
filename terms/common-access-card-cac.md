@@ -22,10 +22,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, common Access Card (CAC) is the standard, credit-card-sized smart card identification. It uses an embedded chip for two-factor authentication, physical access to facilities, and digital access to secure computer networks.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Common Access Card (CAC) is the standard, credit-card-sized smart card identification. It uses an embedded chip for two-factor authentication, physical access to facilities, and digital access to secure computer networks."
 > Link: https://www.cisa.gov/

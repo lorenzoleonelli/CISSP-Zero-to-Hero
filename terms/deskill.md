@@ -18,11 +18,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, reduce the level of skill required to carry out a job or task.
-The decline in working positions through the machinery or technology introduced to separate workers from the production process.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Reduce the level of skill required to carry out a job or task.
 The decline in working positions through the machinery or technology introduced to separate workers from the production process."

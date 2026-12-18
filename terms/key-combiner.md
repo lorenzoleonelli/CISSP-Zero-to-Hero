@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_combiner
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-227), a function that takes multiple keys or shared secret values as input (possibly along with other information) and produces a single combined key.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-227)
 > "A function that takes multiple keys or shared secret values as input (possibly along with other information) and produces a single combined key."
 > Link: https://csrc.nist.gov/glossary/term/key_combiner

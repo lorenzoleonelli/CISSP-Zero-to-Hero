@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/putative_re_identifications
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-188), apparent re-identifications that may or may not be correct.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-188)
 > "Apparent re-identifications that may or may not be correct."
 > Link: https://csrc.nist.gov/glossary/term/putative_re_identifications

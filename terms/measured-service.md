@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/measured_service
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-145), cloud systems automatically control and optimize resource use by leveraging a metering capability [1] at some level of abstraction appropriate to the type of service (e.g., storage, processing, bandwidth, and active user accounts). Resource usage can be monitored, controlled, and reported, providing transparency for both the provider and consumer of the utilized service.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-145)
 > "Cloud systems automatically control and optimize resource use by leveraging a metering capability [1] at some level of abstraction appropriate to the type of service (e.g., storage, processing, bandwidth, and active user accounts). Resource usage can be monitored, controlled, and reported, providing transparency for both the provider and consumer of the utilized service."
 > Link: https://csrc.nist.gov/glossary/term/measured_service

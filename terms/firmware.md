@@ -69,10 +69,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53A Rev. 5), see hardware and software. Per IETF RFC 4949 (Informational / Cross-reference), computer programs and data stored in hardware -- typically in read-only memory (ROM) or programmable read-only memory (PROM) -- such that the programs and data cannot be dynamically written or modified during execution of the programs. (See: hardware, software.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53A Rev. 5)
 > "See hardware and software."
 > Link: https://csrc.nist.gov/glossary/term/firmware

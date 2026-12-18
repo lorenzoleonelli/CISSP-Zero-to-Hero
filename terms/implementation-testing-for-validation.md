@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/implementation_testing_for_validation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90A Rev. 1), testing by an independent and accredited party to ensure that an implementation of this Recommendation conforms to the specifications of this Recommendation.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90A Rev. 1)
 > "Testing by an independent and accredited party to ensure that an implementation of this Recommendation conforms to the specifications of this Recommendation."
 > Link: https://csrc.nist.gov/glossary/term/implementation_testing_for_validation

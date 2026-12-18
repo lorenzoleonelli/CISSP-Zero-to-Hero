@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cryptographic_accelerator
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8320), a specialized separate coprocessor chip from the main processing unit where cryptographic tasks are offloaded to for performance benefits.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8320)
 > "A specialized separate coprocessor chip from the main processing unit where cryptographic tasks are offloaded to for performance benefits."
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_accelerator

@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/command_and_control
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-59), command and Control' is the exercise of authority and direction by a properly designated commander over assigned and attached forces in the accomplishment of the mission. Command and control functions are performed through an arrangement of personnel, equipment, communications, facilities, and procedures employed by a commander in planning, directing, coordinating, and controlling forces and operations in the accomplishment of the mission.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-59)
 > "Command and Control' is the exercise of authority and direction by a properly designated commander over assigned and attached forces in the accomplishment of the mission. Command and control functions are performed through an arrangement of personnel, equipment, communications, facilities, and procedures employed by a commander in planning, directing, coordinating, and controlling forces and operations in the accomplishment of the mission."
 > Link: https://csrc.nist.gov/glossary/term/command_and_control

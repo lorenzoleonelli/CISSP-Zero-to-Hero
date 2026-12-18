@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/regular_expression
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8011 Vol. 1), a sequence of characters (or words) that forms a search pattern, mainly for use in pattern matching with strings, or string matching.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
 > "A sequence of characters (or words) that forms a search pattern, mainly for use in pattern matching with strings, or string matching."
 > Link: https://csrc.nist.gov/glossary/term/regular_expression

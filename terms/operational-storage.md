@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/operational_storage
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), storage within an FCKMS where the key can be accessed to perform cryptographic functions during normal operations.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "Storage within an FCKMS where the key can be accessed to perform cryptographic functions during normal operations."
 > Link: https://csrc.nist.gov/glossary/term/operational_storage

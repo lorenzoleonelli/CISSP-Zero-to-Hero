@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/csf_quick_start_guide
 ---
 
-## Summary
-Per NIST CSRC (NIST Cybersecurity Framework 2.0), a supplementary resource that gives brief, actionable guidance on specific CSF-related topics.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST Cybersecurity Framework 2.0)
 > "A supplementary resource that gives brief, actionable guidance on specific CSF-related topics."
 > Link: https://csrc.nist.gov/glossary/term/csf_quick_start_guide

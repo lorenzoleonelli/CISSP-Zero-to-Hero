@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/plan_coordinator
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-84), a person responsible for all aspects of IT planning, including the TT&E element of maintaining the IT plans. The plan coordinator has overall responsibility for the IT plans, including development, implementation, and maintenance.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-84)
 > "A person responsible for all aspects of IT planning, including the TT&E element of maintaining the IT plans. The plan coordinator has overall responsibility for the IT plans, including development, implementation, and maintenance."
 > Link: https://csrc.nist.gov/glossary/term/plan_coordinator

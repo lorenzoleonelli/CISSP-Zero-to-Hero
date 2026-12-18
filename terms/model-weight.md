@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/model_weight
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-218A), a numerical parameter within an AI model that helps determine the model’s outputs in response to inputs.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-218A)
 > "A numerical parameter within an AI model that helps determine the model’s outputs in response to inputs."
 > Link: https://csrc.nist.gov/glossary/term/model_weight

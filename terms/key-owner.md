@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_owner
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), a person authorized by an FCKMS service provider or FCKMS service-using organization to use a specific key that is managed by the FCKMS.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "A person authorized by an FCKMS service provider or FCKMS service-using organization to use a specific key that is managed by the FCKMS."
 > Link: https://csrc.nist.gov/glossary/term/key_owner

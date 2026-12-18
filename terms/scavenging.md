@@ -25,10 +25,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, searching through data residue in a system to gain unauthorized knowledge of sensitive data. Per IETF RFC 4949 (Informational / Cross-reference), /threat action/ See: secondary definition under "exposure".
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Searching through data residue in a system to gain unauthorized knowledge of sensitive data."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

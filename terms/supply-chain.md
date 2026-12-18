@@ -19,10 +19,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a system of organizations, people, activities, information and resources, for creating and moving products including product components and/or services from suppliers through to their customers.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A system of organizations, people, activities, information and resources, for creating and moving products including product components and/or services from suppliers through to their customers."
 > Link: https://www.cisa.gov/

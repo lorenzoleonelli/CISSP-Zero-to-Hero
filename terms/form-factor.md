@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/form_factor
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-98), the physical characteristics of a device or object including its size, shape, packaging, handling, and weight.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-98)
 > "The physical characteristics of a device or object including its size, shape, packaging, handling, and weight."
 > Link: https://csrc.nist.gov/glossary/term/form_factor

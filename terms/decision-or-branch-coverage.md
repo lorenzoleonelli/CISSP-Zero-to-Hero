@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/decision_or_branch_coverage
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7878), the percentage of branches that have been evaluated to both true and false by a test set.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7878)
 > "The percentage of branches that have been evaluated to both true and false by a test set."
 > Link: https://csrc.nist.gov/glossary/term/decision_or_branch_coverage

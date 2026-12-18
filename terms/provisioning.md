@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/provisioning
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8350), the process of the network onboarding component providing onboarding credentials to an IoT device [in the context of network-layer onboarding].
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8350)
 > "The process of the network onboarding component providing onboarding credentials to an IoT device [in the context of network-layer onboarding]."
 > Link: https://csrc.nist.gov/glossary/term/provisioning

@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/kdm
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-227), a method used to derive keying material from initial shared secrets and possibly other information.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-227)
 > "A method used to derive keying material from initial shared secrets and possibly other information."
 > Link: https://csrc.nist.gov/glossary/term/kdm

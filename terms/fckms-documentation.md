@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/fckms_documentation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), the documentation collected or produced by the FCKMS service-providing organization (including the design documentation of the CKMS that will be the foundation of the FCKMS) that states what services and functions are to be provided to FCKMS service-using organizations.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "The documentation collected or produced by the FCKMS service-providing organization (including the design documentation of the CKMS that will be the foundation of the FCKMS) that states what services and functions are to be provided to FCKMS service-using organizations."
 > Link: https://csrc.nist.gov/glossary/term/fckms_documentation

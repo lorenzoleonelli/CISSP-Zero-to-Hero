@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cybersecurity_framework_core
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-37 Rev. 2), a set of cybersecurity activities and references that are common across critical infrastructure sectors and are organized around particular outcomes. The Framework Core comprises four types of elements: Functions, Categories, Subcategories, and Informative References.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2)
 > "A set of cybersecurity activities and references that are common across critical infrastructure sectors and are organized around particular outcomes. The Framework Core comprises four types of elements: Functions, Categories, Subcategories, and Informative References."
 > Link: https://csrc.nist.gov/glossary/term/cybersecurity_framework_core

@@ -28,10 +28,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/manual_key_transport
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4), a non-automated means of transporting cryptographic keys by physically moving a device or document containing the key or key component.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 4)
 > "A non-automated means of transporting cryptographic keys by physically moving a device or document containing the key or key component."
 > Link: https://csrc.nist.gov/glossary/term/manual_key_transport

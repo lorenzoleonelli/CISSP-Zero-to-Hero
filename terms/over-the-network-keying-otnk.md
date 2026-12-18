@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/over_the_air_network_keying
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), a set of data items and messages (termed OTNK Service Messages) that a KMI- aware User Device processes to receive identity specific and possibly cryptographically protected KMI Products and Services contained in CMS packages.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "A set of data items and messages (termed OTNK Service Messages) that a KMI- aware User Device processes to receive identity specific and possibly cryptographically protected KMI Products and Services contained in CMS packages."
 > Link: https://csrc.nist.gov/glossary/term/over_the_air_network_keying

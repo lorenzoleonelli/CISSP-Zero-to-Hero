@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cybersecurity_supply_chain_risk_management
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-18r2), a systematic process for managing exposure to cybersecurity risks throughout the supply chain and developing appropriate response strategies, policies, processes, and procedures.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-18r2)
 > "A systematic process for managing exposure to cybersecurity risks throughout the supply chain and developing appropriate response strategies, policies, processes, and procedures."
 > Link: https://csrc.nist.gov/glossary/term/cybersecurity_supply_chain_risk_management

@@ -71,10 +71,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, ordinary readable text before being encrypted into ciphertext or after being decrypted. Per CISA, unencrypted information. Per NIST CSRC (NIST SP 800-175A), intelligible data that has meaning and can be understood without the application of cryptography. Per IETF RFC 4949, 1. (O) /noun/ Synonym for "plain text". 2. (I) /adjective/ Referring to plain text. Usage: Commonly used instead of "plain-text". (Compare: ciphertext, cleartext.) 3. (D) /noun/ Synonym for "cleartext". Deprecated Definition: IDOCs SHOULD NOT use this term as a synonym for "cleartext". Cleartext data is, by definition, not encrypted; but plaintext data that is input to an encryption operation may be cleartext data or may be ciphertext data that was output from a previous encryption operation. (See: superencryption.).
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Ordinary readable text before being encrypted into ciphertext or after being decrypted."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

@@ -86,10 +86,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/id
 ---
 
-## Summary
-Per NIST CSRC (FIPS 201-3), the process of discovering the identity (i.e., origin or initial history) of a person or item from the entire collection of similar persons or items.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
 > "The process of discovering the identity (i.e., origin or initial history) of a person or item from the entire collection of similar persons or items."
 > Link: https://csrc.nist.gov/glossary/term/id

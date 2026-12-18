@@ -30,10 +30,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per SANS, software (e.g., Trojan horse) that appears to perform a useful or desirable function, but actually gains unauthorized access to system resources or tricks a user into executing other malicious logic. Per CISA, program code intended to perform an unauthorized function or process that will have adverse impact on the confidentiality, integrity, or availability of an information system. Includes software, firmware, and scripts.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Software (e.g., Trojan horse) that appears to perform a useful or desirable function, but actually gains unauthorized access to system resources or tricks a user into executing other malicious logic."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

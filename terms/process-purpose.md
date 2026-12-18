@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/process_purpose
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1), high-level objective of performing the process and the likely outcomes of effective implementation of the process.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
 > "High-level objective of performing the process and the likely outcomes of effective implementation of the process."
 > Link: https://csrc.nist.gov/glossary/term/process_purpose

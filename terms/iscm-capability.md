@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/iscm_capability
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8011 Vol. 1), see ISCM Capability.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
 > "See ISCM Capability."
 > Link: https://csrc.nist.gov/glossary/term/iscm_capability

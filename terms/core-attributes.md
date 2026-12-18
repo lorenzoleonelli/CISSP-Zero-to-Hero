@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/core_attributes
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), the set of identity attributes that the CSP has determined and documented to be required for identity proofing and to provide services.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
 > "The set of identity attributes that the CSP has determined and documented to be required for identity proofing and to provide services."
 > Link: https://csrc.nist.gov/glossary/term/core_attributes

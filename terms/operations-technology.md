@@ -16,10 +16,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, the hardware and software systems used to operate industrial control devices.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The hardware and software systems used to operate industrial control devices."
 > Link: https://www.cisa.gov/

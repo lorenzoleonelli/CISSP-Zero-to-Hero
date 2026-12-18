@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/compact_disc_recordable
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-88 Rev. 1), aCompact Disc Recordable(CD-R) is aCD thatcan be written on only once but read manytimes. Also known as WORM.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-88 Rev. 1)
 > "ACompact Disc Recordable(CD-R) is aCD thatcan be written on only once but read manytimes. Also known as WORM."
 > Link: https://csrc.nist.gov/glossary/term/compact_disc_recordable

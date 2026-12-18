@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/compromised_state
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), a lifecycle state for a key that is known or suspected of being known by an unauthorized entity.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "A lifecycle state for a key that is known or suspected of being known by an unauthorized entity."
 > Link: https://csrc.nist.gov/glossary/term/compromised_state

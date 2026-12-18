@@ -40,10 +40,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/s_uppercase
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-22 Rev. 1a), the standard deviation of a random variable =Öò(x-m)2f ( x )dx.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "The standard deviation of a random variable =Öò(x-m)2f ( x )dx."
 > Link: https://csrc.nist.gov/glossary/term/s

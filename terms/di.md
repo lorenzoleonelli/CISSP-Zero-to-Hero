@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/di
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-33, NIST SP 800-27 Rev. A), the property that data has not been altered in an unauthorized manner. Data integrity covers data in storage, during processing, and while in transit.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-33, NIST SP 800-27 Rev. A)
 > "The property that data has not been altered in an unauthorized manner. Data integrity covers data in storage, during processing, and while in transit."
 > Link: https://csrc.nist.gov/glossary/term/di

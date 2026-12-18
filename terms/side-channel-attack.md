@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/side_channel_attack
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4), an attack enabled by the leakage of information from a physical cryptosystem. Characteristics that could be exploited in a side-channel attack include timing, power consumption, electromagnetic emissions, and acoustic emissions.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
 > "An attack enabled by the leakage of information from a physical cryptosystem. Characteristics that could be exploited in a side-channel attack include timing, power consumption, electromagnetic emissions, and acoustic emissions."
 > Link: https://csrc.nist.gov/glossary/term/side_channel_attack

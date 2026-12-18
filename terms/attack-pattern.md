@@ -21,10 +21,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, attack patterns are standardized descriptions of common methods used by adversaries to exploit software, hardware, or network vulnerabilities, often categorized by TTPs (Tactics, Techniques, and Procedures) to aid defense. For software, descriptions of common methods for exploiting software systems.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Attack patterns are standardized descriptions of common methods used by adversaries to exploit software, hardware, or network vulnerabilities, often categorized by TTPs (Tactics, Techniques, and Procedures) to aid defense. For software, descriptions of common methods for exploiting software systems."
 > Link: https://www.cisa.gov/

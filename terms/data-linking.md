@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/data_linking
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8053), matching and combining data from multiple databases.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8053)
 > "matching and combining data from multiple databases"
 > Link: https://csrc.nist.gov/glossary/term/data_linking

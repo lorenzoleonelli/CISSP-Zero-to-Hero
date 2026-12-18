@@ -38,10 +38,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-45 Version 2), an MTA protocol defined by IETF RFC 2821. SMTP is the most commonly used MTA protocol. Per IETF RFC 4949 (Informational / Cross-reference), a TCP-based, Application-Layer, Internet Standard protocol (RFC 821) for moving electronic mail messages from one computer to another.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-45 Version 2)
 > "An MTA protocol defined by IETF RFC 2821. SMTP is the most commonly used MTA protocol."
 > Link: https://csrc.nist.gov/glossary/term/simple_mail_transfer_protocol

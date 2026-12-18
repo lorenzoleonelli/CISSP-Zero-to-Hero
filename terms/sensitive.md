@@ -30,10 +30,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 4734), a descriptor of information whose loss, misuse, or unauthorized access or modification could adversely affect security. Per IETF RFC 4949 (Informational / Cross-reference), a condition of a system resource such that the loss of some specified property of that resource, such as confidentiality or integrity, would adversely affect the interests or business of its owner or user. (See: sensitive information. Compare: critical.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 4734)
 > "A descriptor of information whose loss, misuse, or unauthorized access or modification could adversely affect security."
 > Link: https://csrc.nist.gov/glossary/term/sensitive

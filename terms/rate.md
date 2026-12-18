@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/rate
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-232), the number of input bits processed or output bits generated per invocation of the underlying permutation.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-232)
 > "The number of input bits processed or output bits generated per invocation of the underlying permutation."
 > Link: https://csrc.nist.gov/glossary/term/rate

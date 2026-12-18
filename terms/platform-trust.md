@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/platform_trust
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8320), an assurance in the integrity of the underlying platform configuration, including hardware, firmware, and software.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8320)
 > "An assurance in the integrity of the underlying platform configuration, including hardware, firmware, and software."
 > Link: https://csrc.nist.gov/glossary/term/platform_trust

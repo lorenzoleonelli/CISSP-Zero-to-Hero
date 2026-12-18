@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cd_rw
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-88 Rev. 1), aCompact Disc Read/Write(CD-RW) isaCD that can be Purged and rewritten multiple times.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-88 Rev. 1)
 > "ACompact Disc Read/Write(CD-RW) isaCD that can be Purged and rewritten multiple times."
 > Link: https://csrc.nist.gov/glossary/term/cd_rw

@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/non_assurance_message
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-89), a signed message that does not contain all information required for an assurance message.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-89)
 > "A signed message that does not contain all information required for an assurance message."
 > Link: https://csrc.nist.gov/glossary/term/non_assurance_message

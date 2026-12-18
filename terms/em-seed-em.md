@@ -34,10 +34,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/seed_symbol
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56A Rev. 2), an optional ECC domain parameter; an initialization value that is used during domain parameter generation that can also be used to provide assurance at a later time that the resulting domain parameters were generated using a canonical process.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56A Rev. 2)
 > "An optional ECC domain parameter; an initialization value that is used during domain parameter generation that can also be used to provide assurance at a later time that the resulting domain parameters were generated using a canonical process."
 > Link: https://csrc.nist.gov/glossary/term/seed_symbol

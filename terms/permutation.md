@@ -28,10 +28,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/permutation
 ---
 
-## Summary
-Per SANS, permutation keeps the same letters but changes the position within a text to scramble the message. Per NIST CSRC (NIST SP 800-133, NIST SP 800-133 Rev.1, NIST SP 800-133 Rev. 2), an ordered (re)arrangement of the elements of a (finite) set; a function that is both a one-to-one and onto mapping of a set to itself.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Permutation keeps the same letters but changes the position within a text to scramble the message."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

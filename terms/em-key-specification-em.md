@@ -27,10 +27,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_specification
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 2), a key specification documents the data format, encryption algorithms, hashing algorithms, signature algorithms, physical media, and data constraints for keys required by a cryptographic device and/or application.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 2)
 > "A key specification documents the data format, encryption algorithms, hashing algorithms, signature algorithms, physical media, and data constraints for keys required by a cryptographic device and/or application."
 > Link: https://csrc.nist.gov/glossary/term/key_specification

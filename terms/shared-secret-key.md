@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/shared_secret_key
 ---
 
-## Summary
-Per NIST CSRC (FIPS 203, NIST IR 8547), a shared secret that can be used directly as a cryptographic key in symmetric-key cryptography. It does not require additional key derivation. The shared secret key must be kept private and must be destroyed when no longer needed.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 203, NIST IR 8547)
 > "A shared secret that can be used directly as a cryptographic key in symmetric-key cryptography. It does not require additional key derivation. The shared secret key must be kept private and must be destroyed when no longer needed."
 > Link: https://csrc.nist.gov/glossary/term/shared_secret_key

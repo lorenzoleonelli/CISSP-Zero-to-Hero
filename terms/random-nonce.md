@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/random_nonce
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56B Rev. 2), a nonce containing a random-value component that is generated anew for each nonce.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2)
 > "A nonce containing a random-value component that is generated anew for each nonce."
 > Link: https://csrc.nist.gov/glossary/term/random_nonce

@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/software_product_and_executable_file_version
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8011 Vol. 4), a patch level versioning of the software product or digital fingerprint version of a software file.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 4)
 > "A patch level versioning of the software product or digital fingerprint version of a software file."
 > Link: https://csrc.nist.gov/glossary/term/software_product_and_executable_file_version

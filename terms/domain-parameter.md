@@ -39,10 +39,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/domain_parameter
 ---
 
-## Summary
-Per NIST CSRC (FIPS 186-5), parameters used with cryptographic algorithms that are usually common to a domain of users. An ECDSA or EdDSA cryptographic key pair is associated with a specific set of domain parameters.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 186-5)
 > "Parameters used with cryptographic algorithms that are usually common to a domain of users. An ECDSA or EdDSA cryptographic key pair is associated with a specific set of domain parameters."
 > Link: https://csrc.nist.gov/glossary/term/domain_parameter

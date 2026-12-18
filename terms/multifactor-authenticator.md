@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/multifactor_authenticator
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-17b), an authenticator that provides more than one distinct authentication factor, such as a cryptographic authentication device with an integrated biometric sensor that is required to activate the device.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-17b)
 > "An authenticator that provides more than one distinct authentication factor, such as a cryptographic authentication device with an integrated biometric sensor that is required to activate the device."
 > Link: https://csrc.nist.gov/glossary/term/multifactor_authenticator

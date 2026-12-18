@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/nist_approved
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), fIPS-approved or NIST-Recommended.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "FIPS-approved or NIST-Recommended."
 > Link: https://csrc.nist.gov/glossary/term/nist_approved

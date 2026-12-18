@@ -8,6 +8,7 @@ summary: Per NIST CSRC (NIST SP 1800-15B), personal computers, laptops, mobile d
   broken or missing agents cannot be seen or managed by agent-based security products.
 aliases: []
 related_terms:
+- virtual-machine-vm
 - information-technology
 - agent
 - negative-control-security
@@ -23,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/managed_devices
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-15B), personal computers, laptops, mobile devices, virtual machines, and infrastructure components require management agents, allowing information technology staff to discover, maintain, and control them. Those with broken or missing agents cannot be seen or managed by agent-based security products.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-15B)
 > "Personal computers, laptops, mobile devices, virtual machines, and infrastructure components require management agents, allowing information technology staff to discover, maintain, and control them. Those with broken or missing agents cannot be seen or managed by agent-based security products."
 > Link: https://csrc.nist.gov/glossary/term/managed_devices
@@ -36,6 +33,7 @@ Per NIST CSRC (NIST SP 1800-15B), personal computers, laptops, mobile devices, v
 > Link: https://csrc.nist.gov/glossary/term/managed_devices
 
 ## Related Terms
+- [virtual-machine-vm](virtual-machine-vm.md)
 - [information-technology](information-technology.md)
 - [agent](agent.md)
 - [negative-control-security](negative-control-security.md)

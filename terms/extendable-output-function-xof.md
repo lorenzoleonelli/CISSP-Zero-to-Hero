@@ -35,10 +35,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/extendable_output_function
 ---
 
-## Summary
-Per NIST CSRC (FIPS 204), <p>A function on bit strings in which the output can be extended to any desired length. Approved XOFs (e.g., those specified in FIPS 202) are designed to satisfy the following properties as long as the specified output length is sufficiently long to prevent trivial attacks</p><p>1. (One-way) It is computationally infeasible to find any input that maps to any new pre-specified output.</p><p>2. (Collision-resistant) It is computationally infeasible to find any two distinct inputs that map to the same output.</p>.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 204)
 > "<p>A function on bit strings in which the output can be extended to any desired length. Approved XOFs (e.g., those specified in FIPS 202) are designed to satisfy the following properties as long as the specified output length is sufficiently long to prevent trivial attacks</p><p>1. (One-way) It is computationally infeasible to find any input that maps to any new pre-specified output.</p><p>2. (Collision-resistant) It is computationally infeasible to find any two distinct inputs that map to the same output.</p>"
 > Link: https://csrc.nist.gov/glossary/term/extendable_output_function

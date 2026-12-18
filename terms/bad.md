@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/bad
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-10B), a mechanism providing a multifaceted approach to detecting cybersecurity attacks.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-10B)
 > "A mechanism providing a multifaceted approach to detecting cybersecurity attacks."
 > Link: https://csrc.nist.gov/glossary/term/bad

@@ -23,7 +23,8 @@ summary: 'Per SANS, cryptographic transformation of data (called "plaintext") in
   Encryption and decryption involve a mathematical algorithm for transforming data.
   Besides the data to be transformed, the algorithm has one or more inputs that are
   control parameters: (a) a key that varies the transformation and, in some cases,
-  (b) an IV that establishes the starting state of the algorithm.'
+  (b) an IV that establishes the starting state of the algorithm. Per Huntress, encryption
+  is the process of converting data into a coded format to prevent unauthorized access.'
 aliases: []
 related_terms:
 - cryptography
@@ -89,12 +90,11 @@ sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: Huntress
+  ref: Huntress Cybersecurity 101
+  url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 ---
 
-## Summary
-Per SANS, cryptographic transformation of data (called "plaintext") into a form (called "cipher text") that conceals the data's original meaning to prevent it from being known or used. Per CISA, the process of converting plaintext into ciphertext using cryptographic techniques to prevent unauthorized access to sensitive information. Per NIST CSRC (NIST SP 800-175A), the process of transforming plaintext into ciphertext for the purpose of security or privacy. Per IETF RFC 4949, 1. (I) Cryptographic transformation of data (called "plain text") into a different form (called "cipher text") that conceals the data's original meaning and prevents the original form from being used. The corresponding reverse process is "decryption", a transformation that restores encrypted data to its original form. (See: cryptography.) 2. (O) "The cryptographic transformation of data to produce ciphertext." [I7498-2] Usage: For this concept, IDOCs SHOULD use the verb "to encrypt" (and related variations: encryption, decrypt, and decryption). However, because of cultural biases involving human burial, some international documents (particularly ISO and CCITT standards) avoid "to encrypt" and instead use the verb "to encipher" (and related variations: encipherment, decipher, decipherment). Tutorial: Usually, the plaintext input to an encryption operation is clear text. But in some cases, the plain text may be cipher text that was output from another encryption operation. (See: superencryption.) Encryption and decryption involve a mathematical algorithm for transforming data. Besides the data to be transformed, the algorithm has one or more inputs that are control parameters: (a) a key that varies the transformation and, in some cases, (b) an IV that establishes the starting state of the algorithm.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Cryptographic transformation of data (called "plaintext") into a form (called "cipher text") that conceals the data's original meaning to prevent it from being known or used."
 > Link: https://www.sans.org/security-resources/glossary-of-terms
@@ -158,6 +158,10 @@ Per SANS, cryptographic transformation of data (called "plaintext") into a form 
 ### IETF RFC 4949 — IETF RFC 4949
 > "1. (I) Cryptographic transformation of data (called "plain text") into a different form (called "cipher text") that conceals the data's original meaning and prevents the original form from being used. The corresponding reverse process is "decryption", a transformation that restores encrypted data to its original form. (See: cryptography.) 2. (O) "The cryptographic transformation of data to produce ciphertext." [I7498-2] Usage: For this concept, IDOCs SHOULD use the verb "to encrypt" (and related variations: encryption, decrypt, and decryption). However, because of cultural biases involving human burial, some international documents (particularly ISO and CCITT standards) avoid "to encrypt" and instead use the verb "to encipher" (and related variations: encipherment, decipher, decipherment). Tutorial: Usually, the plaintext input to an encryption operation is clear text. But in some cases, the plain text may be cipher text that was output from another encryption operation. (See: superencryption.) Encryption and decryption involve a mathematical algorithm for transforming data. Besides the data to be transformed, the algorithm has one or more inputs that are control parameters: (a) a key that varies the transformation and, in some cases, (b) an IV that establishes the starting state of the algorithm."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
+
+### Huntress — Huntress Cybersecurity 101
+> "Encryption is the process of converting data into a coded format to prevent unauthorized access."
+> Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
 - [cryptography](cryptography.md)

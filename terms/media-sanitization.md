@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/media_sanitization
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-88r2), the actions taken to render data written on media unrecoverable by both logical and state-of-the-art laboratory techniques.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-88r2)
 > "The actions taken to render data written on media unrecoverable by both logical and state-of-the-art laboratory techniques."
 > Link: https://csrc.nist.gov/glossary/term/media_sanitization

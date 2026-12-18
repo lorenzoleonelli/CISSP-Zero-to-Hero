@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/feature_phone
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-101 Rev. 1), a mobile device that primarily provide users with simple voice and text messaging services.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1)
 > "A mobile device that primarily provide users with simple voice and text messaging services."
 > Link: https://csrc.nist.gov/glossary/term/feature_phone

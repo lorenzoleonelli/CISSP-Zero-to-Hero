@@ -20,7 +20,7 @@ related_terms:
 - cybersecurity
 - person
 - activities
-- cyber
+- cyber-criminals
 - support
 review_status: needs_review
 review_reasons:
@@ -52,11 +52,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per CISA, the detailed evaluation of the characteristics of individual threats.
-In the NICE Framework, cybersecurity work where a person: Identifies and assesses the capabilities and activities of cyber criminals or foreign intelligence entities; produces findings to help initialize or support law enforcement and counterintelligence investigations or activities. Per NIST CSRC (NIST SP 800-161r1-upd1), formal description and evaluation of threat to a system or organization. Per IETF RFC 4949 (Informational / Cross-reference), an analysis of the threat actions that might affect a system, primarily emphasizing their probability of occurrence but also considering their resulting threat consequences. Example: RFC 3833. (Compare: risk analysis.).
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The detailed evaluation of the characteristics of individual threats.
 In the NICE Framework, cybersecurity work where a person: Identifies and assesses the capabilities and activities of cyber criminals or foreign intelligence entities; produces findings to help initialize or support law enforcement and counterintelligence investigations or activities."
@@ -97,5 +92,5 @@ In the NICE Framework, cybersecurity work where a person: Identifies and assesse
 - [cybersecurity](cybersecurity.md)
 - [person](person.md)
 - [activities](activities.md)
-- [cyber](cyber.md)
+- [cyber-criminals](cyber-criminals.md)
 - [support](support.md)

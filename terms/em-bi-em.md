@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/bi
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38C), the ith block of the formatted input.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38C)
 > "The ith block of the formatted input."
 > Link: https://csrc.nist.gov/glossary/term/bi

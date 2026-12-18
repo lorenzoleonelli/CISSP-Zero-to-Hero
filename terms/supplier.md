@@ -41,10 +41,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/supplier
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-161r1-upd1), organization or individual that enters into an agreement with the acquirer or integrator for the supply of a product or service. This includes all suppliers in the supply chain, developers or manufacturers of systems, system components, or system services; systems integrators; suppliers; product resellers; and third-party partners.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-161r1-upd1)
 > "Organization or individual that enters into an agreement with the acquirer or integrator for the supply of a product or service. This includes all suppliers in the supply chain, developers or manufacturers of systems, system components, or system services; systems integrators; suppliers; product resellers; and third-party partners."
 > Link: https://csrc.nist.gov/glossary/term/supplier

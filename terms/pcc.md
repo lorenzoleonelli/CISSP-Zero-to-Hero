@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/pcc
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8441), a facility that provides C2 for satellite payloads.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8441)
 > "A facility that provides C2 for satellite payloads."
 > Link: https://csrc.nist.gov/glossary/term/pcc

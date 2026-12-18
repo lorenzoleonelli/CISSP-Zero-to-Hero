@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cyber_ecosystem
 ---
 
-## Summary
-Per CISA, the interconnected information infrastructure of interactions among persons, processes, data, and information and communications technologies, along with the environment and conditions that influence those interactions. Per NIST CSRC (NIST IR 8401), the aggregation and interactions of a variety of diverse participants (such as private firms, non‐profits, governments, individuals, and processes) and cyber devices (computers, software, and communications technologies).
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The interconnected information infrastructure of interactions among persons, processes, data, and information and communications technologies, along with the environment and conditions that influence those interactions."
 > Link: https://www.cisa.gov/

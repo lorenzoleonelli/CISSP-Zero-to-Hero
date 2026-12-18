@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/a_parenths_i
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-108r1), the output of the <i>i</i><sup>th</sup> iteration in the first pipeline of a double pipeline iteration mode.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-108r1)
 > "The output of the <i>i</i><sup>th</sup> iteration in the first pipeline of a double pipeline iteration mode."
 > Link: https://csrc.nist.gov/glossary/term/a_parenths_i

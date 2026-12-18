@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/protected_mode
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-147), an operational mode found in x86-compatible processors with hardware support for memory protection, virtual memory, and multitasking.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-147)
 > "An operational mode found in x86-compatible processors with hardware support for memory protection, virtual memory, and multitasking."
 > Link: https://csrc.nist.gov/glossary/term/protected_mode

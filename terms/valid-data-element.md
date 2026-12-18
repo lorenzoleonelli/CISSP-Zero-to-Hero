@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/valid_data_element
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38C), a payload, an associated data string, or a nonce that satisfies the restrictions of the formatting function.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38C)
 > "A payload, an associated data string, or a nonce that satisfies the restrictions of the formatting function."
 > Link: https://csrc.nist.gov/glossary/term/valid_data_element

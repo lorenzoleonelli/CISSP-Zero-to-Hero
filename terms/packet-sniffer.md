@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/packet_sniffer
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), software that observes and records network traffic.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Software that observes and records network traffic."
 > Link: https://csrc.nist.gov/glossary/term/packet_sniffer

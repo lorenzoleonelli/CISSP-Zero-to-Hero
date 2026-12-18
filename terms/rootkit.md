@@ -6,7 +6,10 @@ summary: Per SANS, a collection of tools (programs) that a hacker uses to mask i
   and obtain administrator-level access to a computer or computer network. Per CISA,
   a set of software tools with administrator-level access privileges installed on
   an information system and designed to hide the presence of the tools, maintain the
-  access privileges, and conceal the activities conducted by the tools.
+  access privileges, and conceal the activities conducted by the tools. Per Huntress,
+  a rootkit is a type of malware that gives attackers hidden control over a computer
+  system, allowing unauthorized access while staying concealed, making it one of the
+  trickiest cyber threats to detect and remove.
 aliases: []
 related_terms:
 - collection
@@ -27,12 +30,11 @@ sources:
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
+- name: Huntress
+  ref: Huntress Cybersecurity 101
+  url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 ---
 
-## Summary
-Per SANS, a collection of tools (programs) that a hacker uses to mask intrusion and obtain administrator-level access to a computer or computer network. Per CISA, a set of software tools with administrator-level access privileges installed on an information system and designed to hide the presence of the tools, maintain the access privileges, and conceal the activities conducted by the tools.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A collection of tools (programs) that a hacker uses to mask intrusion and obtain administrator-level access to a computer or computer network."
 > Link: https://www.sans.org/security-resources/glossary-of-terms
@@ -40,6 +42,10 @@ Per SANS, a collection of tools (programs) that a hacker uses to mask intrusion 
 ### CISA — CISA Glossary
 > "A set of software tools with administrator-level access privileges installed on an information system and designed to hide the presence of the tools, maintain the access privileges, and conceal the activities conducted by the tools."
 > Link: https://www.cisa.gov/
+
+### Huntress — Huntress Cybersecurity 101
+> "A rootkit is a type of malware that gives attackers hidden control over a computer system, allowing unauthorized access while staying concealed, making it one of the trickiest cyber threats to detect and remove."
+> Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
 - [collection](collection.md)

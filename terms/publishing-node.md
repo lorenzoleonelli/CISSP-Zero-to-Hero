@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/publishing_node
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202), a node that, in addition to all responsibilities required of a full node, is tasked with extending the blockchain by creating and publishing new blocks. Also known as mining node, committing node, minting node.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "A node that, in addition to all responsibilities required of a full node, is tasked with extending the blockchain by creating and publishing new blocks. Also known as mining node, committing node, minting node."
 > Link: https://csrc.nist.gov/glossary/term/publishing_node

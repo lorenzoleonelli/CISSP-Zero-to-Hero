@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/account_resolution
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4), the association of an RP subscriber account with information that is already held by the RP prior to the federation transaction and outside of a trust agreement.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
 > "The association of an RP subscriber account with information that is already held by the RP prior to the federation transaction and outside of a trust agreement."
 > Link: https://csrc.nist.gov/glossary/term/account_resolution

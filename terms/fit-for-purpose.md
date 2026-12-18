@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/fit_for_purpose
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-161r1-upd1), used informally to describe a process, configuration item, IT service, etc., that is capable of meeting its objectives or service levels. Being fit for purpose requires suitable design, implementation, control, and maintenance.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-161r1-upd1)
 > "Used informally to describe a process, configuration item, IT service, etc., that is capable of meeting its objectives or service levels. Being fit for purpose requires suitable design, implementation, control, and maintenance."
 > Link: https://csrc.nist.gov/glossary/term/fit_for_purpose

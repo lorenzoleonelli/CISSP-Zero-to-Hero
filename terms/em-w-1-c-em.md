@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/w_1_c
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38F), the output of the unwrapping function for KW and KWP applied to the bit string C.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38F)
 > "The output of the unwrapping function for KW and KWP applied to the bit string C."
 > Link: https://csrc.nist.gov/glossary/term/w_1_c

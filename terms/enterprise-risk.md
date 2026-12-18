@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/enterprise_risk
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8286), the effect of uncertainty on enterprise mission and objectives.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8286)
 > "The effect of uncertainty on enterprise mission and objectives."
 > Link: https://csrc.nist.gov/glossary/term/enterprise_risk

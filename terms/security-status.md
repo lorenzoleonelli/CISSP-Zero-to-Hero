@@ -13,7 +13,7 @@ related_terms:
 - hardware
 - software
 - situation
-- negative-control-security
+- security-posture
 - information-assurance
 review_status: needs_review
 review_reasons:
@@ -33,10 +33,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/security_status
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-128), the security status of an enterprise’s networks, information, and systems based on information security resources (e.g., people, hardware, software, policies) and capabilities in place to manage the defense of the enterprise and to react as the situation changes.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-128)
 > "The security status of an enterprise’s networks, information, and systems based on information security resources (e.g., people, hardware, software, policies) and capabilities in place to manage the defense of the enterprise and to react as the situation changes."
 > Link: https://csrc.nist.gov/glossary/term/security_status
@@ -59,5 +55,5 @@ Per NIST CSRC (NIST SP 800-128), the security status of an enterprise’s networ
 - [hardware](hardware.md)
 - [software](software.md)
 - [situation](situation.md)
-- [negative-control-security](negative-control-security.md)
+- [security-posture](security-posture.md)
 - [information-assurance](information-assurance.md)

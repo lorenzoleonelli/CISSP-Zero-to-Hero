@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/item
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7275 Rev. 4), a named constituent of a benchmark. The three types of items are groups, rules, and values.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7275 Rev. 4)
 > "A named constituent of a benchmark. The three types of items are groups, rules, and values."
 > Link: https://csrc.nist.gov/glossary/term/item

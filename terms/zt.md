@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/zt
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-207), a collection of concepts and ideas designed to minimize uncertainty in enforcing accurate, least privilege per-request access decisions in information systems and services in the face of a network viewed as compromised.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-207)
 > "A collection of concepts and ideas designed to minimize uncertainty in enforcing accurate, least privilege per-request access decisions in information systems and services in the face of a network viewed as compromised."
 > Link: https://csrc.nist.gov/glossary/term/zt

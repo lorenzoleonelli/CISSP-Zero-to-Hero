@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/authenticated__encryption_function
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38F), a function that encrypts plaintext into ciphertext and provides a means for the associated authenticated-decryption function to verify the authenticity and, therefore, the integrity of the data.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38F)
 > "A function that encrypts plaintext into ciphertext and provides a means for the associated authenticated-decryption function to verify the authenticity and, therefore, the integrity of the data."
 > Link: https://csrc.nist.gov/glossary/term/authenticated__encryption_function

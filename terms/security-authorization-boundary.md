@@ -27,10 +27,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/security_authorization_boundary
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-137, NIST SP 800-161, NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4), all components of an information system to be authorized for operation by an authorizing official and excludes separately authorized systems, to which the information system is connected.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-137, NIST SP 800-161, NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4)
 > "All components of an information system to be authorized for operation by an authorizing official and excludes separately authorized systems, to which the information system is connected."
 > Link: https://csrc.nist.gov/glossary/term/security_authorization_boundary

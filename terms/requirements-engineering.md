@@ -27,10 +27,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/requirements_engineering
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), an interdisciplinary function that mediates between the domains of the acquirer and supplier to establish and maintain the requirements to be met by the system, software, or service of interest.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "An interdisciplinary function that mediates between the domains of the acquirer and supplier to establish and maintain the requirements to be met by the system, software, or service of interest."
 > Link: https://csrc.nist.gov/glossary/term/requirements_engineering

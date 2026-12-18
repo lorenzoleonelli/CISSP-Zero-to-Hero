@@ -25,10 +25,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, any equipment or interconnected system or subsystem of equipment that processes, transmits, receives, or interchanges data or information.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Any equipment or interconnected system or subsystem of equipment that processes, transmits, receives, or interchanges data or information."
 > Link: https://www.cisa.gov/

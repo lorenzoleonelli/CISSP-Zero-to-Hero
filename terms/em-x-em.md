@@ -48,10 +48,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ceiling_x
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-108), the smallest integer that is larger than or equal to X. The ceiling of X.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-108)
 > "The smallest integer that is larger than or equal to X. The ceiling of X."
 > Link: https://csrc.nist.gov/glossary/term/x_uppercase

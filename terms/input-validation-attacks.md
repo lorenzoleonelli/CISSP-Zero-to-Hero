@@ -16,10 +16,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, input Validations Attacks are where an attacker intentionally sends unusual input in the hopes of confusing an application.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Input Validations Attacks are where an attacker intentionally sends unusual input in the hopes of confusing an application."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

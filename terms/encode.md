@@ -31,10 +31,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per CISA, to convert data into a different format using a publicly known scheme (such as Base64) for compatibility or transmission purposes. Encoding does not provide security because it is easily reversible. Per IETF RFC 4949, 1. (I) Use a system of symbols to represent information, which might originally have some other representation. Example: Morse code. (See: ASCII, BER.) (See: code, decode.) 2. (D) Synonym for "encrypt". Deprecated Definition: IDOCs SHOULD NOT use this term as a synonym for "encrypt"; encoding is not always meant to conceal meaning.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "To convert data into a different format using a publicly known scheme (such as Base64) for compatibility or transmission purposes. Encoding does not provide security because it is easily reversible."
 > Link: https://www.cisa.gov/

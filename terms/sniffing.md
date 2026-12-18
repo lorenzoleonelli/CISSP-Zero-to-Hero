@@ -25,10 +25,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, a synonym for "passive wiretapping.". Per IETF RFC 4949 (Deprecated usage), /slang/ Synonym for "passive wiretapping"; most often refers to capturing and examining the data packets carried on a LAN. (See: password sniffing.) Deprecated Term: IDOCs SHOULD NOT use this term; it unnecessarily duplicates the meaning of a term that is better established. (See: Deprecated Usage under "Green Book".
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A synonym for "passive wiretapping.""
 > Link: https://www.sans.org/security-resources/glossary-of-terms

@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/computing_device
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7695), a functional unit that can perform substantial computations, including numerous arithmetic operations and logic operations without human intervention. A computing device can consist of a standalone unit or several interconnected units. It can also be a device that provides a specific set of functions, such as a phone or a personal organizer, or more general functions such as a laptop or desktop computer.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7695)
 > "A functional unit that can perform substantial computations, including numerous arithmetic operations and logic operations without human intervention. A computing device can consist of a standalone unit or several interconnected units. It can also be a device that provides a specific set of functions, such as a phone or a personal organizer, or more general functions such as a laptop or desktop computer."
 > Link: https://csrc.nist.gov/glossary/term/computing_device

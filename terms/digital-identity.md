@@ -40,10 +40,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/digital_identity
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-186), unique group element&nbsp;<span class="math-tex">\(0\)</span><em>&nbsp;</em>for which&nbsp;<span class="math-tex">\(x+0=x\)</span>&nbsp;for each group element&nbsp;<span class="math-tex">\(x\)</span>, relative to the binary group operator&nbsp;<span class="math-tex">\(+\)</span>.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-186)
 > "Unique group element&nbsp;<span class="math-tex">\(0\)</span><em>&nbsp;</em>for which&nbsp;<span class="math-tex">\(x+0=x\)</span>&nbsp;for each group element&nbsp;<span class="math-tex">\(x\)</span>, relative to the binary group operator&nbsp;<span class="math-tex">\(+\)</span>."
 > Link: https://csrc.nist.gov/glossary/term/digital_identity

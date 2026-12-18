@@ -36,10 +36,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/scoping_considerations
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4), a part of tailoring guidance providing organizations with specific considerations on the applicability and implementation of security controls in the security control baseline. Areas of consideration include policy/regulatory, technology, physical infrastructure, system component allocation, operational/environmental, public access, scalability, common control, and security objective.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4)
 > "A part of tailoring guidance providing organizations with specific considerations on the applicability and implementation of security controls in the security control baseline. Areas of consideration include policy/regulatory, technology, physical infrastructure, system component allocation, operational/environmental, public access, scalability, common control, and security objective."
 > Link: https://csrc.nist.gov/glossary/term/scoping_considerations

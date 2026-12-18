@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/target_residual_risk
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8286), the amount of risk that an entity prefers to assume in the pursuit of its strategy and business objectives, knowing that management will implement, or has implemented, direct or focused actions to alter the severity of the risk.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8286)
 > "The amount of risk that an entity prefers to assume in the pursuit of its strategy and business objectives, knowing that management will implement, or has implemented, direct or focused actions to alter the severity of the risk."
 > Link: https://csrc.nist.gov/glossary/term/target_residual_risk

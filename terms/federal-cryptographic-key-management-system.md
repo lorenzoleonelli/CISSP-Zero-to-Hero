@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/federal_cryptographic_key_management_system
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), federal Cryptographic Key Management System. A CKMS that conforms to the requirements of SP 800-152.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "Federal Cryptographic Key Management System. A CKMS that conforms to the requirements of SP 800-152."
 > Link: https://csrc.nist.gov/glossary/term/federal_cryptographic_key_management_system

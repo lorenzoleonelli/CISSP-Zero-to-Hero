@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/block_size
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8459), the number of bits in an input (or output) block of the block cipher.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8459)
 > "The number of bits in an input (or output) block of the block cipher."
 > Link: https://csrc.nist.gov/glossary/term/block_size

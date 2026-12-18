@@ -14,10 +14,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, one who propagates disinformation.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "One who propagates disinformation."
 > Link: https://www.cisa.gov/

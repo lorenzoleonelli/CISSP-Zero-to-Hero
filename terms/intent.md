@@ -14,10 +14,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a state of mind or desire to achieve an objective.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A state of mind or desire to achieve an objective."
 > Link: https://www.cisa.gov/

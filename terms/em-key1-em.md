@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key1
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38B), the first component of a TDEA key.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38B)
 > "The first component of a TDEA key."
 > Link: https://csrc.nist.gov/glossary/term/key1

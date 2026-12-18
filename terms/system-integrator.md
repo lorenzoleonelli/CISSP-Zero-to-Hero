@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/system_integrator
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-161r1-upd1), those organizations that provide customized services to the acquirer including for example, custom development, test, operations, and maintenance.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-161r1-upd1)
 > "Those organizations that provide customized services to the acquirer including for example, custom development, test, operations, and maintenance."
 > Link: https://csrc.nist.gov/glossary/term/system_integrator

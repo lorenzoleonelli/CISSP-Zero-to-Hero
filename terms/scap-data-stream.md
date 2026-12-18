@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/scap_data_stream
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2), a specific instantiation of SCAP content.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2)
 > "A specific instantiation of SCAP content."
 > Link: https://csrc.nist.gov/glossary/term/scap_data_stream

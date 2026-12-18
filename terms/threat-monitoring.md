@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/threat_monitoring
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), analysis, assessment, and review of audit trails and other information collected for the purpose of searching out system events that may constitute violations of system security.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Analysis, assessment, and review of audit trails and other information collected for the purpose of searching out system events that may constitute violations of system security."
 > Link: https://csrc.nist.gov/glossary/term/threat_monitoring

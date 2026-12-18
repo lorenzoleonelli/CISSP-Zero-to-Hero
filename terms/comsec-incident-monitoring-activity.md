@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/comsec_incident_monitoring_activity
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), the office within a department or agency maintaining a record of COMSEC incidents caused by elements of that department or agency, and ensuring all actions required of those elements are completed.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "The office within a department or agency maintaining a record of COMSEC incidents caused by elements of that department or agency, and ensuring all actions required of those elements are completed."
 > Link: https://csrc.nist.gov/glossary/term/comsec_incident_monitoring_activity

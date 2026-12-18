@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/trust_model
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-226), a collection of assumptions that characterize the trustworthiness of each component in a system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-226)
 > "A collection of assumptions that characterize the trustworthiness of each component in a system."
 > Link: https://csrc.nist.gov/glossary/term/trust_model

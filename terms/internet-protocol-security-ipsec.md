@@ -55,11 +55,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, a developing standard for security at the network or packet processing layer of network communication. Per CISA, a set of communication rules or protocols for setting up secure connections over a network.
-Internet Protocol (IP) is the common standard that determines how data travels over the internet. IPSec adds encryption and authentication to make the protocol more secure. Per NIST CSRC (NIST SP 800-127), an OSI Network layer security protocol that provides authentication and encryption over IP networks. Per IETF RFC 4949, see: IP Security Protocol.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A developing standard for security at the network or packet processing layer of network communication."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

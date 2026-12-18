@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/privacy_plan
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53A Rev. 4), formal document that provides an overview of the privacy requirements for an information system or program and describes the privacy controls in place or planned for meeting those requirements. The privacy plan may be integrated into the organizational security plan or developed as a separate plan.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53A Rev. 4)
 > "Formal document that provides an overview of the privacy requirements for an information system or program and describes the privacy controls in place or planned for meeting those requirements. The privacy plan may be integrated into the organizational security plan or developed as a separate plan."
 > Link: https://csrc.nist.gov/glossary/term/privacy_plan

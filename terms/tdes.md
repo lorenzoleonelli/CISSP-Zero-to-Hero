@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/tdes
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-20), triple Data Encryption Standard specified in FIPS 46-3.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-20)
 > "Triple Data Encryption Standard specified in FIPS 46-3"
 > Link: https://csrc.nist.gov/glossary/term/tdes

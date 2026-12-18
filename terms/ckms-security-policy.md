@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ckms_security_policy
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), a security policy specific to a CKMS.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "A security policy specific to a CKMS"
 > Link: https://csrc.nist.gov/glossary/term/ckms_security_policy

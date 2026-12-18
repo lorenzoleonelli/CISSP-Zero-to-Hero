@@ -7,6 +7,8 @@ summary: Per CISA, the information that permits the identity of an individual to
 aliases:
 - personal identifying information / personally identifiable information
 - PII
+- Personally Identifiable Information (PII)
+- Personally Identifiable Information
 related_terms:
 - information
 - identity
@@ -39,12 +41,11 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-163)
   url: https://csrc.nist.gov/glossary/term/pii
+- name: Huntress
+  ref: Huntress Cybersecurity 101
+  url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 ---
 
-## Summary
-Per CISA, the information that permits the identity of an individual to be directly or indirectly inferred.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The information that permits the identity of an individual to be directly or indirectly inferred."
 > Link: https://www.cisa.gov/
@@ -68,6 +69,10 @@ Per CISA, the information that permits the identity of an individual to be direc
 ### NIST CSRC — NIST CSRC (NIST SP 800-163)
 > "Any information about an individual that can be used to distinguish or trace an individual's identify and any other information that is linked or linkable to an individual."
 > Link: https://csrc.nist.gov/glossary/term/pii
+
+### Huntress — Huntress Cybersecurity 101
+> "Personally identifiable information (PII) refers to any data that can directly or indirectly identify an individual."
+> Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
 - [information](information.md)

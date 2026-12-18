@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, list Based Access Control associates a list of users and their privileges with each object.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "List Based Access Control associates a list of users and their privileges with each object."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

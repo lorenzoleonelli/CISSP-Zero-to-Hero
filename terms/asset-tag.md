@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/asset_tag
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8320), simple key value attributes that are associated with a platform (e.g., location, company name, division, or department).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8320)
 > "Simple key value attributes that are associated with a platform (e.g., location, company name, division, or department)."
 > Link: https://csrc.nist.gov/glossary/term/asset_tag

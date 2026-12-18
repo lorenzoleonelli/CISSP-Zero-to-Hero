@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/authenticated_rfid
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-98), the use of digital signature technology to provide evidence of the authenticity of a tag and possibly chain of custody events.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-98)
 > "The use of digital signature technology to provide evidence of the authenticity of a tag and possibly chain of custody events."
 > Link: https://csrc.nist.gov/glossary/term/authenticated_rfid

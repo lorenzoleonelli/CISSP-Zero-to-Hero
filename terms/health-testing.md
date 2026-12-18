@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/health_testing
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90A Rev. 1, NIST SP 800-90B), testing within an implementation immediately prior to or during normal operation to determine that the implementation continues to perform as implemented and as validated.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90A Rev. 1, NIST SP 800-90B)
 > "Testing within an implementation immediately prior to or during normal operation to determine that the implementation continues to perform as implemented and as validated."
 > Link: https://csrc.nist.gov/glossary/term/health_testing

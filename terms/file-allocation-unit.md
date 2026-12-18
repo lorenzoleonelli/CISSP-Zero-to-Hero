@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/file_allocation_unit
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-86), a group of contiguous sectors, also known as a cluster.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
 > "A group of contiguous sectors, also known as a cluster."
 > Link: https://csrc.nist.gov/glossary/term/file_allocation_unit

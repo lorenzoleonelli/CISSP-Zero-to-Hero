@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/collecting_and_communicating_audit_trails
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7497), to define and identify security-relevant events and the data to be collected and communicated as determined by policy, regulation, or risk analysis to support identification of those security-relevant events.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7497)
 > "To define and identify security-relevant events and the data to be collected and communicated as determined by policy, regulation, or risk analysis to support identification of those security-relevant events."
 > Link: https://csrc.nist.gov/glossary/term/collecting_and_communicating_audit_trails

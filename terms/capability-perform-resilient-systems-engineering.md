@@ -27,10 +27,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/capability_perform_resilient_systems_engineering
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8011 Vol. 1), an ISCM capability that • Focuses on reducing successful exploits of the other non-meta capabilities that occur because there was inadequate design, engineering, implementation, testing, and/or other technical issues in implementing and/or monitoring the controls related to the other non-meta capabilities. • Reducing the successful exploits of the other non-meta capabilities that occur because there was inadequate definition of requirements, policy, planning, and/or other management issues in implementing and/or monitoring the controls related to the other non-meta capabilities.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
 > "An ISCM capability that • Focuses on reducing successful exploits of the other non-meta capabilities that occur because there was inadequate design, engineering, implementation, testing, and/or other technical issues in implementing and/or monitoring the controls related to the other non-meta capabilities. • Reducing the successful exploits of the other non-meta capabilities that occur because there was inadequate definition of requirements, policy, planning, and/or other management issues in implementing and/or monitoring the controls related to the other non-meta capabilities."
 > Link: https://csrc.nist.gov/glossary/term/capability_perform_resilient_systems_engineering

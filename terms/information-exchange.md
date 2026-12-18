@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/information_exchange
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-47 Rev. 1), access to or the transfer of data outside of system authorization boundaries in order to accomplish a mission or business function.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-47 Rev. 1)
 > "Access to or the transfer of data outside of system authorization boundaries in order to accomplish a mission or business function."
 > Link: https://csrc.nist.gov/glossary/term/information_exchange

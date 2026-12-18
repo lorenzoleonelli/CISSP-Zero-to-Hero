@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/sniffer
 ---
 
-## Summary
-Per SANS, a sniffer is a tool that monitors network traffic as it received in a network interface. Per NIST CSRC (CNSSI 4009-2015), see packet sniffer and passive wiretapping.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A sniffer is a tool that monitors network traffic as it received in a network interface."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

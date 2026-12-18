@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/atomic_swap
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8301), an exchange of tokens that does not involve the intervention of any trusted intermediary and automatically reverts if all of the provisions are not met.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8301)
 > "An exchange of tokens that does not involve the intervention of any trusted intermediary and automatically reverts if all of the provisions are not met."
 > Link: https://csrc.nist.gov/glossary/term/atomic_swap

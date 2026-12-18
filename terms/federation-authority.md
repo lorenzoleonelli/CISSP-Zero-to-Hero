@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/federation_authority
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4), a party that facilitates the establishment and management of one or more trust agreements between federated parties. The federation authority can also provide other services, such as a federation proxy, discovery and registration support, and conformance evaluation.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
 > "A party that facilitates the establishment and management of one or more trust agreements between federated parties. The federation authority can also provide other services, such as a federation proxy, discovery and registration support, and conformance evaluation."
 > Link: https://csrc.nist.gov/glossary/term/federation_authority

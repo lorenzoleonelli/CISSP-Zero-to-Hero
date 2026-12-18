@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, information Warfare is the competition between offensive and defensive players over information resources.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Information Warfare is the competition between offensive and defensive players over information resources."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

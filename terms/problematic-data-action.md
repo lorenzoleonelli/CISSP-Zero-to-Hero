@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/problematic_data_action
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-50r1, NIST SP 800-63-4), a data action that could cause an adverse effect for individuals.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-50r1, NIST SP 800-63-4)
 > "A data action that could cause an adverse effect for individuals."
 > Link: https://csrc.nist.gov/glossary/term/problematic_data_action

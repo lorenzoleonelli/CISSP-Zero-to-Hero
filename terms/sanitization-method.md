@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/sanitization_method
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-88r2), actions that can be taken to sanitize media, such as clear, purge, and destroy.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-88r2)
 > "Actions that can be taken to sanitize media, such as clear, purge, and destroy."
 > Link: https://csrc.nist.gov/glossary/term/sanitization_method

@@ -17,10 +17,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a notification that a specific attack has been detected or directed at an organization's information systems.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A notification that a specific attack has been detected or directed at an organization's information systems."
 > Link: https://www.cisa.gov/

@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/sharding
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8301), a blockchain configuration and architecture that enables the processing of transactions in parallel. The blockchain’s global state is split among multiple blockchain subnetworks coordinated by a separate hub blockchain.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8301)
 > "A blockchain configuration and architecture that enables the processing of transactions in parallel. The blockchain’s global state is split among multiple blockchain subnetworks coordinated by a separate hub blockchain."
 > Link: https://csrc.nist.gov/glossary/term/sharding

@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/fixed_dialing_numbers
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7250, NISTIR 7387), a set of phone numbers kept on the SIM that the phone can call exclusively of any others (i.e., all other numbers are disallowed).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7250, NISTIR 7387)
 > "a set of phone numbers kept on the SIM that the phone can call exclusively of any others (i.e., all other numbers are disallowed)."
 > Link: https://csrc.nist.gov/glossary/term/fixed_dialing_numbers

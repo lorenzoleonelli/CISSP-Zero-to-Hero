@@ -49,10 +49,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/exclusive_or
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8459), the bitwise addition, modulo 2, of two bit strings of equal length.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8459)
 > "The bitwise addition, modulo 2, of two bit strings of equal length."
 > Link: https://csrc.nist.gov/glossary/term/exclusive_or

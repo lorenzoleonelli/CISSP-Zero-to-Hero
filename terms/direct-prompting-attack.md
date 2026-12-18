@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/direct_prompting_attack
 ---
 
-## Summary
-Per NIST CSRC (NIST AI 100-2e2025), in the generative AI context, an attack conducted by the primary user of the system through query access (e.g., as opposed to through resource control).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > "In the generative AI context, an attack conducted by the primary user of the system through query access (e.g., as opposed to through resource control)."
 > Link: https://csrc.nist.gov/glossary/term/direct_prompting_attack

@@ -19,7 +19,8 @@ summary: 'Per SANS, a system developed at the Massachusetts Institute of Technol
   that modify the initial authentication exchange between a client and the KDC. The
   extensions employ public-key cryptography to enable the client and KDC to mutually
   authenticate and establish shared, symmetric keys that are used to complete the
-  exchange. (See: PKINIT.).'
+  exchange. (See: PKINIT.). Per Huntress, using cryptography, Kerberos is an authentication
+  protocol that verifies the identity of users and hosts.'
 aliases: []
 related_terms:
 - realm
@@ -55,12 +56,11 @@ sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Informational / Cross-reference)
   url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: Huntress
+  ref: Huntress Cybersecurity 101
+  url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 ---
 
-## Summary
-Per SANS, a system developed at the Massachusetts Institute of Technology that depends on passwords and symmetric cryptography (DES) to implement ticket-based, peer entity authentication service and access control service distributed in a client-server network environment. Per NIST CSRC (NIST SP 800-47, NIST SP 1800-25B, NIST SP 1800-26B), an authentication system developed at the Massachusetts Institute of Technology (MIT). Kerberos is designed to enable two parties to exchange private information across a public network. Per IETF RFC 4949 (Informational / Cross-reference), a system developed at the Massachusetts Institute of Technology that depends on passwords and symmetric cryptography (DES) to implement ticket-based, peer entity authentication service and access control service distributed in a client-server network environment. [R4120, Stei] (See: realm.) Tutorial: Kerberos was originally developed by Project Athena and is named for the mythical three-headed dog that guards Hades. The system architecture includes authentication servers and ticket- granting servers that function as an ACC and a KDC. RFC 4556 describes extensions to the Kerberos specification that modify the initial authentication exchange between a client and the KDC. The extensions employ public-key cryptography to enable the client and KDC to mutually authenticate and establish shared, symmetric keys that are used to complete the exchange. (See: PKINIT.).
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A system developed at the Massachusetts Institute of Technology that depends on passwords and symmetric cryptography (DES) to implement ticket-based, peer entity authentication service and access control service distributed in a client-server network environment."
 > Link: https://www.sans.org/security-resources/glossary-of-terms
@@ -89,6 +89,10 @@ See SP 800-63C Section 11.2 for more information."
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "A system developed at the Massachusetts Institute of Technology that depends on passwords and symmetric cryptography (DES) to implement ticket-based, peer entity authentication service and access control service distributed in a client-server network environment. [R4120, Stei] (See: realm.) Tutorial: Kerberos was originally developed by Project Athena and is named for the mythical three-headed dog that guards Hades. The system architecture includes authentication servers and ticket- granting servers that function as an ACC and a KDC. RFC 4556 describes extensions to the Kerberos specification that modify the initial authentication exchange between a client and the KDC. The extensions employ public-key cryptography to enable the client and KDC to mutually authenticate and establish shared, symmetric keys that are used to complete the exchange. (See: PKINIT.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
+
+### Huntress — Huntress Cybersecurity 101
+> "Using cryptography, Kerberos is an authentication protocol that verifies the identity of users and hosts."
+> Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
 - [realm](realm.md)

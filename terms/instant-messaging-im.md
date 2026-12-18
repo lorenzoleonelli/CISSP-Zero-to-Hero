@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/instant_messaging
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-101 Rev. 1), a facility for exchanging messages in real-time with other people over the Internet and tracking the progress of a given conversation.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1)
 > "A facility for exchanging messages in real-time with other people over the Internet and tracking the progress of a given conversation."
 > Link: https://csrc.nist.gov/glossary/term/instant_messaging

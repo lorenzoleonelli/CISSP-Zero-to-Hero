@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/secret_keying_material
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-107 Rev. 1), the binary data that is used to form secret keys, such as AES encryption or HMAC keys.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-107 Rev. 1)
 > "The binary data that is used to form secret keys, such as AES encryption or HMAC keys."
 > Link: https://csrc.nist.gov/glossary/term/secret_keying_material

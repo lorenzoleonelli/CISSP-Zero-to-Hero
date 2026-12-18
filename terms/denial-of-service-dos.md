@@ -54,10 +54,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/dos
 ---
 
-## Summary
-Per CISA, an attack that prevents or impairs the authorized use of information system resources or services. Per NIST CSRC (NIST SP 800-82r3), the prevention of authorized access to a system resource or the delaying of system operations and functions.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "An attack that prevents or impairs the authorized use of information system resources or services."
 > Link: https://www.cisa.gov/

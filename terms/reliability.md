@@ -34,10 +34,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8401, NIST IR 8323r1), the probability of performing a specified function without failure under given conditions for a specified period of time. Per IETF RFC 4949 (Informational / Cross-reference), the ability of a system to perform a required function under stated conditions for a specified period of time. (Compare: availability, survivability.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8401, NIST IR 8323r1)
 > "The probability of performing a specified function without failure under given conditions for a specified period of time."
 > Link: https://csrc.nist.gov/glossary/term/reliability

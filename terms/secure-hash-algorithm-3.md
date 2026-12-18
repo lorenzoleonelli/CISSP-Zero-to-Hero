@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/secure_hash_algorithm_3
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-185), secure Hash Algorithm-3.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-185)
 > "Secure Hash Algorithm-3."
 > Link: https://csrc.nist.gov/glossary/term/secure_hash_algorithm_3

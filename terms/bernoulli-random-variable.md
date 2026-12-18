@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/bernoulli_random_variable
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-22 Rev. 1a), a random variable that takes on the value of one with probability p and the value of zero with probability 1-p.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "A random variable that takes on the value of one with probability p and the value of zero with probability 1-p."
 > Link: https://csrc.nist.gov/glossary/term/bernoulli_random_variable

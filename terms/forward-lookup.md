@@ -16,10 +16,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, forward lookup uses an Internet domain name to find an IP address.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Forward lookup uses an Internet domain name to find an IP address"
 > Link: https://www.sans.org/security-resources/glossary-of-terms

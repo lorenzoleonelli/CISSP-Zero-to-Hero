@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/knowledge
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-181 Rev. 1, NIST IR 8355), a retrievable set of concepts within memory.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-181 Rev. 1, NIST IR 8355)
 > "A retrievable set of concepts within memory."
 > Link: https://csrc.nist.gov/glossary/term/knowledge

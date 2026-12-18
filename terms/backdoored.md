@@ -25,10 +25,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, backdoored describes a system, device, or software compromised by a hidden mechanism that bypasses normal security, granting unauthorized access. These vulnerabilities can be implanted in software, hardware, or AI models to enable remote control, surveillance, or data theft. It also refers to dishonest methods, or game strategies.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Backdoored describes a system, device, or software compromised by a hidden mechanism that bypasses normal security, granting unauthorized access. These vulnerabilities can be implanted in software, hardware, or AI models to enable remote control, surveillance, or data theft. It also refers to dishonest methods, or game strategies."
 > Link: https://www.cisa.gov/

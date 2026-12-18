@@ -35,10 +35,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/tactical_cross_domain_solution
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-37 Rev. 1, NIST SP 800-53 Rev. 4), a form of controlled interface that provides the ability to manually and/or automatically access and transfer information between different security domains. A CDS may consist of one or more devices.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 1, NIST SP 800-53 Rev. 4)
 > "A form of controlled interface that provides the ability to manually and/or automatically access and transfer information between different security domains. A CDS may consist of one or more devices."
 > Link: https://csrc.nist.gov/glossary/term/cds

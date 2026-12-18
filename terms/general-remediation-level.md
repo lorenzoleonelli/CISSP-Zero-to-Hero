@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/general_remediation_level
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7864), measures the availability of remediation measures that can mitigate the vulnerability other than rendering the misused software feature useless (e.g., disabling the affected feature, removing the software).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7864)
 > "measures the availability of remediation measures that can mitigate the vulnerability other than rendering the misused software feature useless (e.g., disabling the affected feature, removing the software)."
 > Link: https://csrc.nist.gov/glossary/term/general_remediation_level

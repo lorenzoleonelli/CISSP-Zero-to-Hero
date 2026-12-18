@@ -21,10 +21,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), the protection of data from disclosure, alteration, destruction, or loss that either is accidental or is intentional but unauthorized. Tutorial: Both data confidentiality service and data integrity service are needed to achieve data security.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "The protection of data from disclosure, alteration, destruction, or loss that either is accidental or is intentional but unauthorized. Tutorial: Both data confidentiality service and data integrity service are needed to achieve data security."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

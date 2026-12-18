@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/nppi
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-188), information about a person that is not publicly known; called “private information” in some other publications.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-188)
 > "Information about a person that is not publicly known; called “private information” in some other publications."
 > Link: https://csrc.nist.gov/glossary/term/nppi

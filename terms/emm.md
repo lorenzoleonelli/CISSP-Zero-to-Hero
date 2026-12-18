@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/emm
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-21B), enterprise Mobility Management (EMM) systems are a common way of managing mobile devices in the enterprise. Although not a security technology by itself, EMMs can help to deploy policies to an enterprise’s device pool and to monitor device state.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-21B)
 > "Enterprise Mobility Management (EMM) systems are a common way of managing mobile devices in the enterprise. Although not a security technology by itself, EMMs can help to deploy policies to an enterprise’s device pool and to monitor device state."
 > Link: https://csrc.nist.gov/glossary/term/emm

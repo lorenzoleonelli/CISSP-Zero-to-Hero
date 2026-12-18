@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/kem_combiner
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8547), a function that takes in two or more shared secret keys and returns a combined shared secret key.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8547)
 > "A function that takes in two or more shared secret keys and returns a combined shared secret key."
 > Link: https://csrc.nist.gov/glossary/term/kem_combiner

@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/escape
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-125), the act of breaking out of a guest OS to gain access to the hypervisor, other guest OSs, or the underlying host OS.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-125)
 > "The act of breaking out of a guest OS to gain access to the hypervisor, other guest OSs, or the underlying host OS."
 > Link: https://csrc.nist.gov/glossary/term/escape

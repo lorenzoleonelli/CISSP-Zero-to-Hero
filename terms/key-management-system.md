@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_management_system
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 5), a system for the management of cryptographic keys and their metadata (e.g., generation, distribution, storage, backup, archive, recovery, use, revocation, and destruction). An automated key management system may be used to oversee, automate, and secure the key management process.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 5)
 > "A system for the management of cryptographic keys and their metadata (e.g., generation, distribution, storage, backup, archive, recovery, use, revocation, and destruction). An automated key management system may be used to oversee, automate, and secure the key management process."
 > Link: https://csrc.nist.gov/glossary/term/key_management_system

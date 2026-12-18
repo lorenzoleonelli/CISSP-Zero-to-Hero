@@ -16,10 +16,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, responsible for the upkeep and maintenance of servers, networks, and other IT infrastructure.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Responsible for the upkeep and maintenance of servers, networks, and other IT infrastructure."
 > Link: https://www.cisa.gov/

@@ -48,10 +48,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_wrapping_key
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56A Rev. 2), in this Recommendation, a key-wrapping key is a symmetric key established through a key-agreement transaction and used with a key-wrapping algorithm to protect the keying material to be transported.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56A Rev. 2)
 > "In this Recommendation, a key-wrapping key is a symmetric key established through a key-agreement transaction and used with a key-wrapping algorithm to protect the keying material to be transported."
 > Link: https://csrc.nist.gov/glossary/term/key_wrapping_key

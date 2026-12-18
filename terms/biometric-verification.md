@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/biometric_verification
 ---
 
-## Summary
-Per NIST CSRC (FIPS 201-3), automated process of confirming a biometric claim through biometric comparison.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
 > "Automated process of confirming a biometric claim through biometric comparison."
 > Link: https://csrc.nist.gov/glossary/term/biometric_verification

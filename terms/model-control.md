@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/model_control
 ---
 
-## Summary
-Per NIST CSRC (NIST AI 100-2e2025), a capability with which an attacker can control the machine learning model parameters.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > "A capability with which an attacker can control the machine learning model parameters."
 > Link: https://csrc.nist.gov/glossary/term/model_control

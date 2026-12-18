@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cpe_name
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7511 Rev. 4), an identifier for a unique uniform resource identifier (URI) assigned to a specific platform type that conforms to the CPE specification.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7511 Rev. 4)
 > "An identifier for a unique uniform resource identifier (URI) assigned to a specific platform type that conforms to the CPE specification."
 > Link: https://csrc.nist.gov/glossary/term/cpe_name

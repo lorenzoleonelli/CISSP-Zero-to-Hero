@@ -50,10 +50,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/information_system_related_security_risks
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-25B, NIST SP 1800-26B, NIST SP 1800-10B), the level of impact on organizational operations (including mission, functions, image, or reputation), organizational assets, or individuals resulting from the operation of an information system given the potential impact of a threat and the likelihood of that threat occurring.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-25B, NIST SP 1800-26B, NIST SP 1800-10B)
 > "The level of impact on organizational operations (including mission, functions, image, or reputation), organizational assets, or individuals resulting from the operation of an information system given the potential impact of a threat and the likelihood of that threat occurring."
 > Link: https://csrc.nist.gov/glossary/term/information_system_related_security_risks

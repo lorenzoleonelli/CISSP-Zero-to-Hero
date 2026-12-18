@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/subject_in_a_certificate
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 2 Rev.1), the entity authorized to use the private key associated with the public key in the certificate.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
 > "The entity authorized to use the private key associated with the public key in the certificate."
 > Link: https://csrc.nist.gov/glossary/term/subject_in_a_certificate

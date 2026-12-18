@@ -36,10 +36,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, a euphemism for non-technical or low-technology means - such as lies, impersonation, tricks, bribes, blackmail, and threats - used to attack information systems. Per CISA, the use of deception to manipulate individuals into divulging confidential or personal information that may be used for fraudulent purposes. Per IETF RFC 4949 (Deprecated usage), euphemism for non-technical or low-technology methods, often involving trickery or fraud, that are used to attack information systems. Example: phishing. Deprecated Term: IDOCs SHOULD NOT use this term; it is too vague. Instead, use a term that is specific with regard to the means of attack, e.g., blackmail, bribery, coercion, impersonation, intimidation, lying, or theft.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A euphemism for non-technical or low-technology means - such as lies, impersonation, tricks, bribes, blackmail, and threats - used to attack information systems."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

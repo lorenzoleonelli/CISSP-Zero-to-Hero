@@ -33,10 +33,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/common_secure_configuration
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-171r3), recognized, standardized, and established benchmarks that stipulate secure configuration settings for specific information technology platforms/products and instructions for configuring those system components to meet operational requirements. These benchmarks are also referred to as security configuration checklists, lockdown and hardening guides, security reference guides, and security technical implementation guides.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-171r3)
 > "Recognized, standardized, and established benchmarks that stipulate secure configuration settings for specific information technology platforms/products and instructions for configuring those system components to meet operational requirements. These benchmarks are also referred to as security configuration checklists, lockdown and hardening guides, security reference guides, and security technical implementation guides."
 > Link: https://csrc.nist.gov/glossary/term/common_secure_configuration

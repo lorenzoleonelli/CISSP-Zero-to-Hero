@@ -16,10 +16,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, defacement is the method of modifying the content of a website in such a way that it becomes "vandalized" or embarrassing to the website owner.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Defacement is the method of modifying the content of a website in such a way that it becomes "vandalized" or embarrassing to the website owner."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

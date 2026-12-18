@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/derived_piv_application
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-157), a standardized application residing on a removable, hardware cryptographic token that hosts a Derived PIV Credential and associated mandatory and optional elements.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-157)
 > "A standardized application residing on a removable, hardware cryptographic token that hosts a Derived PIV Credential and associated mandatory and optional elements."
 > Link: https://csrc.nist.gov/glossary/term/derived_piv_application

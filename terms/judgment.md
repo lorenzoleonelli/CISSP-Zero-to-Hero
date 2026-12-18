@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/judgment
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-137A), the association of one of the preconfigured evaluation choices with an element from the context of a specific organizational level.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-137A)
 > "The association of one of the preconfigured evaluation choices with an element from the context of a specific organizational level."
 > Link: https://csrc.nist.gov/glossary/term/judgment

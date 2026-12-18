@@ -14,10 +14,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, data Warehousing is the consolidation of several previously independent databases into one location.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Data Warehousing is the consolidation of several previously independent databases into one location."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

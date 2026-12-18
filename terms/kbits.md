@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/kbits
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56B Rev. 2), the bit length of the secret keying material.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2)
 > "The bit length of the secret keying material."
 > Link: https://csrc.nist.gov/glossary/term/kbits

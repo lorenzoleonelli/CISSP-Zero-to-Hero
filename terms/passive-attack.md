@@ -36,10 +36,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per CISA, an actual assault perpetrated by an intentional threat source that attempts to learn or make use of information from a system, but does not attempt to alter the system, its resources, its data, or its operations. Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), an attack that does not alter systems or data. Per IETF RFC 4949 (Informational / Cross-reference), see: secondary definition under "attack".
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "An actual assault perpetrated by an intentional threat source that attempts to learn or make use of information from a system, but does not attempt to alter the system, its resources, its data, or its operations."
 > Link: https://www.cisa.gov/

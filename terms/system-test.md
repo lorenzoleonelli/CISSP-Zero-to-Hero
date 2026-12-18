@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/system_test
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-84), a test performed on a complete system to evaluate its compliance with specified requirements.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-84)
 > "A test performed on a complete system to evaluate its compliance with specified requirements."
 > Link: https://csrc.nist.gov/glossary/term/system_test

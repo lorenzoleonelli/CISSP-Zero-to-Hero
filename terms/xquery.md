@@ -13,10 +13,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/xquery
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-95), provides functionality to query an XML document.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-95)
 > "Provides functionality to query an XML document."
 > Link: https://csrc.nist.gov/glossary/term/xquery

@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/file_header
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-86), data within a file that contains identifying information about the file and possibly metadata with information about the file contents.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
 > "Data within a file that contains identifying information about the file and possibly metadata with information about the file contents."
 > Link: https://csrc.nist.gov/glossary/term/file_header

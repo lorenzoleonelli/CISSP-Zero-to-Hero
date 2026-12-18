@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/standalone_environment
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-70 Rev. 4, NIST SP 800-70 Rev. 3), environment containing individually managed devices (e.g., desktops, laptops, smartphones, tablets).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-70 Rev. 4, NIST SP 800-70 Rev. 3)
 > "Environment containing individually managed devices (e.g., desktops, laptops, smartphones, tablets)."
 > Link: https://csrc.nist.gov/glossary/term/standalone_environment

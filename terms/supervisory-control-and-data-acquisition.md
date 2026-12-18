@@ -18,10 +18,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a generic name for a computerized system that is capable of gathering and processing data and applying operational controls to geographically dispersed assets over long distances.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A generic name for a computerized system that is capable of gathering and processing data and applying operational controls to geographically dispersed assets over long distances."
 > Link: https://www.cisa.gov/

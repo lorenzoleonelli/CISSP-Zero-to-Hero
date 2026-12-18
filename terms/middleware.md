@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/middleware
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-98), software that aggregates and filters data collected by RFID readers and possibly passes the information to an enterprise subsystem database. Middleware may also responsible for monitoring and managing readers.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-98)
 > "Software that aggregates and filters data collected by RFID readers and possibly passes the information to an enterprise subsystem database. Middleware may also responsible for monitoring and managing readers."
 > Link: https://csrc.nist.gov/glossary/term/middleware

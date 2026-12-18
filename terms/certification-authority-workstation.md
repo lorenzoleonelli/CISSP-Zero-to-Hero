@@ -32,10 +32,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), commercial-off-the-shelf (COTS) workstation with a trusted operating system and special purpose application software that is used to issue certificates. Rationale: Term has been replaced by the term “certificate authority workstation (CAW)”. Per IETF RFC 4949 (Normative / Defined term), a computer system that enables a CA to issue digital certificates and supports other certificate management functions as required.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "Commercial-off-the-shelf (COTS) workstation with a trusted operating system and special purpose application software that is used to issue certificates. Rationale: Term has been replaced by the term “certificate authority workstation (CAW)”."
 > Link: https://csrc.nist.gov/glossary/term/certification_authority_workstation

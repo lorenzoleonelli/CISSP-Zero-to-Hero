@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/fixed_field
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38D), in the deterministic construction of IVs, the field that identifies the device or context for the instance of the authenticated encryption function.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38D)
 > "In the deterministic construction of IVs, the field that identifies the device or context for the instance of the authenticated encryption function."
 > Link: https://csrc.nist.gov/glossary/term/fixed_field

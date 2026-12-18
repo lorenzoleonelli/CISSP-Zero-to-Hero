@@ -12,7 +12,8 @@ summary: 'Per SANS, national Institute of Standards and Technology, a unit of th
   of Commerce organization that promotes U.S. economic growth by working with industry
   to develop and apply technology, measurements, and standards. Has primary U.S. Government
   responsibility for INFOSEC standards for sensitive unclassified information. (See:
-  ANSI, DES, DSA, DSS, FIPS, NIAP, NSA.).'
+  ANSI, DES, DSA, DSS, FIPS, NIAP, NSA.). Per Huntress, nIST is a US agency advancing
+  measurement science, standards, and technology to enhance economic security.'
 aliases:
 - National Institute of Standards and Technology
 - NIST
@@ -41,12 +42,11 @@ sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Normative / Defined term)
   url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: Huntress
+  ref: Huntress Cybersecurity 101
+  url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 ---
 
-## Summary
-Per SANS, national Institute of Standards and Technology, a unit of the US Commerce Department. Formerly known as the National Bureau of Standards, NIST promotes and maintains measurement standards. It also has active programs for encouraging and assisting industry and science to develop and use these standards. Per CISA, a non-regulatory federal agency within the U.S. Department of Commerce that develops measurement standards, technology, and guidelines to promote industrial competitiveness and innovation. Per IETF RFC 4949 (Normative / Defined term), a U.S. Department of Commerce organization that promotes U.S. economic growth by working with industry to develop and apply technology, measurements, and standards. Has primary U.S. Government responsibility for INFOSEC standards for sensitive unclassified information. (See: ANSI, DES, DSA, DSS, FIPS, NIAP, NSA.).
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "National Institute of Standards and Technology, a unit of the US Commerce Department. Formerly known as the National Bureau of Standards, NIST promotes and maintains measurement standards. It also has active programs for encouraging and assisting industry and science to develop and use these standards."
 > Link: https://www.sans.org/security-resources/glossary-of-terms
@@ -62,6 +62,10 @@ Per SANS, national Institute of Standards and Technology, a unit of the US Comme
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
 > "See: National Institute of Standards and Technology."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
+
+### Huntress — Huntress Cybersecurity 101
+> "NIST is a US agency advancing measurement science, standards, and technology to enhance economic security."
+> Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
 - [american-national-standards-institute-ansi](american-national-standards-institute-ansi.md)

@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/precursor
 ---
 
-## Summary
-Per CISA, an observable occurrence or sign that an attacker may be preparing to cause an incident. Per NIST CSRC (CNSSI 4009-2015), a sign that an attacker may be preparing to cause an incident. See indicator.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "An observable occurrence or sign that an attacker may be preparing to cause an incident."
 > Link: https://www.cisa.gov/

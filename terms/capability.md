@@ -44,10 +44,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/capability
 ---
 
-## Summary
-Per CISA, the means to accomplish a mission, function, or objective. Per NIST CSRC (NIST IR 8355), a person’s potential to accomplish something.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The means to accomplish a mission, function, or objective."
 > Link: https://www.cisa.gov/

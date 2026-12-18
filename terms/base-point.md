@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/base_point
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-186), a fixed elliptic curve point that generates the group used for elliptic curve cryptography.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-186)
 > "A fixed elliptic curve point that generates the group used for elliptic curve cryptography."
 > Link: https://csrc.nist.gov/glossary/term/base_point

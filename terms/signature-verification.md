@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/signature_verification
 ---
 
-## Summary
-Per NIST CSRC (FIPS 204, FIPS 205), the process of using a digital signature algorithm and a public key to verify a digital signature on data.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 204, FIPS 205)
 > "The process of using a digital signature algorithm and a public key to verify a digital signature on data."
 > Link: https://csrc.nist.gov/glossary/term/signature_verification

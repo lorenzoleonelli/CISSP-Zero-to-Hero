@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/application_proxy_gateway
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-41 Rev. 1), a firewall capability that combines lower-layer access control with upper layer-functionality, and includes a proxy agent that acts as an intermediary between two hosts that wish to communicate with each other.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-41 Rev. 1)
 > "A firewall capability that combines lower-layer access control with upper layer-functionality, and includes a proxy agent that acts as an intermediary between two hosts that wish to communicate with each other."
 > Link: https://csrc.nist.gov/glossary/term/application_proxy_gateway

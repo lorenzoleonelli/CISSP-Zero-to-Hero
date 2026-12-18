@@ -18,10 +18,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, an independent, global credentialing and certification organization that establishes standards and recognizes professionals in the field of strategic talent management.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "An independent, global credentialing and certification organization that establishes standards and recognizes professionals in the field of strategic talent management."
 > Link: https://www.cisa.gov/

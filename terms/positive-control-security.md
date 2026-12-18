@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/positive_control
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), active form of security monitoring where an unexpected result generates an alarm. Note: The unexpected result generates an alarm because a positive control test was executed against a registered data set in which the correct result is very well-known, but the expected result was not returned or observed.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "Active form of security monitoring where an unexpected result generates an alarm. Note: The unexpected result generates an alarm because a positive control test was executed against a registered data set in which the correct result is very well-known, but the expected result was not returned or observed."
 > Link: https://csrc.nist.gov/glossary/term/positive_control

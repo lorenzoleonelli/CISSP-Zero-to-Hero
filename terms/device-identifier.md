@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/device_identifier
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8259A, NISTIR 8259B, NIST SP 800-213), a context-unique value—a value unique within a specific context—that is associated with a device (for example, a string consisting of a network address).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8259A, NISTIR 8259B, NIST SP 800-213)
 > "A context-unique value—a value unique within a specific context—that is associated with a device (for example, a string consisting of a network address)."
 > Link: https://csrc.nist.gov/glossary/term/device_identifier

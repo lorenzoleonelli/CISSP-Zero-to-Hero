@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/semi_quantitative_assessment
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-55v1), the use of a set of methods, principles, or rules for assessing risk based on bins, scales, or representative numbers whose values and meanings are not maintained in other contexts.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-55v1)
 > "The use of a set of methods, principles, or rules for assessing risk based on bins, scales, or representative numbers whose values and meanings are not maintained in other contexts."
 > Link: https://csrc.nist.gov/glossary/term/semi_quantitative_assessment

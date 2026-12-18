@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/privacy_parameter
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-226), a parameter of a differential privacy definition that partly or wholly determines privacy loss.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-226)
 > "A parameter of a differential privacy definition that partly or wholly determines privacy loss."
 > Link: https://csrc.nist.gov/glossary/term/privacy_parameter

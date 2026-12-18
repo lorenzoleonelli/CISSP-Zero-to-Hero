@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/disturbance
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3), an undesired change in a variable being applied to a system that tends to adversely affect the value of a controlled variable.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3)
 > "An undesired change in a variable being applied to a system that tends to adversely affect the value of a controlled variable."
 > Link: https://csrc.nist.gov/glossary/term/disturbance

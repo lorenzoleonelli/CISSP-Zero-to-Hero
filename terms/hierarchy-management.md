@@ -20,10 +20,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), the process of generating configuration data and issuing public-key certificates to build and operate a certification hierarchy. (See: certificate management.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "The process of generating configuration data and issuing public-key certificates to build and operate a certification hierarchy. (See: certificate management.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

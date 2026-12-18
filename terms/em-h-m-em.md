@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/hm
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-102), a hash value that is generated on M.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-102)
 > "A hash value that is generated on M."
 > Link: https://csrc.nist.gov/glossary/term/hm

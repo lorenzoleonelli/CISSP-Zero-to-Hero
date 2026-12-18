@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/signatory
 ---
 
-## Summary
-Per NIST CSRC (FIPS 204, FIPS 205), the entity that generates a digital signature on data using a private key.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 204, FIPS 205)
 > "The entity that generates a digital signature on data using a private key."
 > Link: https://csrc.nist.gov/glossary/term/signatory

@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/adverse_consequence
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1), an undesirable consequence associated with a loss.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
 > "An undesirable consequence associated with a loss."
 > Link: https://csrc.nist.gov/glossary/term/adverse_consequence

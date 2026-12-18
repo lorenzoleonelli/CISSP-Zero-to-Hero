@@ -56,10 +56,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/information_technology_product
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-161r1-upd1), a discrete identifiable information or operational technology asset that represents a building block of a system and may include hardware, software, and firmware.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-161r1-upd1)
 > "A discrete identifiable information or operational technology asset that represents a building block of a system and may include hardware, software, and firmware."
 > Link: https://csrc.nist.gov/glossary/term/information_technology_product

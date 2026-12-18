@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/membership_inference_attack
 ---
 
-## Summary
-Per NIST CSRC (NIST AI 100-2e2025), a data privacy attack to determine whether a data sample was part of the training set of a machine learning model.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > "A data privacy attack to determine whether a data sample was part of the training set of a machine learning model."
 > Link: https://csrc.nist.gov/glossary/term/membership_inference_attack

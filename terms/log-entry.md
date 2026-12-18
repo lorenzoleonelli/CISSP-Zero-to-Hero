@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/log_entry
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-92), an individual record within a log.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-92)
 > "An individual record within a log."
 > Link: https://csrc.nist.gov/glossary/term/log_entry

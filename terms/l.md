@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/l_n
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-107 Rev. 1), the length in bits of a MacTag, or the length in bits of a truncated message digest (used, for example, by a digital signature algorithm).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-107 Rev. 1)
 > "The length in bits of a MacTag, or the length in bits of a truncated message digest (used, for example, by a digital signature algorithm)."
 > Link: https://csrc.nist.gov/glossary/term/l_lowercase

@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/concern_system
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1), interest in a system relevant to one or more of its stakeholders.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
 > "Interest in a system relevant to one or more of its stakeholders."
 > Link: https://csrc.nist.gov/glossary/term/concern_system

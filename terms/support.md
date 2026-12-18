@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/support
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), to be capable of providing a service or perform a function that is required or desired; to agree with a policy or position; to fulfill requirements.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "To be capable of providing a service or perform a function that is required or desired; to agree with a policy or position; to fulfill requirements."
 > Link: https://csrc.nist.gov/glossary/term/support

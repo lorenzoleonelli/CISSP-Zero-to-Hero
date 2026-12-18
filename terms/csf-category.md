@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/csf_category
 ---
 
-## Summary
-Per NIST CSRC (NIST Cybersecurity Framework 2.0), a group of related cybersecurity outcomes that collectively comprise a CSF Function.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST Cybersecurity Framework 2.0)
 > "A group of related cybersecurity outcomes that collectively comprise a CSF Function."
 > Link: https://csrc.nist.gov/glossary/term/csf_category

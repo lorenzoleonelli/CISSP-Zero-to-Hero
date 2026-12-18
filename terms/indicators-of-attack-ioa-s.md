@@ -22,11 +22,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, refers to the series of behaviors that a cybercriminal exhibits prior to executing a cyberattack.
-Indicators of attack are not so much a static description of the attacker, but a dynamic profile of how an attacker interacts with your technologies and users.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Refers to the series of behaviors that a cybercriminal exhibits prior to executing a cyberattack.
 Indicators of attack are not so much a static description of the attacker, but a dynamic profile of how an attacker interacts with your technologies and users."

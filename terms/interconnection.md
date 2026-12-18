@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/interconnection
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-47 Rev. 1), see system interconnection.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-47 Rev. 1)
 > "See system interconnection."
 > Link: https://csrc.nist.gov/glossary/term/interconnection

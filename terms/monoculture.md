@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, monoculture is the case where a large number of users run the same software, and are vulnerable to the same attacks.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Monoculture is the case where a large number of users run the same software, and are vulnerable to the same attacks."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/system_of_records
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-122), “A group of any records under the control of any agency from which information is retrieved by the name of the individual or by some identifying number, symbol, or other identifying particular assigned to the individual.”.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-122)
 > "“A group of any records under the control of any agency from which information is retrieved by the name of the individual or by some identifying number, symbol, or other identifying particular assigned to the individual.”"
 > Link: https://csrc.nist.gov/glossary/term/system_of_records

@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/log_preservation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-92), keeping logs that normally would be discarded, because they contain records of activity of particular interest.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-92)
 > "Keeping logs that normally would be discarded, because they contain records of activity of particular interest."
 > Link: https://csrc.nist.gov/glossary/term/log_preservation

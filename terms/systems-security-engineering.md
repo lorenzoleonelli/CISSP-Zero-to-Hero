@@ -38,10 +38,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/systems_security_engineering
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), a transdisciplinary and integrative approach to enable the successful secure realization, use, and retirement of engineered systems using systems, security, and other principles and concepts, as well as scientific, technological, and management methods. Systems security engineering is a subdiscipline of systems engineering.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "A transdisciplinary and integrative approach to enable the successful secure realization, use, and retirement of engineered systems using systems, security, and other principles and concepts, as well as scientific, technological, and management methods. Systems security engineering is a subdiscipline of systems engineering."
 > Link: https://csrc.nist.gov/glossary/term/systems_security_engineering

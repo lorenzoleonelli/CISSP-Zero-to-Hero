@@ -26,10 +26,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, refers to the practices, strategies, and technologies employed to protect computer systems, networks, and data from cyber threats and unauthorized access.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Refers to the practices, strategies, and technologies employed to protect computer systems, networks, and data from cyber threats and unauthorized access."
 > Link: https://www.cisa.gov/

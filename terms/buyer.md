@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/buyer
 ---
 
-## Summary
-Per NIST CSRC (NIST Cybersecurity Framework Version 1.1), the people or organizations that consume a given product or service.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST Cybersecurity Framework Version 1.1)
 > "The people or organizations that consume a given product or service."
 > Link: https://csrc.nist.gov/glossary/term/buyer

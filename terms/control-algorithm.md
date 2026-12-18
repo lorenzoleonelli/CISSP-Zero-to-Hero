@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/control_algorithm
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3), a mathematical representation of the control action to be performed.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3)
 > "A mathematical representation of the control action to be performed."
 > Link: https://csrc.nist.gov/glossary/term/control_algorithm

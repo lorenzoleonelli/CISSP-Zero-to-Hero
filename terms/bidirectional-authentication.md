@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/bidirectional_authentication
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-171 Rev. 2, NIST SP 800-172), the process of both entities involved in a transaction verifying each other. See bidirectional authentication.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-171 Rev. 2, NIST SP 800-172)
 > "The process of both entities involved in a transaction verifying each other. See bidirectional authentication."
 > Link: https://csrc.nist.gov/glossary/term/bidirectional_authentication

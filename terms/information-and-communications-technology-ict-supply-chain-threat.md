@@ -20,10 +20,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a man-made threat achieved through exploitation of the information and communications technology (ICT) system's supply chain, including acquisition processes.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A man-made threat achieved through exploitation of the information and communications technology (ICT) system's supply chain, including acquisition processes."
 > Link: https://www.cisa.gov/

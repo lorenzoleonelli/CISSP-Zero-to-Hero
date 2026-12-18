@@ -10,19 +10,20 @@ summary: 'Per SANS, a widely-used method of data encryption using a private (sec
   CSRC (NIST SP 800-15), the symmetric encryption algorithm defined by the Data Encryption
   Standard (FIPS 46-2). Per IETF RFC 4949 (Normative / Defined term), a U.S. Government
   standard [FP046] that specifies the DEA and states policy for using the algorithm
-  to protect unclassified, sensitive data. (See: AES.).'
+  to protect unclassified, sensitive data. (See: AES.). Per Huntress, data Encryption
+  Standard (DES) is a type of symmetric key encryption used to protect digital data.'
 aliases:
 - Data Encryption Standard
 - DES
 related_terms:
-- encryption
+- data-encryption
 - secret
+- encryption
 - message
 - random
 - private-key
 - cryptographic
 - sender
-- receiver
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -42,12 +43,11 @@ sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Normative / Defined term)
   url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: Huntress
+  ref: Huntress Cybersecurity 101
+  url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 ---
 
-## Summary
-Per SANS, a widely-used method of data encryption using a private (secret) key. There are 72,000,000,000,000,000 (72 quadrillion) or more possible encryption keys that can be used. For each given message, the key is chosen at random from among this enormous number of keys. Like other private key cryptographic methods, both the sender and the receiver must know and use the same private key. Per NIST CSRC (NIST SP 800-15), the symmetric encryption algorithm defined by the Data Encryption Standard (FIPS 46-2). Per IETF RFC 4949 (Normative / Defined term), a U.S. Government standard [FP046] that specifies the DEA and states policy for using the algorithm to protect unclassified, sensitive data. (See: AES.).
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A widely-used method of data encryption using a private (secret) key. There are 72,000,000,000,000,000 (72 quadrillion) or more possible encryption keys that can be used. For each given message, the key is chosen at random from among this enormous number of keys. Like other private key cryptographic methods, both the sender and the receiver must know and use the same private key."
 > Link: https://www.sans.org/security-resources/glossary-of-terms
@@ -68,12 +68,16 @@ Per SANS, a widely-used method of data encryption using a private (secret) key. 
 > "See: Data Encryption Standard."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
+### Huntress — Huntress Cybersecurity 101
+> "Data Encryption Standard (DES) is a type of symmetric key encryption used to protect digital data."
+> Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
+
 ## Related Terms
-- [encryption](encryption.md)
+- [data-encryption](data-encryption.md)
 - [secret](secret.md)
+- [encryption](encryption.md)
 - [message](message.md)
 - [random](random.md)
 - [private-key](private-key.md)
 - [cryptographic](cryptographic.md)
 - [sender](sender.md)
-- [receiver](receiver.md)

@@ -27,10 +27,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/problem
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202), transacting with the same set of digital assets more than once. This is a problem which has plagued many digital money systems, and a problem that most blockchain networks are designed to prevent.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "Transacting with the same set of digital assets more than once. This is a problem which has plagued many digital money systems, and a problem that most blockchain networks are designed to prevent."
 > Link: https://csrc.nist.gov/glossary/term/double_spend_problem

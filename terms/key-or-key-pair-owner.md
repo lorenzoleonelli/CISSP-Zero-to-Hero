@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_or_key_pair_owner
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 2 Rev.1), one or more entities that are authorized to use a symmetric key or the private key of an asymmetric key pair.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
 > "One or more entities that are authorized to use a symmetric key or the private key of an asymmetric key pair."
 > Link: https://csrc.nist.gov/glossary/term/key_or_key_pair_owner

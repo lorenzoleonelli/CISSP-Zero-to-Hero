@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/token_factory_contract
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8301), a smart contract that defines and issues a token.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8301)
 > "A smart contract that defines and issues a token."
 > Link: https://csrc.nist.gov/glossary/term/token_factory_contract

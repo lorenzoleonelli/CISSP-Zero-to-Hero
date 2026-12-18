@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/course_of_action
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-39), a time-phased or situation-dependent combination of risk response measures.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-39)
 > "A time-phased or situation-dependent combination of risk response measures."
 > Link: https://csrc.nist.gov/glossary/term/course_of_action

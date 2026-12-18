@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/compatible_security_domains
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), two Security Domains are compatible if they can exchange a key and its metadata without violating (or altering) either domain’s FCKMS security policy.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "Two Security Domains are compatible if they can exchange a key and its metadata without violating (or altering) either domain’s FCKMS security policy."
 > Link: https://csrc.nist.gov/glossary/term/compatible_security_domains

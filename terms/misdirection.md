@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/misdirection
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-172, NIST SP 800-172A, NIST SP 800-172r3), the process of maintaining and employing deception resources or environments and directing adversary activities to those resources or environments.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-172, NIST SP 800-172A, NIST SP 800-172r3)
 > "The process of maintaining and employing deception resources or environments and directing adversary activities to those resources or environments."
 > Link: https://csrc.nist.gov/glossary/term/misdirection

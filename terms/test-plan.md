@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/test_plan
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-84), a document that outlines the specific steps that will be performed for a particular test, including the required logistical items and expected outcome or response for each step.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-84)
 > "A document that outlines the specific steps that will be performed for a particular test, including the required logistical items and expected outcome or response for each step."
 > Link: https://csrc.nist.gov/glossary/term/test_plan

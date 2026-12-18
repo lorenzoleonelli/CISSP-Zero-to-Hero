@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/lock_command
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-98), a command that readers can send to a tag to block access to certain information on the tag.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-98)
 > "A command that readers can send to a tag to block access to certain information on the tag."
 > Link: https://csrc.nist.gov/glossary/term/lock_command

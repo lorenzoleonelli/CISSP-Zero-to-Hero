@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/scap_conformant
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2), a product or SCAP data stream that meets the requirements of this specification.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2)
 > "A product or SCAP data stream that meets the requirements of this specification."
 > Link: https://csrc.nist.gov/glossary/term/scap_conformant

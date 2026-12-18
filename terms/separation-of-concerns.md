@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/separation_of_concerns
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8301), a design principle for breaking down an application into modules, layers, and encapsulations, the roles of which are independent of one another.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8301)
 > "A design principle for breaking down an application into modules, layers, and encapsulations, the roles of which are independent of one another."
 > Link: https://csrc.nist.gov/glossary/term/separation_of_concerns

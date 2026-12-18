@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/asymptotic_analysis
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-22 Rev. 1a), a statistical technique that derives limiting approximations for functions of interest.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "A statistical technique that derives limiting approximations for functions of interest."
 > Link: https://csrc.nist.gov/glossary/term/asymptotic_analysis

@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/maxerrs
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38C), the maximum number of times that the output of any implementation of the decryption verification process can be INVALID before the key is retired.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38C)
 > "The maximum number of times that the output of any implementation of the decryption verification process can be INVALID before the key is retired."
 > Link: https://csrc.nist.gov/glossary/term/maxerrs

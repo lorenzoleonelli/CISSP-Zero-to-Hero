@@ -13,10 +13,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/icv1
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38F), the 64-bit default ICV for KW:0xA6A6A6A6A6A6A6A6.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38F)
 > "The 64-bit default ICV for KW:0xA6A6A6A6A6A6A6A6."
 > Link: https://csrc.nist.gov/glossary/term/icv1

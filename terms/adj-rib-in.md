@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/adj_rib_in
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-54), routes learned from inbound update messages from BGP peers.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-54)
 > "Routes learned from inbound update messages from BGP peers."
 > Link: https://csrc.nist.gov/glossary/term/adj_rib_in

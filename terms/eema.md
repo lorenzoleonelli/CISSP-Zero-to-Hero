@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/eema
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7427), www.eema.org (pka European Electronic Messaging Association).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7427)
 > "www.eema.org (pka European Electronic Messaging Association)"
 > Link: https://csrc.nist.gov/glossary/term/eema

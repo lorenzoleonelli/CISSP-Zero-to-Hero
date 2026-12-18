@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/skey
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-135 Rev. 1), a session key in TPM.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-135 Rev. 1)
 > "A session key in TPM."
 > Link: https://csrc.nist.gov/glossary/term/skey

@@ -31,10 +31,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/mac_tag
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-227), data obtained from the output of a MAC algorithm (possibly by truncation) that can be used by an entity to securely verify the integrity and origin of the information used as input to the MAC algorithm.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-227)
 > "Data obtained from the output of a MAC algorithm (possibly by truncation) that can be used by an entity to securely verify the integrity and origin of the information used as input to the MAC algorithm."
 > Link: https://csrc.nist.gov/glossary/term/mac_tag

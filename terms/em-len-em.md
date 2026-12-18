@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/len
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-208), the number of n-byte string elements in a WOTS+ private key, public key, and signature.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-208)
 > "The number of n-byte string elements in a WOTS+ private key, public key, and signature."
 > Link: https://csrc.nist.gov/glossary/term/len

@@ -18,10 +18,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), synonym for "information system", or a component thereof. (Compare: computer platform.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "Synonym for "information system", or a component thereof. (Compare: computer platform.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

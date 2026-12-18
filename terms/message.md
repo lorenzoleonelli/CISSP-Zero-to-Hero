@@ -34,10 +34,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/message
 ---
 
-## Summary
-Per NIST CSRC (FIPS 204, FIPS 205), the data that is signed. Also known as signed data during the signature verification and validation process.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 204, FIPS 205)
 > "The data that is signed. Also known as signed data during the signature verification and validation process."
 > Link: https://csrc.nist.gov/glossary/term/message

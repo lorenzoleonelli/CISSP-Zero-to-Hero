@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/link_encryption_family_cis
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), a standard defining the requirements for bulk data link encryption, similar to Ethernet and HAIPE encryption, but for Link Encryption Family devices.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "A standard defining the requirements for bulk data link encryption, similar to Ethernet and HAIPE encryption, but for Link Encryption Family devices."
 > Link: https://csrc.nist.gov/glossary/term/link_encryption_family_cis

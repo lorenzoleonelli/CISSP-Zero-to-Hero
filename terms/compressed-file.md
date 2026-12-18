@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/compressed_file
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-101 Rev. 1), a file reduced in size through the application of a compression algorithm, commonly performed to save disk space. The act of compressing a file makes it unreadable to most programs until the file is uncompressed.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1)
 > "A file reduced in size through the application of a compression algorithm, commonly performed to save disk space. The act of compressing a file makes it unreadable to most programs until the file is uncompressed."
 > Link: https://csrc.nist.gov/glossary/term/compressed_file

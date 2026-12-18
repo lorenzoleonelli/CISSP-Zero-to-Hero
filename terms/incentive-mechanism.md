@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/incentive_mechanism
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202), see Incentive Mechanism.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "See Incentive Mechanism"
 > Link: https://csrc.nist.gov/glossary/term/incentive_mechanism

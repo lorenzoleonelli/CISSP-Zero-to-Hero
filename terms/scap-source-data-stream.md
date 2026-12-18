@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/scap_source_data_stream
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2), an SCAP data stream that holds input (source) content.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2)
 > "An SCAP data stream that holds input (source) content."
 > Link: https://csrc.nist.gov/glossary/term/scap_source_data_stream

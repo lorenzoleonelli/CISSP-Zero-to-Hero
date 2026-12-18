@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/security_oriented_code_review
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-95), a code review, or audit, investigates the coding practices used in the application. The main objective of such reviews is to discover security defects and potentially identify solutions.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-95)
 > "A code review, or audit, investigates the coding practices used in the application. The main objective of such reviews is to discover security defects and potentially identify solutions."
 > Link: https://csrc.nist.gov/glossary/term/security_oriented_code_review

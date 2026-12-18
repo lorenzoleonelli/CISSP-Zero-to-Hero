@@ -19,10 +19,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, a script programming language that is similar in syntax to the C language and that includes a number of popular Unix facilities such as sed, awk, and tr.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A script programming language that is similar in syntax to the C language and that includes a number of popular Unix facilities such as sed, awk, and tr."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

@@ -12,7 +12,7 @@ aliases:
 related_terms:
 - emergency-response
 - backup
-- recovery
+- disaster-recovery-plan
 - availability
 - critical
 - continuity
@@ -25,10 +25,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, a Business Continuity Plan is the plan for emergency response, backup operations, and post-disaster recovery steps that will ensure the availability of critical resources and facilitate the continuity of operations in an emergency situation.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A Business Continuity Plan is the plan for emergency response, backup operations, and post-disaster recovery steps that will ensure the availability of critical resources and facilitate the continuity of operations in an emergency situation."
 > Link: https://www.sans.org/security-resources/glossary-of-terms
@@ -36,7 +32,7 @@ Per SANS, a Business Continuity Plan is the plan for emergency response, backup 
 ## Related Terms
 - [emergency-response](emergency-response.md)
 - [backup](backup.md)
-- [recovery](recovery.md)
+- [disaster-recovery-plan](disaster-recovery-plan.md)
 - [availability](availability.md)
 - [critical](critical.md)
 - [continuity](continuity.md)

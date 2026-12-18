@@ -16,7 +16,7 @@ related_terms:
 - controls
 - privacy
 - fckms-services-protections
-- monitoring
+- continuous-monitoring
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,10 +25,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a U.S. government system that stores and manages federal employee HR data. It represents a sensitive system requiring strong access controls, privacy protections, and continuous monitoring.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A U.S. government system that stores and manages federal employee HR data. It represents a sensitive system requiring strong access controls, privacy protections, and continuous monitoring."
 > Link: https://www.cisa.gov/
@@ -41,4 +37,4 @@ Per CISA, a U.S. government system that stores and manages federal employee HR d
 - [controls](controls.md)
 - [privacy](privacy.md)
 - [fckms-services-protections](fckms-services-protections.md)
-- [monitoring](monitoring.md)
+- [continuous-monitoring](continuous-monitoring.md)

@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/interchangeable
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8323, NIST IR 8323r1), the ability to combine signals from multiple PNT data sources into a single PNT solution, as well as the ability to provide a solution from an alternative source when a primary source is not available.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8323, NIST IR 8323r1)
 > "The ability to combine signals from multiple PNT data sources into a single PNT solution, as well as the ability to provide a solution from an alternative source when a primary source is not available."
 > Link: https://csrc.nist.gov/glossary/term/interchangeable

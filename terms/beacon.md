@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/beacon
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8270), initial signal by satellite conducted when first put into mission operation in order to establish communications with command and control and report initial operating status.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8270)
 > "Initial signal by satellite conducted when first put into mission operation in order to establish communications with command and control and report initial operating status."
 > Link: https://csrc.nist.gov/glossary/term/beacon

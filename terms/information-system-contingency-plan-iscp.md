@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/information_system_contingency_plan
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-34 Rev. 1), see Information System Contingency Plan.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-34 Rev. 1)
 > "See Information System Contingency Plan."
 > Link: https://csrc.nist.gov/glossary/term/information_system_contingency_plan

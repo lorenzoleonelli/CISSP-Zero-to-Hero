@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/event_level_privacy
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-226), a unit of privacy that defines neighboring databases as those that differ in one event, for example, a single transaction, or a single row.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-226)
 > "A unit of privacy that defines neighboring databases as those that differ in one event, for example, a single transaction, or a single row."
 > Link: https://csrc.nist.gov/glossary/term/event_level_privacy

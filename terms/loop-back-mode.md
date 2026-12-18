@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/loop_back_mode
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-72), an operating system facility that allows a device to be mounted via a loopback address and viewed logically on the PC.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-72)
 > "An operating system facility that allows a device to be mounted via a loopback address and viewed logically on the PC."
 > Link: https://csrc.nist.gov/glossary/term/loop_back_mode

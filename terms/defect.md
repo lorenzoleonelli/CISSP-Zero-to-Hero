@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/defect
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8011 Vol. 1), an occurrence of a defect check that failed on an assessment object. It indicates a weakened state of security that increases risk.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
 > "An occurrence of a defect check that failed on an assessment object. It indicates a weakened state of security that increases risk."
 > Link: https://csrc.nist.gov/glossary/term/defect

@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/csf_target_profile
 ---
 
-## Summary
-Per NIST CSRC (NIST Cybersecurity Framework 2.0), a part of an Organizational Profile that specifies the desired Core outcomes that an organization has selected and prioritized for achieving its cybersecurity risk management objectives.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST Cybersecurity Framework 2.0)
 > "A part of an Organizational Profile that specifies the desired Core outcomes that an organization has selected and prioritized for achieving its cybersecurity risk management objectives."
 > Link: https://csrc.nist.gov/glossary/term/csf_target_profile

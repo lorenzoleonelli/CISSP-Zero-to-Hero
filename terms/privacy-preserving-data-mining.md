@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/privacy_preserving_data_mining
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8053), an [extension] of traditional data mining techniques to work with … data modified to mask sensitive information.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8053)
 > "an [extension] of traditional data mining techniques to work with … data modified to mask sensitive information"
 > Link: https://csrc.nist.gov/glossary/term/privacy_preserving_data_mining

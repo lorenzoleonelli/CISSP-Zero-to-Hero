@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/arin
 ---
 
-## Summary
-Per NIST CSRC (NIST TN 2060), the American Registry for Internet Numbers for Canada, the United States of America, and many Caribbean and North Atlantic Islands.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST TN 2060)
 > "The American Registry for Internet Numbers for Canada, the United States of America, and many Caribbean and North Atlantic Islands."
 > Link: https://csrc.nist.gov/glossary/term/arin

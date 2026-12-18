@@ -8,13 +8,13 @@ summary: Per NIST CSRC (NIST SP 800-113), a method that routes organization-spec
 aliases: []
 related_terms:
 - specific
+- ssl-vpn
 - tunnel
 - gateway
 - process
 - device
 - backup
 - resource
-- external-network
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/split_tunneling
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-113), a method that routes organization-specific traffic through the SSL VPN tunnel, but routes other traffic through the remote user's default gateway.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-113)
 > "A method that routes organization-specific traffic through the SSL VPN tunnel, but routes other traffic through the remote user's default gateway."
 > Link: https://csrc.nist.gov/glossary/term/split_tunneling
@@ -48,10 +44,10 @@ Per NIST CSRC (NIST SP 800-113), a method that routes organization-specific traf
 
 ## Related Terms
 - [specific](specific.md)
+- [ssl-vpn](ssl-vpn.md)
 - [tunnel](tunnel.md)
 - [gateway](gateway.md)
 - [process](process.md)
 - [device](device.md)
 - [backup](backup.md)
 - [resource](resource.md)
-- [external-network](external-network.md)

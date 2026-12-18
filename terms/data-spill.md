@@ -23,10 +23,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a security incident where classified, sensitive, or Controlled Unclassified Information (CUI) moves to an information system, storage medium, or network that is not authorized to handle it.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A security incident where classified, sensitive, or Controlled Unclassified Information (CUI) moves to an information system, storage medium, or network that is not authorized to handle it."
 > Link: https://www.cisa.gov/

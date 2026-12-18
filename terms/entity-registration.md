@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/entity_registration
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 5), a function in the lifecycle of a cryptographic key; a process whereby an entity becomes a member of a security domain.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 5)
 > "A function in the lifecycle of a cryptographic key; a process whereby an entity becomes a member of a security domain."
 > Link: https://csrc.nist.gov/glossary/term/entity_registration

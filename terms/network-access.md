@@ -44,10 +44,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/network_access
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-171r3), access to a system by a user (or a process acting on behalf of a user) communicating through a network (e.g., local area network, wide area network, the internet).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-171r3)
 > "Access to a system by a user (or a process acting on behalf of a user) communicating through a network (e.g., local area network, wide area network, the internet)."
 > Link: https://csrc.nist.gov/glossary/term/network_access

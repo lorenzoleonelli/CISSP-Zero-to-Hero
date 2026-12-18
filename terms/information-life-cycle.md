@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/information_life_cycle
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-37 Rev. 2), the stages through which information passes, typically characterized as creation or collection, processing, dissemination, use, storage, and disposition, to include destruction and deletion.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2)
 > "The stages through which information passes, typically characterized as creation or collection, processing, dissemination, use, storage, and disposition, to include destruction and deletion."
 > Link: https://csrc.nist.gov/glossary/term/information_life_cycle

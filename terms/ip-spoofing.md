@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, the technique of supplying a false IP address.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "The technique of supplying a false IP address."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

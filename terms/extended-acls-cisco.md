@@ -15,8 +15,7 @@ aliases:
 related_terms:
 - session
 - router
-- stateful
-- firewall
+- stateful-firewall
 - packet
 - ip-address
 review_status: needs_review
@@ -34,10 +33,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, extended ACLs are a more powerful form of Standard ACLs on Cisco routers. They can make filtering decisions based on IP addresses (source or destination), Ports (source or destination), protocols, and whether a session is established.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Extended ACLs are a more powerful form of Standard ACLs on Cisco routers. They can make filtering decisions based on IP addresses (source or destination), Ports (source or destination), protocols, and whether a session is established."
 > Link: https://www.sans.org/security-resources/glossary-of-terms
@@ -53,7 +48,6 @@ Per SANS, extended ACLs are a more powerful form of Standard ACLs on Cisco route
 ## Related Terms
 - [session](session.md)
 - [router](router.md)
-- [stateful](stateful.md)
-- [firewall](firewall.md)
+- [stateful-firewall](stateful-firewall.md)
 - [packet](packet.md)
 - [ip-address](ip-address.md)

@@ -45,10 +45,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/security_control_and_privacy_control
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1), the means of managing risk, including policies, procedures, guidelines, practices, or organizational structures, which can be of an administrative, technical, management, or legal nature.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1)
 > "The means of managing risk, including policies, procedures, guidelines, practices, or organizational structures, which can be of an administrative, technical, management, or legal nature."
 > Link: https://csrc.nist.gov/glossary/term/security_control_and_privacy_control

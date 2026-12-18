@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/fckms_device
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), any combination of FCKMS components that serve a specific purpose (e.g., firewalls, routers, transmission devices, cryptographic modules, and data storage devices).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "Any combination of FCKMS components that serve a specific purpose (e.g., firewalls, routers, transmission devices, cryptographic modules, and data storage devices)."
 > Link: https://csrc.nist.gov/glossary/term/fckms_device

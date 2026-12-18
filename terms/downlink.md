@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/downlink
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8270), communication that originates from the satellite to the ground.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8270)
 > "Communication that originates from the satellite to the ground."
 > Link: https://csrc.nist.gov/glossary/term/downlink

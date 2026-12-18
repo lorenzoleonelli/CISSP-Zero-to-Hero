@@ -51,10 +51,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/media
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-88r2), material on which data may be recorded, such as paper, punched cards, film, magnetic tape, magnetic disks, solid state devices, or optical discs.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-88r2)
 > "Material on which data may be recorded, such as paper, punched cards, film, magnetic tape, magnetic disks, solid state devices, or optical discs."
 > Link: https://csrc.nist.gov/glossary/term/media

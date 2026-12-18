@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/negligible
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-227), extremely small. Typically quantifies the probability of an undesirable event that might occur during the lifetime of a cryptosystem (including during attacks by computationally bounded adversaries).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-227)
 > "Extremely small. Typically quantifies the probability of an undesirable event that might occur during the lifetime of a cryptosystem (including during attacks by computationally bounded adversaries)."
 > Link: https://csrc.nist.gov/glossary/term/negligible

@@ -39,10 +39,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/dsig
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-12 Rev. 1), the result of a cryptographic transformation of data which, when properly implemented, provides the services of: 1. origin authentication, 2. data integrity, and 3. signer non-repudiation.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-12 Rev. 1)
 > "The result of a cryptographic transformation of data which, when properly implemented, provides the services of: 1. origin authentication, 2. data integrity, and 3. signer non-repudiation."
 > Link: https://csrc.nist.gov/glossary/term/dsig

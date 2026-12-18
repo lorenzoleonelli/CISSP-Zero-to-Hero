@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/device_role
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8011 Vol. 1), a device role is a group of devices with the same rules. For example, the list of white-listed software for a server is likely different from that for a workstation. This would cause servers and devices to have separate device roles.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
 > "A device role is a group of devices with the same rules. For example, the list of white-listed software for a server is likely different from that for a workstation. This would cause servers and devices to have separate device roles."
 > Link: https://csrc.nist.gov/glossary/term/device_role

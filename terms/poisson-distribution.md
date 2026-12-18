@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/poisson_distribution
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-22 Rev. 1a), poisson distributions model (some) discrete random variables. Typically, a Poisson random variable is a count of the number of rare events that occur in a certain time interval.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "Poisson distributions model (some) discrete random variables. Typically, a Poisson random variable is a count of the number of rare events that occur in a certain time interval."
 > Link: https://csrc.nist.gov/glossary/term/poisson_distribution

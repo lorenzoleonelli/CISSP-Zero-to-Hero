@@ -32,10 +32,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/federal_information_systems_security_educators_association
 ---
 
-## Summary
-Per CISA, an organization that promotes cybersecurity awareness, training, and education across U.S. federal agencies. Per NIST CSRC (NIST SP 800-16), theFederal Information Systems Security Educator’s Association, an organization whose members come from federal agencies, industry, and academic institutions devoted to improving the IT security awareness and knowledge within the federal government and its related external workforce.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "An organization that promotes cybersecurity awareness, training, and education across U.S. federal agencies."
 > Link: https://www.cisa.gov/

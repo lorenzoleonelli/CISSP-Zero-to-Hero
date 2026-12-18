@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cyber
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8074 Vol. 2), refers to both information and communications networks.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8074 Vol. 2)
 > "refers to both information and communications networks."
 > Link: https://csrc.nist.gov/glossary/term/cyber

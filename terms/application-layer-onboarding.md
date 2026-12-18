@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/application_layer_onboarding
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8350), consists of the steps required to provide an IoT device with the application-layer components (e.g., applications, updates, configurations) that it needs to execute its application and thereby perform as expected. Application-layer onboarding is analogous to network-layer onboarding; it occurs at the application layer rather than at the network layer.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8350)
 > "Consists of the steps required to provide an IoT device with the application-layer components (e.g., applications, updates, configurations) that it needs to execute its application and thereby perform as expected. Application-layer onboarding is analogous to network-layer onboarding; it occurs at the application layer rather than at the network layer."
 > Link: https://csrc.nist.gov/glossary/term/application_layer_onboarding

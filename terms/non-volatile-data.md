@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/non_volatile_data
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-86), data that persists even after a computer is powered down.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
 > "Data that persists even after a computer is powered down."
 > Link: https://csrc.nist.gov/glossary/term/non_volatile_data

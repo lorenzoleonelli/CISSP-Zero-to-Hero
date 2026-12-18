@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/trade_off
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1), decision-making actions that select from various requirements and alternative solutions on the basis of net benefit to the stakeholders.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
 > "Decision-making actions that select from various requirements and alternative solutions on the basis of net benefit to the stakeholders."
 > Link: https://csrc.nist.gov/glossary/term/trade_off

@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/heap
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-72), a software data structure used for dynamic allocation of memory.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-72)
 > "A software data structure used for dynamic allocation of memory."
 > Link: https://csrc.nist.gov/glossary/term/heap

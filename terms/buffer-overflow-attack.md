@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/buffer_overflow_attack
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-101 Rev. 1), a method of overloading a predefined amount of memory storage in a buffer, which can potentially overwrite and corrupt memory beyond the buffer’s boundaries.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1)
 > "A method of overloading a predefined amount of memory storage in a buffer, which can potentially overwrite and corrupt memory beyond the buffer’s boundaries."
 > Link: https://csrc.nist.gov/glossary/term/buffer_overflow_attack

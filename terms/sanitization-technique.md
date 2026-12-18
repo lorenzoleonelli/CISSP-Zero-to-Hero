@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/sanitization_technique
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-88r2), a technology-specific approach associated with a sanitization method that can be used to sanitize a specific type of media.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-88r2)
 > "A technology-specific approach associated with a sanitization method that can be used to sanitize a specific type of media."
 > Link: https://csrc.nist.gov/glossary/term/sanitization_technique

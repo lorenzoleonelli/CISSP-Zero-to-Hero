@@ -40,10 +40,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ot
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-10B), programmable systems or devices that interact with the physical environment (or manage devices that interact with the physical environment).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-10B)
 > "Programmable systems or devices that interact with the physical environment (or manage devices that interact with the physical environment)."
 > Link: https://csrc.nist.gov/glossary/term/ot

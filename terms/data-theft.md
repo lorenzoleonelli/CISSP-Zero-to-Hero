@@ -14,10 +14,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, the deliberate or intentional act of stealing of information.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The deliberate or intentional act of stealing of information."
 > Link: https://www.cisa.gov/

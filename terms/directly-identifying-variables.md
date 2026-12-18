@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/directly_identifying_variables
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8053), a category of data that contains direct identifiers.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8053)
 > "a category of data that contains direct identifiers"
 > Link: https://csrc.nist.gov/glossary/term/directly_identifying_variables

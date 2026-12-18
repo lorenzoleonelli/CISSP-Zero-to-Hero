@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/byte_length
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56C Rev. 2), the number of consecutive (non-overlapping) bytes in a byte string. For example, 0110010101000011 = 01100101 || 01000011 is two bytes long. The byte length of the empty string is zero.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56C Rev. 2)
 > "The number of consecutive (non-overlapping) bytes in a byte string. For example, 0110010101000011 = 01100101 || 01000011 is two bytes long. The byte length of the empty string is zero."
 > Link: https://csrc.nist.gov/glossary/term/byte_length

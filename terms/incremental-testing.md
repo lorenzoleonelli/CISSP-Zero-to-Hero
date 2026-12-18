@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/incremental_testing
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), testing a system or device to determine that minor changes have not affected its security and intended functionality.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "Testing a system or device to determine that minor changes have not affected its security and intended functionality."
 > Link: https://csrc.nist.gov/glossary/term/incremental_testing

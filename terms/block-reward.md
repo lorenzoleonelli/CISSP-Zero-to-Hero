@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/block_reward
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202), a reward (typically cryptocurrency) awarded to publishing nodes for successfully adding a block to the blockchain.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "A reward (typically cryptocurrency) awarded to publishing nodes for successfully adding a block to the blockchain."
 > Link: https://csrc.nist.gov/glossary/term/block_reward

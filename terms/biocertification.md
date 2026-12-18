@@ -18,10 +18,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, biocertification refers to the use of biometric data for authentication and access control to improve cybersecurity.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Biocertification refers to the use of biometric data for authentication and access control to improve cybersecurity"
 > Link: https://www.cisa.gov/

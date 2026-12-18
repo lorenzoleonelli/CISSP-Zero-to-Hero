@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/organizational_information_security_continuous_monitoring
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-137), ongoing monitoring sufficient to ensure and assure effectiveness of security controls related to systems, networks, and cyberspace, by assessing security control implementation and organizational security status in accordance with organizational risk tolerance – and within a reporting structure designed to make real-time, data-driven risk management decisions.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-137)
 > "Ongoing monitoring sufficient to ensure and assure effectiveness of security controls related to systems, networks, and cyberspace, by assessing security control implementation and organizational security status in accordance with organizational risk tolerance – and within a reporting structure designed to make real-time, data-driven risk management decisions."
 > Link: https://csrc.nist.gov/glossary/term/organizational_information_security_continuous_monitoring

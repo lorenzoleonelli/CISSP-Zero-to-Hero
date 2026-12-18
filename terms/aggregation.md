@@ -34,10 +34,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-92), see “Event Aggregation”. Per IETF RFC 4949 (Informational / Cross-reference), a circumstance in which a collection of information items is required to be classified at a higher security level than any of the items is classified individually. (See: classification.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-92)
 > "See “Event Aggregation”."
 > Link: https://csrc.nist.gov/glossary/term/aggregation

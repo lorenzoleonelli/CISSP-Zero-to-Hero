@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/dp
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56B Rev. 2), rSA private exponent for the prime factor p in the CRT format, i.e., d mod (p - 1); an integer.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2)
 > "RSA private exponent for the prime factor p in the CRT format, i.e., d mod (p - 1); an integer."
 > Link: https://csrc.nist.gov/glossary/term/dp

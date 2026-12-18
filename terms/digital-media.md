@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/digital_media
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4), a form of electronic media where data are stored in digital (as opposed to analog) form.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4)
 > "A form of electronic media where data are stored in digital (as opposed to analog) form."
 > Link: https://csrc.nist.gov/glossary/term/digital_media

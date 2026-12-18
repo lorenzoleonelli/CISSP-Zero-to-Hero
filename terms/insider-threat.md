@@ -7,6 +7,10 @@ summary: Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-171 Rev. 2, NIST SP 800-171
   wittingly or unwittingly, to do harm to the security of the United States. This
   threat can include damage to the United States through espionage, terrorism, unauthorized
   disclosure, or through the loss or degradation of departmental resources or capabilities.
+  Per Huntress, an insider threat is a cybersecurity risk that originates from within
+  an organization, typically involving current or former employees, contractors, or
+  business partners who have authorized access to company systems and data, but misuse
+  that access either intentionally or unintentionally.
 aliases: []
 related_terms:
 - threat
@@ -16,7 +20,7 @@ related_terms:
 - negative-control-security
 - damage
 - unauthorized-disclosure
-- entity
+- cybersecurity-risk
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -40,12 +44,11 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-172, NIST SP 800-172r3)
   url: https://csrc.nist.gov/glossary/term/insider_threat
+- name: Huntress
+  ref: Huntress Cybersecurity 101
+  url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-171 Rev. 2, NIST SP 800-171 Rev. 1, NIST SP 800-171r3), the threat that an insider will use her/his authorized access, wittingly or unwittingly, to do harm to the security of the United States. This threat can include damage to the United States through espionage, terrorism, unauthorized disclosure, or through the loss or degradation of departmental resources or capabilities.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-171 Rev. 2, NIST SP 800-171 Rev. 1, NIST SP 800-171r3)
 > "The threat that an insider will use her/his authorized access, wittingly or unwittingly, to do harm to the security of the United States. This threat can include damage to the United States through espionage, terrorism, unauthorized disclosure, or through the loss or degradation of departmental resources or capabilities."
 > Link: https://csrc.nist.gov/glossary/term/insider_threat
@@ -70,6 +73,10 @@ Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-171 Rev. 2, NIST SP 800-171 Rev. 1, 
 > "The threat that an insider will use their authorized access, wittingly or unwittingly, to do harm to the security of the United States. This threat can include damage to the United States through espionage, terrorism, unauthorized disclosure, or through the loss or degradation of departmental resources or capabilities."
 > Link: https://csrc.nist.gov/glossary/term/insider_threat
 
+### Huntress — Huntress Cybersecurity 101
+> "An insider threat is a cybersecurity risk that originates from within an organization, typically involving current or former employees, contractors, or business partners who have authorized access to company systems and data, but misuse that access either intentionally or unintentionally."
+> Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
+
 ## Related Terms
 - [threat](threat.md)
 - [insider](insider.md)
@@ -78,4 +85,4 @@ Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-171 Rev. 2, NIST SP 800-171 Rev. 1, 
 - [negative-control-security](negative-control-security.md)
 - [damage](damage.md)
 - [unauthorized-disclosure](unauthorized-disclosure.md)
-- [entity](entity.md)
+- [cybersecurity-risk](cybersecurity-risk.md)

@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/false_negative
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-83 Rev. 1), an instance in which a security tool intended to detect a particular threat fails to do so.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-83 Rev. 1)
 > "An instance in which a security tool intended to detect a particular threat fails to do so."
 > Link: https://csrc.nist.gov/glossary/term/false_negative

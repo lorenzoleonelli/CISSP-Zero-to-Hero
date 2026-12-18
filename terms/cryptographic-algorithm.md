@@ -8,7 +8,10 @@ summary: Per CISA, a well-defined computational procedure that takes variable in
   a cryptographic key, and produces an output. Per IETF RFC 4949 (Informational /
   Cross-reference), an algorithm that uses the science of cryptography, including
   (a) encryption algorithms, (b) cryptographic hash algorithms, (c) digital signature
-  algorithms, and (d) key-agreement algorithms.
+  algorithms, and (d) key-agreement algorithms. Per Huntress, a cryptographic algorithm
+  is a complex set of mathematical instructions designed to transform readable data
+  (plaintext) into coded gibberish (ciphertext)—and back again for those who hold
+  the proper key.
 aliases: []
 related_terms:
 - variable
@@ -48,12 +51,11 @@ sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Informational / Cross-reference)
   url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: Huntress
+  ref: Huntress Cybersecurity 101
+  url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 ---
 
-## Summary
-Per CISA, a well-defined computational procedure that takes variable inputs, including a cryptographic key, and produces an output. Per NIST CSRC (CNSSI 4009-2015), 1. A well-defined computational procedure that takes variable inputs, including a cryptographic key, and produces an output. Per IETF RFC 4949 (Informational / Cross-reference), an algorithm that uses the science of cryptography, including (a) encryption algorithms, (b) cryptographic hash algorithms, (c) digital signature algorithms, and (d) key-agreement algorithms.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A well-defined computational procedure that takes variable inputs, including a cryptographic key, and produces an output."
 > Link: https://www.cisa.gov/
@@ -85,6 +87,10 @@ Per CISA, a well-defined computational procedure that takes variable inputs, inc
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "An algorithm that uses the science of cryptography, including (a) encryption algorithms, (b) cryptographic hash algorithms, (c) digital signature algorithms, and (d) key-agreement algorithms."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
+
+### Huntress — Huntress Cybersecurity 101
+> "A cryptographic algorithm is a complex set of mathematical instructions designed to transform readable data (plaintext) into coded gibberish (ciphertext)—and back again for those who hold the proper key."
+> Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
 - [variable](variable.md)

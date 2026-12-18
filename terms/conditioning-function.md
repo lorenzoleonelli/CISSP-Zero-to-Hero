@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/conditioning_function
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8427), a deterministic function used to reduce bias and/or improve the entropy per bit.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8427)
 > "A deterministic function used to reduce bias and/or improve the entropy per bit."
 > Link: https://csrc.nist.gov/glossary/term/conditioning_function

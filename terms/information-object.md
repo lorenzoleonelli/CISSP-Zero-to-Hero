@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/information_object
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 5308), a well-defined piece of information, definition, or specification that requires a name to identify its use in an instance of communication.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 5308)
 > "A well-defined piece of information, definition, or specification that requires a name to identify its use in an instance of communication."
 > Link: https://csrc.nist.gov/glossary/term/information_object

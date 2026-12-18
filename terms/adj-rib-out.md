@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/adj_rib_out
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-54), routes that the BGP router will advertise, based on its local policy, to its peers.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-54)
 > "Routes that the BGP router will advertise, based on its local policy, to its peers."
 > Link: https://csrc.nist.gov/glossary/term/adj_rib_out

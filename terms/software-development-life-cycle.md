@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/software_development_life_cycle
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-218), a formal or informal methodology for designing, creating, and maintaining software (including code built into hardware).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-218)
 > "A formal or informal methodology for designing, creating, and maintaining software (including code built into hardware)."
 > Link: https://csrc.nist.gov/glossary/term/software_development_life_cycle

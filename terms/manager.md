@@ -29,10 +29,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 4734), an individual responsible for network resources (people, data, processing capability) who is charged with conducting business of an organization. Per IETF RFC 4949 (Informational / Cross-reference), a person who controls the service configuration of a system or the functional privileges of operators and other users. (See: administrative security. Compare: operator, SSO, user.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 4734)
 > "An individual responsible for network resources (people, data, processing capability) who is charged with conducting business of an organization."
 > Link: https://csrc.nist.gov/glossary/term/manager

@@ -52,10 +52,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/countermeasures
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), any action, device, procedure, technique, or other measure that reduces the vulnerability of or threat to a system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "Any action, device, procedure, technique, or other measure that reduces the vulnerability of or threat to a system."
 > Link: https://csrc.nist.gov/glossary/term/countermeasures

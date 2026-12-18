@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/verification_model
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-188), the synthetic data user is provided with statistics that measure the similarity of the synthetic data result to the same output computed from the confidential data.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-188)
 > "The synthetic data user is provided with statistics that measure the similarity of the synthetic data result to the same output computed from the confidential data."
 > Link: https://csrc.nist.gov/glossary/term/verification_model

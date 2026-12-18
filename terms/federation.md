@@ -38,10 +38,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/federation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1), a collection of realms (domains) that have established trust among themselves. The level of trust may vary but typically includes authentication and may include authorization.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1)
 > "A collection of realms (domains) that have established trust among themselves. The level of trust may vary but typically includes authentication and may include authorization."
 > Link: https://csrc.nist.gov/glossary/term/federation

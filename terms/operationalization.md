@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/operationalization
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-15B), putting MUD implementations into operational service in a manner that is both practical and effective.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-15B)
 > "Putting MUD implementations into operational service in a manner that is both practical and effective."
 > Link: https://csrc.nist.gov/glossary/term/operationalization

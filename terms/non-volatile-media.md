@@ -20,10 +20,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), storage media that, once written into, provide stable storage of information without an external power supply. (Compare: permanent storage, volatile media.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "Storage media that, once written into, provide stable storage of information without an external power supply. (Compare: permanent storage, volatile media.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

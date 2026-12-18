@@ -35,10 +35,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-15), a digital signature algorithm that is an analog of DSA using elliptic curve mathematics and specified in ANSI draft standard X9.62. Per IETF RFC 4949 (Normative / Defined term), a standard [A9062] that is the analog, in elliptic curve cryptography, of the Digital Signature Algorithm.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-15)
 > "a digital signature algorithm that is an analog of DSA using elliptic curve mathematics and specified in ANSI draft standard X9.62."
 > Link: https://csrc.nist.gov/glossary/term/elliptic_curve_digital_signature_algorithm

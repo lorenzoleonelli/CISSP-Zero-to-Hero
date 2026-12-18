@@ -76,10 +76,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (FIPS 204), the entity in a public-key infrastructure (PKI) that is responsible for issuing certificates and exacting compliance with a PKI policy. Per IETF RFC 4949 (Informational / Cross-reference), see: certification authority.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 204)
 > "The entity in a public-key infrastructure (PKI) that is responsible for issuing certificates and exacting compliance with a PKI policy."
 > Link: https://csrc.nist.gov/glossary/term/ca

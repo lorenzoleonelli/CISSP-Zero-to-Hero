@@ -36,10 +36,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/assertion
 ---
 
-## Summary
-Per NIST CSRC (FIPS 201-3), a verifiable statement from an IdP to an RP that contains information about an end user. Assertions may also contain information about the end user’s authentication event at the IdP.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
 > "A verifiable statement from an IdP to an RP that contains information about an end user. Assertions may also contain information about the end user’s authentication event at the IdP."
 > Link: https://csrc.nist.gov/glossary/term/assertion

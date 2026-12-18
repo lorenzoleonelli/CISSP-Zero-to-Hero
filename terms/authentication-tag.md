@@ -27,10 +27,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/authentication_tag
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8459), a cryptographic checksum on data that is designed to reveal both accidental errors and the intentional modification of the data.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8459)
 > "A cryptographic checksum on data that is designed to reveal both accidental errors and the intentional modification of the data."
 > Link: https://csrc.nist.gov/glossary/term/authentication_tag

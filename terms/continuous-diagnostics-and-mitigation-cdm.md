@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/continuous_diagnostics_and_mitigation
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8011 Vol. 1), see Continuous Diagnostics and Mitigation.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
 > "See Continuous Diagnostics and Mitigation."
 > Link: https://csrc.nist.gov/glossary/term/continuous_diagnostics_and_mitigation

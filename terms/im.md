@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/instant_messaging
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7250, NISTIR 7387), a facility for exchanging messages in real-time with other people over the Internet and tracking the progress of the conversation.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7250, NISTIR 7387)
 > "a facility for exchanging messages in real-time with other people over the Internet and tracking the progress of the conversation."
 > Link: https://csrc.nist.gov/glossary/term/im

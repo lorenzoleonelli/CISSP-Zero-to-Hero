@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/privacy_loss
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-188), a measure of the extent to which a data release may reveal information that is specific to an individual.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-188)
 > "A measure of the extent to which a data release may reveal information that is specific to an individual."
 > Link: https://csrc.nist.gov/glossary/term/privacy_loss

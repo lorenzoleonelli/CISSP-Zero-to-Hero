@@ -23,10 +23,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, s/MIME usage: data that has been signed with a digital signature, and then encrypted, and then signed again. Per IETF RFC 4949 (Informational / Cross-reference), /S-MIME/ Data that has been signed with a digital signature, then encrypted, and then signed again. [R2634].
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "S/MIME usage: data that has been signed with a digital signature, and then encrypted, and then signed again."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

@@ -27,10 +27,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-41 Rev. 1), a routing device that provides access control functionality for host addresses and communication sessions. Per IETF RFC 4949 (Informational / Cross-reference), see: secondary definition under "filtering router".
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-41 Rev. 1)
 > "A routing device that provides access control functionality for host addresses and communication sessions."
 > Link: https://csrc.nist.gov/glossary/term/packet_filter

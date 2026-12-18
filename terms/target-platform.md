@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/target_platform
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7511 Rev. 4), the target operating system or application on which a vendor product will be evaluated using a platform-specific validation lab test suite. These platform-specific test suites consist of specialized SCAP content used to perform the test procedures defined in this document.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7511 Rev. 4)
 > "The target operating system or application on which a vendor product will be evaluated using a platform-specific validation lab test suite. These platform-specific test suites consist of specialized SCAP content used to perform the test procedures defined in this document."
 > Link: https://csrc.nist.gov/glossary/term/target_platform

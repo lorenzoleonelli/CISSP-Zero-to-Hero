@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/privacy_compromise
 ---
 
-## Summary
-Per NIST CSRC (NIST AI 100-2e2025), in the AML context, the unauthorized access of restricted or pro­prietary information that is part of an AI system, including information about a model’s training data, weights or architecture; or sensitive information that the model accesses such as the knowledge base of a GenAI retrieval-augmented generation (RAG) application.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > "In the AML context, the unauthorized access of restricted or pro­prietary information that is part of an AI system, including information about a model’s training data, weights or architecture; or sensitive information that the model accesses such as the knowledge base of a GenAI retrieval-augmented generation (RAG) application."
 > Link: https://csrc.nist.gov/glossary/term/privacy_compromise

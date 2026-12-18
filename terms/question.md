@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/question
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7692), the text of a question to pose, optionally accompanied by instructions to help guide a person to a response.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7692)
 > "The text of a question to pose, optionally accompanied by instructions to help guide a person to a response."
 > Link: https://csrc.nist.gov/glossary/term/question

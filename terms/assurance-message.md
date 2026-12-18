@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/assurance_message
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-89), see private-key-possession assurance message.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-89)
 > "See private-key-possession assurance message."
 > Link: https://csrc.nist.gov/glossary/term/assurance_message

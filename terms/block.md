@@ -53,10 +53,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (FIPS 197), a sequence of bits of a given fixed length. In this Standard, blocks consist of 128 bits, sometimes represented as arrays of bytes or words. Per IETF RFC 4949 (Informational / Cross-reference), a bit string or bit vector of finite length. (See: bit, block cipher. Compare: byte, word.) Usage: An "N-bit block" contains N bits, which usually are numbered from left to right as 1, 2, 3,..., N.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 197)
 > "A sequence of bits of a given fixed length. In this Standard, blocks consist of 128 bits, sometimes represented as arrays of bytes or words."
 > Link: https://csrc.nist.gov/glossary/term/block

@@ -31,10 +31,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-133, NIST SP 800-133 Rev.1, NIST SP 800-133 Rev. 2), the process of generating keys for cryptography. Per IETF RFC 4949 (Informational / Cross-reference), a process that creates the sequence of symbols that comprise a cryptographic key. (See: key management.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-133, NIST SP 800-133 Rev.1, NIST SP 800-133 Rev. 2)
 > "The process of generating keys for cryptography."
 > Link: https://csrc.nist.gov/glossary/term/key_generation

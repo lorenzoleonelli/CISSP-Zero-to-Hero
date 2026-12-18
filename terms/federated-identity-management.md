@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/federated_identity_management
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8149), a process that allows for the conveyance of identity and authentication information across a set of networked systems.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8149)
 > "A process that allows for the conveyance of identity and authentication information across a set of networked systems."
 > Link: https://csrc.nist.gov/glossary/term/federated_identity_management

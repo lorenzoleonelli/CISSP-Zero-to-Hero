@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/truncation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-232), a process that shortens an input bitstring, preserving only a sub-string of a specified length.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-232)
 > "A process that shortens an input bitstring, preserving only a sub-string of a specified length."
 > Link: https://csrc.nist.gov/glossary/term/truncation

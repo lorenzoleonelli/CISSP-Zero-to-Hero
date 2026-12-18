@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/estimator
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90B), a technique for estimating the value of a parameter.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90B)
 > "A technique for estimating the value of a parameter."
 > Link: https://csrc.nist.gov/glossary/term/estimator

@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/randomized_hashing
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-106), a technique for randomizing the input to a cryptographic hash function.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-106)
 > "A technique for randomizing the input to a cryptographic hash function."
 > Link: https://csrc.nist.gov/glossary/term/randomized_hashing

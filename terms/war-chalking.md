@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, war chalking is marking areas, usually on sidewalks with chalk, that receive wireless signals that can be accessed.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "War chalking is marking areas, usually on sidewalks with chalk, that receive wireless signals that can be accessed."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

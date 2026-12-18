@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/design
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), process to define the architecture, system elements, interfaces, and other characteristics of a system or system element.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "Process to define the architecture, system elements, interfaces, and other characteristics of a system or system element."
 > Link: https://csrc.nist.gov/glossary/term/design

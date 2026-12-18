@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/control_assessor
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-37 Rev. 2), the individual, group, or organization responsible for conducting a control assessment. See assessor.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2)
 > "The individual, group, or organization responsible for conducting a control assessment. See assessor."
 > Link: https://csrc.nist.gov/glossary/term/control_assessor

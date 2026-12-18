@@ -17,10 +17,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, stack mashing is the technique of using a buffer overflow to trick a computer into executing arbitrary code.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Stack mashing is the technique of using a buffer overflow to trick a computer into executing arbitrary code."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

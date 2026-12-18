@@ -12,9 +12,9 @@ related_terms:
 - open-systems-interconnection-osi-reference-model-osirm
 - context
 - sdu
+- layer-7
 - application
 - pci
-- operation
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -27,10 +27,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Normative / Defined term), see: protocol data unit.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
 > "See: protocol data unit."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
@@ -45,6 +41,6 @@ Per IETF RFC 4949 (Normative / Defined term), see: protocol data unit.
 - [open-systems-interconnection-osi-reference-model-osirm](open-systems-interconnection-osi-reference-model-osirm.md)
 - [context](context.md)
 - [sdu](sdu.md)
+- [layer-7](layer-7.md)
 - [application](application.md)
 - [pci](pci.md)
-- [operation](operation.md)

@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/capability_requirement
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-37 Rev. 2), a type of requirement describing the capability that the organization or system must provide to satisfy a stakeholder need. Note: Capability requirements relted to information security and privacy are derived from stakeholder protection needs and the corresponding security and privacy requirements.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2)
 > "A type of requirement describing the capability that the organization or system must provide to satisfy a stakeholder need. Note: Capability requirements relted to information security and privacy are derived from stakeholder protection needs and the corresponding security and privacy requirements."
 > Link: https://csrc.nist.gov/glossary/term/capability_requirement

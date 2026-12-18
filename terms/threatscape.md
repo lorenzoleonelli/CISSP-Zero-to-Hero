@@ -14,10 +14,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, the spectrum of possible cybersecurity threats.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The spectrum of possible cybersecurity threats"
 > Link: https://www.cisa.gov/

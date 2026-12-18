@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/re_identification_risk
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-188), the likelihood that a third party can re-identify data subjects in a de-identified dataset.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-188)
 > "The likelihood that a third party can re-identify data subjects in a de-identified dataset."
 > Link: https://csrc.nist.gov/glossary/term/re_identification_risk

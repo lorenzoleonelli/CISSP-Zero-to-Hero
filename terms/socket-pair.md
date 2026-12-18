@@ -16,10 +16,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, a way to uniquely specify a connection, i.e., source IP address, source port, destination IP address, destination port.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A way to uniquely specify a connection, i.e., source IP address, source port, destination IP address, destination port."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

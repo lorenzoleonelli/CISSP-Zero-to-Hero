@@ -36,10 +36,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), result of measures used to obfuscate message externals to resist traffic analysis.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Result of measures used to obfuscate message externals to resist traffic analysis."
 > Link: https://csrc.nist.gov/glossary/term/cover

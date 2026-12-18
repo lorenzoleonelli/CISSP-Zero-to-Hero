@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, the method a threat uses to get to the target.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "The method a threat uses to get to the target."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

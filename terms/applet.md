@@ -18,10 +18,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, java programs; an application program that uses the client's web browser to provide a user interface.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Java programs; an application program that uses the client's web browser to provide a user interface."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

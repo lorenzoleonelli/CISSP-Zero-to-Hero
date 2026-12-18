@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/x_rightbitshift_1
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38B), the bit string that results from discarding the leftmost bit of the bit string X and appending a ‘0’ bit on the right.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38B)
 > "The bit string that results from discarding the leftmost bit of the bit string X and appending a ‘0’ bit on the right."
 > Link: https://csrc.nist.gov/glossary/term/x_leftbitshift_1

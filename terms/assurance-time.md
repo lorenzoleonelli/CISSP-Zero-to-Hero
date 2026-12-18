@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/assurance_time
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-89), the time at which assurance of possession is obtained.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-89)
 > "The time at which assurance of possession is obtained."
 > Link: https://csrc.nist.gov/glossary/term/assurance_time

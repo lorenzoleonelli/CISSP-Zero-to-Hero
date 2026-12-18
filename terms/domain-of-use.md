@@ -13,10 +13,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/domain_of_use
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 6529-A), the intended usage of a format.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 6529-A)
 > "The intended usage of a format"
 > Link: https://csrc.nist.gov/glossary/term/domain_of_use

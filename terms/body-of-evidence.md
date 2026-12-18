@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/body_of_evidence
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), the set of data that documents the information system’s adherence to the security controls applied.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "The set of data that documents the information system’s adherence to the security controls applied."
 > Link: https://csrc.nist.gov/glossary/term/body_of_evidence

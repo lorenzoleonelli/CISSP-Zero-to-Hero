@@ -32,13 +32,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/scap_capability
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7511 Rev. 4), a specific function or functions of a product as defined below:
-Authenticated Configuration Scanner: the capability to audit and assess a target system to determine its compliance with a defined set of configuration requirements using target system logon privileges.
-Common Vulnerabilities and Exposures (CVE) Option: the capability to process and present CVEs correctly and completely.
-Open Checklist Interactive Language (OCIL) Option: the capability to process and present OCIL correctly and completely.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7511 Rev. 4)
 > "A specific function or functions of a product as defined below:
 Authenticated Configuration Scanner: the capability to audit and assess a target system to determine its compliance with a defined set of configuration requirements using target system logon privileges.

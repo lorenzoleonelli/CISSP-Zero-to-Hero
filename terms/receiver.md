@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/receiver
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56A Rev. 2, NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1), the party that receives secret keying material via a key-transport transaction. Contrast with sender.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56A Rev. 2, NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
 > "The party that receives secret keying material via a key-transport transaction. Contrast with sender."
 > Link: https://csrc.nist.gov/glossary/term/receiver

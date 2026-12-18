@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/focused_testing
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53A Rev. 5), a test methodology that assumes some knowledge of the internal structure and implementation detail of the assessment object.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53A Rev. 5)
 > "A test methodology that assumes some knowledge of the internal structure and implementation detail of the assessment object."
 > Link: https://csrc.nist.gov/glossary/term/focused_testing

@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/communications_security
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8401), a component of Information Assurance that deals with measures and controls taken to deny unauthorized persons information derived from telecommunications and to ensure the authenticity of such telecommunications. COMSEC includes cryptographic security, transmission security, emissions security, and physical security of COMSEC material.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8401)
 > "A component of Information Assurance that deals with measures and controls taken to deny unauthorized persons information derived from telecommunications and to ensure the authenticity of such telecommunications. COMSEC includes cryptographic security, transmission security, emissions security, and physical security of COMSEC material."
 > Link: https://csrc.nist.gov/glossary/term/communications_security

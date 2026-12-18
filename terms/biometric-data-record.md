@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/biometric_data_record
 ---
 
-## Summary
-Per NIST CSRC (FIPS 201-3), biometric sample or aggregation of biometric samples at any stage of processing.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
 > "Biometric sample or aggregation of biometric samples at any stage of processing."
 > Link: https://csrc.nist.gov/glossary/term/biometric_data_record

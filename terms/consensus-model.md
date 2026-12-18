@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/consensus_model
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202), a process to achieve agreement within a distributed system on the valid state. Also known as a consensus algorithm, consensus mechanish, consesus method.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "A process to achieve agreement within a distributed system on the valid state. Also known as a consensus algorithm, consensus mechanish, consesus method."
 > Link: https://csrc.nist.gov/glossary/term/consensus_model

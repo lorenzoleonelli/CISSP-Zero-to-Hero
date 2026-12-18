@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/facilitated_self_assessment
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-137A, NISTIR 8212), less formal than an internal assessment engagement, the element judgments determined by participant consensus on each element for a given level.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-137A, NISTIR 8212)
 > "Less formal than an internal assessment engagement, the element judgments determined by participant consensus on each element for a given level."
 > Link: https://csrc.nist.gov/glossary/term/facilitated_self_assessment

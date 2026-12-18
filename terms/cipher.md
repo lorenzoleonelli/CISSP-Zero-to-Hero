@@ -42,10 +42,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, a cryptographic algorithm for encryption and decryption. Per CISA, a cipher is a cryptographic algorithm that transforms intelligible information (plaintext) into an unintelligible form (ciphertext) to ensure confidentiality. Ciphers utilize keys to encrypt and decrypt data, serving as foundational tools in modern security to protect digital information. They differ from codes by operating on smaller units like letters or bits, whereas codes replace entire words or phrases. Per NIST CSRC (CNSSI 4009-2015), series of transformations that converts plaintext to ciphertext using the Cipher Key. Per IETF RFC 4949 (Informational / Cross-reference), a cryptographic algorithm for encryption and decryption.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A cryptographic algorithm for encryption and decryption."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

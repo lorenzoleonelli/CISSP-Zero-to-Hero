@@ -18,10 +18,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), a name that an entity uses in place of its real name, usually for the purpose of either anonymity or masquerade.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "A name that an entity uses in place of its real name, usually for the purpose of either anonymity or masquerade."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

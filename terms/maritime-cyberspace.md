@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/maritime_cyberspace
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), a global domain consisting of the interdependent networks of Information Technology (IT) infrastructure, Operational Technology (OT) infrastructure, resident data, the electromagnetic spectrum, and any telecommunications networks, computers, information and communications systems, and embedded processors, and controllers related to maritime processes and functions.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "A global domain consisting of the interdependent networks of Information Technology (IT) infrastructure, Operational Technology (OT) infrastructure, resident data, the electromagnetic spectrum, and any telecommunications networks, computers, information and communications systems, and embedded processors, and controllers related to maritime processes and functions."
 > Link: https://csrc.nist.gov/glossary/term/maritime_cyberspace

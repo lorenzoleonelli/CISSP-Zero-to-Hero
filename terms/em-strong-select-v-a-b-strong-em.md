@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/select_v_a_b
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90A Rev. 1), a substring of string V consisting of bit a through bit b.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90A Rev. 1)
 > "A substring of string V consisting of bit a through bit b."
 > Link: https://csrc.nist.gov/glossary/term/select_v_a_b

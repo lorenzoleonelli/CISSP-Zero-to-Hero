@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/biased
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90A Rev. 1), a value that is chosen from a sample space is said to be biased if one value is more likely to be chosen than another value. Contrast with unbiased.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90A Rev. 1)
 > "A value that is chosen from a sample space is said to be biased if one value is more likely to be chosen than another value. Contrast with unbiased."
 > Link: https://csrc.nist.gov/glossary/term/biased

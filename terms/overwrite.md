@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/overwrite
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-88r2), writing data on top of the physical location of data stored on the media.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-88r2)
 > "Writing data on top of the physical location of data stored on the media."
 > Link: https://csrc.nist.gov/glossary/term/overwrite

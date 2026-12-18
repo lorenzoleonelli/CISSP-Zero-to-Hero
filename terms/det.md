@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/det
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-76-2), detection Error Tradeoff (characteristic) – A plot of FRR vs. FAR, or FNMR vs. FMR, used to inform security-convenience tradeoffs in (biometric) authentication processes.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-76-2)
 > "Detection Error Tradeoff (characteristic) – A plot of FRR vs. FAR, or FNMR vs. FMR, used to inform security-convenience tradeoffs in (biometric) authentication processes"
 > Link: https://csrc.nist.gov/glossary/term/det

@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/web_service_interoperability_basic_profile
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-95), a set of standards and clarifications to standards that vendors must follow for basic interoperability with SOAP products.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-95)
 > "A set of standards and clarifications to standards that vendors must follow for basic interoperability with SOAP products."
 > Link: https://csrc.nist.gov/glossary/term/web_service_interoperability_basic_profile

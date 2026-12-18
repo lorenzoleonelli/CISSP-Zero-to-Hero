@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/hardware_device
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7695), a discrete physical component of an information technology system or infrastructure. A hardware device may or may not be a computing device (e.g., a network hub, a webcam, a keyboard, a mouse).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7695)
 > "A discrete physical component of an information technology system or infrastructure. A hardware device may or may not be a computing device (e.g., a network hub, a webcam, a keyboard, a mouse)."
 > Link: https://csrc.nist.gov/glossary/term/hardware_device

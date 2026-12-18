@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/log_analysis
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-92), studying log entries to identify events of interest or suppress log entries for insignificant events.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-92)
 > "Studying log entries to identify events of interest or suppress log entries for insignificant events."
 > Link: https://csrc.nist.gov/glossary/term/log_analysis

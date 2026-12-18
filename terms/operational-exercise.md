@@ -20,11 +20,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, an action-based exercise where personnel rehearse reactions to an incident scenario, drawing on their understanding of plans and procedures, roles, and responsibilities.
-Also referred to as operations-based exercise.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "An action-based exercise where personnel rehearse reactions to an incident scenario, drawing on their understanding of plans and procedures, roles, and responsibilities.
 Also referred to as operations-based exercise."

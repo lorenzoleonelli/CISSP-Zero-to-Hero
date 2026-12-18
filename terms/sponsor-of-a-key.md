@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/sponsor_of_a_key
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 2 Rev.1), a human entity that is responsible for managing a key for the non-human entity (e.g., device, application or process) that is authorized to use the key.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
 > "A human entity that is responsible for managing a key for the non-human entity (e.g., device, application or process) that is authorized to use the key."
 > Link: https://csrc.nist.gov/glossary/term/sponsor_of_a_key

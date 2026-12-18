@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/data_reconstruction
 ---
 
-## Summary
-Per NIST CSRC (NIST AI 100-2e2025), privacy attacks that reconstruct sensitive data in a model’s training data from aggregate information.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > "Privacy attacks that reconstruct sensitive data in a model’s training data from aggregate information."
 > Link: https://csrc.nist.gov/glossary/term/data_reconstruction

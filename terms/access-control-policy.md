@@ -31,10 +31,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/access_control_policy
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-226), policies that describe who is allowed to access the data and/or which parts of the data.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-226)
 > "Policies that describe who is allowed to access the data and/or which parts of the data."
 > Link: https://csrc.nist.gov/glossary/term/access_control_policy

@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/aodr
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53A Rev. 4), an organizational official acting on behalf of an authorizing official in carrying out and coordinating the required activities associated with security authorization or privacy authorization.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53A Rev. 4)
 > "An organizational official acting on behalf of an authorizing official in carrying out and coordinating the required activities associated with security authorization or privacy authorization."
 > Link: https://csrc.nist.gov/glossary/term/aodr

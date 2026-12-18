@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/correct_re_identifications
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-188), putative re-identifications that correctly infer an individual's identity and associated data.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-188)
 > "Putative re-identifications that correctly infer an individual's identity and associated data."
 > Link: https://csrc.nist.gov/glossary/term/correct_re_identifications

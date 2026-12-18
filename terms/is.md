@@ -70,10 +70,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/is
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-12 Rev. 1, NIST SP 800-128, NIST SP 800-137, NIST SP 800-18 Rev. 1, NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4, NIST SP 800-60 Vol. 1 Rev. 1, NIST SP 800-60 Vol. 2 Rev. 1, NIST SP 1800-25B, NIST SP 1800-26B, NIST SP 1800-27B, NIST SP 1800-27C, NISTIR 7621 Rev. 1, NISTIR 8170, NIST SP 1800-10B), the protection of information and information systems from unauthorized access, use, disclosure, disruption, modification, or destruction in order to provide confidentiality, integrity, and availability.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-12 Rev. 1, NIST SP 800-128, NIST SP 800-137, NIST SP 800-18 Rev. 1, NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4, NIST SP 800-60 Vol. 1 Rev. 1, NIST SP 800-60 Vol. 2 Rev. 1, NIST SP 1800-25B, NIST SP 1800-26B, NIST SP 1800-27B, NIST SP 1800-27C, NISTIR 7621 Rev. 1, NISTIR 8170, NIST SP 1800-10B)
 > "The protection of information and information systems from unauthorized access, use, disclosure, disruption, modification, or destruction in order to provide confidentiality, integrity, and availability."
 > Link: https://csrc.nist.gov/glossary/term/is

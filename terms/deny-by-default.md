@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/deny_by_default
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-41 Rev. 1), to block all inbound and outbound traffic that has not been expressly permitted by firewall policy.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-41 Rev. 1)
 > "To block all inbound and outbound traffic that has not been expressly permitted by firewall policy."
 > Link: https://csrc.nist.gov/glossary/term/deny_by_default

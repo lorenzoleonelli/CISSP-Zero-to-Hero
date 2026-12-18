@@ -22,10 +22,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, refers to injecting a hidden backdoor or malicious behavior into a system - such as malware disguising itself as legitimate software or backdoor attacks embedded into machine learning and artificial intelligence models.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Refers to injecting a hidden backdoor or malicious behavior into a system - such as malware disguising itself as legitimate software or backdoor attacks embedded into machine learning and artificial intelligence models."
 > Link: https://www.cisa.gov/

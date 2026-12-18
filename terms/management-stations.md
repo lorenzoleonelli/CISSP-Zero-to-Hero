@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/management_stations
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7682), systems with which only IT and network administrators interact.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7682)
 > "Systems with which only IT and network administrators interact"
 > Link: https://csrc.nist.gov/glossary/term/management_stations

@@ -30,10 +30,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7316), a list attached to a subject ID specifying what accesses are allowed to the subject. Per IETF RFC 4949 (Informational / Cross-reference), /information system/ A mechanism that implements access control for a system entity by enumerating the system resources that the entity is permitted to access and, either implicitly or explicitly, the access modes granted for each resource. (Compare: access control list, access control matrix, access profile, capability token.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7316)
 > "A list attached to a subject ID specifying what accesses are allowed to the subject."
 > Link: https://csrc.nist.gov/glossary/term/capability_list

@@ -77,10 +77,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/system_security_plan
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-172A), a document that describes how an organization meets or plans to meet the security requirements for a system. In particular, the system security plan describes the system boundary, the environment in which the system operates, how security requirements are implemented, and the relationships with or connections to other systems.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-172A)
 > "A document that describes how an organization meets or plans to meet the security requirements for a system. In particular, the system security plan describes the system boundary, the environment in which the system operates, how security requirements are implemented, and the relationships with or connections to other systems."
 > Link: https://csrc.nist.gov/glossary/term/system_security_plan

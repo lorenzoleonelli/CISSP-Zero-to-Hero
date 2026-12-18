@@ -16,10 +16,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, token based access control associates a list of objects and their privileges with each user. (The opposite of list based.).
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Token based access control associates a list of objects and their privileges with each user. (The opposite of list based.)"
 > Link: https://www.sans.org/security-resources/glossary-of-terms

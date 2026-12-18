@@ -18,10 +18,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, an interactive technique that immerses potential cyber incident responders in a simulated cyber scenario.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "An interactive technique that immerses potential cyber incident responders in a simulated cyber scenario."
 > Link: https://www.cisa.gov/

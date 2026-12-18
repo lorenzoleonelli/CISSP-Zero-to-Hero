@@ -19,10 +19,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, management is the maintenance of access information which consists of four tasks: account administration, maintenance, monitoring, and revocation.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Management is the maintenance of access information which consists of four tasks: account administration, maintenance, monitoring, and revocation."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

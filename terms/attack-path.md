@@ -24,10 +24,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, an attack path is a sequence of interconnected steps that attackers use to navigate an organization's IT environment to reach critical assets, moving from initial entry to a final objective. It chains together vulnerabilities, misconfigurations, and user permissions to pivot through systems. Attack path analysis allows security teams to map, visualize, and prioritize fixing these routes before exploitation.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "An attack path is a sequence of interconnected steps that attackers use to navigate an organization's IT environment to reach critical assets, moving from initial entry to a final objective. It chains together vulnerabilities, misconfigurations, and user permissions to pivot through systems. Attack path analysis allows security teams to map, visualize, and prioritize fixing these routes before exploitation"
 > Link: https://www.cisa.gov/

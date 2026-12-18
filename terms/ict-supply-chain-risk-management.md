@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ict_supply_chain_risk_management
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-161, NISTIR 7622), the process of identifying, assessing, and mitigating the risks associated with the global and distributed nature of ICT product and service supply chains.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-161, NISTIR 7622)
 > "The process of identifying, assessing, and mitigating the risks associated with the global and distributed nature of ICT product and service supply chains."
 > Link: https://csrc.nist.gov/glossary/term/ict_supply_chain_risk_management

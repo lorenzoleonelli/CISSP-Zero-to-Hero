@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/patch_level
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8011 Vol. 4), denotes either a patch level or a patch set. More specifically, when patches must be applied in order, the patch level is the identifier of the most recently applied patch.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 4)
 > "Denotes either a patch level or a patch set. More specifically, when patches must be applied in order, the patch level is the identifier of the most recently applied patch."
 > Link: https://csrc.nist.gov/glossary/term/patch_level

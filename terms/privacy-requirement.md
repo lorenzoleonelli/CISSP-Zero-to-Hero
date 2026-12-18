@@ -16,7 +16,7 @@ related_terms:
 - policy
 - implementation
 - activities
-- backup
+- system-development
 - specification
 review_status: needs_review
 review_reasons:
@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/privacy_requirement
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-37 Rev. 2), a requirement that applies to an information system or an organization that is derived from applicable laws, executive orders, directives, policies, standards, regulations, procedures, and/or mission/business needs with respect to privacy. Note: The term privacy requirement can be used in a variety of contexts from high-level policy activites to low-level implementation activities in system development and engineering disciplines.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2)
 > "A requirement that applies to an information system or an organization that is derived from applicable laws, executive orders, directives, policies, standards, regulations, procedures, and/or mission/business needs with respect to privacy. Note: The term privacy requirement can be used in a variety of contexts from high-level policy activites to low-level implementation activities in system development and engineering disciplines."
 > Link: https://csrc.nist.gov/glossary/term/privacy_requirement
@@ -49,5 +45,5 @@ Per NIST CSRC (NIST SP 800-37 Rev. 2), a requirement that applies to an informat
 - [policy](policy.md)
 - [implementation](implementation.md)
 - [activities](activities.md)
-- [backup](backup.md)
+- [system-development](system-development.md)
 - [specification](specification.md)

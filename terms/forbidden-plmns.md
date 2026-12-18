@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/forbidden_plmns
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-101 Rev. 1), a list of Public Land Mobile Networks (PLMNs) maintained on the SIM that the mobile phone cannot automatically contact, usually because service was declined by a foreign provider.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1)
 > "A list of Public Land Mobile Networks (PLMNs) maintained on the SIM that the mobile phone cannot automatically contact, usually because service was declined by a foreign provider."
 > Link: https://csrc.nist.gov/glossary/term/forbidden_plmns

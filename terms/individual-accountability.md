@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/individual_accountability
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), ability to associate positively the identity of a user with the time, method, and degree of access to an information system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Ability to associate positively the identity of a user with the time, method, and degree of access to an information system."
 > Link: https://csrc.nist.gov/glossary/term/individual_accountability

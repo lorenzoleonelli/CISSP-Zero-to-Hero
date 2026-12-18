@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/random_value
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-106), a sufficient entropy bit string.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-106)
 > "A sufficient entropy bit string."
 > Link: https://csrc.nist.gov/glossary/term/random_value

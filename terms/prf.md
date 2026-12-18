@@ -41,10 +41,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/pseudorandom_function
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-108), a function that can be used to generate output from a random seed and a data variable such that the output is computationally indistinguishable from truly random output.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-108)
 > "A function that can be used to generate output from a random seed and a data variable such that the output is computationally indistinguishable from truly random output."
 > Link: https://csrc.nist.gov/glossary/term/prf

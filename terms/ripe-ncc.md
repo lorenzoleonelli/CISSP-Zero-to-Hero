@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ripe_ncc
 ---
 
-## Summary
-Per NIST CSRC (NIST TN 2060), regional Internet Registry for Europe, the Middle East, and parts of Central Asia that allocates and registers blocks of Internet number resources to Internet service providers (ISPs) and other organizations.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST TN 2060)
 > "Regional Internet Registry for Europe, the Middle East, and parts of Central Asia that allocates and registers blocks of Internet number resources to Internet service providers (ISPs) and other organizations."
 > Link: https://csrc.nist.gov/glossary/term/ripe_ncc

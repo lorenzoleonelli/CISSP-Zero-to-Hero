@@ -27,10 +27,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/encapsulation
 ---
 
-## Summary
-Per SANS, the inclusion of one data structure within another structure so that the first data structure is hidden for the time being. Per NIST CSRC (FIPS 203, NIST SP 800-227), the process of applying the Encaps algorithm of a KEM. This algorithm accepts the encapsulation key as input, requires private randomness, and produces a shared secret key and an associated ciphertext as output.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "The inclusion of one data structure within another structure so that the first data structure is hidden for the time being."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

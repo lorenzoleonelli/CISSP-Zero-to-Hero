@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/digital_twin_application_software
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8356), a software application that comprehends, manipulates, reads, writes, or modifies digital twin definitions and instances according to the digital twin standard.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8356)
 > "A software application that comprehends, manipulates, reads, writes, or modifies digital twin definitions and instances according to the digital twin standard."
 > Link: https://csrc.nist.gov/glossary/term/digital_twin_application_software

@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_format
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), the data structure of a cryptographic key.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "The data structure of a cryptographic key."
 > Link: https://csrc.nist.gov/glossary/term/key_format

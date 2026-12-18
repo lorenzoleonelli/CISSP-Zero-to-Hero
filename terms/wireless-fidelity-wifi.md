@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/wireless_fidelity
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-101 Rev. 1), a term describing a wireless local area network that observes the IEEE 802.11 protocol.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1)
 > "A term describing a wireless local area network that observes the IEEE 802.11 protocol."
 > Link: https://csrc.nist.gov/glossary/term/wireless_fidelity

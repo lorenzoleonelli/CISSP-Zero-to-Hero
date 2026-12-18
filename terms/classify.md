@@ -22,10 +22,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), to officially designate an information item or type of information as being classified and assigned to a specific security level. (See: classified, declassify, security level.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "To officially designate an information item or type of information as being classified and assigned to a specific security level. (See: classified, declassify, security level.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

@@ -24,10 +24,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202), a process which makes alterations to the data easily detectable.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "A process which makes alterations to the data easily detectable."
 > Link: https://csrc.nist.gov/glossary/term/tamper_evident

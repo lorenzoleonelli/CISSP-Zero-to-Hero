@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/implementation_tier
 ---
 
-## Summary
-Per NIST CSRC (NIST Privacy Framework Version 1.0), provides a point of reference on how an organization views privacy risk and whether it has sufficient processes and resources in place to manage that risk.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST Privacy Framework Version 1.0)
 > "Provides a point of reference on how an organization views privacy risk and whether it has sufficient processes and resources in place to manage that risk."
 > Link: https://csrc.nist.gov/glossary/term/implementation_tier

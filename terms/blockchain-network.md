@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/blockchain_network
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202), the network in which a blockchain is being used.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "the network in which a blockchain is being used."
 > Link: https://csrc.nist.gov/glossary/term/blockchain_network

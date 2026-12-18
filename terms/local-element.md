@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/local_element
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), a user to whom COMSEC material has been issued a hand receipt. Known in EKMS and KMI as a Local Element.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "A user to whom COMSEC material has been issued a hand receipt. Known in EKMS and KMI as a Local Element."
 > Link: https://csrc.nist.gov/glossary/term/local_element

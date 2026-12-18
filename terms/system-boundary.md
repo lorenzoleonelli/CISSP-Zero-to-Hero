@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/system_boundary
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), all components of an information system to be authorized for operation by an authorizing official and excludes separately authorized systems, to which the information system is connected.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "All components of an information system to be authorized for operation by an authorizing official and excludes separately authorized systems, to which the information system is connected."
 > Link: https://csrc.nist.gov/glossary/term/system_boundary

@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/absolute_error
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-226), the absolute difference between the noisy and unaltered versions of a query’s output.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-226)
 > "The absolute difference between the noisy and unaltered versions of a query’s output."
 > Link: https://csrc.nist.gov/glossary/term/absolute_error

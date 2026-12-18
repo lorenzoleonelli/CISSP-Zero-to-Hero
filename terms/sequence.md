@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/sequence
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90A Rev. 1), an ordered set of quantities.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90A Rev. 1)
 > "An ordered set of quantities."
 > Link: https://csrc.nist.gov/glossary/term/sequence

@@ -19,10 +19,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), identification of the source of a data packet. (See: masquerade, network weaving.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "Identification of the source of a data packet. (See: masquerade, network weaving.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

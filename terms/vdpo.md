@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/vdpo
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-216), the entity with which an agency coordinates internally to resolve reported vulnerabilities.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-216)
 > "The entity with which an agency coordinates internally to resolve reported vulnerabilities."
 > Link: https://csrc.nist.gov/glossary/term/vdpo

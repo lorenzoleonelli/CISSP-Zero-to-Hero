@@ -7,6 +7,8 @@ summary: Per NIST CSRC (NIST SP 800-125, NIST SP 800-190), a simulated environme
 aliases:
 - Virtual Machine
 - VM
+- Virtual Machines (VM)
+- Virtual Machines
 related_terms:
 - environment
 - virtualization
@@ -14,6 +16,8 @@ related_terms:
 - hardware
 - backup
 - data-processing
+- computer
+- image
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -39,12 +43,11 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 1800-25B, NIST SP 1800-26B, NIST SP 1800-10B)
   url: https://csrc.nist.gov/glossary/term/vm
+- name: Huntress
+  ref: Huntress Cybersecurity 101
+  url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-125, NIST SP 800-190), a simulated environment created by virtualization.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-125, NIST SP 800-190)
 > "A simulated environment created by virtualization."
 > Link: https://csrc.nist.gov/glossary/term/virtual_machine
@@ -73,6 +76,10 @@ Per NIST CSRC (NIST SP 800-125, NIST SP 800-190), a simulated environment create
 > "Software that allows a single host to run one or more guest operating systems."
 > Link: https://csrc.nist.gov/glossary/term/vm
 
+### Huntress — Huntress Cybersecurity 101
+> "A virtual computer image that behaves like an actual computer, a virtual machine can run its own separate computing environment, typically inside of a server."
+> Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
+
 ## Related Terms
 - [environment](environment.md)
 - [virtualization](virtualization.md)
@@ -80,3 +87,5 @@ Per NIST CSRC (NIST SP 800-125, NIST SP 800-190), a simulated environment create
 - [hardware](hardware.md)
 - [backup](backup.md)
 - [data-processing](data-processing.md)
+- [computer](computer.md)
+- [image](image.md)

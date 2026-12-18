@@ -73,10 +73,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/shall
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-108r1), the term used to indicate a requirement of a Federal Information Processing Standard (FIPS) or a requirement that needs to be fulfilled to claim conformance with this Recommendation. Note that <strong>shall</strong> may be coupled with <strong>not</strong> to become <strong>shall not</strong>.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-108r1)
 > "The term used to indicate a requirement of a Federal Information Processing Standard (FIPS) or a requirement that needs to be fulfilled to claim conformance with this Recommendation. Note that <strong>shall</strong> may be coupled with <strong>not</strong> to become <strong>shall not</strong>."
 > Link: https://csrc.nist.gov/glossary/term/shall

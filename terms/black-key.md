@@ -18,10 +18,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Normative / Defined term), a key that is protected with a key-encrypting key and that must be decrypted before use. (See: BLACK. Compare: RED key.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
 > "A key that is protected with a key-encrypting key and that must be decrypted before use. (See: BLACK. Compare: RED key.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

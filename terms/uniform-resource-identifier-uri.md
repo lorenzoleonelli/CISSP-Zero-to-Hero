@@ -49,10 +49,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, the generic term for all types of names and addresses that refer to objects on the World Wide Web. Per NIST CSRC (NIST SP 800-15), a uniform resource identifier, or URI, is a short string containing a name or address which refers to an object in the "web.". Per IETF RFC 4949 (Informational / Cross-reference), a type of formatted identifier (RFC 3986) that encapsulates the name of an Internet object, and labels it with an identification of the name space, thus producing a member of the universal set of names in registered name spaces and of addresses referring to registered protocols or name spaces. Example: HTML uses URIs to identify the target of hyperlinks. Usage: "A URI can be classified as a locator (see: URL), a name (see: URN), or both.... Instances of URIs from any given scheme may have the characteristics of names or locators or both, often depending on the persistence and care in the assignment of identifiers by the naming authority, rather than on any quality of the scheme." IDOCs SHOULD "use the general term 'URI' rather than the more restrictive terms 'URL' and 'URN'." (RFC 3986).
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "The generic term for all types of names and addresses that refer to objects on the World Wide Web."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

@@ -34,10 +34,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), senior official with authority and responsibility for all intelligence systems within an agency. Per IETF RFC 4949 (Other / Non-security term), see: policy approving authority.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Senior official with authority and responsibility for all intelligence systems within an agency."
 > Link: https://csrc.nist.gov/glossary/term/principal_accrediting_authority

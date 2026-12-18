@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/security_configuration_management_seccm
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-128), the management and control of configurations for an information system to enable security and facilitate the management of risk.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-128)
 > "The management and control of configurations for an information system to enable security and facilitate the management of risk."
 > Link: https://csrc.nist.gov/glossary/term/security_configuration_management_seccm

@@ -7,7 +7,9 @@ summary: 'Per NIST CSRC (NIST CSWP 50), a copy of files and programs made to fac
   Refers to alternate means of performing system functions despite loss of system
   resources. (See: contingency plan). Example: A reserve copy of data, preferably
   one that is stored separately from the original, for use if the original becomes
-  lost or damaged. (Compare: archive.).'
+  lost or damaged. (Compare: archive.). Per Huntress, typically involving online or
+  offsite storage, a backup or backing up saves data to a separate location to ensure
+  its recovery in case of loss or damage.'
 aliases:
 - Backup (system)
 - system
@@ -16,10 +18,10 @@ related_terms:
 - archive
 - recovery
 - reference
+- damage
 - information
 - cryptoperiod
 - key-information
-- process
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -55,12 +57,11 @@ sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Informational / Cross-reference)
   url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: Huntress
+  ref: Huntress Cybersecurity 101
+  url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 ---
 
-## Summary
-Per NIST CSRC (NIST CSWP 50), a copy of files and programs made to facilitate recovery. Per IETF RFC 4949 (Informational / Cross-reference), /noun or adjective/ Refers to alternate means of performing system functions despite loss of system resources. (See: contingency plan). Example: A reserve copy of data, preferably one that is stored separately from the original, for use if the original becomes lost or damaged. (Compare: archive.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST CSWP 50)
 > "A copy of files and programs made to facilitate recovery."
 > Link: https://csrc.nist.gov/glossary/term/backup
@@ -101,12 +102,16 @@ Per NIST CSRC (NIST CSWP 50), a copy of files and programs made to facilitate re
 > "/noun or adjective/ Refers to alternate means of performing system functions despite loss of system resources. (See: contingency plan). Example: A reserve copy of data, preferably one that is stored separately from the original, for use if the original becomes lost or damaged. (Compare: archive.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
+### Huntress — Huntress Cybersecurity 101
+> "Typically involving online or offsite storage, a backup or backing up saves data to a separate location to ensure its recovery in case of loss or damage."
+> Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
+
 ## Related Terms
 - [contingency-plan](contingency-plan.md)
 - [archive](archive.md)
 - [recovery](recovery.md)
 - [reference](reference.md)
+- [damage](damage.md)
 - [information](information.md)
 - [cryptoperiod](cryptoperiod.md)
 - [key-information](key-information.md)
-- [process](process.md)

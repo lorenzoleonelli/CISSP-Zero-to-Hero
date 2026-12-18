@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/custom_environment
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-70 Rev. 4), an environment containing systems in which the functionality and degree of security do not fit the other types of environments.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-70 Rev. 4)
 > "An environment containing systems in which the functionality and degree of security do not fit the other types of environments."
 > Link: https://csrc.nist.gov/glossary/term/custom_environment

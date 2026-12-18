@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/greatest_common_divisor
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56B Rev. 2), the largest positive integer that divides each of two or more positive integers without a remainder.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2)
 > "The largest positive integer that divides each of two or more positive integers without a remainder."
 > Link: https://csrc.nist.gov/glossary/term/greatest_common_divisor

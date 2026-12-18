@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_transport_transaction
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56A Rev. 2, NIST SP 800-56B Rev. 2), an execution of a key-transport scheme.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56A Rev. 2, NIST SP 800-56B Rev. 2)
 > "An execution of a key-transport scheme."
 > Link: https://csrc.nist.gov/glossary/term/key_transport_transaction

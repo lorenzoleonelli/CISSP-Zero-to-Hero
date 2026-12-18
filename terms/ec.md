@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ec
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-216), any vulnerability disclosure entity that receives a vulnerability report that is not within the FCB or the VDPO; the EC may be a commercial vulnerability program with no relation to the Government or a separate VDPO within the Government, or it may be the developer of commercial or open-source software.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-216)
 > "Any vulnerability disclosure entity that receives a vulnerability report that is not within the FCB or the VDPO; the EC may be a commercial vulnerability program with no relation to the Government or a separate VDPO within the Government, or it may be the developer of commercial or open-source software."
 > Link: https://csrc.nist.gov/glossary/term/ec

@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/second_preimage
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-106), a message Ms’, that is different from a given message Ms, such that its message digest is the same as the known message digest of Ms.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-106)
 > "A message Ms’, that is different from a given message Ms, such that its message digest is the same as the known message digest of Ms."
 > Link: https://csrc.nist.gov/glossary/term/second_preimage

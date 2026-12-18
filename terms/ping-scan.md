@@ -14,10 +14,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, a ping scan looks for machines that are responding to ICMP Echo Requests.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A ping scan looks for machines that are responding to ICMP Echo Requests."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

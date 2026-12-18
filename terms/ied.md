@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ied
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-82r3), any device incorporating one or more processors with the capability to receive or send data/control from or to an external source (e.g., electronic multifunction meters, digital relays, controllers).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-82r3)
 > "Any device incorporating one or more processors with the capability to receive or send data/control from or to an external source (e.g., electronic multifunction meters, digital relays, controllers)."
 > Link: https://csrc.nist.gov/glossary/term/ied

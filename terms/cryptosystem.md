@@ -16,10 +16,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), contraction of "cryptographic system".
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "Contraction of "cryptographic system"."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

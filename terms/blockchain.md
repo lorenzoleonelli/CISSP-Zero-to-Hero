@@ -25,10 +25,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, blockchain technology enhances cybersecurity by replacing centralized systems with a decentralized, immutable, and cryptographically secure ledger. It reduces single points of failure, secures IoT networks, and provides transparent data integrity. Key benefits include improved authentication, tamper-proof storage, and reduced fraud, though it faces risks from 51% attacks and node-level hacking.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Blockchain technology enhances cybersecurity by replacing centralized systems with a decentralized, immutable, and cryptographically secure ledger. It reduces single points of failure, secures IoT networks, and provides transparent data integrity. Key benefits include improved authentication, tamper-proof storage, and reduced fraud, though it faces risks from 51% attacks and node-level hacking."
 > Link: https://www.cisa.gov/

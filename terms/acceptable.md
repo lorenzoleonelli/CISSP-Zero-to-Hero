@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/acceptable
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8547), approved for use. An allowed algorithm and key length/strength in a FIPS or SP is approved for use in accordance with any associated guidance.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8547)
 > "Approved for use. An allowed algorithm and key length/strength in a FIPS or SP is approved for use in accordance with any associated guidance."
 > Link: https://csrc.nist.gov/glossary/term/acceptable

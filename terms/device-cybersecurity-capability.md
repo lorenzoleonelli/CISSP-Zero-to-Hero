@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/device_cybersecurity_capability_core_baseline
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8259), a cybersecurity feature or function provided by an IoT device through its own technical means (i.e., device hardware and software).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8259)
 > "A cybersecurity feature or function provided by an IoT device through its own technical means (i.e., device hardware and software)."
 > Link: https://csrc.nist.gov/glossary/term/device_cybersecurity_capability_core_baseline

@@ -136,10 +136,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (FIPS 201-3), a parameter used in conjunction with a cryptographic algorithm that determines the specific operation of that algorithm. Per IETF RFC 4949 (Informational / Cross-reference), see: key. Usage: Usually shortened to just "key".
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
 > "A parameter used in conjunction with a cryptographic algorithm that determines the specific operation of that algorithm."
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_key

@@ -14,10 +14,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, a crossover cable reverses the pairs of cables at the other end and can be used to connect devices directly together.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A crossover cable reverses the pairs of cables at the other end and can be used to connect devices directly together."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

@@ -36,10 +36,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/task
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-181 Rev. 1), an activity that is directed toward the achievement of organizational objectives.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-181 Rev. 1)
 > "An activity that is directed toward the achievement of organizational objectives."
 > Link: https://csrc.nist.gov/glossary/term/task

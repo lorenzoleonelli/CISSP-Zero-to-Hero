@@ -15,10 +15,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, attackers searching for wireless networks with vulnerabilities while moving around an area in a moving vehicle.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Attackers searching for wireless networks with vulnerabilities while moving around an area in a moving vehicle"
 > Link: https://www.cisa.gov/

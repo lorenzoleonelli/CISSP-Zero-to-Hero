@@ -16,10 +16,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, false Rejects are when an authentication system fails to recognize a valid user.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "False Rejects are when an authentication system fails to recognize a valid user."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

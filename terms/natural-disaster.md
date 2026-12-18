@@ -24,10 +24,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, any "act of God" (e.g., fire, flood, earthquake, lightning, or wind) that disables a system component. Per IETF RFC 4949 (Informational / Cross-reference), /threat action/ See: secondary definitions under "corruption" and "incapacitation".
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Any "act of God" (e.g., fire, flood, earthquake, lightning, or wind) that disables a system component."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

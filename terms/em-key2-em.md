@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key2
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38B), the second component of a TDEA key.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38B)
 > "The second component of a TDEA key."
 > Link: https://csrc.nist.gov/glossary/term/key2

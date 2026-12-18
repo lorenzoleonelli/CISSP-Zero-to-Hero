@@ -8,7 +8,9 @@ summary: 'Per SANS, a finite set of step-by-step instructions for a problem-solv
   for computation; a set of rules that, if followed, will give a prescribed result.
   Per IETF RFC 4949 (Informational / Cross-reference), a finite set of step-by-step
   instructions for a problem- solving or computation procedure, especially one that
-  can be implemented by a computer. (See: cryptographic algorithm.).'
+  can be implemented by a computer. (See: cryptographic algorithm.). Per Huntress,
+  a set of rules or steps a computer follows to solve problems or perform tasks, often
+  used in encryption and data processing.'
 aliases:
 - Diffie Hellman (algorithm)
 - Diffie Hellman
@@ -20,9 +22,9 @@ related_terms:
 - computer
 - process
 - reference
+- encryption
+- data-processing
 - diffie-hellman
-- agreement
-- primitive
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -47,12 +49,11 @@ sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Informational / Cross-reference)
   url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: Huntress
+  ref: Huntress Cybersecurity 101
+  url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 ---
 
-## Summary
-Per SANS, a finite set of step-by-step instructions for a problem-solving or computation procedure, especially one that can be implemented by a computer. Per NIST CSRC (NIST SP 800-56C Rev. 2), a clearly specified mathematical process for computation; a set of rules that, if followed, will give a prescribed result. Per IETF RFC 4949 (Informational / Cross-reference), a finite set of step-by-step instructions for a problem- solving or computation procedure, especially one that can be implemented by a computer. (See: cryptographic algorithm.).
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A finite set of step-by-step instructions for a problem-solving or computation procedure, especially one that can be implemented by a computer."
 > Link: https://www.sans.org/security-resources/glossary-of-terms
@@ -77,12 +78,16 @@ Per SANS, a finite set of step-by-step instructions for a problem-solving or com
 > "A finite set of step-by-step instructions for a problem- solving or computation procedure, especially one that can be implemented by a computer. (See: cryptographic algorithm.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
+### Huntress — Huntress Cybersecurity 101
+> "A set of rules or steps a computer follows to solve problems or perform tasks, often used in encryption and data processing."
+> Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
+
 ## Related Terms
 - [cryptographic-algorithm](cryptographic-algorithm.md)
 - [double-spend-attack](double-spend-attack.md)
 - [computer](computer.md)
 - [process](process.md)
 - [reference](reference.md)
+- [encryption](encryption.md)
+- [data-processing](data-processing.md)
 - [diffie-hellman](diffie-hellman.md)
-- [agreement](agreement.md)
-- [primitive](primitive.md)

@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/jpeg
 ---
 
-## Summary
-Per NIST CSRC (FIPS 201), a standardized image compression function originally established by the Joint Photographic Experts Group.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 201)
 > "A standardized image compression function originally established by the Joint Photographic Experts Group."
 > Link: https://csrc.nist.gov/glossary/term/jpeg

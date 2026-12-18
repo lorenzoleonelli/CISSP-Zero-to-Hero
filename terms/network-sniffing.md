@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/network_sniffing
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-115), a passive technique that monitors network communication, decodes protocols, and examines headers and payloads for information of interest. It is both a review technique and a target identification and analysis technique.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-115)
 > "A passive technique that monitors network communication, decodes protocols, and examines headers and payloads for information of interest. It is both a review technique and a target identification and analysis technique."
 > Link: https://csrc.nist.gov/glossary/term/network_sniffing

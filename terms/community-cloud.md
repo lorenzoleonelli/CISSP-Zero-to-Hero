@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/community_cloud
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-145), the cloud infrastructure is provisioned for exclusive use by a specific community of consumers from organizations that have shared concerns (e.g., mission, security requirements, policy, and compliance considerations). It may be owned, managed, and operated by one or more of the organizations in the community, a third party, or some combination of them, and it may exist on or off premises.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-145)
 > "The cloud infrastructure is provisioned for exclusive use by a specific community of consumers from organizations that have shared concerns (e.g., mission, security requirements, policy, and compliance considerations). It may be owned, managed, and operated by one or more of the organizations in the community, a third party, or some combination of them, and it may exist on or off premises."
 > Link: https://csrc.nist.gov/glossary/term/community_cloud

@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/piv_visual_credential_authentication_vis
 ---
 
-## Summary
-Per NIST CSRC (FIPS 201-3), an authentication mechanism where a human guard inspects the PIV Card and the person presenting it and makes an access control decision based on validity of the card and its correspondence with the presenter. This mechanism is deprecated.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
 > "An authentication mechanism where a human guard inspects the PIV Card and the person presenting it and makes an access control decision based on validity of the card and its correspondence with the presenter. This mechanism is deprecated."
 > Link: https://csrc.nist.gov/glossary/term/piv_visual_credential_authentication_vis

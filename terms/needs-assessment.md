@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/needs_assessment
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-50r1), the process of identifying gaps in learning and the needs of learning activities.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-50r1)
 > "The process of identifying gaps in learning and the needs of learning activities."
 > Link: https://csrc.nist.gov/glossary/term/needs_assessment

@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ctande
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), software, hardware, and firmware security tests conducted during development of an information system component.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Software, hardware, and firmware security tests conducted during development of an information system component."
 > Link: https://csrc.nist.gov/glossary/term/ctande

@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/secret_key_information
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 5), the key information that needs to be kept secret (i.e., symmetric keys, private keys, key shares and secret metadata).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 5)
 > "The key information that needs to be kept secret (i.e., symmetric keys, private keys, key shares and secret metadata)."
 > Link: https://csrc.nist.gov/glossary/term/secret_key_information

@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/kem
 ---
 
-## Summary
-Per NIST CSRC (FIPS 203), a bit string that is produced by encapsulation and used as an input to decapsulation.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 203)
 > "A bit string that is produced by encapsulation and used as an input to decapsulation."
 > Link: https://csrc.nist.gov/glossary/term/kem_ciphertext

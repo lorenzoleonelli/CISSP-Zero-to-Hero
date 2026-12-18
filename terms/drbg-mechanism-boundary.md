@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/drbg_mechanism_boundary
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90A Rev. 1), a conceptual boundary that is used to explain the operations of a DRBG mechanism and its interaction with and relation to other processes. (See min-entropy.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90A Rev. 1)
 > "A conceptual boundary that is used to explain the operations of a DRBG mechanism and its interaction with and relation to other processes. (See min-entropy.)"
 > Link: https://csrc.nist.gov/glossary/term/drbg_mechanism_boundary

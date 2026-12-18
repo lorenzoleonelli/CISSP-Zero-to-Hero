@@ -35,10 +35,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/criticality
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), degree of impact that a requirement, module, error, fault, failure, or other item has on the development or operation of a system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "Degree of impact that a requirement, module, error, fault, failure, or other item has on the development or operation of a system."
 > Link: https://csrc.nist.gov/glossary/term/criticality

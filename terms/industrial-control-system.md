@@ -18,10 +18,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, an information system used to control industrial processes such as manufacturing, product handling, production, and distribution or to control infrastructure assets.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "An information system used to control industrial processes such as manufacturing, product handling, production, and distribution or to control infrastructure assets."
 > Link: https://www.cisa.gov/

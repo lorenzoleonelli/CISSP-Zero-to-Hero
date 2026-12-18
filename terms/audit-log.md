@@ -5,7 +5,8 @@ manual_locked: false
 summary: Per NIST CSRC (NIST SP 800-53 Rev. 4), a chronological record of information
   system activities, including records of system accesses and operations performed
   in a given period. Per IETF RFC 4949 (Informational / Cross-reference), synonym
-  for "security audit trail".
+  for "security audit trail". Per Huntress, an audit log is a chronological, time-stamped
+  record of every action and event that happens within a system or network.
 aliases: []
 related_terms:
 - information-system
@@ -14,7 +15,8 @@ related_terms:
 - backup
 - reference
 - security-audit-trail
-- specific
+- event
+- network
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -35,12 +37,11 @@ sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Informational / Cross-reference)
   url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: Huntress
+  ref: Huntress Cybersecurity 101
+  url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53 Rev. 4), a chronological record of information system activities, including records of system accesses and operations performed in a given period. Per IETF RFC 4949 (Informational / Cross-reference), synonym for "security audit trail".
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
 > "A chronological record of information system activities, including records of system accesses and operations performed in a given period."
 > Link: https://csrc.nist.gov/glossary/term/audit_log
@@ -61,6 +62,10 @@ Per NIST CSRC (NIST SP 800-53 Rev. 4), a chronological record of information sys
 > "Synonym for "security audit trail"."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
+### Huntress — Huntress Cybersecurity 101
+> "An audit log is a chronological, time-stamped record of every action and event that happens within a system or network."
+> Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
+
 ## Related Terms
 - [information-system](information-system.md)
 - [activities](activities.md)
@@ -68,4 +73,5 @@ Per NIST CSRC (NIST SP 800-53 Rev. 4), a chronological record of information sys
 - [backup](backup.md)
 - [reference](reference.md)
 - [security-audit-trail](security-audit-trail.md)
-- [specific](specific.md)
+- [event](event.md)
+- [network](network.md)

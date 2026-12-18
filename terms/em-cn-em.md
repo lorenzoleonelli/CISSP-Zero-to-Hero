@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cn_symbol
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-20), block of data representing the Ciphertext n.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-20)
 > "Block of data representing the Ciphertext n"
 > Link: https://csrc.nist.gov/glossary/term/cn_symbol

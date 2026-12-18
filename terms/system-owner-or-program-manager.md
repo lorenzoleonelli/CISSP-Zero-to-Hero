@@ -27,10 +27,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/system_owner_or_program_manager
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-161r1-upd1), official responsible for the overall procurement, development, integration, modification, or operation and maintenance of a system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-161r1-upd1)
 > "Official responsible for the overall procurement, development, integration, modification, or operation and maintenance of a system."
 > Link: https://csrc.nist.gov/glossary/term/system_owner_or_program_manager

@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/csf_subcategory
 ---
 
-## Summary
-Per NIST CSRC (NIST Cybersecurity Framework 2.0), a group of more specific outcomes of technical and management cybersecurity activities that comprise a CSF Category.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST Cybersecurity Framework 2.0)
 > "A group of more specific outcomes of technical and management cybersecurity activities that comprise a CSF Category."
 > Link: https://csrc.nist.gov/glossary/term/csf_subcategory

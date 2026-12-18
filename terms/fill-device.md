@@ -19,10 +19,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Normative / Defined term), /COMSEC/ A device used to transfer or store keying material in electronic form or to insert keying material into cryptographic equipment.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
 > "/COMSEC/ A device used to transfer or store keying material in electronic form or to insert keying material into cryptographic equipment."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

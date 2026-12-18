@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/imaging
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8006), the process used to obtain a bit by bit copy of data residing on the original electronic media; allows the investigator to review a duplicate of the original evidence while preserving that evidence.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8006)
 > "The process used to obtain a bit by bit copy of data residing on the original electronic media; allows the investigator to review a duplicate of the original evidence while preserving that evidence"
 > Link: https://csrc.nist.gov/glossary/term/imaging

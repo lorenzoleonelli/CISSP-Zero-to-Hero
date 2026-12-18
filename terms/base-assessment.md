@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/base_assessment
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8212), the ISCMAx assessment file from which a merge is initiated.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8212)
 > "The ISCMAx assessment file from which a merge is initiated."
 > Link: https://csrc.nist.gov/glossary/term/base_assessment

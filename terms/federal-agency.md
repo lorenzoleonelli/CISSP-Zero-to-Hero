@@ -68,10 +68,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/federal_agency
 ---
 
-## Summary
-Per NIST CSRC (FIPS 200), see Agency.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 200)
 > "See Agency."
 > Link: https://csrc.nist.gov/glossary/term/federal_agency

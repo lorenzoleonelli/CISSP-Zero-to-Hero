@@ -43,10 +43,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/network_address_translation
 ---
 
-## Summary
-Per SANS, the translation of an Internet Protocol address used within one network to a different IP address known within another network. One network is designated the inside network and the other is the outside. Per NIST CSRC (NIST SP 800-41 Rev. 1), a routing technology used by many firewalls to hide internal system addresses from an external network through use of an addressing schema.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "The translation of an Internet Protocol address used within one network to a different IP address known within another network. One network is designated the inside network and the other is the outside."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

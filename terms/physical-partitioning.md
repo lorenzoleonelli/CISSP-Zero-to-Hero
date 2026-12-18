@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/physical_partitioning
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-125), the hypervisor assigning separate physical resources to each guest OS.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-125)
 > "The hypervisor assigning separate physical resources to each guest OS."
 > Link: https://csrc.nist.gov/glossary/term/physical_partitioning

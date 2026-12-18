@@ -16,10 +16,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, tCPDump is a freeware protocol analyzer for Unix that can monitor network traffic on a wire.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "TCPDump is a freeware protocol analyzer for Unix that can monitor network traffic on a wire."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

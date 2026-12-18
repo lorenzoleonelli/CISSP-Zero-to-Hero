@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/registrar
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8149), also known as a Registration Agent, a person who performs the enrollment process.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8149)
 > "Also known as a Registration Agent, a person who performs the enrollment process."
 > Link: https://csrc.nist.gov/glossary/term/registrar

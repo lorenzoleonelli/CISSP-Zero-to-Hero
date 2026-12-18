@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/runtime
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53 Rev. 5), the period during which a computer program is executing.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 5)
 > "The period during which a computer program is executing."
 > Link: https://csrc.nist.gov/glossary/term/runtime

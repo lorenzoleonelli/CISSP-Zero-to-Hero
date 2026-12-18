@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/bracket_a_b
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56A Rev. 2), the set of integers x, such that a ≤ x ≤ b.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56A Rev. 2)
 > "The set of integers x, such that a ≤ x ≤ b."
 > Link: https://csrc.nist.gov/glossary/term/bracket_a_b

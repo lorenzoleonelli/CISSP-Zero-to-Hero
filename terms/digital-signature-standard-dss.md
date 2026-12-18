@@ -26,10 +26,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, the US Government standard that specifies the Digital Signature Algorithm (DSA), which involves asymmetric cryptography. Per IETF RFC 4949 (Normative / Defined term), the U.S. Government standard [FP186] that specifies the DSA.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "The US Government standard that specifies the Digital Signature Algorithm (DSA), which involves asymmetric cryptography."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

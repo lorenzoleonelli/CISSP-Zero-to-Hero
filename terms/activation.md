@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/activation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4), the process of inputting an activation factor into a multi-factor authenticator to enable its use for authentication.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
 > "The process of inputting an activation factor into a multi-factor authenticator to enable its use for authentication."
 > Link: https://csrc.nist.gov/glossary/term/activation

@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ianda
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7711), the process of establishing the identity of an entity interacting with a system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7711)
 > "The process of establishing the identity of an entity interacting with a system."
 > Link: https://csrc.nist.gov/glossary/term/ianda

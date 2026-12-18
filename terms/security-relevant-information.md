@@ -28,10 +28,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/security_relevant_information
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53 Rev. 5), information within the system that can potentially impact the operation of security functions or the provision of security services in a manner that could result in failure to enforce the system security policy or maintain isolation of code and data.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 5)
 > "Information within the system that can potentially impact the operation of security functions or the provision of security services in a manner that could result in failure to enforce the system security policy or maintain isolation of code and data."
 > Link: https://csrc.nist.gov/glossary/term/security_relevant_information

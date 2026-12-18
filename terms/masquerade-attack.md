@@ -18,10 +18,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, a type of attack in which one system entity illegitimately poses as (assumes the identity of) another entity.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A type of attack in which one system entity illegitimately poses as (assumes the identity of) another entity."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

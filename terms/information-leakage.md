@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/information_leakage
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53 Rev. 4, NIST SP 800-53 Rev. 5), the intentional or unintentional release of information to an untrusted environment.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4, NIST SP 800-53 Rev. 5)
 > "The intentional or unintentional release of information to an untrusted environment."
 > Link: https://csrc.nist.gov/glossary/term/information_leakage

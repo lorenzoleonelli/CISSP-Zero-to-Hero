@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/capability_anomalous_event_response_and_recovery_management
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8011 Vol. 1), see Capability, Anomalous Event Response and Recovery Management.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
 > "See Capability, Anomalous Event Response and Recovery Management."
 > Link: https://csrc.nist.gov/glossary/term/capability_anomalous_event_response_and_recovery_management

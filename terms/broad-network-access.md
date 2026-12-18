@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/broad_network_access
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-145), capabilities are available over the network and accessed through standard mechanisms that promote use by heterogeneous thin or thick client platforms (e.g., mobile phones, tablets, laptops, and workstations).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-145)
 > "Capabilities are available over the network and accessed through standard mechanisms that promote use by heterogeneous thin or thick client platforms (e.g., mobile phones, tablets, laptops, and workstations)."
 > Link: https://csrc.nist.gov/glossary/term/broad_network_access

@@ -72,10 +72,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, a protocol that ensures privacy between communicating applications and their users on the Internet. When a server and client communicate, TLS ensures that no third party may eavesdrop or tamper with any message. TLS is the successor to the Secure Sockets Layer. Per NIST CSRC (NISTIR 7711), an authentication and encryption protocol widely implemented in browsers and Web servers. HTTP traffic transmitted using TLS is known as HTTPS. Per IETF RFC 4949 (Informational / Cross-reference), see: Transport Layer Security.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A protocol that ensures privacy between communicating applications and their users on the Internet. When a server and client communicate, TLS ensures that no third party may eavesdrop or tamper with any message. TLS is the successor to the Secure Sockets Layer."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

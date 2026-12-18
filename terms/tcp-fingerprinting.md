@@ -17,10 +17,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, tCP fingerprinting is the user of odd packet header combinations to determine a remote operating system.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "TCP fingerprinting is the user of odd packet header combinations to determine a remote operating system."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

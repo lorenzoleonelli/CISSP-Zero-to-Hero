@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/issuing_facility
 ---
 
-## Summary
-Per NIST CSRC (FIPS 201-3), a physical site or location—including all equipment, staff, and documentation—that is responsible for carrying out one or more of the following PIV functions: identity proofing and registration; card and token production; activation and issuance; post-issuance binding of derived PIV credentials; and maintenance.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
 > "A physical site or location—including all equipment, staff, and documentation—that is responsible for carrying out one or more of the following PIV functions: identity proofing and registration; card and token production; activation and issuance; post-issuance binding of derived PIV credentials; and maintenance."
 > Link: https://csrc.nist.gov/glossary/term/issuing_facility

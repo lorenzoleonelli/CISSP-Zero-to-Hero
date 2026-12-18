@@ -20,10 +20,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, a denial of service attack that sends a host more echo request ("ping") packets than the protocol implementation can handle.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A denial of service attack that sends a host more echo request ("ping") packets than the protocol implementation can handle."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

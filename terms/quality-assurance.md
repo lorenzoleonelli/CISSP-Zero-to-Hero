@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/quality_assurance
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1), part of quality management focused on providing confidence that quality requirements will be fulfilled.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
 > "Part of quality management focused on providing confidence that quality requirements will be fulfilled."
 > Link: https://csrc.nist.gov/glossary/term/quality_assurance

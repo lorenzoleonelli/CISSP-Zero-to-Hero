@@ -38,10 +38,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/rbg_seed
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-22 Rev. 1a), the input to a pseudorandom number generator. Different seeds generate different pseudorandom sequences.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "The input to a pseudorandom number generator. Different seeds generate different pseudorandom sequences."
 > Link: https://csrc.nist.gov/glossary/term/rbg_seed

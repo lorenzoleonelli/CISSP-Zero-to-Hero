@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/prepare_for_events
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8011 Vol. 1), an ISCM capability that ensures that procedures and resources are in place to respond to both routine and unexpected events that can compromise security. The unexpected events include both actual attacks and contingencies (natural disasters) like fires, floods, earthquakes, etc.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
 > "An ISCM capability that ensures that procedures and resources are in place to respond to both routine and unexpected events that can compromise security. The unexpected events include both actual attacks and contingencies (natural disasters) like fires, floods, earthquakes, etc."
 > Link: https://csrc.nist.gov/glossary/term/prepare_for_events

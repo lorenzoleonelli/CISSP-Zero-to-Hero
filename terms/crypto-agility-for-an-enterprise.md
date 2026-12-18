@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/crypto_agility_for_an_enterprise
 ---
 
-## Summary
-Per NIST CSRC (NIST CSWP 39-upd1), a capacity to seamlessly and rapidly transition away from vulnerable cryptographic algorithms and adopt new, stronger ones without incurring significant changes to their infrastructure or experiencing unnecessary disruptions.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST CSWP 39-upd1)
 > "A capacity to seamlessly and rapidly transition away from vulnerable cryptographic algorithms and adopt new, stronger ones without incurring significant changes to their infrastructure or experiencing unnecessary disruptions."
 > Link: https://csrc.nist.gov/glossary/term/crypto_agility_for_an_enterprise

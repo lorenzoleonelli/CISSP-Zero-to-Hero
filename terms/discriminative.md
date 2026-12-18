@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/discriminative
 ---
 
-## Summary
-Per NIST CSRC (NIST AI 100-2e2025), a type of machine learning method that learns to discriminate between classes.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > "A type of machine learning method that learns to discriminate between classes."
 > Link: https://csrc.nist.gov/glossary/term/discriminative

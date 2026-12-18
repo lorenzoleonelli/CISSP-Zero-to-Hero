@@ -33,10 +33,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ce
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-88r2), a purge sanitization technique in which key sanitization is applied to one or more keys providing confidentiality protections for the encrypted target data, making recovery of the decrypted target data infeasible.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-88r2)
 > "A purge sanitization technique in which key sanitization is applied to one or more keys providing confidentiality protections for the encrypted target data, making recovery of the decrypted target data infeasible."
 > Link: https://csrc.nist.gov/glossary/term/ce

@@ -27,10 +27,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/fine_tuning
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-226), in machine learning, a training step that starts from a pre‐trained model (sometimes called a foundation model) and adds task‐or domain‐specific information.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-226)
 > "In machine learning, a training step that starts from a pre‐trained model (sometimes called a foundation model) and adds task‐or domain‐specific information."
 > Link: https://csrc.nist.gov/glossary/term/fine_tuning

@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/entropy_input
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90A Rev. 1), an input bitstring that provides an assessed minimum amount of unpredictability for a DRBG mechanism. (See min-entropy.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90A Rev. 1)
 > "An input bitstring that provides an assessed minimum amount of unpredictability for a DRBG mechanism. (See min-entropy.)"
 > Link: https://csrc.nist.gov/glossary/term/entropy_input

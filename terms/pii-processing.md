@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/pii_processing
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8228), an operation or set of operations performed upon PII that can include, but is not limited to, the collection, retention, logging, generation, transformation, use, disclosure, transfer, and disposal of PII.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8228)
 > "An operation or set of operations performed upon PII that can include, but is not limited to, the collection, retention, logging, generation, transformation, use, disclosure, transfer, and disposal of PII."
 > Link: https://csrc.nist.gov/glossary/term/pii_processing

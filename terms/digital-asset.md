@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/digital_asset
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202), any asset that is purely digital, or is a digital representation of a physical asset.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "Any asset that is purely digital, or is a digital representation of a physical asset."
 > Link: https://csrc.nist.gov/glossary/term/digital_asset

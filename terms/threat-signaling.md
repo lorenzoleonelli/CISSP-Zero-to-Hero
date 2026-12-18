@@ -9,7 +9,7 @@ aliases: []
 related_terms:
 - telemetry
 - threat
-- attack
+- ddos-attack
 - detection
 - classification
 - mitigation
@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/threat_signaling
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-15B), real-time signaling of DDoS-related telemetry and threat-handling requests and data between elements concerned with DDoS attack detection, classification, trace back, and mitigation.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-15B)
 > "Real-time signaling of DDoS-related telemetry and threat-handling requests and data between elements concerned with DDoS attack detection, classification, trace back, and mitigation."
 > Link: https://csrc.nist.gov/glossary/term/threat_signaling
@@ -41,7 +37,7 @@ Per NIST CSRC (NIST SP 1800-15B), real-time signaling of DDoS-related telemetry 
 ## Related Terms
 - [telemetry](telemetry.md)
 - [threat](threat.md)
-- [attack](attack.md)
+- [ddos-attack](ddos-attack.md)
 - [detection](detection.md)
 - [classification](classification.md)
 - [mitigation](mitigation.md)

@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/assessment_procedure
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-137A, NIST SP 800-137, NIST SP 800-53A Rev. 4, NIST SP 800-53A Rev. 5), a set of assessment objectives and an associated set of assessment methods and assessment objects.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-137A, NIST SP 800-137, NIST SP 800-53A Rev. 4, NIST SP 800-53A Rev. 5)
 > "A set of assessment objectives and an associated set of assessment methods and assessment objects."
 > Link: https://csrc.nist.gov/glossary/term/assessment_procedure

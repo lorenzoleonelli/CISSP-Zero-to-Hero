@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/on_demand_test
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90B), a type of health test that is available to be run whenever a user or a relying component requests it.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90B)
 > "A type of health test that is available to be run whenever a user or a relying component requests it."
 > Link: https://csrc.nist.gov/glossary/term/on_demand_test

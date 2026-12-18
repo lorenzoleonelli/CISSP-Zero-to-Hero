@@ -27,10 +27,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8547), providing protection against the use of compromised old keys that could be used to attack the newer derived keys still in use for integrity and confidentiality protection. Per IETF RFC 4949 (Informational / Cross-reference), see: perfect forward secrecy.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8547)
 > "Providing protection against the use of compromised old keys that could be used to attack the newer derived keys still in use for integrity and confidentiality protection."
 > Link: https://csrc.nist.gov/glossary/term/forward_secrecy

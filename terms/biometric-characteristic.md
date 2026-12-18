@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/biometric_characteristic
 ---
 
-## Summary
-Per NIST CSRC (FIPS 201-3), biological attribute of an individual from which distinctive and repeatable values can be extracted for the purpose of automated recognition. Fingerprint ridge structure and face topography are examples of biometric characteristics.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
 > "Biological attribute of an individual from which distinctive and repeatable values can be extracted for the purpose of automated recognition. Fingerprint ridge structure and face topography are examples of biometric characteristics."
 > Link: https://csrc.nist.gov/glossary/term/biometric_characteristic

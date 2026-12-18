@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/checklist_developer
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-70 Rev. 4), an individual or organization that develops and owns a checklist and submits it to the National Checklist Program.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-70 Rev. 4)
 > "An individual or organization that develops and owns a checklist and submits it to the National Checklist Program."
 > Link: https://csrc.nist.gov/glossary/term/checklist_developer

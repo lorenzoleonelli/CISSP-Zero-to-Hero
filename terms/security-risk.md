@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/security_risk
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), the effect of uncertainty on objectives pertaining to asset loss and the associated consequences.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "The effect of uncertainty on objectives pertaining to asset loss and the associated consequences."
 > Link: https://csrc.nist.gov/glossary/term/security_risk

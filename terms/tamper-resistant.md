@@ -23,10 +23,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202), a process which makes alterations to the data difficult (hard to perform), costly (expensive to perform), or both.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "A process which makes alterations to the data difficult (hard to perform), costly (expensive to perform), or both."
 > Link: https://csrc.nist.gov/glossary/term/tamper_resistant

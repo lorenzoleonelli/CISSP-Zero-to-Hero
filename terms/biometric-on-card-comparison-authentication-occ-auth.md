@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/biometric_on_card_comparison_authentication
 ---
 
-## Summary
-Per NIST CSRC (FIPS 201-3), an authentication mechanism where biometric on-card comparison (OCC) is used instead of a PIN to activate a PIV Card for authentication.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
 > "An authentication mechanism where biometric on-card comparison (OCC) is used instead of a PIN to activate a PIV Card for authentication."
 > Link: https://csrc.nist.gov/glossary/term/biometric_on_card_comparison_authentication

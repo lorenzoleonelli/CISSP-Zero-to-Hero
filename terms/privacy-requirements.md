@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/privacy_requirements
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53A Rev. 5), requirements of an organization, information program, or system that are derived from applicable laws, Executive Orders, directives, policies, standards, instructions, regulations, procedures, or organizational mission and business case needs with respect to privacy.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53A Rev. 5)
 > "Requirements of an organization, information program, or system that are derived from applicable laws, Executive Orders, directives, policies, standards, instructions, regulations, procedures, or organizational mission and business case needs with respect to privacy."
 > Link: https://csrc.nist.gov/glossary/term/privacy_requirements

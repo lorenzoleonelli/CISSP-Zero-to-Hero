@@ -34,10 +34,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/virtualization
 ---
 
-## Summary
-Per CISA, creating virtual representations of servers, storage, networks, and other physical machines. Per NIST CSRC (NIST SP 800-125, NIST SP 800-190), the simulation of the software and/or hardware upon which other software runs.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Creating virtual representations of servers, storage, networks, and other physical machines."
 > Link: https://www.cisa.gov/

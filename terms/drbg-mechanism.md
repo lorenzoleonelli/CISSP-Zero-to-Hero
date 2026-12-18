@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/drbg_mechanism
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90A Rev. 1), the portion of an RBG that includes the functions necessary to instantiate and uninstantiate the RBG, generate pseudorandom bits, (optionally) reseed the RBG and test the health of the the DRBG mechanism.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90A Rev. 1)
 > "The portion of an RBG that includes the functions necessary to instantiate and uninstantiate the RBG, generate pseudorandom bits, (optionally) reseed the RBG and test the health of the the DRBG mechanism."
 > Link: https://csrc.nist.gov/glossary/term/drbg_mechanism

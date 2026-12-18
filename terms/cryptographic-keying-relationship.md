@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cryptographic_keying_relationship
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 2 Rev.1), two or more entities share the same symmetric key.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
 > "Two or more entities share the same symmetric key."
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_keying_relationship

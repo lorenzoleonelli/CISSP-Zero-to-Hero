@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/advanced_cyber_threat
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160 Vol. 2, NIST SP 800-160 Vol. 2 Rev. 1), see advanced persistent threat.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 2, NIST SP 800-160 Vol. 2 Rev. 1)
 > "See advanced persistent threat."
 > Link: https://csrc.nist.gov/glossary/term/advanced_cyber_threat

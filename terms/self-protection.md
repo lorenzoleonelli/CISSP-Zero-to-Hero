@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/self_protection
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), the protection provided by an entity to ensure its own correct behavior and function despite adversity.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "The protection provided by an entity to ensure its own correct behavior and function despite adversity."
 > Link: https://csrc.nist.gov/glossary/term/self_protection

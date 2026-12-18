@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/identify
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56A Rev. 2, NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1), the bit string denoting the identifier associated with an entity.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56A Rev. 2, NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
 > "The bit string denoting the identifier associated with an entity."
 > Link: https://csrc.nist.gov/glossary/term/identify

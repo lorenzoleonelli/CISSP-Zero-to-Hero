@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/browsing
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), act of searching through information system storage or active content to locate or acquire information, without necessarily knowing the existence or format of information being sought.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Act of searching through information system storage or active content to locate or acquire information, without necessarily knowing the existence or format of information being sought."
 > Link: https://csrc.nist.gov/glossary/term/browsing

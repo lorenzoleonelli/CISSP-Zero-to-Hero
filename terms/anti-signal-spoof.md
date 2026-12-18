@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/anti_signal_spoof
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), result of measures used to resist attempts to achieve imitative or manipulative communications deception based on signal parameters.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Result of measures used to resist attempts to achieve imitative or manipulative communications deception based on signal parameters."
 > Link: https://csrc.nist.gov/glossary/term/anti_signal_spoof

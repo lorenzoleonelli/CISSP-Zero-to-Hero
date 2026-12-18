@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/independent_qualified_reviewer
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-70 Rev. 4), a Reviewer tasked by NIST with making a recommendation to NIST regarding public review or listing of the checklist.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-70 Rev. 4)
 > "A Reviewer tasked by NIST with making a recommendation to NIST regarding public review or listing of the checklist."
 > Link: https://csrc.nist.gov/glossary/term/independent_qualified_reviewer

@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/domain_separation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-185), for a function, a partitioning of the inputs to different application domains so that no input is assigned to more than one domain.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-185)
 > "For a function, a partitioning of the inputs to different application domains so that no input is assigned to more than one domain."
 > Link: https://csrc.nist.gov/glossary/term/domain_separation

@@ -18,7 +18,10 @@ summary: 'Per IETF RFC 4949 (Normative / Defined term), "The siting of mutually 
   (i.e., to the subscriber application systems supported by the network) -- a varied
   series of countermeasures that together provide adequate protection. However, it
   is more difficult to map the topology of networks and make certain that no path
-  exists by which an attacker could bypass all defensive layers.'
+  exists by which an attacker could bypass all defensive layers. Per Huntress, defense
+  in depth is a layered security approach that combines multiple defenses to protect
+  systems and data. Rather than relying on a single barrier, it creates several checkpoints
+  to stop attackers at different stages.'
 aliases: []
 related_terms:
 - attack
@@ -53,12 +56,11 @@ sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Normative / Defined term)
   url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: Huntress
+  ref: Huntress Cybersecurity 101
+  url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 ---
 
-## Summary
-Per IETF RFC 4949 (Normative / Defined term), "The siting of mutually supporting defense positions designed to absorb and progressively weaken attack, prevent initial observations of the whole position by the enemy, and [enable] the commander to maneuver the reserve." [JP1] Tutorial: In information systems, defense in depth means constructing a system's security architecture with layered and complementary security mechanisms and countermeasures, so that if one security mechanism is defeated, one or more other mechanisms (which are "behind" or "beneath" the first mechanism) still provide protection. This architectural concept is appealing because it aligns with traditional warfare doctrine, which applies defense in depth to physical, geospatial structures; but applying the concept to logical, cyberspace structures of computer networks is more difficult. The concept assumes that networks have a spatial or topological representation. It also assumes that there can be implemented -- from the "outer perimeter" of a network, through its various "layers" of components, to its "center" (i.e., to the subscriber application systems supported by the network) -- a varied series of countermeasures that together provide adequate protection. However, it is more difficult to map the topology of networks and make certain that no path exists by which an attacker could bypass all defensive layers.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Defense In-Depth is the approach of using multiple layers of security to guard against failure of a single security component."
 > Link: https://www.sans.org/security-resources/glossary-of-terms
@@ -82,6 +84,10 @@ Per IETF RFC 4949 (Normative / Defined term), "The siting of mutually supporting
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
 > ""The siting of mutually supporting defense positions designed to absorb and progressively weaken attack, prevent initial observations of the whole position by the enemy, and [enable] the commander to maneuver the reserve." [JP1] Tutorial: In information systems, defense in depth means constructing a system's security architecture with layered and complementary security mechanisms and countermeasures, so that if one security mechanism is defeated, one or more other mechanisms (which are "behind" or "beneath" the first mechanism) still provide protection. This architectural concept is appealing because it aligns with traditional warfare doctrine, which applies defense in depth to physical, geospatial structures; but applying the concept to logical, cyberspace structures of computer networks is more difficult. The concept assumes that networks have a spatial or topological representation. It also assumes that there can be implemented -- from the "outer perimeter" of a network, through its various "layers" of components, to its "center" (i.e., to the subscriber application systems supported by the network) -- a varied series of countermeasures that together provide adequate protection. However, it is more difficult to map the topology of networks and make certain that no path exists by which an attacker could bypass all defensive layers."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
+
+### Huntress — Huntress Cybersecurity 101
+> "Defense in depth is a layered security approach that combines multiple defenses to protect systems and data. Rather than relying on a single barrier, it creates several checkpoints to stop attackers at different stages."
+> Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
 - [attack](attack.md)

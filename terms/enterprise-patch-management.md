@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/enterprise_patch_management
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-40 Rev. 4, NIST SP 1800-31B), the process of identifying, prioritizing, acquiring, installing, and verifying the installation of patches, updates, and upgrades throughout an organization.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-40 Rev. 4, NIST SP 1800-31B)
 > "The process of identifying, prioritizing, acquiring, installing, and verifying the installation of patches, updates, and upgrades throughout an organization."
 > Link: https://csrc.nist.gov/glossary/term/enterprise_patch_management

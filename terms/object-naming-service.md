@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/object_naming_service
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-98), an inter-enterprise subsystem for the EPCglobal Network that provides network resolution services that direct EPC queries to the location where information associated with that EPC can be accessed by authorized users.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-98)
 > "An inter-enterprise subsystem for the EPCglobal Network that provides network resolution services that direct EPC queries to the location where information associated with that EPC can be accessed by authorized users."
 > Link: https://csrc.nist.gov/glossary/term/object_naming_service

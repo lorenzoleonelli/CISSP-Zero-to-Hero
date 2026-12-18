@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/closed_system
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-98), a system that is self-contained within an enterprise. Closed systems do not have an inter-enterprise subsystem.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-98)
 > "A system that is self-contained within an enterprise. Closed systems do not have an inter-enterprise subsystem."
 > Link: https://csrc.nist.gov/glossary/term/closed_system

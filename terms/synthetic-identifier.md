@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/synthetic_identifier
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7693), an identifier that is assigned to an asset in the context of some management domain.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7693)
 > "An identifier that is assigned to an asset in the context of some management domain."
 > Link: https://csrc.nist.gov/glossary/term/synthetic_identifier

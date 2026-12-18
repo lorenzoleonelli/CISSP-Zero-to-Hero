@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/enhanced_messaging_service
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-101 Rev. 1), an improved message system for GSM mobile devices allowing picture, sound, animation and text elements to be conveyed through one or more concatenated SMS messages.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1)
 > "An improved message system for GSM mobile devices allowing picture, sound, animation and text elements to be conveyed through one or more concatenated SMS messages."
 > Link: https://csrc.nist.gov/glossary/term/enhanced_messaging_service

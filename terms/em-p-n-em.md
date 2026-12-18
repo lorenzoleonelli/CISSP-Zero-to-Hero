@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/p_star_n
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38A), the last block of the plaintext, which may be a partial block.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38A)
 > "The last block of the plaintext, which may be a partial block."
 > Link: https://csrc.nist.gov/glossary/term/p_star_n

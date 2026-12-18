@@ -20,10 +20,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), storage media that require an external power supply to maintain stored information. (Compare: non-volatile media, permanent storage.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "Storage media that require an external power supply to maintain stored information. (Compare: non-volatile media, permanent storage.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

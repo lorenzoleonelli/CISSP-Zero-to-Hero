@@ -38,10 +38,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/federation_assurance_level
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-17b), a category describing the assertion protocol used by the federation to communicate authentication and attribute information (if applicable) to a relying party.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-17b)
 > "A category describing the assertion protocol used by the federation to communicate authentication and attribute information (if applicable) to a relying party."
 > Link: https://csrc.nist.gov/glossary/term/fal

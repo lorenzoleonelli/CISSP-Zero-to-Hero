@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/stateful
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8301), refers to a data representation or a process that is dependent on an external data store.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8301)
 > "Refers to a data representation or a process that is dependent on an external data store."
 > Link: https://csrc.nist.gov/glossary/term/stateful

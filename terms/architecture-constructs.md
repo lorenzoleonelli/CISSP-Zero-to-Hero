@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/architecture_constructs
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7497), design structures that can serve as the basic building blocks for a Notional Architecture.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7497)
 > "Design structures that can serve as the basic building blocks for a Notional Architecture."
 > Link: https://csrc.nist.gov/glossary/term/architecture_constructs

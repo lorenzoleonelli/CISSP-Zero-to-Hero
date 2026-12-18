@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/product_cybersecurity_capability
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8425, NIST IR 8425A), cybersecurity features or functions that computing devices provide through their own technical means (i.e., device hardware and software).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8425, NIST IR 8425A)
 > "Cybersecurity features or functions that computing devices provide through their own technical means (i.e., device hardware and software)."
 > Link: https://csrc.nist.gov/glossary/term/product_cybersecurity_capability

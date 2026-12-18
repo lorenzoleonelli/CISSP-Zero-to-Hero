@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, in Strong Star Property, a user cannot write data to higher or lower classifications levels than their own.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "In Strong Star Property, a user cannot write data to higher or lower classifications levels than their own."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

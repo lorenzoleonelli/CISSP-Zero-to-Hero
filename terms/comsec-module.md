@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/comsec_module
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), removable component that performs COMSEC functions in a telecommunications equipment or system. Rationale: The term falls under the broader term “COMSEC material”.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "Removable component that performs COMSEC functions in a telecommunications equipment or system. Rationale: The term falls under the broader term “COMSEC material”."
 > Link: https://csrc.nist.gov/glossary/term/comsec_module

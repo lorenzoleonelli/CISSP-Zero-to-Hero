@@ -19,10 +19,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, standard ACLs on Cisco routers make packet filtering decisions based on Source IP address only.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Standard ACLs on Cisco routers make packet filtering decisions based on Source IP address only."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

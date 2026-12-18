@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/model_extraction
 ---
 
-## Summary
-Per NIST CSRC (NIST AI 100-2e2025), a type of privacy attack that extracts details of the model architecture and/or parameters.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > "A type of privacy attack that extracts details of the model architecture and/or parameters."
 > Link: https://csrc.nist.gov/glossary/term/model_extraction

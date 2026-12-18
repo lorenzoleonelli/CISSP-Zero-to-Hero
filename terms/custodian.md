@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/custodian
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8301), a third-party entity that holds and safeguards a user’s private keys or digital assets on their behalf. Depending on the system, a custodian may act as an exchange and provide additional services, such as staking, lending, account recovery, or security features.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8301)
 > "A third-party entity that holds and safeguards a user’s private keys or digital assets on their behalf. Depending on the system, a custodian may act as an exchange and provide additional services, such as staking, lending, account recovery, or security features."
 > Link: https://csrc.nist.gov/glossary/term/custodian

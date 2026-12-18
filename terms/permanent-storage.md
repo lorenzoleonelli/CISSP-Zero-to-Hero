@@ -16,10 +16,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), non-volatile media that, once written into, can never be completely erased.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "Non-volatile media that, once written into, can never be completely erased."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

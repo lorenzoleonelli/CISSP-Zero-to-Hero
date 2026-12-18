@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_wrap_algorithm
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38F), a deterministic, symmetric-key authenticated-encryption algorithm that is intended for the protection of cryptographic keys. Consists of two functions: authenticated encryption and authenticated decryption.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38F)
 > "A deterministic, symmetric-key authenticated-encryption algorithm that is intended for the protection of cryptographic keys. Consists of two functions: authenticated encryption and authenticated decryption."
 > Link: https://csrc.nist.gov/glossary/term/key_wrap_algorithm

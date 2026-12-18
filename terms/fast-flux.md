@@ -17,10 +17,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, protection method used by botnets consisting of a continuous and fast change of the DNS records for a domain name through different IP addresses.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Protection method used by botnets consisting of a continuous and fast change of the DNS records for a domain name through different IP addresses."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

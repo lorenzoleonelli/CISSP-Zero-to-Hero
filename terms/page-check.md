@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/page_check
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), the verification of the presence of each required page in a physical publication.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "The verification of the presence of each required page in a physical publication."
 > Link: https://csrc.nist.gov/glossary/term/page_check

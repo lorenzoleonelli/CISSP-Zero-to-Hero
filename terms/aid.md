@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/aid
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-73-4), a globally unique identifier of a card application as defined in ISO/IEC 7816-4.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-73-4)
 > "A globally unique identifier of a card application as defined in ISO/IEC 7816-4."
 > Link: https://csrc.nist.gov/glossary/term/aid

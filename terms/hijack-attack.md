@@ -28,10 +28,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, a form of active wiretapping in which the attacker seizes control of a previously established communication association. Per IETF RFC 4949 (Informational / Cross-reference), a form of active wiretapping in which the attacker seizes control of a previously established communication association. (See: man-in-the-middle attack, pagejacking, piggyback attack.).
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A form of active wiretapping in which the attacker seizes control of a previously established communication association."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

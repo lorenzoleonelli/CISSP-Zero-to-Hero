@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/risk_optimization
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8286B-upd1), a risk-related process to minimize negative and maximize positive consequences and their respective probabilities; risk optimization depends on risk criteria, including costs and legal requirements.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8286B-upd1)
 > "A risk-related process to minimize negative and maximize positive consequences and their respective probabilities; risk optimization depends on risk criteria, including costs and legal requirements."
 > Link: https://csrc.nist.gov/glossary/term/risk_optimization

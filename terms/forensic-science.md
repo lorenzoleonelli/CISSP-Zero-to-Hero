@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/forensic_science
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-86), the application of science to the law.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
 > "The application of science to the law."
 > Link: https://csrc.nist.gov/glossary/term/forensic_science

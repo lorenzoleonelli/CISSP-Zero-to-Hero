@@ -59,10 +59,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, a block cipher encrypts one block of data at a time. Per NIST CSRC (FIPS 197), a family of permutations of blocks that is parameterized by the key. Per IETF RFC 4949 (Informational / Cross-reference), an encryption algorithm that breaks plain text into fixed-size segments and uses the same key to transform each plaintext segment into a fixed-size segment of cipher text. Examples: AES, Blowfish, DEA, IDEA, RC2, and SKIPJACK. (See: block, mode. Compare: stream cipher.) Tutorial: A block cipher can be adapted to have a different external interface, such as that of a stream cipher, by using a mode of cryptographic operation to package the basic algorithm. (See: CBC, CCM, CFB, CMAC, CTR, DEA, ECB, OFB.).
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A block cipher encrypts one block of data at a time."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

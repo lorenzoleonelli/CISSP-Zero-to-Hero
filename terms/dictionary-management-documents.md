@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/dictionary_management_documents
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7697), a set of documentation that captures the rules and processes specific to a CPE dictionary.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7697)
 > "A set of documentation that captures the rules and processes specific to a CPE dictionary."
 > Link: https://csrc.nist.gov/glossary/term/dictionary_management_documents

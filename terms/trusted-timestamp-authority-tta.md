@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/tta
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-102, NIST SP 800-89), an entity that is trusted to provide accurate time information.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-102, NIST SP 800-89)
 > "An entity that is trusted to provide accurate time information."
 > Link: https://csrc.nist.gov/glossary/term/trusted_timestamp_authority

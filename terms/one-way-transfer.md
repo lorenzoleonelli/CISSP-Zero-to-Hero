@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/one_way_transfer
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), permitting the flow of data to move in one direction only.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "Permitting the flow of data to move in one direction only."
 > Link: https://csrc.nist.gov/glossary/term/one_way_transfer

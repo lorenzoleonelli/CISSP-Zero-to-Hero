@@ -24,10 +24,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per CISA, an actual assault perpetrated by an intentional threat source that attempts to alter a system, its resources, its data, or its operations. Per IETF RFC 4949 (Informational / Cross-reference), see: secondary definition under "attack".
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "An actual assault perpetrated by an intentional threat source that attempts to alter a system, its resources, its data, or its operations."
 > Link: https://www.cisa.gov/

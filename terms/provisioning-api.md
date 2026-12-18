@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/provisioning_api
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4), a protected API that allows an RP to access identity attributes for multiple subscribers for the purposes of provisioning and managing RP subscriber accounts.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
 > "A protected API that allows an RP to access identity attributes for multiple subscribers for the purposes of provisioning and managing RP subscriber accounts."
 > Link: https://csrc.nist.gov/glossary/term/provisioning_api

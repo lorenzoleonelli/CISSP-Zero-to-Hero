@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/federated_identifier
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4), the combination of a subject identifier within an assertion and an identifier for the IdP that issued that assertion. When combined, these pieces of information uniquely identify the subscriber in the context of a federation transaction.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
 > "The combination of a subject identifier within an assertion and an identifier for the IdP that issued that assertion. When combined, these pieces of information uniquely identify the subscriber in the context of a federation transaction."
 > Link: https://csrc.nist.gov/glossary/term/federated_identifier

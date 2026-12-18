@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/media_library
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-128), stores, protects, and controls all authorized versions of media CIs.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-128)
 > "Stores, protects, and controls all authorized versions of media CIs."
 > Link: https://csrc.nist.gov/glossary/term/media_library

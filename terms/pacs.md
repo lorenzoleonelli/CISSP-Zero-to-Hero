@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/pacs
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53 Rev. 4), an automated system that manages the passage of people or assets through an opening(s) in a secure perimeter(s) based on a set of authorization rules.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
 > "An automated system that manages the passage of people or assets through an opening(s) in a secure perimeter(s) based on a set of authorization rules."
 > Link: https://csrc.nist.gov/glossary/term/pacs

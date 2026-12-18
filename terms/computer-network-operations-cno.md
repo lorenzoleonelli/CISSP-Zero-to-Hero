@@ -32,10 +32,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/computer_network_operations
 ---
 
-## Summary
-Per CISA, deliberate actions to leverage, optimize, or deny digitized information and networks across military, intelligence, and enterprise environments. Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), the employment of cyberspace capabilities where the primary purpose is to achieve objectives in or through cyberspace.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Deliberate actions to leverage, optimize, or deny digitized information and networks across military, intelligence, and enterprise environments."
 > Link: https://www.cisa.gov/

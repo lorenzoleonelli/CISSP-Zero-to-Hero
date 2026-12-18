@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/efficient_algorithm
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-227), an algorithm whose running time is practical for the relevant security strength.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-227)
 > "An algorithm whose running time is practical for the relevant security strength."
 > Link: https://csrc.nist.gov/glossary/term/efficient_algorithm

@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/rotate
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C), the process of renewing a certificate in conjunction with a rekey, followed by the process of replacing the existing certificate with the new certificate.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C)
 > "The process of renewing a certificate in conjunction with a rekey, followed by the process of replacing the existing certificate with the new certificate."
 > Link: https://csrc.nist.gov/glossary/term/rotate

@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/unbind
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7695), to deterministically transform a binding into its logical-form construct.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7695)
 > "To deterministically transform a binding into its logical-form construct."
 > Link: https://csrc.nist.gov/glossary/term/unbind

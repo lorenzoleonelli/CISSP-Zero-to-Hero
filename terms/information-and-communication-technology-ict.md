@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ict
 ---
 
-## Summary
-Per CISA, an umbrella term that covers all devices, networking components, applications, and systems that allow people and organizations to access, store, transmit, and manipulate information digitally. Per NIST CSRC (NIST SP 800-161r1-upd1), encompasses the capture, storage, retrieval, processing, display, representation, presentation, organization, management, security, transfer, and interchange of data and information.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "An umbrella term that covers all devices, networking components, applications, and systems that allow people and organizations to access, store, transmit, and manipulate information digitally."
 > Link: https://www.cisa.gov/

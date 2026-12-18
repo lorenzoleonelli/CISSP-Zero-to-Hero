@@ -32,10 +32,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (FIPS 201, FIPS 201-3), an online protocol used to determine the status of a public key certificate. Per IETF RFC 4949 (Informational / Cross-reference), see: Online Certificate Status Protocol.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 201, FIPS 201-3)
 > "An online protocol used to determine the status of a public key certificate."
 > Link: https://csrc.nist.gov/glossary/term/online_certificate_status_protocol

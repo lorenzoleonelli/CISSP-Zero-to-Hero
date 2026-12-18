@@ -39,10 +39,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), restrictive label applied to classified or unclassified information to limit access. Per IETF RFC 4949 (Informational / Cross-reference), a grouping of sensitive information items to which a non- hierarchical restrictive security label is applied to increase protection of the data. (See: formal access approval. Compare: compartment, classification.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "Restrictive label applied to classified or unclassified information to limit access."
 > Link: https://csrc.nist.gov/glossary/term/category

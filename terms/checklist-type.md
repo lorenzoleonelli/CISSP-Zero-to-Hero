@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/checklist_type
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-70 Rev. 4), the type of checklist, such as Compliance, Vulnerability, and Specialized.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-70 Rev. 4)
 > "The type of checklist, such as Compliance, Vulnerability, and Specialized."
 > Link: https://csrc.nist.gov/glossary/term/checklist_type

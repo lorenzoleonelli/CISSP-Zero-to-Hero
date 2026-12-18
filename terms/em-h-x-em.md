@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/hx
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-133), a cryptographic hash function with x as an input.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-133)
 > "A cryptographic hash function with x as an input."
 > Link: https://csrc.nist.gov/glossary/term/hx

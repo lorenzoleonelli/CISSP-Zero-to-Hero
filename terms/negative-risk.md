@@ -66,10 +66,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/negative_risk
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-30B), any circumstance or event with the potential to adversely impact organizational operations and assets, individuals, other organizations, or the Nation through an information system via unauthorized access, destruction, disclosure, or modification of information, and/or denial of service.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-30B)
 > "Any circumstance or event with the potential to adversely impact organizational operations and assets, individuals, other organizations, or the Nation through an information system via unauthorized access, destruction, disclosure, or modification of information, and/or denial of service."
 > Link: https://csrc.nist.gov/glossary/term/negative_risk

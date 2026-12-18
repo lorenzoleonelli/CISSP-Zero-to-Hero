@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/feature_set
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-168), the set of all features associated with a single artifact is its feature set. Each algorithm must include a criteria by which candidate features are selected for inclusion in this set. For example, an algorithm might select all the (byte, offset) pairs produced by reading every 16th byte in the artifact.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-168)
 > "The set of all features associated with a single artifact is its feature set. Each algorithm must include a criteria by which candidate features are selected for inclusion in this set. For example, an algorithm might select all the (byte, offset) pairs produced by reading every 16th byte in the artifact."
 > Link: https://csrc.nist.gov/glossary/term/feature_set

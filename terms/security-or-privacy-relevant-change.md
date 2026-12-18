@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/security_or_privacy_relevant_change
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), any change to a system's configuration, environment, information content, functionality, or users which has the potential to change the risk imposed upon its continued operations.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "Any change to a system's configuration, environment, information content, functionality, or users which has the potential to change the risk imposed upon its continued operations."
 > Link: https://csrc.nist.gov/glossary/term/security_or_privacy_relevant_change

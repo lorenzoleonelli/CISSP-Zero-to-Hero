@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/general_purpose_idp
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4), an IdP that is housed and executed separately from a subscriber’s device (e.g., a remote service). Often, a general-purpose IdP will be capable of representing multiple subscribers.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
 > "An IdP that is housed and executed separately from a subscriber’s device (e.g., a remote service). Often, a general-purpose IdP will be capable of representing multiple subscribers."
 > Link: https://csrc.nist.gov/glossary/term/general_purpose_idp

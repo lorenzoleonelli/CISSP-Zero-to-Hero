@@ -23,10 +23,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, criminal activities carried out using computers, networks, or digital systems. This includes fraud, identity theft, ransomware attacks, phishing, and other cyber-enabled or cyber-dependent crimes.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Criminal activities carried out using computers, networks, or digital systems. This includes fraud, identity theft, ransomware attacks, phishing, and other cyber-enabled or cyber-dependent crimes."
 > Link: https://www.cisa.gov/

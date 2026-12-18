@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/capture
 ---
 
-## Summary
-Per NIST CSRC (FIPS 201-3), series of actions undertaken to obtain and record, in a retrievable form, signals of biometric characteristics directly from individuals.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
 > "Series of actions undertaken to obtain and record, in a retrievable form, signals of biometric characteristics directly from individuals."
 > Link: https://csrc.nist.gov/glossary/term/capture

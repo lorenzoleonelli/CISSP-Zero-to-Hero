@@ -36,10 +36,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/common_control
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-137, NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39, NISTIR 8170), a security control that is inherited by one or more organizational information systems.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-137, NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39, NISTIR 8170)
 > "A security control that is inherited by one or more organizational information systems."
 > Link: https://csrc.nist.gov/glossary/term/common_control

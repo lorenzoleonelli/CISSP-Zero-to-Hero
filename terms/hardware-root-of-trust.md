@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/hardware_root_of_trust
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-19B), an inherently trusted combination of hardware and firmware that maintains the integrity of information.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-19B)
 > "An inherently trusted combination of hardware and firmware that maintains the integrity of information."
 > Link: https://csrc.nist.gov/glossary/term/hardware_root_of_trust

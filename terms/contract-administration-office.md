@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/contract_administration_office
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-161), an office that performs— (1) Assigned post-award functions related to the administration of contracts; and (2) Assigned pre-award functions.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-161)
 > "An office that performs— (1) Assigned post-award functions related to the administration of contracts; and (2) Assigned pre-award functions."
 > Link: https://csrc.nist.gov/glossary/term/contract_administration_office

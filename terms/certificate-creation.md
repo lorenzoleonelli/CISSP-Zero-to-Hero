@@ -19,10 +19,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), the act or process by which a CA sets the values of a digital certificate's data fields and signs it. (See: issue.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "The act or process by which a CA sets the values of a digital certificate's data fields and signs it. (See: issue.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

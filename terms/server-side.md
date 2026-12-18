@@ -18,10 +18,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, refers to operations, calculations, and data processing that happen on a remote web server rather than on a user's local device or web browser.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Refers to operations, calculations, and data processing that happen on a remote web server rather than on a user's local device or web browser."
 > Link: https://www.cisa.gov/

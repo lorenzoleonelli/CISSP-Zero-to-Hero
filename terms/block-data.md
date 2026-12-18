@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/block_data
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202), the portion of a block that contains a set of validated transactions and ledger events.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "The portion of a block that contains a set of validated transactions and ledger events."
 > Link: https://csrc.nist.gov/glossary/term/block_data

@@ -28,10 +28,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/self_supervised_learning
 ---
 
-## Summary
-Per NIST CSRC (NIST AI 100-2e2025), a type of machine learning that relies on generating implicit la­bels from unstructured data rather than relying on explicit, human-created labels. Self-supervised learning tasks are constructed to allow the true labels to be automatically inferred from the training data (enabling the use of large-scale training data) and to require models to capture essential features or relationships within the data to solve them. For example, a common self-supervised learning task is providing a model with partial data with the task to accurately generate the re­mainder.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > "A type of machine learning that relies on generating implicit la­bels from unstructured data rather than relying on explicit, human-created labels. Self-supervised learning tasks are constructed to allow the true labels to be automatically inferred from the training data (enabling the use of large-scale training data) and to require models to capture essential features or relationships within the data to solve them. For example, a common self-supervised learning task is providing a model with partial data with the task to accurately generate the re­mainder."
 > Link: https://csrc.nist.gov/glossary/term/self_supervised_learning

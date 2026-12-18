@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/dvd
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-88 Rev. 1), a Digital Video Disc (DVD) has the same shape and size as a CD, but with a higher density that gives the option for data to be double-sided and/or double-layered.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-88 Rev. 1)
 > "A Digital Video Disc (DVD) has the same shape and size as a CD, but with a higher density that gives the option for data to be double-sided and/or double-layered."
 > Link: https://csrc.nist.gov/glossary/term/dvd

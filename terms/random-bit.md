@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/random_bit
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-106), a bit for which an attacker has exactly a 50% probability of success of guessing the value of the bit as either zero or one.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-106)
 > "A bit for which an attacker has exactly a 50% probability of success of guessing the value of the bit as either zero or one."
 > Link: https://csrc.nist.gov/glossary/term/random_bit

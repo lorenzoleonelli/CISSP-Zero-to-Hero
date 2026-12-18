@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, chain of Custody is the important application of the Federal rules of evidence and its handling.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Chain of Custody is the important application of the Federal rules of evidence and its handling."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

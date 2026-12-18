@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/privacy_risk_assessment
 ---
 
-## Summary
-Per NIST CSRC (NIST Privacy Framework Version 1.0), a privacy risk management sub-process for identifying and evaluating specific privacy risks.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST Privacy Framework Version 1.0)
 > "A privacy risk management sub-process for identifying and evaluating specific privacy risks."
 > Link: https://csrc.nist.gov/glossary/term/privacy_risk_assessment

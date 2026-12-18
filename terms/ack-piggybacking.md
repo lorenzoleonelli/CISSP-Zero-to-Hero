@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, aCK piggybacking is the practice of sending an ACK inside another packet going to the same destination.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "ACK piggybacking is the practice of sending an ACK inside another packet going to the same destination."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

@@ -25,10 +25,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, hindrance of system operation by placing excess burden on the performance capabilities of a system component. Per IETF RFC 4949 (Informational / Cross-reference), /threat action/ See: secondary definition under "obstruction".
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Hindrance of system operation by placing excess burden on the performance capabilities of a system component."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

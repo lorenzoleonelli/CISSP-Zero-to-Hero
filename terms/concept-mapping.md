@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/concept_mapping
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8477), an indication that one concept is related to another concept.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8477)
 > "An indication that one concept is related to another concept."
 > Link: https://csrc.nist.gov/glossary/term/concept_mapping

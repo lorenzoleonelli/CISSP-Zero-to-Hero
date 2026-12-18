@@ -12,6 +12,7 @@ related_terms:
 - negative-control-security
 - information
 - backup
+- security-posture
 - share
 - information-system
 review_status: needs_review
@@ -34,10 +35,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/reciprocity
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-175A), the mutual agreement among participating organizations to accept each other’s security assessments in order to reuse information-system resources and/or to accept each other’s assessed security posture in order to share information.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-175A)
 > "The mutual agreement among participating organizations to accept each other’s security assessments in order to reuse information-system resources and/or to accept each other’s assessed security posture in order to share information."
 > Link: https://csrc.nist.gov/glossary/term/reciprocity
@@ -59,5 +56,6 @@ Per NIST CSRC (NIST SP 800-175A), the mutual agreement among participating organ
 - [negative-control-security](negative-control-security.md)
 - [information](information.md)
 - [backup](backup.md)
+- [security-posture](security-posture.md)
 - [share](share.md)
 - [information-system](information-system.md)

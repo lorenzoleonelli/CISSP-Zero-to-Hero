@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/point_to_point_cross_domain_solution
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), a CDS purchased, implemented, and managed within the authorization boundary of the organization's own network. A point-to-point CDS is unable to use an ECDSP.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "A CDS purchased, implemented, and managed within the authorization boundary of the organization's own network. A point-to-point CDS is unable to use an ECDSP."
 > Link: https://csrc.nist.gov/glossary/term/point_to_point_cross_domain_solution

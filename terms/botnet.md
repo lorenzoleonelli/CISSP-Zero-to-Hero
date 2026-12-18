@@ -11,7 +11,11 @@ summary: Per SANS, a botnet is a large number of compromised computers that are 
   (NIST SP 1800-15B, NIST SP 1800-15C), the word “botnet” is formed from the words
   “robot” and ”network.” Cyber criminals use special Trojan viruses to breach the security of
   several users’ computers, take control of each computer, and organize all the infected
-  machines into a network of “bots” that the criminal can remotely manage.
+  machines into a network of “bots” that the criminal can remotely manage. Per Huntress,
+  a botnet is a collection of computers compromised by malicious code used to run
+  a remote control agent, granting an attacker the ability to take advantage of system
+  resources. Typically used for DDOS attacks, hosting false web services, or transmitting
+  spam.
 aliases: []
 related_terms:
 - metadata-compromised
@@ -21,7 +25,7 @@ related_terms:
 - internet
 - malware
 - data-theft
-- cyber
+- cyber-criminals
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -35,12 +39,11 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 1800-15B, NIST SP 1800-15C)
   url: https://csrc.nist.gov/glossary/term/botnet
+- name: Huntress
+  ref: Huntress Cybersecurity 101
+  url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 ---
 
-## Summary
-Per SANS, a botnet is a large number of compromised computers that are used to create and send spam or viruses or flood a network with messages as a denial of service attack. Per CISA, a botnet is a network of hijacked, internet-connected devices (computers, smartphones, IoT) infected with malware and controlled by a "bot-herder" to perform malicious tasks remotely. Used for DDoS attacks, spam, and data theft, they operate silently, often causing slow performance. Per NIST CSRC (NIST SP 1800-15B, NIST SP 1800-15C), the word “botnet” is formed from the words “robot” and ”network.” Cyber criminals use special Trojan viruses to breach the security of several users’ computers, take control of each computer, and organize all the infected machines into a network of “bots” that the criminal can remotely manage.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A botnet is a large number of compromised computers that are used to create and send spam or viruses or flood a network with messages as a denial of service attack."
 > Link: https://www.sans.org/security-resources/glossary-of-terms
@@ -53,6 +56,10 @@ Per SANS, a botnet is a large number of compromised computers that are used to c
 > "The word “botnet” is formed from the words “robot” and ”network.” Cyber criminals use special Trojan viruses to breach the security of several users’ computers, take control of each computer, and organize all the infected machines into a network of “bots” that the criminal can remotely manage."
 > Link: https://csrc.nist.gov/glossary/term/botnet
 
+### Huntress — Huntress Cybersecurity 101
+> "A botnet is a collection of computers compromised by malicious code used to run a remote control agent, granting an attacker the ability to take advantage of system resources. Typically used for DDOS attacks, hosting false web services, or transmitting spam."
+> Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
+
 ## Related Terms
 - [metadata-compromised](metadata-compromised.md)
 - [network](network.md)
@@ -61,4 +68,4 @@ Per SANS, a botnet is a large number of compromised computers that are used to c
 - [internet](internet.md)
 - [malware](malware.md)
 - [data-theft](data-theft.md)
-- [cyber](cyber.md)
+- [cyber-criminals](cyber-criminals.md)

@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/secure_association_key
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), the secret key used by a MACsec Secure Association (SA).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "The secret key used by a MACsec Secure Association (SA)."
 > Link: https://csrc.nist.gov/glossary/term/secure_association_key

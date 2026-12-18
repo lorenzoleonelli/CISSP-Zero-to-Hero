@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/generation_encryption
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38C), the process of CCM in which a MAC is generated on the payload and the associated data, and encryption is applied to the payload and the MAC.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38C)
 > "The process of CCM in which a MAC is generated on the payload and the associated data, and encryption is applied to the payload and the MAC."
 > Link: https://csrc.nist.gov/glossary/term/generation_encryption

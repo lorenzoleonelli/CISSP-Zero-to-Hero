@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/csf_core
 ---
 
-## Summary
-Per NIST CSRC (NIST Cybersecurity Framework 2.0), a taxonomy of high-level cybersecurity outcomes that can help any organization manage its cybersecurity risks. Its components are a hierarchy of Functions, Categories, and Subcategories that detail each outcome.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST Cybersecurity Framework 2.0)
 > "A taxonomy of high-level cybersecurity outcomes that can help any organization manage its cybersecurity risks. Its components are a hierarchy of Functions, Categories, and Subcategories that detail each outcome."
 > Link: https://csrc.nist.gov/glossary/term/csf_core

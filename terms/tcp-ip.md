@@ -6,7 +6,10 @@ summary: Per SANS, a synonym for "Internet Protocol Suite;" in which the Transmi
   Control Protocol and the Internet Protocol are important parts. TCP/IP is the basic
   communication language or protocol of the Internet. It can also be used as a communications
   protocol in a private network (either an Intranet or an Extranet). Per IETF RFC
-  4949 (Informational / Cross-reference), synonym for "Internet Protocol Suite".
+  4949 (Informational / Cross-reference), synonym for "Internet Protocol Suite". Per
+  Huntress, tCP/IP (Transmission Control Protocol and Internet Protocol) is a set
+  of standardized rules that allow devices to connect and exchange data on a network
+  (aka, it’s what powers the internet).
 aliases: []
 related_terms:
 - internet-protocol-suite-ips
@@ -27,12 +30,11 @@ sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Informational / Cross-reference)
   url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: Huntress
+  ref: Huntress Cybersecurity 101
+  url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 ---
 
-## Summary
-Per SANS, a synonym for "Internet Protocol Suite;" in which the Transmission Control Protocol and the Internet Protocol are important parts. TCP/IP is the basic communication language or protocol of the Internet. It can also be used as a communications protocol in a private network (either an Intranet or an Extranet). Per IETF RFC 4949 (Informational / Cross-reference), synonym for "Internet Protocol Suite".
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A synonym for "Internet Protocol Suite;" in which the Transmission Control Protocol and the Internet Protocol are important parts. TCP/IP is the basic communication language or protocol of the Internet. It can also be used as a communications protocol in a private network (either an Intranet or an Extranet)."
 > Link: https://www.sans.org/security-resources/glossary-of-terms
@@ -40,6 +42,10 @@ Per SANS, a synonym for "Internet Protocol Suite;" in which the Transmission Con
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "Synonym for "Internet Protocol Suite"."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
+
+### Huntress — Huntress Cybersecurity 101
+> "TCP/IP (Transmission Control Protocol and Internet Protocol) is a set of standardized rules that allow devices to connect and exchange data on a network (aka, it’s what powers the internet)."
+> Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
 - [internet-protocol-suite-ips](internet-protocol-suite-ips.md)

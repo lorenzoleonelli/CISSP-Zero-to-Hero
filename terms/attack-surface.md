@@ -40,10 +40,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/attack_surface
 ---
 
-## Summary
-Per CISA, attack Surface is the total sum of all vulnerabilities, entry points, and pathways - digital, physical, and human - that an unauthorized user can exploit to enter, steal data from, or disrupt an organization's systems. It includes everything from websites, servers, and APIs to employee devices, shadow IT, and social engineering risks. Per NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1), the set of points on the boundary of a system, a system element, or an environment where an attacker can try to enter, cause an effect on, or extract data from.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Attack Surface is the total sum of all vulnerabilities, entry points, and pathways - digital, physical, and human - that an unauthorized user can exploit to enter, steal data from, or disrupt an organization's systems. It includes everything from websites, servers, and APIs to employee devices, shadow IT, and social engineering risks."
 > Link: https://www.cisa.gov/

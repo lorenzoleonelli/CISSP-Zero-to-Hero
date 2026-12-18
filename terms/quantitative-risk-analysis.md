@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/quantitative_risk_analysis
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8286), a method for risk analysis where numerical values are assigned to both impact and likelihood based on statistical probabilities and monetarized valuation of loss or gain.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8286)
 > "A method for risk analysis where numerical values are assigned to both impact and likelihood based on statistical probabilities and monetarized valuation of loss or gain."
 > Link: https://csrc.nist.gov/glossary/term/quantitative_risk_analysis

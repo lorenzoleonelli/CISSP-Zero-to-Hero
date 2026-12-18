@@ -19,10 +19,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, an address used to broadcast a datagram to all hosts on a given network using UDP or ICMP protocol.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "An address used to broadcast a datagram to all hosts on a given network using UDP or ICMP protocol."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

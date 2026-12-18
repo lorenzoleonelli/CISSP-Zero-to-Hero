@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/security_design_order_of_precedence
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), a design approach for minimizing the design basis for loss potential and using architectural features to provide structure for implementing engineered security features and devices.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "A design approach for minimizing the design basis for loss potential and using architectural features to provide structure for implementing engineered security features and devices."
 > Link: https://csrc.nist.gov/glossary/term/security_design_order_of_precedence

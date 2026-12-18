@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/short_message_service
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-101 Rev. 1), a cellular network facility that allows users to send and receive text messages of up to 160 alphanumeric characters on their handset.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1)
 > "A cellular network facility that allows users to send and receive text messages of up to 160 alphanumeric characters on their handset."
 > Link: https://csrc.nist.gov/glossary/term/short_message_service

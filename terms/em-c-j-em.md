@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/c_pound_sub_i
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38A), the jth ciphertext segment.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38A)
 > "The jth ciphertext segment."
 > Link: https://csrc.nist.gov/glossary/term/c_pound_sub_i

@@ -78,10 +78,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/non_repudiation
 ---
 
-## Summary
-Per SANS, non-repudiation is the ability for a system to prove that a specific user and only that specific user sent a message and that it hasn't been modified. Per CISA, a property achieved through cryptographic methods to protect against an individual or entity falsely denying having performed a particular action related to data. Provides the capability to determine whether a given individual took a particular action such as creating information, sending a message, approving information, and receiving a message. Per NIST CSRC (FIPS 186-5), a service that is used to provide assurance of the integrity and origin of data in such a way that the integrity and origin can be verified and validated by a third party as having originated from a specific entity in possession of the private key (i.e., the signatory).
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Non-repudiation is the ability for a system to prove that a specific user and only that specific user sent a message and that it hasn't been modified."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

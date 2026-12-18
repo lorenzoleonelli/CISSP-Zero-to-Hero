@@ -46,10 +46,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/critical_infrastructure
 ---
 
-## Summary
-Per CISA, the systems and assets, whether physical or virtual, so vital to society that the incapacity or destruction of such may have a debilitating impact on the security, economy, public health or safety, environment, or any combination of these matters. Per NIST CSRC (NIST SP 800-175A), the essential services that support a society and serve as the backbone for the society's economy, security and health.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The systems and assets, whether physical or virtual, so vital to society that the incapacity or destruction of such may have a debilitating impact on the security, economy, public health or safety, environment, or any combination of these matters."
 > Link: https://www.cisa.gov/

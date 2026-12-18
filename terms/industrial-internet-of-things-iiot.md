@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/industrial_internet_of_things
 ---
 
-## Summary
-Per CISA, the collection of sensors, instruments and autonomous devices connected through the internet to industrial applications.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The collection of sensors, instruments and autonomous devices connected through the internet to industrial applications."
 > Link: https://www.cisa.gov/

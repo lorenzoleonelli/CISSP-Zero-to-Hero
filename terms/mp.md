@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/mp
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-162), a policy about policies, or policy for managing policies, such as assignment of priorities and resolution of conflicts between digital policies or other metapolicies.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-162)
 > "A policy about policies, or policy for managing policies, such as assignment of priorities and resolution of conflicts between digital policies or other metapolicies."
 > Link: https://csrc.nist.gov/glossary/term/mp

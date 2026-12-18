@@ -24,10 +24,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), a 16-bit field that specifies a security level value in the security option (option type 130) of version 4 IP's datagram header format. Deprecated Abbreviation: IDOCs SHOULD NOT use the abbreviation "S field", which is potentially ambiguous.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "A 16-bit field that specifies a security level value in the security option (option type 130) of version 4 IP's datagram header format. Deprecated Abbreviation: IDOCs SHOULD NOT use the abbreviation "S field", which is potentially ambiguous."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

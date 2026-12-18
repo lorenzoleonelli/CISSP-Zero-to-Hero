@@ -17,10 +17,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, the process of collecting, analyzing, and preserving digital evidence to investigate cybercrimes and other incidents.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The process of collecting, analyzing, and preserving digital evidence to investigate cybercrimes and other incidents."
 > Link: https://www.cisa.gov/

@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cryptographic_checksum
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-175B Rev. 1), a mathematical value created using a cryptographic algorithm that is assigned to data and later used to test the data to verify that the data has not changed.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-175B Rev. 1)
 > "A mathematical value created using a cryptographic algorithm that is assigned to data and later used to test the data to verify that the data has not changed."
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_checksum

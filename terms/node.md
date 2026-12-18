@@ -26,10 +26,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202), an individual system within the blockchain network. Per IETF RFC 4949 (Informational / Cross-reference), a collection of related subsystems located on one or more computer platforms at a single site. (See: site.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "An individual system within the blockchain network."
 > Link: https://csrc.nist.gov/glossary/term/node

@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/p_value
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-22 Rev. 1a), the probability (under the null hypothesis of randomness) that the chosen test statistic will assume values that are equal to or worse than the observed test statistic value when considering the null hypothesis. The P-valueis frequently called the “tail probability.”.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "The probability (under the null hypothesis of randomness) that the chosen test statistic will assume values that are equal to or worse than the observed test statistic value when considering the null hypothesis. The P-valueis frequently called the “tail probability.”"
 > Link: https://csrc.nist.gov/glossary/term/p_value

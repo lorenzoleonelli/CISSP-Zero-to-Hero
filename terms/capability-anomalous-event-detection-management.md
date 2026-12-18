@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/capability_anomalous_event_detection_management
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8011 Vol. 1), an ISCM capability that identifies routine and unexpected events that can compromise security within a time frame that prevents or reduces the impact (i.e., consequences) of the events to the extent possible.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
 > "An ISCM capability that identifies routine and unexpected events that can compromise security within a time frame that prevents or reduces the impact (i.e., consequences) of the events to the extent possible."
 > Link: https://csrc.nist.gov/glossary/term/capability_anomalous_event_detection_management

@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/formatting_function
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38C), the function that transforms the payload, associated data, and nonce into a sequence of complete blocks.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38C)
 > "The function that transforms the payload, associated data, and nonce into a sequence of complete blocks."
 > Link: https://csrc.nist.gov/glossary/term/formatting_function

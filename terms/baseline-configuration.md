@@ -38,10 +38,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/baseline_configuration
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-172A), a documented set of specifications for a system or a configuration item within a system that has been formally reviewed and agreed on at a given point in time and which can only be changed through change control procedures.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-172A)
 > "A documented set of specifications for a system or a configuration item within a system that has been formally reviewed and agreed on at a given point in time and which can only be changed through change control procedures."
 > Link: https://csrc.nist.gov/glossary/term/baseline_configuration

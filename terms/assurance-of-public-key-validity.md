@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/assurance_of_public_key_validity
 ---
 
-## Summary
-Per NIST CSRC (FIPS 186-5), confidence that the public key is arithmetically correct.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 186-5)
 > "Confidence that the public key is arithmetically correct."
 > Link: https://csrc.nist.gov/glossary/term/assurance_of_public_key_validity

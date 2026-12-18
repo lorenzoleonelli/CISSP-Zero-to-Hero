@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/on_demand_self_service
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-145), a consumer can unilaterally provision computing capabilities, such as server time and network storage, as needed automatically without requiring human interaction with each service provider.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-145)
 > "A consumer can unilaterally provision computing capabilities, such as server time and network storage, as needed automatically without requiring human interaction with each service provider."
 > Link: https://csrc.nist.gov/glossary/term/on_demand_self_service

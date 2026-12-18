@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/forensically_clean
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-86), digital media that is completely wiped of all data, including nonessential and residual data, scanned for malware, and verified before use.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
 > "Digital media that is completely wiped of all data, including nonessential and residual data, scanned for malware, and verified before use."
 > Link: https://csrc.nist.gov/glossary/term/forensically_clean

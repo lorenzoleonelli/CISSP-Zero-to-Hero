@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/pnt_source
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8323, NIST IR 8323r1), a PNT system component that is used to produce a PNT solution. Examples include GNSS receivers, networked and local clocks, inertial navigation systems (INS), and timing services provided over a wired or wireless connection.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8323, NIST IR 8323r1)
 > "A PNT system component that is used to produce a PNT solution. Examples include GNSS receivers, networked and local clocks, inertial navigation systems (INS), and timing services provided over a wired or wireless connection."
 > Link: https://csrc.nist.gov/glossary/term/pnt_source

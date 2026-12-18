@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/service_composition
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-95), aggregation of multiple small services into larger services.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-95)
 > "Aggregation of multiple small services into larger services."
 > Link: https://csrc.nist.gov/glossary/term/service_composition

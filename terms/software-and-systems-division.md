@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/software_and_systems_division
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-88 Rev. 1), a Solid State Drive (SSD) is a storage device that uses solid state memory to store persistent data.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-88 Rev. 1)
 > "A Solid State Drive (SSD) is a storage device that uses solid state memory to store persistent data."
 > Link: https://csrc.nist.gov/glossary/term/software_and_systems_division

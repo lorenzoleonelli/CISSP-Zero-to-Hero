@@ -20,10 +20,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a Technical Review Board (TRB) is a specialized group or committee that evaluates technical standards, project designs, code changes, or regulatory compliance to ensure quality, security, and alignment with organizational goals.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A Technical Review Board (TRB) is a specialized group or committee that evaluates technical standards, project designs, code changes, or regulatory compliance to ensure quality, security, and alignment with organizational goals."
 > Link: https://www.cisa.gov/

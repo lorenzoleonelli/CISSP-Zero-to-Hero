@@ -17,8 +17,8 @@ related_terms:
 - access
 - backup
 - cover-transec
+- remote-access
 - internet
-- individual-accountability
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,10 +27,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), a body of security policy that has been established and implemented concerning the responsibilities and expected behavior of entities that have access to a system. (Compare: [R1281].) Tutorial: For persons employed by a corporation or government, the rules might cover such matters as working at home, remote access, use of the Internet, use of copyrighted works, use of system resources for unofficial purpose, assignment and limitation of system privileges, and individual accountability.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "A body of security policy that has been established and implemented concerning the responsibilities and expected behavior of entities that have access to a system. (Compare: [R1281].) Tutorial: For persons employed by a corporation or government, the rules might cover such matters as working at home, remote access, use of the Internet, use of copyrighted works, use of system resources for unofficial purpose, assignment and limitation of system privileges, and individual accountability."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
@@ -42,5 +38,5 @@ Per IETF RFC 4949 (Informational / Cross-reference), a body of security policy t
 - [access](access.md)
 - [backup](backup.md)
 - [cover-transec](cover-transec.md)
+- [remote-access](remote-access.md)
 - [internet](internet.md)
-- [individual-accountability](individual-accountability.md)

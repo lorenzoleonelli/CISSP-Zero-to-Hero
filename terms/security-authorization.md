@@ -59,10 +59,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/security_authorization
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-79-2), the official management decision of the Designated Authorizing Official to permit operation of an issuer after determining that the issuer’s reliability has satisfactorily been established through appropriate assessment processes.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-79-2)
 > "The official management decision of the Designated Authorizing Official to permit operation of an issuer after determining that the issuer’s reliability has satisfactorily been established through appropriate assessment processes."
 > Link: https://csrc.nist.gov/glossary/term/security_authorization

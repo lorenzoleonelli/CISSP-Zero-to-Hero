@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, a forest is a set of Active Directory domains that replicate their databases with each other.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A forest is a set of Active Directory domains that replicate their databases with each other."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

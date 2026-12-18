@@ -57,10 +57,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/risk_executive
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-128, NIST SP 800-30 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4), an individual or group within an organization that helps to ensure that: (i) security risk-related considerations for individual information systems, to include the authorization decisions for those systems, are viewed from an organization-wide perspective with regard to the overall strategic goals and objectives of the organization in carrying out its missions and business functions; and (ii) managing risk from individual information systems is consistent across the organization, reflects organizational risk tolerance, and is considered along with other organizational risks affecting mission/business success.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-128, NIST SP 800-30 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4)
 > "An individual or group within an organization that helps to ensure that: (i) security risk-related considerations for individual information systems, to include the authorization decisions for those systems, are viewed from an organization-wide perspective with regard to the overall strategic goals and objectives of the organization in carrying out its missions and business functions; and (ii) managing risk from individual information systems is consistent across the organization, reflects organizational risk tolerance, and is considered along with other organizational risks affecting mission/business success."
 > Link: https://csrc.nist.gov/glossary/term/risk_executive

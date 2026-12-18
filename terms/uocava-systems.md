@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/uocava_systems
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7711), information technology systems which support various aspects of the UOCAVA voting process?.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7711)
 > "Information technology systems which support various aspects of the UOCAVA voting process?"
 > Link: https://csrc.nist.gov/glossary/term/uocava_systems

@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/relationship_property
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8278Ar1), indicates whether the supporting concept is necessary for achieving the supported concept within a supportive relationship mapping.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8278Ar1)
 > "Indicates whether the supporting concept is necessary for achieving the supported concept within a supportive relationship mapping."
 > Link: https://csrc.nist.gov/glossary/term/relationship_property

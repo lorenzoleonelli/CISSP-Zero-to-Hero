@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/far
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), proportion of verification transactions with wrongful claims of identity that are incorrectly confirmed.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Proportion of verification transactions with wrongful claims of identity that are incorrectly confirmed."
 > Link: https://csrc.nist.gov/glossary/term/false_accept_rate

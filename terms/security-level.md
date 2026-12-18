@@ -34,10 +34,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), includes the combination of classification level, releasability, and dissemination controls (e.g., sensitive compartmented information (SCI) compartment(s), special access program (SAP) identifier(s), alternative compensatory control measures (ACCM) nickname(s)) for an object or system. Per IETF RFC 4949 (Informational / Cross-reference), the combination of a hierarchical classification level and a set of non-hierarchical category designations that represents how sensitive a specified type or item of information is. (See: dominate, lattice model. Compare: classification level.) Usage: IDOCs that use this term SHOULD state a definition for it. The term is usually understood to involve sensitivity to disclosure, but it also is used in many other ways and could easily be misunderstood.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "Includes the combination of classification level, releasability, and dissemination controls (e.g., sensitive compartmented information (SCI) compartment(s), special access program (SAP) identifier(s), alternative compensatory control measures (ACCM) nickname(s)) for an object or system."
 > Link: https://csrc.nist.gov/glossary/term/security_level

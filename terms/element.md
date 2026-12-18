@@ -38,10 +38,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/element
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-161r1-upd1), organizations, entities, or tools employed for the research and development, design, manufacturing, acquisition, delivery, integration, operations and maintenance, and/or disposal of systems and system components.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-161r1-upd1)
 > "Organizations, entities, or tools employed for the research and development, design, manufacturing, acquisition, delivery, integration, operations and maintenance, and/or disposal of systems and system components."
 > Link: https://csrc.nist.gov/glossary/term/element

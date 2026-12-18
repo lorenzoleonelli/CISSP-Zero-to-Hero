@@ -13,9 +13,9 @@ related_terms:
 - negative-control-security
 - state
 - backup
-- monitoring
+- security-posture
+- continuous-monitoring
 - phase
-- certification
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -32,10 +32,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/sia
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-137, NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4), the analysis conducted by an organizational official to determine the extent to which a change to an information system has affected the security state of that system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-137, NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4)
 > "The analysis conducted by an organizational official to determine the extent to which a change to an information system has affected the security state of that system."
 > Link: https://csrc.nist.gov/glossary/term/sia
@@ -54,6 +50,6 @@ Per NIST CSRC (NIST SP 800-137, NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1, NI
 - [negative-control-security](negative-control-security.md)
 - [state](state.md)
 - [backup](backup.md)
-- [monitoring](monitoring.md)
+- [security-posture](security-posture.md)
+- [continuous-monitoring](continuous-monitoring.md)
 - [phase](phase.md)
-- [certification](certification.md)

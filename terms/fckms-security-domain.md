@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/fckms_security_domain
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), a collection of entities that share a common FCKMS Security Policy.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "A collection of entities that share a common FCKMS Security Policy"
 > Link: https://csrc.nist.gov/glossary/term/fckms_security_domain

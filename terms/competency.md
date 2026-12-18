@@ -32,10 +32,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/competency
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-181 Rev. 1), a mechanism for organizations to assess learners.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-181 Rev. 1)
 > "A mechanism for organizations to assess learners."
 > Link: https://csrc.nist.gov/glossary/term/competency

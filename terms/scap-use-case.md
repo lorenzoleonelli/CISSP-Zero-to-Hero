@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/scap_use_case
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2), a pre-defined way in which a product can use SCAP. See Section 5 for the definitions of the SCAP use cases.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2)
 > "A pre-defined way in which a product can use SCAP. See Section 5 for the definitions of the SCAP use cases."
 > Link: https://csrc.nist.gov/glossary/term/scap_use_case

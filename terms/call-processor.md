@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/call_processor
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-58), component that sets up and monitors the state of calls, and provides phone number translation, user authorization, and coordination with media gateways.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-58)
 > "component that sets up and monitors the state of calls, and provides phone number translation, user authorization, and coordination with media gateways."
 > Link: https://csrc.nist.gov/glossary/term/call_processor

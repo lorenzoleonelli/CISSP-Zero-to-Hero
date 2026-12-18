@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/steward
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), a privileged person entity responsible for curating ICAM data.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "A privileged person entity responsible for curating ICAM data."
 > Link: https://csrc.nist.gov/glossary/term/steward

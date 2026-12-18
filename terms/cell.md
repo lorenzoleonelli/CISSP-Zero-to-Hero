@@ -14,10 +14,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, a cell is a unit of data transmitted over an ATM network.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A cell is a unit of data transmitted over an ATM network."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

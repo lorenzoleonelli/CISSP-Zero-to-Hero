@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/product_category
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-70 Rev. 4), the main product category of the IT product (e.g., firewall, IDS, operating system, web server).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-70 Rev. 4)
 > "The main product category of the IT product (e.g., firewall, IDS, operating system, web server)."
 > Link: https://csrc.nist.gov/glossary/term/product_category

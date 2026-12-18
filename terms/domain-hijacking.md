@@ -21,10 +21,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, domain hijacking is an attack by which an attacker takes over a domain by first blocking access to the domain's DNS server and then putting his own server up in its place.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Domain hijacking is an attack by which an attacker takes over a domain by first blocking access to the domain's DNS server and then putting his own server up in its place."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

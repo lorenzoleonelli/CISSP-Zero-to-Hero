@@ -28,10 +28,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/hypothesis_null
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-22 Rev. 1a), a statement Ha that an analyst will consider as true (e.g., Ha: the sequence is non-random) if and when the null hypothesis is determined to be false.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "A statement Ha that an analyst will consider as true (e.g., Ha: the sequence is non-random) if and when the null hypothesis is determined to be false."
 > Link: https://csrc.nist.gov/glossary/term/hypothesis_alt

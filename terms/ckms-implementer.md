@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ckms_implementer
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), the entity that installs the CKMS for the FCKMS service provider.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "The entity that installs the CKMS for the FCKMS service provider."
 > Link: https://csrc.nist.gov/glossary/term/ckms_implementer

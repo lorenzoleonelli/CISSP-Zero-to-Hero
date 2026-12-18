@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/re_identification_precision
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-188), the ratio of correct re-identifications to the sum of correct and incorrect apparent re-identifications.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-188)
 > "The ratio of correct re-identifications to the sum of correct and incorrect apparent re-identifications."
 > Link: https://csrc.nist.gov/glossary/term/re_identification_precision

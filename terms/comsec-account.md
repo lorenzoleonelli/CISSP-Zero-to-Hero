@@ -27,10 +27,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), an administrative entity identified by an account number, used to maintain accountability, custody and control of COMSEC material. Per IETF RFC 4949 (Other / Non-security term), /U.S. Government/ "Administrative entity, identified by an account number, used to maintain accountability, custody, and control of COMSEC material." [C4009] (See: COMSEC custodian.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "An administrative entity identified by an account number, used to maintain accountability, custody and control of COMSEC material."
 > Link: https://csrc.nist.gov/glossary/term/comsec_account

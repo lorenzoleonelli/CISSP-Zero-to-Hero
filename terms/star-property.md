@@ -22,10 +22,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, in Star Property, a user cannot write data to a lower classification level without logging in at that lower classification level. Per IETF RFC 4949 (Normative / Defined term), see: *-property.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "In Star Property, a user cannot write data to a lower classification level without logging in at that lower classification level."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

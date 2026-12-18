@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/implementation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90A Rev. 1), an implementation of an RBG is a cryptographic device or portion of a cryptographic device that is the physical embodiment of the RBG design, for example, some code running on a computing platform.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90A Rev. 1)
 > "An implementation of an RBG is a cryptographic device or portion of a cryptographic device that is the physical embodiment of the RBG design, for example, some code running on a computing platform."
 > Link: https://csrc.nist.gov/glossary/term/implementation

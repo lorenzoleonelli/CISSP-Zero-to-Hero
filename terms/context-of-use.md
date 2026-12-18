@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/context_of_use
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-122), the purpose for which PII is collected, stored, used, processed, disclosed, or disseminated.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-122)
 > "The purpose for which PII is collected, stored, used, processed, disclosed, or disseminated."
 > Link: https://csrc.nist.gov/glossary/term/context_of_use

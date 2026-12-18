@@ -16,10 +16,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, trusted ports are ports below number 1024 usually allowed to be opened by the root user.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Trusted ports are ports below number 1024 usually allowed to be opened by the root user."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

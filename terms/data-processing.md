@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/data_processing
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), the collective set of data actions-that is, the complete data life cycle, including, but not limited to: collection, retention, logging, generation, transformation, use, disclosure, sharing, transmission, and disposal.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "The collective set of data actions-that is, the complete data life cycle, including, but not limited to: collection, retention, logging, generation, transformation, use, disclosure, sharing, transmission, and disposal."
 > Link: https://csrc.nist.gov/glossary/term/data_processing

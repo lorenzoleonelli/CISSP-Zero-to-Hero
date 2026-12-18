@@ -28,10 +28,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/incident_response_plan
 ---
 
-## Summary
-Per CISA, a set of predetermined and documented procedures to detect and respond to a cyber incident. Per NIST CSRC (CNSSI 4009-2015), the documentation of a predetermined set of instructions or procedures to detect, respond to, and limit consequences of a malicious cyber attacks against an organization’s information systems(s).
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A set of predetermined and documented procedures to detect and respond to a cyber incident."
 > Link: https://www.cisa.gov/

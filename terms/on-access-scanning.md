@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/on_access_scanning
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-69), performing real-time scans on a computer of each file as it is downloaded, opened, or executed.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-69)
 > "Performing real-time scans on a computer of each file as it is downloaded, opened, or executed."
 > Link: https://csrc.nist.gov/glossary/term/on_access_scanning

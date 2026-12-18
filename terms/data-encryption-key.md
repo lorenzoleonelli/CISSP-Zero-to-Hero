@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/data_encryption_key
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4), a key used to encrypt and decrypt information other than keys.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 4)
 > "A key used to encrypt and decrypt information other than keys."
 > Link: https://csrc.nist.gov/glossary/term/data_encryption_key

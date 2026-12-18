@@ -13,10 +13,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ei
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-22 Rev. 1a), the ith bit in the original sequencee.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "The ith bit in the original sequencee."
 > Link: https://csrc.nist.gov/glossary/term/ei

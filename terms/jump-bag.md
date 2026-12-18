@@ -17,10 +17,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, a Jump Bag is a container that has all the items necessary to respond to an incident inside to help mitigate the effects of delayed reactions.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A Jump Bag is a container that has all the items necessary to respond to an incident inside to help mitigate the effects of delayed reactions."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/non_physical_non_deterministic_random_bit_generator
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90B), an entropy source that does not use dedicated hardware but uses system resources (RAM content, thread number etc.) or the interaction of the user (time between keystrokes etc.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90B)
 > "An entropy source that does not use dedicated hardware but uses system resources (RAM content, thread number etc.) or the interaction of the user (time between keystrokes etc.)."
 > Link: https://csrc.nist.gov/glossary/term/non_physical_non_deterministic_random_bit_generator

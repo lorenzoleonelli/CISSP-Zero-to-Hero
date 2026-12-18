@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/attribute_reference
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), a statement asserting a property of an entity without necessarily containing identity information, independent of format. For example, for the attribute "birthday," a reference could be "older than 18" or "born in December.".
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "A statement asserting a property of an entity without necessarily containing identity information, independent of format. For example, for the attribute "birthday," a reference could be "older than 18" or "born in December.""
 > Link: https://csrc.nist.gov/glossary/term/attribute_reference

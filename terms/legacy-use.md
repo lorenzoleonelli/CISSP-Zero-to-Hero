@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/legacy_use
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-131A Rev.2, NIST IR 8547), the algorithm or key length may be used only to process already protected information (e.g., to decrypt ciphertext data or to verify a digital signature).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-131A Rev.2, NIST IR 8547)
 > "The algorithm or key length may be used only to process already protected information (e.g., to decrypt ciphertext data or to verify a digital signature)."
 > Link: https://csrc.nist.gov/glossary/term/legacy_use

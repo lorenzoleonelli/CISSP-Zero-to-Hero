@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cj
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38A), the jth ciphertext block.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38A)
 > "The jth ciphertext block."
 > Link: https://csrc.nist.gov/glossary/term/cj

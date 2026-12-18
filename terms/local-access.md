@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/local_access
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4), access to an organizational information system by a user (or process acting on behalf of a user) communicating through a direct connection without the use of a network.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4)
 > "Access to an organizational information system by a user (or process acting on behalf of a user) communicating through a direct connection without the use of a network."
 > Link: https://csrc.nist.gov/glossary/term/local_access

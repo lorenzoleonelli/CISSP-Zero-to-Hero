@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/hash_rate
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202), the number of cryptographic hash functions a processor can calculate in a given time, usually denominated as hashes per second.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "The number of cryptographic hash functions a processor can calculate in a given time, usually denominated as hashes per second."
 > Link: https://csrc.nist.gov/glossary/term/hash_rate

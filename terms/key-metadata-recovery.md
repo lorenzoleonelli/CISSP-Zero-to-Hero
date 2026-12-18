@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_metadata_recovery
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), the process of retrieving or reconstructing a key or metadata from backup or archive storage.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "The process of retrieving or reconstructing a key or metadata from backup or archive storage."
 > Link: https://csrc.nist.gov/glossary/term/key_metadata_recovery

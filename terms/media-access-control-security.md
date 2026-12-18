@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/media_access_control_security
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), provides interoperable cryptographically- based security for Ethernet. The set of security services offered includes access control, connectionless integrity, data origin authentication, detection and rejection of replays (a form of partial sequence integrity) and confidentiality (via encryption).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "Provides interoperable cryptographically- based security for Ethernet. The set of security services offered includes access control, connectionless integrity, data origin authentication, detection and rejection of replays (a form of partial sequence integrity) and confidentiality (via encryption)."
 > Link: https://csrc.nist.gov/glossary/term/media_access_control_security

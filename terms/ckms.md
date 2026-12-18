@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ckms
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), a Cryptographic Key Management System that conforms to the requirements of [NIST SP 800-130].
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "A Cryptographic Key Management System that conforms to the requirements of [NIST SP 800-130]."
 > Link: https://csrc.nist.gov/glossary/term/ckms

@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/round_key
 ---
 
-## Summary
-Per NIST CSRC (FIPS 197), one of the&nbsp;<span class="math-tex">\(Nr+1\)</span>&nbsp;arrays of four words that are derived from the block cipher key using the key expansion routine; each round key is an input to an instance of ADDROUNDKEY in the AES block cipher.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 197)
 > "One of the&nbsp;<span class="math-tex">\(Nr+1\)</span>&nbsp;arrays of four words that are derived from the block cipher key using the key expansion routine; each round key is an input to an instance of ADDROUNDKEY in the AES block cipher."
 > Link: https://csrc.nist.gov/glossary/term/round_key

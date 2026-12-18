@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/capability_behavior_management
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8011 Vol. 1), see Capability, Behavior Management.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
 > "See Capability, Behavior Management."
 > Link: https://csrc.nist.gov/glossary/term/capability_behavior_management

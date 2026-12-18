@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/template_generator
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-85B), in the PIV context a template generator is a software library providing facilities for the conversion of images conformant to FINGSTD to templates conformant to MINUSTD for storage on the PIV card.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-85B)
 > "In the PIV context a template generator is a software library providing facilities for the conversion of images conformant to FINGSTD to templates conformant to MINUSTD for storage on the PIV card."
 > Link: https://csrc.nist.gov/glossary/term/template_generator

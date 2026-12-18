@@ -17,10 +17,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, the practice of designing, delivering, managing, and improving end-to-end information technology services to meet user needs and business goals.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The practice of designing, delivering, managing, and improving end-to-end information technology services to meet user needs and business goals."
 > Link: https://www.cisa.gov/

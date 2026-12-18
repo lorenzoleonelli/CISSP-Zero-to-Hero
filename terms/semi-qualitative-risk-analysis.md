@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/semi_qualitative_risk_analysis
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8286), a method for risk analysis with qualitative categories assigned numeric values to allow for the calculation of numeric results.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8286)
 > "A method for risk analysis with qualitative categories assigned numeric values to allow for the calculation of numeric results."
 > Link: https://csrc.nist.gov/glossary/term/semi_qualitative_risk_analysis

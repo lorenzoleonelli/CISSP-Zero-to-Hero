@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/g_ir
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-135 Rev. 1), dH key exchange value, also called a DH shared secret (in IKE version 2).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-135 Rev. 1)
 > "DH key exchange value, also called a DH shared secret (in IKE version 2)."
 > Link: https://csrc.nist.gov/glossary/term/g_ir

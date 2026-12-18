@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/trust_assumption
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-226), an assumption that characterizes how one expects a specific party to behave when given access to sensitive data.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-226)
 > "An assumption that characterizes how one expects a specific party to behave when given access to sensitive data."
 > Link: https://csrc.nist.gov/glossary/term/trust_assumption

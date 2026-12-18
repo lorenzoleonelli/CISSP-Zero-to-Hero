@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/privacy_information
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-37 Rev. 2), information that describes the privacy posture of an information system or organization.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2)
 > "Information that describes the privacy posture of an information system or organization."
 > Link: https://csrc.nist.gov/glossary/term/privacy_information

@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/collection_system
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8011 Vol. 1), a system that collects actual state data and compares the collected actual state data to the desired state specification to find security defects.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
 > "A system that collects actual state data and compares the collected actual state data to the desired state specification to find security defects."
 > Link: https://csrc.nist.gov/glossary/term/collection_system

@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/digitization
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90B), the process of generating bits from the noise source.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90B)
 > "The process of generating bits from the noise source."
 > Link: https://csrc.nist.gov/glossary/term/digitization

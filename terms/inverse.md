@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/inverse
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-186), for some group element&nbsp;<span class="math-tex">\(x\)</span>, the unique element&nbsp;<span class="math-tex">\(y\)</span>&nbsp;for which&nbsp;<span class="math-tex">\(x+y\)</span><em>&nbsp;</em>is the identity element relative to the binary group operator&nbsp;<span class="math-tex">\(+\)</span>&nbsp;(<span class="math-tex">\(y\)</span>&nbsp;is usually denoted as&nbsp;<span class="math-tex">\(-x\)</span>).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-186)
 > "For some group element&nbsp;<span class="math-tex">\(x\)</span>, the unique element&nbsp;<span class="math-tex">\(y\)</span>&nbsp;for which&nbsp;<span class="math-tex">\(x+y\)</span><em>&nbsp;</em>is the identity element relative to the binary group operator&nbsp;<span class="math-tex">\(+\)</span>&nbsp;(<span class="math-tex">\(y\)</span>&nbsp;is usually denoted as&nbsp;<span class="math-tex">\(-x\)</span>)."
 > Link: https://csrc.nist.gov/glossary/term/inverse

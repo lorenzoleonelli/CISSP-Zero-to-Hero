@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/state_channel
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8301), a scheme that enables the off-chain processing of transactions by a group of participants with instant second layer finality and deferred on-chain settlement via state updates.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8301)
 > "A scheme that enables the off-chain processing of transactions by a group of participants with instant second layer finality and deferred on-chain settlement via state updates."
 > Link: https://csrc.nist.gov/glossary/term/state_channel

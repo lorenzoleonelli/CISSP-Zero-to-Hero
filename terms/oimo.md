@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/oimo
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-79-2), organization Identity Management Official; The individual responsible for overseeing the operations of an issuer in accordance with [FIPS 201-2] and for performing the responsibilities specified in this guideline.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-79-2)
 > "Organization Identity Management Official; The individual responsible for overseeing the operations of an issuer in accordance with [FIPS 201-2] and for performing the responsibilities specified in this guideline."
 > Link: https://csrc.nist.gov/glossary/term/oimo

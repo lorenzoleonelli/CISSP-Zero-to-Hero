@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/quadratic_twist
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-186), certain elliptic curve related to a specified elliptic curve.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-186)
 > "Certain elliptic curve related to a specified elliptic curve."
 > Link: https://csrc.nist.gov/glossary/term/quadratic_twist

@@ -33,10 +33,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_derivation_procedure
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56A Rev. 2), a procedure consisting of multiple steps and using an approved algorithm (e.g., a MAC algorithm) by which keying material is derived from a shared secret and other information.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56A Rev. 2)
 > "A procedure consisting of multiple steps and using an approved algorithm (e.g., a MAC algorithm) by which keying material is derived from a shared secret and other information."
 > Link: https://csrc.nist.gov/glossary/term/key_derivation_procedure

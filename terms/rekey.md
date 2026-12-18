@@ -36,10 +36,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-133), a procedure in which a new cryptographic key is generated in a manner that is independent of the (old) cryptographic key that it will replace. Contrast with Key update. Per IETF RFC 4949 (Informational / Cross-reference), change the value of a cryptographic key that is being used in an application of a cryptographic system. (See: certificate rekey.) Tutorial: Rekey is required at the end of a cryptoperiod or key lifetime.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-133)
 > "A procedure in which a new cryptographic key is generated in a manner that is independent of the (old) cryptographic key that it will replace. Contrast with Key update."
 > Link: https://csrc.nist.gov/glossary/term/rekey

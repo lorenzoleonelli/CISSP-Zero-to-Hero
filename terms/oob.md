@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/oob
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-32), communication between parties utilizing a means or method that differs from the current method of communication (e.g., one party uses U.S. Postal Service mail to communicate with another party where current communication is occurring online).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-32)
 > "Communication between parties utilizing a means or method that differs from the current method of communication (e.g., one party uses U.S. Postal Service mail to communicate with another party where current communication is occurring online)."
 > Link: https://csrc.nist.gov/glossary/term/oob

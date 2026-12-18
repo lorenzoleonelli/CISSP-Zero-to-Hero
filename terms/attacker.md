@@ -37,10 +37,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/attacker
 ---
 
-## Summary
-Per CISA, an individual, group, organization, or government that executes an attack. A party acting with malicious intent to compromise an information system. Per NIST CSRC (NIST SP 800-188), a person who seeks to exploit potential vulnerabilities of a system.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "An individual, group, organization, or government that executes an attack. A party acting with malicious intent to compromise an information system."
 > Link: https://www.cisa.gov/

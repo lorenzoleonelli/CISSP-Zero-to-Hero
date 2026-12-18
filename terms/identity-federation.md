@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/identity_federation
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8149), a group of organizations that agree to follow the rules of a trust framework.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8149)
 > "A group of organizations that agree to follow the rules of a trust framework."
 > Link: https://csrc.nist.gov/glossary/term/identity_federation

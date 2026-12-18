@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/active_cyber_defense
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), synchronized, real-time capability to discover, detect, analyze, and mitigate threats and vulnerabilities.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Synchronized, real-time capability to discover, detect, analyze, and mitigate threats and vulnerabilities."
 > Link: https://csrc.nist.gov/glossary/term/active_cyber_defense

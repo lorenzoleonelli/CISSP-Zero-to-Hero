@@ -18,7 +18,10 @@ summary: 'Per SANS, a digital certificate is an electronic "credit card" that es
   on the data object. (See: attribute certificate, public-key certificate.) Deprecated
   Usage: IDOCs SHOULD NOT use this term to refer to a signed CRL or CKL. Although
   the recommended definition can be interpreted to include other signed items, the
-  security community does not use the term with those meanings.'
+  security community does not use the term with those meanings. Per Huntress, a digital
+  certificate is like an online passport. It’s an electronic document used to prove
+  the authenticity of a website, server, user, or device. It ensures that the entity
+  you’re interacting with is who they say they are.'
 aliases: []
 related_terms:
 - attribute-certificate
@@ -48,12 +51,11 @@ sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949 (Informational / Cross-reference)
   url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: Huntress
+  ref: Huntress Cybersecurity 101
+  url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 ---
 
-## Summary
-Per SANS, a digital certificate is an electronic "credit card" that establishes your credentials when doing business or other transactions on the Web. It is issued by a certification authority. It contains your name, a serial number, expiration dates, a copy of the certificate holder's public key (used for encrypting messages and digital signatures), and the digital signature of the certificate-issuing authority so that a recipient can verify that the certificate is real. Per NIST CSRC (FIPS 204, NIST IR 8547), a set of data that uniquely identifies a public key that has a corresponding private key and an owner that is authorized to use the key pair. The certificate contains the owner’s public key and possibly other information and is digitally signed by a certification authority (i.e., a trusted party), thereby binding the public key to the owner. Per IETF RFC 4949 (Informational / Cross-reference), a certificate document in the form of a digital data object (a data object used by a computer) to which is appended a computed digital signature value that depends on the data object. (See: attribute certificate, public-key certificate.) Deprecated Usage: IDOCs SHOULD NOT use this term to refer to a signed CRL or CKL. Although the recommended definition can be interpreted to include other signed items, the security community does not use the term with those meanings.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A digital certificate is an electronic "credit card" that establishes your credentials when doing business or other transactions on the Web. It is issued by a certification authority. It contains your name, a serial number, expiration dates, a copy of the certificate holder's public key (used for encrypting messages and digital signatures), and the digital signature of the certificate-issuing authority so that a recipient can verify that the certificate is real."
 > Link: https://www.sans.org/security-resources/glossary-of-terms
@@ -73,6 +75,10 @@ Per SANS, a digital certificate is an electronic "credit card" that establishes 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "A certificate document in the form of a digital data object (a data object used by a computer) to which is appended a computed digital signature value that depends on the data object. (See: attribute certificate, public-key certificate.) Deprecated Usage: IDOCs SHOULD NOT use this term to refer to a signed CRL or CKL. Although the recommended definition can be interpreted to include other signed items, the security community does not use the term with those meanings."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
+
+### Huntress — Huntress Cybersecurity 101
+> "A digital certificate is like an online passport. It’s an electronic document used to prove the authenticity of a website, server, user, or device. It ensures that the entity you’re interacting with is who they say they are."
+> Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
 - [attribute-certificate](attribute-certificate.md)

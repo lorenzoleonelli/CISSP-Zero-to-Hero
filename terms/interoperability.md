@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/interoperability
 ---
 
-## Summary
-Per CISA, the ability of two or more systems or components to exchange information and to use the information that has been exchanged. Per NIST CSRC (NIST SP 800-175B Rev. 1), the ability of one entity to communicate with another entity.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The ability of two or more systems or components to exchange information and to use the information that has been exchanged."
 > Link: https://www.cisa.gov/

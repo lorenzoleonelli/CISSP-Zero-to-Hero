@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/regression
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-55v1), a statistical technique used to predict the value of a variable based on the relationship between explanatory variables.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-55v1)
 > "A statistical technique used to predict the value of a variable based on the relationship between explanatory variables."
 > Link: https://csrc.nist.gov/glossary/term/regression

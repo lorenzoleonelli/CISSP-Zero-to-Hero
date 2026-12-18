@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/remote_access_server
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-86), devices, such as virtual private network gateways and modem servers, that facilitate connections between networks.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
 > "Devices, such as virtual private network gateways and modem servers, that facilitate connections between networks."
 > Link: https://csrc.nist.gov/glossary/term/remote_access_server

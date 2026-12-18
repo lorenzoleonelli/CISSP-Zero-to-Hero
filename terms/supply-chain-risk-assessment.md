@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/supply_chain_risk_assessment
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5), a systematic examination of supply chain risks, likelihoods of their occurrence, and potential impacts.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5)
 > "A systematic examination of supply chain risks, likelihoods of their occurrence, and potential impacts."
 > Link: https://csrc.nist.gov/glossary/term/supply_chain_risk_assessment

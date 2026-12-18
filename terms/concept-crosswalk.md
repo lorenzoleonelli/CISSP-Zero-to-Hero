@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/concept_crosswalk
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8477), a concept relationship style that identifies that a relationship exists between two concepts without any additional characterization of that relationship.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8477)
 > "A concept relationship style that identifies that a relationship exists between two concepts without any additional characterization of that relationship."
 > Link: https://csrc.nist.gov/glossary/term/concept_crosswalk

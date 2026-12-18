@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/p_sub_j
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38A), the jth plaintext block.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38A)
 > "The jth plaintext block."
 > Link: https://csrc.nist.gov/glossary/term/p_sub_j

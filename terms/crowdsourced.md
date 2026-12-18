@@ -21,11 +21,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, obtain (information or input into a particular task or project) by enlisting the services of a large number of people, either paid or unpaid, typically via the internet.
-The best-known example of a crowdsourcing project in which crowd workers are not paid is the online encyclopedia Wikipedia.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Obtain (information or input into a particular task or project) by enlisting the services of a large number of people, either paid or unpaid, typically via the internet.
 The best-known example of a crowdsourcing project in which crowd workers are not paid is the online encyclopedia Wikipedia."

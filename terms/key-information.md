@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_information
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 2 Rev.1), information about a key that includes the keying material and associated metadata relating to the key. See Keying material and Metadata.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
 > "Information about a key that includes the keying material and associated metadata relating to the key. See Keying material and Metadata."
 > Link: https://csrc.nist.gov/glossary/term/key_information

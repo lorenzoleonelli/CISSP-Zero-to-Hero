@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/collateral_damage_potential
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7864), measures the potential for loss of life or physical assets through damage or theft of property or equipment.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7864)
 > "measures the potential for loss of life or physical assets through damage or theft of property or equipment."
 > Link: https://csrc.nist.gov/glossary/term/collateral_damage_potential

@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/risk_management_level
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-137A), one of three organizational levels defined in NIST SP 800-39: Level 1 (organizational level), Level 2 (mission/business process level), or Level 3(system level).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-137A)
 > "One of three organizational levels defined in NIST SP 800-39: Level 1 (organizational level), Level 2 (mission/business process level), or Level 3(system level)."
 > Link: https://csrc.nist.gov/glossary/term/risk_management_level

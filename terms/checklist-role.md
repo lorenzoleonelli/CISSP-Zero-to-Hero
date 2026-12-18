@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/checklist_role
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-70 Rev. 4), the primary use or function of the IT product as described by the checklist (e.g., client desktop host, web server, bastion host, network border protection, intrusion detection).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-70 Rev. 4)
 > "The primary use or function of the IT product as described by the checklist (e.g., client desktop host, web server, bastion host, network border protection, intrusion detection)."
 > Link: https://csrc.nist.gov/glossary/term/checklist_role

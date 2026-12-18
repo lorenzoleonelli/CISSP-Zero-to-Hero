@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/upgrading
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), an authorized increase in the level of protection to be provided to specified information, e.g., from a Low impact-level to a Moderate impact-level.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "An authorized increase in the level of protection to be provided to specified information, e.g., from a Low impact-level to a Moderate impact-level."
 > Link: https://csrc.nist.gov/glossary/term/upgrading

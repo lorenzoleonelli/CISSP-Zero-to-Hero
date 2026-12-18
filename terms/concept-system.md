@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/concept_system
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8477), a “set of concepts structured in one or more related domains according to the concept relations among its concepts.”.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8477)
 > "A “set of concepts structured in one or more related domains according to the concept relations among its concepts.”"
 > Link: https://csrc.nist.gov/glossary/term/concept_system

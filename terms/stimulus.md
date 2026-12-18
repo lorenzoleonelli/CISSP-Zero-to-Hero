@@ -16,10 +16,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, stimulus is network traffic that initiates a connection or solicits a response.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Stimulus is network traffic that initiates a connection or solicits a response."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

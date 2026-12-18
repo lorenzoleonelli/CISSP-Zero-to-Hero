@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/discovery_service
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-95), a service that enables agents to retrieve Web services-related resource description.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-95)
 > "A service that enables agents to retrieve Web services-related resource description."
 > Link: https://csrc.nist.gov/glossary/term/discovery_service

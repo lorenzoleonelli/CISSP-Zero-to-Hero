@@ -15,16 +15,22 @@ summary: Per CISA, an adversary that possesses sophisticated levels of expertise
   objectives in the future. The advanced persistent threat pursues its objectives
   repeatedly over an extended period; adapts to defenders’ efforts to resist it; and
   is determined to maintain the level of interaction needed to execute its objectives.
-aliases: []
+  Per Huntress, an APT is a sophisticated and long-term cyberattack where threat actors
+  secretly gain access to a network to steal sensitive data. These attacks are often
+  highly targeted and difficult to detect, as attackers aim to remain hidden for extended
+  periods.
+aliases:
+- Advanced Persistent Threat (APT)
+- APT
 related_terms:
 - adversary
 - attack
 - cyber
 - deception
+- footholds
 - information
 - critical
 - mission
-- positioning
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -57,12 +63,11 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-53 Rev. 5)
   url: https://csrc.nist.gov/glossary/term/advanced_persistent_threat
+- name: Huntress
+  ref: Huntress Cybersecurity 101
+  url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 ---
 
-## Summary
-Per CISA, an adversary that possesses sophisticated levels of expertise and significant resources which allow it to create opportunities to achieve its objectives by using multiple attack vectors (e.g., cyber, physical, and deception). Per NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1), an adversary that possesses sophisticated levels of expertise and significant resources that allow it to create opportunities to achieve its objectives by using multiple attack vectors including, for example, cyber, physical, and deception. These objectives typically include establishing and extending footholds within the IT infrastructure of the targeted organizations for purposes of exfiltrating information, undermining or impeding critical aspects of a mission, program, or organization, or positioning itself to carry out these objectives in the future. The advanced persistent threat pursues its objectives repeatedly over an extended period; adapts to defenders’ efforts to resist it; and is determined to maintain the level of interaction needed to execute its objectives.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "An adversary that possesses sophisticated levels of expertise and significant resources which allow it to create opportunities to achieve its objectives by using multiple attack vectors (e.g., cyber, physical, and deception)."
 > Link: https://www.cisa.gov/
@@ -99,12 +104,16 @@ Per CISA, an adversary that possesses sophisticated levels of expertise and sign
 > "An adversary that possesses sophisticated levels of expertise and significant resources which allow it to create opportunities to achieve its objectives by using multiple attack vectors, including cyber, physical, and deception. These objectives typically include establishing and extending footholds within the IT infrastructure of the targeted organizations for purposes of exfiltrating information, undermining or impeding critical aspects of a mission, program, or organization; or positioning itself to carry out these objectives in the future. The advanced persistent threat pursues its objectives repeatedly over an extended period; adapts to defenders’ efforts to resist it; and is determined to maintain the level of interaction needed to execute its objectives."
 > Link: https://csrc.nist.gov/glossary/term/advanced_persistent_threat
 
+### Huntress — Huntress Cybersecurity 101
+> "An APT is a sophisticated and long-term cyberattack where threat actors secretly gain access to a network to steal sensitive data. These attacks are often highly targeted and difficult to detect, as attackers aim to remain hidden for extended periods."
+> Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
+
 ## Related Terms
 - [adversary](adversary.md)
 - [attack](attack.md)
 - [cyber](cyber.md)
 - [deception](deception.md)
+- [footholds](footholds.md)
 - [information](information.md)
 - [critical](critical.md)
 - [mission](mission.md)
-- [positioning](positioning.md)

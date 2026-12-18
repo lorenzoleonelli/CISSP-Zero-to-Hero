@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/timestamp_symbol
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-102), contains the time and, possibly, other information; a component of timestamped_data.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-102)
 > "Contains the time and, possibly, other information; a component of timestamped_data."
 > Link: https://csrc.nist.gov/glossary/term/timestamp_symbol

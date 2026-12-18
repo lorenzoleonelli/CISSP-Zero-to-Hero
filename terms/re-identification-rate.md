@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/re_identification_rate
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-188), the percentage of records in a dataset that can be re-identified.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-188)
 > "The percentage of records in a dataset that can be re-identified."
 > Link: https://csrc.nist.gov/glossary/term/re_identification_rate

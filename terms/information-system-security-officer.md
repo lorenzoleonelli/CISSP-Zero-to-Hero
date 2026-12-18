@@ -50,10 +50,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/information_system_security_officer
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-37 Rev. 2), individual with assigned responsibility for maintaining the appropriate operational security posture for an information system or program.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2)
 > "Individual with assigned responsibility for maintaining the appropriate operational security posture for an information system or program."
 > Link: https://csrc.nist.gov/glossary/term/information_system_security_officer

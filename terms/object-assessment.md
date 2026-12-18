@@ -41,10 +41,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/object_assessment
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53A Rev. 4), the item (i.e., specifications, mechanisms, activities, individuals) upon which an assessment method is applied during an assessment.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53A Rev. 4)
 > "The item (i.e., specifications, mechanisms, activities, individuals) upon which an assessment method is applied during an assessment."
 > Link: https://csrc.nist.gov/glossary/term/object_assessment

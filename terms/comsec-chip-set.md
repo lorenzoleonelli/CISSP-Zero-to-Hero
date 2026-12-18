@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/comsec_chip_set
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), collection of NSA approved microchips. Rationale: The term falls under the broader term “COMSEC material”.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "Collection of NSA approved microchips. Rationale: The term falls under the broader term “COMSEC material”."
 > Link: https://csrc.nist.gov/glossary/term/comsec_chip_set

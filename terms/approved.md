@@ -101,10 +101,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/approved
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-108r1), an algorithm or technique for a specific cryptographic use that is specified in a FIPS or NIST Recommendation, adopted in a FIPS or NIST Recommendation, or specified in a list of NIST-approved security functions.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-108r1)
 > "An algorithm or technique for a specific cryptographic use that is specified in a FIPS or NIST Recommendation, adopted in a FIPS or NIST Recommendation, or specified in a list of NIST-approved security functions."
 > Link: https://csrc.nist.gov/glossary/term/approved

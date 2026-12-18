@@ -40,10 +40,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/digital_fingerprint
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-86), a hash that uniquely identifies data. Changing a single bit in the data stream used to generate the message digest will yield a completely different message digest.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
 > "A hash that uniquely identifies data. Changing a single bit in the data stream used to generate the message digest will yield a completely different message digest."
 > Link: https://csrc.nist.gov/glossary/term/digital_fingerprint

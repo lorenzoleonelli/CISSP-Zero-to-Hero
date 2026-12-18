@@ -18,10 +18,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Other / Non-security term), a threat to a system for which there is no corresponding vulnerability and, therefore, no implied risk.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
 > "A threat to a system for which there is no corresponding vulnerability and, therefore, no implied risk."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

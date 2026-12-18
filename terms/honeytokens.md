@@ -8,7 +8,7 @@ summary: Per CISA, as data that looks attractive to cyber criminals but is actua
   and detection of hacking attempts.
 aliases: []
 related_terms:
-- cyber
+- cyber-criminals
 - value
 - resource
 - backup
@@ -22,16 +22,12 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, as data that looks attractive to cyber criminals but is actually false or of no value. A fake IT resource created and positioned in a system or network to appear to a cyber criminals to be of value, but is actually used to allow tracking and detection of hacking attempts.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "As data that looks attractive to cyber criminals but is actually false or of no value. A fake IT resource created and positioned in a system or network to appear to a cyber criminals to be of value, but is actually used to allow tracking and detection of hacking attempts"
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [cyber](cyber.md)
+- [cyber-criminals](cyber-criminals.md)
 - [value](value.md)
 - [resource](resource.md)
 - [backup](backup.md)

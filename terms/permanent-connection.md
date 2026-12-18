@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/permanent_connection
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-47 Rev. 1), a perpetual communication channel. Permanent connections are most often made via a dedicated circuit.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-47 Rev. 1)
 > "A perpetual communication channel. Permanent connections are most often made via a dedicated circuit."
 > Link: https://csrc.nist.gov/glossary/term/permanent_connection

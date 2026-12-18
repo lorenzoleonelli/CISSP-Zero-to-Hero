@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/experimentation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-55v1), a systematic approach to the process of testing new ideas, methods, or activities that applies principles and techniques at the data collection stage to ensure the generation of valid, defensible, and supportable conclusions.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-55v1)
 > "A systematic approach to the process of testing new ideas, methods, or activities that applies principles and techniques at the data collection stage to ensure the generation of valid, defensible, and supportable conclusions."
 > Link: https://csrc.nist.gov/glossary/term/experimentation

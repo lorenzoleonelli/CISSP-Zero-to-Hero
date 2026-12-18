@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, a Hybrid Attack builds on the dictionary attack method by adding numerals and symbols to dictionary words.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A Hybrid Attack builds on the dictionary attack method by adding numerals and symbols to dictionary words."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

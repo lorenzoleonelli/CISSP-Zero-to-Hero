@@ -28,10 +28,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/derived_requirement
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), a requirement deduced or inferred from the collection and organization of requirements into a particular system configuration and solution.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "A requirement deduced or inferred from the collection and organization of requirements into a particular system configuration and solution."
 > Link: https://csrc.nist.gov/glossary/term/derived_requirement

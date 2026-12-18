@@ -34,10 +34,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, a security service that provides protection of system resources against unauthorized access. The two basic mechanisms for implementing this service are ACLs and tickets. Per IETF RFC 4949 (Informational / Cross-reference), a security service that protects against a system entity using a system resource in a way not authorized by the system's security policy. (See: access control, discretionary access control, identity-based security policy, mandatory access control, rule- based security policy.) Tutorial: This service includes protecting against use of a resource in an unauthorized manner by an entity (i.e., a principal) that is authorized to use the resource in some other manner. (See: insider.) The two basic mechanisms for implementing this service are ACLs and tickets.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A security service that provides protection of system resources against unauthorized access. The two basic mechanisms for implementing this service are ACLs and tickets."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

@@ -52,10 +52,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per CISA, the processes and tools designed and deployed to protect sensitive business information from modification, disruption, destruction, and inspection. Per IETF RFC 4949 (Normative / Defined term), measures that implement and assure security services in information systems, including in computer systems (see: COMPUSEC) and in communication systems (see: COMSEC).
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The processes and tools designed and deployed to protect sensitive business information from modification, disruption, destruction, and inspection."
 > Link: https://www.cisa.gov/

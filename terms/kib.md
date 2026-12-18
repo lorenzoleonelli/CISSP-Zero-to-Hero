@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/kib
 ---
 
-## Summary
-Per NIST CSRC (NIST TN 2060), kibi Byte, Measuring Unit 2<sup>10</sup> Bytes = 1024 Bytes.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST TN 2060)
 > "Kibi Byte, Measuring Unit 2<sup>10</sup> Bytes = 1024 Bytes"
 > Link: https://csrc.nist.gov/glossary/term/kib

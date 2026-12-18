@@ -63,11 +63,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, a PKI (public key infrastructure) enables users of a basically unsecured public network such as the Internet to securely and privately exchange data and money through the use of a public and a private cryptographic key pair that is obtained and shared through a trusted authority. The public key infrastructure provides for a digital certificate that can identify an individual or an organization and directory services that can store and, when necessary, revoke the certificates. Per CISA, a framework consisting of standards and services to enable secure, encrypted communication and authentication over potentially insecure networks such as the Internet.
-A framework and services for generating, producing, distributing, controlling, accounting for, and revoking (destroying) public key certificates. Per NIST CSRC (NIST SP 800-53 Rev. 5), the architecture, organization, techniques, practices, and procedures that collectively support the implementation and operation of a certificate-based public key cryptographic system. Framework established to issue, maintain, and revoke public key certificates. Per IETF RFC 4949 (Informational / Cross-reference), see: public-key infrastructure.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A PKI (public key infrastructure) enables users of a basically unsecured public network such as the Internet to securely and privately exchange data and money through the use of a public and a private cryptographic key pair that is obtained and shared through a trusted authority. The public key infrastructure provides for a digital certificate that can identify an individual or an organization and directory services that can store and, when necessary, revoke the certificates."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

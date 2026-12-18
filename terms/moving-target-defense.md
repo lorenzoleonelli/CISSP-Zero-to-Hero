@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/moving_target_defense
 ---
 
-## Summary
-Per CISA, the presentation of a dynamic attack surface, increasing an adversary's work factor necessary to probe, attack, or maintain presence in a cyber target. Per NIST CSRC (NIST SP 800-172, NIST SP 800-172r3), the concept of controlling change across multiple system dimensions in order to increase uncertainty and apparent complexity for attackers, reduce their window of opportunity, and increase the costs of their probing and attack efforts.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The presentation of a dynamic attack surface, increasing an adversary's work factor necessary to probe, attack, or maintain presence in a cyber target."
 > Link: https://www.cisa.gov/

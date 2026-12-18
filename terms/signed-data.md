@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/signed_data
 ---
 
-## Summary
-Per NIST CSRC (FIPS 204, FIPS 205), the data or message upon which a digital signature has been computed.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 204, FIPS 205)
 > "The data or message upon which a digital signature has been computed."
 > Link: https://csrc.nist.gov/glossary/term/signed_data

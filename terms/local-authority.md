@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/local_authority
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), organization responsible for generating and signing user certificates in a public key infrastructure (PKI)-enabled environment.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Organization responsible for generating and signing user certificates in a public key infrastructure (PKI)-enabled environment."
 > Link: https://csrc.nist.gov/glossary/term/local_authority

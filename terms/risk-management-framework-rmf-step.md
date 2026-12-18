@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/risk_management_framework_step
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-137A), a reference to one of the 6 steps in the Risk Management Framework process defined in SP 800-37.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-137A)
 > "A reference to one of the 6 steps in the Risk Management Framework process defined in SP 800-37."
 > Link: https://csrc.nist.gov/glossary/term/risk_management_framework_step

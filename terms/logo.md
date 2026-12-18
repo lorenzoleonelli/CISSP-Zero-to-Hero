@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/logo
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-70 Rev. 4), the NIST National Checklist Program logo.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-70 Rev. 4)
 > "The NIST National Checklist Program logo."
 > Link: https://csrc.nist.gov/glossary/term/logo

@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ttf
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-98), an RF transaction in which the tag communicates its presence to a reader. The reader may then send commands to the tag.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-98)
 > "An RF transaction in which the tag communicates its presence to a reader. The reader may then send commands to the tag."
 > Link: https://csrc.nist.gov/glossary/term/ttf

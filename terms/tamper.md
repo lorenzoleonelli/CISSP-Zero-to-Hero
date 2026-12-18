@@ -29,10 +29,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, to deliberately alter a system's logic, data, or control information to cause the system to perform unauthorized functions or services. Per IETF RFC 4949 (Informational / Cross-reference), make an unauthorized modification in a system that alters the system's functioning in a way that degrades the security services that the system was intended to provide. (See: QUADRANT. Compare: secondary definitions under "corruption" and "misuse".).
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "To deliberately alter a system's logic, data, or control information to cause the system to perform unauthorized functions or services."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

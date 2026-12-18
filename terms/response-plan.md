@@ -16,10 +16,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a formal, written strategy that guides an organization in detecting, containing, eradicating, and recovering from security breaches or cyberattacks.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A formal, written strategy that guides an organization in detecting, containing, eradicating, and recovering from security breaches or cyberattacks."
 > Link: https://www.cisa.gov/

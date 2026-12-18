@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/m_sub_i
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38B), the ith block of the formatted message.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38B)
 > "The ith block of the formatted message."
 > Link: https://csrc.nist.gov/glossary/term/m_sub_i

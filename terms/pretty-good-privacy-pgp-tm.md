@@ -21,10 +21,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, trademark of Network Associates, Inc., referring to a computer program (and related protocols) that uses cryptography to provide data security for electronic mail and other applications on the Internet.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Trademark of Network Associates, Inc., referring to a computer program (and related protocols) that uses cryptography to provide data security for electronic mail and other applications on the Internet."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

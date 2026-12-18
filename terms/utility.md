@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/utility
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-226), the degree to which a dataset or statistic is useful for a specific purpose.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-226)
 > "The degree to which a dataset or statistic is useful for a specific purpose."
 > Link: https://csrc.nist.gov/glossary/term/utility

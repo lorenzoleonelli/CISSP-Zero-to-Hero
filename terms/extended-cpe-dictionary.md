@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/extended_cpe_dictionary
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7697), a dictionary that an organization may create to house identifier names not found in the Official CPE Dictionary.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7697)
 > "A dictionary that an organization may create to house identifier names not found in the Official CPE Dictionary."
 > Link: https://csrc.nist.gov/glossary/term/extended_cpe_dictionary

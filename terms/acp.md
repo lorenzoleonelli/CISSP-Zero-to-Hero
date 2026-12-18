@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/acp
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-192), high-level requirements that specify how access is managed and who may access information under what circumstances.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-192)
 > "High-level requirements that specify how access is managed and who may access information under what circumstances."
 > Link: https://csrc.nist.gov/glossary/term/acp

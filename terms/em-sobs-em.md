@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/sobs
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-22 Rev. 1a), the observed value which is used as a statistic in the Frequency test.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "The observed value which is used as a statistic in the Frequency test."
 > Link: https://csrc.nist.gov/glossary/term/sobs

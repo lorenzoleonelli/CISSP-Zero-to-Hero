@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/data_universe
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-188), all possible data within a specified domain.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-188)
 > "All possible data within a specified domain."
 > Link: https://csrc.nist.gov/glossary/term/data_universe

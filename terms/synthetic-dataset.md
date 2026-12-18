@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/synthetic_dataset
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-226), the absolute error divided by the unaltered query output.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-226)
 > "The absolute error divided by the unaltered query output."
 > Link: https://csrc.nist.gov/glossary/term/synthetic_dataset

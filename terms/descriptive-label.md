@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/descriptive_label
 ---
 
-## Summary
-Per NIST CSRC (Cybersecurity Labeling of Consumer Software), provides facts about properties or features of a product without any grading or evaluation. Information may be displayed in a variety of ways, such as in tabular format or with icons or text.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (Cybersecurity Labeling of Consumer Software)
 > "Provides facts about properties or features of a product without any grading or evaluation. Information may be displayed in a variety of ways, such as in tabular format or with icons or text."
 > Link: https://csrc.nist.gov/glossary/term/descriptive_label

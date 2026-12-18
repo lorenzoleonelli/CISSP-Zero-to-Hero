@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/desired_state_specification
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8011 Vol. 1), see Desired State Specification.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
 > "See Desired State Specification."
 > Link: https://csrc.nist.gov/glossary/term/desired_state_specification

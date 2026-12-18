@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/affine_transformation
 ---
 
-## Summary
-Per NIST CSRC (FIPS 197), a transformation consisting of multiplication by a matrix followed by the addition of a vector.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 197)
 > "A transformation consisting of multiplication by a matrix followed by the addition of a vector."
 > Link: https://csrc.nist.gov/glossary/term/affine_transformation

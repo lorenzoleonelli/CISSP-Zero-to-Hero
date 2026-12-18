@@ -93,10 +93,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (FIPS 186-5), the result of applying a hash function to a message. Also known as a “hash value.”. Per IETF RFC 4949 (Deprecated usage), synonym for "hash result". (See: cryptographic hash.) Deprecated Term: IDOCs SHOULD NOT use this term as a synonym for "hash result"; this term unnecessarily duplicates the meaning of the other, more general term and mixes concepts in a potentially misleading way. The word "message" is misleading because it implies that the mechanism is particularly suitable for or limited to electronic mail (see: Message Handling Systems).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 186-5)
 > "The result of applying a hash function to a message. Also known as a “hash value.”"
 > Link: https://csrc.nist.gov/glossary/term/message_digest

@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/information_security_officer
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-128), see Senior Agency Information Security Officer.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-128)
 > "See Senior Agency Information Security Officer."
 > Link: https://csrc.nist.gov/glossary/term/information_security_officer

@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/xml_schema
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-95), a language for describing the defining the structure, content and semantics of XML documents.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-95)
 > "A language for describing the defining the structure, content and semantics of XML documents."
 > Link: https://csrc.nist.gov/glossary/term/xml_schema

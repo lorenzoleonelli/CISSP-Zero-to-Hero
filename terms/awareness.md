@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/awareness
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-50r1), the ability of the user to recognize and avoid behaviors that could compromise cybersecurity and to act wisely and cautiously to increase cybersecurity.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-50r1)
 > "The ability of the user to recognize and avoid behaviors that could compromise cybersecurity and to act wisely and cautiously to increase cybersecurity."
 > Link: https://csrc.nist.gov/glossary/term/awareness

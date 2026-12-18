@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/hash_message_authentication_code
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-108, NIST SP 800-56C), keyed-hash Message Authentication Code (as specified in FIPS 198-1).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-108, NIST SP 800-56C)
 > "Keyed-hash Message Authentication Code (as specified in FIPS 198-1)."
 > Link: https://csrc.nist.gov/glossary/term/hash_message_authentication_code

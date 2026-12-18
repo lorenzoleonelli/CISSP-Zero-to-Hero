@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/special_category
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), sensitive compartmented information (SCI), special access program (SAP) information, or other compartment information.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Sensitive compartmented information (SCI), special access program (SAP) information, or other compartment information."
 > Link: https://csrc.nist.gov/glossary/term/special_category

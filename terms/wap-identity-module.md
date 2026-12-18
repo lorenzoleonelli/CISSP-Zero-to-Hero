@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/wap_identity_module
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7250, NISTIR 7387), a security module implemented in the SIM that provides a trusted environment for using WAP related applications and services on a mobile device via a WAP gateway.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7250, NISTIR 7387)
 > "a security module implemented in the SIM that provides a trusted environment for using WAP related applications and services on a mobile device via a WAP gateway."
 > Link: https://csrc.nist.gov/glossary/term/wap_identity_module

@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/hashed
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-106), the process whereby data (e.g., a message) was input to a cryptographic hash function (see Cryptographic hash function) to produce a hash value (see Hash value).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-106)
 > "The process whereby data (e.g., a message) was input to a cryptographic hash function (see Cryptographic hash function) to produce a hash value (see Hash value)."
 > Link: https://csrc.nist.gov/glossary/term/hashed

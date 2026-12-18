@@ -13,10 +13,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/packet_sniffer_and_passive_wiretapping
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), see packet sniffer and passive wiretapping.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "See packet sniffer and passive wiretapping."
 > Link: https://csrc.nist.gov/glossary/term/packet_sniffer_and_passive_wiretapping

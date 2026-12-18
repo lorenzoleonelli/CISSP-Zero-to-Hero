@@ -15,7 +15,7 @@ related_terms:
 - boundary
 - support
 - mission
-- negative-control-security
+- security-posture
 - asset
 review_status: needs_review
 review_reasons:
@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ea
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-128, NIST SP 800-30 Rev. 1, NIST SP 800-39), the description of an enterprise’s entire set of information systems: how they are configured, how they are integrated, how they interface to the external environment at the enterprise’s boundary, how they are operated to support the enterprise mission, and how they contribute to the enterprise’s overall security posture.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-128, NIST SP 800-30 Rev. 1, NIST SP 800-39)
 > "The description of an enterprise’s entire set of information systems: how they are configured, how they are integrated, how they interface to the external environment at the enterprise’s boundary, how they are operated to support the enterprise mission, and how they contribute to the enterprise’s overall security posture."
 > Link: https://csrc.nist.gov/glossary/term/ea
@@ -48,5 +44,5 @@ Per NIST CSRC (NIST SP 800-128, NIST SP 800-30 Rev. 1, NIST SP 800-39), the desc
 - [boundary](boundary.md)
 - [support](support.md)
 - [mission](mission.md)
-- [negative-control-security](negative-control-security.md)
+- [security-posture](security-posture.md)
 - [asset](asset.md)

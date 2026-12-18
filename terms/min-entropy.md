@@ -38,10 +38,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/min_entropy
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8427), a lower bound on the entropy of a random variable. The precise formulation for min-entropy is&nbsp;<span class="math-tex">\((-\log_{2} \max p_{i})\)</span>&nbsp;for a discrete distribution having probabilities&nbsp;<span class="math-tex">\(p_{1},...,p_{k}\)</span>. Min-entropy is often used as a measure of the unpredictability of a random variable.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8427)
 > "A lower bound on the entropy of a random variable. The precise formulation for min-entropy is&nbsp;<span class="math-tex">\((-\log_{2} \max p_{i})\)</span>&nbsp;for a discrete distribution having probabilities&nbsp;<span class="math-tex">\(p_{1},...,p_{k}\)</span>. Min-entropy is often used as a measure of the unpredictability of a random variable."
 > Link: https://csrc.nist.gov/glossary/term/min_entropy

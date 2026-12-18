@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/administrative_domain
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 4734), a logical collection of hosts and network resources (e.g., department, building, company, organization) governed by common policies.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 4734)
 > "A logical collection of hosts and network resources (e.g., department, building, company, organization) governed by common policies."
 > Link: https://csrc.nist.gov/glossary/term/administrative_domain

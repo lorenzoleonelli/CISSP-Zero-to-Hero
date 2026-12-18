@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/rogue_device
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-115), an unauthorized node on a network.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-115)
 > "An unauthorized node on a network."
 > Link: https://csrc.nist.gov/glossary/term/rogue_device

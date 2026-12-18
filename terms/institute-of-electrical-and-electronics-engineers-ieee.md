@@ -29,10 +29,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per CISA, the world's largest technical professional organization dedicated to advancing technology for the benefit of humanity. Per IETF RFC 4949 (Normative / Defined term), see: Institute of Electrical and Electronics Engineers, Inc.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The world's largest technical professional organization dedicated to advancing technology for the benefit of humanity."
 > Link: https://www.cisa.gov/

@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_pair_owner
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-133), the entity that is authorized to use the private key associated with a public key, whether that entity generated the key pair itself or a trusted party generated the key pair for the entity.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-133)
 > "The entity that is authorized to use the private key associated with a public key, whether that entity generated the key pair itself or a trusted party generated the key pair for the entity."
 > Link: https://csrc.nist.gov/glossary/term/key_pair_owner

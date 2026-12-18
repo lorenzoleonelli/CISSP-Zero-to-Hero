@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/originator
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 5), an entity that initiates an information exchange or storage event.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 5)
 > "An entity that initiates an information exchange or storage event."
 > Link: https://csrc.nist.gov/glossary/term/originator

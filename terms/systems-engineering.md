@@ -32,10 +32,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/systems_engineering
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), a transdisciplinary and integrative approach to enable the successful realization, use, and retirement of engineered systems, using systems principles and concepts, and scientific, technological, and management methods.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "A transdisciplinary and integrative approach to enable the successful realization, use, and retirement of engineered systems, using systems principles and concepts, and scientific, technological, and management methods."
 > Link: https://csrc.nist.gov/glossary/term/systems_engineering

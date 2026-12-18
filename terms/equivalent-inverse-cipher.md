@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/equivalent_inverse_cipher
 ---
 
-## Summary
-Per NIST CSRC (FIPS 197), an alternative specification of the inverse of CIPHER with a structure similar to that of CIPHER and with a modified key schedule as input.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 197)
 > "An alternative specification of the inverse of CIPHER with a structure similar to that of CIPHER and with a modified key schedule as input."
 > Link: https://csrc.nist.gov/glossary/term/equivalent_inverse_cipher

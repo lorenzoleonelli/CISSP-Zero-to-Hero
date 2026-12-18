@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/len_a
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90A Rev. 1), the length in bits of string a.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90A Rev. 1)
 > "The length in bits of string a."
 > Link: https://csrc.nist.gov/glossary/term/len_a

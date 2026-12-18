@@ -18,10 +18,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), an operation that is planned and executed in a way that conceals the identity of the operator.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "An operation that is planned and executed in a way that conceals the identity of the operator."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

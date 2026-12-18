@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/it_security_objective
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-33), see “Security objective”.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-33)
 > "See “Security objective”."
 > Link: https://csrc.nist.gov/glossary/term/it_security_objective

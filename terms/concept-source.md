@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/concept_source
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8477), a document or other resource that contains definitions of concepts.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8477)
 > "A document or other resource that contains definitions of concepts."
 > Link: https://csrc.nist.gov/glossary/term/concept_source

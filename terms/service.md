@@ -33,10 +33,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/service
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-95), a software component participating in a service-oriented architecture that provides functionality or participates in realizing one or more capabilities.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-95)
 > "A software component participating in a service-oriented architecture that provides functionality or participates in realizing one or more capabilities."
 > Link: https://csrc.nist.gov/glossary/term/service

@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/group_identifier_level_1
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7250, NISTIR 7387), an identifier for a particular SIM and handset association, which can be used to identify a group of SIMs involved in a particular application.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7250, NISTIR 7387)
 > "an identifier for a particular SIM and handset association, which can be used to identify a group of SIMs involved in a particular application."
 > Link: https://csrc.nist.gov/glossary/term/group_identifier_level_1

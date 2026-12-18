@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/trusted_boot
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8320A, NISTIR 8320B), a system boot where aspects of the hardware and firmware are measured and compared against known good values to verify their integrity and thus their trustworthiness.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8320A, NISTIR 8320B)
 > "A system boot where aspects of the hardware and firmware are measured and compared against known good values to verify their integrity and thus their trustworthiness."
 > Link: https://csrc.nist.gov/glossary/term/trusted_boot

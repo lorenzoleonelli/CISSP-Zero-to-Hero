@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/seedlife
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90A Rev. 1), the length of the seed period.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90A Rev. 1)
 > "The length of the seed period."
 > Link: https://csrc.nist.gov/glossary/term/seedlife

@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, resource exhaustion attacks involve tying up finite resources on a system, making them unavailable to others.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Resource exhaustion attacks involve tying up finite resources on a system, making them unavailable to others."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

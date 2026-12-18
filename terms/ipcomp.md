@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ipcomp
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-77), protocol used to perform lossless compression for packet payloads.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-77)
 > "Protocol used to perform lossless compression for packet payloads."
 > Link: https://csrc.nist.gov/glossary/term/ipcomp

@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/tpp
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D), the Venafi Machine Identity Protection platform used in the example implementation described in this practice guide.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D)
 > "The Venafi Machine Identity Protection platform used in the example implementation described in this practice guide."
 > Link: https://csrc.nist.gov/glossary/term/tpp

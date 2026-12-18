@@ -20,10 +20,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), a security association that involves the use of cryptography to provide security services for data exchanged by the associated entities. (See: ISAKMP.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "A security association that involves the use of cryptography to provide security services for data exchanged by the associated entities. (See: ISAKMP.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

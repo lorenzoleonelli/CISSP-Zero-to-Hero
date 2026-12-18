@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cyber_resiliency_design_principle
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1), a guideline for how to select and apply cyber resiliency analysis methods, techniques, approaches, and solutions when making architectural or design decisions.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1)
 > "A guideline for how to select and apply cyber resiliency analysis methods, techniques, approaches, and solutions when making architectural or design decisions."
 > Link: https://csrc.nist.gov/glossary/term/cyber_resiliency_design_principle

@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/technology_based_input_product
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8183 Rev. 1), manufactured components used in the organization manufacturing process incorporating information technology and provided by third-parties (e.g. PLC, Sensors, Data Collection Systems, Workstations, Servers, etc).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8183 Rev. 1)
 > "Manufactured components used in the organization manufacturing process incorporating information technology and provided by third-parties (e.g. PLC, Sensors, Data Collection Systems, Workstations, Servers, etc)."
 > Link: https://csrc.nist.gov/glossary/term/technology_based_input_product

@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/presidential_directive
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-175A), a form of an executive order issued by the President of the United States with the advice and consent of the National Security Council; also known as a Presidential Decision Directive (or PDD).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-175A)
 > "A form of an executive order issued by the President of the United States with the advice and consent of the National Security Council; also known as a Presidential Decision Directive (or PDD)."
 > Link: https://csrc.nist.gov/glossary/term/presidential_directive

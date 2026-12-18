@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/control_item
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8011 Vol. 1), see Security Control Item.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
 > "See Security Control Item."
 > Link: https://csrc.nist.gov/glossary/term/control_item

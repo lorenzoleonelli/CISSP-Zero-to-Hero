@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/secure_transport
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D), transfer of information using a transport layer protocol that provides security between applications communicating over an IP network.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D)
 > "Transfer of information using a transport layer protocol that provides security between applications communicating over an IP network."
 > Link: https://csrc.nist.gov/glossary/term/secure_transport

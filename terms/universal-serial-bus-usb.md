@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/universal_serial_bus
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72), a hardware interface for low-speed peripherals such as the keyboard, mouse, joystick, scanner, printer, and telephony devices.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72)
 > "A hardware interface for low-speed peripherals such as the keyboard, mouse, joystick, scanner, printer, and telephony devices."
 > Link: https://csrc.nist.gov/glossary/term/universal_serial_bus

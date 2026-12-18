@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/irp
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), the documentation of a predetermined set of instructions or procedures to detect, respond to, and limit consequences of a malicious cyber attacks against an organization’s information systems(s).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "The documentation of a predetermined set of instructions or procedures to detect, respond to, and limit consequences of a malicious cyber attacks against an organization’s information systems(s)."
 > Link: https://csrc.nist.gov/glossary/term/irp

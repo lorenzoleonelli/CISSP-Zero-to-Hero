@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/integrator
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7622), an organization that customizes (e.g., combines, adds, optimizes) elements, processes, and systems. The integrator function can be performed by acquirer, integrator, or supplier organizations.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7622)
 > "An organization that customizes (e.g., combines, adds, optimizes) elements, processes, and systems. The integrator function can be performed by acquirer, integrator, or supplier organizations."
 > Link: https://csrc.nist.gov/glossary/term/integrator

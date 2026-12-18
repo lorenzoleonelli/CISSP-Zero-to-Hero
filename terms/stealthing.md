@@ -16,10 +16,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, stealthing is a term that refers to approaches used by malicious code to conceal its presence on the infected system.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Stealthing is a term that refers to approaches used by malicious code to conceal its presence on the infected system."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

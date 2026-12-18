@@ -23,10 +23,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-113, NIST SP 1800-21B), layer of the TCP/IP protocol stack that sends and receives data for particular applications such as DNS, HTTP, and SMTP. Per IETF RFC 4949, see: Internet Protocol Suite, OSIRM.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-113, NIST SP 1800-21B)
 > "Layer of the TCP/IP protocol stack that sends and receives data for particular applications such as DNS, HTTP, and SMTP."
 > Link: https://csrc.nist.gov/glossary/term/application_layer

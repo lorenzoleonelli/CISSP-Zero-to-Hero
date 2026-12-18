@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/blockchain_network_user
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202), any single person, group, business, or organization which is using or operating a blockchain node.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "Any single person, group, business, or organization which is using or operating a blockchain node."
 > Link: https://csrc.nist.gov/glossary/term/blockchain_network_user

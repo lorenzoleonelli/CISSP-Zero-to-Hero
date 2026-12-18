@@ -21,10 +21,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7275 Rev. 4), an element that holds check references and may also hold remediation information. Per IETF RFC 4949, see: policy rule.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7275 Rev. 4)
 > "An element that holds check references and may also hold remediation information."
 > Link: https://csrc.nist.gov/glossary/term/rule

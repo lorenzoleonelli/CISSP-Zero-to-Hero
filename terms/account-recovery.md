@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/account_recovery
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4), the ability to regain ownership of a subscriber account and its associated information and privileges.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
 > "The ability to regain ownership of a subscriber account and its associated information and privileges."
 > Link: https://csrc.nist.gov/glossary/term/account_recovery

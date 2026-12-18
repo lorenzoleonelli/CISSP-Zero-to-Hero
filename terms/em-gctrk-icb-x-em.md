@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/gctrk
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38D), the output of the GCTR function for a given block cipher with key K applied to the bit string X with an initial counter block ICB.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38D)
 > "The output of the GCTR function for a given block cipher with key K applied to the bit string X with an initial counter block ICB."
 > Link: https://csrc.nist.gov/glossary/term/gctrk

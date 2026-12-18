@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/sparql
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7815), sPARQL Protocol and RDF Query Language.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7815)
 > "SPARQL Protocol and RDF Query Language"
 > Link: https://csrc.nist.gov/glossary/term/sparql

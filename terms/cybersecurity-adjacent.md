@@ -15,10 +15,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a number of roles that have cybersecurity responsibilities which typically form only part of their overall responsibilities within an organization.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A number of roles that have cybersecurity responsibilities which typically form only part of their overall responsibilities within an organization."
 > Link: https://www.cisa.gov/

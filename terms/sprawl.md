@@ -13,10 +13,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/sprawl
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-125), the proliferation of images.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-125)
 > "The proliferation of images."
 > Link: https://csrc.nist.gov/glossary/term/sprawl

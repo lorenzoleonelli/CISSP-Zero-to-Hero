@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/controlled_variable
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3), the variable that the control system attempts to keep at the set point value. The set point may be constant or variable.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3)
 > "The variable that the control system attempts to keep at the set point value. The set point may be constant or variable."
 > Link: https://csrc.nist.gov/glossary/term/controlled_variable

@@ -14,10 +14,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, software to detect unprotected shares.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Software to detect unprotected shares."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

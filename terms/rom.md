@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/rom
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-88 Rev. 1, NIST SP 1800-21B), rOM is a pre-recorded storage medium that can only be read from and not written to.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-88 Rev. 1, NIST SP 1800-21B)
 > "ROM is a pre-recorded storage medium that can only be read from and not written to."
 > Link: https://csrc.nist.gov/glossary/term/rom

@@ -27,10 +27,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/privacy_control_baseline
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-37 Rev. 2), a collection of controls specifically assembled or brought together by a group, organization, or community of interest to address the privacy protection needs of individuals.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2)
 > "A collection of controls specifically assembled or brought together by a group, organization, or community of interest to address the privacy protection needs of individuals."
 > Link: https://csrc.nist.gov/glossary/term/privacy_control_baseline

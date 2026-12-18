@@ -32,10 +32,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/autonomous_system
 ---
 
-## Summary
-Per SANS, one network or series of networks that are all under one administrative control. An autonomous system is also sometimes referred to as a routing domain. An autonomous system is assigned a globally unique number, sometimes called an Autonomous System Number (ASN). Per NIST CSRC (NIST TN 2060), an Autonomous System specifies a network, mostly an organization that can own or announce network addresses to the Internet.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "One network or series of networks that are all under one administrative control. An autonomous system is also sometimes referred to as a routing domain. An autonomous system is assigned a globally unique number, sometimes called an Autonomous System Number (ASN)."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

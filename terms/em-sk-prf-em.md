@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/sk_prf
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-208), an n-byte key used to pseudorandomly generate the randomizer r.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-208)
 > "An n-byte key used to pseudorandomly generate the randomizer r."
 > Link: https://csrc.nist.gov/glossary/term/sk_prf

@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/systems_security_engineer
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), individual who practices the discipline of systems security engineering, regardless of their formal title. Additionally, the term <i>systems security engineer</i> refers to multiple individuals who operate on the same team or cooperating teams.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "Individual who practices the discipline of systems security engineering, regardless of their formal title. Additionally, the term <i>systems security engineer</i> refers to multiple individuals who operate on the same team or cooperating teams."
 > Link: https://csrc.nist.gov/glossary/term/systems_security_engineer

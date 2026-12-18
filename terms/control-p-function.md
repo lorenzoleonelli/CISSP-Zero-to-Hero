@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/control_pf
 ---
 
-## Summary
-Per NIST CSRC (NIST Privacy Framework Version 1.0), develop and implement appropriate activities to enable organizations or individuals to manage data with sufficient granularity to manage privacy risks.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST Privacy Framework Version 1.0)
 > "Develop and implement appropriate activities to enable organizations or individuals to manage data with sufficient granularity to manage privacy risks."
 > Link: https://csrc.nist.gov/glossary/term/control_pf

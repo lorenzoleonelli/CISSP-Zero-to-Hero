@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/threat_event_outcome
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-161r1-upd1), the effect a threat acting upon a vulnerability has on the confidentiality, integrity, and/or availability of the organization’s operations, assets, or individuals.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-161r1-upd1)
 > "The effect a threat acting upon a vulnerability has on the confidentiality, integrity, and/or availability of the organization’s operations, assets, or individuals."
 > Link: https://csrc.nist.gov/glossary/term/threat_event_outcome

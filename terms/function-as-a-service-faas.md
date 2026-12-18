@@ -18,10 +18,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a cloud-computing service that allows customers to execute code in response to events, without managing the complex infrastructure.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A cloud-computing service that allows customers to execute code in response to events, without managing the complex infrastructure."
 > Link: https://www.cisa.gov/

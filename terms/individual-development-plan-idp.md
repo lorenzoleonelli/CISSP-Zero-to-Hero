@@ -43,10 +43,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/identity_provider
 ---
 
-## Summary
-Per CISA, is a personalized, living document that maps an employee's career goals, skill gaps, and professional growth strategies. It is an employee-driven collaborative tool - not a performance evaluation - designed to align personal ambitions with organizational needs. Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), the party in a federation transaction that creates an assertion for the subscriber and transmits the assertion to the RP.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Is a personalized, living document that maps an employee's career goals, skill gaps, and professional growth strategies. It is an employee-driven collaborative tool - not a performance evaluation - designed to align personal ambitions with organizational needs."
 > Link: https://www.cisa.gov/

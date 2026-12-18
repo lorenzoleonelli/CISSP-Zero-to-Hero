@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/controller
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3), a device or program that operates automatically to regulate a controlled variable.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3)
 > "A device or program that operates automatically to regulate a controlled variable."
 > Link: https://csrc.nist.gov/glossary/term/controller

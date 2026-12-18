@@ -65,10 +65,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_agreement
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-227), a (pair-wise) key-establishment procedure in which the resultant secret keying material is a function of information contributed by both participants so that neither party can predetermine the value of the secret keying material independent of the contributions of the other party. Contrast with key transport.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-227)
 > "A (pair-wise) key-establishment procedure in which the resultant secret keying material is a function of information contributed by both participants so that neither party can predetermine the value of the secret keying material independent of the contributions of the other party. Contrast with key transport."
 > Link: https://csrc.nist.gov/glossary/term/key_agreement

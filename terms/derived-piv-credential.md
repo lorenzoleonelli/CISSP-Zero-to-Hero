@@ -33,10 +33,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/derived_piv_credential
 ---
 
-## Summary
-Per NIST CSRC (FIPS 201-3), a credential&nbsp;issued based on proof of possession and control of a PIV Card. Derived&nbsp;PIV credentials are typically used in situations that do not easily accommodate a PIV&nbsp;Card, such&nbsp;as&nbsp;in&nbsp;conjunction&nbsp;with&nbsp;mobile&nbsp;devices.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
 > "A credential&nbsp;issued based on proof of possession and control of a PIV Card. Derived&nbsp;PIV credentials are typically used in situations that do not easily accommodate a PIV&nbsp;Card, such&nbsp;as&nbsp;in&nbsp;conjunction&nbsp;with&nbsp;mobile&nbsp;devices."
 > Link: https://csrc.nist.gov/glossary/term/derived_piv_credential

@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/state_update
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8301), an on-chain transaction used to anchor the current state of an external ledger onto the underlying blockchain.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8301)
 > "An on-chain transaction used to anchor the current state of an external ledger onto the underlying blockchain."
 > Link: https://csrc.nist.gov/glossary/term/state_update

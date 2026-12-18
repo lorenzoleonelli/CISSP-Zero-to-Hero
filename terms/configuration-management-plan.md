@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/configuration_management_plan
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-128, NIST SP 800-128), a comprehensive description of the roles, responsibilities, policies, and procedures that apply when managing the configuration of products and systems.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-128, NIST SP 800-128)
 > "A comprehensive description of the roles, responsibilities, policies, and procedures that apply when managing the configuration of products and systems."
 > Link: https://csrc.nist.gov/glossary/term/configuration_management_plan

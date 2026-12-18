@@ -16,10 +16,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, an exchange of data, information, and/or knowledge to manage risks or respond to incidents.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "An exchange of data, information, and/or knowledge to manage risks or respond to incidents."
 > Link: https://www.cisa.gov/

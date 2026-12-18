@@ -58,10 +58,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-188), characteristic or property of an entity that can be used to describe its state, appearance, or other aspect. Per IETF RFC 4949 (Normative / Defined term), information of a particular type concerning an identifiable system entity or object. An "attribute type" is the component of an attribute that indicates the class of information given by the attribute; and an "attribute value" is a particular instance of the class of information indicated by an attribute type. (See: attribute certificate.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-188)
 > "Characteristic or property of an entity that can be used to describe its state, appearance, or other aspect."
 > Link: https://csrc.nist.gov/glossary/term/attribute

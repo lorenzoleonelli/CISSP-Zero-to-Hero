@@ -29,10 +29,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/static_key_pair
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56A Rev. 2), a key pair, consisting of a private key (i.e., a static private key) and a public key (i.e., a static public key) that is intended for use for a relatively long period of time and is typically intended for use in multiple key establishment transactions. Contrast with an ephemeral key pair.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56A Rev. 2)
 > "A key pair, consisting of a private key (i.e., a static private key) and a public key (i.e., a static public key) that is intended for use for a relatively long period of time and is typically intended for use in multiple key establishment transactions. Contrast with an ephemeral key pair."
 > Link: https://csrc.nist.gov/glossary/term/static_key_pair

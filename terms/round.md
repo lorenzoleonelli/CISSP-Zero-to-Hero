@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/round
 ---
 
-## Summary
-Per NIST CSRC (FIPS 197), a sequence of transformations of the state that is iterated&nbsp;<span class="math-tex">\(Nr\)</span>&nbsp;times in the specifications of CIPHER, INVCIPHER, and EQINVCIPHER. The sequence consists of four transformations, except for one iteration, in which one of the transformations is omitted.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 197)
 > "A sequence of transformations of the state that is iterated&nbsp;<span class="math-tex">\(Nr\)</span>&nbsp;times in the specifications of CIPHER, INVCIPHER, and EQINVCIPHER. The sequence consists of four transformations, except for one iteration, in which one of the transformations is omitted."
 > Link: https://csrc.nist.gov/glossary/term/round

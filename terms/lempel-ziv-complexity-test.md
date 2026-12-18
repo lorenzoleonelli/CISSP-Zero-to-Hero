@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/lempel_ziv_complexity_test
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 6390, NISTIR 6483), the purpose of the test is to determine how far the tested sequence can be compressed. The sequence is considered to be non-random if it can be significantly compressed.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 6390, NISTIR 6483)
 > "The purpose of the test is to determine how far the tested sequence can be compressed. The sequence is considered to be non-random if it can be significantly compressed"
 > Link: https://csrc.nist.gov/glossary/term/lempel_ziv_complexity_test

@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/authorized_party
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4), in federation, the organization, person, or entity that is responsible for making decisions regarding the release of information within the federation transaction, most notably subscriber attributes. This is often the subscriber (when runtime decisions are used) or the party operating the IdP (when allowlists are used).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
 > "In federation, the organization, person, or entity that is responsible for making decisions regarding the release of information within the federation transaction, most notably subscriber attributes. This is often the subscriber (when runtime decisions are used) or the party operating the IdP (when allowlists are used)."
 > Link: https://csrc.nist.gov/glossary/term/authorized_party

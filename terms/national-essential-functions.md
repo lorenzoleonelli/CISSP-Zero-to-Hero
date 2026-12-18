@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/national_essential_functions
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), the select functions that are necessary to lead and sustain the United States during a catastrophic emergency and that, therefore, must be supported through COOP, COG, and ECG capabilities.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "The select functions that are necessary to lead and sustain the United States during a catastrophic emergency and that, therefore, must be supported through COOP, COG, and ECG capabilities."
 > Link: https://csrc.nist.gov/glossary/term/national_essential_functions

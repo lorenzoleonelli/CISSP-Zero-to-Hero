@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/local_area_network
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-82r3), a group of computers and other devices dispersed over a relatively limited area and connected by a communications link that enables any device to interact with any other on the network.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-82r3)
 > "A group of computers and other devices dispersed over a relatively limited area and connected by a communications link that enables any device to interact with any other on the network."
 > Link: https://csrc.nist.gov/glossary/term/local_area_network

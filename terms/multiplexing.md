@@ -14,10 +14,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, to combine multiple signals from possibly disparate sources, in order to transmit them over a single path.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "To combine multiple signals from possibly disparate sources, in order to transmit them over a single path."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

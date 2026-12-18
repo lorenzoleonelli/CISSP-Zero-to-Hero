@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/data_link_layer
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-113), layer of the TCP/IP protocol stack that handles communications on the physical network components such as Ethernet.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-113)
 > "Layer of the TCP/IP protocol stack that handles communications on the physical network components such as Ethernet."
 > Link: https://csrc.nist.gov/glossary/term/data_link_layer

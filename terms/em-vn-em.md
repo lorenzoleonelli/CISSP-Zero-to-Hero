@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/vn
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-22 Rev. 1a), the expected number of runs that would occur in a sequence of length n under an assumption of randomness See Sections 2.3 and 3.3.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "The expected number of runs that would occur in a sequence of length n under an assumption of randomness See Sections 2.3 and 3.3."
 > Link: https://csrc.nist.gov/glossary/term/vn

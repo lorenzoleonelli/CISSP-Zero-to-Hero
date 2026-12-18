@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/defect_type
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8011 Vol. 1), a kind of defect that could occur on many assessment objects. Generally, a defect check tests for the presence or absence of a defect type.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
 > "A kind of defect that could occur on many assessment objects. Generally, a defect check tests for the presence or absence of a defect type."
 > Link: https://csrc.nist.gov/glossary/term/defect_type

@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/p_t_completeness
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7878), for a given set of n variables, (p, t)-completeness is the proportion of the C(n, t) combinations that have configuration coverage of at least p.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7878)
 > "For a given set of n variables, (p, t)-completeness is the proportion of the C(n, t) combinations that have configuration coverage of at least p."
 > Link: https://csrc.nist.gov/glossary/term/p_t_completeness

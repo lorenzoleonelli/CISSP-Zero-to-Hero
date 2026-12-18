@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/personal_accountability
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), a policy that requires that every person who accesses sensitive information be held accountable for his or her actions. A method for identity authentication is required.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "A policy that requires that every person who accesses sensitive information be held accountable for his or her actions. A method for identity authentication is required."
 > Link: https://csrc.nist.gov/glossary/term/personal_accountability

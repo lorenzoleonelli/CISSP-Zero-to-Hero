@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/parameter
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152, NIST SP 800-133 Rev. 2), a value that is used to control the operation of a function or that is used by a function to compute one or more outputs.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152, NIST SP 800-133 Rev. 2)
 > "A value that is used to control the operation of a function or that is used by a function to compute one or more outputs."
 > Link: https://csrc.nist.gov/glossary/term/parameter

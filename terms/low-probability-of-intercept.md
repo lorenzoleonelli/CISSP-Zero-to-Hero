@@ -18,10 +18,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), result of TRANSEC measures used to prevent interception of a communication.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "Result of TRANSEC measures used to prevent interception of a communication."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

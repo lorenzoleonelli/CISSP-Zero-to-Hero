@@ -37,10 +37,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/network_address_translation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-77), a mechanism for mapping addresses on one network to addresses on another network, typically private addresses to public addresses.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-77)
 > "A mechanism for mapping addresses on one network to addresses on another network, typically private addresses to public addresses."
 > Link: https://csrc.nist.gov/glossary/term/nat

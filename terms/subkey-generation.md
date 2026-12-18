@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/subkey_generation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38B), an algorithm that derives subkeys from a key.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38B)
 > "An algorithm that derives subkeys from a key."
 > Link: https://csrc.nist.gov/glossary/term/subkey_generation

@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ckms_module
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), a device that performs a set of key and metadata-management functions for at least one CKMS.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "A device that performs a set of key and metadata-management functions for at least one CKMS."
 > Link: https://csrc.nist.gov/glossary/term/ckms_module

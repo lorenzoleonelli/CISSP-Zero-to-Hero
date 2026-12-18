@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/seal_of_approval
 ---
 
-## Summary
-Per NIST CSRC (Cybersecurity Labeling of Consumer Software), a single label indicating a product has met a baseline standard.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (Cybersecurity Labeling of Consumer Software)
 > "A single label indicating a product has met a baseline standard."
 > Link: https://csrc.nist.gov/glossary/term/seal_of_approval

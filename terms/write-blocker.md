@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/write_blocker
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72), a device that allows investigators to examine media while preventing data writes from occurring on the subject media.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72)
 > "A device that allows investigators to examine media while preventing data writes from occurring on the subject media."
 > Link: https://csrc.nist.gov/glossary/term/write_blocker

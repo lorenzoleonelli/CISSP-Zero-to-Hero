@@ -37,10 +37,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/support_a_security_strength
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56C Rev. 2), <p>A security strength of <i>s</i> bits is said to be supported by a particular choice of algorithm, primitive, auxiliary function, or parameters for use in the implementation of a cryptographic mechanism if that choice will not prevent the resulting implementation from attaining a security strength of at least <i>s</i> bits.</p><p>In this Recommendation, it is assumed that implementation choices are intended to support a security strength of 112 bits or more (see [SP 800-57] and [SP 800-131A]).</p>.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56C Rev. 2)
 > "<p>A security strength of <i>s</i> bits is said to be supported by a particular choice of algorithm, primitive, auxiliary function, or parameters for use in the implementation of a cryptographic mechanism if that choice will not prevent the resulting implementation from attaining a security strength of at least <i>s</i> bits.</p><p>In this Recommendation, it is assumed that implementation choices are intended to support a security strength of 112 bits or more (see [SP 800-57] and [SP 800-131A]).</p>"
 > Link: https://csrc.nist.gov/glossary/term/support_a_security_strength

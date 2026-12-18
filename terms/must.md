@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/must
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-227), indicates a requirement of this recommendation that might not be testable by a CMVP testing lab.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-227)
 > "Indicates a requirement of this recommendation that might not be testable by a CMVP testing lab."
 > Link: https://csrc.nist.gov/glossary/term/must

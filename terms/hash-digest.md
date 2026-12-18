@@ -45,10 +45,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/hash_digest
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-102), the result of applying a hash function to data.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-102)
 > "The result of applying a hash function to data."
 > Link: https://csrc.nist.gov/glossary/term/hash_digest

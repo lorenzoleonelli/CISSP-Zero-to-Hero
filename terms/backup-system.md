@@ -42,10 +42,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), the process of copying information or processing status to a redundant system, service, device or medium that can provide the needed processing capability when needed.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "The process of copying information or processing status to a redundant system, service, device or medium that can provide the needed processing capability when needed."
 > Link: https://csrc.nist.gov/glossary/term/backup_system

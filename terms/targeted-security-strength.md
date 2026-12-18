@@ -31,10 +31,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/targeted_security_strength
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56C Rev. 2), the security strength that is intended to be supported by one or more implementation-related choices (such as algorithms, primitives, auxiliary functions, parameter sizes, and/or actual parameters) for the purpose of implementing a cryptographic mechanism.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56C Rev. 2)
 > "The security strength that is intended to be supported by one or more implementation-related choices (such as algorithms, primitives, auxiliary functions, parameter sizes, and/or actual parameters) for the purpose of implementing a cryptographic mechanism."
 > Link: https://csrc.nist.gov/glossary/term/targeted_security_strength

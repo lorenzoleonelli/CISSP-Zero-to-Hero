@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/label_limit
 ---
 
-## Summary
-Per NIST CSRC (NIST AI 100-2e2025), a capability with which an attacker does not control the labels of training sam­ples in supervised learning.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > "A capability with which an attacker does not control the labels of training sam­ples in supervised learning."
 > Link: https://csrc.nist.gov/glossary/term/label_limit

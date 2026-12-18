@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/group_identifier_level_2
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7250, NISTIR 7387), a GID1-like identifier.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7250, NISTIR 7387)
 > "a GID1-like identifier."
 > Link: https://csrc.nist.gov/glossary/term/group_identifier_level_2

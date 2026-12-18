@@ -70,10 +70,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-108r1), a bit string such that non-overlapping segments of the string (with the required lengths) can be used as cryptographic keys or other secret (pseudorandom) parameters. Per IETF RFC 4949, 1. (I) Data that is needed to establish and maintain a cryptographic security association, such as keys, key pairs, and IVs. 2. (O) "Key, code, or authentication information in physical or magnetic form." [C4009] (Compare: COMSEC material.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-108r1)
 > "A bit string such that non-overlapping segments of the string (with the required lengths) can be used as cryptographic keys or other secret (pseudorandom) parameters."
 > Link: https://csrc.nist.gov/glossary/term/keying_material

@@ -70,10 +70,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/identity_verification
 ---
 
-## Summary
-Per NIST CSRC (FIPS 201-3), the process of confirming or denying that a claimed identity is correct by comparing the credentials of a person requesting access with those previously proven and associated with the PIV Card or a derived PIV credential associated with the identity being claimed.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
 > "The process of confirming or denying that a claimed identity is correct by comparing the credentials of a person requesting access with those previously proven and associated with the PIV Card or a derived PIV credential associated with the identity being claimed."
 > Link: https://csrc.nist.gov/glossary/term/identity_verification

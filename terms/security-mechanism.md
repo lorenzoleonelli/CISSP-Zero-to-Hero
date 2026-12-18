@@ -27,10 +27,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), a method or process (or a device incorporating it) that can be used in a system to implement a security service that is provided by or within the system. (See: Tutorial under "security policy". Compare: security doctrine.) Usage: Usually understood to refer primarily to components of communication security, computer security, and emanation security. Examples: Authentication exchange, checksum, digital signature, encryption, and traffic padding.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "A method or process (or a device incorporating it) that can be used in a system to implement a security service that is provided by or within the system. (See: Tutorial under "security policy". Compare: security doctrine.) Usage: Usually understood to refer primarily to components of communication security, computer security, and emanation security. Examples: Authentication exchange, checksum, digital signature, encryption, and traffic padding."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

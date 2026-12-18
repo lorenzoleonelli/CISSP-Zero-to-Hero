@@ -16,10 +16,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, store-and-Forward is a method of switching where the entire packet is read by a switch to determine if it is intact before forwarding it.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Store-and-Forward is a method of switching where the entire packet is read by a switch to determine if it is intact before forwarding it."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

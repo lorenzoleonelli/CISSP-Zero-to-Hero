@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, sending strange packets to a system in order to gauge how it responds to determine the operating system.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Sending strange packets to a system in order to gauge how it responds to determine the operating system."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

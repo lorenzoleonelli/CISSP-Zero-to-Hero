@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/conventional_bios
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-147, NIST SP 800-147B), legacy boot firmware used in many x86-compatible computer systems. Also known as the legacy BIOS.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-147, NIST SP 800-147B)
 > "Legacy boot firmware used in many x86-compatible computer systems. Also known as the legacy BIOS."
 > Link: https://csrc.nist.gov/glossary/term/conventional_bios

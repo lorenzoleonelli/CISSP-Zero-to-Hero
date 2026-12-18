@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/network_extension
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-113), a method of providing partial or complete network access to remote users.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-113)
 > "A method of providing partial or complete network access to remote users."
 > Link: https://csrc.nist.gov/glossary/term/network_extension

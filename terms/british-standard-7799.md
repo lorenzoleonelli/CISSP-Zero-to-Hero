@@ -27,10 +27,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, a standard code of practice and provides guidance on how to secure an information system. It includes the management framework, objectives, and control requirements for information security management systems. Per IETF RFC 4949 (Normative / Defined term), part 1 of the standard is a code of practice for how to secure an information system. Part 2 specifies the management framework, objectives, and control requirements for information security management systems. [BS7799] (See: ISO 17799.).
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A standard code of practice and provides guidance on how to secure an information system. It includes the management framework, objectives, and control requirements for information security management systems."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

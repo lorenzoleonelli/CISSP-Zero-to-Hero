@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/decryption_key
 ---
 
-## Summary
-Per NIST CSRC (FIPS 203), a cryptographic key that is used with a PKE in order to decrypt ciphertexts into plaintexts. The decryption key must be kept private and must be destroyed after it is no longer needed.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 203)
 > "A cryptographic key that is used with a PKE in order to decrypt ciphertexts into plaintexts. The decryption key must be kept private and must be destroyed after it is no longer needed."
 > Link: https://csrc.nist.gov/glossary/term/decryption_key

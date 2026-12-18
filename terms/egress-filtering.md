@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/egress_filtering
 ---
 
-## Summary
-Per SANS, filtering outbound traffic. Per NIST CSRC (NIST SP 800-41 Rev. 1), filtering of outgoing network traffic.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Filtering outbound traffic."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

@@ -66,10 +66,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (FIPS 201-3), a highly structured specification of an acceptable approach within a framework for solving a specific problem. An architecture contains descriptions of all the <i>components</i> of a selected, acceptable solution while allowing certain details of specific <i>components</i> to be variable to satisfy related constraints (e.g., costs, local environment, user acceptability). Per IETF RFC 4949 (Informational / Cross-reference), see: security architecture, system architecture.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
 > "A highly structured specification of an acceptable approach within a framework for solving a specific problem. An architecture contains descriptions of all the <i>components</i> of a selected, acceptable solution while allowing certain details of specific <i>components</i> to be variable to satisfy related constraints (e.g., costs, local environment, user acceptability)."
 > Link: https://csrc.nist.gov/glossary/term/architecture

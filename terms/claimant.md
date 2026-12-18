@@ -34,10 +34,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/claimant
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, FIPS 201, NIST SP 800-63-2, NIST SP 800-63-4, NIST SP 800-63A-4), a subject whose identity is to be verified using one or more authentication protocols.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, FIPS 201, NIST SP 800-63-2, NIST SP 800-63-4, NIST SP 800-63A-4)
 > "A subject whose identity is to be verified using one or more authentication protocols."
 > Link: https://csrc.nist.gov/glossary/term/claimant

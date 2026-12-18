@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/multi_level_security_domain
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), a security domain that supports information protection at more than one impact-level.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "A security domain that supports information protection at more than one impact-level."
 > Link: https://csrc.nist.gov/glossary/term/multi_level_security_domain

@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ebits
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56B Rev. 2), the bit length of the RSA exponent e.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2)
 > "The bit length of the RSA exponent e."
 > Link: https://csrc.nist.gov/glossary/term/ebits

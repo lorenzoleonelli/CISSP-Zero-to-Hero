@@ -18,10 +18,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), a cryptographic token in the form of a smart card or a PC card.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "A cryptographic token in the form of a smart card or a PC card."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

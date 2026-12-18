@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/orphan_block
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8202), any block that is not in the main chain after a temporary ledger conflict.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "Any block that is not in the main chain after a temporary ledger conflict."
 > Link: https://csrc.nist.gov/glossary/term/orphan_block

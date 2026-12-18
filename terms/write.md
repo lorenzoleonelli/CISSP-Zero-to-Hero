@@ -23,10 +23,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), /security model/ A system operation that causes a flow of information from a subject to an object. (See: access mode. Compare: read.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "/security model/ A system operation that causes a flow of information from a subject to an object. (See: access mode. Compare: read.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

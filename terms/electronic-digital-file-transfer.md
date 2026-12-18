@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/electronic_digital_file_transfer
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-47 Rev. 1), transmission of a file (information) between two systems via a file transfer (communications) protocol.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-47 Rev. 1)
 > "Transmission of a file (information) between two systems via a file transfer (communications) protocol."
 > Link: https://csrc.nist.gov/glossary/term/electronic_digital_file_transfer

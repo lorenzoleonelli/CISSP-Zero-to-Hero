@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/dc
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-82 Rev. 2), a server responsible for managing domain information, such as login identification and passwords.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-82 Rev. 2)
 > "A server responsible for managing domain information, such as login identification and passwords."
 > Link: https://csrc.nist.gov/glossary/term/dc

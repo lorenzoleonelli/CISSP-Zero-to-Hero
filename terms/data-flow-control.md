@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/data_flow_control
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), see with information flow control.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "See with information flow control."
 > Link: https://csrc.nist.gov/glossary/term/data_flow_control

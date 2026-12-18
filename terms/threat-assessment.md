@@ -24,10 +24,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per SANS, a threat assessment is the identification of types of threats that an organization might be exposed to. Per CISA, the product or process of identifying or evaluating entities, actions, or occurrences, whether natural or man-made, that have or indicate the potential to harm life, information, operations, and/or property.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A threat assessment is the identification of types of threats that an organization might be exposed to."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

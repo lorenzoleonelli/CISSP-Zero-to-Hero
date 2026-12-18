@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/x_power_x
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-106), a string of x zero bits. For example, 05 = 00000.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-106)
 > "A string of x zero bits. For example, 05 = 00000."
 > Link: https://csrc.nist.gov/glossary/term/x_power_x

@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/tailored_control_baseline
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-37 Rev. 2, NIST SP 800-53B), a set of controls resulting from the application of tailoring guidance to a control baseline. See tailoring.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2, NIST SP 800-53B)
 > "A set of controls resulting from the application of tailoring guidance to a control baseline. See tailoring."
 > Link: https://csrc.nist.gov/glossary/term/tailored_control_baseline

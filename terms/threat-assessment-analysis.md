@@ -40,10 +40,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/threat_assessment_analysis
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-161r1-upd1), formal description and evaluation of threat to a system or organization.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-161r1-upd1)
 > "Formal description and evaluation of threat to a system or organization."
 > Link: https://csrc.nist.gov/glossary/term/threat_assessment_analysis

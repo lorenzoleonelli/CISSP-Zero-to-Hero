@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/assurance_evidence
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), the information upon which decisions regarding assurance, trustworthiness, and risk of the solution are substantiated.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "The information upon which decisions regarding assurance, trustworthiness, and risk of the solution are substantiated."
 > Link: https://csrc.nist.gov/glossary/term/assurance_evidence

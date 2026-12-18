@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cryptographic_api_next_generation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D), the long-term replacement for the Cryptographic Application Programming Interface (CAPI).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D)
 > "The long-term replacement for the Cryptographic Application Programming Interface (CAPI)."
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_api_next_generation

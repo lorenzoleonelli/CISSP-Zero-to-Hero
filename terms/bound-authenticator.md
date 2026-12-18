@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/bound_authenticator
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4), an authenticator verified by the RP in addition to an assertion at FAL3. The bound authenticator is bound to the RP subscriber account.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
 > "An authenticator verified by the RP in addition to an assertion at FAL3. The bound authenticator is bound to the RP subscriber account."
 > Link: https://csrc.nist.gov/glossary/term/bound_authenticator

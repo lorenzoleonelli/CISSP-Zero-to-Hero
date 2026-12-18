@@ -17,10 +17,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), the science and practice of extracting information from signals. (See: signal security.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "The science and practice of extracting information from signals. (See: signal security.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

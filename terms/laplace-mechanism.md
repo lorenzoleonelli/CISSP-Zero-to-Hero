@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/laplace_mechanism
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-226), an algorithmic primitive for differential privacy that adds random noise sampled from the Laplace distribution to the output of a query.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-226)
 > "An algorithmic primitive for differential privacy that adds random noise sampled from the Laplace distribution to the output of a query."
 > Link: https://csrc.nist.gov/glossary/term/laplace_mechanism

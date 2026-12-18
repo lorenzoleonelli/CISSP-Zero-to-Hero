@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cbeff_root_header
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 6529-A), the CBEFF Standard Biometric Header that precedes all others in a CBEFF nested structure.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 6529-A)
 > "The CBEFF Standard Biometric Header that precedes all others in a CBEFF nested structure"
 > Link: https://csrc.nist.gov/glossary/term/cbeff_root_header

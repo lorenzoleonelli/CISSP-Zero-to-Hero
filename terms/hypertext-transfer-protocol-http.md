@@ -41,10 +41,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, the protocol in the Internet Protocol (IP) family used to transport hypertext documents across an internet. Per NIST CSRC (NIST SP 1800-16B, NISTIR 7250, NISTIR 7387), a standard method for communication between clients and Web servers. Per IETF RFC 4949 (Informational / Cross-reference), see: Hypertext Transfer Protocol.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "The protocol in the Internet Protocol (IP) family used to transport hypertext documents across an internet."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

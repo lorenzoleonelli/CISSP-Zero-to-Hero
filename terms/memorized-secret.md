@@ -75,10 +75,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/memorized_secret
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-82r3), a string of characters (letters, numbers, and other symbols) used to authenticate an identity or to verify access authorization.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-82r3)
 > "A string of characters (letters, numbers, and other symbols) used to authenticate an identity or to verify access authorization."
 > Link: https://csrc.nist.gov/glossary/term/memorized_secret

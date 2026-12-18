@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/rv
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-106), the random value that is combined with the message Ms to produce the randomized message M.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-106)
 > "The random value that is combined with the message Ms to produce the randomized message M."
 > Link: https://csrc.nist.gov/glossary/term/rv

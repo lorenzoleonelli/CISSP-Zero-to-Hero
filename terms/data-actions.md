@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/data_actions
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8062, NISTIR 8228), system operations that process PII.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8062, NISTIR 8228)
 > "System operations that process PII."
 > Link: https://csrc.nist.gov/glossary/term/data_actions

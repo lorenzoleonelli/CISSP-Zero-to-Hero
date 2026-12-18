@@ -56,11 +56,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, decryption is the process of transforming an encrypted message into its original plaintext. Per CISA, the process of transforming ciphertext into its original plaintext.
-The process of converting encrypted data back into its original form, so it can be understood. Per NIST CSRC (NIST IR 8459), the process of transforming ciphertext into plaintext. Per IETF RFC 4949 (Informational / Cross-reference), see: secondary definition under "encryption".
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Decryption is the process of transforming an encrypted message into its original plaintext."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

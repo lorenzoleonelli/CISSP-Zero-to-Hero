@@ -38,10 +38,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/authenticator_assurance_level
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-10B), a list of applications and application components (libraries, configuration files, etc.) that are authorized to be present or active on a host according to a well-defined baseline.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-10B)
 > "A list of applications and application components (libraries, configuration files, etc.) that are authorized to be present or active on a host according to a well-defined baseline."
 > Link: https://csrc.nist.gov/glossary/term/aal

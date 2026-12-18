@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/data_validation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-55v1), the process of determining that data or a process for collecting data is acceptable according to a predefined set of tests and the results of those tests.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-55v1)
 > "The process of determining that data or a process for collecting data is acceptable according to a predefined set of tests and the results of those tests."
 > Link: https://csrc.nist.gov/glossary/term/data_validation

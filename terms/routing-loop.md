@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, a routing loop is where two or more poorly configured routers repeatedly exchange the same packet over and over.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A routing loop is where two or more poorly configured routers repeatedly exchange the same packet over and over."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

@@ -28,10 +28,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/system_related_security_risk
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-18r2), risk that arises through the loss of confidentiality, integrity, or availability of information or systems and that considers impacts to the organization (including assets, mission, functions, image, or reputation), individuals, other organizations, and the Nation.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-18r2)
 > "Risk that arises through the loss of confidentiality, integrity, or availability of information or systems and that considers impacts to the organization (including assets, mission, functions, image, or reputation), individuals, other organizations, and the Nation."
 > Link: https://csrc.nist.gov/glossary/term/system_related_security_risk

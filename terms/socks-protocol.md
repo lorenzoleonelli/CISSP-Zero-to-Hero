@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/socks_protocol
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-44 Version 2), an Internet protocol to allow client applications to form a circuit-level gateway to a network firewall via a proxy service.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-44 Version 2)
 > "An Internet protocol to allow client applications to form a circuit-level gateway to a network firewall via a proxy service."
 > Link: https://csrc.nist.gov/glossary/term/socks_protocol

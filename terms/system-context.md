@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/system_context
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), the specific system elements, boundaries, interconnections, interactions, and operational environment that define a system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "The specific system elements, boundaries, interconnections, interactions, and operational environment that define a system."
 > Link: https://csrc.nist.gov/glossary/term/system_context

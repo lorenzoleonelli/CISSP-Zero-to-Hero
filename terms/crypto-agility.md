@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/crypto_agility
 ---
 
-## Summary
-Per NIST CSRC (NIST CSWP 39-upd1), the capabilities needed to replace and adapt cryptographic algorithms in protocols, applications, software, hardware, firmware, and infrastructures while preserving security and ongoing operations.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST CSWP 39-upd1)
 > "The capabilities needed to replace and adapt cryptographic algorithms in protocols, applications, software, hardware, firmware, and infrastructures while preserving security and ongoing operations."
 > Link: https://csrc.nist.gov/glossary/term/crypto_agility

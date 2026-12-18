@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/electronic_evidence
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-72), information and data of investigative value that is stored on or transmitted by an electronic device.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-72)
 > "Information and data of investigative value that is stored on or transmitted by an electronic device."
 > Link: https://csrc.nist.gov/glossary/term/electronic_evidence

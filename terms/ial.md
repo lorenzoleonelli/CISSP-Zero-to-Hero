@@ -35,10 +35,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/identity_assurance_level
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-17b), a category that conveys the degree of confidence that the applicant’s claimed identity is their real identity.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-17b)
 > "A category that conveys the degree of confidence that the applicant’s claimed identity is their real identity."
 > Link: https://csrc.nist.gov/glossary/term/ial

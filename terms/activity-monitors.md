@@ -18,10 +18,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, activity monitors aim to prevent virus infection by monitoring for malicious activity on a system, and blocking that activity when possible.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Activity monitors aim to prevent virus infection by monitoring for malicious activity on a system, and blocking that activity when possible."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

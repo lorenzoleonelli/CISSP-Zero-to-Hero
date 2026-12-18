@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cradle
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-101 Rev. 1), a docking station, which creates an interface between a user’s PC and PDA and enables communication and battery recharging.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1)
 > "A docking station, which creates an interface between a user’s PC and PDA and enables communication and battery recharging."
 > Link: https://csrc.nist.gov/glossary/term/cradle

@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/loc_rib
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-54), routes selected from the adj-RIB-In table.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-54)
 > "Routes selected from the adj-RIB-In table."
 > Link: https://csrc.nist.gov/glossary/term/loc_rib

@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/deprecated
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-131A Rev.2), the algorithm and key length may be used, but the user must accept some security risk. The term is used when discussing the key lengths or algorithms that may be used to apply cryptographic protection.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-131A Rev.2)
 > "The algorithm and key length may be used, but the user must accept some security risk. The term is used when discussing the key lengths or algorithms that may be used to apply cryptographic protection."
 > Link: https://csrc.nist.gov/glossary/term/deprecated

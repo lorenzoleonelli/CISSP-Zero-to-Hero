@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/x_mod_n
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-106), the unique remainder r, 0£ r £ (n – 1), when integer x is divided by positive integer n. For example, 23 mod 7 = 2.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-106)
 > "The unique remainder r, 0£ r £ (n – 1), when integer x is divided by positive integer n. For example, 23 mod 7 = 2."
 > Link: https://csrc.nist.gov/glossary/term/x_mod_n

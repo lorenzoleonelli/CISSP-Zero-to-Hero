@@ -36,11 +36,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, a cryptographic key that is used in a symmetric cryptographic algorithm. Per CISA, a cryptographic key that is used to perform both the cryptographic operation and its inverse, for example to encrypt plaintext and decrypt ciphertext, or create a message authentication code and to verify the code.
-Also, a cryptographic algorithm that uses a single key (i.e., a secret key) for both encryption of plaintext and decryption of ciphertext. Per IETF RFC 4949 (Informational / Cross-reference), a cryptographic key that is used in a symmetric cryptographic algorithm. (See: symmetric cryptography.).
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A cryptographic key that is used in a symmetric cryptographic algorithm."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

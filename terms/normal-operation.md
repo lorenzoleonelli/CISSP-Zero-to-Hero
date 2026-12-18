@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/normal_operation
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 5153), the process of using a system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 5153)
 > "The process of using a system."
 > Link: https://csrc.nist.gov/glossary/term/normal_operation

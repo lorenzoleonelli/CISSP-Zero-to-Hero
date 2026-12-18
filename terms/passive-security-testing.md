@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/passive_security_testing
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-115), security testing that does not involve any direct interaction with the targets, such as sending packets to a target.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-115)
 > "Security testing that does not involve any direct interaction with the targets, such as sending packets to a target."
 > Link: https://csrc.nist.gov/glossary/term/passive_security_testing

@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/reproducibility
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-30 Rev. 1), the ability of different experts to produce the same results from the same data.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-30 Rev. 1)
 > "The ability of different experts to produce the same results from the same data."
 > Link: https://csrc.nist.gov/glossary/term/reproducibility

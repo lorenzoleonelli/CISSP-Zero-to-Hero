@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/general_purpose_enterprise_cross_domain_service
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), an enterprise cross domain service available to authorized users of connected networks that supports a broad range of data types.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "An enterprise cross domain service available to authorized users of connected networks that supports a broad range of data types."
 > Link: https://csrc.nist.gov/glossary/term/general_purpose_enterprise_cross_domain_service

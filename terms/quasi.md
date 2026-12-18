@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/quasi
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38C), a bit string representation of the octet length of P.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38C)
 > "A bit string representation of the octet length of P."
 > Link: https://csrc.nist.gov/glossary/term/quasi

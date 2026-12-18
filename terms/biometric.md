@@ -28,10 +28,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, biometrics are automated methods for recognizing individuals based on unique biological (fingerprints, iris, facial features) or behavioral (typing rhythm, gait) traits, primarily used for security, identification, and authentication. This method verifies a user's identity by using their biological characteristics instead of passwords, which can be forgotten or stolen. While highly convenient and difficult to forge, biometrics are most effective when used in combination with other security measures, as they carry their own set of privacy risks and can be vulnerable to advanced attacks like deepfakes.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Biometrics are automated methods for recognizing individuals based on unique biological (fingerprints, iris, facial features) or behavioral (typing rhythm, gait) traits, primarily used for security, identification, and authentication. This method verifies a user's identity by using their biological characteristics instead of passwords, which can be forgotten or stolen. While highly convenient and difficult to forge, biometrics are most effective when used in combination with other security measures, as they carry their own set of privacy risks and can be vulnerable to advanced attacks like deepfakes."
 > Link: https://www.cisa.gov/

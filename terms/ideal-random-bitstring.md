@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ideal_random_bitstring
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90A Rev. 1), see Ideal Random Sequence.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90A Rev. 1)
 > "See Ideal Random Sequence."
 > Link: https://csrc.nist.gov/glossary/term/ideal_random_bitstring

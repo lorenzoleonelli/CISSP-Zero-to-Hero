@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/data_intruder
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-188), a data user who attempts to disclose information about a population through identification or attribution.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-188)
 > "A data user who attempts to disclose information about a population through identification or attribution."
 > Link: https://csrc.nist.gov/glossary/term/data_intruder

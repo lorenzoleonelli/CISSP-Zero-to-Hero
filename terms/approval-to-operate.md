@@ -39,10 +39,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/approval_to_operate
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), the official management decision issued by a designated accrediting authority (DAA) or principal accrediting authority (PAA) to authorize operation of an information system and to explicitly accept the residual risk to agency operations (including mission, functions, image, or reputation), agency assets, or individuals.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "The official management decision issued by a designated accrediting authority (DAA) or principal accrediting authority (PAA) to authorize operation of an information system and to explicitly accept the residual risk to agency operations (including mission, functions, image, or reputation), agency assets, or individuals."
 > Link: https://csrc.nist.gov/glossary/term/approval_to_operate

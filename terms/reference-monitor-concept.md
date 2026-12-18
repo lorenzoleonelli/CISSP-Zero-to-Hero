@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/reference_monitor_concept
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), an abstract model of the necessary and sufficient properties that must be achieved by any mechanism that performs an access mediation control function.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "An abstract model of the necessary and sufficient properties that must be achieved by any mechanism that performs an access mediation control function."
 > Link: https://csrc.nist.gov/glossary/term/reference_monitor_concept

@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/sensing_capability
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8228), the ability to provide an observation of an aspect of the physical world in the form of measurement data.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8228)
 > "The ability to provide an observation of an aspect of the physical world in the form of measurement data."
 > Link: https://csrc.nist.gov/glossary/term/sensing_capability

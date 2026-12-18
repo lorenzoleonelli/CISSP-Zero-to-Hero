@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/transforming_application
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 6529-A), an application that transforms a CBEFF Basic Data Structure from one Patron Format into another Patron Format. This can include processing of the content of the BDB, but need not. CBEFF defines rules for migrat­ ing the values in Standard Biometric Header fields.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 6529-A)
 > "An application that transforms a CBEFF Basic Data Structure from one Patron Format into another Patron Format. This can include processing of the content of the BDB, but need not. CBEFF defines rules for migrat­ ing the values in Standard Biometric Header fields."
 > Link: https://csrc.nist.gov/glossary/term/transforming_application

@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/rationale
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8278Ar1), the explanation for why a Reference Document Element and a Focal Document Element are related within a set theory relationship mapping. This will be one of the following: syntactic, semantic, or functional.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8278Ar1)
 > "The explanation for why a Reference Document Element and a Focal Document Element are related within a set theory relationship mapping. This will be one of the following: syntactic, semantic, or functional."
 > Link: https://csrc.nist.gov/glossary/term/rationale

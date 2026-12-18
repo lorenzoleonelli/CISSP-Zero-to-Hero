@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/k1
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38B), the first subkey.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38B)
 > "The first subkey."
 > Link: https://csrc.nist.gov/glossary/term/k1

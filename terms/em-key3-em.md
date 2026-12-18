@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key3
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38B), the third component of a TDEA key.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38B)
 > "The third component of a TDEA key."
 > Link: https://csrc.nist.gov/glossary/term/key3

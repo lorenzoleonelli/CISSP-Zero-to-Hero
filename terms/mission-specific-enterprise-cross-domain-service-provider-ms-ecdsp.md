@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/mission_specific_ecdsp
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), an ECDSP providing an enterprise cross domain service that is available to a select community [e.g., signals intelligence (SIGINT), geospatial intelligence (GEOINT), Special Operations, Maritime] with a limited set of data types and security domains.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "An ECDSP providing an enterprise cross domain service that is available to a select community [e.g., signals intelligence (SIGINT), geospatial intelligence (GEOINT), Special Operations, Maritime] with a limited set of data types and security domains."
 > Link: https://csrc.nist.gov/glossary/term/mission_specific_ecdsp

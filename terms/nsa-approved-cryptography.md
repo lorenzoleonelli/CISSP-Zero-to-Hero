@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/nsa_approved_cryptography
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015), cryptography that consists of: (i) an approved algorithm; (ii) an implementation that has been approved for the protection of classified information in a particular environment; and (iii) a supporting key management infrastructure.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "Cryptography that consists of: (i) an approved algorithm; (ii) an implementation that has been approved for the protection of classified information in a particular environment; and (iii) a supporting key management infrastructure."
 > Link: https://csrc.nist.gov/glossary/term/nsa_approved_cryptography

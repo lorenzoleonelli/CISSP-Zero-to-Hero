@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/time_dependent_password
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), password that is valid only at a certain time of day or during a specified interval of time.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Password that is valid only at a certain time of day or during a specified interval of time."
 > Link: https://csrc.nist.gov/glossary/term/time_dependent_password

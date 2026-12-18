@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/user_key
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7966), a key that is used for granting access to a user account via the SSH protocol (as opposed to a host key, which does not grant access to anything but serves to authenticate a host). Both authorized keys and identity keys are user keys. A user key is the equivalent of an access token.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7966)
 > "A key that is used for granting access to a user account via the SSH protocol (as opposed to a host key, which does not grant access to anything but serves to authenticate a host). Both authorized keys and identity keys are user keys. A user key is the equivalent of an access token."
 > Link: https://csrc.nist.gov/glossary/term/user_key

@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/lacnic
 ---
 
-## Summary
-Per NIST CSRC (NIST TN 2060), the Internet Address Registry for Latin America and the Caribbean, responsible for assigning and managing Internet number resources for their region.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST TN 2060)
 > "The Internet Address Registry for Latin America and the Caribbean, responsible for assigning and managing Internet number resources for their region."
 > Link: https://csrc.nist.gov/glossary/term/lacnic

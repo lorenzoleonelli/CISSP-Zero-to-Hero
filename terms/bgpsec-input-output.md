@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/bgpsec_input_output
 ---
 
-## Summary
-Per NIST CSRC (NIST TN 2060), bGPsec Input-Output (BIO) enables the generation and storage of precomputed reproducible BGPsec traffic for testing purposes.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST TN 2060)
 > "BGPsec Input-Output (BIO) enables the generation and storage of precomputed reproducible BGPsec traffic for testing purposes."
 > Link: https://csrc.nist.gov/glossary/term/bgpsec_input_output

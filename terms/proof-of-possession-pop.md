@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/proof_of_possession
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 5, NIST SP 800-57 Part 1 Rev. 3), a verification process whereby assurance is obtained that the owner of a key pair actually has the private key associated with the public key.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 5, NIST SP 800-57 Part 1 Rev. 3)
 > "A verification process whereby assurance is obtained that the owner of a key pair actually has the private key associated with the public key."
 > Link: https://csrc.nist.gov/glossary/term/proof_of_possession

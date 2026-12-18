@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/generative_pre_trained_transformer
 ---
 
-## Summary
-Per CISA, a type of artificial intelligence model that uses deep learning to understand, interpret, and produce human-like text, code, and other content. Per NIST CSRC (NIST AI 100-2e2025), a family of machine learning models based on the transformer architecture that are pre-trained through self-supervised learning on large data sets of unlabelled text. This is the current predominant architecture for large language models.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A type of artificial intelligence model that uses deep learning to understand, interpret, and produce human-like text, code, and other content."
 > Link: https://www.cisa.gov/

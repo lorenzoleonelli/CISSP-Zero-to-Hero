@@ -24,10 +24,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), key management protocol based on public key cryptography. Per IETF RFC 4949 (Other / Non-security term), /U.S. Government/ "Key management protocol based on public-key cryptography." [C4009].
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Key management protocol based on public key cryptography."
 > Link: https://csrc.nist.gov/glossary/term/firefly

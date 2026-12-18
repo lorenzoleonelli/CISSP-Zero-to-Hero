@@ -15,10 +15,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, the gethostbyname DNS quest is when the name of a machine is known and the address is needed.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "The gethostbyname DNS quest is when the name of a machine is known and the address is needed."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

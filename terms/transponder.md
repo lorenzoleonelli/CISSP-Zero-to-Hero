@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/transponder
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-98), an electronic device that communicates with RFID readers. A tag can function as a beacon or it can be used to convey information such as an identifier.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-98)
 > "An electronic device that communicates with RFID readers. A tag can function as a beacon or it can be used to convey information such as an identifier."
 > Link: https://csrc.nist.gov/glossary/term/transponder

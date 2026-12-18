@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cmi
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), a DoD initiative to modernize the NSA-certified cryptographic product inventory.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "A DoD initiative to modernize the NSA-certified cryptographic product inventory."
 > Link: https://csrc.nist.gov/glossary/term/cmi

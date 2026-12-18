@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/inter_enterprise_subsystem
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-98), the portion of the RFID system that connects multiple enterprise subsystems together. The inter-enterprise subsystem consists of network infrastructure, a naming service, and possibly a discovery service. Inter-enterprise subsystems are most commonly associated with supply chain applications.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-98)
 > "The portion of the RFID system that connects multiple enterprise subsystems together. The inter-enterprise subsystem consists of network infrastructure, a naming service, and possibly a discovery service. Inter-enterprise subsystems are most commonly associated with supply chain applications."
 > Link: https://csrc.nist.gov/glossary/term/inter_enterprise_subsystem

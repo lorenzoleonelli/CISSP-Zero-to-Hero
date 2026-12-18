@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/poisoning_attacks
 ---
 
-## Summary
-Per NIST CSRC (NIST AI 100-2e2025), adversarial attacks in which an adversary interferes with a model during its training stage, such as by inserting malicious training data (data poisoning) or modifying the training process itself (model poisoning).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > "Adversarial attacks in which an adversary interferes with a model during its training stage, such as by inserting malicious training data (data poisoning) or modifying the training process itself (model poisoning)."
 > Link: https://csrc.nist.gov/glossary/term/poisoning_attacks

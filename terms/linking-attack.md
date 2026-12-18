@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/linking_attack
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-226), an approach for exposing information specific to individuals in a de‐identified dataset by matching up records with a second dataset.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-226)
 > "An approach for exposing information specific to individuals in a de‐identified dataset by matching up records with a second dataset."
 > Link: https://csrc.nist.gov/glossary/term/linking_attack

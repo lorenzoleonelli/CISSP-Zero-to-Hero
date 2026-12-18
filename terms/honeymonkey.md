@@ -21,10 +21,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, automated system simulating a user browsing websites. The system is typically configured to detect web sites which exploit vulnerabilities in the browser. Also known as Honey Client.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Automated system simulating a user browsing websites. The system is typically configured to detect web sites which exploit vulnerabilities in the browser. Also known as Honey Client."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

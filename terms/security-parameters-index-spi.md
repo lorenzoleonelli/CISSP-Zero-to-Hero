@@ -40,10 +40,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-77), arbitrarily chosen value that acts as a unique identifier for an IPsec connection. Per IETF RFC 4949, 1. (I) /IPsec/ A 32-bit identifier used to distinguish among security associations that terminate at the same destination (IP address) and use the same security protocol (AH or ESP). Carried in AH and ESP to enable the receiving system to determine under which security association to process a received packet. 2. (I) /mobile IP/ A 32-bit index identifying a security association from among the collection of associations that are available between a pair of nodes, for application to mobile IP protocol messages that the nodes exchange.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-77)
 > "Arbitrarily chosen value that acts as a unique identifier for an IPsec connection."
 > Link: https://csrc.nist.gov/glossary/term/security_parameters_index

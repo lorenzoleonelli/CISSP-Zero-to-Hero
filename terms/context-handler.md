@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/context_handler
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-162), executes the workflow logic that defines the order in which policy and attributes are retrieved and enforced.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-162)
 > "Executes the workflow logic that defines the order in which policy and attributes are retrieved and enforced."
 > Link: https://csrc.nist.gov/glossary/term/context_handler

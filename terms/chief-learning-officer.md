@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/chief_learning_officer
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-50r1), a senior-level executive who oversees all learning and employee development programs within an agency or organization.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-50r1)
 > "A senior-level executive who oversees all learning and employee development programs within an agency or organization."
 > Link: https://csrc.nist.gov/glossary/term/chief_learning_officer

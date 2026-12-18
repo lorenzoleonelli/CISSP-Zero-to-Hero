@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/xi
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-22 Rev. 1a), the elements of the string consisting of±1 that is to be tested for randomness, where Xi = 2ei-1.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "The elements of the string consisting of±1 that is to be tested for randomness, where Xi = 2ei-1."
 > Link: https://csrc.nist.gov/glossary/term/xi

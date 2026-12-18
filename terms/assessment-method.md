@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/assessment_method
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-137A, NIST SP 800-53A Rev. 4, NIST SP 800-53A Rev. 5), one of three types of actions (i.e., examine, interview, test) taken by assessors in obtaining evidence during an assessment.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-137A, NIST SP 800-53A Rev. 4, NIST SP 800-53A Rev. 5)
 > "One of three types of actions (i.e., examine, interview, test) taken by assessors in obtaining evidence during an assessment."
 > Link: https://csrc.nist.gov/glossary/term/assessment_method

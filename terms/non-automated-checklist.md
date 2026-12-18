@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/non_automated_checklist
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-70 Rev. 4), a checklist that is designed to be used manually, such as English prose instructions that describe the steps an administrator should take to secure a system or to verify its security settings.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-70 Rev. 4)
 > "A checklist that is designed to be used manually, such as English prose instructions that describe the steps an administrator should take to secure a system or to verify its security settings."
 > Link: https://csrc.nist.gov/glossary/term/non_automated_checklist

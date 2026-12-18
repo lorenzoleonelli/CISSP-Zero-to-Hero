@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/dictionary_search
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7697), the process of determining which identifier names within a CPE dictionary are members of a source name that represents a set of products.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7697)
 > "The process of determining which identifier names within a CPE dictionary are members of a source name that represents a set of products."
 > Link: https://csrc.nist.gov/glossary/term/dictionary_search

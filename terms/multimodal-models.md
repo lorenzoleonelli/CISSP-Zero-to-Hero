@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/multimodal_models
 ---
 
-## Summary
-Per NIST CSRC (NIST AI 100-2e2025), a model that processes and relates information from multiple sensory modalities that each represent primary human channels of communication and sensation, such as vision and touch.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > "A model that processes and relates information from multiple sensory modalities that each represent primary human channels of communication and sensation, such as vision and touch."
 > Link: https://csrc.nist.gov/glossary/term/multimodal_models

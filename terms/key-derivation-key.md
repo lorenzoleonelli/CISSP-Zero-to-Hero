@@ -60,10 +60,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_derivation_key
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-108r1), a key used as an input to a key-derivation function to derive additional keying material.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-108r1)
 > "A key used as an input to a key-derivation function to derive additional keying material."
 > Link: https://csrc.nist.gov/glossary/term/key_derivation_key

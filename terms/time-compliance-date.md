@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/time_compliance_date
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), date by which a mandatory modification to a COMSEC end-item must be incorporated if the item is to remain approved for operational use.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Date by which a mandatory modification to a COMSEC end-item must be incorporated if the item is to remain approved for operational use."
 > Link: https://csrc.nist.gov/glossary/term/time_compliance_date

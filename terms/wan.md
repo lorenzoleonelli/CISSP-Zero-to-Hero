@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/wan
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-82r3), a physical or logical network that provides data communications to a larger number of independent users than are typically served by a local area network (LAN) and that is usually spread over a larger geographic area than that of a LAN.&nbsp;.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-82r3)
 > "A physical or logical network that provides data communications to a larger number of independent users than are typically served by a local area network (LAN) and that is usually spread over a larger geographic area than that of a LAN.&nbsp;"
 > Link: https://csrc.nist.gov/glossary/term/wan

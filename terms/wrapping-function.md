@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/wrapping_function
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38F), the keyed, length-preserving permutation that is applied to an enlarged form of the plaintext within the authenticated-encryption function to produce the ciphertext.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38F)
 > "The keyed, length-preserving permutation that is applied to an enlarged form of the plaintext within the authenticated-encryption function to produce the ciphertext."
 > Link: https://csrc.nist.gov/glossary/term/wrapping_function

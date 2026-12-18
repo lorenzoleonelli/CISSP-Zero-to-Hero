@@ -33,10 +33,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/block_cipher_algorithm
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-175B Rev. 1), a family of functions and their inverse functions that is parameterized by cryptographic keys; the functions map bit strings of a fixed length to bit strings of the same length.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-175B Rev. 1)
 > "A family of functions and their inverse functions that is parameterized by cryptographic keys; the functions map bit strings of a fixed length to bit strings of the same length."
 > Link: https://csrc.nist.gov/glossary/term/block_cipher_algorithm

@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/primary_facility
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), an FCKMS facility that houses a primary system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "An FCKMS facility that houses a primary system."
 > Link: https://csrc.nist.gov/glossary/term/primary_facility

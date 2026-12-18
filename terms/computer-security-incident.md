@@ -55,10 +55,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/computer_security_incident
 ---
 
-## Summary
-Per CISA, any event that actually or imminently threatens the confidentiality, integrity, or availability of an information system or its data. Per NIST CSRC (NIST SP 800-61r3), an occurrence that actually or imminently jeopardizes, without lawful authority, the integrity, confidentiality, or availability of information or an information system; or constitutes a violation or imminent threat of violation of law, security policies, security procedures, or acceptable use policies.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Any event that actually or imminently threatens the confidentiality, integrity, or availability of an information system or its data."
 > Link: https://www.cisa.gov/

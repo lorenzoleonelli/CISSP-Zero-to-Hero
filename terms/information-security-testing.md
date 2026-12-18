@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/information_security_testing
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-115), the process of validating the effective implementation of security controls for information systems and networks, based on the organization’s security requirements.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-115)
 > "The process of validating the effective implementation of security controls for information systems and networks, based on the organization’s security requirements."
 > Link: https://csrc.nist.gov/glossary/term/information_security_testing

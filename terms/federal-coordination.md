@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/federal_coordination
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-216), a set of aligned activities across the Federal Government, including identifying and engaging stakeholders, mediating, communicating, and other planning to support vulnerability disclosure.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-216)
 > "A set of aligned activities across the Federal Government, including identifying and engaging stakeholders, mediating, communicating, and other planning to support vulnerability disclosure."
 > Link: https://csrc.nist.gov/glossary/term/federal_coordination

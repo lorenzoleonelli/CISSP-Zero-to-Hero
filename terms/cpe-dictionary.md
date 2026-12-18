@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cpe_dictionary
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7697), a repository of identifier CPE names (WFNs in bound form) and associated metadata.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7697)
 > "A repository of identifier CPE names (WFNs in bound form) and associated metadata."
 > Link: https://csrc.nist.gov/glossary/term/cpe_dictionary

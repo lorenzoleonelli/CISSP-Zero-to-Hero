@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ss_k
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-133 Rev. 2), the security strength that can be supported by the key K.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-133 Rev. 2)
 > "The security strength that can be supported by the key K"
 > Link: https://csrc.nist.gov/glossary/term/ss_k

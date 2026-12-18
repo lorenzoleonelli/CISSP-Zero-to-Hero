@@ -34,10 +34,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/personal_firewall
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-127), a software application residing on a client device that increases device security by offering some protection against unwanted network connections initiated by other hosts. Personal firewalls may be client managed or centrally managed.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-127)
 > "A software application residing on a client device that increases device security by offering some protection against unwanted network connections initiated by other hosts. Personal firewalls may be client managed or centrally managed."
 > Link: https://csrc.nist.gov/glossary/term/personal_firewall

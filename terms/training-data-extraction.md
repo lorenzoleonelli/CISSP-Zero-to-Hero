@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/training_data_extraction
 ---
 
-## Summary
-Per NIST CSRC (NIST AI 100-2e2025), the ability of an attacker to extract the training data of a genera­tive model by prompting the model with specific inputs.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > "The ability of an attacker to extract the training data of a genera­tive model by prompting the model with specific inputs."
 > Link: https://csrc.nist.gov/glossary/term/training_data_extraction

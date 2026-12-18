@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/public
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-216), any entity or person who might be impacted by or need to take action for a specific vulnerability; intended to be loosely interpreted.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-216)
 > "Any entity or person who might be impacted by or need to take action for a specific vulnerability; intended to be loosely interpreted."
 > Link: https://csrc.nist.gov/glossary/term/public

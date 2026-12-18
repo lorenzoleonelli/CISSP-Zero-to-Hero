@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/concern_system
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), matter of interest or importance to a stakeholder.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "Matter of interest or importance to a stakeholder."
 > Link: https://csrc.nist.gov/glossary/term/concern

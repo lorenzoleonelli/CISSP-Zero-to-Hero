@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/subaccount
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), a COMSEC account that only received key from, and only reports to, its parent account, never a Central Office of Record.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "A COMSEC account that only received key from, and only reports to, its parent account, never a Central Office of Record."
 > Link: https://csrc.nist.gov/glossary/term/subaccount

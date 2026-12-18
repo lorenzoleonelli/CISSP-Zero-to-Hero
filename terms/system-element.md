@@ -44,10 +44,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/system_element
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8401, NIST IR 8441), a hardware, software, or firmware part or element of a larger system with well-defined inputs and outputs and a specific function.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8401, NIST IR 8441)
 > "A hardware, software, or firmware part or element of a larger system with well-defined inputs and outputs and a specific function."
 > Link: https://csrc.nist.gov/glossary/term/system_element

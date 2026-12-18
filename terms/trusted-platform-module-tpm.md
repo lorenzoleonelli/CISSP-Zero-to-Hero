@@ -34,10 +34,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-147, NIST SP 800-147B), a tamper-resistant integrated circuit built into some computer motherboards that can perform cryptographic operations (including key generation) and protect small amounts of sensitive information, such as passwords and cryptographic keys. Per IETF RFC 4949 (Normative / Defined term), see: Trusted Platform Module.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-147, NIST SP 800-147B)
 > "A tamper-resistant integrated circuit built into some computer motherboards that can perform cryptographic operations (including key generation) and protect small amounts of sensitive information, such as passwords and cryptographic keys."
 > Link: https://csrc.nist.gov/glossary/term/trusted_platform_module

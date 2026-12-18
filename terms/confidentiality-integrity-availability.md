@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/confidentiality_integrity_availability
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7609), c = Confidentiality assurance, I = Integrity assurance, A = Availability assurance.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7609)
 > "C = Confidentiality assurance, I = Integrity assurance, A = Availability assurance"
 > Link: https://csrc.nist.gov/glossary/term/confidentiality_integrity_availability

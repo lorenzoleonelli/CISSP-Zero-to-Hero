@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/analysis
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72), the examination of acquired data for its significance and probative value to the case.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72)
 > "The examination of acquired data for its significance and probative value to the case."
 > Link: https://csrc.nist.gov/glossary/term/analysis

@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/gsm
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-101 Rev. 1, NISTIR 7250), a set of standards for second generation, cellular networks currently maintained by the 3rd Generation Partnership Project (3GPP).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1, NISTIR 7250)
 > "A set of standards for second generation, cellular networks currently maintained by the 3rd Generation Partnership Project (3GPP)."
 > Link: https://csrc.nist.gov/glossary/term/global_system_for_mobile_communications

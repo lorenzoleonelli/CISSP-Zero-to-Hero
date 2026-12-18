@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/f
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-22 Rev. 1a), standard Normal Cumulative Distribution Function (see Section 5.5.3).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "Standard Normal Cumulative Distribution Function (see Section 5.5.3)."
 > Link: https://csrc.nist.gov/glossary/term/f

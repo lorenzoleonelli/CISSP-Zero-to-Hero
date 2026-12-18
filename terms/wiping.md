@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/wiping
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-86), overwriting media or portions of media with random or constant values to hinder the collection of data.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
 > "Overwriting media or portions of media with random or constant values to hinder the collection of data."
 > Link: https://csrc.nist.gov/glossary/term/wiping

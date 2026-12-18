@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/program_metrics
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-50r1), tools designed to facilitate decision-making and improve performance and accountability through the collection, analysis, and reporting of relevant performance-related data.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-50r1)
 > "Tools designed to facilitate decision-making and improve performance and accountability through the collection, analysis, and reporting of relevant performance-related data."
 > Link: https://csrc.nist.gov/glossary/term/program_metrics

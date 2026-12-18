@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/backdoor_poisoning_attack
 ---
 
-## Summary
-Per NIST CSRC (NIST AI 100-2e2025), a poisoning attack that causes a model to perform an adversary-selected behaviour in response to inputs that follow a particular backdoor pattern.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > "A poisoning attack that causes a model to perform an adversary-selected behaviour in response to inputs that follow a particular backdoor pattern."
 > Link: https://csrc.nist.gov/glossary/term/backdoor_poisoning_attack

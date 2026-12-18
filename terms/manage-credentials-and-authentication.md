@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/manage_credentials_and_authentication
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8011 Vol. 1), an ISCM capability that ensures that people have the credentials and authentication methods necessary (and only those necessary) to perform their duties, while limiting access to that which is necessary.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
 > "An ISCM capability that ensures that people have the credentials and authentication methods necessary (and only those necessary) to perform their duties, while limiting access to that which is necessary."
 > Link: https://csrc.nist.gov/glossary/term/manage_credentials_and_authentication

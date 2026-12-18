@@ -8,7 +8,7 @@ related_terms:
 - backup
 - process
 - operation
-- information
+- personal-identifying-information-personally-identifiable-information-pii
 - product
 - service
 - life-cycle
@@ -28,10 +28,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/data_action
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-21B), system operations that process PII.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-21B)
 > "System operations that process PII."
 > Link: https://csrc.nist.gov/glossary/term/data_action
@@ -48,7 +44,7 @@ Per NIST CSRC (NIST SP 1800-21B), system operations that process PII.
 - [backup](backup.md)
 - [process](process.md)
 - [operation](operation.md)
-- [information](information.md)
+- [personal-identifying-information-personally-identifiable-information-pii](personal-identifying-information-personally-identifiable-information-pii.md)
 - [product](product.md)
 - [service](service.md)
 - [life-cycle](life-cycle.md)

@@ -66,10 +66,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/nc
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56C Rev. 2), a varying value that has, at most, a negligible chance of repeating; for example, a random value that is generated anew for each use, a timestamp, a sequence number, or some combination of these.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56C Rev. 2)
 > "A varying value that has, at most, a negligible chance of repeating; for example, a random value that is generated anew for each use, a timestamp, a sequence number, or some combination of these."
 > Link: https://csrc.nist.gov/glossary/term/nc

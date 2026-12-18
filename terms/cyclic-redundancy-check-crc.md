@@ -40,10 +40,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, sometimes called "cyclic redundancy code." A type of checksum algorithm that is not a cryptographic hash but is used to implement data integrity service where accidental changes to data are expected. Per NIST CSRC (NIST SP 800-72), a method to ensure data has not been altered after being sent through a communication channel. Per IETF RFC 4949 (Informational / Cross-reference), see: cyclic redundancy check.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Sometimes called "cyclic redundancy code." A type of checksum algorithm that is not a cryptographic hash but is used to implement data integrity service where accidental changes to data are expected."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

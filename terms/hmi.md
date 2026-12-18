@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/hmi
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-82r3), the hardware or software through which an operator interacts with a controller. An HMI can range from a physical control panel with buttons and indicator lights to an industrial PC with a color graphics display running dedicated HMI software.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-82r3)
 > "The hardware or software through which an operator interacts with a controller. An HMI can range from a physical control panel with buttons and indicator lights to an industrial PC with a color graphics display running dedicated HMI software."
 > Link: https://csrc.nist.gov/glossary/term/hmi

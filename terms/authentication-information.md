@@ -31,10 +31,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 5153), information used to establish the validity of a claimed identity. Per IETF RFC 4949 (Informational / Cross-reference), information used to verify an identity claimed by or for an entity. (See: authentication, credential, user. Compare: identification information.) Tutorial: Authentication information may exist as, or be derived from, one of the following: (a) Something the entity knows (see: password); (b) something the entity possesses (see: token); (c) something the entity is (see: biometric authentication).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 5153)
 > "Information used to establish the validity of a claimed identity."
 > Link: https://csrc.nist.gov/glossary/term/authentication_information

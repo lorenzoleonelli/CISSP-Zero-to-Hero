@@ -16,10 +16,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, polyinstantiation is the ability of a database to maintain multiple records with the same key. It is used to prevent inference attacks.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Polyinstantiation is the ability of a database to maintain multiple records with the same key. It is used to prevent inference attacks."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

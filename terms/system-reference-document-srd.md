@@ -20,10 +20,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a public, copyright-licensed collection of core game mechanics and rules from a tabletop role-playing game (TTRPG) that allows third-party publishers to create compatible material without paying licensing fees.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A public, copyright-licensed collection of core game mechanics and rules from a tabletop role-playing game (TTRPG) that allows third-party publishers to create compatible material without paying licensing fees."
 > Link: https://www.cisa.gov/

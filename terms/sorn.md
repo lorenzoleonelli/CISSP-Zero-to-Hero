@@ -32,10 +32,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/sorn
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), a notice that federal agencies publish in the Federal Register to describe their system of record.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
 > "A notice that federal agencies publish in the Federal Register to describe their system of record."
 > Link: https://csrc.nist.gov/glossary/term/sorn

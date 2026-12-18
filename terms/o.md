@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/o
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-20), output Block.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-20)
 > "Output Block"
 > Link: https://csrc.nist.gov/glossary/term/o

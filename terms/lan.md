@@ -31,10 +31,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-82r3), a group of computers and other devices dispersed over a relatively limited area and connected by a communications link that enables any device to interact with any other on the network. Per IETF RFC 4949 (Informational / Cross-reference), abbreviation for "local area network" [R1983]. (See: [FP191].).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-82r3)
 > "A group of computers and other devices dispersed over a relatively limited area and connected by a communications link that enables any device to interact with any other on the network."
 > Link: https://csrc.nist.gov/glossary/term/lan

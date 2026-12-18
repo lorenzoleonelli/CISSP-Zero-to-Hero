@@ -43,10 +43,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/chief_privacy_officer
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-50r1), a senior official designated by the head of each agency to have agency-wide responsibilities for privacy, including the implementation of privacy protections; compliance with federal laws, regulations, and policies related to privacy; the management of privacy risks at the agency; and a central policy-making role in the agency’s development and evaluation of legislative, regulatory, and other policy proposals.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-50r1)
 > "A senior official designated by the head of each agency to have agency-wide responsibilities for privacy, including the implementation of privacy protections; compliance with federal laws, regulations, and policies related to privacy; the management of privacy risks at the agency; and a central policy-making role in the agency’s development and evaluation of legislative, regulatory, and other policy proposals."
 > Link: https://csrc.nist.gov/glossary/term/chief_privacy_officer

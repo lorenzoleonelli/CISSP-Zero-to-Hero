@@ -45,10 +45,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), a process that provides assurance of the source of information. Per IETF RFC 4949 (Deprecated usage), synonym for "data origin authentication" or "peer entity authentication". (See: data origin authentication, peer entity authentication). Deprecated Term: IDOCs SHOULD NOT use this term because it is ambiguous and, in either meaning, duplicates the meaning of internationally standardized terms. If the intent is to authenticate the original creator or packager of data received, then use "data origin authentication". If the intent is to authenticate the identity of the sender of data in the current instance, then use "peer entity authentication".
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "A process that provides assurance of the source of information."
 > Link: https://csrc.nist.gov/glossary/term/source_authentication

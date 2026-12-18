@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/bracket_x_sub_s
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38C), the binary representation of the non-negative integer x, in s bits, where x<2s.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38C)
 > "The binary representation of the non-negative integer x, in s bits, where x<2s."
 > Link: https://csrc.nist.gov/glossary/term/bracket_x_sub_s

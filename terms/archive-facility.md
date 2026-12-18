@@ -45,10 +45,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/archive_facility
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), noun: See Archive facility.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "Noun: See Archive facility."
 > Link: https://csrc.nist.gov/glossary/term/archive_facility

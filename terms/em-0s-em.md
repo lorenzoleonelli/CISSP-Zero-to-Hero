@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/0_power_s
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-185), for a positive integer s, 0s is the string that consists of s consecutive 0 bits.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-185)
 > "For a positive integer s, 0s is the string that consists of s consecutive 0 bits."
 > Link: https://csrc.nist.gov/glossary/term/0_power_s

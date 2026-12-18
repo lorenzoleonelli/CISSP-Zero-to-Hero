@@ -42,10 +42,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/distribution
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 3), the transport of a key and other keying material from an entity that either owns or generates the key to another entity that is intended to use the key.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 3)
 > "The transport of a key and other keying material from an entity that either owns or generates the key to another entity that is intended to use the key."
 > Link: https://csrc.nist.gov/glossary/term/distribution

@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/acme
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-16C, NIST SP 1800-16D), a protocol defined in IETF RFC 8555 that provides for the automated enrollment of certificates.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-16C, NIST SP 1800-16D)
 > "A protocol defined in IETF RFC 8555 that provides for the automated enrollment of certificates."
 > Link: https://csrc.nist.gov/glossary/term/acme

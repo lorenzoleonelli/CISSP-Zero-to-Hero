@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/mandate
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-175A), a mandatory order or requirement under statute.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-175A)
 > "A mandatory order or requirement under statute."
 > Link: https://csrc.nist.gov/glossary/term/mandate

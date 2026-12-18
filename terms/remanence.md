@@ -20,10 +20,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), residual information that can be recovered from a storage medium after clearing. (See: clear, magnetic remanence, purge.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "Residual information that can be recovered from a storage medium after clearing. (See: clear, magnetic remanence, purge.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

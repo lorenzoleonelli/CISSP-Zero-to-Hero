@@ -20,10 +20,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, bcrypt is a widely used, computationally intensive password-hashing function based on the Blowfish cipher, designed to securely store passwords by being deliberately slow to thwart brute-force attacks.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Bcrypt is a widely used, computationally intensive password-hashing function based on the Blowfish cipher, designed to securely store passwords by being deliberately slow to thwart brute-force attacks."
 > Link: https://www.cisa.gov/

@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/public_key_encryption_scheme
 ---
 
-## Summary
-Per NIST CSRC (FIPS 203), a set of three cryptographic algorithms (KeyGen, Encrypt, and Decrypt) that can be used by two parties to send secret data over a public channel. Also known as an asymmetric encryption scheme.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 203)
 > "A set of three cryptographic algorithms (KeyGen, Encrypt, and Decrypt) that can be used by two parties to send secret data over a public channel. Also known as an asymmetric encryption scheme."
 > Link: https://csrc.nist.gov/glossary/term/public_key_encryption_scheme

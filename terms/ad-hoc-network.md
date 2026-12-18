@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ad_hoc_network
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-48 Rev. 1, NIST SP 800-121 Rev. 1), a wireless network that dynamically connects wireless client devices to each other without the use of an infrastructure device, such as an access point or a base station.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-48 Rev. 1, NIST SP 800-121 Rev. 1)
 > "A wireless network that dynamically connects wireless client devices to each other without the use of an infrastructure device, such as an access point or a base station."
 > Link: https://csrc.nist.gov/glossary/term/ad_hoc_network

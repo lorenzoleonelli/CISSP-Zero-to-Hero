@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/per_message_secret_number
 ---
 
-## Summary
-Per NIST CSRC (FIPS 186-5), a secret random number that is generated prior to the generation of each digital signature.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 186-5)
 > "A secret random number that is generated prior to the generation of each digital signature."
 > Link: https://csrc.nist.gov/glossary/term/per_message_secret_number

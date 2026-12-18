@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/personal_information_management_applications
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-101 Rev. 1), a core set of applications that provide the electronic equivalents of such items as an agenda, address book, notepad, and reminder list.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1)
 > "A core set of applications that provide the electronic equivalents of such items as an agenda, address book, notepad, and reminder list."
 > Link: https://csrc.nist.gov/glossary/term/personal_information_management_applications

@@ -20,11 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/bit_stream_imaging
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-86), a bit-for-bit copy of the original media, including free space and slack space.
-Also known as disk imaging.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
 > "A bit-for-bit copy of the original media, including free space and slack space.
 Also known as disk imaging."

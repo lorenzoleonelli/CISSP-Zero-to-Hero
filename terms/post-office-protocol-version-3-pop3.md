@@ -33,10 +33,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, an Internet Standard protocol by which a client workstation can dynamically access a mailbox on a server host to retrieve mail messages that the server has received and is holding for the client. Per IETF RFC 4949 (Informational / Cross-reference), see: Post Office Protocol, version 3.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "An Internet Standard protocol by which a client workstation can dynamically access a mailbox on a server host to retrieve mail messages that the server has received and is holding for the client."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

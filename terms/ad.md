@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/ad
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38C), input data to the CCM generation-encryption process that is authenticated but not encrypted.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38C)
 > "Input data to the CCM generation-encryption process that is authenticated but not encrypted."
 > Link: https://csrc.nist.gov/glossary/term/ad

@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/reference_validation_mechanism
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), an implementation of the reference monitor concept that validates each access to resources against a list of authorized accesses allowed.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "An implementation of the reference monitor concept that validates each access to resources against a list of authorized accesses allowed."
 > Link: https://csrc.nist.gov/glossary/term/reference_validation_mechanism

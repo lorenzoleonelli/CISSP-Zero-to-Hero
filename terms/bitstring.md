@@ -33,10 +33,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/bitstring
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8427), an ordered sequence (string) of 0s and 1s. The leftmost bit is the most significant bit.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8427)
 > "An ordered sequence (string) of 0s and 1s. The leftmost bit is the most significant bit."
 > Link: https://csrc.nist.gov/glossary/term/bitstring

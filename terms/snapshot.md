@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/snapshot
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-125), a record of the state of a running image, generally captured as the differences between an image and the current state.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-125)
 > "A record of the state of a running image, generally captured as the differences between an image and the current state."
 > Link: https://csrc.nist.gov/glossary/term/snapshot

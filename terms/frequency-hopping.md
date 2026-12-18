@@ -23,10 +23,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Normative / Defined term), repeated switching of frequencies during radio transmission according to a specified algorithm. [C4009] (See: spread spectrum.) Tutorial: Frequency hopping is a TRANSEC technique to minimize the potential for unauthorized interception or jamming.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
 > "Repeated switching of frequencies during radio transmission according to a specified algorithm. [C4009] (See: spread spectrum.) Tutorial: Frequency hopping is a TRANSEC technique to minimize the potential for unauthorized interception or jamming."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

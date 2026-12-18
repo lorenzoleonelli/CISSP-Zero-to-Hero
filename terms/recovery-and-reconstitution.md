@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/recovery_and_reconstitution
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), actions taken during or after an incident or event to restore functions and capability to fully operational states.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "Actions taken during or after an incident or event to restore functions and capability to fully operational states."
 > Link: https://csrc.nist.gov/glossary/term/recovery_and_reconstitution

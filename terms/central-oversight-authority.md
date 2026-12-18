@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/central_oversight_authority
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 2), the Key Management Infrastructure (KMI) entity that provides overall KMI data synchronization and system security oversight for an organization or set of organizations.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 2)
 > "The Key Management Infrastructure (KMI) entity that provides overall KMI data synchronization and system security oversight for an organization or set of organizations."
 > Link: https://csrc.nist.gov/glossary/term/central_oversight_authority

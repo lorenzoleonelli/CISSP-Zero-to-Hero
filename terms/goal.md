@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/goal
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8040), intended outcome.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8040)
 > "Intended outcome."
 > Link: https://csrc.nist.gov/glossary/term/goal

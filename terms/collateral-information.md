@@ -19,10 +19,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Other / Non-security term), /U.S. Government/ Information that is classified but is not required to be protected by an SAP. (See: /U.S. Government/ classified.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
 > "/U.S. Government/ Information that is classified but is not required to be protected by an SAP. (See: /U.S. Government/ classified.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

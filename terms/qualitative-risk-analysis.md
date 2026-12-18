@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/qualitative_risk_analysis
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8286), a method for risk analysis that is based on the assignment of a descriptor such as low, medium, or high.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8286)
 > "A method for risk analysis that is based on the assignment of a descriptor such as low, medium, or high."
 > Link: https://csrc.nist.gov/glossary/term/qualitative_risk_analysis

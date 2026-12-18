@@ -38,10 +38,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/brace_x_y
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-56B Rev. 2), check for the equality of X and Y.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2)
 > "Check for the equality of X and Y."
 > Link: https://csrc.nist.gov/glossary/term/x_notequalto_y

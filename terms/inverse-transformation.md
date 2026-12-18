@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/inverse_transformation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38F), the inverse of the permutation of blocks that is determined by the choice of a block cipher and a key.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38F)
 > "The inverse of the permutation of blocks that is determined by the choice of a block cipher and a key."
 > Link: https://csrc.nist.gov/glossary/term/inverse_transformation

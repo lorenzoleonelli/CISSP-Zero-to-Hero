@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/fnmr
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-76-2), false Non-Match Rate (defined over single comparisons).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-76-2)
 > "False Non-Match Rate (defined over single comparisons)"
 > Link: https://csrc.nist.gov/glossary/term/fnmr

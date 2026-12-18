@@ -25,10 +25,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), a cryptographic key that is used to encipher application data. (Compare: key-encrypting key.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "A cryptographic key that is used to encipher application data. (Compare: key-encrypting key.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

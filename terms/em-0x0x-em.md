@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/0x0x
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-135 Rev. 1), 8-bit binary representation of the hexadecimal number X, for example, 0x02 = 00000010.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-135 Rev. 1)
 > "8-bit binary representation of the hexadecimal number X, for example, 0x02 = 00000010."
 > Link: https://csrc.nist.gov/glossary/term/0x0x

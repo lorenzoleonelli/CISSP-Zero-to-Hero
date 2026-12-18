@@ -35,10 +35,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/2fa
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-27B, NIST SP 1800-27C), authentication using two or more factors to achieve authentication. Factors include: (i) something you know (e.g., password/personal identification number [PIN]); (ii) something you have (e.g., cryptographic identification device, token); or (iii) something you are (e.g., biometric).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-27B, NIST SP 1800-27C)
 > "Authentication using two or more factors to achieve authentication. Factors include: (i) something you know (e.g., password/personal identification number [PIN]); (ii) something you have (e.g., cryptographic identification device, token); or (iii) something you are (e.g., biometric)."
 > Link: https://csrc.nist.gov/glossary/term/2fa

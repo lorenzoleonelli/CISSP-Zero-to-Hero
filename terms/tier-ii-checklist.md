@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/tier_ii_checklist
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7511 Rev. 4), a checklist in the National Checklist Repository that documents the recommended security settings in a machine-readable but non-standard format, such as a proprietary format or a product-specific configuration script.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7511 Rev. 4)
 > "A checklist in the National Checklist Repository that documents the recommended security settings in a machine-readable but non-standard format, such as a proprietary format or a product-specific configuration script."
 > Link: https://csrc.nist.gov/glossary/term/tier_ii_checklist

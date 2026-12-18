@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/target_identification_and_analysis_techniques
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-115), information security testing techniques, mostly active and generally conducted using automated tools, that are used to identify systems, ports, services, and potential vulnerabilities. Target identification and analysis techniques include network discovery, network port and service identification, vulnerability scanning, wireless scanning, and application security testing.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-115)
 > "Information security testing techniques, mostly active and generally conducted using automated tools, that are used to identify systems, ports, services, and potential vulnerabilities. Target identification and analysis techniques include network discovery, network port and service identification, vulnerability scanning, wireless scanning, and application security testing."
 > Link: https://csrc.nist.gov/glossary/term/target_identification_and_analysis_techniques

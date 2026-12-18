@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/federation_transaction
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4), a specific instance of processing an authentication using a federation process for a specific subscriber by conveying an assertion from an IdP to an RP.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
 > "A specific instance of processing an authentication using a federation process for a specific subscriber by conveying an assertion from an IdP to an RP."
 > Link: https://csrc.nist.gov/glossary/term/federation_transaction

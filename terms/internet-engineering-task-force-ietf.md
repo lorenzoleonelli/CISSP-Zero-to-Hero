@@ -45,10 +45,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, the body that defines standard Internet operating protocols such as TCP/IP. The IETF is supervised by the Internet Society Internet Architecture Board (IAB). IETF members are drawn from the Internet Society's individual and organization membership. Per NIST CSRC (NIST TN 2060), the Internet Engineering Task Force is the premier Internet standards body that develops open Internet standards. Per IETF RFC 4949 (Informational / Cross-reference), see: Internet Engineering Task Force.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "The body that defines standard Internet operating protocols such as TCP/IP. The IETF is supervised by the Internet Society Internet Architecture Board (IAB). IETF members are drawn from the Internet Society's individual and organization membership."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

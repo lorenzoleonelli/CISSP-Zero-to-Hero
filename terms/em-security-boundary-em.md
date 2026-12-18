@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/security_boundary
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90B), a conceptual boundary that is used to assess the amount of entropy provided by the values output from an entropy source. The entropy assessment is performed under the assumption that any observer (including any adversary) is outside of that boundary.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90B)
 > "A conceptual boundary that is used to assess the amount of entropy provided by the values output from an entropy source. The entropy assessment is performed under the assumption that any observer (including any adversary) is outside of that boundary."
 > Link: https://csrc.nist.gov/glossary/term/security_boundary

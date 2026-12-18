@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/mobile_mode
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-128), software programs or parts of programs obtained from remote information systems, transmitted across a network, and executed on a local information system without explicit installation or execution by the recipient.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-128)
 > "Software programs or parts of programs obtained from remote information systems, transmitted across a network, and executed on a local information system without explicit installation or execution by the recipient."
 > Link: https://csrc.nist.gov/glossary/term/mobile_mode

@@ -33,10 +33,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/verifier_impersonation
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-82r3), tricking individuals into disclosing sensitive personal information by claiming to be a trustworthy entity in an electronic communication (e.g., internet web sites).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-82r3)
 > "Tricking individuals into disclosing sensitive personal information by claiming to be a trustworthy entity in an electronic communication (e.g., internet web sites)."
 > Link: https://csrc.nist.gov/glossary/term/verifier_impersonation

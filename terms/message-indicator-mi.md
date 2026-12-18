@@ -34,10 +34,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), sequence of bits transmitted over a communications system for synchronizing cryptographic equipment. Per IETF RFC 4949, 1. (D) /cryptographic function/ Synonym for "initialization value". (Compare: indicator.) 2. (D) "Sequence of bits transmitted over a communications system for synchronizing cryptographic equipment." [C4009] Deprecated Term: IDOCs SHOULD NOT use this term as a synonym for "initialization value"; the term mixes concepts in a potentially misleading way. The word "message" is misleading because it suggests that the mechanism is specific to electronic mail. (See: Message Handling System.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Sequence of bits transmitted over a communications system for synchronizing cryptographic equipment."
 > Link: https://csrc.nist.gov/glossary/term/message_indicator

@@ -13,10 +13,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, a term to describe connecting multiple separate networks together.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A term to describe connecting multiple separate networks together."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

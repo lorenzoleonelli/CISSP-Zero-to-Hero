@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/rand
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90A Rev. 1), for the purposes of this Recommendation, a value in a set that has an equal probability of being selected from the total population of possibilities and, hence, is unpredictable. A random number is an instance of an unbiased random variable, that is, the output produced by a uniformly distributed random process.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90A Rev. 1)
 > "For the purposes of this Recommendation, a value in a set that has an equal probability of being selected from the total population of possibilities and, hence, is unpredictable. A random number is an instance of an unbiased random variable, that is, the output produced by a uniformly distributed random process."
 > Link: https://csrc.nist.gov/glossary/term/rand

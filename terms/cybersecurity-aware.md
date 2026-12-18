@@ -17,10 +17,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, the understanding of digital risks and the knowledge of how to protect information systems, personal data, and networks from cyber threats.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "The understanding of digital risks and the knowledge of how to protect information systems, personal data, and networks from cyber threats."
 > Link: https://www.cisa.gov/

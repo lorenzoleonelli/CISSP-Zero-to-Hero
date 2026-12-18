@@ -22,10 +22,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), a security service that records information needed to establish accountability for system events and for the actions of system entities that cause them. (See: security audit.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "A security service that records information needed to establish accountability for system events and for the actions of system entities that cause them. (See: security audit.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

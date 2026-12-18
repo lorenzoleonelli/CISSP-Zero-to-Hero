@@ -18,10 +18,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, an attack tool designed to take down a server by flooding it with incomplete HTTP requests, without using much of bandwidth.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "An attack tool designed to take down a server by flooding it with incomplete HTTP requests, without using much of bandwidth"
 > Link: https://www.cisa.gov/

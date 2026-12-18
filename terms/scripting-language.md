@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/scripting_language
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-28 Version 2), a definition of the syntax and semantics for writing and interpreting scripts.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-28 Version 2)
 > "A definition of the syntax and semantics for writing and interpreting scripts."
 > Link: https://csrc.nist.gov/glossary/term/scripting_language

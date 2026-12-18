@@ -11,8 +11,7 @@ aliases:
 related_terms:
 - extended-acls-cisco
 - router
-- stateful
-- firewall
+- stateful-firewall
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,10 +20,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, reflexive ACLs for Cisco routers are a step towards making the router act like a stateful firewall. The router will make filtering decisions based on whether connections are a part of established traffic or not.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Reflexive ACLs for Cisco routers are a step towards making the router act like a stateful firewall. The router will make filtering decisions based on whether connections are a part of established traffic or not."
 > Link: https://www.sans.org/security-resources/glossary-of-terms
@@ -32,5 +27,4 @@ Per SANS, reflexive ACLs for Cisco routers are a step towards making the router 
 ## Related Terms
 - [extended-acls-cisco](extended-acls-cisco.md)
 - [router](router.md)
-- [stateful](stateful.md)
-- [firewall](firewall.md)
+- [stateful-firewall](stateful-firewall.md)

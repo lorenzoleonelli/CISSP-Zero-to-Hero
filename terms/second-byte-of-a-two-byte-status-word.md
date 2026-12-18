@@ -13,10 +13,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/second_byte_of_a_two_byte_status_word
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-73pt2-5), second byte of a two-byte status word.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-73pt2-5)
 > "Second byte of a two-byte status word"
 > Link: https://csrc.nist.gov/glossary/term/second_byte_of_a_two_byte_status_word

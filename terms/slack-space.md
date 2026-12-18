@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/slack_space
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-86), the unused space in a file allocation block or memory page that may hold residual data.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
 > "The unused space in a file allocation block or memory page that may hold residual data."
 > Link: https://csrc.nist.gov/glossary/term/slack_space

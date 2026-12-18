@@ -56,10 +56,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/penetration_testing
 ---
 
-## Summary
-Per SANS, penetration testing is used to test the external perimeter security of a network or facility. Learn more. Per CISA, an evaluation methodology whereby assessors search for vulnerabilities and attempt to circumvent the security features of a network and/or information system. Per NIST CSRC (NIST SP 800-160v1r1), testing used in vulnerability analysis for vulnerability assessment, trying to reveal vulnerabilities of the system based on the information about the system gathered during the relevant evaluation activities.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Penetration testing is used to test the external perimeter security of a network or facility. Learn more."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

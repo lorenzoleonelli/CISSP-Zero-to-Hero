@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/scap_data_stream_collection
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2), a container for SCAP data streams and components.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2)
 > "A container for SCAP data streams and components."
 > Link: https://csrc.nist.gov/glossary/term/scap_data_stream_collection

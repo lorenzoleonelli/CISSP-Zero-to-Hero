@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/successor
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38D), in the RBG-based construction of IVs, the result of one or more applications of the appropriate incrementing function to a direct random string.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38D)
 > "In the RBG-based construction of IVs, the result of one or more applications of the appropriate incrementing function to a direct random string."
 > Link: https://csrc.nist.gov/glossary/term/successor

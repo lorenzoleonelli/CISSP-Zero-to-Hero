@@ -25,10 +25,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, a client computer program that can retrieve and display information from servers on the World Wide Web. Per IETF RFC 4949 (Informational / Cross-reference), a client computer program that can retrieve and display information from servers on the World Wide Web. Examples: Netscape Navigator and Microsoft Internet Explorer.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "A client computer program that can retrieve and display information from servers on the World Wide Web."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

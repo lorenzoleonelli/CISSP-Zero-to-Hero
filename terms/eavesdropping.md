@@ -28,10 +28,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, eavesdropping is simply listening to a private conversation which may reveal information which can provide access to a facility or network. Per IETF RFC 4949 (Informational / Cross-reference), passive wiretapping done secretly, i.e., without the knowledge of the originator or the intended recipients of the communication.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Eavesdropping is simply listening to a private conversation which may reveal information which can provide access to a facility or network."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

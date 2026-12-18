@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/wi_fi
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 1800-27B, NIST SP 1800-27C, NISTIR 7250, NISTIR 7387), a generic term that refers to a wireless local area network that observes the IEEE 802.11 protocol.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 1800-27B, NIST SP 1800-27C, NISTIR 7250, NISTIR 7387)
 > "a generic term that refers to a wireless local area network that observes the IEEE 802.11 protocol."
 > Link: https://csrc.nist.gov/glossary/term/wi_fi

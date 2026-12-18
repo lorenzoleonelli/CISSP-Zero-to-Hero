@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/systems_privacy_engineer
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-37 Rev. 2), individual assigned responsibility for conducting systems privacy engineering activities.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2)
 > "Individual assigned responsibility for conducting systems privacy engineering activities."
 > Link: https://csrc.nist.gov/glossary/term/systems_privacy_engineer

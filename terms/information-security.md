@@ -36,10 +36,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, information security (InfoSec) refers to the practice of protecting information from unauthorized access, disclosure, alteration, destruction, or disruption. Learn more. Per CISA, the processes and tools designed and deployed to protect sensitive business information from modification, disruption, destruction, and inspection. Per IETF RFC 4949 (Normative / Defined term), measures that implement and assure security services in information systems, including in computer systems (see: COMPUSEC) and in communication systems (see: COMSEC).
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Information security (InfoSec) refers to the practice of protecting information from unauthorized access, disclosure, alteration, destruction, or disruption. Learn more."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

@@ -15,10 +15,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, a collaborative data management practice focused on improving the communication, integration and automation of data flows between data managers and data consumers across an organization.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "A collaborative data management practice focused on improving the communication, integration and automation of data flows between data managers and data consumers across an organization."
 > Link: https://www.cisa.gov/

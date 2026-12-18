@@ -33,10 +33,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/separation_of_duty
 ---
 
-## Summary
-Per CISA, an internal control designed to prevent error and fraud by ensuring that at least two individuals are responsible for the separate parts of any task.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "An internal control designed to prevent error and fraud by ensuring that at least two individuals are responsible for the separate parts of any task."
 > Link: https://www.cisa.gov/

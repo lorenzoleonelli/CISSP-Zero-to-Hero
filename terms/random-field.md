@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/random_field
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38D), in the RBG-based construction of IVs, either a direct random string or one of its successors.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38D)
 > "In the RBG-based construction of IVs, either a direct random string or one of its successors."
 > Link: https://csrc.nist.gov/glossary/term/random_field

@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/card_verification_system
 ---
 
-## Summary
-Per NIST CSRC (FIPS 201-3), a system operated by the Office of Personnel Management that contains information on security clearances, investigations, suitability, fitness determinations, [HSPD-12] decisions, PIV credentials, and polygraph data.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
 > "A system operated by the Office of Personnel Management that contains information on security clearances, investigations, suitability, fitness determinations, [HSPD-12] decisions, PIV credentials, and polygraph data."
 > Link: https://csrc.nist.gov/glossary/term/card_verification_system

@@ -42,10 +42,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/integrity_authentication
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), a physical or cryptographic means of providing assurance that information has not been altered in an unauthorized manner since it was created, transmitted, or stored.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "A physical or cryptographic means of providing assurance that information has not been altered in an unauthorized manner since it was created, transmitted, or stored."
 > Link: https://csrc.nist.gov/glossary/term/integrity_authentication

@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cc
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53 Rev. 4), governing document that provides a comprehensive, rigorous method for specifying security function and assurance requirements for products and systems.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
 > "Governing document that provides a comprehensive, rigorous method for specifying security function and assurance requirements for products and systems."
 > Link: https://csrc.nist.gov/glossary/term/cc

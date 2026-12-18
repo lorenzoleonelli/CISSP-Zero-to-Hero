@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/signature_generation
 ---
 
-## Summary
-Per NIST CSRC (FIPS 204, FIPS 205), the process of using a digital signature algorithm and a private key to generate a digital signature on data.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 204, FIPS 205)
 > "The process of using a digital signature algorithm and a private key to generate a digital signature on data."
 > Link: https://csrc.nist.gov/glossary/term/signature_generation

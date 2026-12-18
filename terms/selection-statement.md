@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/selection_statement
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-37 Rev. 2), a control parameter that allows an organization to select a value from a list of pre-defined values provided as part of the control or control enhancement (e.g., selecting to either restrict an action or prohibit an action). See assignment and organization-defined control parameter.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2)
 > "A control parameter that allows an organization to select a value from a list of pre-defined values provided as part of the control or control enhancement (e.g., selecting to either restrict an action or prohibit an action). See assignment and organization-defined control parameter."
 > Link: https://csrc.nist.gov/glossary/term/selection_statement

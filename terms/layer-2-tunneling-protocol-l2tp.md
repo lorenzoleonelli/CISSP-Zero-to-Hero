@@ -33,10 +33,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, an extension of the Point-to-Point Tunneling Protocol used by an Internet service provider to enable the operation of a virtual private network over the Internet. Per IETF RFC 4949 (Normative / Defined term), see: Layer 2 Tunneling Protocol.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "An extension of the Point-to-Point Tunneling Protocol used by an Internet service provider to enable the operation of a virtual private network over the Internet."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

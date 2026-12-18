@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/risk_response_plan
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-161r1-upd1), a summary of potential consequence(s) of the successful exploitation of a specific vulnerability or vulnerabilities by a threat agent, as well as mitigating strategies and C-SCRM controls.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-161r1-upd1)
 > "A summary of potential consequence(s) of the successful exploitation of a specific vulnerability or vulnerabilities by a threat agent, as well as mitigating strategies and C-SCRM controls."
 > Link: https://csrc.nist.gov/glossary/term/risk_response_plan

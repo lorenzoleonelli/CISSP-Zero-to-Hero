@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/external_security_testing
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-115), security testing conducted from outside the organization’s security perimeter.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-115)
 > "Security testing conducted from outside the organization’s security perimeter."
 > Link: https://csrc.nist.gov/glossary/term/external_security_testing

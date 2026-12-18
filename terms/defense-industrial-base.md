@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/defense_industrial_base
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), the Department of Defense, government, and private sector worldwide industrial complex with capabilities to perform research and development and design, produce, and maintain military weapon systems, subsystems, components, or parts to meet military requirements.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "The Department of Defense, government, and private sector worldwide industrial complex with capabilities to perform research and development and design, produce, and maintain military weapon systems, subsystems, components, or parts to meet military requirements."
 > Link: https://csrc.nist.gov/glossary/term/defense_industrial_base

@@ -26,10 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/environment
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), context determining the setting and circumstances of all influences upon a system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "Context determining the setting and circumstances of all influences upon a system."
 > Link: https://csrc.nist.gov/glossary/term/environment

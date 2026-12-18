@@ -15,10 +15,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949, see: unauthorized disclosure. Compare: exposure.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949
 > "See: unauthorized disclosure. Compare: exposure."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

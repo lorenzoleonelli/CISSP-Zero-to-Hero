@@ -20,10 +20,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Normative / Defined term), the U.S. Government standard [FP180] that specifies SHA.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
 > "The U.S. Government standard [FP180] that specifies SHA."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

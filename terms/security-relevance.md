@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/security_relevance
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), the functions or constraints that are relied upon to directly or indirectly meet protection needs.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "The functions or constraints that are relied upon to directly or indirectly meet protection needs."
 > Link: https://csrc.nist.gov/glossary/term/security_relevance

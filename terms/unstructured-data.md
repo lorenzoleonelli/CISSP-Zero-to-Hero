@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/unstructured_data
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-226), data formats that often lack explicit structure that relates data to individuals, such as text, pictures, audio, and video.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-226)
 > "Data formats that often lack explicit structure that relates data to individuals, such as text, pictures, audio, and video."
 > Link: https://csrc.nist.gov/glossary/term/unstructured_data

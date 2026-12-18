@@ -31,10 +31,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 5153), a system access point or library function that has a well-defined syntax and is accessible from application programs or user code to provide well-defined functionality. Per IETF RFC 4949 (Informational / Cross-reference), see: application programming interface.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 5153)
 > "A system access point or library function that has a well-defined syntax and is accessible from application programs or user code to provide well-defined functionality."
 > Link: https://csrc.nist.gov/glossary/term/api

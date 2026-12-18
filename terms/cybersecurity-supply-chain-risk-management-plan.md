@@ -27,10 +27,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cybersecurity_supply_chain_risk_management_plan
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-18r2), a formal document that describes the implementations, requirements, constraints, and implications of cybersecurity supply chain risk management (C‑SCRM) controls selected for an information system or environment of operation that work in collaboration with the C‑SCRM strategy, policies, and implementation plan to provide a systematic and holistic approach to cybersecurity supply chain risk management across an enterprise. The C‑SCRM plan may be integrated with the system privacy and security plans into one consolidated document.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-18r2)
 > "A formal document that describes the implementations, requirements, constraints, and implications of cybersecurity supply chain risk management (C‑SCRM) controls selected for an information system or environment of operation that work in collaboration with the C‑SCRM strategy, policies, and implementation plan to provide a systematic and holistic approach to cybersecurity supply chain risk management across an enterprise. The C‑SCRM plan may be integrated with the system privacy and security plans into one consolidated document."
 > Link: https://csrc.nist.gov/glossary/term/cybersecurity_supply_chain_risk_management_plan

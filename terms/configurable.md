@@ -21,10 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/configurable
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), a characteristic of a system, device, or software that allows it to be changed by an entity authorized to select or reject specific capabilities to be included in an operational, configured version.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "A characteristic of a system, device, or software that allows it to be changed by an entity authorized to select or reject specific capabilities to be included in an operational, configured version."
 > Link: https://csrc.nist.gov/glossary/term/configurable

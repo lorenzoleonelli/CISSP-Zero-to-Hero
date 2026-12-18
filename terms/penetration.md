@@ -41,10 +41,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, gaining unauthorized logical access to sensitive data by circumventing a system's protections. Per CISA, any intrusion into a system. Per NIST CSRC (CNSSI 4009-2022), unauthorized access to a Federal Government or critical infrastructure network, information system, or application. Per IETF RFC 4949 (Informational / Cross-reference), /threat action/ See: secondary definition under "intrusion".
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Gaining unauthorized logical access to sensitive data by circumventing a system's protections."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

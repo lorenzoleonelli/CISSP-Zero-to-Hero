@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/frr
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-76-2), false Reject Rate (defined over an authentication transaction).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-76-2)
 > "False Reject Rate (defined over an authentication transaction)"
 > Link: https://csrc.nist.gov/glossary/term/frr

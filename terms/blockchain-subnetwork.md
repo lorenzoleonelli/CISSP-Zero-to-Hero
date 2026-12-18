@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/blockchain_subnetwork
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8301), a blockchain network that is tightly coupled with one or more other blockchain networks, as found in sharding.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8301)
 > "A blockchain network that is tightly coupled with one or more other blockchain networks, as found in sharding."
 > Link: https://csrc.nist.gov/glossary/term/blockchain_subnetwork

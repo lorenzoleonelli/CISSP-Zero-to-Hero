@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/reference_version
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8278Ar1), the version of the OLIR.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8278Ar1)
 > "The version of the OLIR."
 > Link: https://csrc.nist.gov/glossary/term/reference_version

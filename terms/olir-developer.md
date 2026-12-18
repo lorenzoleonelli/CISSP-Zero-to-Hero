@@ -44,10 +44,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/olir_developer
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8278r1, NIST IR 8278Ar1), a person, team, or organization that creates an OLIR and submits it to the National OLIR Program.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8278r1, NIST IR 8278Ar1)
 > "A person, team, or organization that creates an OLIR and submits it to the National OLIR Program."
 > Link: https://csrc.nist.gov/glossary/term/olir_developer

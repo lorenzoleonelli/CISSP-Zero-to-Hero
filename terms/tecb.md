@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/tecb
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-20), tDEA Electronic Codebook Mode of Operation.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-20)
 > "TDEA Electronic Codebook Mode of Operation"
 > Link: https://csrc.nist.gov/glossary/term/tecb

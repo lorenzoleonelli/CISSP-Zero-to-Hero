@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/upper_case_b
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38A), the block size, in bits.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38A)
 > "The block size, in bits."
 > Link: https://csrc.nist.gov/glossary/term/lower_case_b

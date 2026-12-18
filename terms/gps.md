@@ -30,10 +30,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/gps
 ---
 
-## Summary
-Per NIST CSRC (NIST IR 8323r1), the Global Positioning System (GPS) is a U.S.-owned utility that provides users with positioning, navigation, and timing (PNT) services. This system consists of three segments: the space segment, the control segment, and the user segment. The U.S. Space Force develops, maintains, and operates the space and control segments.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST IR 8323r1)
 > "The Global Positioning System (GPS) is a U.S.-owned utility that provides users with positioning, navigation, and timing (PNT) services. This system consists of three segments: the space segment, the control segment, and the user segment. The U.S. Space Force develops, maintains, and operates the space and control segments."
 > Link: https://csrc.nist.gov/glossary/term/gps

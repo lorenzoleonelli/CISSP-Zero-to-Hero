@@ -32,10 +32,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/information_steward
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-30 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5), an agency official with statutory or operational authority for specified information and responsibility for establishing the controls for its generation, collection, processing, dissemination, and disposal.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-30 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5)
 > "An agency official with statutory or operational authority for specified information and responsibility for establishing the controls for its generation, collection, processing, dissemination, and disposal."
 > Link: https://csrc.nist.gov/glossary/term/information_steward

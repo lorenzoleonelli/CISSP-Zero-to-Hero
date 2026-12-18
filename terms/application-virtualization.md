@@ -24,10 +24,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/application_virtualization
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-125), a virtual implementation of the application programming interface (API) that a running application expects to use.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-125)
 > "A virtual implementation of the application programming interface (API) that a running application expects to use."
 > Link: https://csrc.nist.gov/glossary/term/application_virtualization

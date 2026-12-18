@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/integrated_digital_enhanced_network
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-101 Rev. 1), a proprietary mobile communications technology developed by Motorola that combines the capabilities of a digital cellular telephone with two-way radio.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1)
 > "A proprietary mobile communications technology developed by Motorola that combines the capabilities of a digital cellular telephone with two-way radio."
 > Link: https://csrc.nist.gov/glossary/term/integrated_digital_enhanced_network

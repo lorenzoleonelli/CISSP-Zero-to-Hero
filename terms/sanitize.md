@@ -23,10 +23,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949, 1. (I) Delete sensitive data from a file, device, or system. (See: erase, zeroize.) 2. (I) Modify data so as to be able either (a) to completely declassify it or (b) to downgrade it to a lower security level.
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949
 > "1. (I) Delete sensitive data from a file, device, or system. (See: erase, zeroize.) 2. (I) Modify data so as to be able either (a) to completely declassify it or (b) to downgrade it to a lower security level."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

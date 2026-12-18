@@ -17,10 +17,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, was an operational division of the U.S. Department of Homeland Security's Cybersecurity and Infrastructure Security Agency (CISA).
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Was an operational division of the U.S. Department of Homeland Security's Cybersecurity and Infrastructure Security Agency (CISA)."
 > Link: https://www.cisa.gov/

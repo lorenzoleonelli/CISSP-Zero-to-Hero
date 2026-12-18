@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/weakest_judgment_algorithm
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8212), an inter-level judgment conflict resolution algorithm where the weakest judgment is taken as the result.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8212)
 > "An inter-level judgment conflict resolution algorithm where the weakest judgment is taken as the result."
 > Link: https://csrc.nist.gov/glossary/term/weakest_judgment_algorithm

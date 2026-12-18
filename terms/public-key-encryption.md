@@ -24,10 +24,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per SANS, the popular synonym for "asymmetric cryptography". Per CISA, the use of a pair of mathematically related keys - a public key to lock (encrypt) data and a private key to unlock (decrypt) it.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "The popular synonym for "asymmetric cryptography"."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

@@ -25,10 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/authority_type
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-70 Rev. 4), the type of organization that is the authority for the checklist. The three types are Governmental Authority, Software Vendor, and Third Party (e.g., security organizations).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-70 Rev. 4)
 > "The type of organization that is the authority for the checklist. The three types are Governmental Authority, Software Vendor, and Third Party (e.g., security organizations)."
 > Link: https://csrc.nist.gov/glossary/term/authority_type

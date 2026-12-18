@@ -27,10 +27,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/segment
 ---
 
-## Summary
-Per SANS, segment is another name for TCP packets. Per NIST CSRC (NIST SP 800-38A), in the CFB mode, a sequence of bits whose length is a parameter that does not exceed the block size.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Segment is another name for TCP packets."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

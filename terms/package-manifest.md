@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/package_manifest
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 8011 Vol. 4), a listing of the contents of a software package.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 4)
 > "A listing of the contents of a software package."
 > Link: https://csrc.nist.gov/glossary/term/package_manifest

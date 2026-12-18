@@ -46,10 +46,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/n_lowercase
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-22 Rev. 1a), the number of M-bit blocks to be tested.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "The number of M-bit blocks to be tested."
 > Link: https://csrc.nist.gov/glossary/term/n

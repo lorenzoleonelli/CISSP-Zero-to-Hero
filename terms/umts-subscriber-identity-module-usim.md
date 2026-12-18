@@ -22,10 +22,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/usim
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-101 Rev. 1, NISTIR 7250, NISTIR 7387), a module similar to the SIM in GSM/GPRS networks, but with additional capabilities suited to 3G networks.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1, NISTIR 7250, NISTIR 7387)
 > "A module similar to the SIM in GSM/GPRS networks, but with additional capabilities suited to 3G networks."
 > Link: https://csrc.nist.gov/glossary/term/umts_subscriber_identity_module

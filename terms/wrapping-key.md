@@ -17,10 +17,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per IETF RFC 4949 (Normative / Defined term), synonym for "KEK". (See: encrypt. Compare: seal, shroud.).
-
-## Authoritative Sources
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
 > "Synonym for "KEK". (See: encrypt. Compare: seal, shroud.)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

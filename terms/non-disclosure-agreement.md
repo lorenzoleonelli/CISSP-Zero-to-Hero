@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/non_disclosure_agreement
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-47 Rev. 1), delineates specific information, materials, or knowledge that the signatories agree not to release or divulge to any other parties.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-47 Rev. 1)
 > "Delineates specific information, materials, or knowledge that the signatories agree not to release or divulge to any other parties."
 > Link: https://csrc.nist.gov/glossary/term/non_disclosure_agreement

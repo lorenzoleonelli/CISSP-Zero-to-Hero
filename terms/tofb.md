@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/tofb
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-20), tDEA Output Feedback Mode of Operation.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-20)
 > "TDEA Output Feedback Mode of Operation"
 > Link: https://csrc.nist.gov/glossary/term/tofb

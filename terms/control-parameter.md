@@ -31,10 +31,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/control_parameter
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53A Rev. 5), see organization-defined parameter.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53A Rev. 5)
 > "See organization-defined parameter."
 > Link: https://csrc.nist.gov/glossary/term/control_parameter

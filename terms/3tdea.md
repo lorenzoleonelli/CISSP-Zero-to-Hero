@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/3tdea
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4), three-key Triple Data Encryption Algorithm specified in [NIST SP 800-67].
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 4)
 > "Three-key Triple Data Encryption Algorithm specified in [NIST SP 800-67]."
 > Link: https://csrc.nist.gov/glossary/term/3tdea

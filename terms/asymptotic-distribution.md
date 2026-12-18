@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/asymptotic_distribution
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-22 Rev. 1a), the limiting distribution of a test statistic arising when n approaches infinity.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "The limiting distribution of a test statistic arising when n approaches infinity."
 > Link: https://csrc.nist.gov/glossary/term/asymptotic_distribution

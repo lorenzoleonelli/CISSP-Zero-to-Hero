@@ -27,10 +27,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/concept_of_secure_function
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-160v1r1), a strategy for the achievement of secure system function that embodies the preemptive and reactive protection capabilities of the system.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "A strategy for the achievement of secure system function that embodies the preemptive and reactive protection capabilities of the system."
 > Link: https://csrc.nist.gov/glossary/term/concept_of_secure_function

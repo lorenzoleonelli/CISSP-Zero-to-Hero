@@ -15,10 +15,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/deterministic_algorithm
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-90A Rev. 1), an algorithm that, given the same inputs, always produces the same outputs.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-90A Rev. 1)
 > "An algorithm that, given the same inputs, always produces the same outputs."
 > Link: https://csrc.nist.gov/glossary/term/deterministic_algorithm

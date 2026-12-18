@@ -13,10 +13,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, special files which point at another file.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Special files which point at another file."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

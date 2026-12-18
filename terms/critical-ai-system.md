@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/critical_ai_system
 ---
 
-## Summary
-Per NIST CSRC (NIST CSWP 31), any system incorporating critical software and in which failure can cause substantial harm to the public.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST CSWP 31)
 > "Any system incorporating critical software and in which failure can cause substantial harm to the public."
 > Link: https://csrc.nist.gov/glossary/term/critical_ai_system

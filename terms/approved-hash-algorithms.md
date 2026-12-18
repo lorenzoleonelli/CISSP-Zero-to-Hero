@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/approved_hash_algorithms
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-107 Rev. 1), hash algorithms specified in FIPS 180-4.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-107 Rev. 1)
 > "Hash algorithms specified in FIPS 180-4."
 > Link: https://csrc.nist.gov/glossary/term/approved_hash_algorithms

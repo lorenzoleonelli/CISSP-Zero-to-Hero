@@ -31,10 +31,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/security_functions
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-171 Rev. 2, NIST SP 800-53 Rev. 5, NIST SP 800-53B, NIST SP 800-172, NIST SP 800-171 Rev. 1, NIST SP 800-172A, NIST SP 800-171r3, NIST SP 800-172r3), the hardware, software, or firmware of the system responsible for enforcing the system security policy and supporting the isolation of code and data on which the protection is based.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-171 Rev. 2, NIST SP 800-53 Rev. 5, NIST SP 800-53B, NIST SP 800-172, NIST SP 800-171 Rev. 1, NIST SP 800-172A, NIST SP 800-171r3, NIST SP 800-172r3)
 > "The hardware, software, or firmware of the system responsible for enforcing the system security policy and supporting the isolation of code and data on which the protection is based."
 > Link: https://csrc.nist.gov/glossary/term/security_functions

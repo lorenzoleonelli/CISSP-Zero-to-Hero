@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/approval_status
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-131A Rev.2), used to designate usage by the U.S. Federal Government.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-131A Rev.2)
 > "Used to designate usage by the U.S. Federal Government."
 > Link: https://csrc.nist.gov/glossary/term/approval_status

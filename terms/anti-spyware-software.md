@@ -19,10 +19,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, anti-spyware software is a specialized security tool designed to detect, block, and remove malicious software that secretly monitors user activity, steals data, or hijacks devices.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Anti-spyware software is a specialized security tool designed to detect, block, and remove malicious software that secretly monitors user activity, steals data, or hijacks devices."
 > Link: https://www.cisa.gov/

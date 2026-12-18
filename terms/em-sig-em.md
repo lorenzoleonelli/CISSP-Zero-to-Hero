@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/sig_received
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-106), a digital signature of a randomized message.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-106)
 > "A digital signature of a randomized message."
 > Link: https://csrc.nist.gov/glossary/term/sig

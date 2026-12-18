@@ -38,10 +38,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/os
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), a collection of software that manages computer hardware resources and provides common services for computer programs.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "A collection of software that manages computer hardware resources and provides common services for computer programs."
 > Link: https://csrc.nist.gov/glossary/term/os

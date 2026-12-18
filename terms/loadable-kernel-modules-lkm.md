@@ -18,10 +18,6 @@ sources:
   url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-## Summary
-Per SANS, loadable Kernel Modules allow for the adding of additional functionality directly into the kernel while the system is running.
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Loadable Kernel Modules allow for the adding of additional functionality directly into the kernel while the system is running."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

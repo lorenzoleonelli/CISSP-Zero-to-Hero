@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/adrs_c
 ---
 
-## Summary
-Per NIST CSRC (FIPS 205), compressed Address.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 205)
 > "Compressed Address"
 > Link: https://csrc.nist.gov/glossary/term/adrs_c

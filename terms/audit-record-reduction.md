@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/audit_record_reduction
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-53 Rev. 5), a process that manipulates collected audit information and organizes it into a summary format that is more meaningful to analysts.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 5)
 > "A process that manipulates collected audit information and organizes it into a summary format that is more meaningful to analysts."
 > Link: https://csrc.nist.gov/glossary/term/audit_record_reduction

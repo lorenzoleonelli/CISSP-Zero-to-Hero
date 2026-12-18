@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/octet_length
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-38C), the number of octets in an octet string.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-38C)
 > "The number of octets in an octet string."
 > Link: https://csrc.nist.gov/glossary/term/octet_length

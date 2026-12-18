@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/fips_140_security_level
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-152), a metric of the security provided by a cryptographic module that is specified as Level 1, 2, 3, or 4, as specified in [FIPS 140], where Level 1 is the lowest level, and Level 4 is the highest level.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "A metric of the security provided by a cryptographic module that is specified as Level 1, 2, 3, or 4, as specified in [FIPS 140], where Level 1 is the lowest level, and Level 4 is the highest level."
 > Link: https://csrc.nist.gov/glossary/term/fips_140_security_level

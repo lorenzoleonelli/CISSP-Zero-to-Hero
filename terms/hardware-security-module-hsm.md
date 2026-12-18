@@ -31,10 +31,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/hardware_security_module_hsm
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-57 Part 2 Rev.1), a physical computing device that safeguards and manages cryptographic keys and provides cryptographic processing. An HSM is or contains a cryptographic module.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
 > "A physical computing device that safeguards and manages cryptographic keys and provides cryptographic processing. An HSM is or contains a cryptographic module."
 > Link: https://csrc.nist.gov/glossary/term/hardware_security_module_hsm

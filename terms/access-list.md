@@ -30,10 +30,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per NIST CSRC (CNSSI 4009-2022), a list of users, programs, and/or processes and the specifications of access categories to which each is assigned. Per IETF RFC 4949 (Informational / Cross-reference), /physical security/ Roster of persons who are authorized to enter a controlled area. (Compare: access control list.).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "A list of users, programs, and/or processes and the specifications of access categories to which each is assigned."
 > Link: https://csrc.nist.gov/glossary/term/access_list

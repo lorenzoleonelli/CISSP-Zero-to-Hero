@@ -18,10 +18,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, monitoring other competitor organizations and nations to gather information.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Monitoring other competitor organizations and nations to gather information."
 > Link: https://www.cisa.gov/

@@ -20,10 +20,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/probability_distribution
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-22 Rev. 1a), the assignment of a probability to the possible outcomes (realizations) of a random variable.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "The assignment of a probability to the possible outcomes (realizations) of a random variable."
 > Link: https://csrc.nist.gov/glossary/term/probability_distribution

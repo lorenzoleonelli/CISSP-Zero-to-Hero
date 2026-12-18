@@ -67,10 +67,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/should
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-108r1), the term used to indicate an important recommendation. Ignoring the recommendation could result in undesirable results. Note that <strong>should</strong> may be coupled with <strong>not</strong> to become <strong>should not</strong>.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-108r1)
 > "The term used to indicate an important recommendation. Ignoring the recommendation could result in undesirable results. Note that <strong>should</strong> may be coupled with <strong>not</strong> to become <strong>should not</strong>."
 > Link: https://csrc.nist.gov/glossary/term/should

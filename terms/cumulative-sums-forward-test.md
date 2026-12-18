@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cumulative_sums_forward_test
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 6390, NISTIR 6483), the purpose of the cumulative sums test is to determine whether the sum of the partial sequences occurring in the tested sequence is too large or too small.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 6390, NISTIR 6483)
 > "The purpose of the cumulative sums test is to determine whether the sum of the partial sequences occurring in the tested sequence is too large or too small."
 > Link: https://csrc.nist.gov/glossary/term/cumulative_sums_forward_test

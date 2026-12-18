@@ -31,10 +31,6 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-## Summary
-Per SANS, routers interconnect logical networks by forwarding information to other networks based upon IP addresses. Per IETF RFC 4949, 1a. (I) /IP/ A networked computer that forwards IP packets that are not addressed to the computer itself. (Compare: host.) 1b. (I) /IPS/ A gateway that operates in the IPS Internet Layer to connect two or more subnetworks. 1c. (N) /OSIRM/ A computer that is a gateway between two networks at OSIRM Layer 3 and that relays and directs data packets through that internetwork. (Compare: bridge, proxy.).
-
-## Authoritative Sources
 ### SANS — SANS Glossary
 > "Routers interconnect logical networks by forwarding information to other networks based upon IP addresses."
 > Link: https://www.sans.org/security-resources/glossary-of-terms

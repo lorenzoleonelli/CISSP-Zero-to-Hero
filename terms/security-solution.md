@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/security_solution
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-172A), the key design, architectural, and implementation choices made by organizations to satisfy specified security requirements for systems or system components.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-172A)
 > "The key design, architectural, and implementation choices made by organizations to satisfy specified security requirements for systems or system components."
 > Link: https://csrc.nist.gov/glossary/term/security_solution

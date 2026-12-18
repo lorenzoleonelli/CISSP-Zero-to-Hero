@@ -23,10 +23,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/equivalent_process
 ---
 
-## Summary
-Per NIST CSRC (FIPS 186-5), two processes are equivalent if the same output is produced when the same values are input to each process (either as input parameters, as values made available during the process, or both).
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (FIPS 186-5)
 > "Two processes are equivalent if the same output is produced when the same values are input to each process (either as input parameters, as values made available during the process, or both)."
 > Link: https://csrc.nist.gov/glossary/term/equivalent_process

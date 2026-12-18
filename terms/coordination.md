@@ -19,10 +19,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/coordination
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-95), refers to the building, from a set of Web services, of something at a higher level, typically itself exposed as a larger Web service. Also referred to as “Composability.” Choreography and orchestration are two approaches to coordination.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-95)
 > "Refers to the building, from a set of Web services, of something at a higher level, typically itself exposed as a larger Web service. Also referred to as “Composability.” Choreography and orchestration are two approaches to coordination."
 > Link: https://csrc.nist.gov/glossary/term/coordination

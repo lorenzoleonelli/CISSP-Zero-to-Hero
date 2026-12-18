@@ -14,10 +14,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key_extraction
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-133 Rev. 2), see Randomness extraction.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-133 Rev. 2)
 > "See Randomness extraction."
 > Link: https://csrc.nist.gov/glossary/term/key_extraction

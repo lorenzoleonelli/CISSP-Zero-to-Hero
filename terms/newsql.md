@@ -15,10 +15,6 @@ sources:
   url: https://www.cisa.gov/
 ---
 
-## Summary
-Per CISA, relational database system that bridges the gap between SQL and NoSQL. NewSQL databases aim to scale and stay consistent.
-
-## Authoritative Sources
 ### CISA — CISA Glossary
 > "Relational database system that bridges the gap between SQL and NoSQL. NewSQL databases aim to scale and stay consistent."
 > Link: https://www.cisa.gov/

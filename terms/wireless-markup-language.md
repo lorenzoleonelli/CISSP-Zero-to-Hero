@@ -16,10 +16,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/wireless_markup_language
 ---
 
-## Summary
-Per NIST CSRC (NISTIR 7250, NISTIR 7387), a stripped down version of HTML to allow mobile devices to access Web sites and pages that have been converted from HTML to the more basic text format supported.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NISTIR 7250, NISTIR 7387)
 > "a stripped down version of HTML to allow mobile devices to access Web sites and pages that have been converted from HTML to the more basic text format supported."
 > Link: https://csrc.nist.gov/glossary/term/wireless_markup_language

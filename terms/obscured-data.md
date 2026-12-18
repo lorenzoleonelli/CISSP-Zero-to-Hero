@@ -17,10 +17,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/obscured_data
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-122, NISTIR 8053), data that has been distorted by cryptographic or other means to hide information. It is also referred to as being masked or obfuscated.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-122, NISTIR 8053)
 > "data that has been distorted by cryptographic or other means to hide information. It is also referred to as being masked or obfuscated."
 > Link: https://csrc.nist.gov/glossary/term/obscured_data

@@ -28,10 +28,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/pre_training
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-226), in machine learning, a training step that trains a general‐purpose model (sometimes called a foundation model) on publicly‐available data. Pre‐training is often followed by fine‐tuning to equip the model with task‐specific information.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-226)
 > "In machine learning, a training step that trains a general‐purpose model (sometimes called a foundation model) on publicly‐available data. Pre‐training is often followed by fine‐tuning to equip the model with task‐specific information."
 > Link: https://csrc.nist.gov/glossary/term/pre_training

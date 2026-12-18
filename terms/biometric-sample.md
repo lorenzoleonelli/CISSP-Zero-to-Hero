@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/biometric_sample
 ---
 
-## Summary
-Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), an analog or digital representation of biometric characteristics prior to biometric feature extraction, such as a record that contains a fingerprint image.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
 > "An analog or digital representation of biometric characteristics prior to biometric feature extraction, such as a record that contains a fingerprint image."
 > Link: https://csrc.nist.gov/glossary/term/biometric_sample

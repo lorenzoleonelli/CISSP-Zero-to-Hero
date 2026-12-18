@@ -18,10 +18,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/roa
 ---
 
-## Summary
-Per NIST CSRC (NIST TN 2060), a Route Origin Attestation is a cryptographically verifiable attestation that a given Internet prefix can be announced by an AS listed within the attestation.
-
-## Authoritative Sources
 ### NIST CSRC — NIST CSRC (NIST TN 2060)
 > "A Route Origin Attestation is a cryptographically verifiable attestation that a given Internet prefix can be announced by an AS listed within the attestation."
 > Link: https://csrc.nist.gov/glossary/term/roa
