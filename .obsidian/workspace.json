@@ -201,8 +201,11 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "2429fc5219c2396b",
+  "active": "44e57a75713881b5",
   "lastOpenFiles": [
+    "kb_index.json",
+    "scripts/build_kb_index.py",
+    "scripts/output/kb_index.json",
     "DOMAIN8 - Software Development Security/8.5 Define and apply secure coding guidelines and standards.md",
     "DOMAIN8 - Software Development Security/8.6 Securing AI-Assisted Development in the Modern SDLC.md",
     "DOMAIN8 - Software Development Security/8.4 Assess security impact of acquired software.md",
@@ -228,7 +231,6 @@
     "DOMAIN7 - Security Operations/7.1 Understand and comply with investigations.md",
     "DOMAIN6 - Security Assessment and Testing/6.5 Conduct or facilitate security audits.md",
     "DOMAIN6 - Security Assessment and Testing/6.4 Analyze test output and generate report.md",
-    "DOMAIN6 - Security Assessment and Testing/6.3 Collect security process data (e.g., technical and administrative).md",
     "DOMAIN1 - Security Governance and Risk Management/1.R.1 Domain 1 Interactive Recap.html",
     "scripts/OLD_build_dictionary.py",
     "scripts/raw_sources/huntress.txt",
@@ -237,8 +239,6 @@
     "scripts/raw_sources/sans_glossary.txt",
     "scripts/raw_sources/SANS_GlossaryofCyberSecurityTerms.txt",
     "scripts/output/backups/20261208_190444/blobs",
-    "scripts/output/backups/20261208_190444",
-    "scripts/link_kb_terms.py",
     "Images/SIEM.jpg",
     "Images/Screenshot 2026-02-06 184352.png",
     "Images/personnel_security.png",
