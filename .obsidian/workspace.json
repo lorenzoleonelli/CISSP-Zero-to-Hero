@@ -201,8 +201,10 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "44e57a75713881b5",
+  "active": "2429fc5219c2396b",
   "lastOpenFiles": [
+    "DOMAIN3 - Security Architecture and Engineering/3.11 Architecting Trust – Engineering Secure AI Environments.md",
+    "SUMMARY.md",
     "kb_index.json",
     "scripts/build_kb_index.py",
     "scripts/output/kb_index.json",
@@ -221,7 +223,6 @@
     "DOMAIN7 - Security Operations/7.9 Understand and participate in change management processes.md",
     "DOMAIN7 - Security Operations/7.8 Implement and support patch and vulnerability management.md",
     "DOMAIN7 - Security Operations/7.7 Operate and maintain detection and preventative measures.md",
-    "SUMMARY.md",
     "DOMAIN7 - Security Operations/7.6 Conduct incident management.md",
     "DOMAIN7 - Security Operations/7.16 AI as the SOC’s Force Multiplier.md",
     "DOMAIN7 - Security Operations/7.5 Apply resource protection.md",
@@ -238,7 +239,6 @@
     "scripts/output/backups/20261208_200238",
     "scripts/raw_sources/sans_glossary.txt",
     "scripts/raw_sources/SANS_GlossaryofCyberSecurityTerms.txt",
-    "scripts/output/backups/20261208_190444/blobs",
     "Images/SIEM.jpg",
     "Images/Screenshot 2026-02-06 184352.png",
     "Images/personnel_security.png",
