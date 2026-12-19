@@ -42,6 +42,8 @@
 
 - [1.S.1 Scenario 1](DOMAIN1%20-%20Security%20Governance%20and%20Risk%20Management/1.S.1%20Scenario%201.html)
 
+- [1.R.1 D1 Interactive Recap](DOMAIN1%20-%20Security%20Governance%20and%20Risk%20Management/1.R.1%20Domain%201%20Interactive%20Recap.html)
+
 - [FLASHCARDS](DOMAIN1%20-%20Security%20Governance%20and%20Risk%20Management/FLASHCARDS.md)
 
 ---
