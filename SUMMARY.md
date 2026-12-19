@@ -215,8 +215,6 @@
 
 - [7.15 Address personnel safety and security concerns](DOMAIN7%20-%20Security%20Operations/7.15%20Address%20personnel%20safety%20and%20security%20concerns.md)
 
-- [7.16 AI as the SOC’s Force Multiplier](DOMAIN7%20-%20Security%20Operations/7.16%20AI%20as%20the%20SOC’s%20Force%20Multiplier.md)
-
 - [7.Q.1 Easy Questions](DOMAIN7%20-%20Security%20Operations/7.Q.1%20Easy%20Questions.md)
 
 - [FLASHCARDS](DOMAIN7%20-%20Security%20Operations/FLASHCARDS.md)
