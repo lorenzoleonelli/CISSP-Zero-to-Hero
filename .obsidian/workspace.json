@@ -203,6 +203,7 @@
   },
   "active": "2429fc5219c2396b",
   "lastOpenFiles": [
+    "DOMAIN1 - Security Governance and Risk Management/Domain 1 Interactive Recap.html",
     "terms/buffer-overflow.md",
     "DOMAIN8 - Software Development Security/8.5 Define and apply secure coding guidelines and standards.md",
     "terms/tabletop-exercise.md",
@@ -228,7 +229,6 @@
     "terms/yara-rules.md",
     "terms/xss-cross-site-scripting.md",
     "terms/xsrf.md",
-    "terms/xml-external-entity-injection.md",
     "scripts/OLD_build_dictionary.py",
     "scripts/raw_sources/huntress.txt",
     "scripts/output/backups/20261208_200238/blobs",
