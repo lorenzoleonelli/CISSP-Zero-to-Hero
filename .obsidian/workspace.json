@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DOMAIN8 - Software Development Security/8.3 Assess the effectiveness of software security.md",
+                "file": "SUMMARY.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "8.3 Assess the effectiveness of software security"
+              "title": "SUMMARY"
             }
           }
         ]
@@ -172,7 +172,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "DOMAIN8 - Software Development Security/8.3 Assess the effectiveness of software security.md",
+                "file": "SUMMARY.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -203,6 +203,10 @@
   },
   "active": "2429fc5219c2396b",
   "lastOpenFiles": [
+    "DOMAIN8 - Software Development Security/8.5 Define and apply secure coding guidelines and standards.md",
+    "DOMAIN8 - Software Development Security/8.6 Securing AI-Assisted Development in the Modern SDLC.md",
+    "DOMAIN8 - Software Development Security/8.4 Assess security impact of acquired software.md",
+    "DOMAIN8 - Software Development Security/8.3 Assess the effectiveness of software security.md",
     "DOMAIN8 - Software Development Security/8.2 Identify and apply security controls in software development ecosystems.md",
     "DOMAIN8 - Software Development Security/8.1 Understand and integrate security in the Software Development Life Cycle (SDLC).md",
     "DOMAIN7 - Security Operations/7.15 Address personnel safety and security concerns.md",
@@ -225,10 +229,6 @@
     "DOMAIN6 - Security Assessment and Testing/6.5 Conduct or facilitate security audits.md",
     "DOMAIN6 - Security Assessment and Testing/6.4 Analyze test output and generate report.md",
     "DOMAIN6 - Security Assessment and Testing/6.3 Collect security process data (e.g., technical and administrative).md",
-    "DOMAIN6 - Security Assessment and Testing/6.2 Conduct security controls testing.md",
-    "DOMAIN6 - Security Assessment and Testing/6.1 Design and validate assessment, test, and audit strategy.md",
-    "DOMAIN5 - Identity and Access Management (IAM)/5.6 Implement authentication systems.md",
-    "DOMAIN5 - Identity and Access Management (IAM)/5.5 Manage the identity and access provisioning lifecycle.md",
     "DOMAIN1 - Security Governance and Risk Management/1.R.1 Domain 1 Interactive Recap.html",
     "scripts/OLD_build_dictionary.py",
     "scripts/raw_sources/huntress.txt",
