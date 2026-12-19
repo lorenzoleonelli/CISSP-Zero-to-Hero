@@ -67,6 +67,10 @@
 
 - [2.D.3 Digital Rights Management](DOMAIN2%20-%20Asset%20Security/2.D.3%20Digital%20Rights%20Management.md)
 
+- [2.L.1 Media Sanitization, Crypto-Shredding & Legal Hold Lab](DOMAIN2%20-%20Asset%20Security/2.L.1%20Media%20Sanitization,%20Crypto-Shredding%20&%20Legal%20Hold%20Lab.md)
+
+- [2.L.2 Privacy Engineering](DOMAIN2%20-%20Asset%20Security/2.L.2%20Privacy%20Engineering.md)
+
 - [2.Q.1 Easy Questions](DOMAIN2%20-%20Asset%20Security/2.Q.1%20Easy%20Questions.md)
 
 - [FLASHCARDS](DOMAIN2%20-%20Asset%20Security/FLASHCARDS.md)
