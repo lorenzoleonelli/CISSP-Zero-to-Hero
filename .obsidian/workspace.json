@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "SUMMARY.md",
+                "file": "DOMAIN4 - Communication and Network Security/4.D.1 IPv4 Addressing and Subnetting.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "SUMMARY"
+              "title": "4.D.1 IPv4 Addressing and Subnetting"
             }
           }
         ]
@@ -172,7 +172,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "SUMMARY.md",
+                "file": "DOMAIN4 - Communication and Network Security/4.D.1 IPv4 Addressing and Subnetting.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -203,8 +203,12 @@
   },
   "active": "2429fc5219c2396b",
   "lastOpenFiles": [
-    "DOMAIN1 - Security Governance and Risk Management/1.R.1 Domain 1 Interactive Recap.html",
+    "DOMAIN4 - Communication and Network Security/4.3 Implement secure communication channels according to design.md",
+    "DOMAIN4 - Communication and Network Security/4.2 Secure Network Component.md",
+    "DOMAIN4 - Communication and Network Security/4.1 Apply secure design principles in network architectures.md",
+    "DOMAIN3 - Security Architecture and Engineering/3.7 Understand methods of cryptanalytic attacks.md",
     "SUMMARY.md",
+    "DOMAIN1 - Security Governance and Risk Management/1.R.1 Domain 1 Interactive Recap.html",
     "DOMAIN3 - Security Architecture and Engineering/3.1 Research, implement, and manage engineering processes using secure design principles.md",
     "terms/buffer-overflow.md",
     "DOMAIN8 - Software Development Security/8.5 Define and apply secure coding guidelines and standards.md",
@@ -226,9 +230,6 @@
     "terms/zip-bomb.md",
     "terms/zeus-trojan.md",
     "terms/zero-trust-security.md",
-    "terms/zero-trust-network-access-ztna.md",
-    "terms/zero-day-vulnerabilities.md",
-    "terms/yara-rules.md",
     "scripts/OLD_build_dictionary.py",
     "scripts/raw_sources/huntress.txt",
     "scripts/output/backups/20261208_200238/blobs",
