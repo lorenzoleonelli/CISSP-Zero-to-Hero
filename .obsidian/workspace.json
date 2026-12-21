@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DOMAIN5 - Identity and Access Management (IAM)/5.Q.1 Easy Questions.md",
+                "file": "DOMAIN6 - Security Assessment and Testing/6.Q.1 Easy Questions.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "5.Q.1 Easy Questions"
+              "title": "6.Q.1 Easy Questions"
             }
           }
         ]
@@ -172,7 +172,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "DOMAIN5 - Identity and Access Management (IAM)/5.Q.1 Easy Questions.md",
+                "file": "DOMAIN6 - Security Assessment and Testing/6.Q.1 Easy Questions.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -204,8 +204,10 @@
   "active": "2429fc5219c2396b",
   "lastOpenFiles": [
     "SUMMARY.md",
-    "DOMAIN4 - Communication and Network Security/4.Q.1 Easy Questions.md",
     "DOMAIN5 - Identity and Access Management (IAM)/5.Q.1 Easy Questions.md",
+    "DOMAIN6 - Security Assessment and Testing/6.Q.1 Easy Questions.md",
+    "DOMAIN6 - Security Assessment and Testing/6.Q.2 Easy Questions.md",
+    "DOMAIN4 - Communication and Network Security/4.Q.1 Easy Questions.md",
     "DOMAIN5 - Identity and Access Management (IAM)/5.Q.2 Easy Questions.md",
     "DOMAIN3 - Security Architecture and Engineering/3.Q.1 Easy Questions.md",
     "DOMAIN4 - Communication and Network Security/4.Q.2 Easy Questions.md",
@@ -230,8 +232,6 @@
     "DOMAIN7 - Security Operations/7.14 Implement and manage physical security.md",
     "DOMAIN7 - Security Operations/7.13 Participate in Business Continuity Planning and exercises.md",
     "DOMAIN7 - Security Operations/7.12 Test Disaster Recovery Plan (DRP).md",
-    "DOMAIN7 - Security Operations/7.11 Implement Disaster Recovery (DR) Processes.md",
-    "DOMAIN7 - Security Operations/7.10 Implement Recovery Strategies.md",
     "DOMAIN1 - Security Governance and Risk Management/1.R.1 Domain 1 Interactive Recap.html",
     "scripts/OLD_build_dictionary.py",
     "scripts/raw_sources/huntress.txt",
