@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DOMAIN5 - Identity and Access Management (IAM)/5.1 Manage Physical and logical access to assets.md",
+                "file": "DOMAIN5 - Identity and Access Management (IAM)/5.2 Design identification and authentication strategy (e.g. people, devices and services).md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "5.1 Manage Physical and logical access to assets"
+              "title": "5.2 Design identification and authentication strategy (e.g. people, devices and services)"
             }
           }
         ]
@@ -175,7 +175,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "DOMAIN5 - Identity and Access Management (IAM)/5.1 Manage Physical and logical access to assets.md",
+                "file": "DOMAIN5 - Identity and Access Management (IAM)/5.2 Design identification and authentication strategy (e.g. people, devices and services).md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -206,10 +206,12 @@
   },
   "active": "33aa46571113e0c5",
   "lastOpenFiles": [
-    "SUMMARY.md",
-    "DOMAIN5 - Identity and Access Management (IAM)/5.6 Implement authentication and authorization systems.md",
     "DOMAIN5 - Identity and Access Management (IAM)/5.1 Manage Physical and logical access to assets.md",
+    "SUMMARY.md",
+    "README.md",
     "DOMAIN5 - Identity and Access Management (IAM)/5.2 Design identification and authentication strategy (e.g. people, devices and services).md",
+    "DOMAIN1 - Security Governance and Risk Management/1.1 Understand, adhere to, and promote professional ethics.md",
+    "DOMAIN5 - Identity and Access Management (IAM)/5.6 Implement authentication and authorization systems.md",
     "terms/human-resources-hr.md",
     "terms/core-attributes.md",
     "terms/strong-authentication.md",
@@ -231,8 +233,6 @@
     "scripts/output/backups/20261224_094229/blobs/ede44b1c1d1da1ed.md",
     "scripts/output/backups/20261224_094229/blobs/8d2fb5ab9a99eec9.md",
     "scripts/output/backups/20261224_094229/blobs/499e0b6abdff5154.md",
-    "scripts/output/backups/20261224_094229/blobs/78d316df225eaab2.md",
-    "scripts/output/backups/20261224_094229/blobs/6abc15760e65415c.md",
     "scripts/output/backups/20261224_094229/blobs",
     "scripts/output/backups/20261224_094229",
     "scripts/__pycache__/link_kb_terms.cpython-314.pyc",
