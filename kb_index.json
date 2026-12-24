@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "source": "https://github.com/lorenzoleonelli/CISSP-Zero-to-Hero",
-  "generated_at": "2026-12-19T15:06:20+00:00",
+  "generated_at": "2026-12-21T16:45:42+00:00",
   "totals": {
     "domains": 8,
     "objectives": 63,
     "subtopics": 327,
-    "words": 353905,
+    "words": 353624,
     "flashcards": 359,
-    "kb_questions": 122,
+    "kb_questions": 421,
     "terms": 6152
   },
   "domains": [
@@ -18,7 +18,7 @@
       "folder": "DOMAIN1 - Security Governance and Risk Management",
       "objective_count": 12,
       "subtopic_count": 44,
-      "word_count": 51352,
+      "word_count": 51071,
       "flashcard_count": 20,
       "objectives": [
         {
@@ -1185,8 +1185,8 @@
           "id": "1.9",
           "file": "DOMAIN1 - Security Governance and Risk Management/1.9 Understand and apply risk management concepts.md",
           "title": "Understand and apply risk management concepts",
-          "hash": "6dc910dcc148",
-          "words": 11212,
+          "hash": "14b5031becf3",
+          "words": 10931,
           "subtopics": [
             {
               "id": "1.9.1",
@@ -1243,7 +1243,7 @@
               "videos": [
                 "FYnZQ8sMHcw"
               ],
-              "hash": "9db6b3175a04",
+              "hash": "c63675411970",
               "numbered": true
             },
             {
@@ -1275,21 +1275,19 @@
             {
               "id": "1.9.4",
               "title": "Applicable types of controls (e.g., preventive, detection, corrective)",
-              "words": 2366,
+              "words": 2085,
               "sections": [
                 "Open Questions"
               ],
               "has_open_questions": true,
               "key_terms": [
                 "ac",
-                "administrative",
                 "administrative controls",
                 "at",
                 "au",
                 "ca",
                 "cm",
                 "cobit",
-                "control types (how)",
                 "corrective controls",
                 "cp",
                 "detective controls",
@@ -1301,9 +1299,8 @@
                 "ma",
                 "nist cybersecurity framework (csf)",
                 "nist guidance",
-                "nist sp 800�?3",
+                "nist sp 800-53",
                 "pe",
-                "physical",
                 "physical controls",
                 "pl",
                 "pm",
@@ -1316,10 +1313,8 @@
                 "sc",
                 "security control framework",
                 "si",
-                "technical",
                 "technical controls",
-                "the center for internet security (cis)",
-                "|"
+                "the center for internet security (cis)"
               ],
               "term_links": [
                 "awareness-training",
@@ -1335,14 +1330,12 @@
                 "normal-operation",
                 "pii-processing",
                 "security-controls",
-                "security-mechanism",
-                "separation-of-duties",
-                "unauthorized-access"
+                "security-mechanism"
               ],
               "videos": [
                 "oksMKWZluHU"
               ],
-              "hash": "1b21ad8be76f",
+              "hash": "e57428823602",
               "numbered": true
             },
             {
@@ -1390,7 +1383,7 @@
               "videos": [
                 "0hu65FmCBe0"
               ],
-              "hash": "93df23b16fe6",
+              "hash": "73391ce155b2",
               "numbered": true
             },
             {
@@ -1410,7 +1403,7 @@
               "videos": [
                 "qbAvCydPiKk"
               ],
-              "hash": "e93ce188e596",
+              "hash": "3263db685541",
               "numbered": true
             },
             {
@@ -1479,7 +1472,7 @@
               "videos": [
                 "4r7JMWgcdy0"
               ],
-              "hash": "7470901f2bb2",
+              "hash": "9600e4ee132d",
               "numbered": true
             },
             {
@@ -1500,7 +1493,7 @@
                 "risk-profile"
               ],
               "videos": [],
-              "hash": "926976efb5cc",
+              "hash": "5a5762d18819",
               "numbered": false
             },
             {
@@ -1521,7 +1514,7 @@
                 "architecture-framework"
               ],
               "videos": [],
-              "hash": "b302767bd6d2",
+              "hash": "8a15e5598d55",
               "numbered": false
             },
             {
@@ -1537,7 +1530,7 @@
                 "risk-governance"
               ],
               "videos": [],
-              "hash": "601f58294e32",
+              "hash": "e3286d21b3a2",
               "numbered": false
             },
             {
@@ -1551,12 +1544,12 @@
                 "risk-governance"
               ],
               "videos": [],
-              "hash": "ac4115abf875",
+              "hash": "e966a1902fe2",
               "numbered": false
             },
             {
               "id": "1.9.u5",
-              "title": "PCI DSS �?Payment Card Industry Data Security Standard",
+              "title": "PCI DSS - Payment Card Industry Data Security Standard",
               "words": 179,
               "sections": [],
               "has_open_questions": false,
@@ -1569,12 +1562,12 @@
                 "security-testing"
               ],
               "videos": [],
-              "hash": "8e58936d8047",
+              "hash": "ce507f02bb60",
               "numbered": false
             },
             {
               "id": "1.9.u6",
-              "title": "HIPAA �?Health Insurance Portability and Accountability Act",
+              "title": "HIPAA - Health Insurance Portability and Accountability Act",
               "words": 1013,
               "sections": [
                 "Open Questions"
@@ -1599,7 +1592,7 @@
                 "unauthorized-access"
               ],
               "videos": [],
-              "hash": "760ab6743f3c",
+              "hash": "74b49a3e70cd",
               "numbered": false
             }
           ],
@@ -1643,7 +1636,6 @@
             "security-controls",
             "security-mechanism",
             "security-testing",
-            "separation-of-duties",
             "supply-chain-risk-management",
             "threat-agent",
             "threat-vector",
@@ -1983,8 +1975,8 @@
           "type": "questions",
           "file": "DOMAIN1 - Security Governance and Risk Management/1.Q.1 Easy Questions.md",
           "title": "Easy Questions",
-          "hash": "7d2a5a7f8da9",
-          "words": 4783,
+          "hash": "e9527c8eb297",
+          "words": 4751,
           "term_links": [
             "access-management",
             "awareness-training",
@@ -2024,14 +2016,6 @@
             "vulnerability-scanning"
           ],
           "question_count": 1
-        },
-        {
-          "id": "1.R.1",
-          "type": "recap",
-          "file": "DOMAIN1 - Security Governance and Risk Management/1.R.1 Domain 1 Interactive Recap.html",
-          "title": "Domain 1 Interactive Recap",
-          "hash": "735b5fd71eb1",
-          "html_title": "Security Governance and Risk Management — CISSP Domain 1 Study Guide"
         },
         {
           "id": "1.S.1",
@@ -5551,30 +5535,63 @@
           "type": "questions",
           "file": "DOMAIN3 - Security Architecture and Engineering/3.Q.1 Easy Questions.md",
           "title": "Easy Questions",
-          "hash": "94e5c0e1f5e2",
-          "words": 3251,
+          "hash": "fec732fe0b33",
+          "words": 10576,
           "term_links": [
-            "caesar-cipher",
-            "computer-security-compusec",
-            "end-user",
-            "financial-institution",
-            "hash-value",
-            "hashing-algorithm",
-            "identification-information",
-            "information-security-infosec",
-            "intrusion-detection",
-            "physical-security",
+            "accreditation",
+            "aes",
+            "bell-lapadula-model",
+            "biba-model",
+            "birthday-attack",
+            "brewer-nash-model",
+            "brute-force-attack",
+            "certificate-authority-ca",
+            "certification",
+            "clark-wilson-model",
+            "code-signing",
+            "common-criteria",
+            "container-security",
+            "covert-channel",
+            "covert-timing-channel",
+            "defense-in-depth",
+            "digital-signature",
+            "ecb",
+            "fail-safe",
+            "fail-secure",
+            "fail-soft",
+            "firmware",
+            "hardware-security-module-hsm",
+            "hash-function",
+            "hmac",
+            "hypervisor",
+            "ics",
+            "key-management",
+            "key-space",
+            "least-privilege",
+            "network-segmentation",
+            "non-repudiation",
+            "one-time-pad",
+            "online-certificate-status-protocol-ocsp",
+            "perfect-forward-secrecy-pfs",
+            "polyinstantiation",
             "private-key",
             "public-key",
-            "reference-monitor-concept",
-            "security-controls",
-            "security-kernel",
-            "supervisory-control-and-data-acquisition",
-            "system-architecture",
-            "unauthorized-access",
-            "uninterruptible-power-supply"
+            "race-condition",
+            "rainbow-table",
+            "reference-monitor",
+            "salt",
+            "sanitization",
+            "separation-of-duties",
+            "session-key",
+            "spoofing",
+            "system-development-life-cycle-sdlc",
+            "tempest",
+            "threat-modeling",
+            "trusted-platform-module-tpm",
+            "ups",
+            "zero-trust"
           ],
-          "question_count": 11
+          "question_count": 60
         },
         {
           "id": "3.S.1",
@@ -6772,8 +6789,8 @@
           "type": "deep_dive",
           "file": "DOMAIN4 - Communication and Network Security/4.D.2 DNS.md",
           "title": "DNS",
-          "hash": "307be64c04f6",
-          "words": 939,
+          "hash": "5626637b1554",
+          "words": 932,
           "term_links": [
             "application-layer",
             "domain-name",
@@ -6837,10 +6854,60 @@
           "type": "questions",
           "file": "DOMAIN4 - Communication and Network Security/4.Q.1 Easy Questions.md",
           "title": "Easy Questions",
-          "hash": "55d4106efaa2",
-          "words": 3177,
-          "term_links": [],
-          "question_count": 22
+          "hash": "4af00ab1b17c",
+          "words": 8890,
+          "term_links": [
+            "arp-spoofing",
+            "bastion-host",
+            "bgp",
+            "bluetooth",
+            "denial-of-service",
+            "dkim",
+            "dmz",
+            "dns",
+            "dns-poisoning",
+            "ethernet",
+            "firewall",
+            "ftp",
+            "gateway",
+            "honeypot",
+            "https",
+            "hub",
+            "icmp",
+            "ids",
+            "ips",
+            "ldap",
+            "mac-flooding",
+            "man-in-the-middle-attack",
+            "nat",
+            "ping-of-death",
+            "proxy",
+            "radius",
+            "reverse-proxy",
+            "rogue-access-point",
+            "router",
+            "session-hijacking",
+            "smurf-attack",
+            "sniffing",
+            "split-tunneling",
+            "stateful-inspection",
+            "subnet-mask",
+            "switch",
+            "syn-flood",
+            "tacacs",
+            "tcp",
+            "teardrop-attack",
+            "telnet",
+            "tls",
+            "token-ring",
+            "udp",
+            "vlan",
+            "voip",
+            "vpn",
+            "wep",
+            "zero-trust"
+          ],
+          "question_count": 60
         }
       ]
     },
@@ -7872,19 +7939,50 @@
           "type": "questions",
           "file": "DOMAIN5 - Identity and Access Management (IAM)/5.Q.1 Easy Questions.md",
           "title": "Easy Questions",
-          "hash": "607fcbe6bb84",
-          "words": 981,
+          "hash": "0218aa4a581b",
+          "words": 8598,
           "term_links": [
-            "access-control-system",
-            "biometric-authentication",
-            "brute-force",
-            "certificate-based-authentication",
-            "data-confidentiality",
-            "data-loss",
-            "dictionary-attack",
-            "least-privilege"
+            "abac",
+            "access-control-matrix",
+            "accountability",
+            "active-directory",
+            "authentication",
+            "authorization",
+            "biometrics",
+            "brute-force-attack",
+            "cookie",
+            "credential-stuffing",
+            "dac",
+            "discretionary-access-control",
+            "federation",
+            "fingerprint",
+            "hardware-token",
+            "identification",
+            "jwt",
+            "kerberos",
+            "keylogger",
+            "ldap",
+            "least-privilege",
+            "mfa",
+            "multi-factor-authentication",
+            "one-time-password",
+            "passphrase",
+            "password-spraying",
+            "phishing",
+            "privilege-escalation",
+            "provisioning",
+            "radius",
+            "rainbow-table",
+            "rbac",
+            "role-based-access-control",
+            "saml",
+            "separation-of-duties",
+            "service-provider",
+            "single-sign-on",
+            "smart-card",
+            "sso"
           ],
-          "question_count": 0
+          "question_count": 60
         }
       ]
     },
@@ -8874,19 +8972,32 @@
           "type": "questions",
           "file": "DOMAIN6 - Security Assessment and Testing/6.Q.1 Easy Questions.md",
           "title": "Easy Questions",
-          "hash": "3b896eec64ab",
-          "words": 1202,
+          "hash": "44f391f2f7dd",
+          "words": 8180,
           "term_links": [
-            "information-security-infosec",
+            "baseline",
+            "checklist",
+            "continuous-monitoring",
+            "false-negative",
+            "false-positive",
+            "fuzzing",
+            "key-performance-indicator",
+            "key-risk-indicator",
+            "metrics",
             "penetration-test",
-            "physical-security",
-            "resource-allocation",
-            "security-controls",
-            "security-testing",
-            "social-engineering",
-            "vulnerability-scanning"
+            "penetration-testing",
+            "port-scan",
+            "purple-team",
+            "reconnaissance",
+            "red-team",
+            "risk-assessment",
+            "sca",
+            "security-assessment",
+            "security-audit",
+            "tabletop-exercise",
+            "vulnerability-scanner"
           ],
-          "question_count": 0
+          "question_count": 60
         }
       ]
     },
@@ -11067,37 +11178,40 @@
           "type": "questions",
           "file": "DOMAIN7 - Security Operations/7.Q.1 Easy Questions.md",
           "title": "Easy Questions",
-          "hash": "2e67a6063819",
-          "words": 5204,
+          "hash": "31207461ded1",
+          "words": 7959,
           "term_links": [
-            "awareness-training",
-            "brute-force",
-            "business-continuity-plan-bcp",
-            "critical-software",
-            "data-loss",
-            "data-recovery",
-            "digital-evidence",
-            "digital-forensics",
-            "discretionary-access-control",
+            "allowlisting",
+            "backup",
+            "baseline",
+            "blocklist",
+            "chain-of-custody",
+            "configuration-management",
+            "data-loss-prevention",
+            "disaster-recovery-plan",
             "disk-image",
-            "disk-imaging",
+            "failover",
             "high-availability",
-            "human-resources-hr",
-            "information-security-infosec",
-            "key-extraction",
-            "machine-learning",
-            "network-traffic",
-            "race-condition",
-            "security-audit",
-            "security-operations-center-soc",
-            "single-sign-on",
-            "social-engineering",
-            "transport-layer",
-            "trojan-horse",
-            "unauthorized-access",
-            "vulnerability-scanning"
+            "honeypot",
+            "incident-response",
+            "incident-response-plan",
+            "insider-threat",
+            "least-privilege",
+            "malware",
+            "mtd",
+            "physical-security",
+            "ransomware",
+            "root-cause-analysis",
+            "rpo",
+            "rto",
+            "sandbox",
+            "threat-hunting",
+            "threat-intelligence",
+            "vulnerability-management",
+            "write-blocker",
+            "zero-day"
           ],
-          "question_count": 18
+          "question_count": 60
         }
       ]
     },
@@ -12010,22 +12124,35 @@
           "type": "questions",
           "file": "DOMAIN8 - Software Development Security/8.Q.1 Easy Questions.md",
           "title": "Easy Questions",
-          "hash": "85f14df1f781",
-          "words": 2166,
+          "hash": "1fb70a1dd74d",
+          "words": 8049,
           "term_links": [
-            "container-runtime",
-            "data-privacy",
-            "malicious-code",
-            "man-in-the-middle-attack",
-            "penetration-tester-pentester",
-            "product-owner",
-            "risk-management",
-            "security-controls",
-            "security-environment",
+            "aggregation",
+            "api",
+            "api-gateway",
+            "applet",
+            "attack-surface",
+            "buffer-overflow",
+            "code-signing",
+            "container",
+            "csrf",
+            "least-privilege",
+            "logic-bomb",
+            "malware",
+            "mobile-code",
+            "normalization",
+            "prompt-injection",
+            "rootkit",
+            "sandbox",
+            "sbom",
             "sql-injection",
-            "unauthorized-access"
+            "threat-modeling",
+            "trojan",
+            "virus",
+            "worm",
+            "xss"
           ],
-          "question_count": 10
+          "question_count": 60
         }
       ]
     }
