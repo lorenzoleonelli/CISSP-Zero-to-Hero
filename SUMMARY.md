@@ -147,7 +147,7 @@
 
 - [5.5 Manage the identity and access provisioning lifecycle](DOMAIN5%20-%20Identity%20and%20Access%20Management%20(IAM)/5.5%20Manage%20the%20identity%20and%20access%20provisioning%20lifecycle.md)
 
-- [5.6 Implement authentication systems](DOMAIN5%20-%20Identity%20and%20Access%20Management%20(IAM)/5.6%20Implement%20authentication%20systems.md)
+- [5.6 Implement authentication and authorization systems](DOMAIN5%20-%20Identity%20and%20Access%20Management%20(IAM)/5.6%20Implement%20authentication%20and%20authorization%20systems.md)
 
 - [5.D.1 FIDO and FIDO2 - Revolutionizing Authentication](DOMAIN5%20-%20Identity%20and%20Access%20Management%20(IAM)/5.D.1%20FIDO%20and%20FIDO2%20-%20Revolutionizing%20Authentication.md)
 
