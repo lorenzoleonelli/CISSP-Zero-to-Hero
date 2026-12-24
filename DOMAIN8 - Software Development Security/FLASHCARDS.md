@@ -22,7 +22,7 @@
 
 6. What is the purpose of Output Encoding?
 
-<details> <summary>Show answer</summary> To convert special characters into a safe format before rendering them in a user's browser, primarily to prevent Cross-Site Scripting (XSS) attacks. </details>
+<details> <summary>Show answer</summary> To convert special characters into a safe format before rendering them in a user's browser, primarily to prevent [Cross-Site Scripting (XSS)](../terms/cross-site-scripting-xss.md) attacks. </details>
 
 7. What is a [SQL Injection](../terms/sql-injection.md) attack?
 
@@ -112,7 +112,7 @@
 
 <details> <summary>Show answer</summary> A vulnerability where an attacker injects malicious scripts (usually JavaScript) into a trusted website, which then execute in a victim's browser. </details>
 
-29. What is a Cross-Site Request Forgery (CSRF) attack?
+29. What is a [Cross-Site Request Forgery (CSRF)](../terms/cross-site-request-forgery-csrf.md) attack?
 
 <details> <summary>Show answer</summary> An attack that tricks a user's authenticated browser into sending an unintended command to a web application (e.g., changing a password, making a purchase). </details>
 

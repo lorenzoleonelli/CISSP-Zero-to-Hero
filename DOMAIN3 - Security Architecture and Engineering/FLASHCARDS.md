@@ -24,7 +24,7 @@
 
 <details> <summary>Show answer</summary> [Biba Model](../terms/biba-model.md) </details>
 
-7. A security model that integrates confidentiality and integrity rules for secure information flow.
+7. A [security model](../terms/security-model.md) that integrates confidentiality and integrity rules for secure information flow.
 
 <details> <summary>Show answer</summary> Star Model </details>
 
@@ -92,7 +92,7 @@
 
 <details> <summary>Show answer</summary> Edge Computing </details>
 
-24. Computing environments that run multiple virtual machines on shared hardware, requiring isolation and monitoring.
+24. Computing environments that run multiple [virtual machines](../terms/virtual-machines-vm.md) on shared hardware, requiring isolation and monitoring.
 
 <details> <summary>Show answer</summary> Virtualized Systems </details>
 
@@ -104,7 +104,7 @@
 
 <details> <summary>Show answer</summary> Symmetric Cryptography </details>
 
-27. An encryption method that uses a public-[private key](../terms/private-key.md) pair, providing stronger security for key exchange and authentication.
+27. An encryption method that uses a public-[private key](../terms/private-key.md) pair, providing stronger security for [key exchange](../terms/ke.md) and authentication.
 
 <details> <summary>Show answer</summary> Asymmetric Cryptography </details>
 
@@ -114,7 +114,7 @@
 
 29. A cryptographic approach that leverages quantum mechanics to enhance security and [key distribution](../terms/key-distribution.md).
 
-<details> <summary>Show answer</summary> Quantum Cryptography </details>
+<details> <summary>Show answer</summary> [Quantum Cryptography](../terms/quantum-cryptography.md) </details>
 
 30. A framework for managing digital certificates and encryption keys, ensuring secure communication and authentication.
 
@@ -188,7 +188,7 @@
 
 <details> <summary>Show answer</summary> Fault Injection Attacks </details>
 
-48. A method of using quantum mechanics to securely distribute encryption keys, ensuring protection against future quantum computing attacks.
+48. A method of using quantum mechanics to securely distribute encryption keys, ensuring protection against future [quantum computing](../terms/quantum-computing.md) attacks.
 
 <details> <summary>Show answer</summary> Quantum [Key Distribution](../terms/key-distribution.md) (QKD) </details>
 
@@ -196,6 +196,6 @@
 
 <details> <summary>Show answer</summary> Environmental [Risk Mitigation](../terms/risk-mitigation.md) </details>
 
-50. The process of ensuring that new security controls, software, and hardware components are properly incorporated into an existing infrastructure without introducing vulnerabilities.
+50. The process of ensuring that new [security controls](../terms/security-controls.md), software, and hardware components are properly incorporated into an existing infrastructure without introducing vulnerabilities.
 
 <details> <summary>Show answer</summary> Secure System Integration </details>

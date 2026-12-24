@@ -2,7 +2,7 @@
 
 1. What is the primary focus of internal assessments in security audits?
 
-<details> <summary>Show answer</summary> Internal assessments focus on evaluating [security controls](../terms/security-controls.md), policies, and practices **within an organization** to ensure compliance, identify weaknesses, and improve overall security posture. </details>
+<details> <summary>Show answer</summary> Internal assessments focus on evaluating [security controls](../terms/security-controls.md), policies, and practices **within an organization** to ensure compliance, identify weaknesses, and improve overall [security posture](../terms/security-posture.md). </details>
 
 2. What distinguishes external audits from internal audits?
 
@@ -24,7 +24,7 @@
 
 <details> <summary>Show answer</summary> Penetration testing **simulates actual attacks** to exploit vulnerabilities and evaluate defense mechanisms, whereas vulnerability assessment **identifies weaknesses** without actively exploiting them. </details>
 
-7. What is the purpose of red, blue, and purple team exercises?
+7. What is the purpose of red, blue, and [purple team](../terms/purple-team.md) exercises?
 
 <details> <summary>Show answer</summary> Red teams **simulate attacks**, blue teams **defend**, and purple teams **foster collaboration** between them to improve an organization’s security posture through practical, real-world scenarios. </details>
 
@@ -36,7 +36,7 @@
 
 <details> <summary>Show answer</summary> Synthetic transactions **simulate user interactions** with an application or system to assess performance and security under controlled conditions, replicating normal usage behavior. </details>
 
-10. Why is code review important in security testing?
+10. Why is code review important in [security testing](../terms/security-testing.md)?
 
 <details> <summary>Show answer</summary> Code review helps **identify vulnerabilities, bugs, and security flaws** in software before deployment, reducing the risk of exploitation by attackers. </details>
 
@@ -78,7 +78,7 @@
 
 20. What is backup verification data, and why is it important?
 
-<details> <summary>Show answer</summary> Backup verification data ensures that **backup systems and data are intact, functional, and restorable**, which is critical for disaster recovery and business continuity. </details>
+<details> <summary>Show answer</summary> Backup verification data ensures that **backup systems and data are intact, functional, and restorable**, which is critical for [disaster recovery](../terms/disaster-recovery-plan.md) and business continuity. </details>
 
 21. Why is training and awareness critical to security?
 
@@ -118,4 +118,4 @@
 
 30. What is the significance of location in security assessments?
 
-<details> <summary>Show answer</summary> Location (on-premises, cloud, or hybrid) **influences the design and validation of security controls**, as each environment has distinct risks and compliance requirements that must be addressed. </details>
+<details> <summary>Show answer</summary> Location (on-premises, cloud, or hybrid) **influences the design and validation of [security controls](../terms/security-controls.md)**, as each environment has distinct risks and compliance requirements that must be addressed. </details>

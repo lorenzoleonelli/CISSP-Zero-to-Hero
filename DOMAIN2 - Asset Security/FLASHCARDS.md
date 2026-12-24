@@ -22,7 +22,7 @@
 
 6. What role ensures [security controls](../terms/security-controls.md) are applied correctly?
 
-<details> <summary>Show answer</summary> The data custodian. </details>
+<details> <summary>Show answer</summary> The [data custodian](../terms/data-custodian.md). </details>
 
 7. Who is responsible for ensuring security policies are enforced on data?
 
@@ -112,13 +112,13 @@
 
 <details> <summary>Show answer</summary> Mandatory Access Control (MAC). </details>
 
-29. What is personally identifiable information (PII)?
+29. What is [personally identifiable information (PII)](../terms/personally-identifiable-information-pii.md)?
 
 <details> <summary>Show answer</summary> Information that can identify an individual, like name or SSN. </details>
 
 30. What does GDPR stand for?
 
-<details> <summary>Show answer</summary> General Data Protection Regulation. </details>
+<details> <summary>Show answer</summary> [General Data Protection Regulation](../terms/general-data-protection-regulation-gdpr.md). </details>
 
 31. What is the main focus of HIPAA?
 
@@ -244,7 +244,7 @@
 
 <details> <summary>Show answer</summary> The unused space remaining inside an allocated disk cluster after a file is written; it can retain fragments of previously deleted files or memory contents (data remanence). </details>
 
-62. What is the difference between Data Localization (Residency) and Data Sovereignty?
+62. What is the difference between Data Localization (Residency) and [Data Sovereignty](../terms/data-sovereignty.md)?
 
 <details> <summary>Show answer</summary> **Data Localization** mandates storing/processing data physically within a country's borders; **Data Sovereignty** means data is subject to the laws of the nation where it is collected or governs citizens, regardless of storage location. </details>
 
@@ -260,7 +260,7 @@
 
 <details> <summary>Show answer</summary> **Trusted Execution Environments (TEEs)** / [Confidential Computing](../terms/confidential-computing.md) (hardware-encrypted memory enclaves) and emerging **Homomorphic Encryption**. </details>
 
-66. What are the three deployment architectures for a Cloud Access Security Broker (CASB)?
+66. What are the three deployment architectures for a [Cloud Access Security Broker (CASB)](../terms/cloud-access-security-broker-casb.md)?
 
 <details> <summary>Show answer</summary> **[Forward Proxy](../terms/forward-proxy.md)** (inline between users and cloud), **[Reverse Proxy](../terms/reverse-proxy.md)** (inline in front of cloud apps), and **API-based** (out-of-band direct integration with cloud service APIs). </details>
 

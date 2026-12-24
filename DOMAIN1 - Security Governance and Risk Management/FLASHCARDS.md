@@ -24,7 +24,7 @@ Deterrent controls
 Preventative, detective, corrective, deterrent, compensating
 </details>
 
-5. Controls implemented to compensate for deficiencies in other control measures, providing alternative safeguards to address vulnerabilities and enhance overall security posture
+5. Controls implemented to compensate for deficiencies in other control measures, providing alternative safeguards to address vulnerabilities and enhance overall [security posture](../terms/security-posture.md)
 <details>
   <summary>Show answer</summary>
 Compensating controls
@@ -36,7 +36,7 @@ Compensating controls
 Administrative, logical/technical, physical
 </details>
 
-7. Controls encompassing policies, procedures, disaster recovery plans, [awareness training](../terms/awareness-training.md), security reviews and audits, background checks, reviews of vacation history, [separation of duties](../terms/separation-of-duties.md), and job rotation to manage security risks
+7. Controls encompassing policies, procedures, [disaster recovery](../terms/disaster-recovery-plan.md) plans, [awareness training](../terms/awareness-training.md), security reviews and audits, background checks, reviews of vacation history, [separation of duties](../terms/separation-of-duties.md), and job rotation to manage security risks
 <details>
   <summary>Show answer</summary>
 Administrative controls

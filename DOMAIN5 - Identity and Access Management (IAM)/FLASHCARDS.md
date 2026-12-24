@@ -8,7 +8,7 @@
 
 <details> <summary>Show answer</summary> Identification, authentication, and authorization. </details>
 
-3. What Just-In-Time (JIT) access provisioning means.
+3. What [Just-In-Time (JIT)](../terms/just-in-time-jit.md) access provisioning means.
 
 <details> <summary>Show answer</summary> A security approach where users receive access to systems only when needed, reducing the risk of [unauthorized access](../terms/unauthorized-access.md). </details>
 
@@ -20,11 +20,11 @@
 
 <details> <summary>Show answer</summary> It provides cloud-based identity management, integrating SSO, MFA, and identity governance for secure access control. </details>
 
-6. The definition of password spraying.
+6. The definition of [password spraying](../terms/password-spraying.md).
 
 <details> <summary>Show answer</summary> A type of brute-force attack where attackers try common passwords across many accounts to avoid detection. </details>
 
-7. What credential stuffing is.
+7. What [credential stuffing](../terms/credential-stuffing.md) is.
 
 <details> <summary>Show answer</summary> An attack where stolen username-password combinations are used to gain [unauthorized access](../terms/unauthorized-access.md) to multiple accounts. </details>
 

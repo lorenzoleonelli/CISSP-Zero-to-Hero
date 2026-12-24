@@ -1,6 +1,6 @@
 ## Flashcards ##
 
-1. A network security architecture that segments internal networks into zones and monitors traffic moving between them to detect and prevent lateral movement of threats.
+1. A network security architecture that segments internal networks into zones and monitors traffic moving between them to detect and prevent [lateral movement](../terms/lateral-movement.md) of threats.
 
 <details> <summary>Show answer</summary> Microsegmentation </details>
 
@@ -16,7 +16,7 @@
 
 <details> <summary>Show answer</summary> Network Address Translation (NAT) </details>
 
-5. A remote access solution that creates an encrypted tunnel between the user and a private network over the internet.
+5. A [remote access](../terms/remote-access.md) solution that creates an encrypted tunnel between the user and a private network over the internet.
 
 <details> <summary>Show answer</summary> [Virtual Private Network (VPN)](../terms/virtual-private-network-vpn.md) </details>
 
@@ -94,7 +94,7 @@
 
 24.A method for dividing a network into segments to isolate devices and reduce the attack surface.
 
-<details> <summary>Show answer</summary> Network segmentation </details>
+<details> <summary>Show answer</summary> [Network segmentation](../terms/network-segmentation.md) </details>
 
 25. A security architecture where access to network resources is granted based on the user's role and [least privilege](../terms/least-privilege.md) principle.
 
@@ -150,7 +150,7 @@
 
 38. A type of firewall that monitors the state of active connections and makes decisions based on the context of traffic.
 
-<details> <summary>Show answer</summary> Stateful firewall </details>
+<details> <summary>Show answer</summary> [Stateful firewall](../terms/stateful-firewall.md) </details>
 
 39. A technology that uses optical fibers to transmit data as light, offering high speed and low latency.
 
@@ -196,6 +196,6 @@
 
 <details> <summary>Show answer</summary> Traffic shaping </details>
 
-50. A form of encryption that can be broken with the power of quantum computing, prompting the development of resistant alternatives.
+50. A form of encryption that can be broken with the power of [quantum computing](../terms/quantum-computing.md), prompting the development of resistant alternatives.
 
 <details> <summary>Show answer</summary> Quantum-vulnerable encryption </details>

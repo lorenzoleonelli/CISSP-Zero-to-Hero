@@ -156,7 +156,7 @@
 
 <details> <summary>Show answer</summary> The duplication of critical components or systems to increase reliability and availability. </details>
 
-40. What is fault tolerance?
+40. What is [fault tolerance](../terms/fault-tolerance.md)?
 
 <details> <summary>Show answer</summary> The ability of a system to continue operating properly even if one or more components fail. </details>
 
@@ -176,11 +176,11 @@
 
 <details> <summary>Show answer</summary> A partially equipped backup site with hardware and some data, allowing quicker activation than a cold site. </details>
 
-45. What is disaster recovery testing?
+45. What is [disaster recovery](../terms/disaster-recovery-plan.md) testing?
 
 <details> <summary>Show answer</summary> A process of validating that recovery procedures and backup systems work as planned. </details>
 
-46. What is the purpose of continuous monitoring?
+46. What is the purpose of [continuous monitoring](../terms/continuous-monitoring.md)?
 
 <details> <summary>Show answer</summary> To maintain ongoing awareness of [security controls](../terms/security-controls.md) and risks within an organization’s systems. </details>
 
@@ -192,7 +192,7 @@
 
 <details> <summary>Show answer</summary> A security tool that detects and actively blocks malicious activity in real time. </details>
 
-49. What is security orchestration, automation, and response (SOAR)?
+49. What is [security orchestration](../terms/security-orchestration.md), automation, and response (SOAR)?
 
 <details> <summary>Show answer</summary> A technology that automates incident response and integrates SOC tools to improve efficiency. </details>
 
