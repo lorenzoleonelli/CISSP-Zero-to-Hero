@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DOMAIN5 - Identity and Access Management (IAM)/5.1 Manage Physical and logical access to assets.md",
+                "file": "DOMAIN5 - Identity and Access Management (IAM)/5.2 Design identification and authentication strategy (e.g. people, devices and services).md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "5.1 Manage Physical and logical access to assets"
+              "title": "5.2 Design identification and authentication strategy (e.g. people, devices and services)"
             }
           }
         ]
@@ -175,7 +175,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "DOMAIN5 - Identity and Access Management (IAM)/5.1 Manage Physical and logical access to assets.md",
+                "file": "DOMAIN5 - Identity and Access Management (IAM)/5.2 Design identification and authentication strategy (e.g. people, devices and services).md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -206,8 +206,8 @@
   },
   "active": "33aa46571113e0c5",
   "lastOpenFiles": [
-    "terms/human-resources-hr.md",
     "DOMAIN5 - Identity and Access Management (IAM)/5.1 Manage Physical and logical access to assets.md",
+    "terms/human-resources-hr.md",
     "terms/core-attributes.md",
     "terms/strong-authentication.md",
     "DOMAIN2 - Asset Security/2.6 Determine data security controls and compliance requirements.md",
