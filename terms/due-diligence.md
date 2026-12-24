@@ -2,12 +2,12 @@
 term: Due Diligence
 slug: due-diligence
 manual_locked: false
-summary: Per SANS, due diligence is the requirement that organizations must develop
-  and deploy a protection plan to prevent fraud, abuse, and additional deploy a means
-  to detect them if they occur.
+summary: Due diligence is the requirement that organizations must develop and deploy
+  a protection plan to prevent fraud, abuse, and additional deploy a means to detect
+  them if they occur.
+summary_source: SANS Glossary
 aliases: []
-related_terms:
-- protection
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,6 +19,3 @@ sources:
 ### SANS — SANS Glossary
 > "Due diligence is the requirement that organizations must develop and deploy a protection plan to prevent fraud, abuse, and additional deploy a means to detect them if they occur."
 > Link: https://www.sans.org/security-resources/glossary-of-terms
-
-## Related Terms
-- [protection](protection.md)

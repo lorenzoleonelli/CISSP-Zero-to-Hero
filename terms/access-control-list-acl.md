@@ -2,28 +2,20 @@
 term: Access Control List (ACL)
 slug: access-control-list-acl
 manual_locked: false
-summary: 'Per SANS, a mechanism that implements access control for a system resource
-  by listing the identities of the system entities that are permitted to access the
-  resource. Per IETF RFC 4949 (Informational / Cross-reference), /information system/
-  A mechanism that implements access control for a system resource by enumerating
-  the system entities that are permitted to access the resource and stating, either
-  implicitly or explicitly, the access modes granted to each entity. (Compare: access
-  control matrix, access list, access profile, capability list.). Per Huntress, an
-  access control list (ACL) is a list of permissions or rules that define who or what
-  has permission to access a specific resource, such as computer systems and network
-  resources.'
+summary: A mechanism that implements access control for a system resource by listing
+  the identities of the system entities that are permitted to access the resource.
+summary_source: SANS Glossary
 aliases:
 - Access Control List
 - ACL
+- Asynchronous Connection-Less
 related_terms:
 - access-control-matrix
 - access-list
 - access-profile
 - capability-list
-- mechanism
-- access-control
+- ac
 - system-resource
-- backup
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -84,7 +76,5 @@ sources:
 - [access-list](access-list.md)
 - [access-profile](access-profile.md)
 - [capability-list](capability-list.md)
-- [mechanism](mechanism.md)
-- [access-control](access-control.md)
+- [ac](ac.md)
 - [system-resource](system-resource.md)
-- [backup](backup.md)

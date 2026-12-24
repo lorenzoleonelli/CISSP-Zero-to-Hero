@@ -2,8 +2,9 @@
 term: Domain Fronting
 slug: domain-fronting
 manual_locked: false
-summary: Per Huntress, domain fronting is a method of disguising the actual destination
-  of traffic by using different domain names in various layers of a web request.
+summary: Domain fronting is a method of disguising the actual destination of traffic
+  by using different domain names in various layers of a web request.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - domain

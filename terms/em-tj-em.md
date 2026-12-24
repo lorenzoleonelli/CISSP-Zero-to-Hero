@@ -2,11 +2,11 @@
 term: <em>Tj</em>
 slug: em-tj-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38A), the jth counter block.
+summary: The jth counter block.
+summary_source: NIST CSRC (NIST SP 800-38A)
 aliases: []
 related_terms:
 - counter
-- block
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,4 +21,3 @@ sources:
 
 ## Related Terms
 - [counter](counter.md)
-- [block](block.md)

@@ -2,16 +2,13 @@
 term: P-S
 slug: p-s
 manual_locked: false
-summary: Per SANS, packet A piece of a message transmitted over a packet-switching
-  network. One of the key features of a packet is that it contains the destination
-  address in addition to the data. In IP networks, packets are often called datagrams.
+summary: Packet A piece of a message transmitted over a packet-switching network.
+  One of the key features of a packet is that it contains the destination address
+  in addition to the data. In IP networks, packets are often called datagrams.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - packet
-- message
-- network
-- features
-- address
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,7 +23,3 @@ sources:
 
 ## Related Terms
 - [packet](packet.md)
-- [message](message.md)
-- [network](network.md)
-- [features](features.md)
-- [address](address.md)

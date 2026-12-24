@@ -2,18 +2,14 @@
 term: root user
 slug: root-user
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-172A), a user who is authorized (and, therefore,
-  trusted) to perform security-relevant functions that ordinary users are not authorized
-  to perform.
-aliases: []
+summary: A user who is authorized (and, therefore, trusted) to perform security-relevant
+  functions that ordinary users are not authorized to perform.
+summary_source: NIST CSRC (NIST SP 800-172A)
+aliases:
+- privileged user
 related_terms:
-- authorized
-- trusted
-- negative-control-security
-- access
-- backup
-- monitoring
 - privileged-user
+- trusted
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -57,10 +53,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/root_user
 
 ## Related Terms
-- [authorized](authorized.md)
-- [trusted](trusted.md)
-- [negative-control-security](negative-control-security.md)
-- [access](access.md)
-- [backup](backup.md)
-- [monitoring](monitoring.md)
 - [privileged-user](privileged-user.md)
+- [trusted](trusted.md)

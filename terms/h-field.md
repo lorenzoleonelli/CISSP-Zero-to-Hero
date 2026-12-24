@@ -2,12 +2,10 @@
 term: H field
 slug: h-field
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Deprecated usage), see: Deprecated Usage under "Handling
-  Restrictions field".'
+summary: Reference entry for H field.
+summary_source: ''
 aliases: []
-related_terms:
-- deprecated
-- handling-restrictions-field
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +17,3 @@ sources:
 ### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
 > "See: Deprecated Usage under "Handling Restrictions field"."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [deprecated](deprecated.md)
-- [handling-restrictions-field](handling-restrictions-field.md)

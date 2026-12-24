@@ -2,15 +2,11 @@
 term: Archive facility
 slug: archive-facility
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-152), noun: See Archive facility.'
-aliases: []
+summary: 'Noun: See Archive facility.'
+summary_source: NIST CSRC (NIST SP 800-152)
+aliases:
+- Archive
 related_terms:
-- cryptographic-key
-- metadata
-- facility
-- information
-- media
-- key-management
 - archive
 review_status: needs_review
 review_reasons:
@@ -82,10 +78,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/archive_facility
 
 ## Related Terms
-- [cryptographic-key](cryptographic-key.md)
-- [metadata](metadata.md)
-- [facility](facility.md)
-- [information](information.md)
-- [media](media.md)
-- [key-management](key-management.md)
 - [archive](archive.md)

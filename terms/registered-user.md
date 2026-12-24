@@ -2,18 +2,14 @@
 term: registered user
 slug: registered-user
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a system entity that
-  is authorized to receive a system''s products and services or otherwise access system
-  resources. (See: registration, user.).'
+summary: 'A system entity that is authorized to receive a system''s products and services
+  or otherwise access system resources. (See: registration, user.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - registration
 - user
-- reference
 - system-entity
-- authorized
-- backup
-- access
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -29,8 +25,4 @@ sources:
 ## Related Terms
 - [registration](registration.md)
 - [user](user.md)
-- [reference](reference.md)
 - [system-entity](system-entity.md)
-- [authorized](authorized.md)
-- [backup](backup.md)
-- [access](access.md)

@@ -2,15 +2,14 @@
 term: MSL
 slug: msl
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-53 Rev. 4), capability of an information system
-  that is trusted to contain, and maintain separation between, resources (particularly
-  stored data) of different security domains.
-aliases: []
+summary: Capability of an information system that is trusted to contain, and maintain
+  separation between, resources (particularly stored data) of different security domains.
+summary_source: NIST CSRC (NIST SP 800-53 Rev. 4)
+aliases:
+- Multiple Security Levels
 related_terms:
-- capability
 - information-system
 - trusted
-- negative-control-security
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +23,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/msl
 
 ## Related Terms
-- [capability](capability.md)
 - [information-system](information-system.md)
 - [trusted](trusted.md)
-- [negative-control-security](negative-control-security.md)

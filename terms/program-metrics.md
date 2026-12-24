@@ -2,15 +2,13 @@
 term: program metrics
 slug: program-metrics
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-50r1), tools designed to facilitate decision-making
-  and improve performance and accountability through the collection, analysis, and
-  reporting of relevant performance-related data.
+summary: Tools designed to facilitate decision-making and improve performance and
+  accountability through the collection, analysis, and reporting of relevant performance-related
+  data.
+summary_source: NIST CSRC (NIST SP 800-50r1)
 aliases: []
 related_terms:
 - accountability
-- collection
-- analysis
-- reporting
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,6 +23,3 @@ sources:
 
 ## Related Terms
 - [accountability](accountability.md)
-- [collection](collection.md)
-- [analysis](analysis.md)
-- [reporting](reporting.md)

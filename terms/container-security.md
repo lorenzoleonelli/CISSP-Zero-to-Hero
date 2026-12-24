@@ -2,12 +2,12 @@
 term: Container Security
 slug: container-security
 manual_locked: false
-summary: Per Huntress, container security refers to the practices, tools, and policies
-  designed to protect containerized applications, their underlying infrastructure,
-  and their entire lifecycle—from development to deployment and runtime.
+summary: Container security refers to the practices, tools, and policies designed
+  to protect containerized applications, their underlying infrastructure, and their
+  entire lifecycle—from development to deployment and runtime.
+summary_source: Huntress Cybersecurity 101
 aliases: []
-related_terms:
-- runtime
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,6 +19,3 @@ sources:
 ### Huntress — Huntress Cybersecurity 101
 > "Container security refers to the practices, tools, and policies designed to protect containerized applications, their underlying infrastructure, and their entire lifecycle—from development to deployment and runtime."
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
-
-## Related Terms
-- [runtime](runtime.md)

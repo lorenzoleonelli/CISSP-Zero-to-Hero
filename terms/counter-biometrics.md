@@ -2,13 +2,11 @@
 term: Counter-Biometrics
 slug: counter-biometrics
 manual_locked: false
-summary: Per CISA, refers to the methods used to bypass or spoof biometric security
-  systems.
+summary: Refers to the methods used to bypass or spoof biometric security systems.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- spoof
 - biometric
-- negative-control-security
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +20,4 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [spoof](spoof.md)
 - [biometric](biometric.md)
-- [negative-control-security](negative-control-security.md)

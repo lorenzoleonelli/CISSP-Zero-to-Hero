@@ -2,13 +2,13 @@
 term: Identifier Lookup
 slug: identifier-lookup
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7697), the process of determining if a single identifier
-  name exists in a CPE dictionary.
+summary: The process of determining if a single identifier name exists in a CPE dictionary.
+summary_source: NIST CSRC (NISTIR 7697)
 aliases: []
 related_terms:
-- process
 - identifier
 - cpe-dictionary
+- common-platform-enumeration-cpe
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +22,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/identifier_lookup
 
 ## Related Terms
-- [process](process.md)
 - [identifier](identifier.md)
 - [cpe-dictionary](cpe-dictionary.md)
+- [common-platform-enumeration-cpe](common-platform-enumeration-cpe.md)

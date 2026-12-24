@@ -2,13 +2,10 @@
 term: authorization credential
 slug: authorization-credential
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), see: /access control/
-  under "credential".'
+summary: Reference entry for authorization credential.
+summary_source: ''
 aliases: []
-related_terms:
-- reference
-- access-control
-- credential
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,8 +17,3 @@ sources:
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "See: /access control/ under "credential"."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [reference](reference.md)
-- [access-control](access-control.md)
-- [credential](credential.md)

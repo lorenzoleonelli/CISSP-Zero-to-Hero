@@ -2,11 +2,10 @@
 term: overwrite
 slug: overwrite
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-88r2), writing data on top of the physical location
-  of data stored on the media.
+summary: Writing data on top of the physical location of data stored on the media.
+summary_source: NIST CSRC (NIST SP 800-88r2)
 aliases: []
-related_terms:
-- media
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -33,6 +32,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-88 Rev. 1)
 > "Writing data on top of the physical location of data stored on the media."
 > Link: https://csrc.nist.gov/glossary/term/overwrite
-
-## Related Terms
-- [media](media.md)

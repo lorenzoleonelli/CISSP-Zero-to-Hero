@@ -2,26 +2,14 @@
 term: Byte
 slug: byte
 manual_locked: false
-summary: 'Per SANS, a fundamental unit of computer storage; the smallest addressable
-  unit in a computer''s architecture. Usually holds one character of information and
-  usually means eight bits. Per NIST CSRC (FIPS 197), a sequence of eight bits. Per
-  IETF RFC 4949 (Informational / Cross-reference), a fundamental unit of computer
-  storage; the smallest addressable unit in a computer''s architecture. Usually holds
-  one character of information and, today, usually means eight bits. (Compare: octet.)
-  Usage: Understood to be larger than a "bit", but smaller than a "word". Although
-  "byte" almost always means "octet" today, some computer architectures have had bytes
-  in other sizes (e.g., six bits, nine bits). Therefore, an STD SHOULD state the number
-  of bits in a byte where the term is first used in the STD.'
+summary: A fundamental unit of computer storage; the smallest addressable unit in
+  a computer's architecture. Usually holds one character of information and usually
+  means eight bits.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - octet
-- computer
-- addressable
 - architecture
-- information
-- sequence
-- reference
-- state
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -102,15 +90,11 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/byte
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "A fundamental unit of computer storage; the smallest addressable unit in a computer's architecture. Usually holds one character of information and, today, usually means eight bits. (Compare: octet.) Usage: Understood to be larger than a "bit", but smaller than a "word". Although "byte" almost always means "octet" today, some computer architectures have had bytes in other sizes (e.g., six bits, nine bits). Therefore, an STD SHOULD state the number of bits in a byte where the term is first used in the STD."
+> A fundamental unit of computer storage; the smallest addressable unit in a computer's architecture. Usually holds one character of information and, today, usually means eight bits. (Compare: octet.)
+>
+> Usage: Understood to be larger than a "bit", but smaller than a "word". Although "byte" almost always means "octet" today, some computer architectures have had bytes in other sizes (e.g., six bits, nine bits). Therefore, an STD SHOULD state the number of bits in a byte where the term is first used in the STD.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [octet](octet.md)
-- [computer](computer.md)
-- [addressable](addressable.md)
 - [architecture](architecture.md)
-- [information](information.md)
-- [sequence](sequence.md)
-- [reference](reference.md)
-- [state](state.md)

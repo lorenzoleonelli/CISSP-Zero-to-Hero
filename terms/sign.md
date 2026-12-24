@@ -2,14 +2,12 @@
 term: sign
 slug: sign
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), create a digital signature
-  for a data object. (See: signer.).'
+summary: 'Create a digital signature for a data object. (See: signer.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - signer
-- reference
 - digital-signature
-- object
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,6 +22,4 @@ sources:
 
 ## Related Terms
 - [signer](signer.md)
-- [reference](reference.md)
 - [digital-signature](digital-signature.md)
-- [object](object.md)

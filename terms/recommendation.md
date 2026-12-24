@@ -2,12 +2,13 @@
 term: Recommendation
 slug: recommendation
 manual_locked: false
-summary: Per NIST CSRC (FIPS 201-3), a special publication of the ITL that stipulates
-  specific characteristics of the technology to use or the procedures to follow to
-  achieve a common level of quality or level of interoperability.
+summary: A special publication of the ITL that stipulates specific characteristics
+  of the technology to use or the procedures to follow to achieve a common level of
+  quality or level of interoperability.
+summary_source: NIST CSRC (FIPS 201-3)
 aliases: []
 related_terms:
-- specific
+- sp
 - interoperability
 review_status: needs_review
 review_reasons:
@@ -37,5 +38,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/recommendation
 
 ## Related Terms
-- [specific](specific.md)
+- [sp](sp.md)
 - [interoperability](interoperability.md)

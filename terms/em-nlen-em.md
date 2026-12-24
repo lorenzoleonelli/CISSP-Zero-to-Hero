@@ -2,13 +2,11 @@
 term: <em>nLen</em>
 slug: em-nlen-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38C), the bit length of the nonce.
+summary: The bit length of the nonce.
+summary_source: NIST CSRC (NIST SP 800-38C)
 aliases: []
 related_terms:
 - bit-length
-- nonce
-- byte-length
-- modulus
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -38,6 +36,3 @@ sources:
 
 ## Related Terms
 - [bit-length](bit-length.md)
-- [nonce](nonce.md)
-- [byte-length](byte-length.md)
-- [modulus](modulus.md)

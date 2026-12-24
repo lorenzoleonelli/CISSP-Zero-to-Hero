@@ -2,10 +2,11 @@
 term: Object Linking and Embedding (OLE)
 slug: object-linking-and-embedding-ole
 manual_locked: false
-summary: Per Huntress, object Linking and Embedding (OLE) is a Microsoft technology
-  that simplifies how programs work together. At its core, OLE enables the integration
-  content like text, images, charts, and even spreadsheets from different applications
-  into a single document.
+summary: Object Linking and Embedding (OLE) is a Microsoft technology that simplifies
+  how programs work together. At its core, OLE enables the integration content like
+  text, images, charts, and even spreadsheets from different applications into a single
+  document.
+summary_source: Huntress Cybersecurity 101
 aliases:
 - Object Linking and Embedding
 - OLE

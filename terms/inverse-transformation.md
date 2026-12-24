@@ -2,11 +2,11 @@
 term: inverse transformation
 slug: inverse-transformation
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38F), the inverse of the permutation of blocks
-  that is determined by the choice of a block cipher and a key.
+summary: The inverse of the permutation of blocks that is determined by the choice
+  of a block cipher and a key.
+summary_source: NIST CSRC (NIST SP 800-38F)
 aliases: []
 related_terms:
-- inverse
 - permutation
 - block-cipher
 review_status: sourced_draft
@@ -22,6 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/inverse_transformation
 
 ## Related Terms
-- [inverse](inverse.md)
 - [permutation](permutation.md)
 - [block-cipher](block-cipher.md)

@@ -2,12 +2,12 @@
 term: data origin authentication
 slug: data-origin-authentication
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), "The corroboration
-  that the source of data received is as claimed." [I7498-2] (See: authentication.).'
+summary: '"The corroboration that the source of data received is as claimed." [I7498-2]
+  (See: authentication.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - authentication
-- reference
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,3 @@ sources:
 
 ## Related Terms
 - [authentication](authentication.md)
-- [reference](reference.md)

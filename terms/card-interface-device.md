@@ -2,14 +2,15 @@
 term: card interface device
 slug: card-interface-device
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-73pt3-5), an electronic device that connects an
-  integrated circuit card and the card applications therein to a client application.
-aliases: []
+summary: An electronic device that connects an integrated circuit card and the card
+  applications therein to a client application.
+summary_source: NIST CSRC (NIST SP 800-73pt3-5)
+aliases:
+- card reader
+- interface device
 related_terms:
-- device
-- circuit
+- intelligence-community-ic
 - client
-- application
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -31,7 +32,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/card_interface_device
 
 ## Related Terms
-- [device](device.md)
-- [circuit](circuit.md)
+- [intelligence-community-ic](intelligence-community-ic.md)
 - [client](client.md)
-- [application](application.md)

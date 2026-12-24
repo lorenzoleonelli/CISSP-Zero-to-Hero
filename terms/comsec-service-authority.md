@@ -2,8 +2,10 @@
 term: COMSEC service authority
 slug: comsec-service-authority
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015), see service authority.
-aliases: []
+summary: Reference entry for service authority.
+summary_source: via service authority
+aliases:
+- service authority
 related_terms:
 - service-authority
 review_status: sourced_draft

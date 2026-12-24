@@ -2,16 +2,15 @@
 term: probability of occurrence
 slug: probability-of-occurrence
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015), a weighted factor based on a subjective
-  analysis of the probability that a given threat is capable of exploiting a given
-  vulnerability or a set of vulnerabilities.
-aliases: []
+summary: A weighted factor based on a subjective analysis of the probability that
+  a given threat is capable of exploiting a given vulnerability or a set of vulnerabilities.
+summary_source: NIST CSRC (CNSSI 4009-2015)
+aliases:
+- likelihood of occurrence
 related_terms:
-- factor
-- analysis
+- likelihood-of-occurrence
 - threat
 - vulnerability
-- likelihood-of-occurrence
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -33,8 +32,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/probability_of_occurrence
 
 ## Related Terms
-- [factor](factor.md)
-- [analysis](analysis.md)
+- [likelihood-of-occurrence](likelihood-of-occurrence.md)
 - [threat](threat.md)
 - [vulnerability](vulnerability.md)
-- [likelihood-of-occurrence](likelihood-of-occurrence.md)

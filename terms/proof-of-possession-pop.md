@@ -2,18 +2,15 @@
 term: Proof of possession (POP)
 slug: proof-of-possession-pop
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 5,
-  NIST SP 800-57 Part 1 Rev. 3), a verification process whereby assurance is obtained
-  that the owner of a key pair actually has the private key associated with the public
-  key.
+summary: A verification process whereby assurance is obtained that the owner of a
+  key pair actually has the private key associated with the public key.
+summary_source: NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev.
+  5, NIST SP 800-57 Part 1 Rev. 3)
 aliases:
 - Proof of possession
 - POP
 related_terms:
 - verification
-- process
-- assurance
-- owner
 - key-pair
 - private-key
 - public-key
@@ -32,9 +29,6 @@ sources:
 
 ## Related Terms
 - [verification](verification.md)
-- [process](process.md)
-- [assurance](assurance.md)
-- [owner](owner.md)
 - [key-pair](key-pair.md)
 - [private-key](private-key.md)
 - [public-key](public-key.md)

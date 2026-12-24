@@ -2,15 +2,14 @@
 term: Biometric Verification Decision
 slug: biometric-verification-decision
 manual_locked: false
-summary: Per NIST CSRC (FIPS 201-3), a determination of whether biometric probe(s)
-  and biometric reference(s) have the same biometric source based on comparison score(s)
-  during a biometric verification transaction.
+summary: A determination of whether biometric probe(s) and biometric reference(s)
+  have the same biometric source based on comparison score(s) during a biometric verification
+  transaction.
+summary_source: NIST CSRC (FIPS 201-3)
 aliases: []
 related_terms:
 - biometric
-- probe
 - biometric-reference
-- comparison
 - biometric-verification
 - transaction
 review_status: sourced_draft
@@ -27,8 +26,6 @@ sources:
 
 ## Related Terms
 - [biometric](biometric.md)
-- [probe](probe.md)
 - [biometric-reference](biometric-reference.md)
-- [comparison](comparison.md)
 - [biometric-verification](biometric-verification.md)
 - [transaction](transaction.md)

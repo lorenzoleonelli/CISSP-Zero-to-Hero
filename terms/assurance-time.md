@@ -2,8 +2,8 @@
 term: assurance_time
 slug: assurance-time
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-89), the time at which assurance of possession
-  is obtained.
+summary: The time at which assurance of possession is obtained.
+summary_source: NIST CSRC (NIST SP 800-89)
 aliases: []
 related_terms:
 - assurance-of-possession

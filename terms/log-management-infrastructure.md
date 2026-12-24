@@ -2,13 +2,12 @@
 term: Log Management Infrastructure
 slug: log-management-infrastructure
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-92), the hardware, software, networks, and media
-  used to generate, transmit, store, analyze, and dispose of log data.
+summary: The hardware, software, networks, and media used to generate, transmit, store,
+  analyze, and dispose of log data.
+summary_source: NIST CSRC (NIST SP 800-92)
 aliases: []
 related_terms:
 - hardware
-- software
-- media
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,5 +22,3 @@ sources:
 
 ## Related Terms
 - [hardware](hardware.md)
-- [software](software.md)
-- [media](media.md)

@@ -2,14 +2,12 @@
 term: CSF Organizational Profile
 slug: csf-organizational-profile
 manual_locked: false
-summary: Per NIST CSRC (NIST Cybersecurity Framework 2.0), a mechanism for describing
-  an organization’s current and/or target cybersecurity posture in terms of the CSF
-  Core’s outcomes.
+summary: A mechanism for describing an organization’s current and/or target cybersecurity
+  posture in terms of the CSF Core’s outcomes.
+summary_source: NIST CSRC (NIST Cybersecurity Framework 2.0)
 aliases: []
 related_terms:
 - cybersecurity
-- mechanism
-- target
 - csf-core
 review_status: sourced_draft
 review_reasons: []
@@ -25,6 +23,4 @@ sources:
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [mechanism](mechanism.md)
-- [target](target.md)
 - [csf-core](csf-core.md)

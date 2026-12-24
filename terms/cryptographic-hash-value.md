@@ -2,12 +2,11 @@
 term: Cryptographic Hash Value
 slug: cryptographic-hash-value
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8011 Vol. 3), the result of applying a cryptographic
-  hash function to data (e.g., a message).
+summary: The result of applying a cryptographic hash function to data (e.g., a message).
+summary_source: NIST CSRC (NISTIR 8011 Vol. 3)
 aliases: []
 related_terms:
 - cryptographic-hash-function
-- message
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +21,3 @@ sources:
 
 ## Related Terms
 - [cryptographic-hash-function](cryptographic-hash-function.md)
-- [message](message.md)

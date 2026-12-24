@@ -2,16 +2,15 @@
 term: tranquility property
 slug: tranquility-property
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), /formal model/ Property of
-  a system whereby the security level of an object cannot change while the object
-  is being processed by the system. (See: Bell-LaPadula model.).'
+summary: '/formal model/ Property of a system whereby the security level of an object
+  cannot change while the object is being processed by the system. (See: Bell-LaPadula
+  model.)'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - bell-lapadula-model
 - formal-model
-- backup
 - security-level
-- object
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,6 +26,4 @@ sources:
 ## Related Terms
 - [bell-lapadula-model](bell-lapadula-model.md)
 - [formal-model](formal-model.md)
-- [backup](backup.md)
 - [security-level](security-level.md)
-- [object](object.md)

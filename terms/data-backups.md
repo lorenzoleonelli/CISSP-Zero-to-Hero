@@ -2,19 +2,20 @@
 term: Data Backups
 slug: data-backups
 manual_locked: false
-summary: Per Huntress, a data backup is a copy of critical data stored separately
-  from the original, enabling recovery in the event of data loss from cyberattack,
-  hardware failure, or accidental deletion.
+summary: A data backup is a copy of critical data stored separately from the original,
+  enabling recovery in the event of data loss from cyberattack, hardware failure,
+  or accidental deletion.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - backup
 - critical
 - recovery
-- event
 - data-loss
 - cyberattack
 - hardware
 - failure
+- deletion
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -31,8 +32,8 @@ sources:
 - [backup](backup.md)
 - [critical](critical.md)
 - [recovery](recovery.md)
-- [event](event.md)
 - [data-loss](data-loss.md)
 - [cyberattack](cyberattack.md)
 - [hardware](hardware.md)
 - [failure](failure.md)
+- [deletion](deletion.md)

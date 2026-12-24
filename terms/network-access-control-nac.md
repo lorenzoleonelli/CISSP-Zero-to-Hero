@@ -2,17 +2,14 @@
 term: Network Access Control (NAC)
 slug: network-access-control-nac
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-41 Rev. 1), a feature provided by some firewalls
-  that allows access based on a user’s credentials and the results of health checks
-  performed on the telework client device.
+summary: A feature provided by some firewalls that allows access based on a user’s
+  credentials and the results of health checks performed on the telework client device.
+summary_source: NIST CSRC (NIST SP 800-41 Rev. 1)
 aliases:
 - Network Access Control
 - NAC
 related_terms:
-- access
-- results
 - client
-- device
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,7 +23,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/network_access_control
 
 ## Related Terms
-- [access](access.md)
-- [results](results.md)
 - [client](client.md)
-- [device](device.md)

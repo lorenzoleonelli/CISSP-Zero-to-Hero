@@ -2,14 +2,12 @@
 term: Capture
 slug: capture
 manual_locked: false
-summary: Per NIST CSRC (FIPS 201-3), series of actions undertaken to obtain and record,
-  in a retrievable form, signals of biometric characteristics directly from individuals.
+summary: Series of actions undertaken to obtain and record, in a retrievable form,
+  signals of biometric characteristics directly from individuals.
+summary_source: NIST CSRC (FIPS 201-3)
 aliases: []
 related_terms:
 - biometric
-- individuals
-- biometric-sample
-- end-user
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -32,6 +30,3 @@ sources:
 
 ## Related Terms
 - [biometric](biometric.md)
-- [individuals](individuals.md)
-- [biometric-sample](biometric-sample.md)
-- [end-user](end-user.md)

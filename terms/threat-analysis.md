@@ -2,26 +2,14 @@
 term: Threat Analysis
 slug: threat-analysis
 manual_locked: false
-summary: 'Per CISA, the detailed evaluation of the characteristics of individual threats.
-
-  In the NICE Framework, cybersecurity work where a person: Identifies and assesses
-  the capabilities and activities of cyber criminals or foreign intelligence entities;
-  produces findings to help initialize or support law enforcement and counterintelligence
-  investigations or activities. Per NIST CSRC (NIST SP 800-161r1-upd1), formal description
-  and evaluation of threat to a system or organization. Per IETF RFC 4949 (Informational
-  / Cross-reference), an analysis of the threat actions that might affect a system,
-  primarily emphasizing their probability of occurrence but also considering their
-  resulting threat consequences. Example: RFC 3833. (Compare: risk analysis.).'
-aliases: []
+summary: The detailed evaluation of the characteristics of individual threats.
+summary_source: CISA Glossary
+aliases:
+- threat assessment
 related_terms:
+- threat-assessment
 - risk-analysis
 - evaluation
-- individual
-- cybersecurity
-- person
-- activities
-- cyber-criminals
-- support
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -53,8 +41,8 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "The detailed evaluation of the characteristics of individual threats.
-In the NICE Framework, cybersecurity work where a person: Identifies and assesses the capabilities and activities of cyber criminals or foreign intelligence entities; produces findings to help initialize or support law enforcement and counterintelligence investigations or activities."
+> The detailed evaluation of the characteristics of individual threats.
+> In the NICE Framework, cybersecurity work where a person: Identifies and assesses the capabilities and activities of cyber criminals or foreign intelligence entities; produces findings to help initialize or support law enforcement and counterintelligence investigations or activities.
 > Link: https://www.cisa.gov/
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-161r1-upd1)
@@ -86,11 +74,6 @@ In the NICE Framework, cybersecurity work where a person: Identifies and assesse
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
+- [threat-assessment](threat-assessment.md)
 - [risk-analysis](risk-analysis.md)
 - [evaluation](evaluation.md)
-- [individual](individual.md)
-- [cybersecurity](cybersecurity.md)
-- [person](person.md)
-- [activities](activities.md)
-- [cyber-criminals](cyber-criminals.md)
-- [support](support.md)

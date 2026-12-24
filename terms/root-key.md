@@ -2,17 +2,16 @@
 term: root key
 slug: root-key
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), /PKI/ A public key
-  for which the matching private key is held by a root. (See: trust anchor key, trusted
-  key.).'
+summary: '/PKI/ A public key for which the matching private key is held by a root.
+  (See: trust anchor key, trusted key.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - trust-anchor-key
 - trusted-key
-- reference
 - public-key
-- matching
 - private-key
+- public-key-infrastructure-pki
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,7 +27,6 @@ sources:
 ## Related Terms
 - [trust-anchor-key](trust-anchor-key.md)
 - [trusted-key](trusted-key.md)
-- [reference](reference.md)
 - [public-key](public-key.md)
-- [matching](matching.md)
 - [private-key](private-key.md)
+- [public-key-infrastructure-pki](public-key-infrastructure-pki.md)

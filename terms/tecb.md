@@ -2,11 +2,13 @@
 term: TECB
 slug: tecb
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-20), tDEA Electronic Codebook Mode of Operation.
+summary: TDEA Electronic Codebook Mode of Operation
+summary_source: NIST CSRC (NIST SP 800-20)
 aliases: []
 related_terms:
 - ecb
 - mode-of-operation-mode
+- tdea
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,3 +24,4 @@ sources:
 ## Related Terms
 - [ecb](ecb.md)
 - [mode-of-operation-mode](mode-of-operation-mode.md)
+- [tdea](tdea.md)

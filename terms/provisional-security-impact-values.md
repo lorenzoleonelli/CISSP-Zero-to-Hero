@@ -2,13 +2,14 @@
 term: provisional security impact values
 slug: provisional-security-impact-values
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2022), the initial or conditional impact determinations
-  made until all considerations are fully reviewed, analyzed, and accepted in the
-  subsequent categorization steps by appropriate officials. [NIST SP 800-60, adapted].
+summary: The initial or conditional impact determinations made until all considerations
+  are fully reviewed, analyzed, and accepted in the subsequent categorization steps
+  by appropriate officials. [NIST SP 800-60, adapted]
+summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases: []
 related_terms:
 - impact
-- categorization
+- national-institute-of-standards-and-technology-nist
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,4 +24,4 @@ sources:
 
 ## Related Terms
 - [impact](impact.md)
-- [categorization](categorization.md)
+- [national-institute-of-standards-and-technology-nist](national-institute-of-standards-and-technology-nist.md)

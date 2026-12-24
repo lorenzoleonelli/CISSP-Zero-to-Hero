@@ -2,16 +2,16 @@
 term: bank identification number (BIN)
 slug: bank-identification-number-bin
 manual_locked: false
-summary: 'Per IETF RFC 4949, 1. (O) The digits of a credit card number that identify
-  the issuing bank. (See: primary account number.) 2. (O) /SET/ The first six digits
-  of a primary account number.'
+summary: 'The digits of a credit card number that identify the issuing bank. (See:
+  primary account number.) 2. (O) /SET/ The first six digits of a primary account
+  number.'
+summary_source: IETF RFC 4949
 aliases:
 - bank identification number
 - BIN
 related_terms:
 - pan
-- identify
-- first
+- fortezza-trademark
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -25,7 +25,9 @@ sources:
 ---
 
 ### IETF RFC 4949 — IETF RFC 4949
-> "1. (O) The digits of a credit card number that identify the issuing bank. (See: primary account number.) 2. (O) /SET/ The first six digits of a primary account number."
+> 1. (O) The digits of a credit card number that identify the issuing bank. (See: primary account number.)
+>
+> 2. (O) /SET/ The first six digits of a primary account number.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
@@ -34,5 +36,4 @@ sources:
 
 ## Related Terms
 - [pan](pan.md)
-- [identify](identify.md)
-- [first](first.md)
+- [fortezza-trademark](fortezza-trademark.md)

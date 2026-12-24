@@ -2,20 +2,21 @@
 term: IATO
 slug: iato
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-79-2), interim Authorization to Operate; issued
-  by a DAO to an issuer who is not satisfactorily performing PIV Card and/or Derived
-  PIV Credential specified services (e.g., identity proofing/registration (if applicable)),
-  card/token production, activation/issuance and maintenance).
+summary: Interim Authorization to Operate; issued by a DAO to an issuer who is not
+  satisfactorily performing PIV Card and/or Derived PIV Credential specified services
+  (e.g., identity proofing/registration (if applicable)), card/token production, activation/issuance
+  and maintenance).
+summary_source: NIST CSRC (NIST SP 800-79-2)
 aliases: []
 related_terms:
-- authorization
+- approval-to-operate
 - issuer
 - piv-card
 - derived-piv-credential
 - identity-proofing
 - registration
-- token
-- activation-issuance
+- dao
+- derived-personal-identity-verification-piv
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -29,11 +30,11 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/iato
 
 ## Related Terms
-- [authorization](authorization.md)
+- [approval-to-operate](approval-to-operate.md)
 - [issuer](issuer.md)
 - [piv-card](piv-card.md)
 - [derived-piv-credential](derived-piv-credential.md)
 - [identity-proofing](identity-proofing.md)
 - [registration](registration.md)
-- [token](token.md)
-- [activation-issuance](activation-issuance.md)
+- [dao](dao.md)
+- [derived-personal-identity-verification-piv](derived-personal-identity-verification-piv.md)

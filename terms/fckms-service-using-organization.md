@@ -2,12 +2,13 @@
 term: FCKMS service-using organization
 slug: fckms-service-using-organization
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), a Federal organization or contractor that
-  has selected an FCKMS service provider to provide key-management services.
+summary: A Federal organization or contractor that has selected an FCKMS service provider
+  to provide key-management services.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
-- fckms
 - service-provider
+- fckms
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,5 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/fckms_service_using_organization
 
 ## Related Terms
-- [fckms](fckms.md)
 - [service-provider](service-provider.md)
+- [fckms](fckms.md)

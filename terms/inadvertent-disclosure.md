@@ -2,16 +2,13 @@
 term: inadvertent disclosure
 slug: inadvertent-disclosure
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), type of incident involving
-  accidental exposure of information to an individual not authorized access.
+summary: Type of incident involving accidental exposure of information to an individual
+  not authorized access.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
-- incident
+- computer-security-incident
 - exposure
-- information
-- individual
-- authorized
-- access
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,9 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/inadvertent_disclosure
 
 ## Related Terms
-- [incident](incident.md)
+- [computer-security-incident](computer-security-incident.md)
 - [exposure](exposure.md)
-- [information](information.md)
-- [individual](individual.md)
-- [authorized](authorized.md)
-- [access](access.md)

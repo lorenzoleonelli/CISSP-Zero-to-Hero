@@ -2,22 +2,15 @@
 term: operator
 slug: operator
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-152), an FCKMS role that is authorized to operate
-  an FCKMS (e.g., initiate the FCKMS, monitor performance, and perform backups), as
-  directed by the system administrator. Per IETF RFC 4949 (Informational / Cross-reference),
-  a person who has been authorized to direct selected functions of a system. (Compare:
-  manager, user.) Usage: IDOCs that use this term SHOULD state a definition for it
-  because a system operator may or may not be treated as a "user".'
+summary: An FCKMS role that is authorized to operate an FCKMS (e.g., initiate the
+  FCKMS, monitor performance, and perform backups), as directed by the system administrator.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
 - manager
 - user
+- specialty-area-sa
 - fckms
-- authorized
-- backup
-- administrator
-- reference
-- person
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -42,15 +35,13 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/operator
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "A person who has been authorized to direct selected functions of a system. (Compare: manager, user.) Usage: IDOCs that use this term SHOULD state a definition for it because a system operator may or may not be treated as a "user"."
+> A person who has been authorized to direct selected functions of a system. (Compare: manager, user.)
+>
+> Usage: IDOCs that use this term SHOULD state a definition for it because a system operator may or may not be treated as a "user".
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [manager](manager.md)
 - [user](user.md)
+- [specialty-area-sa](specialty-area-sa.md)
 - [fckms](fckms.md)
-- [authorized](authorized.md)
-- [backup](backup.md)
-- [administrator](administrator.md)
-- [reference](reference.md)
-- [person](person.md)

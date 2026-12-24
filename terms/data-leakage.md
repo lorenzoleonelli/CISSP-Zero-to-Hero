@@ -2,17 +2,16 @@
 term: Data Leakage
 slug: data-leakage
 manual_locked: false
-summary: Per CISA, the accidental exposure of sensitive corporate or personal data
-  in cybersecurity, or the improper inclusion of future or test-set information during
-  model training in machine learning.
+summary: The accidental exposure of sensitive corporate or personal data in cybersecurity,
+  or the improper inclusion of future or test-set information during model training
+  in machine learning.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - exposure
 - sensitive
+- personal-information
 - cybersecurity
-- information
-- model
-- training
 - machine-learning
 review_status: sourced_draft
 review_reasons: []
@@ -29,8 +28,6 @@ sources:
 ## Related Terms
 - [exposure](exposure.md)
 - [sensitive](sensitive.md)
+- [personal-information](personal-information.md)
 - [cybersecurity](cybersecurity.md)
-- [information](information.md)
-- [model](model.md)
-- [training](training.md)
 - [machine-learning](machine-learning.md)

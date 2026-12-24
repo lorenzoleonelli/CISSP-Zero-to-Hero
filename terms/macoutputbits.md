@@ -2,13 +2,13 @@
 term: MacOutputBits
 slug: macoutputbits
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2), the bit length of the MAC output
-  block such that MacOutputBits = 8 ´ MacOutputLen.
+summary: The bit length of the MAC output block such that MacOutputBits = 8 ´ MacOutputLen.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2)
 aliases: []
 related_terms:
 - bit-length
 - output-block
-- macoutputlen
+- mandatory-access-control-mac
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,4 +24,4 @@ sources:
 ## Related Terms
 - [bit-length](bit-length.md)
 - [output-block](output-block.md)
-- [macoutputlen](macoutputlen.md)
+- [mandatory-access-control-mac](mandatory-access-control-mac.md)

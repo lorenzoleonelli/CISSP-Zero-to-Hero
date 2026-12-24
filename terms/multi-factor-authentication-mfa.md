@@ -2,25 +2,20 @@
 term: Multi-Factor Authentication (MFA)
 slug: multi-factor-authentication-mfa
 manual_locked: false
-summary: Per Huntress, an authentication method that requires users to provide two
-  or more verification factors before granting access or signing in. These factors
-  can include something only the user would know (e.g., password/PIN), something only
-  the user would have (e.g., token) or something only the user is (e.g., biometric).
-  MFA then uses these factors to confirm the identity of someone who is requesting
-  access to an application, website or another resource. MFA is a key factor in account
-  takeover defense.
+summary: An authentication method that requires users to provide two or more verification
+  factors before granting access or signing in. These factors can include something
+  only the user would know (e.g., password/PIN), something only the user would have
+  (e.g., token) or something only the user is (e.g., biometric).
+summary_source: Huntress Cybersecurity 101
 aliases:
 - Multi-Factor Authentication
 - MFA
 related_terms:
 - authentication
 - verification
-- access
 - password
-- token
 - biometric
-- identity
-- application
+- personal-identification-number-pin
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -36,9 +31,6 @@ sources:
 ## Related Terms
 - [authentication](authentication.md)
 - [verification](verification.md)
-- [access](access.md)
 - [password](password.md)
-- [token](token.md)
 - [biometric](biometric.md)
-- [identity](identity.md)
-- [application](application.md)
+- [personal-identification-number-pin](personal-identification-number-pin.md)

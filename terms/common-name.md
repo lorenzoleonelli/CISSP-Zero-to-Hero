@@ -2,25 +2,17 @@
 term: Common Name
 slug: common-name
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D), an
-  attribute type that is commonly found within a Subject Distinguished Name in an
-  X.500 directory information tree. When identifying machines, it is composed of a
-  fully qualified domain name or IP address. Per IETF RFC 4949 (Normative / Defined
-  term), a character string that (a) may be a part of the X.500 DN of a Directory
-  object ("commonName" attribute), (b) is a (possibly ambiguous) name by which the
-  object is commonly known in some limited scope (such as an organization), and (c)
-  conforms to the naming conventions of the country or culture with which it is associated.
-  [X520] (See: "subject" and "issuer" under "X.509 public-key certificate".) Examples:
-  "Dr. Albert Einstein", "The United Nations", and "12-th Floor Laser Printer".'
-aliases: []
+summary: An attribute type that is commonly found within a Subject Distinguished Name
+  in an X.500 directory information tree. When identifying machines, it is composed
+  of a fully qualified domain name or IP address.
+summary_source: NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D)
+aliases:
+- CN
 related_terms:
 - subject
 - attribute
 - distinguished-name-dn
-- x-500
-- directory
-- information
-- fully-qualified-domain-name
+- fqdn
 - ip-address
 review_status: needs_review
 review_reasons:
@@ -39,15 +31,14 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/common_name
 
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "A character string that (a) may be a part of the X.500 DN of a Directory object ("commonName" attribute), (b) is a (possibly ambiguous) name by which the object is commonly known in some limited scope (such as an organization), and (c) conforms to the naming conventions of the country or culture with which it is associated. [X520] (See: "subject" and "issuer" under "X.509 public-key certificate".) Examples: "Dr. Albert Einstein", "The United Nations", and "12-th Floor Laser Printer"."
+> A character string that (a) may be a part of the X.500 DN of a Directory object ("commonName" attribute), (b) is a (possibly ambiguous) name by which the object is commonly known in some limited scope (such as an organization), and (c) conforms to the naming conventions of the country or culture with which it is associated. [X520] (See: "subject" and "issuer" under "X.509 public-key certificate".)
+>
+> Examples: "Dr. Albert Einstein", "The United Nations", and "12-th Floor Laser Printer".
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [subject](subject.md)
 - [attribute](attribute.md)
 - [distinguished-name-dn](distinguished-name-dn.md)
-- [x-500](x-500.md)
-- [directory](directory.md)
-- [information](information.md)
-- [fully-qualified-domain-name](fully-qualified-domain-name.md)
+- [fqdn](fqdn.md)
 - [ip-address](ip-address.md)

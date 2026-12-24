@@ -2,24 +2,18 @@
 term: security authorization package
 slug: security-authorization-package
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2015), documents the results of the security control
-  assessment and provides the authorizing official with essential information needed
-  to make a risk-based decision on whether to authorize operation of an information
-  system or a designated set of common controls. Contains: (i) the security plan;
-  (ii) the security assessment report (SAR); and (iii) the plan of action and milestones
-  (POA&M). Note: Many departments and agencies may choose to include the risk assessment
-  report (RAR) as part of the security authorization package. Also, many organizations
-  use system security plan in place of the security plan.'
-aliases: []
+summary: Documents the results of the security control assessment and provides the
+  authorizing official with essential information needed to make a risk-based decision
+  on whether to authorize operation of an information system or a designated set of
+  common controls.
+summary_source: NIST CSRC (CNSSI 4009-2015)
+aliases:
+- authorization package
 related_terms:
-- results
-- security-control-assessment
-- information
+- security-assessment
+- ao
 - authorize
-- operation
 - information-system
-- controls
-- negative-control-security
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -48,11 +42,7 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/security_authorization_package
 
 ## Related Terms
-- [results](results.md)
-- [security-control-assessment](security-control-assessment.md)
-- [information](information.md)
+- [security-assessment](security-assessment.md)
+- [ao](ao.md)
 - [authorize](authorize.md)
-- [operation](operation.md)
 - [information-system](information-system.md)
-- [controls](controls.md)
-- [negative-control-security](negative-control-security.md)

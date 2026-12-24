@@ -2,15 +2,14 @@
 term: Conformance Testing
 slug: conformance-testing
 manual_locked: false
-summary: Per NIST CSRC (FIPS 201-3), a process established by NIST within its responsibilities
-  of developing, promulgating, and supporting a FIPS for testing specific characteristics
-  of components, products, services, people, and organizations for compliance with
-  the FIPS.
+summary: A process established by NIST within its responsibilities of developing,
+  promulgating, and supporting a FIPS for testing specific characteristics of components,
+  products, services, people, and organizations for compliance with the FIPS.
+summary_source: NIST CSRC (FIPS 201-3)
 aliases: []
 related_terms:
-- process
-- testing
-- specific
+- national-institute-of-standards-and-technology-nist
+- federal-information-processing-standards-fips
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -32,6 +31,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/conformance_testing
 
 ## Related Terms
-- [process](process.md)
-- [testing](testing.md)
-- [specific](specific.md)
+- [national-institute-of-standards-and-technology-nist](national-institute-of-standards-and-technology-nist.md)
+- [federal-information-processing-standards-fips](federal-information-processing-standards-fips.md)

@@ -2,13 +2,12 @@
 term: Jump Bag
 slug: jump-bag
 manual_locked: false
-summary: Per SANS, a Jump Bag is a container that has all the items necessary to respond
-  to an incident inside to help mitigate the effects of delayed reactions.
+summary: A Jump Bag is a container that has all the items necessary to respond to
+  an incident inside to help mitigate the effects of delayed reactions.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
-- container
-- incident
-- mitigate
+- computer-security-incident
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +21,4 @@ sources:
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms
-- [container](container.md)
-- [incident](incident.md)
-- [mitigate](mitigate.md)
+- [computer-security-incident](computer-security-incident.md)

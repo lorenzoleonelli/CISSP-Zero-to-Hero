@@ -2,20 +2,18 @@
 term: PCA
 slug: pca
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Deprecated usage), abbreviation of various kinds of "certification
-  authority". (See: Internet policy certification authority, (MISSI) policy creation
-  authority, (SET) payment gateway certification authority.) Deprecated Usage: An
-  IDOC that uses this abbreviation SHOULD define it at the point of first use.'
+summary: 'Abbreviation of various kinds of "certification authority". (See: Internet
+  policy certification authority, (MISSI) policy creation authority, (SET) payment
+  gateway certification authority.) Deprecated Usage: An IDOC that uses this abbreviation
+  SHOULD define it at the point of first use.'
+summary_source: IETF RFC 4949 (Deprecated usage)
 aliases: []
 related_terms:
-- deprecated
 - ca
-- internet
-- policy
-- missi
-- authority
 - payment-gateway
-- first
+- missi
+- fortezza-trademark
+- idoc
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,15 +23,14 @@ sources:
 ---
 
 ### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
-> "Abbreviation of various kinds of "certification authority". (See: Internet policy certification authority, (MISSI) policy creation authority, (SET) payment gateway certification authority.) Deprecated Usage: An IDOC that uses this abbreviation SHOULD define it at the point of first use."
+> Abbreviation of various kinds of "certification authority". (See: Internet policy certification authority, (MISSI) policy creation authority, (SET) payment gateway certification authority.)
+>
+> Deprecated Usage: An IDOC that uses this abbreviation SHOULD define it at the point of first use.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [deprecated](deprecated.md)
 - [ca](ca.md)
-- [internet](internet.md)
-- [policy](policy.md)
-- [missi](missi.md)
-- [authority](authority.md)
 - [payment-gateway](payment-gateway.md)
-- [first](first.md)
+- [missi](missi.md)
+- [fortezza-trademark](fortezza-trademark.md)
+- [idoc](idoc.md)

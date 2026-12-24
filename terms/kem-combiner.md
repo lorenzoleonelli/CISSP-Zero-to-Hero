@@ -2,11 +2,11 @@
 term: KEM combiner
 slug: kem-combiner
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8547), a function that takes in two or more shared
-  secret keys and returns a combined shared secret key.
+summary: A function that takes in two or more shared secret keys and returns a combined
+  shared secret key.
+summary_source: NIST CSRC (NIST IR 8547)
 aliases: []
 related_terms:
-- communicate-p-function
 - shared-secret
 - shared-secret-key
 review_status: sourced_draft
@@ -22,6 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/kem_combiner
 
 ## Related Terms
-- [communicate-p-function](communicate-p-function.md)
 - [shared-secret](shared-secret.md)
 - [shared-secret-key](shared-secret-key.md)

@@ -2,13 +2,13 @@
 term: Byte length
 slug: byte-length
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56C Rev. 2), the number of consecutive (non-overlapping)
-  bytes in a byte string. For example, 0110010101000011 = 01100101 || 01000011 is
-  two bytes long. The byte length of the empty string is zero.
+summary: The number of consecutive (non-overlapping) bytes in a byte string. For example,
+  0110010101000011 = 01100101 || 01000011 is two bytes long. The byte length of the
+  empty string is zero.
+summary_source: NIST CSRC (NIST SP 800-56C Rev. 2)
 aliases: []
 related_terms:
 - byte-string
-- string
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -31,4 +31,3 @@ sources:
 
 ## Related Terms
 - [byte-string](byte-string.md)
-- [string](string.md)

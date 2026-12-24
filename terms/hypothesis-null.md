@@ -2,22 +2,17 @@
 term: Hypothesis (Null)
 slug: hypothesis-null
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-22 Rev. 1a), a statement H0 about the assumed
-  default condition/property of the observed sequence. For the purposes of this document,
-  the null hypothesis H0 is that the sequence is random. If H0 is in fact true, then
-  the reference distribution and critical values of the test statistic may be derived.
+summary: A statement H0 about the assumed default condition/property of the observed
+  sequence. For the purposes of this document, the null hypothesis H0 is that the
+  sequence is random. If H0 is in fact true, then the reference distribution and critical
+  values of the test statistic may be derived.
+summary_source: NIST CSRC (NIST SP 800-22 Rev. 1a)
 aliases:
 - Hypothesis
 - 'Null'
 related_terms:
-- sequence
-- hypothesis-alternative
 - random
-- reference
-- distribution
 - critical
-- group
-- message
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -46,11 +41,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [sequence](sequence.md)
-- [hypothesis-alternative](hypothesis-alternative.md)
 - [random](random.md)
-- [reference](reference.md)
-- [distribution](distribution.md)
 - [critical](critical.md)
-- [group](group.md)
-- [message](message.md)

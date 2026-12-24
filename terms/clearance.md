@@ -2,10 +2,18 @@
 term: clearance
 slug: clearance
 manual_locked: false
-summary: 'Per IETF RFC 4949, see: security clearance.'
+summary: 'A determination that a person is eligible, under the standards of a specific
+  security policy, for authorization to access sensitive information or other system
+  resources. (See: clearance level.)'
+summary_source: 'via security clearance: IETF RFC 4949 (Informational / Cross-reference)'
 aliases: []
 related_terms:
 - security-clearance
+- security-policy
+- authorization
+- sensitive-information
+- other-system
+- clearance-level
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,3 +28,8 @@ sources:
 
 ## Related Terms
 - [security-clearance](security-clearance.md)
+- [security-policy](security-policy.md)
+- [authorization](authorization.md)
+- [sensitive-information](sensitive-information.md)
+- [other-system](other-system.md)
+- [clearance-level](clearance-level.md)

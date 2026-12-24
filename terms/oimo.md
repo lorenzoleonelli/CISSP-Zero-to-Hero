@@ -2,14 +2,15 @@
 term: OIMO
 slug: oimo
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-79-2), organization Identity Management Official;
-  The individual responsible for overseeing the operations of an issuer in accordance
-  with [FIPS 201-2] and for performing the responsibilities specified in this guideline.
+summary: Organization Identity Management Official; The individual responsible for
+  overseeing the operations of an issuer in accordance with [FIPS 201-2] and for performing
+  the responsibilities specified in this guideline.
+summary_source: NIST CSRC (NIST SP 800-79-2)
 aliases: []
 related_terms:
 - identity
-- individual
 - issuer
+- federal-information-processing-standards-fips
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,5 +25,5 @@ sources:
 
 ## Related Terms
 - [identity](identity.md)
-- [individual](individual.md)
 - [issuer](issuer.md)
+- [federal-information-processing-standards-fips](federal-information-processing-standards-fips.md)

@@ -2,15 +2,12 @@
 term: Media gateway
 slug: media-gateway
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-58), the interface between circuit switched networks
-  and IP network. Media gateways handle analog/digital conversion, call origination
-  and reception, and quality improvement functions such as compression or echo cancellation.
+summary: the interface between circuit switched networks and IP network. Media gateways
+  handle analog/digital conversion, call origination and reception, and quality improvement
+  functions such as compression or echo cancellation.
+summary_source: NIST CSRC (NIST SP 800-58)
 aliases: []
 related_terms:
-- interface
-- circuit
-- network
-- media
 - handle
 - compression
 review_status: sourced_draft
@@ -26,9 +23,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/media_gateway
 
 ## Related Terms
-- [interface](interface.md)
-- [circuit](circuit.md)
-- [network](network.md)
-- [media](media.md)
 - [handle](handle.md)
 - [compression](compression.md)

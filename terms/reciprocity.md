@@ -2,19 +2,13 @@
 term: reciprocity
 slug: reciprocity
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-175A), the mutual agreement among participating
-  organizations to accept each other’s security assessments in order to reuse information-system
-  resources and/or to accept each other’s assessed security posture in order to share
-  information.
+summary: The mutual agreement among participating organizations to accept each other’s
+  security assessments in order to reuse information-system resources and/or to accept
+  each other’s assessed security posture in order to share information.
+summary_source: NIST CSRC (NIST SP 800-175A)
 aliases: []
 related_terms:
-- agreement
-- negative-control-security
-- information
-- backup
 - security-posture
-- share
-- information-system
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -52,10 +46,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/reciprocity
 
 ## Related Terms
-- [agreement](agreement.md)
-- [negative-control-security](negative-control-security.md)
-- [information](information.md)
-- [backup](backup.md)
 - [security-posture](security-posture.md)
-- [share](share.md)
-- [information-system](information-system.md)

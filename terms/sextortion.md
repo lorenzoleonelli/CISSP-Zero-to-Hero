@@ -2,13 +2,12 @@
 term: Sextortion
 slug: sextortion
 manual_locked: false
-summary: Per CISA, a serious crime and form of sexual blackmail where an offender
-  threatens to share private, intimate photos or videos unless the victim gives them
-  money, gift cards, more explicit images, or sexual favors.
+summary: A serious crime and form of sexual blackmail where an offender threatens
+  to share private, intimate photos or videos unless the victim gives them money,
+  gift cards, more explicit images, or sexual favors.
+summary_source: CISA Glossary
 aliases: []
-related_terms:
-- share
-- metadata-explicit
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,7 +19,3 @@ sources:
 ### CISA — CISA Glossary
 > "A serious crime and form of sexual blackmail where an offender threatens to share private, intimate photos or videos unless the victim gives them money, gift cards, more explicit images, or sexual favors."
 > Link: https://www.cisa.gov/
-
-## Related Terms
-- [share](share.md)
-- [metadata-explicit](metadata-explicit.md)

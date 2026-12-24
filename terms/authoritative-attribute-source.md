@@ -2,8 +2,8 @@
 term: authoritative attribute source
 slug: authoritative-attribute-source
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2022), the official source that originates and
-  maintains the attributes of entities.
+summary: The official source that originates and maintains the attributes of entities.
+summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases: []
 related_terms: []
 review_status: sourced_draft

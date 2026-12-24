@@ -2,17 +2,13 @@
 term: D-F
 slug: d-f
 manual_locked: false
-summary: Per SANS, daemon A program which is often started at the time the system
-  boots and runs continuously without intervention from any of the users on the system.
-  The daemon program forwards the requests to other programs (or processes) as appropriate.
-  The term daemon is a Unix term, though many other operating systems provide support
-  for daemons, though they're sometimes called other names. Windows, for example,
-  refers to daemons and System Agents and services.
+summary: Daemon A program which is often started at the time the system boots and
+  runs continuously without intervention from any of the users on the system. The
+  daemon program forwards the requests to other programs (or processes) as appropriate.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - daemon
-- backup
-- support
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,5 +23,3 @@ sources:
 
 ## Related Terms
 - [daemon](daemon.md)
-- [backup](backup.md)
-- [support](support.md)

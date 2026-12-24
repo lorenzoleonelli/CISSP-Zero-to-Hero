@@ -2,7 +2,8 @@
 term: TiB
 slug: tib
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8459), 2<sup>40</sup> bytes.
+summary: 2<sup>40</sup> bytes.
+summary_source: NIST CSRC (NIST IR 8459)
 aliases: []
 related_terms: []
 review_status: sourced_draft

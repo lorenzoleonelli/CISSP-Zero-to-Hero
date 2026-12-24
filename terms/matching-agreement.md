@@ -2,15 +2,14 @@
 term: matching agreement
 slug: matching-agreement
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-53 Rev. 5), a written agreement between a recipient
-  agency and a source agency (or a non-Federal agency) that is required by the Privacy
-  Act for parties engaging in a matching program.
+summary: A written agreement between a recipient agency and a source agency (or a
+  non-Federal agency) that is required by the Privacy Act for parties engaging in
+  a matching program.
+summary_source: NIST CSRC (NIST SP 800-53 Rev. 5)
 aliases: []
 related_terms:
-- agreement
 - federal-agency
 - privacy
-- matching
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +23,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/matching_agreement
 
 ## Related Terms
-- [agreement](agreement.md)
 - [federal-agency](federal-agency.md)
 - [privacy](privacy.md)
-- [matching](matching.md)

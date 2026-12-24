@@ -2,21 +2,16 @@
 term: security architect
 slug: security-architect
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-37 Rev. 2), individual, group, or organization
-  responsible for ensuring that the information security requirements necessary to
-  protect the organization’s core missions and business processes are adequately addressed
-  in all aspects of enterprise architecture including reference models, segment and
-  solution architectures, and the resulting information systems supporting those missions
-  and business processes.
+summary: Individual, group, or organization responsible for ensuring that the information
+  security requirements necessary to protect the organization’s core missions and
+  business processes are adequately addressed in all aspects of enterprise architecture
+  including reference models, segment and solution architectures, and the…
+summary_source: NIST CSRC (NIST SP 800-37 Rev. 2)
 aliases: []
 related_terms:
-- individual
-- group
 - information-security
-- architecture
-- reference
+- ea
 - segment
-- information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,10 +25,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/security_architect
 
 ## Related Terms
-- [individual](individual.md)
-- [group](group.md)
 - [information-security](information-security.md)
-- [architecture](architecture.md)
-- [reference](reference.md)
+- [ea](ea.md)
 - [segment](segment.md)
-- [information](information.md)

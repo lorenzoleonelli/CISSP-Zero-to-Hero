@@ -2,19 +2,15 @@
 term: organization-defined parameter
 slug: organization-defined-parameter
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-53A Rev. 5), the variable part of a control or
-  control enhancement that is instantiated by an organization during the tailoring
-  process by either assigning an organization-defined value or selecting a value from
-  a predefined list provided as part of the control or control enhancement.
-aliases: []
+summary: The variable part of a control or control enhancement that is instantiated
+  by an organization during the tailoring process by either assigning an organization-defined
+  value or selecting a value from a predefined list provided as part of the control
+  or control enhancement.
+summary_source: NIST CSRC (NIST SP 800-53A Rev. 5)
+aliases:
+- ODP
 related_terms:
-- variable
 - control-enhancement
-- process
-- value
-- assignment-operation
-- selection-operation
-- security-requirement
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -43,10 +39,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/organization_defined_parameter
 
 ## Related Terms
-- [variable](variable.md)
 - [control-enhancement](control-enhancement.md)
-- [process](process.md)
-- [value](value.md)
-- [assignment-operation](assignment-operation.md)
-- [selection-operation](selection-operation.md)
-- [security-requirement](security-requirement.md)

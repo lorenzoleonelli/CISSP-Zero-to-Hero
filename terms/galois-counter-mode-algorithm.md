@@ -2,7 +2,8 @@
 term: Galois Counter Mode (algorithm)
 slug: galois-counter-mode-algorithm
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38D), galois/Counter Mode.
+summary: Galois/Counter Mode
+summary_source: NIST CSRC (NIST SP 800-38D)
 aliases:
 - Galois Counter Mode
 - algorithm

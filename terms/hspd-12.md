@@ -2,13 +2,13 @@
 term: HSPD-12
 slug: hspd-12
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-79-2), homeland Security Presidential Directive;
-  HSPD-12 established the policy for which FIPS 201-2 was developed.
+summary: Homeland Security Presidential Directive; HSPD-12 established the policy
+  for which FIPS 201-2 was developed.
+summary_source: NIST CSRC (NIST SP 800-79-2)
 aliases: []
 related_terms:
-- negative-control-security
 - presidential-directive
-- policy
+- federal-information-processing-standards-fips
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/hspd_12
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
 - [presidential-directive](presidential-directive.md)
-- [policy](policy.md)
+- [federal-information-processing-standards-fips](federal-information-processing-standards-fips.md)

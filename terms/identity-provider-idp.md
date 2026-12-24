@@ -2,21 +2,17 @@
 term: Identity Provider (IdP)
 slug: identity-provider-idp
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), the party in a federation
-  transaction that creates an assertion for the subscriber and transmits the assertion
-  to the RP.
+summary: The party in a federation transaction that creates an assertion for the subscriber
+  and transmits the assertion to the RP.
+summary_source: NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
 aliases:
 - Identity Provider
 - IdP
+- Credential Service Provider
 related_terms:
-- party
+- credential-service-provider-csp
 - federation-transaction
-- assertion
 - subscriber
-- trusted
-- entity
-- issue
-- authentication
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -52,11 +48,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/identity_provider
 
 ## Related Terms
-- [party](party.md)
+- [credential-service-provider-csp](credential-service-provider-csp.md)
 - [federation-transaction](federation-transaction.md)
-- [assertion](assertion.md)
 - [subscriber](subscriber.md)
-- [trusted](trusted.md)
-- [entity](entity.md)
-- [issue](issue.md)
-- [authentication](authentication.md)

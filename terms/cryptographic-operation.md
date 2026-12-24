@@ -2,12 +2,12 @@
 term: Cryptographic operation
 slug: cryptographic-operation
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), the execution of a cryptographic algorithm.
-  Cryptographic operations are performed in cryptographic modules.
+summary: The execution of a cryptographic algorithm. Cryptographic operations are
+  performed in cryptographic modules.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
 - cryptographic-algorithm
-- cryptographic
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,3 @@ sources:
 
 ## Related Terms
 - [cryptographic-algorithm](cryptographic-algorithm.md)
-- [cryptographic](cryptographic.md)

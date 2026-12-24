@@ -2,18 +2,13 @@
 term: Owner
 slug: owner
 manual_locked: false
-summary: Per NIST CSRC (FIPS 186-5), a key pair owner is the entity authorized to
-  use the private key of a key pair.
+summary: A key pair owner is the entity authorized to use the private key of a key
+  pair.
+summary_source: NIST CSRC (FIPS 186-5)
 aliases: []
 related_terms:
 - key-pair
-- entity
-- authorized
 - private-key
-- reference-document
-- asymmetric-key
-- public-key
-- trusted-party
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -38,9 +33,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/owner
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
-  url: https://csrc.nist.gov/glossary/term/owner
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 5)
   url: https://csrc.nist.gov/glossary/term/owner
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-89)
@@ -93,10 +85,6 @@ sources:
 > "For a key pair, the owner is the entity that is authorized to use the private key associated with a public key, whether that entity generated the key pair itself or a trusted party generated the key pair for the entity."
 > Link: https://csrc.nist.gov/glossary/term/owner
 
-### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 5)
-> "For a static key pair, the entity that is associated with the public key and authorized to use the private key. For an ephemeral key pair, the owner is the entity that generated the public/private key pair. For a symmetric key, the owner is any entity that is authorized to use the key."
-> Link: https://csrc.nist.gov/glossary/term/owner
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-89)
 > "A key pair owner is the entity that is authorized to use the private key of a key pair."
 > Link: https://csrc.nist.gov/glossary/term/owner
@@ -127,10 +115,4 @@ sources:
 
 ## Related Terms
 - [key-pair](key-pair.md)
-- [entity](entity.md)
-- [authorized](authorized.md)
 - [private-key](private-key.md)
-- [reference-document](reference-document.md)
-- [asymmetric-key](asymmetric-key.md)
-- [public-key](public-key.md)
-- [trusted-party](trusted-party.md)

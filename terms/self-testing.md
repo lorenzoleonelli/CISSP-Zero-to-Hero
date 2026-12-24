@@ -2,14 +2,11 @@
 term: Self testing
 slug: self-testing
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), testing within a system, device or process
-  during normal operation to detect misbehavior.
+summary: Testing within a system, device or process during normal operation to detect
+  misbehavior.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
-- testing
-- backup
-- device
-- process
 - normal-operation
 review_status: sourced_draft
 review_reasons: []
@@ -24,8 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/self_testing
 
 ## Related Terms
-- [testing](testing.md)
-- [backup](backup.md)
-- [device](device.md)
-- [process](process.md)
 - [normal-operation](normal-operation.md)

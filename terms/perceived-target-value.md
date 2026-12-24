@@ -2,17 +2,13 @@
 term: Perceived Target Value
 slug: perceived-target-value
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7864), measures the likelihood of attack using the
-  misuse vulnerability in an environment relative to vulnerable systems in other environments.
+summary: measures the likelihood of attack using the misuse vulnerability in an environment
+  relative to vulnerable systems in other environments.
+summary_source: NIST CSRC (NISTIR 7864)
 aliases: []
 related_terms:
-- measures
-- likelihood
-- attack
 - misuse
 - vulnerability
-- environment
-- accuracy
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,10 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/perceived_target_value
 
 ## Related Terms
-- [measures](measures.md)
-- [likelihood](likelihood.md)
-- [attack](attack.md)
 - [misuse](misuse.md)
 - [vulnerability](vulnerability.md)
-- [environment](environment.md)
-- [accuracy](accuracy.md)

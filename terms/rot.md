@@ -2,7 +2,8 @@
 term: RoT
 slug: rot
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8320), a starting point that is implicitly trusted.
+summary: A starting point that is implicitly trusted.
+summary_source: NIST CSRC (NISTIR 8320)
 aliases: []
 related_terms:
 - trusted

@@ -2,8 +2,9 @@
 term: adversity
 slug: adversity
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160v1r1), the conditions that can cause a loss
-  of assets (e.g., threats, attacks, vulnerabilities, hazards, disruptions, and exposures).
+summary: The conditions that can cause a loss of assets (e.g., threats, attacks, vulnerabilities,
+  hazards, disruptions, and exposures).
+summary_source: NIST CSRC (NIST SP 800-160v1r1)
 aliases: []
 related_terms: []
 review_status: needs_review

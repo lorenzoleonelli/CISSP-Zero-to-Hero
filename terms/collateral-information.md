@@ -2,15 +2,14 @@
 term: collateral information
 slug: collateral-information
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Other / Non-security term), /U.S. Government/ Information
-  that is classified but is not required to be protected by an SAP. (See: /U.S. Government/
-  classified.).'
+summary: '/U.S. Government/ Information that is classified but is not required to
+  be protected by an SAP. (See: /U.S. Government/ classified.)'
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases: []
 related_terms:
 - u
-- negative-control-security
-- information
 - classified
+- sap
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,6 +24,5 @@ sources:
 
 ## Related Terms
 - [u](u.md)
-- [negative-control-security](negative-control-security.md)
-- [information](information.md)
 - [classified](classified.md)
+- [sap](sap.md)

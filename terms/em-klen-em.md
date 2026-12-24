@@ -2,7 +2,8 @@
 term: <em>Klen</em>
 slug: em-klen-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38C), the bit length of the block cipher key.
+summary: The bit length of the block cipher key.
+summary_source: NIST CSRC (NIST SP 800-38C)
 aliases: []
 related_terms:
 - bit-length

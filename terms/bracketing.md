@@ -2,16 +2,15 @@
 term: Bracketing
 slug: bracketing
 manual_locked: false
-summary: Per Huntress, bracketing in cybersecurity is the practice of limiting access
-  to sensitive systems or data by granting permissions narrowly for only what’s needed,
-  and only for the time it’s needed. It’s like having just the right key for one door
-  instead of a master key for the whole building.
+summary: Bracketing in cybersecurity is the practice of limiting access to sensitive
+  systems or data by granting permissions narrowly for only what’s needed, and only
+  for the time it’s needed. It’s like having just the right key for one door instead
+  of a master key for the whole building.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - cybersecurity
-- access
 - sensitive
-- permissions
 - master-key
 review_status: sourced_draft
 review_reasons: []
@@ -27,7 +26,5 @@ sources:
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [access](access.md)
 - [sensitive](sensitive.md)
-- [permissions](permissions.md)
 - [master-key](master-key.md)

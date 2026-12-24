@@ -2,14 +2,12 @@
 term: operational integrity
 slug: operational-integrity
 manual_locked: false
-summary: Per IETF RFC 4949 (Informational / Cross-reference), synonym for "system
-  integrity"; this synonym emphasizes the actual performance of system functions rather
-  than just the ability to perform them.
+summary: Synonym for "system integrity"; this synonym emphasizes the actual performance
+  of system functions rather than just the ability to perform them.
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
-- reference
 - system-integrity
-- backup
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,6 +21,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [reference](reference.md)
 - [system-integrity](system-integrity.md)
-- [backup](backup.md)

@@ -2,26 +2,17 @@
 term: repudiation
 slug: repudiation
 manual_locked: false
-summary: 'Per IETF RFC 4949, 1. (I) Denial by a system entity that was involved in
-  an association (especially a communication association that transfers data) of having
-  participated in the relationship. (See: accountability, non-repudiation service.)
-  2. (I) A type of threat action whereby an entity deceives another by falsely denying
-  responsibility for an act. (See: deception.) Usage: This type of threat action includes
-  the following subtypes: - False denial of origin: Action whereby an originator denies
-  responsibility for sending data. - False denial of receipt: Action whereby a recipient
-  denies receiving and possessing data. 3. (O) /OSIRM/ "Denial by one of the entities
-  involved in a communication of having participated in all or part of the communication."
-  [I7498-2].'
+summary: 'Denial by a system entity that was involved in an association (especially
+  a communication association that transfers data) of having participated in the relationship.
+  (See: accountability, non-repudiation service.) 2.'
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
 - accountability
-- non-repudiation-service
 - deception
+- non-repudiation-service
 - system-entity
 - association
-- relationship
-- threat-action
-- entity
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -31,15 +22,20 @@ sources:
 ---
 
 ### IETF RFC 4949 — IETF RFC 4949
-> "1. (I) Denial by a system entity that was involved in an association (especially a communication association that transfers data) of having participated in the relationship. (See: accountability, non-repudiation service.) 2. (I) A type of threat action whereby an entity deceives another by falsely denying responsibility for an act. (See: deception.) Usage: This type of threat action includes the following subtypes: - False denial of origin: Action whereby an originator denies responsibility for sending data. - False denial of receipt: Action whereby a recipient denies receiving and possessing data. 3. (O) /OSIRM/ "Denial by one of the entities involved in a communication of having participated in all or part of the communication." [I7498-2]"
+> 1. (I) Denial by a system entity that was involved in an association (especially a communication association that transfers data) of having participated in the relationship. (See: accountability, non-repudiation service.)
+>
+> 2. (I) A type of threat action whereby an entity deceives another by falsely denying responsibility for an act. (See: deception.)
+>
+> Usage: This type of threat action includes the following subtypes:
+> - False denial of origin: Action whereby an originator denies responsibility for sending data.
+> - False denial of receipt: Action whereby a recipient denies receiving and possessing data.
+>
+> 3. (O) /OSIRM/ "Denial by one of the entities involved in a communication of having participated in all or part of the communication." [I7498-2]
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [accountability](accountability.md)
-- [non-repudiation-service](non-repudiation-service.md)
 - [deception](deception.md)
+- [non-repudiation-service](non-repudiation-service.md)
 - [system-entity](system-entity.md)
 - [association](association.md)
-- [relationship](relationship.md)
-- [threat-action](threat-action.md)
-- [entity](entity.md)

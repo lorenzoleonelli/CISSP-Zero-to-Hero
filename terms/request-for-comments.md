@@ -2,9 +2,9 @@
 term: Request for Comments
 slug: request-for-comments
 manual_locked: false
-summary: Per NIST CSRC (NIST TN 2060), a Request For Comments is a formal standards-track
-  document developed in working groups within the Internet Engineering Task Force
-  (IETF).
+summary: A Request For Comments is a formal standards-track document developed in
+  working groups within the Internet Engineering Task Force (IETF).
+summary_source: NIST CSRC (NIST TN 2060)
 aliases: []
 related_terms:
 - formal

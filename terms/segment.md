@@ -2,16 +2,13 @@
 term: Segment
 slug: segment
 manual_locked: false
-summary: Per SANS, segment is another name for TCP packets. Per NIST CSRC (NIST SP
-  800-38A), in the CFB mode, a sequence of bits whose length is a parameter that does
-  not exceed the block size.
+summary: Segment is another name for TCP packets.
+summary_source: SANS Glossary
 aliases:
 - Data Segment (Segment)
 - Data Segment
 related_terms:
-- sequence
-- parameter
-- block-size
+- transmission-control-protocol-tcp
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -40,6 +37,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/segment
 
 ## Related Terms
-- [sequence](sequence.md)
-- [parameter](parameter.md)
-- [block-size](block-size.md)
+- [transmission-control-protocol-tcp](transmission-control-protocol-tcp.md)

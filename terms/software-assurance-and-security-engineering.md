@@ -2,16 +2,13 @@
 term: Software Assurance and Security Engineering
 slug: software-assurance-and-security-engineering
 manual_locked: false
-summary: 'Per CISA, in the NICE Framework, cybersecurity work where a person: Develops
-  and writes/codes new (or modifies existing) computer applications, software, or
-  specialized utility programs following software assurance best practices.'
+summary: 'In the NICE Framework, cybersecurity work where a person: Develops and writes/codes
+  new (or modifies existing) computer applications, software, or specialized utility
+  programs following software assurance best practices.'
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - cybersecurity
-- person
-- computer
-- software
-- utility
 - software-assurance
 review_status: sourced_draft
 review_reasons: []
@@ -27,8 +24,4 @@ sources:
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [person](person.md)
-- [computer](computer.md)
-- [software](software.md)
-- [utility](utility.md)
 - [software-assurance](software-assurance.md)

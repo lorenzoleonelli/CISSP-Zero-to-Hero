@@ -2,12 +2,12 @@
 term: ERR
 slug: err
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8286), a risk register at the enterprise level that
-  contains normalized and aggregated inputs from subordinate organizations’ risk registers
-  and profiles.
-aliases: []
-related_terms:
-- register
+summary: A risk register at the enterprise level that contains normalized and aggregated
+  inputs from subordinate organizations’ risk registers and profiles.
+summary_source: NIST CSRC (NISTIR 8286)
+aliases:
+- Enterprise Risk Register
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,6 +19,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8286)
 > "A risk register at the enterprise level that contains normalized and aggregated inputs from subordinate organizations’ risk registers and profiles."
 > Link: https://csrc.nist.gov/glossary/term/err
-
-## Related Terms
-- [register](register.md)

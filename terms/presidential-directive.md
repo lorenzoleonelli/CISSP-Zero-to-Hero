@@ -2,9 +2,10 @@
 term: Presidential Directive
 slug: presidential-directive
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-175A), a form of an executive order issued by
-  the President of the United States with the advice and consent of the National Security
-  Council; also known as a Presidential Decision Directive (or PDD).
+summary: A form of an executive order issued by the President of the United States
+  with the advice and consent of the National Security Council; also known as a Presidential
+  Decision Directive (or PDD).
+summary_source: NIST CSRC (NIST SP 800-175A)
 aliases: []
 related_terms:
 - executive-order

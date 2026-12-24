@@ -2,11 +2,11 @@
 term: Cyber Security
 slug: cyber-security
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-30 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev.
-  4), the ability to protect or defend the use of cyberspace from cyber attacks.
+summary: The ability to protect or defend the use of cyberspace from cyber attacks.
+summary_source: NIST CSRC (NIST SP 800-30 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev.
+  4)
 aliases: []
-related_terms:
-- cyber
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-30 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4)
 > "The ability to protect or defend the use of cyberspace from cyber attacks."
 > Link: https://csrc.nist.gov/glossary/term/cyber_security
-
-## Related Terms
-- [cyber](cyber.md)

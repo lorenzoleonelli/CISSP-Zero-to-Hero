@@ -2,13 +2,11 @@
 term: Allowlisting
 slug: allowlisting
 manual_locked: false
-summary: Per Huntress, allowlisting is a security measure that permits only pre-approved
-  applications, users, or devices to access systems or networks.
+summary: Allowlisting is a security measure that permits only pre-approved applications,
+  users, or devices to access systems or networks.
+summary_source: Huntress Cybersecurity 101
 aliases: []
-related_terms:
-- negative-control-security
-- approved
-- access
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,8 +18,3 @@ sources:
 ### Huntress — Huntress Cybersecurity 101
 > "Allowlisting is a security measure that permits only pre-approved applications, users, or devices to access systems or networks."
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
-
-## Related Terms
-- [negative-control-security](negative-control-security.md)
-- [approved](approved.md)
-- [access](access.md)

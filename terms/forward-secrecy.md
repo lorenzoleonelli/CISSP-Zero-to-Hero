@@ -2,19 +2,15 @@
 term: forward secrecy
 slug: forward-secrecy
 manual_locked: false
-summary: 'Per NIST CSRC (NIST IR 8547), providing protection against the use of compromised
-  old keys that could be used to attack the newer derived keys still in use for integrity
-  and confidentiality protection. Per IETF RFC 4949 (Informational / Cross-reference),
-  see: perfect forward secrecy.'
+summary: Providing protection against the use of compromised old keys that could be
+  used to attack the newer derived keys still in use for integrity and confidentiality
+  protection.
+summary_source: NIST CSRC (NIST IR 8547)
 aliases: []
 related_terms:
 - perfect-forward-secrecy-pfs
-- protection
-- metadata-compromised
-- attack
 - integrity
 - confidentiality
-- reference
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -37,9 +33,5 @@ sources:
 
 ## Related Terms
 - [perfect-forward-secrecy-pfs](perfect-forward-secrecy-pfs.md)
-- [protection](protection.md)
-- [metadata-compromised](metadata-compromised.md)
-- [attack](attack.md)
 - [integrity](integrity.md)
 - [confidentiality](confidentiality.md)
-- [reference](reference.md)

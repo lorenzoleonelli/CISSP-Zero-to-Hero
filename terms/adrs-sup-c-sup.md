@@ -2,10 +2,10 @@
 term: ADRS<sup>C</sup>
 slug: adrs-sup-c-sup
 manual_locked: false
-summary: Per NIST CSRC (FIPS 205), compressed Address.
+summary: Compressed Address
+summary_source: NIST CSRC (FIPS 205)
 aliases: []
-related_terms:
-- address
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -17,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (FIPS 205)
 > "Compressed Address"
 > Link: https://csrc.nist.gov/glossary/term/adrs_c
-
-## Related Terms
-- [address](address.md)

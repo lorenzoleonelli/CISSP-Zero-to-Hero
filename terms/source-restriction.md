@@ -2,15 +2,16 @@
 term: Source Restriction
 slug: source-restriction
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7966), a restriction configured for an authorized key
-  that limits the IP addresses or host names from which login using the key may take
-  place. In some SSH implementations, source restrictions can be configured by using
-  a "from=" restriction in an authorized keys file.
+summary: A restriction configured for an authorized key that limits the IP addresses
+  or host names from which login using the key may take place. In some SSH implementations,
+  source restrictions can be configured by using a "from=" restriction in an authorized
+  keys file.
+summary_source: NIST CSRC (NISTIR 7966)
 aliases: []
 related_terms:
 - authorized-key
-- login
 - authorized-keys-file
+- fortezza-trademark
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,5 +26,5 @@ sources:
 
 ## Related Terms
 - [authorized-key](authorized-key.md)
-- [login](login.md)
 - [authorized-keys-file](authorized-keys-file.md)
+- [fortezza-trademark](fortezza-trademark.md)

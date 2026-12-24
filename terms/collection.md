@@ -2,18 +2,14 @@
 term: Collection
 slug: collection
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-86), the first phase of the computer and network
-  forensics process, which involves identifying, labeling, recording, and acquiring
-  data from the possible sources of relevant data, while following guidelines and
-  procedures that preserve the integrity of the data.
+summary: The first phase of the computer and network forensics process, which involves
+  identifying, labeling, recording, and acquiring data from the possible sources of
+  relevant data, while following guidelines and procedures that preserve the integrity
+  of the data.
+summary_source: NIST CSRC (NIST SP 800-86)
 aliases: []
 related_terms:
-- first
-- phase
-- computer
-- network
 - forensics
-- process
 - integrity
 review_status: sourced_draft
 review_reasons: []
@@ -28,10 +24,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/collection
 
 ## Related Terms
-- [first](first.md)
-- [phase](phase.md)
-- [computer](computer.md)
-- [network](network.md)
 - [forensics](forensics.md)
-- [process](process.md)
 - [integrity](integrity.md)

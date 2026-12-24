@@ -2,12 +2,12 @@
 term: Identity and Access Management Specialist
 slug: identity-and-access-management-specialist
 manual_locked: false
-summary: Per Huntress, identity and access management (IAM) specialists ensure that
-  only the right people have access to the right resources—at the right time.
+summary: Identity and access management (IAM) specialists ensure that only the right
+  people have access to the right resources—at the right time.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - identity-and-access-management
-- access
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,3 @@ sources:
 
 ## Related Terms
 - [identity-and-access-management](identity-and-access-management.md)
-- [access](access.md)

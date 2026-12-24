@@ -2,11 +2,11 @@
 term: <em>Cj</em>
 slug: em-cj-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38A), the jth ciphertext block.
+summary: The jth ciphertext block.
+summary_source: NIST CSRC (NIST SP 800-38A)
 aliases: []
 related_terms:
 - ciphertext
-- block
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,4 +21,3 @@ sources:
 
 ## Related Terms
 - [ciphertext](ciphertext.md)
-- [block](block.md)

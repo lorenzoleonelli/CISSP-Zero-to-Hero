@@ -2,11 +2,10 @@
 term: data flow control
 slug: data-flow-control
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015), see with information flow control.
+summary: Reference entry for data flow control.
+summary_source: ''
 aliases: []
-related_terms:
-- information
-- flow-control
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,7 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "See with information flow control."
 > Link: https://csrc.nist.gov/glossary/term/data_flow_control
-
-## Related Terms
-- [information](information.md)
-- [flow-control](flow-control.md)

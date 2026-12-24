@@ -2,20 +2,15 @@
 term: Zero Trust
 slug: zero-trust
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-207), a collection of concepts and ideas designed
-  to minimize uncertainty in enforcing accurate, least privilege per-request access
-  decisions in information systems and services in the face of a network viewed as
-  compromised.
-aliases: []
+summary: A collection of concepts and ideas designed to minimize uncertainty in enforcing
+  accurate, least privilege per-request access decisions in information systems and
+  services in the face of a network viewed as compromised.
+summary_source: NIST CSRC (NIST SP 800-207)
+aliases:
+- ZT
 related_terms:
-- collection
 - uncertainty
 - least-privilege
-- access
-- information
-- network
-- metadata-compromised
-- security-model
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -37,11 +32,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/zero_trust
 
 ## Related Terms
-- [collection](collection.md)
 - [uncertainty](uncertainty.md)
 - [least-privilege](least-privilege.md)
-- [access](access.md)
-- [information](information.md)
-- [network](network.md)
-- [metadata-compromised](metadata-compromised.md)
-- [security-model](security-model.md)

@@ -2,15 +2,14 @@
 term: Health Insurance Portability and Accountability Act (HIPAA)
 slug: health-insurance-portability-and-accountability-act-hipaa
 manual_locked: false
-summary: Per Huntress, a US federal law established in 1996, HIPAA mandates the protection
-  and confidential handling of people’s medical information.
+summary: A US federal law established in 1996, HIPAA mandates the protection and confidential
+  handling of people’s medical information.
+summary_source: Huntress Cybersecurity 101
 aliases:
 - Health Insurance Portability and Accountability Act
 - HIPAA
 related_terms:
-- hipaa
-- protection
-- information
+- health-insurance-portability-and-accountability-act
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,6 +23,4 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [hipaa](hipaa.md)
-- [protection](protection.md)
-- [information](information.md)
+- [health-insurance-portability-and-accountability-act](health-insurance-portability-and-accountability-act.md)

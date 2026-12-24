@@ -2,12 +2,11 @@
 term: Port Scanner
 slug: port-scanner
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-115), a program that can remotely determine which
-  ports on a system are open (e.g., whether systems allow connections through those
-  ports).
+summary: A program that can remotely determine which ports on a system are open (e.g.,
+  whether systems allow connections through those ports).
+summary_source: NIST CSRC (NIST SP 800-115)
 aliases: []
-related_terms:
-- backup
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,6 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-115)
 > "A program that can remotely determine which ports on a system are open (e.g., whether systems allow connections through those ports)."
 > Link: https://csrc.nist.gov/glossary/term/port_scanner
-
-## Related Terms
-- [backup](backup.md)

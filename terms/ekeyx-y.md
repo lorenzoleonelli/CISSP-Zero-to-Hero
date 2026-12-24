@@ -2,7 +2,8 @@
 term: EKEYx(Y)
 slug: ekeyx-y
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-20), encrypt Y with the key KEYx.
+summary: Encrypt Y with the key KEYx
+summary_source: NIST CSRC (NIST SP 800-20)
 aliases:
 - EKEYx
 - Y

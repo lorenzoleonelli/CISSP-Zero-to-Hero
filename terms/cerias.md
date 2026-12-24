@@ -2,17 +2,14 @@
 term: CERIAS
 slug: cerias
 manual_locked: false
-summary: Per IETF RFC 4949 (Other / Non-security term), purdue University's Center
-  for Education and Research in Information Assurance and Security, which includes
-  faculty from multiple schools and departments and takes a multidisciplinary approach
-  to security problems ranging from technical to ethical, legal, educational, communicational,
-  linguistic, and economic.
+summary: Purdue University's Center for Education and Research in Information Assurance
+  and Security, which includes faculty from multiple schools and departments and takes
+  a multidisciplinary approach to security problems ranging from technical to ethical,
+  legal, educational, communicational, linguistic, and economic.
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases: []
 related_terms:
-- negative-control-security
-- education
-- information-assurance
-- approach
+- information-assurance-ia
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,7 +23,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
-- [education](education.md)
-- [information-assurance](information-assurance.md)
-- [approach](approach.md)
+- [information-assurance-ia](information-assurance-ia.md)

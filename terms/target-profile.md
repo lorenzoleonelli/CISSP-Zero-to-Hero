@@ -2,14 +2,12 @@
 term: Target Profile
 slug: target-profile
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8183A Vol. 1, NISTIR 8183A Vol. 2, NISTIR 8183A Vol.
-  3), the desired outcome or ‘to be’ state of cybersecurity implementation.
+summary: the desired outcome or ‘to be’ state of cybersecurity implementation
+summary_source: NIST CSRC (NISTIR 8183A Vol. 1, NISTIR 8183A Vol. 2, NISTIR 8183A
+  Vol. 3)
 aliases: []
 related_terms:
-- outcome
-- state
 - cybersecurity
-- implementation
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -31,7 +29,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/target_profile
 
 ## Related Terms
-- [outcome](outcome.md)
-- [state](state.md)
 - [cybersecurity](cybersecurity.md)
-- [implementation](implementation.md)

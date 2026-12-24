@@ -2,15 +2,15 @@
 term: Mimikat
 slug: mimikat
 manual_locked: false
-summary: Per Huntress, mimikatz is a tool designed to extract sensitive authentication
-  credentials from Windows systems’ memory. Developed by Benjamin Delpy, it started
-  as a proof-of-concept to demonstrate vulnerabilities in Microsoft's authentication
-  protocols but quickly became an indispensable utility in the cybersecurity world.
+summary: Mimikatz is a tool designed to extract sensitive authentication credentials
+  from Windows systems’ memory. Developed by Benjamin Delpy, it started as a proof-of-concept
+  to demonstrate vulnerabilities in Microsoft's authentication protocols but quickly
+  became an indispensable utility in the cybersecurity world.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - sensitive
 - authentication
-- utility
 - cybersecurity
 review_status: sourced_draft
 review_reasons: []
@@ -27,5 +27,4 @@ sources:
 ## Related Terms
 - [sensitive](sensitive.md)
 - [authentication](authentication.md)
-- [utility](utility.md)
 - [cybersecurity](cybersecurity.md)

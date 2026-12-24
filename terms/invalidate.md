@@ -2,9 +2,9 @@
 term: Invalidate
 slug: invalidate
 manual_locked: false
-summary: Per NIST CSRC (FIPS 201-3), to render a credential or authenticator incapable
-  of being used for authentication by causing its authenticator output to no longer
-  be accepted by relying parties.
+summary: To render a credential or authenticator incapable of being used for authentication
+  by causing its authenticator output to no longer be accepted by relying parties.
+summary_source: NIST CSRC (FIPS 201-3)
 aliases: []
 related_terms:
 - credential

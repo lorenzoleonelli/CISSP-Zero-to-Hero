@@ -2,15 +2,13 @@
 term: red teaming
 slug: red-teaming
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), in the AI context, means a structured
-  testing effort, often adopting adversarial methods, to find flaws and vulnerabilities
-  in an AI system, including unforeseen or undesirable system behaviors or potential
-  risks associated with the misuse of the system.
+summary: In the AI context, means a structured testing effort, often adopting adversarial
+  methods, to find flaws and vulnerabilities in an AI system, including unforeseen
+  or undesirable system behaviors or potential risks associated with the misuse of
+  the system.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
-- context
-- testing
-- backup
 - misuse
 review_status: sourced_draft
 review_reasons: []
@@ -25,7 +23,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/red_teaming
 
 ## Related Terms
-- [context](context.md)
-- [testing](testing.md)
-- [backup](backup.md)
 - [misuse](misuse.md)

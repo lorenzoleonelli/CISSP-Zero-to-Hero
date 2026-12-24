@@ -2,20 +2,16 @@
 term: Rules of Engagement (ROE)
 slug: rules-of-engagement-roe
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-115), detailed guidelines and constraints regarding
-  the execution of information security testing. The ROE is established before the
-  start of a security test, and gives the test team authority to conduct defined activities
-  without the need for additional permissions.
+summary: Detailed guidelines and constraints regarding the execution of information
+  security testing. The ROE is established before the start of a security test, and
+  gives the test team authority to conduct defined activities without the need for
+  additional permissions.
+summary_source: NIST CSRC (NIST SP 800-115)
 aliases:
 - Rules of Engagement
 - ROE
 related_terms:
-- constraints
 - information-security-testing
-- negative-control-security
-- authority
-- activities
-- permissions
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -29,9 +25,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/rules_of_engagement
 
 ## Related Terms
-- [constraints](constraints.md)
 - [information-security-testing](information-security-testing.md)
-- [negative-control-security](negative-control-security.md)
-- [authority](authority.md)
-- [activities](activities.md)
-- [permissions](permissions.md)

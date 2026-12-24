@@ -2,11 +2,10 @@
 term: Randomized message
 slug: randomized-message
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-106), a message that has been modified using a
-  random value.
+summary: A message that has been modified using a random value.
+summary_source: NIST CSRC (NIST SP 800-106)
 aliases: []
 related_terms:
-- message
 - random-value
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/randomized_message
 
 ## Related Terms
-- [message](message.md)
 - [random-value](random-value.md)

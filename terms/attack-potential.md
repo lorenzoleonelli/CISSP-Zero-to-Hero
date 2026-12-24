@@ -2,16 +2,14 @@
 term: attack potential
 slug: attack-potential
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), the perceived likelihood
-  of success should an attack be launched, expressed in terms of the attacker''s ability
-  (i.e., expertise and resources) and motivation. (Compare: threat, risk.).'
+summary: 'The perceived likelihood of success should an attack be launched, expressed
+  in terms of the attacker''s ability (i.e., expertise and resources) and motivation.
+  (Compare: threat, risk.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - threat
 - risk
-- reference
-- likelihood
-- attack
 - attacker
 review_status: sourced_draft
 review_reasons: []
@@ -28,7 +26,4 @@ sources:
 ## Related Terms
 - [threat](threat.md)
 - [risk](risk.md)
-- [reference](reference.md)
-- [likelihood](likelihood.md)
-- [attack](attack.md)
 - [attacker](attacker.md)

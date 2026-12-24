@@ -2,9 +2,10 @@
 term: Basic Input/Output System (BIOS)
 slug: basic-input-output-system-bios
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-147), in this publication, refers collectively
-  to boot firmware based on the conventional BIOS, Extensible Firmware Interface (EFI),
-  and the Unified Extensible Firmware Interface (UEFI).
+summary: In this publication, refers collectively to boot firmware based on the conventional
+  BIOS, Extensible Firmware Interface (EFI), and the Unified Extensible Firmware Interface
+  (UEFI).
+summary_source: NIST CSRC (NIST SP 800-147)
 aliases:
 - Basic Input/Output System
 - BIOS

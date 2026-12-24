@@ -2,20 +2,13 @@
 term: Cyber Operations Planning
 slug: cyber-operations-planning
 manual_locked: false
-summary: 'Per CISA, in the NICE Framework, cybersecurity work where a person: Performs
-  in-depth joint targeting and cyber planning process. Gathers information and develops
-  detailed Operational Plans and Orders supporting requirements. Conducts strategic
-  and operational-level planning across the full range of operations for integrated
-  information and cyberspace operations.'
+summary: 'in the NICE Framework, cybersecurity work where a person: Performs in-depth
+  joint targeting and cyber planning process. Gathers information and develops detailed
+  Operational Plans and Orders supporting requirements.'
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - cybersecurity
-- person
-- depth
-- cyber
-- process
-- information
-- range
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,9 +23,3 @@ sources:
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [person](person.md)
-- [depth](depth.md)
-- [cyber](cyber.md)
-- [process](process.md)
-- [information](information.md)
-- [range](range.md)

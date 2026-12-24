@@ -2,25 +2,14 @@
 term: clear
 slug: clear
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-88r2), a method of sanitization that applies
-  logical techniques to sanitize data in all user-addressable storage locations for
-  protection against simple, non-invasive data recovery techniques using the same
-  interface that is available to the user. Typically applied through the standard
-  read and write commands to the storage device, such as by rewriting with a new value
-  or using a menu option to reset the device to the factory state, where rewriting
-  is not supported. Per IETF RFC 4949 (Deprecated usage), /verb/ Synonym for "erase".
-  [C4009] Deprecated Definition: IDOCs SHOULD NOT use the term with this definition;
-  that could be confused with "clear text" in which information is directly recoverable.'
+summary: A method of sanitization that applies logical techniques to sanitize data
+  in all user-addressable storage locations for protection against simple, non-invasive
+  data recovery techniques using the same interface that is available to the user.
+summary_source: NIST CSRC (NIST SP 800-88r2)
 aliases: []
 related_terms:
-- sanitization
 - sanitize
-- addressable
-- protection
 - data-recovery
-- interface
-- write
-- device
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -52,15 +41,11 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/clear
 
 ### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
-> "/verb/ Synonym for "erase". [C4009] Deprecated Definition: IDOCs SHOULD NOT use the term with this definition; that could be confused with "clear text" in which information is directly recoverable."
+> /verb/ Synonym for "erase". [C4009]
+>
+> Deprecated Definition: IDOCs SHOULD NOT use the term with this definition; that could be confused with "clear text" in which information is directly recoverable.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [sanitization](sanitization.md)
 - [sanitize](sanitize.md)
-- [addressable](addressable.md)
-- [protection](protection.md)
 - [data-recovery](data-recovery.md)
-- [interface](interface.md)
-- [write](write.md)
-- [device](device.md)

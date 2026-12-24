@@ -2,16 +2,9 @@
 term: Platform as a Service (PaaS)
 slug: platform-as-a-service-paas
 manual_locked: false
-summary: Per CISA, a cloud computing model where a third-party provider delivers hardware
-  and software tools to users over the internet. Per NIST CSRC (NIST SP 800-145),
-  the capability provided to the consumer is to deploy onto the cloud infrastructure
-  consumer-created or acquired applications created using programming languages, libraries,
-  services, and tools supported by the provider. The consumer does not manage or control
-  the underlying cloud infrastructure including network, servers, operating systems,
-  or storage, but has control over the deployed applications and possibly configuration
-  settings for the application-hosting environment. Per Huntress, platform-as-a-Service
-  (PaaS) is a complete cloud environment that includes everything developers need
-  to build, run and manage applications.
+summary: A cloud computing model where a third-party provider delivers hardware and
+  software tools to users over the internet.
+summary_source: CISA Glossary
 aliases:
 - Platform as a Service
 - PaaS
@@ -19,13 +12,7 @@ aliases:
 - Platform-as-a-Service
 related_terms:
 - cloud-computing
-- model
-- party
-- provider
 - hardware
-- software
-- internet
-- capability
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -55,10 +42,4 @@ sources:
 
 ## Related Terms
 - [cloud-computing](cloud-computing.md)
-- [model](model.md)
-- [party](party.md)
-- [provider](provider.md)
 - [hardware](hardware.md)
-- [software](software.md)
-- [internet](internet.md)
-- [capability](capability.md)

@@ -2,12 +2,11 @@
 term: Store a key or metadata
 slug: store-a-key-or-metadata
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), placing a key and/or metadata in storage
-  outside of a cryptographic module without retaining the original copy in the cryptographic
-  module.
+summary: Placing a key and/or metadata in storage outside of a cryptographic module
+  without retaining the original copy in the cryptographic module.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
-- metadata
 - cryptographic-module
 review_status: sourced_draft
 review_reasons: []
@@ -22,5 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/store_a_key_or_metadata
 
 ## Related Terms
-- [metadata](metadata.md)
 - [cryptographic-module](cryptographic-module.md)

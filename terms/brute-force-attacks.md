@@ -2,13 +2,12 @@
 term: Brute Force Attacks
 slug: brute-force-attacks
 manual_locked: false
-summary: Per Huntress, a brute force attack is a hacking method that relies on trial
-  and error to guess login credentials, or other sensitive information.
+summary: A brute force attack is a hacking method that relies on trial and error to
+  guess login credentials, or other sensitive information.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - brute-force-attack
-- error
-- login
 - sensitive-information
 review_status: sourced_draft
 review_reasons: []
@@ -24,6 +23,4 @@ sources:
 
 ## Related Terms
 - [brute-force-attack](brute-force-attack.md)
-- [error](error.md)
-- [login](login.md)
 - [sensitive-information](sensitive-information.md)

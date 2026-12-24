@@ -2,24 +2,22 @@
 term: IS
 slug: is
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-12 Rev. 1, NIST SP 800-128, NIST SP 800-137, NIST
-  SP 800-18 Rev. 1, NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39,
+summary: The protection of information and information systems from unauthorized access,
+  use, disclosure, disruption, modification, or destruction in order to provide confidentiality,
+  integrity, and availability.
+summary_source: NIST CSRC (NIST SP 800-12 Rev. 1, NIST SP 800-128, NIST SP 800-137,
+  NIST SP 800-18 Rev. 1, NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39,
   NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4, NIST SP 800-60 Vol. 1 Rev. 1, NIST
   SP 800-60 Vol. 2 Rev. 1, NIST SP 1800-25B, NIST SP 1800-26B, NIST SP 1800-27B, NIST
-  SP 1800-27C, NISTIR 7621 Rev. 1, NISTIR 8170, NIST SP 1800-10B), the protection
-  of information and information systems from unauthorized access, use, disclosure,
-  disruption, modification, or destruction in order to provide confidentiality, integrity,
-  and availability.
-aliases: []
+  SP 1800-27C, NISTIR 7621 Rev. 1, NISTIR 8170, NIST SP 1800-10B)
+aliases:
+- Information Security
+- Information System
 related_terms:
-- protection
-- information
 - unauthorized-access
 - disclosure
 - disruption
-- confidentiality
-- integrity
-- availability
+- central-intelligence-agency-cia
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -103,13 +101,13 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/is
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-128)
-> "A discrete set of information resources organized for the collection, processing, maintenance, use, sharing, dissemination, or disposition of information.
-[Note: Information systems also include specialized systems such as industrial/process controls systems, telephone switching and private branch exchange (PBX) systems, and environmental control systems.]"
+> A discrete set of information resources organized for the collection, processing, maintenance, use, sharing, dissemination, or disposition of information.
+> [Note: Information systems also include specialized systems such as industrial/process controls systems, telephone switching and private branch exchange (PBX) systems, and environmental control systems.]
 > Link: https://csrc.nist.gov/glossary/term/is
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
-> "A discrete set of information resources organized for the collection, processing, maintenance, use, sharing, dissemination, or disposition of information.
-Note: Information systems also include specialized systems such as industrial/process controls systems, telephone switching and private branch exchange (PBX) systems, and environmental control systems."
+> A discrete set of information resources organized for the collection, processing, maintenance, use, sharing, dissemination, or disposition of information.
+> Note: Information systems also include specialized systems such as industrial/process controls systems, telephone switching and private branch exchange (PBX) systems, and environmental control systems.
 > Link: https://csrc.nist.gov/glossary/term/is
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-161)
@@ -121,11 +119,7 @@ Note: Information systems also include specialized systems such as industrial/pr
 > Link: https://csrc.nist.gov/glossary/term/is
 
 ## Related Terms
-- [protection](protection.md)
-- [information](information.md)
 - [unauthorized-access](unauthorized-access.md)
 - [disclosure](disclosure.md)
 - [disruption](disruption.md)
-- [confidentiality](confidentiality.md)
-- [integrity](integrity.md)
-- [availability](availability.md)
+- [central-intelligence-agency-cia](central-intelligence-agency-cia.md)

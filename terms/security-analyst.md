@@ -2,17 +2,16 @@
 term: Security Analyst
 slug: security-analyst
 manual_locked: false
-summary: Per Huntress, a security analyst is a cybersecurity professional focused
-  on identifying, preventing, and responding to cyber threats. They safeguard systems,
-  networks, and sensitive organizational data by employing a mix of monitoring tools,
-  policies, and incident response techniques.
+summary: A security analyst is a cybersecurity professional focused on identifying,
+  preventing, and responding to cyber threats. They safeguard systems, networks, and
+  sensitive organizational data by employing a mix of monitoring tools, policies,
+  and incident response techniques.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - cybersecurity
-- cyber
 - sensitive
-- monitoring
-- incident-response
+- incident-handling
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,7 +26,5 @@ sources:
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [cyber](cyber.md)
 - [sensitive](sensitive.md)
-- [monitoring](monitoring.md)
-- [incident-response](incident-response.md)
+- [incident-handling](incident-handling.md)

@@ -2,12 +2,12 @@
 term: Fixed Dialing Numbers
 slug: fixed-dialing-numbers
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7250, NISTIR 7387), a set of phone numbers kept on
-  the SIM that the phone can call exclusively of any others (i.e., all other numbers
-  are disallowed).
+summary: a set of phone numbers kept on the SIM that the phone can call exclusively
+  of any others (i.e., all other numbers are disallowed).
+summary_source: NIST CSRC (NISTIR 7250, NISTIR 7387)
 aliases: []
 related_terms:
-- disallowed
+- sim
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,4 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/fixed_dialing_numbers
 
 ## Related Terms
-- [disallowed](disallowed.md)
+- [sim](sim.md)

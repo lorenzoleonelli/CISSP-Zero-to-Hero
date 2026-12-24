@@ -2,14 +2,13 @@
 term: Usability
 slug: usability
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), the extent to which
-  a product can be used by specified users to achieve specified goals with effectiveness,
-  efficiency, and satisfaction in a specified context of use.
+summary: The extent to which a product can be used by specified users to achieve specified
+  goals with effectiveness, efficiency, and satisfaction in a specified context of
+  use.
+summary_source: NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
 aliases: []
 related_terms:
-- product
 - effectiveness
-- satisfaction
 - context-of-use
 review_status: needs_review
 review_reasons:
@@ -46,7 +45,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/usability
 
 ## Related Terms
-- [product](product.md)
 - [effectiveness](effectiveness.md)
-- [satisfaction](satisfaction.md)
 - [context-of-use](context-of-use.md)

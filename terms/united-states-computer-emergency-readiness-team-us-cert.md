@@ -2,13 +2,13 @@
 term: United States Computer Emergency Readiness Team (US CERT)
 slug: united-states-computer-emergency-readiness-team-us-cert
 manual_locked: false
-summary: Per CISA, was an operational division of the U.S. Department of Homeland
-  Security's Cybersecurity and Infrastructure Security Agency (CISA).
+summary: Was an operational division of the U.S. Department of Homeland Security's
+  Cybersecurity and Infrastructure Security Agency (CISA).
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - department-of-homeland-security-dhs
 - cybersecurity
-- negative-control-security
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,4 +24,3 @@ sources:
 ## Related Terms
 - [department-of-homeland-security-dhs](department-of-homeland-security-dhs.md)
 - [cybersecurity](cybersecurity.md)
-- [negative-control-security](negative-control-security.md)

@@ -2,11 +2,12 @@
 term: 2TDEA
 slug: 2tdea
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4), two-key Triple Data Encryption
-  Algorithm specified in [NIST SP 800-67].
+summary: Two-key Triple Data Encryption Algorithm specified in [NIST SP 800-67].
+summary_source: NIST CSRC (NIST SP 800-57 Part 1 Rev. 4)
 aliases: []
 related_terms:
 - two-key-triple-data-encryption-algorithm
+- national-institute-of-standards-and-technology-nist
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,3 +22,4 @@ sources:
 
 ## Related Terms
 - [two-key-triple-data-encryption-algorithm](two-key-triple-data-encryption-algorithm.md)
+- [national-institute-of-standards-and-technology-nist](national-institute-of-standards-and-technology-nist.md)

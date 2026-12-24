@@ -2,26 +2,20 @@
 term: Individual Development Plan (IDP)
 slug: individual-development-plan-idp
 manual_locked: false
-summary: Per CISA, is a personalized, living document that maps an employee's career
-  goals, skill gaps, and professional growth strategies. It is an employee-driven
-  collaborative tool - not a performance evaluation - designed to align personal ambitions
-  with organizational needs. Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4),
-  the party in a federation transaction that creates an assertion for the subscriber
-  and transmits the assertion to the RP.
+summary: Is a personalized, living document that maps an employee's career goals,
+  skill gaps, and professional growth strategies. It is an employee-driven collaborative
+  tool - not a performance evaluation - designed to align personal ambitions with
+  organizational needs.
+summary_source: CISA Glossary
 aliases:
 - Individual Development Plan
 - IDP
 - Identity Provider (IdP)
 - Identity Provider
+- Credential Service Provider
 related_terms:
-- skill
+- credential-service-provider-csp
 - evaluation
-- party
-- federation-transaction
-- assertion
-- subscriber
-- trusted
-- entity
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -64,11 +58,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/identity_provider
 
 ## Related Terms
-- [skill](skill.md)
+- [credential-service-provider-csp](credential-service-provider-csp.md)
 - [evaluation](evaluation.md)
-- [party](party.md)
-- [federation-transaction](federation-transaction.md)
-- [assertion](assertion.md)
-- [subscriber](subscriber.md)
-- [trusted](trusted.md)
-- [entity](entity.md)

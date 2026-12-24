@@ -2,9 +2,11 @@
 term: KiB
 slug: kib
 manual_locked: false
-summary: Per NIST CSRC (NIST TN 2060), kibi Byte, Measuring Unit 2<sup>10</sup> Bytes
-  = 1024 Bytes.
-aliases: []
+summary: Kibi Byte, Measuring Unit 2<sup>10</sup> Bytes = 1024 Bytes
+summary_source: NIST CSRC (NIST TN 2060)
+aliases:
+- Kibi Byte
+- kibibyte
 related_terms: []
 review_status: needs_review
 review_reasons:

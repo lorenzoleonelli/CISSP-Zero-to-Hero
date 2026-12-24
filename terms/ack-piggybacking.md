@@ -2,8 +2,9 @@
 term: ACK Piggybacking
 slug: ack-piggybacking
 manual_locked: false
-summary: Per SANS, aCK piggybacking is the practice of sending an ACK inside another
-  packet going to the same destination.
+summary: ACK piggybacking is the practice of sending an ACK inside another packet
+  going to the same destination.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - packet

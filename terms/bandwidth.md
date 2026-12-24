@@ -2,18 +2,13 @@
 term: Bandwidth
 slug: bandwidth
 manual_locked: false
-summary: 'Per SANS, commonly used to mean the capacity of a communication channel
-  to pass data through the channel in a given amount of time. Usually expressed in
-  bits per second. Per IETF RFC 4949 (Informational / Cross-reference), the total
-  width of the frequency band that is available to or used by a communication channel;
-  usually expressed in Hertz (Hz). (RFC 3753) (Compare: channel capacity.).'
+summary: Commonly used to mean the capacity of a communication channel to pass data
+  through the channel in a given amount of time. Usually expressed in bits per second.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - channel-capacity
-- capacity
 - channel
-- reference
-- frequency
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -36,7 +31,4 @@ sources:
 
 ## Related Terms
 - [channel-capacity](channel-capacity.md)
-- [capacity](capacity.md)
 - [channel](channel.md)
-- [reference](reference.md)
-- [frequency](frequency.md)

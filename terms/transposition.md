@@ -2,13 +2,13 @@
 term: transposition
 slug: transposition
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), /cryptography/ A method
-  of encryption in which elements of the plain text retain their original form but
-  undergo some change in their sequential position. (Compare: substitution.).'
+summary: '/cryptography/ A method of encryption in which elements of the plain text
+  retain their original form but undergo some change in their sequential position.
+  (Compare: substitution.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - substitution
-- reference
 - cryptography
 - encryption
 - plain-text
@@ -26,7 +26,6 @@ sources:
 
 ## Related Terms
 - [substitution](substitution.md)
-- [reference](reference.md)
 - [cryptography](cryptography.md)
 - [encryption](encryption.md)
 - [plain-text](plain-text.md)

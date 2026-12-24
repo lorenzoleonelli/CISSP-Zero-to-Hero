@@ -2,18 +2,14 @@
 term: federation
 slug: federation
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1), a collection of realms (domains)
-  that have established trust among themselves. The level of trust may vary but typically
-  includes authentication and may include authorization.
+summary: A collection of realms (domains) that have established trust among themselves.
+  The level of trust may vary but typically includes authentication and may include
+  authorization.
+summary_source: NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1)
 aliases: []
 related_terms:
-- collection
-- trust
 - authentication
 - authorization
-- process
-- identity
-- authentication-information
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -63,10 +59,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/federation
 
 ## Related Terms
-- [collection](collection.md)
-- [trust](trust.md)
 - [authentication](authentication.md)
 - [authorization](authorization.md)
-- [process](process.md)
-- [identity](identity.md)
-- [authentication-information](authentication-information.md)

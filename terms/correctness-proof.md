@@ -2,21 +2,14 @@
 term: correctness proof
 slug: correctness-proof
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), formal technique used
-  to prove mathematically that a computer program satisfies its specified requirements.
-  Per IETF RFC 4949 (Informational / Cross-reference), a mathematical proof of consistency
-  between a specification for system security and the implementation of that specification.
-  (See: correctness, formal specification.).'
+summary: Formal technique used to prove mathematically that a computer program satisfies
+  its specified requirements.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
 - correctness
 - formal-specification
 - formal
-- technique
-- computer
-- reference
-- specification
-- backup
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -41,8 +34,3 @@ sources:
 - [correctness](correctness.md)
 - [formal-specification](formal-specification.md)
 - [formal](formal.md)
-- [technique](technique.md)
-- [computer](computer.md)
-- [reference](reference.md)
-- [specification](specification.md)
-- [backup](backup.md)

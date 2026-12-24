@@ -2,18 +2,14 @@
 term: Ping Sweep
 slug: ping-sweep
 manual_locked: false
-summary: 'Per SANS, an attack that sends ICMP echo requests ("pings") to a range of
-  IP addresses, with the goal of finding hosts that can be probed for vulnerabilities.
-  Per IETF RFC 4949 (Informational / Cross-reference), an attack that sends ICMP echo
-  requests ("pings") to a range of IP addresses, with the goal of finding hosts that
-  can be probed for vulnerabilities. (See: ping of death. Compare: port scan.).'
+summary: An attack that sends ICMP echo requests ("pings") to a range of IP addresses,
+  with the goal of finding hosts that can be probed for vulnerabilities.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - ping-of-death
 - port-scan
-- attack
-- range
-- reference
+- internet-control-message-protocol-icmp
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -37,6 +33,4 @@ sources:
 ## Related Terms
 - [ping-of-death](ping-of-death.md)
 - [port-scan](port-scan.md)
-- [attack](attack.md)
-- [range](range.md)
-- [reference](reference.md)
+- [internet-control-message-protocol-icmp](internet-control-message-protocol-icmp.md)

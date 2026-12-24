@@ -2,14 +2,11 @@
 term: SKEME
 slug: skeme
 manual_locked: false
-summary: Per IETF RFC 4949 (Informational / Cross-reference), a key-distribution protocol
-  from which features were adapted for IKE. [SKEME].
+summary: A key-distribution protocol from which features were adapted for IKE. [SKEME]
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
-- reference
-- distribution
-- protocol
-- features
+- internet-key-exchange-ike
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,7 +20,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [reference](reference.md)
-- [distribution](distribution.md)
-- [protocol](protocol.md)
-- [features](features.md)
+- [internet-key-exchange-ike](internet-key-exchange-ike.md)

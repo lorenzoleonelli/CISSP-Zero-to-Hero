@@ -2,15 +2,15 @@
 term: hierarchy of trust
 slug: hierarchy-of-trust
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Deprecated usage), synonym for "certification hierarchy".
-  Deprecated Term: IDOCs SHOULD NOT use this term; it mixes concepts in a potentially
-  misleading way. (See: certification hierarchy, trust, web of trust.).'
+summary: 'Synonym for "certification hierarchy". Deprecated Term: IDOCs SHOULD NOT
+  use this term; it mixes concepts in a potentially misleading way. (See: certification
+  hierarchy, trust, web of trust.)'
+summary_source: IETF RFC 4949 (Deprecated usage)
 aliases: []
 related_terms:
-- certification-hierarchy
 - trust
+- certification-hierarchy
 - web-of-trust
-- deprecated
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,11 +20,12 @@ sources:
 ---
 
 ### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
-> "Synonym for "certification hierarchy". Deprecated Term: IDOCs SHOULD NOT use this term; it mixes concepts in a potentially misleading way. (See: certification hierarchy, trust, web of trust.)"
+> Synonym for "certification hierarchy".
+>
+> Deprecated Term: IDOCs SHOULD NOT use this term; it mixes concepts in a potentially misleading way. (See: certification hierarchy, trust, web of trust.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [certification-hierarchy](certification-hierarchy.md)
 - [trust](trust.md)
+- [certification-hierarchy](certification-hierarchy.md)
 - [web-of-trust](web-of-trust.md)
-- [deprecated](deprecated.md)

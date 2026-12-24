@@ -2,8 +2,9 @@
 term: CBEFF Root Header
 slug: cbeff-root-header
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 6529-A), the CBEFF Standard Biometric Header that precedes
-  all others in a CBEFF nested structure.
+summary: The CBEFF Standard Biometric Header that precedes all others in a CBEFF nested
+  structure
+summary_source: NIST CSRC (NISTIR 6529-A)
 aliases: []
 related_terms:
 - biometric

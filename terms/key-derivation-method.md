@@ -2,19 +2,15 @@
 term: Key-derivation method
 slug: key-derivation-method
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56C Rev. 2), as used in this Recommendation, a
-  process that derives secret keying material from a shared secret. This Recommendation
-  specifies both one-step and two-step key-derivation methods.
-aliases: []
+summary: As used in this Recommendation, a process that derives secret keying material
+  from a shared secret. This Recommendation specifies both one-step and two-step key-derivation
+  methods.
+summary_source: NIST CSRC (NIST SP 800-56C Rev. 2)
+aliases:
+- KDM
 related_terms:
-- recommendation
-- process
 - secret-keying-material
 - shared-secret
-- keying-material
-- information
-- key-derivation-function
-- key-derivation-procedure
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -58,11 +54,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/key_derivation_method
 
 ## Related Terms
-- [recommendation](recommendation.md)
-- [process](process.md)
 - [secret-keying-material](secret-keying-material.md)
 - [shared-secret](shared-secret.md)
-- [keying-material](keying-material.md)
-- [information](information.md)
-- [key-derivation-function](key-derivation-function.md)
-- [key-derivation-procedure](key-derivation-procedure.md)

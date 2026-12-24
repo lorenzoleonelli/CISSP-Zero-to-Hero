@@ -2,16 +2,15 @@
 term: Attribute Value
 slug: attribute-value
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4), a complete statement that asserts an identity
-  attribute of a subscriber, independent of format. For example, for the attribute
-  “birthday,” a value could be “12/1/1980” or “December 1, 1980.”.
+summary: A complete statement that asserts an identity attribute of a subscriber,
+  independent of format. For example, for the attribute “birthday,” a value could
+  be “12/1/1980” or “December 1, 1980.”
+summary_source: NIST CSRC (NIST SP 800-63-4)
 aliases: []
 related_terms:
 - identity
 - attribute
 - subscriber
-- value
-- entity
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -43,5 +42,3 @@ sources:
 - [identity](identity.md)
 - [attribute](attribute.md)
 - [subscriber](subscriber.md)
-- [value](value.md)
-- [entity](entity.md)

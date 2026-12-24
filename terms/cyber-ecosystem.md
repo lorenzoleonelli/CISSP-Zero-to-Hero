@@ -2,21 +2,12 @@
 term: Cyber Ecosystem
 slug: cyber-ecosystem
 manual_locked: false
-summary: Per CISA, the interconnected information infrastructure of interactions among
-  persons, processes, data, and information and communications technologies, along
-  with the environment and conditions that influence those interactions. Per NIST
-  CSRC (NIST IR 8401), the aggregation and interactions of a variety of diverse participants
-  (such as private firms, non‐profits, governments, individuals, and processes) and
-  cyber devices (computers, software, and communications technologies).
+summary: The interconnected information infrastructure of interactions among persons,
+  processes, data, and information and communications technologies, along with the
+  environment and conditions that influence those interactions.
+summary_source: CISA Glossary
 aliases: []
-related_terms:
-- information
-- communications
-- environment
-- aggregation
-- individuals
-- cyber
-- software
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -36,12 +27,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST IR 8401)
 > "The aggregation and interactions of a variety of diverse participants (such as private firms, non‐profits, governments, individuals, and processes) and cyber devices (computers, software, and communications technologies)."
 > Link: https://csrc.nist.gov/glossary/term/cyber_ecosystem
-
-## Related Terms
-- [information](information.md)
-- [communications](communications.md)
-- [environment](environment.md)
-- [aggregation](aggregation.md)
-- [individuals](individuals.md)
-- [cyber](cyber.md)
-- [software](software.md)

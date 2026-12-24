@@ -2,15 +2,14 @@
 term: Adversarial AI
 slug: adversarial-ai
 manual_locked: false
-summary: Per Huntress, adversarial AI or adversarial machine learning (ML) looks to
-  ruin the performance of AI/ML systems by manipulating or misleading them. These
-  attacks on machine learning systems can occur at multiple stages across the model
-  development life cycle.
+summary: Adversarial AI or adversarial machine learning (ML) looks to ruin the performance
+  of AI/ML systems by manipulating or misleading them. These attacks on machine learning
+  systems can occur at multiple stages across the model development life cycle.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - adversarial-machine-learning
 - machine-learning
-- model
 - life-cycle
 review_status: sourced_draft
 review_reasons: []
@@ -27,5 +26,4 @@ sources:
 ## Related Terms
 - [adversarial-machine-learning](adversarial-machine-learning.md)
 - [machine-learning](machine-learning.md)
-- [model](model.md)
 - [life-cycle](life-cycle.md)

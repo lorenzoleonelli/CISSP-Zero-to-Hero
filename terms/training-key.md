@@ -2,11 +2,10 @@
 term: training key
 slug: training-key
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), key intended for use for
-  over-the-air or off-the-air training.
+summary: Key intended for use for over-the-air or off-the-air training.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
-related_terms:
-- training
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Key intended for use for over-the-air or off-the-air training."
 > Link: https://csrc.nist.gov/glossary/term/training_key
-
-## Related Terms
-- [training](training.md)

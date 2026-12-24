@@ -2,14 +2,12 @@
 term: file sharing services
 slug: file-sharing-services
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-47 Rev. 1), services that include but are not
-  limited to information sharing and access to information via web-based file sharing
-  or storage.
+summary: Services that include but are not limited to information sharing and access
+  to information via web-based file sharing or storage.
+summary_source: NIST CSRC (NIST SP 800-47 Rev. 1)
 aliases: []
 related_terms:
 - information-sharing
-- access
-- information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,5 +22,3 @@ sources:
 
 ## Related Terms
 - [information-sharing](information-sharing.md)
-- [access](access.md)
-- [information](information.md)

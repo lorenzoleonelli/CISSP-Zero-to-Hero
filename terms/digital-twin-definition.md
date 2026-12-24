@@ -2,14 +2,12 @@
 term: digital twin definition
 slug: digital-twin-definition
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8356), a machine-readable specification that describes
-  features that may be modeled for a particular type of real-world entity.
+summary: A machine-readable specification that describes features that may be modeled
+  for a particular type of real-world entity.
+summary_source: NIST CSRC (NIST IR 8356)
 aliases: []
 related_terms:
 - machine-readable
-- specification
-- features
-- entity
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,6 +22,3 @@ sources:
 
 ## Related Terms
 - [machine-readable](machine-readable.md)
-- [specification](specification.md)
-- [features](features.md)
-- [entity](entity.md)

@@ -2,13 +2,14 @@
 term: preauthorization
 slug: preauthorization
 manual_locked: false
-summary: Per IETF RFC 4949 (Normative / Defined term), /PKI/ A CAW feature that enables
-  certification requests to be automatically validated against data provided in advance
-  to the CA by an authorizing entity.
+summary: /PKI/ A CAW feature that enables certification requests to be automatically
+  validated against data provided in advance to the CA by an authorizing entity.
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - certification
-- entity
+- public-key-infrastructure-pki
+- caw
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,4 +24,5 @@ sources:
 
 ## Related Terms
 - [certification](certification.md)
-- [entity](entity.md)
+- [public-key-infrastructure-pki](public-key-infrastructure-pki.md)
+- [caw](caw.md)

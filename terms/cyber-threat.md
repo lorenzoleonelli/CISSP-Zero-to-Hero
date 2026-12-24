@@ -2,23 +2,18 @@
 term: Cyber Threat
 slug: cyber-threat
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-30B), any circumstance or event with the potential
-  to adversely impact organizational operations and assets, individuals, other organizations,
-  or the Nation through an information system via unauthorized access, destruction,
-  disclosure, or modification of information, and/or denial of service. Per Huntress,
-  a cyber threat is any shady move in cyberspace to damage, disrupt, steal, or get
-  unauthorized access to computer networks or systems. It’s any potential danger posed
-  by hackers, viruses, insider risks, or badly managed software that compromises security
-  controls.
-aliases: []
+summary: Any circumstance or event with the potential to adversely impact organizational
+  operations and assets, individuals, other organizations, or the Nation through an
+  information system via unauthorized access, destruction, disclosure, or modification
+  of information, and/or denial of service.
+summary_source: NIST CSRC (NIST SP 1800-30B)
+aliases:
+- threat
 related_terms:
-- event
 - impact
-- individuals
 - information-system
 - unauthorized-access
 - disclosure
-- information
 - denial-of-service
 review_status: needs_review
 review_reasons:
@@ -262,11 +257,8 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [event](event.md)
 - [impact](impact.md)
-- [individuals](individuals.md)
 - [information-system](information-system.md)
 - [unauthorized-access](unauthorized-access.md)
 - [disclosure](disclosure.md)
-- [information](information.md)
 - [denial-of-service](denial-of-service.md)

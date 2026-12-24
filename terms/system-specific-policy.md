@@ -2,14 +2,10 @@
 term: System-Specific Policy
 slug: system-specific-policy
 manual_locked: false
-summary: Per SANS, a System-specific policy is a policy written for a specific system
-  or device.
+summary: A System-specific policy is a policy written for a specific system or device.
+summary_source: SANS Glossary
 aliases: []
-related_terms:
-- policy
-- specific
-- backup
-- device
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,9 +17,3 @@ sources:
 ### SANS — SANS Glossary
 > "A System-specific policy is a policy written for a specific system or device."
 > Link: https://www.sans.org/security-resources/glossary-of-terms
-
-## Related Terms
-- [policy](policy.md)
-- [specific](specific.md)
-- [backup](backup.md)
-- [device](device.md)

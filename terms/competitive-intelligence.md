@@ -2,8 +2,9 @@
 term: Competitive Intelligence
 slug: competitive-intelligence
 manual_locked: false
-summary: Per SANS, competitive Intelligence is espionage using legal, or at least
-  not obviously illegal, means.
+summary: Competitive Intelligence is espionage using legal, or at least not obviously
+  illegal, means.
+summary_source: SANS Glossary
 aliases: []
 related_terms: []
 review_status: sourced_draft

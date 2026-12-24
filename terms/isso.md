@@ -2,17 +2,16 @@
 term: ISSO
 slug: isso
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-37 Rev. 1, NIST SP 800-53 Rev. 4), individual
-  with assigned responsibility for maintaining the appropriate operational security
-  posture for an information system or program.
-aliases: []
+summary: Individual with assigned responsibility for maintaining the appropriate operational
+  security posture for an information system or program.
+summary_source: NIST CSRC (NIST SP 800-37 Rev. 1, NIST SP 800-53 Rev. 4)
+aliases:
+- Information System Security Officer
+- Information Systems Security Officer
 related_terms:
-- individual
+- system-security-officer-sso
 - operational-security
 - information-system
-- system-security-officer-sso
-- saiso
-- owner
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -45,14 +44,11 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/isso
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-128)
-> "Individual assigned responsibility for maintaining the appropriate operational security posture for an information system or program.
-[Note: ISSO responsibility may be assigned by the senior agency information security officer, authorizing official, management official, or information system owner.]"
+> Individual assigned responsibility for maintaining the appropriate operational security posture for an information system or program.
+> [Note: ISSO responsibility may be assigned by the senior agency information security officer, authorizing official, management official, or information system owner.]
 > Link: https://csrc.nist.gov/glossary/term/isso
 
 ## Related Terms
-- [individual](individual.md)
+- [system-security-officer-sso](system-security-officer-sso.md)
 - [operational-security](operational-security.md)
 - [information-system](information-system.md)
-- [system-security-officer-sso](system-security-officer-sso.md)
-- [saiso](saiso.md)
-- [owner](owner.md)

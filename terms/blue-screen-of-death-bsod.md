@@ -2,19 +2,17 @@
 term: Blue Screen of Death (BSOD)
 slug: blue-screen-of-death-bsod
 manual_locked: false
-summary: Per Huntress, blue Screen of Death (BSOD) is a Windows system crash that
-  appears when a critical error forces the operating system to stop and restart, typically
-  caused by driver, hardware, or software failures.
+summary: Blue Screen of Death (BSOD) is a Windows system crash that appears when a
+  critical error forces the operating system to stop and restart, typically caused
+  by driver, hardware, or software failures
+summary_source: Huntress Cybersecurity 101
 aliases:
 - Blue Screen of Death
 - BSOD
 related_terms:
-- backup
 - critical
-- error
+- os
 - hardware
-- software
-- double-spend-attack
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -36,9 +34,6 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [backup](backup.md)
 - [critical](critical.md)
-- [error](error.md)
+- [os](os.md)
 - [hardware](hardware.md)
-- [software](software.md)
-- [double-spend-attack](double-spend-attack.md)

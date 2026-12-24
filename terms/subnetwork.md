@@ -2,21 +2,21 @@
 term: subnetwork
 slug: subnetwork
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), an OSI term for a system of
-  packet relays and connecting links that implement OSIRM layer 2 or 3 to provide
-  a communication service that interconnects attached end systems. Usually, the relays
-  are all of the same type (e.g., X.25 packet switches, or interface units in an IEEE
-  802.3 LAN). (See: gateway, internet, router.).'
+summary: An OSI term for a system of packet relays and connecting links that implement
+  OSIRM layer 2 or 3 to provide a communication service that interconnects attached
+  end systems. Usually, the relays are all of the same type (e.g., X.25 packet switches,
+  or interface units in an IEEE 802.3 LAN).
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - gateway
 - internet
 - router
-- backup
 - packet
+- osi
 - open-systems-interconnection-osi-reference-model-osirm
-- service
-- interface
+- institute-of-electrical-and-electronics-engineers-ieee
+- lan
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -33,8 +33,8 @@ sources:
 - [gateway](gateway.md)
 - [internet](internet.md)
 - [router](router.md)
-- [backup](backup.md)
 - [packet](packet.md)
+- [osi](osi.md)
 - [open-systems-interconnection-osi-reference-model-osirm](open-systems-interconnection-osi-reference-model-osirm.md)
-- [service](service.md)
-- [interface](interface.md)
+- [institute-of-electrical-and-electronics-engineers-ieee](institute-of-electrical-and-electronics-engineers-ieee.md)
+- [lan](lan.md)

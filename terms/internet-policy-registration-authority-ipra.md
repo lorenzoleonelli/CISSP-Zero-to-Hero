@@ -2,18 +2,17 @@
 term: Internet Policy Registration Authority (IPRA)
 slug: internet-policy-registration-authority-ipra
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), an X.509-compliant
-  CA that is the top CA of the Internet certification hierarchy operated under the
-  auspices of the ISOC [R1422]. (See: /PEM/ under "certification hierarchy".).'
+summary: 'An X.509-compliant CA that is the top CA of the Internet certification hierarchy
+  operated under the auspices of the ISOC [R1422]. (See: /PEM/ under "certification
+  hierarchy".)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases:
 - Internet Policy Registration Authority
 - IPRA
 related_terms:
-- reference
-- x-509
-- top-ca
-- internet
 - certification-hierarchy
+- internet-society-isoc
+- pem
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -35,8 +34,6 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [reference](reference.md)
-- [x-509](x-509.md)
-- [top-ca](top-ca.md)
-- [internet](internet.md)
 - [certification-hierarchy](certification-hierarchy.md)
+- [internet-society-isoc](internet-society-isoc.md)
+- [pem](pem.md)

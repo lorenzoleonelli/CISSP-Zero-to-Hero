@@ -2,16 +2,15 @@
 term: key-wrap algorithm
 slug: key-wrap-algorithm
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-38F), a deterministic, symmetric-key authenticated-encryption
-  algorithm that is intended for the protection of cryptographic keys. Consists of
-  two functions: authenticated encryption and authenticated decryption.'
+summary: 'A deterministic, symmetric-key authenticated-encryption algorithm that is
+  intended for the protection of cryptographic keys. Consists of two functions: authenticated
+  encryption and authenticated decryption.'
+summary_source: NIST CSRC (NIST SP 800-38F)
 aliases: []
 related_terms:
 - encryption
 - algorithm
-- protection
-- cryptographic
-- authenticated-encryption
+- ae
 - authenticated-decryption
 review_status: sourced_draft
 review_reasons: []
@@ -28,7 +27,5 @@ sources:
 ## Related Terms
 - [encryption](encryption.md)
 - [algorithm](algorithm.md)
-- [protection](protection.md)
-- [cryptographic](cryptographic.md)
-- [authenticated-encryption](authenticated-encryption.md)
+- [ae](ae.md)
 - [authenticated-decryption](authenticated-decryption.md)

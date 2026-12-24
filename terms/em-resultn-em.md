@@ -2,14 +2,13 @@
 term: <em>RESULTn</em>
 slug: em-resultn-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-20), block of data representing Plaintext n, if
-  encryption state, or Ciphertext n, if decryption state.
+summary: Block of data representing Plaintext n, if encryption state, or Ciphertext
+  n, if decryption state
+summary_source: NIST CSRC (NIST SP 800-20)
 aliases: []
 related_terms:
-- block
 - plaintext
 - encryption
-- state
 - ciphertext
 - decryption
 review_status: sourced_draft
@@ -25,9 +24,7 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/resultn
 
 ## Related Terms
-- [block](block.md)
 - [plaintext](plaintext.md)
 - [encryption](encryption.md)
-- [state](state.md)
 - [ciphertext](ciphertext.md)
 - [decryption](decryption.md)

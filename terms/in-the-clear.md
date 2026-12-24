@@ -2,12 +2,11 @@
 term: in the clear
 slug: in-the-clear
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), not encrypted. (See:
-  clear text.).'
+summary: 'Not encrypted. (See: clear text.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - clear-text
-- reference
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +21,3 @@ sources:
 
 ## Related Terms
 - [clear-text](clear-text.md)
-- [reference](reference.md)

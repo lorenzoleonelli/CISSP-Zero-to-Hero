@@ -2,11 +2,8 @@
 term: XML
 slug: xml
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7250, NISTIR 7387), a flexible text format designed
-  to describe data for electronic publishing. Per IETF RFC 4949 (Normative / Defined
-  term), a version of Standard Generalized Markup Language (ISO 8879) that separately
-  represents a document's content and its structure. XML was designed by W3C for use
-  on the World Wide Web.
+summary: a flexible text format designed to describe data for electronic publishing.
+summary_source: NIST CSRC (NISTIR 7250, NISTIR 7387)
 aliases:
 - Extensible Markup Language (XML)
 - Extensible Markup Language

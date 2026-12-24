@@ -2,8 +2,9 @@
 term: Persistence
 slug: persistence
 manual_locked: false
-summary: Per Huntress, persistence enables malware by letting the malware keep running—all
-  while the attacker stays undetected.
+summary: Persistence enables malware by letting the malware keep running—all while
+  the attacker stays undetected.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - malware

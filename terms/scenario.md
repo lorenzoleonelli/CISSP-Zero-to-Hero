@@ -2,15 +2,13 @@
 term: Scenario
 slug: scenario
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-84), a sequential, narrative account of a hypothetical
-  incident that provides the catalyst for the exercise and is intended to introduce
-  situations that will inspire responses and thus allow demonstration of the exercise
-  objectives.
+summary: A sequential, narrative account of a hypothetical incident that provides
+  the catalyst for the exercise and is intended to introduce situations that will
+  inspire responses and thus allow demonstration of the exercise objectives.
+summary_source: NIST CSRC (NIST SP 800-84)
 aliases: []
 related_terms:
-- account
-- incident
-- exercise
+- computer-security-incident
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,6 +22,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/scenario
 
 ## Related Terms
-- [account](account.md)
-- [incident](incident.md)
-- [exercise](exercise.md)
+- [computer-security-incident](computer-security-incident.md)

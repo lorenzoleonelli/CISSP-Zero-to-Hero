@@ -2,14 +2,13 @@
 term: threat scenario
 slug: threat-scenario
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160 Vol. 2, NIST SP 800-161, NISTIR 7622, NIST
-  SP 800-160 Vol. 2 Rev. 1, NIST SP 800-161r1-upd1), a set of discrete threat events,
-  associated with a specific threat source or multiple threat sources, partially ordered
-  in time.
+summary: A set of discrete threat events, associated with a specific threat source
+  or multiple threat sources, partially ordered in time.
+summary_source: NIST CSRC (NIST SP 800-160 Vol. 2, NIST SP 800-161, NISTIR 7622, NIST
+  SP 800-160 Vol. 2 Rev. 1, NIST SP 800-161r1-upd1)
 aliases: []
 related_terms:
 - threat
-- specific
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -33,4 +32,3 @@ sources:
 
 ## Related Terms
 - [threat](threat.md)
-- [specific](specific.md)

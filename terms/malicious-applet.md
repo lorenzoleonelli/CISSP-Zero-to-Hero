@@ -2,12 +2,12 @@
 term: Malicious Applet
 slug: malicious-applet
 manual_locked: false
-summary: Per CISA, a small application program that is automatically downloaded and
-  executed and that performs an unauthorized function on an information system.
+summary: A small application program that is automatically downloaded and executed
+  and that performs an unauthorized function on an information system.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - application-program
-- communicate-p-function
 - information-system
 review_status: sourced_draft
 review_reasons: []
@@ -23,5 +23,4 @@ sources:
 
 ## Related Terms
 - [application-program](application-program.md)
-- [communicate-p-function](communicate-p-function.md)
 - [information-system](information-system.md)

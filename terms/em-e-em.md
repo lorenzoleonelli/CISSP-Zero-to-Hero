@@ -2,14 +2,10 @@
 term: <em>e</em>
 slug: em-e-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-22 Rev. 1a), the original input string of zero
-  and one bits to be tested.
+summary: The original input string of zero and one bits to be tested.
+summary_source: NIST CSRC (NIST SP 800-22 Rev. 1a)
 aliases: []
-related_terms:
-- string
-- public
-- value
-- random-variable
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -36,9 +32,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "The expected value of a random variable."
 > Link: https://csrc.nist.gov/glossary/term/expected_value_of_random_value
-
-## Related Terms
-- [string](string.md)
-- [public](public.md)
-- [value](value.md)
-- [random-variable](random-variable.md)

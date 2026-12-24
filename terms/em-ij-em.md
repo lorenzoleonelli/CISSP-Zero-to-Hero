@@ -2,7 +2,8 @@
 term: <em>Ij</em>
 slug: em-ij-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38A), the jth input block.
+summary: The jth input block.
+summary_source: NIST CSRC (NIST SP 800-38A)
 aliases: []
 related_terms:
 - input-block

@@ -2,10 +2,10 @@
 term: Data Theft
 slug: data-theft
 manual_locked: false
-summary: Per CISA, the deliberate or intentional act of stealing of information.
+summary: The deliberate or intentional act of stealing of information.
+summary_source: CISA Glossary
 aliases: []
-related_terms:
-- information
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -17,6 +17,3 @@ sources:
 ### CISA — CISA Glossary
 > "The deliberate or intentional act of stealing of information."
 > Link: https://www.cisa.gov/
-
-## Related Terms
-- [information](information.md)

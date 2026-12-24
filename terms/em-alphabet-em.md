@@ -2,7 +2,8 @@
 term: <em>Alphabet</em>
 slug: em-alphabet-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-90B), a finite set of two or more symbols.
+summary: A finite set of two or more symbols.
+summary_source: NIST CSRC (NIST SP 800-90B)
 aliases: []
 related_terms: []
 review_status: sourced_draft

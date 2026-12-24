@@ -2,12 +2,12 @@
 term: cryptographic modernization
 slug: cryptographic-modernization
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2022), a DoD initiative to modernize the NSA-certified
-  cryptographic product inventory.
-aliases: []
+summary: A DoD initiative to modernize the NSA-certified cryptographic product inventory.
+summary_source: NIST CSRC (CNSSI 4009-2022)
+aliases:
+- cryptographic modernization initiative
 related_terms:
-- cryptographic
-- product
+- national-security-agency-nsa
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,5 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_modernization
 
 ## Related Terms
-- [cryptographic](cryptographic.md)
-- [product](product.md)
+- [national-security-agency-nsa](national-security-agency-nsa.md)

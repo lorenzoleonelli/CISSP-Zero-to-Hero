@@ -2,22 +2,19 @@
 term: Capability, Event Preparation Management
 slug: capability-event-preparation-management
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8011 Vol. 1), an ISCM capability that ensures that
-  procedures and resources are in place to respond to both routine and unexpected
-  events that can compromise security. The unexpected events include both actual attacks
-  and contingencies (natural disasters) like fires, floods, earthquakes, etc.
+summary: An ISCM capability that ensures that procedures and resources are in place
+  to respond to both routine and unexpected events that can compromise security. The
+  unexpected events include both actual attacks and contingencies (natural disasters)
+  like fires, floods, earthquakes, etc.
+summary_source: NIST CSRC (NISTIR 8011 Vol. 1)
 aliases: []
 related_terms:
-- iscm-capability
+- capability-iscm
 - compromise
-- negative-control-security
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- information-security-continuous-monitoring-iscm
+review_status: sourced_draft
+review_reasons: []
 sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NISTIR 8011 Vol. 1)
-  url: https://csrc.nist.gov/glossary/term/capability_event_preparation_management
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8011 Vol. 1)
   url: https://csrc.nist.gov/glossary/term/capability_event_preparation_management
@@ -27,11 +24,7 @@ sources:
 > "An ISCM capability that ensures that procedures and resources are in place to respond to both routine and unexpected events that can compromise security. The unexpected events include both actual attacks and contingencies (natural disasters) like fires, floods, earthquakes, etc."
 > Link: https://csrc.nist.gov/glossary/term/capability_event_preparation_management
 
-### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
-> "See Capability, Event Preparation Management."
-> Link: https://csrc.nist.gov/glossary/term/capability_event_preparation_management
-
 ## Related Terms
-- [iscm-capability](iscm-capability.md)
+- [capability-iscm](capability-iscm.md)
 - [compromise](compromise.md)
-- [negative-control-security](negative-control-security.md)
+- [information-security-continuous-monitoring-iscm](information-security-continuous-monitoring-iscm.md)

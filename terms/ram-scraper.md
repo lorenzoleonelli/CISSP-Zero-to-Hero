@@ -2,19 +2,16 @@
 term: RAM Scraper
 slug: ram-scraper
 manual_locked: false
-summary: Per Huntress, a RAM scraper, or Random Access Memory scraper, is a type of
-  malware designed to steal payment card data from a computer's memory before it gets
-  encrypted. These tools are often used by cybercriminals to target point-of-sale
-  (POS) systems, particularly in retail and hospitality settings.
+summary: A RAM scraper, or Random Access Memory scraper, is a type of malware designed
+  to steal payment card data from a computer's memory before it gets encrypted. These
+  tools are often used by cybercriminals to target point-of-sale (POS) systems, particularly
+  in retail and hospitality settings.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - random
-- access
 - malware
 - payment-card
-- computer
-- cybercriminals
-- target
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -29,9 +26,5 @@ sources:
 
 ## Related Terms
 - [random](random.md)
-- [access](access.md)
 - [malware](malware.md)
 - [payment-card](payment-card.md)
-- [computer](computer.md)
-- [cybercriminals](cybercriminals.md)
-- [target](target.md)

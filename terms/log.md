@@ -2,9 +2,9 @@
 term: Log
 slug: log
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-92, NIST SP 1800-25B, NIST SP 1800-26B, NIST SP
-  1800-10B), a record of the events occurring within an organization’s systems and
-  networks.
+summary: A record of the events occurring within an organization’s systems and networks.
+summary_source: NIST CSRC (NIST SP 800-92, NIST SP 1800-25B, NIST SP 1800-26B, NIST
+  SP 1800-10B)
 aliases: []
 related_terms: []
 review_status: sourced_draft

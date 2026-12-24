@@ -2,14 +2,13 @@
 term: Function as a Service (FaaS)
 slug: function-as-a-service-faas
 manual_locked: false
-summary: Per CISA, a cloud-computing service that allows customers to execute code
-  in response to events, without managing the complex infrastructure.
+summary: A cloud-computing service that allows customers to execute code in response
+  to events, without managing the complex infrastructure.
+summary_source: CISA Glossary
 aliases:
 - Function as a Service
 - FaaS
-related_terms:
-- service
-- response
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,7 +20,3 @@ sources:
 ### CISA — CISA Glossary
 > "A cloud-computing service that allows customers to execute code in response to events, without managing the complex infrastructure."
 > Link: https://www.cisa.gov/
-
-## Related Terms
-- [service](service.md)
-- [response](response.md)

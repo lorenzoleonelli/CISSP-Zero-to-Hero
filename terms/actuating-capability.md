@@ -2,8 +2,8 @@
 term: Actuating Capability
 slug: actuating-capability
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8228), the ability to change something in the physical
-  world.
+summary: The ability to change something in the physical world.
+summary_source: NIST CSRC (NISTIR 8228)
 aliases: []
 related_terms: []
 review_status: sourced_draft

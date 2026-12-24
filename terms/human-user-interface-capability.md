@@ -2,8 +2,8 @@
 term: Human User Interface Capability
 slug: human-user-interface-capability
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8228), the ability for an IoT device to communicate
-  directly with people.
+summary: The ability for an IoT device to communicate directly with people.
+summary_source: NIST CSRC (NISTIR 8228)
 aliases: []
 related_terms:
 - iot-device

@@ -2,18 +2,15 @@
 term: audit service
 slug: audit-service
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a security service
-  that records information needed to establish accountability for system events and
-  for the actions of system entities that cause them. (See: security audit.).'
+summary: 'A security service that records information needed to establish accountability
+  for system events and for the actions of system entities that cause them. (See:
+  security audit.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - security-audit
-- reference
 - security-service
-- records
-- information
 - accountability
-- backup
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,9 +25,5 @@ sources:
 
 ## Related Terms
 - [security-audit](security-audit.md)
-- [reference](reference.md)
 - [security-service](security-service.md)
-- [records](records.md)
-- [information](information.md)
 - [accountability](accountability.md)
-- [backup](backup.md)

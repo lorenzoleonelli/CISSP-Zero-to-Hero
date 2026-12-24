@@ -2,8 +2,8 @@
 term: <em>H(x)</em>
 slug: em-h-x-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-133), a cryptographic hash function with x as
-  an input.
+summary: A cryptographic hash function with x as an input.
+summary_source: NIST CSRC (NIST SP 800-133)
 aliases: []
 related_terms:
 - cryptographic-hash-function

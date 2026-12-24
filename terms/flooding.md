@@ -2,24 +2,16 @@
 term: Flooding
 slug: flooding
 manual_locked: false
-summary: 'Per SANS, an attack that attempts to cause a failure in (especially, in
-  the security of) a computer system or other data processing entity by providing
-  more input than the entity can process properly. Per NIST CSRC (CNSSI 4009-2015,
-  CNSSI 4009-2022), an attack that attempts to cause a failure in a system by providing
-  more input than the system can process properly. Per IETF RFC 4949, 1. (I) An attack
-  that attempts to cause a failure in a system by providing more input than the system
-  can process properly. (See: denial of service, fairness. Compare: jamming.) Tutorial:
-  Flooding uses "overload" as a type of "obstruction" intended to cause "disruption".
-  2. (I) The process of delivering data or control messages to every node of a network.
-  (RFC 3753).'
+summary: An attack that attempts to cause a failure in (especially, in the security
+  of) a computer system or other data processing entity by providing more input than
+  the entity can process properly.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
-- denial-of-service
 - fairness
 - jamming
-- attack
+- denial-of-service
 - failure
-- negative-control-security
 - computer-system
 - data-processing
 review_status: needs_review
@@ -53,15 +45,17 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/flooding
 
 ### IETF RFC 4949 — IETF RFC 4949
-> "1. (I) An attack that attempts to cause a failure in a system by providing more input than the system can process properly. (See: denial of service, fairness. Compare: jamming.) Tutorial: Flooding uses "overload" as a type of "obstruction" intended to cause "disruption". 2. (I) The process of delivering data or control messages to every node of a network. (RFC 3753)"
+> 1. (I) An attack that attempts to cause a failure in a system by providing more input than the system can process properly. (See: denial of service, fairness. Compare: jamming.)
+>
+> Tutorial: Flooding uses "overload" as a type of "obstruction" intended to cause "disruption".
+>
+> 2. (I) The process of delivering data or control messages to every node of a network. (RFC 3753)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [denial-of-service](denial-of-service.md)
 - [fairness](fairness.md)
 - [jamming](jamming.md)
-- [attack](attack.md)
+- [denial-of-service](denial-of-service.md)
 - [failure](failure.md)
-- [negative-control-security](negative-control-security.md)
 - [computer-system](computer-system.md)
 - [data-processing](data-processing.md)

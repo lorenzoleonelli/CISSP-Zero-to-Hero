@@ -2,14 +2,14 @@
 term: subaccount
 slug: subaccount
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), a COMSEC account that only
-  received key from, and only reports to, its parent account, never a Central Office
-  of Record.
+summary: A COMSEC account that only received key from, and only reports to, its parent
+  account, never a Central Office of Record.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
 - comsec-account
-- account
 - central-office-of-record
+- administrative-incident-comsec
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,5 +24,5 @@ sources:
 
 ## Related Terms
 - [comsec-account](comsec-account.md)
-- [account](account.md)
 - [central-office-of-record](central-office-of-record.md)
+- [administrative-incident-comsec](administrative-incident-comsec.md)

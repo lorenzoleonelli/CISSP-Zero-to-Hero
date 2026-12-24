@@ -2,10 +2,11 @@
 term: Compliance audit
 slug: compliance-audit
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-57 Part 2 Rev.1), a comprehensive review of an
-  organization's adherence to governing documents such as whether a Certification
-  Practice Statement satisfies the requirements of a Certificate Policy and whether
-  an organization adheres to its Certification Practice Statement.
+summary: A comprehensive review of an organization's adherence to governing documents
+  such as whether a Certification Practice Statement satisfies the requirements of
+  a Certificate Policy and whether an organization adheres to its Certification Practice
+  Statement.
+summary_source: NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
 aliases: []
 related_terms:
 - certification-practice-statement-cps

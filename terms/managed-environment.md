@@ -2,12 +2,11 @@
 term: Managed Environment
 slug: managed-environment
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-70 Rev. 4), environment comprising centrally managed
-  IT products, everything ranging from servers and printers to desktops, laptops,
-  smartphones, and tablets.
+summary: Environment comprising centrally managed IT products, everything ranging
+  from servers and printers to desktops, laptops, smartphones, and tablets.
+summary_source: NIST CSRC (NIST SP 800-70 Rev. 4)
 aliases: []
-related_terms:
-- environment
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,6 +33,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-70 Rev. 3)
 > "Environment comprising centrally managed IT products."
 > Link: https://csrc.nist.gov/glossary/term/managed_environment
-
-## Related Terms
-- [environment](environment.md)

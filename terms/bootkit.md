@@ -2,15 +2,13 @@
 term: Bootkit
 slug: bootkit
 manual_locked: false
-summary: Per Huntress, a bootkit is a type of malware designed to infect a computer’s
-  boot process and gain deep, persistent control before the operating system even
-  starts.
+summary: A bootkit is a type of malware designed to infect a computer’s boot process
+  and gain deep, persistent control before the operating system even starts.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - malware
-- computer
-- process
-- backup
+- os
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,6 +23,4 @@ sources:
 
 ## Related Terms
 - [malware](malware.md)
-- [computer](computer.md)
-- [process](process.md)
-- [backup](backup.md)
+- [os](os.md)

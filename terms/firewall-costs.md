@@ -2,19 +2,14 @@
 term: Firewall Costs
 slug: firewall-costs
 manual_locked: false
-summary: Per Huntress, the cost of a firewall varies significantly based on whether
-  it is software, hardware, or cloud-based, with additional expenses coming from subscription
-  fees, managed services, and the specific security features required.
+summary: The cost of a firewall varies significantly based on whether it is software,
+  hardware, or cloud-based, with additional expenses coming from subscription fees,
+  managed services, and the specific security features required.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - firewall
-- software
 - hardware
-- specific
-- negative-control-security
-- features
-- range
-- support
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -37,10 +32,4 @@ sources:
 
 ## Related Terms
 - [firewall](firewall.md)
-- [software](software.md)
 - [hardware](hardware.md)
-- [specific](specific.md)
-- [negative-control-security](negative-control-security.md)
-- [features](features.md)
-- [range](range.md)
-- [support](support.md)

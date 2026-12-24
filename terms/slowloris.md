@@ -2,14 +2,15 @@
 term: SlowLoris
 slug: slowloris
 manual_locked: false
-summary: Per CISA, an attack tool designed to take down a server by flooding it with
-  incomplete HTTP requests, without using much of bandwidth.
+summary: An attack tool designed to take down a server by flooding it with incomplete
+  HTTP requests, without using much of bandwidth
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- attack
 - server
 - flooding
 - bandwidth
+- hypertext-transfer-protocol-http
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,7 +24,7 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [attack](attack.md)
 - [server](server.md)
 - [flooding](flooding.md)
 - [bandwidth](bandwidth.md)
+- [hypertext-transfer-protocol-http](hypertext-transfer-protocol-http.md)

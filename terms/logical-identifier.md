@@ -2,16 +2,13 @@
 term: Logical Identifier
 slug: logical-identifier
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8259A), a device identifier that is expressed logically
-  by the device’s software. An example is a media access control (MAC) address assigned
-  to a network interface.
+summary: A device identifier that is expressed logically by the device’s software.
+  An example is a media access control (MAC) address assigned to a network interface.
+summary_source: NIST CSRC (NISTIR 8259A)
 aliases: []
 related_terms:
 - device-identifier
-- device
-- software
-- media-access-control-mac
-- address
+- mandatory-access-control-mac
 - network-interface
 review_status: sourced_draft
 review_reasons: []
@@ -27,8 +24,5 @@ sources:
 
 ## Related Terms
 - [device-identifier](device-identifier.md)
-- [device](device.md)
-- [software](software.md)
-- [media-access-control-mac](media-access-control-mac.md)
-- [address](address.md)
+- [mandatory-access-control-mac](mandatory-access-control-mac.md)
 - [network-interface](network-interface.md)

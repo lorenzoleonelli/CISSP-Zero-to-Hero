@@ -2,16 +2,17 @@
 term: AUC
 slug: auc
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), a measure of the ability of a classifier
-  to distinguish between classes in machine learning. A higher AUC means that a model
-  performs better when dis­tinguishing between the two classes. AUC measures the entire
-  two-dimensional area under the receiver operating characteristic (ROC) curve.
-aliases: []
+summary: A measure of the ability of a classifier to distinguish between classes in
+  machine learning. A higher AUC means that a model performs better when dis­tinguishing
+  between the two classes. AUC measures the entire two-dimensional area under the
+  receiver operating characteristic (ROC) curve.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
+aliases:
+- area under the curve
 related_terms:
 - machine-learning
-- model
-- measures
 - receiver-operating-characteristic
+- area-under-the-curve
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,6 +27,5 @@ sources:
 
 ## Related Terms
 - [machine-learning](machine-learning.md)
-- [model](model.md)
-- [measures](measures.md)
 - [receiver-operating-characteristic](receiver-operating-characteristic.md)
+- [area-under-the-curve](area-under-the-curve.md)

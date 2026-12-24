@@ -2,11 +2,10 @@
 term: INCITS
 slug: incits
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), see: "International Committee
-  for Information Technology Standardization" under "ANSI".'
+summary: Reference entry for INCITS.
+summary_source: ''
 aliases: []
-related_terms:
-- information-technology
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +17,3 @@ sources:
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
 > "See: "International Committee for Information Technology Standardization" under "ANSI"."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [information-technology](information-technology.md)

@@ -2,16 +2,15 @@
 term: Mobile Internet Key Exchange (MOBIKE)
 slug: mobile-internet-key-exchange-mobike
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-77 Rev. 1), a form of IKE supporting the use of
-  devices with multiple network interfaces that switch from one network to another
-  while IPsec is in use.
+summary: A form of IKE supporting the use of devices with multiple network interfaces
+  that switch from one network to another while IPsec is in use.
+summary_source: NIST CSRC (NIST SP 800-77 Rev. 1)
 aliases:
 - Mobile Internet Key Exchange
 - MOBIKE
 related_terms:
-- network
 - switch
-- internet-protocol-security-ipsec
+- internet-key-exchange-ike
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,6 +24,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/mobile_internet_key_exchange
 
 ## Related Terms
-- [network](network.md)
 - [switch](switch.md)
-- [internet-protocol-security-ipsec](internet-protocol-security-ipsec.md)
+- [internet-key-exchange-ike](internet-key-exchange-ike.md)

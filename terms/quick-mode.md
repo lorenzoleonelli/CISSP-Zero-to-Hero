@@ -2,10 +2,10 @@
 term: quick mode
 slug: quick-mode
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), see: /IKE/ under "mode".'
+summary: Reference entry for quick mode.
+summary_source: ''
 aliases: []
-related_terms:
-- reference
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -17,6 +17,3 @@ sources:
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "See: /IKE/ under "mode"."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [reference](reference.md)

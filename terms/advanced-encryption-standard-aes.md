@@ -2,23 +2,9 @@
 term: Advanced Encryption Standard (AES)
 slug: advanced-encryption-standard-aes
 manual_locked: false
-summary: 'Per SANS, an encryption standard being developed by NIST. Intended to specify
-  an unclassified, publicly-disclosed, symmetric encryption algorithm. Per NIST CSRC
-  (CNSSI 4009-2015, CNSSI 4009-2022), a U.S. Government-approved cryptographic algorithm
-  that can be used to protect electronic data. The AES algorithm is a symmetric block
-  cipher that can encrypt (encipher) and decrypt (decipher) information. Per IETF
-  RFC 4949 (Normative / Defined term), a U.S. Government standard [FP197] (the successor
-  to DES) that (a) specifies "the AES algorithm", which is a symmetric block cipher
-  that is based on Rijndael and uses key sizes of 128, 192, or 256 bits to operate
-  on a 128-bit block, and (b) states policy for using that algorithm to protect unclassified,
-  sensitive data. Tutorial: Rijndael was designed to handle additional block sizes
-  and key lengths that were not adopted in the AES. Rijndael was selected by NIST
-  through a public competition that was held to find a successor to the DEA; the other
-  finalists were MARS, RC6, Serpent, and Twofish. Per Huntress, the Advanced Encryption
-  Standard (AES) is a powerful encryption algorithm designed to protect sensitive
-  data through symmetric keys, ensuring confidentiality and integrity. Developed by
-  the U.S. National Institute of Standards and Technology (NIST) in 2001, it has become
-  the global standard for securing digital information.'
+summary: An encryption standard being developed by NIST. Intended to specify an unclassified,
+  publicly-disclosed, symmetric encryption algorithm.
+summary_source: SANS Glossary
 aliases:
 - Advanced Encryption Standard
 - AES
@@ -26,11 +12,7 @@ related_terms:
 - encryption
 - unclassified
 - symmetric-encryption-algorithm
-- approved
-- cryptographic-algorithm
-- algorithm
-- block-cipher
-- encrypt
+- national-institute-of-standards-and-technology-nist
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -75,7 +57,9 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/advanced_encryption_standard
 
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "A U.S. Government standard [FP197] (the successor to DES) that (a) specifies "the AES algorithm", which is a symmetric block cipher that is based on Rijndael and uses key sizes of 128, 192, or 256 bits to operate on a 128-bit block, and (b) states policy for using that algorithm to protect unclassified, sensitive data. Tutorial: Rijndael was designed to handle additional block sizes and key lengths that were not adopted in the AES. Rijndael was selected by NIST through a public competition that was held to find a successor to the DEA; the other finalists were MARS, RC6, Serpent, and Twofish."
+> A U.S. Government standard [FP197] (the successor to DES) that (a) specifies "the AES algorithm", which is a symmetric block cipher that is based on Rijndael and uses key sizes of 128, 192, or 256 bits to operate on a 128-bit block, and (b) states policy for using that algorithm to protect unclassified, sensitive data.
+>
+> Tutorial: Rijndael was designed to handle additional block sizes and key lengths that were not adopted in the AES. Rijndael was selected by NIST through a public competition that was held to find a successor to the DEA; the other finalists were MARS, RC6, Serpent, and Twofish.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
@@ -90,8 +74,4 @@ sources:
 - [encryption](encryption.md)
 - [unclassified](unclassified.md)
 - [symmetric-encryption-algorithm](symmetric-encryption-algorithm.md)
-- [approved](approved.md)
-- [cryptographic-algorithm](cryptographic-algorithm.md)
-- [algorithm](algorithm.md)
-- [block-cipher](block-cipher.md)
-- [encrypt](encrypt.md)
+- [national-institute-of-standards-and-technology-nist](national-institute-of-standards-and-technology-nist.md)

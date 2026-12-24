@@ -2,19 +2,16 @@
 term: certificate revocation tree
 slug: certificate-revocation-tree
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), a mechanism for distributing
-  notices of certificate revocations; uses a tree of hash results that is signed by
-  the tree''s issuer. Offers an alternative to issuing a CRL, but is not supported
-  in X.509. (See: certificate status responder.).'
+summary: 'A mechanism for distributing notices of certificate revocations; uses a
+  tree of hash results that is signed by the tree''s issuer. Offers an alternative
+  to issuing a CRL, but is not supported in X.509. (See: certificate status responder.)'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - certificate-status-responder
-- mechanism
 - certificate
-- results
 - issuer
-- hypothesis-alternative
-- x-509
+- certificate-revocation-list-crl
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -29,9 +26,6 @@ sources:
 
 ## Related Terms
 - [certificate-status-responder](certificate-status-responder.md)
-- [mechanism](mechanism.md)
 - [certificate](certificate.md)
-- [results](results.md)
 - [issuer](issuer.md)
-- [hypothesis-alternative](hypothesis-alternative.md)
-- [x-509](x-509.md)
+- [certificate-revocation-list-crl](certificate-revocation-list-crl.md)

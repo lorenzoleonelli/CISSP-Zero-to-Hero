@@ -2,14 +2,13 @@
 term: Algorithm security lifetime
 slug: algorithm-security-lifetime
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 3),
-  the estimated time period during which data protected by a specific cryptographic
+summary: The estimated time period during which data protected by a specific cryptographic
   algorithm remains secure.
+summary_source: NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev.
+  3)
 aliases: []
 related_terms:
-- specific
 - cryptographic-algorithm
-- metadata-compromised
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -31,6 +30,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/algorithm_security_lifetime
 
 ## Related Terms
-- [specific](specific.md)
 - [cryptographic-algorithm](cryptographic-algorithm.md)
-- [metadata-compromised](metadata-compromised.md)

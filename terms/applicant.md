@@ -2,19 +2,15 @@
 term: applicant
 slug: applicant
 manual_locked: false
-summary: Per NIST CSRC (FIPS 201-3), an individual applying for a <i>PIV Card</i>
-  or <i>derived PIV credential</i>. The applicant may be a current or prospective
-  federal hire, a federal employee, or a contractor.
+summary: An individual applying for a <i>PIV Card</i> or <i>derived PIV credential</i>.
+  The applicant may be a current or prospective federal hire, a federal employee,
+  or a contractor.
+summary_source: NIST CSRC (FIPS 201-3)
 aliases: []
 related_terms:
-- individual
 - piv-card
 - derived-piv-credential
-- subject
-- identity-proofing
-- enrollment
-- subscriber
-- ca
+- derived-personal-identity-verification-piv
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -92,11 +88,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/applicant
 
 ## Related Terms
-- [individual](individual.md)
 - [piv-card](piv-card.md)
 - [derived-piv-credential](derived-piv-credential.md)
-- [subject](subject.md)
-- [identity-proofing](identity-proofing.md)
-- [enrollment](enrollment.md)
-- [subscriber](subscriber.md)
-- [ca](ca.md)
+- [derived-personal-identity-verification-piv](derived-personal-identity-verification-piv.md)

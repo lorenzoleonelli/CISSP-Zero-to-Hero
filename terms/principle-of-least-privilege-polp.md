@@ -2,17 +2,15 @@
 term: Principle of Least Privilege (POLP)
 slug: principle-of-least-privilege-polp
 manual_locked: false
-summary: Per Huntress, the principle of least privilege is a cybersecurity approach
-  that gives users, programs, and even devices only the access they absolutely need
-  to do their job or function. No more, no less.
+summary: The principle of least privilege is a cybersecurity approach that gives users,
+  programs, and even devices only the access they absolutely need to do their job
+  or function. No more, no less.
+summary_source: Huntress Cybersecurity 101
 aliases:
 - Principle of Least Privilege
 - POLP
 related_terms:
 - cybersecurity
-- approach
-- access
-- communicate-p-function
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,6 +25,3 @@ sources:
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [approach](approach.md)
-- [access](access.md)
-- [communicate-p-function](communicate-p-function.md)

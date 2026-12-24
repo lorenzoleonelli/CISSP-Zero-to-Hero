@@ -2,11 +2,11 @@
 term: information management
 slug: information-management
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), the planning, budgeting,
-  manipulating, and controlling of information throughout its life cycle.
+summary: The planning, budgeting, manipulating, and controlling of information throughout
+  its life cycle.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
-- information
 - life-cycle
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/information_management
 
 ## Related Terms
-- [information](information.md)
 - [life-cycle](life-cycle.md)

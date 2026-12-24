@@ -2,12 +2,12 @@
 term: Field Device
 slug: field-device
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3), equipment that is
-  connected to the field side on an ICS. Types of field devices include RTUs, PLCs,
-  actuators, sensors, HMIs, and associated communications.
+summary: Equipment that is connected to the field side on an ICS. Types of field devices
+  include RTUs, PLCs, actuators, sensors, HMIs, and associated communications.
+summary_source: NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3)
 aliases: []
 related_terms:
-- communications
+- ics
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,4 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/field_device
 
 ## Related Terms
-- [communications](communications.md)
+- [ics](ics.md)

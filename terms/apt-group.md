@@ -2,14 +2,15 @@
 term: APT Group
 slug: apt-group
 manual_locked: false
-summary: Per Huntress, aPT group is a highly organized cyber threat actor that executes
-  persistent, stealthy attacks—using techniques like custom malware and zero-day exploits—to
-  infiltrate systems and steal data or disrupt operations undetected.
+summary: APT group is a highly organized cyber threat actor that executes persistent,
+  stealthy attacks—using techniques like custom malware and zero-day exploits—to infiltrate
+  systems and steal data or disrupt operations undetected.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - cyber-threat
-- actor
 - malware
+- advanced-persistent-threat
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,5 +25,5 @@ sources:
 
 ## Related Terms
 - [cyber-threat](cyber-threat.md)
-- [actor](actor.md)
 - [malware](malware.md)
+- [advanced-persistent-threat](advanced-persistent-threat.md)

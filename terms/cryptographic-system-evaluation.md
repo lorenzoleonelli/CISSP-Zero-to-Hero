@@ -2,13 +2,12 @@
 term: cryptographic system evaluation
 slug: cryptographic-system-evaluation
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), process of determining
-  vulnerabilities of a cryptographic system and recommending countermeasures.
+summary: Process of determining vulnerabilities of a cryptographic system and recommending
+  countermeasures.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
-- process
 - cryptographic-system
-- countermeasures
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_system_evaluation
 
 ## Related Terms
-- [process](process.md)
 - [cryptographic-system](cryptographic-system.md)
-- [countermeasures](countermeasures.md)

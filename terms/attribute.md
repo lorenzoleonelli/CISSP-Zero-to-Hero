@@ -2,23 +2,13 @@
 term: attribute
 slug: attribute
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-188), characteristic or property of an entity
-  that can be used to describe its state, appearance, or other aspect. Per IETF RFC
-  4949 (Normative / Defined term), information of a particular type concerning an
-  identifiable system entity or object. An "attribute type" is the component of an
-  attribute that indicates the class of information given by the attribute; and an
-  "attribute value" is a particular instance of the class of information indicated
-  by an attribute type. (See: attribute certificate.).'
-aliases: []
+summary: Characteristic or property of an entity that can be used to describe its
+  state, appearance, or other aspect.
+summary_source: NIST CSRC (NIST SP 800-188)
+aliases:
+- Key attribute
 related_terms:
 - attribute-certificate
-- entity
-- state
-- aspect
-- information
-- system-entity
-- object
-- fckms-component-component
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -104,10 +94,3 @@ sources:
 
 ## Related Terms
 - [attribute-certificate](attribute-certificate.md)
-- [entity](entity.md)
-- [state](state.md)
-- [aspect](aspect.md)
-- [information](information.md)
-- [system-entity](system-entity.md)
-- [object](object.md)
-- [fckms-component-component](fckms-component-component.md)

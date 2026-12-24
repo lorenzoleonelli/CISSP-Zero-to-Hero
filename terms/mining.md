@@ -2,12 +2,11 @@
 term: Mining
 slug: mining
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8202), the data structure where the data is hashed
-  and combined until there is a singular root hash that represents the entire structure.
+summary: The data structure where the data is hashed and combined until there is a
+  singular root hash that represents the entire structure.
+summary_source: NIST CSRC (NISTIR 8202)
 aliases: []
-related_terms:
-- hashed
-- proof-of-work-consensus-model
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -27,7 +26,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "The act of solving a puzzle within a proof of work consensus model."
 > Link: https://csrc.nist.gov/glossary/term/mining
-
-## Related Terms
-- [hashed](hashed.md)
-- [proof-of-work-consensus-model](proof-of-work-consensus-model.md)

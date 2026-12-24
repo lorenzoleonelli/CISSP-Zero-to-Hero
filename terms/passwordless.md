@@ -2,14 +2,14 @@
 term: Passwordless
 slug: passwordless
 manual_locked: false
-summary: Per CISA, an authentication method in which a user can log in to a computer
-  system without the entering a password or any other knowledge-based secret.
+summary: An authentication method in which a user can log in to a computer system
+  without the entering a password or any other knowledge-based secret
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - authentication
 - computer-system
 - password
-- knowledge
 - secret
 review_status: sourced_draft
 review_reasons: []
@@ -27,5 +27,4 @@ sources:
 - [authentication](authentication.md)
 - [computer-system](computer-system.md)
 - [password](password.md)
-- [knowledge](knowledge.md)
 - [secret](secret.md)

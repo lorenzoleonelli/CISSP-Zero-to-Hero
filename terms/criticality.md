@@ -2,19 +2,15 @@
 term: criticality
 slug: criticality
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160v1r1), degree of impact that a requirement,
-  module, error, fault, failure, or other item has on the development or operation
-  of a system.
-aliases: []
+summary: Degree of impact that a requirement, module, error, fault, failure, or other
+  item has on the development or operation of a system.
+summary_source: NIST CSRC (NIST SP 800-160v1r1)
+aliases:
+- criticality level
 related_terms:
 - impact
-- module
-- error
+- cryptographic-module
 - failure
-- operation
-- backup
-- information
-- information-system
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -53,10 +49,5 @@ sources:
 
 ## Related Terms
 - [impact](impact.md)
-- [module](module.md)
-- [error](error.md)
+- [cryptographic-module](cryptographic-module.md)
 - [failure](failure.md)
-- [operation](operation.md)
-- [backup](backup.md)
-- [information](information.md)
-- [information-system](information-system.md)

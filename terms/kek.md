@@ -2,11 +2,14 @@
 term: KEK
 slug: kek
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-88r2), a cryptographic key that is used for the
-  encryption or decryption of other keys to provide confidentiality protection for
-  those keys. Also known as a key-wrapping key. Per IETF RFC 4949 (Informational /
-  Cross-reference), see: key-encrypting key. (Compare: KAK.).'
+summary: A cryptographic key that is used for the encryption or decryption of other
+  keys to provide confidentiality protection for those keys. Also known as a key-wrapping
+  key.
+summary_source: NIST CSRC (NIST SP 800-88r2)
 aliases:
+- Key Encryption Key
+- Key Exchange Key
+- key-encryption key
 - key-encrypting key (KEK)
 - key-encrypting key
 related_terms:
@@ -15,9 +18,7 @@ related_terms:
 - encryption
 - decryption
 - confidentiality
-- protection
 - key-wrapping-key
-- reference
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -58,6 +59,4 @@ sources:
 - [encryption](encryption.md)
 - [decryption](decryption.md)
 - [confidentiality](confidentiality.md)
-- [protection](protection.md)
 - [key-wrapping-key](key-wrapping-key.md)
-- [reference](reference.md)

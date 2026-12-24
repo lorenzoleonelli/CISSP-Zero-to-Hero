@@ -2,12 +2,11 @@
 term: Hardware-Enabled Security
 slug: hardware-enabled-security
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8320), security with its basis in the hardware platform.
+summary: Security with its basis in the hardware platform.
+summary_source: NIST CSRC (NISTIR 8320)
 aliases: []
 related_terms:
-- negative-control-security
 - hardware
-- platform
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,6 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/hardware_enabled_security
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
 - [hardware](hardware.md)
-- [platform](platform.md)

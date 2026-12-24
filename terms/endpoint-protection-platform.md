@@ -2,16 +2,13 @@
 term: Endpoint Protection Platform
 slug: endpoint-protection-platform
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-128), safeguards implemented through software
-  to protect end-user machines such as workstations and laptops against attack (e.g.,
-  antivirus, antispyware, antiadware, personal firewalls, host-based intrusion detection
-  and prevention systems, etc.).
-aliases: []
+summary: Safeguards implemented through software to protect end-user machines such
+  as workstations and laptops against attack (e.g., antivirus, antispyware, antiadware,
+  personal firewalls, host-based intrusion detection and prevention systems, etc.).
+summary_source: NIST CSRC (NIST SP 800-128)
+aliases:
+- EPP
 related_terms:
-- safeguards
-- software
-- attack
-- antivirus-av
 - personal-firewalls
 - intrusion-detection
 - prevention
@@ -28,10 +25,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/endpoint_protection_platform
 
 ## Related Terms
-- [safeguards](safeguards.md)
-- [software](software.md)
-- [attack](attack.md)
-- [antivirus-av](antivirus-av.md)
 - [personal-firewalls](personal-firewalls.md)
 - [intrusion-detection](intrusion-detection.md)
 - [prevention](prevention.md)

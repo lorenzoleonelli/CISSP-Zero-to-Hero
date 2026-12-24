@@ -2,13 +2,13 @@
 term: Customization
 slug: customization
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-113), the ability to control the appearance of
-  the SSL VPN Web pages that the users see when they first access the VPN.
+summary: The ability to control the appearance of the SSL VPN Web pages that the users
+  see when they first access the VPN.
+summary_source: NIST CSRC (NIST SP 800-113)
 aliases: []
 related_terms:
-- ssl-vpn
-- first
-- access
+- secure-sockets-layer-ssl
+- virtual-private-network-vpn
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/customization
 
 ## Related Terms
-- [ssl-vpn](ssl-vpn.md)
-- [first](first.md)
-- [access](access.md)
+- [secure-sockets-layer-ssl](secure-sockets-layer-ssl.md)
+- [virtual-private-network-vpn](virtual-private-network-vpn.md)

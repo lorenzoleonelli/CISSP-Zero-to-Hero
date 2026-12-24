@@ -2,50 +2,16 @@
 term: UDP
 slug: udp
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), see: User Datagram
-  Protocol.'
-aliases:
-- User Datagram Protocol (UDP)
-- User Datagram Protocol
+redirect_to: user-datagram-protocol-udp
+summary: A communications protocol that, like TCP, runs on top of IP networks. Unlike
+  TCP/IP, UDP/IP provides very few error recovery services, offering instead a direct
+  way to send and receive datagrams over an IP network. It's used primarily for broadcasting
+  messages over a network.
+summary_source: SANS Glossary
+aliases: []
 related_terms:
-- reference
-- internet-standard
-- protocol
-- sequence
-- computer
-- computer-network
-- application
-- transaction
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
-sources:
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
+- user-datagram-protocol-udp
+review_status: redirect
 ---
 
-## Summary
-Per IETF RFC 4949 (Informational / Cross-reference), see: User Datagram Protocol.
-
-## Authoritative Sources
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "See: User Datagram Protocol."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "An Internet Standard, Transport-Layer protocol (RFC 768) that delivers a sequence of datagrams from one computer to another in a computer network. (See: UPD flood.) Tutorial: UDP assumes that IP is the underlying protocol. UDP enables application programs to send transaction-oriented data to other programs with minimal protocol mechanism. UDP does not provide reliable delivery, flow control, sequencing, or other end- to-end service guarantees that TCP does."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [reference](reference.md)
-- [internet-standard](internet-standard.md)
-- [protocol](protocol.md)
-- [sequence](sequence.md)
-- [computer](computer.md)
-- [computer-network](computer-network.md)
-- [application](application.md)
-- [transaction](transaction.md)
+This term is covered in [User Datagram Protocol (UDP)](user-datagram-protocol-udp.md).

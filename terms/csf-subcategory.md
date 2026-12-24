@@ -2,15 +2,12 @@
 term: CSF Subcategory
 slug: csf-subcategory
 manual_locked: false
-summary: Per NIST CSRC (NIST Cybersecurity Framework 2.0), a group of more specific
-  outcomes of technical and management cybersecurity activities that comprise a CSF
-  Category.
+summary: A group of more specific outcomes of technical and management cybersecurity
+  activities that comprise a CSF Category.
+summary_source: NIST CSRC (NIST Cybersecurity Framework 2.0)
 aliases: []
 related_terms:
 - cybersecurity
-- group
-- specific
-- activities
 - csf-category
 review_status: sourced_draft
 review_reasons: []
@@ -26,7 +23,4 @@ sources:
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [group](group.md)
-- [specific](specific.md)
-- [activities](activities.md)
 - [csf-category](csf-category.md)

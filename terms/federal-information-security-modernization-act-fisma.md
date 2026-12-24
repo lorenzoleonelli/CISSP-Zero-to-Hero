@@ -2,8 +2,9 @@
 term: Federal Information Security Modernization Act (FISMA)
 slug: federal-information-security-modernization-act-fisma
 manual_locked: false
-summary: Per CISA, a U.S. law that requires federal agencies to develop, document,
-  and implement information security programs to protect government information systems.
+summary: A U.S. law that requires federal agencies to develop, document, and implement
+  information security programs to protect government information systems.
+summary_source: CISA Glossary
 aliases:
 - Federal Information Security Modernization Act
 - FISMA
@@ -11,10 +12,6 @@ aliases:
 - Federal Information Security Management Act
 related_terms:
 - information-security
-- information
-- federal-information-security-management-act-fisma
-- mitigate
-- cybersecurity
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -37,7 +34,3 @@ sources:
 
 ## Related Terms
 - [information-security](information-security.md)
-- [information](information.md)
-- [federal-information-security-management-act-fisma](federal-information-security-management-act-fisma.md)
-- [mitigate](mitigate.md)
-- [cybersecurity](cybersecurity.md)

@@ -2,18 +2,15 @@
 term: passive wiretapping
 slug: passive-wiretapping
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a wiretapping attack
-  that attempts only to observe a communication flow and gain knowledge of the data
-  it contains, but does not alter or otherwise affect that flow. (See: wiretapping.
-  Compare: passive attack, active wiretapping.).'
+summary: 'A wiretapping attack that attempts only to observe a communication flow
+  and gain knowledge of the data it contains, but does not alter or otherwise affect
+  that flow. (See: wiretapping. Compare: passive attack, active wiretapping.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - wiretapping
 - passive-attack
 - active-wiretapping
-- reference
-- attack
-- knowledge
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,6 +27,3 @@ sources:
 - [wiretapping](wiretapping.md)
 - [passive-attack](passive-attack.md)
 - [active-wiretapping](active-wiretapping.md)
-- [reference](reference.md)
-- [attack](attack.md)
-- [knowledge](knowledge.md)

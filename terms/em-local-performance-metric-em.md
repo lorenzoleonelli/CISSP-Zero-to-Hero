@@ -2,8 +2,8 @@
 term: <em>Local performance metric</em>
 slug: em-local-performance-metric-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-90B), for a predictor, the length of the longest
-  run of correct predictions.
+summary: For a predictor, the length of the longest run of correct predictions
+summary_source: NIST CSRC (NIST SP 800-90B)
 aliases: []
 related_terms: []
 review_status: sourced_draft

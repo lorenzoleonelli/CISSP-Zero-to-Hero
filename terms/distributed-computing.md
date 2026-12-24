@@ -2,15 +2,13 @@
 term: distributed computing
 slug: distributed-computing
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a technique that disperses
-  a single, logically related set of tasks among a group of geographically separate
-  yet cooperating computers. (See: distributed attack.).'
+summary: 'A technique that disperses a single, logically related set of tasks among
+  a group of geographically separate yet cooperating computers. (See: distributed
+  attack.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - distributed-attack
-- reference
-- technique
-- group
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,6 +23,3 @@ sources:
 
 ## Related Terms
 - [distributed-attack](distributed-attack.md)
-- [reference](reference.md)
-- [technique](technique.md)
-- [group](group.md)

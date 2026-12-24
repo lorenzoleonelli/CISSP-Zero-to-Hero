@@ -2,12 +2,10 @@
 term: Reciprocal Agreement
 slug: reciprocal-agreement
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-34 Rev. 1), an agreement that allows two organizations
-  to back up each other.
+summary: An agreement that allows two organizations to back up each other.
+summary_source: NIST CSRC (NIST SP 800-34 Rev. 1)
 aliases: []
-related_terms:
-- agreement
-- back-up
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-34 Rev. 1)
 > "An agreement that allows two organizations to back up each other."
 > Link: https://csrc.nist.gov/glossary/term/reciprocal_agreement
-
-## Related Terms
-- [agreement](agreement.md)
-- [back-up](back-up.md)

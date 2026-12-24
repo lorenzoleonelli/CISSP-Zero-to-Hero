@@ -2,20 +2,15 @@
 term: link encryption
 slug: link-encryption
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), stepwise (link-by-link)
-  protection of data that flows between two points in a network, provided by encrypting
-  data separately on each network link, i.e., by encrypting data when it leaves a
-  host or subnetwork relay and decrypting when it arrives at the next host or relay.
-  Each link may use a different key or even a different algorithm. [R1455] (Compare:
-  end-to-end encryption.).'
+summary: Stepwise (link-by-link) protection of data that flows between two points
+  in a network, provided by encrypting data separately on each network link, i.e.,
+  by encrypting data when it leaves a host or subnetwork relay and decrypting when
+  it arrives at the next host or relay.
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - end-to-end-encryption
-- reference
-- protection
-- network
 - subnetwork
-- algorithm
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,8 +25,4 @@ sources:
 
 ## Related Terms
 - [end-to-end-encryption](end-to-end-encryption.md)
-- [reference](reference.md)
-- [protection](protection.md)
-- [network](network.md)
 - [subnetwork](subnetwork.md)
-- [algorithm](algorithm.md)

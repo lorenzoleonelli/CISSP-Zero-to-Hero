@@ -2,21 +2,11 @@
 term: Cybersecurity Risk
 slug: cybersecurity-risk
 manual_locked: false
-summary: Per NIST CSRC (NIST CSWP 50), an effect of uncertainty on or within information
-  and technology. Cybersecurity risks relate to the loss of confidentiality, integrity,
-  or availability of information, data, or information (or control) systems and reflect
-  the potential adverse impacts to organizational operations (i.e., mission, functions,
-  image, or reputation) and assets, individuals, other organizations, and the Nation.
+summary: An effect of uncertainty on or within information and technology.
+summary_source: NIST CSRC (NIST CSWP 50)
 aliases: []
 related_terms:
 - uncertainty
-- information
-- cybersecurity
-- confidentiality
-- integrity
-- availability
-- mission
-- image
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -39,10 +29,3 @@ sources:
 
 ## Related Terms
 - [uncertainty](uncertainty.md)
-- [information](information.md)
-- [cybersecurity](cybersecurity.md)
-- [confidentiality](confidentiality.md)
-- [integrity](integrity.md)
-- [availability](availability.md)
-- [mission](mission.md)
-- [image](image.md)

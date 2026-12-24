@@ -2,20 +2,14 @@
 term: boundary protection device
 slug: boundary-protection-device
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4), a device with appropriate
-  mechanisms that: (i) facilitates the adjudication of different interconnected system
-  security policies (e.g., controlling the flow of information into or out of an interconnected
-  system); and/or (ii) provides information system boundary protection.'
+summary: 'A device with appropriate mechanisms that: (i) facilitates the adjudication
+  of different interconnected system security policies (e.g., controlling the flow
+  of information into or out of an interconnected system); and/or (ii) provides information
+  system boundary protection.'
+summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4)
 aliases: []
 related_terms:
-- device
-- mechanisms
-- backup
-- negative-control-security
-- information
 - information-system-boundary
-- protection
-- gateway
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -37,11 +31,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/boundary_protection_device
 
 ## Related Terms
-- [device](device.md)
-- [mechanisms](mechanisms.md)
-- [backup](backup.md)
-- [negative-control-security](negative-control-security.md)
-- [information](information.md)
 - [information-system-boundary](information-system-boundary.md)
-- [protection](protection.md)
-- [gateway](gateway.md)

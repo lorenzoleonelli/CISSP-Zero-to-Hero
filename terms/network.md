@@ -2,23 +2,12 @@
 term: network
 slug: network
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), an open communications
-  medium, typically the internet, used to transport messages between the claimant
-  and other parties. Unless otherwise stated, networks are assumed to be open and
-  subject to active (e.g., impersonation, session hijacking) and passive (e.g., eavesdropping)
-  attacks at any point between the parties (e.g., claimant, verifier, CSP, RP). Per
-  IETF RFC 4949 (Informational / Cross-reference), an information system comprised
-  of a collection of interconnected nodes. (See: computer network.).'
+summary: An open communications medium, typically the internet, used to transport
+  messages between the claimant and other parties.
+summary_source: NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
 aliases: []
 related_terms:
 - computer-network
-- communications
-- internet
-- claimant
-- subject
-- session-hijacking
-- eavesdropping
-- verifier
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -91,10 +80,3 @@ sources:
 
 ## Related Terms
 - [computer-network](computer-network.md)
-- [communications](communications.md)
-- [internet](internet.md)
-- [claimant](claimant.md)
-- [subject](subject.md)
-- [session-hijacking](session-hijacking.md)
-- [eavesdropping](eavesdropping.md)
-- [verifier](verifier.md)

@@ -2,18 +2,14 @@
 term: MA
 slug: ma
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3), any act that either
-  prevents the failure or malfunction of equipment or restores its operating capability.
-aliases: []
+summary: Any act that either prevents the failure or malfunction of equipment or restores
+  its operating capability.
+summary_source: NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3)
+aliases:
+- maintenance
+- Major Application
 related_terms:
 - failure
-- capability
-- process
-- token
-- issuance
-- application
-- negative-control-security
-- misuse
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -50,10 +46,3 @@ sources:
 
 ## Related Terms
 - [failure](failure.md)
-- [capability](capability.md)
-- [process](process.md)
-- [token](token.md)
-- [issuance](issuance.md)
-- [application](application.md)
-- [negative-control-security](negative-control-security.md)
-- [misuse](misuse.md)

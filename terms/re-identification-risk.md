@@ -2,14 +2,11 @@
 term: re-identification risk
 slug: re-identification-risk
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-188), the likelihood that a third party can re-identify
-  data subjects in a de-identified dataset.
+summary: The likelihood that a third party can re-identify data subjects in a de-identified
+  dataset.
+summary_source: NIST CSRC (NIST SP 800-188)
 aliases: []
-related_terms:
-- likelihood
-- party
-- identify
-- records
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -29,9 +26,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8053)
 > "the risk that de-identified records can be re-identified. Re-identification risk is typically reported as the percentage of records in a dataset that can be re-identified."
 > Link: https://csrc.nist.gov/glossary/term/re_identification_risk
-
-## Related Terms
-- [likelihood](likelihood.md)
-- [party](party.md)
-- [identify](identify.md)
-- [records](records.md)

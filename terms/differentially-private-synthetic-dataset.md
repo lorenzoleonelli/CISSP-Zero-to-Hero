@@ -2,12 +2,12 @@
 term: differentially private synthetic dataset
 slug: differentially-private-synthetic-dataset
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-226), a synthetic dataset that is produced by
-  mechanisms that satisfy differential privacy.
+summary: A synthetic dataset that is produced by mechanisms that satisfy differential
+  privacy.
+summary_source: NIST CSRC (NIST SP 800-226)
 aliases: []
 related_terms:
 - synthetic-dataset
-- mechanisms
 - differential-privacy
 review_status: sourced_draft
 review_reasons: []
@@ -23,5 +23,4 @@ sources:
 
 ## Related Terms
 - [synthetic-dataset](synthetic-dataset.md)
-- [mechanisms](mechanisms.md)
 - [differential-privacy](differential-privacy.md)

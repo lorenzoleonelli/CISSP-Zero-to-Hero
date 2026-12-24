@@ -2,8 +2,9 @@
 term: re-identification precision
 slug: re-identification-precision
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-188), the ratio of correct re-identifications
-  to the sum of correct and incorrect apparent re-identifications.
+summary: The ratio of correct re-identifications to the sum of correct and incorrect
+  apparent re-identifications.
+summary_source: NIST CSRC (NIST SP 800-188)
 aliases: []
 related_terms:
 - correct-re-identifications

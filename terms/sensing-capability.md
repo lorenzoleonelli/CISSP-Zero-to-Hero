@@ -2,12 +2,11 @@
 term: Sensing Capability
 slug: sensing-capability
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8228), the ability to provide an observation of an
-  aspect of the physical world in the form of measurement data.
+summary: The ability to provide an observation of an aspect of the physical world
+  in the form of measurement data.
+summary_source: NIST CSRC (NISTIR 8228)
 aliases: []
-related_terms:
-- aspect
-- measurement
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8228)
 > "The ability to provide an observation of an aspect of the physical world in the form of measurement data."
 > Link: https://csrc.nist.gov/glossary/term/sensing_capability
-
-## Related Terms
-- [aspect](aspect.md)
-- [measurement](measurement.md)

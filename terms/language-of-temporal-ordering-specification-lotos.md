@@ -2,15 +2,16 @@
 term: Language of Temporal Ordering Specification (LOTOS)
 slug: language-of-temporal-ordering-specification-lotos
 manual_locked: false
-summary: Per IETF RFC 4949 (Normative / Defined term), a language (ISO 8807-1990)
-  for formal specification of computer network protocols; describes the order in which
-  events occur.
+summary: A language (ISO 8807-1990) for formal specification of computer network protocols;
+  describes the order in which events occur.
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases:
 - Language of Temporal Ordering Specification
 - LOTOS
 related_terms:
 - formal-specification
 - computer-network
+- information-security-officer
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,3 +35,4 @@ sources:
 ## Related Terms
 - [formal-specification](formal-specification.md)
 - [computer-network](computer-network.md)
+- [information-security-officer](information-security-officer.md)

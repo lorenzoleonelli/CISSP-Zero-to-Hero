@@ -2,13 +2,11 @@
 term: indirect identifier
 slug: indirect-identifier
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8053), information that can be used to identify an
-  individual through association with other information.
+summary: information that can be used to identify an individual through association
+  with other information
+summary_source: NIST CSRC (NISTIR 8053)
 aliases: []
 related_terms:
-- information
-- identify
-- individual
 - association
 review_status: sourced_draft
 review_reasons: []
@@ -23,7 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/indirect_identifier
 
 ## Related Terms
-- [information](information.md)
-- [identify](identify.md)
-- [individual](individual.md)
 - [association](association.md)

@@ -2,15 +2,13 @@
 term: Primitive
 slug: primitive
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2), a low-level cryptographic algorithm
-  that is used as a basic building block for higher-level cryptographic operations
-  or schemes.
+summary: A low-level cryptographic algorithm that is used as a basic building block
+  for higher-level cryptographic operations or schemes.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2)
 aliases: []
 related_terms:
-- cryptographic-algorithm
-- block
-- cryptographic
 - cryptographic-primitive
+- cryptographic-algorithm
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -39,7 +37,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/primitive
 
 ## Related Terms
-- [cryptographic-algorithm](cryptographic-algorithm.md)
-- [block](block.md)
-- [cryptographic](cryptographic.md)
 - [cryptographic-primitive](cryptographic-primitive.md)
+- [cryptographic-algorithm](cryptographic-algorithm.md)

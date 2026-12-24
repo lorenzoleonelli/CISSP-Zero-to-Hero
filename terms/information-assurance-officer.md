@@ -2,18 +2,19 @@
 term: Information Assurance Officer
 slug: information-assurance-officer
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2015), see information systems security officer
-  (ISSO). Note: DoDI 8500.01 has transitioned from the term information assurance
-  (IA) to the term cybersecurity. This could potentially impact IA related terms.
-  Rationale: Term is deprecated in favor of ISSO.'
-aliases: []
+summary: 'See information systems security officer (ISSO). Note: DoDI 8500.01 has
+  transitioned from the term information assurance (IA) to the term cybersecurity.
+  This could potentially impact IA related terms. Rationale: Term is deprecated in
+  favor of ISSO.'
+summary_source: NIST CSRC (CNSSI 4009-2015)
+aliases:
+- IAO
 related_terms:
-- information-security-infosec
+- system-security-officer-sso
 - information-assurance-ia
 - cybersecurity
 - impact
-- rationale
-- deprecated
+- information-system-security-officer
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,9 +28,8 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/information_assurance_officer
 
 ## Related Terms
-- [information-security-infosec](information-security-infosec.md)
+- [system-security-officer-sso](system-security-officer-sso.md)
 - [information-assurance-ia](information-assurance-ia.md)
 - [cybersecurity](cybersecurity.md)
 - [impact](impact.md)
-- [rationale](rationale.md)
-- [deprecated](deprecated.md)
+- [information-system-security-officer](information-system-security-officer.md)

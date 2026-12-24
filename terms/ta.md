@@ -2,19 +2,23 @@
 term: TA
 slug: ta
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-32), entity authorized to act as a representative
-  of an Agency in confirming Subscriber identification during the registration process.
-  Trusted Agents do not have automated interfaces with Certification Authorities.
-aliases: []
+summary: Entity authorized to act as a representative of an Agency in confirming Subscriber
+  identification during the registration process. Trusted Agents do not have automated
+  interfaces with Certification Authorities.
+summary_source: NIST CSRC (NIST SP 800-32)
+aliases:
+- Template Attack
+- Traffic Analysis
+- Transmitter Address
+- Trust Agent
+- Trust Anchor
+- Trusted Agent
+- Trusted Application
 related_terms:
-- entity
-- authorized
 - subscriber
-- identification
 - registration
-- process
 - trusted
-- key-transport-automated
+- certification
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -57,11 +61,7 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/ta
 
 ## Related Terms
-- [entity](entity.md)
-- [authorized](authorized.md)
 - [subscriber](subscriber.md)
-- [identification](identification.md)
 - [registration](registration.md)
-- [process](process.md)
 - [trusted](trusted.md)
-- [key-transport-automated](key-transport-automated.md)
+- [certification](certification.md)

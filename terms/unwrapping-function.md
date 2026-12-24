@@ -2,10 +2,10 @@
 term: unwrapping function
 slug: unwrapping-function
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38F), the inverse of the wrapping function.
+summary: The inverse of the wrapping function.
+summary_source: NIST CSRC (NIST SP 800-38F)
 aliases: []
 related_terms:
-- inverse
 - wrapping-function
 review_status: sourced_draft
 review_reasons: []
@@ -20,5 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/unwrapping_function
 
 ## Related Terms
-- [inverse](inverse.md)
 - [wrapping-function](wrapping-function.md)

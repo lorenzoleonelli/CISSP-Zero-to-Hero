@@ -2,15 +2,13 @@
 term: Attack Method
 slug: attack-method
 manual_locked: false
-summary: Per CISA, attack methods are specific techniques adversaries use to achieve
-  tactical goals, such as gaining initial access, stealing credentials, or moving
-  through a network.
+summary: Attack methods are specific techniques adversaries use to achieve tactical
+  goals, such as gaining initial access, stealing credentials, or moving through a
+  network.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- attack
-- specific
 - initial-access
-- network
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +22,4 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [attack](attack.md)
-- [specific](specific.md)
 - [initial-access](initial-access.md)
-- [network](network.md)

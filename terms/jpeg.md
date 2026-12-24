@@ -2,13 +2,13 @@
 term: JPEG
 slug: jpeg
 manual_locked: false
-summary: Per NIST CSRC (FIPS 201), a standardized image compression function originally
-  established by the Joint Photographic Experts Group.
-aliases: []
+summary: A standardized image compression function originally established by the Joint
+  Photographic Experts Group.
+summary_source: NIST CSRC (FIPS 201)
+aliases:
+- Joint Photographic Experts Group
 related_terms:
-- image
 - compression
-- communicate-p-function
 - joint-photographic-experts-group
 review_status: sourced_draft
 review_reasons: []
@@ -23,7 +23,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/jpeg
 
 ## Related Terms
-- [image](image.md)
 - [compression](compression.md)
-- [communicate-p-function](communicate-p-function.md)
 - [joint-photographic-experts-group](joint-photographic-experts-group.md)

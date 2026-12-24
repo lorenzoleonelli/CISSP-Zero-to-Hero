@@ -2,14 +2,12 @@
 term: synthetic identity fraud
 slug: synthetic-identity-fraud
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), the use of a combination
-  of personal information to fabricate a person or entity to commit a dishonest act
-  for personal or financial gain.
+summary: The use of a combination of personal information to fabricate a person or
+  entity to commit a dishonest act for personal or financial gain.
+summary_source: NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
 aliases: []
 related_terms:
 - personal-information
-- person
-- entity
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,5 +22,3 @@ sources:
 
 ## Related Terms
 - [personal-information](personal-information.md)
-- [person](person.md)
-- [entity](entity.md)

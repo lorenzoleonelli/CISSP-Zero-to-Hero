@@ -2,19 +2,14 @@
 term: IoT Product Component
 slug: iot-product-component
 manual_locked: false
-summary: Per NIST CSRC (Cybersecurity Labeling for Consumer IoT Products), equipment
-  (i.e., hardware and software) other than the primary device that can be hosted remotely,
-  locally, or on other equipment (e.g., a mobile app on the customer’s smartphone)
-  that supports the IoT device in its functionality.
+summary: Equipment (i.e., hardware and software) other than the primary device that
+  can be hosted remotely, locally, or on other equipment (e.g., a mobile app on the
+  customer’s smartphone) that supports the IoT device in its functionality.
+summary_source: NIST CSRC (Cybersecurity Labeling for Consumer IoT Products)
 aliases: []
 related_terms:
-- cybersecurity
 - hardware
-- software
-- device
-- customer
 - iot-device
-- service
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -36,10 +31,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/iot_product_component
 
 ## Related Terms
-- [cybersecurity](cybersecurity.md)
 - [hardware](hardware.md)
-- [software](software.md)
-- [device](device.md)
-- [customer](customer.md)
 - [iot-device](iot-device.md)
-- [service](service.md)

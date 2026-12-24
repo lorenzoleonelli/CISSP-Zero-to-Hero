@@ -2,17 +2,13 @@
 term: Reverse Engineering
 slug: reverse-engineering
 manual_locked: false
-summary: 'Per SANS, acquiring sensitive data by disassembling and analyzing the design
-  of a system component. Per IETF RFC 4949 (Informational / Cross-reference), /threat
-  action/ See: secondary definition under "intrusion".'
+summary: Acquiring sensitive data by disassembling and analyzing the design of a system
+  component.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - sensitive
-- design
-- system-component
-- reference
-- threat-action
-- intrusion
+- sc
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -35,8 +31,4 @@ sources:
 
 ## Related Terms
 - [sensitive](sensitive.md)
-- [design](design.md)
-- [system-component](system-component.md)
-- [reference](reference.md)
-- [threat-action](threat-action.md)
-- [intrusion](intrusion.md)
+- [sc](sc.md)

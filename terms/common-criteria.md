@@ -2,15 +2,14 @@
 term: common criteria
 slug: common-criteria
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev.
-  5, CNSSI 4009-2022, NIST SP 800-53 Rev. 4), governing document that provides a comprehensive,
-  rigorous method for specifying security function and assurance requirements for
-  products and systems.
-aliases: []
+summary: Governing document that provides a comprehensive, rigorous method for specifying
+  security function and assurance requirements for products and systems.
+summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-37 Rev. 2, NIST SP 800-53
+  Rev. 5, CNSSI 4009-2022, NIST SP 800-53 Rev. 4)
+aliases:
+- CC
 related_terms:
 - security-function
-- assurance
-- negative-control-security
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,5 +33,3 @@ sources:
 
 ## Related Terms
 - [security-function](security-function.md)
-- [assurance](assurance.md)
-- [negative-control-security](negative-control-security.md)

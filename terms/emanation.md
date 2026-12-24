@@ -2,18 +2,14 @@
 term: emanation
 slug: emanation
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a signal (e.g., electromagnetic
-  or acoustic) that is emitted by a system (e.g., through radiation or conductance)
-  as a consequence (i.e., byproduct) of the system''s operation, and that may contain
-  information. (See: emanations security.).'
+summary: 'A signal (e.g., electromagnetic or acoustic) that is emitted by a system
+  (e.g., through radiation or conductance) as a consequence (i.e., byproduct) of the
+  system''s operation, and that may contain information. (See: emanations security.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - emanations-security-emsec
-- reference
-- backup
 - consequence
-- operation
-- information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,8 +24,4 @@ sources:
 
 ## Related Terms
 - [emanations-security-emsec](emanations-security-emsec.md)
-- [reference](reference.md)
-- [backup](backup.md)
 - [consequence](consequence.md)
-- [operation](operation.md)
-- [information](information.md)

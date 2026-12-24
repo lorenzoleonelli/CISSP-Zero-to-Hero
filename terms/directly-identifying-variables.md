@@ -2,7 +2,8 @@
 term: directly identifying variables
 slug: directly-identifying-variables
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8053), a category of data that contains direct identifiers.
+summary: a category of data that contains direct identifiers
+summary_source: NIST CSRC (NISTIR 8053)
 aliases: []
 related_terms:
 - category

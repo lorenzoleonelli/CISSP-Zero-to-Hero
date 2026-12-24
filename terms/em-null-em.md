@@ -2,7 +2,8 @@
 term: <em>Null</em>
 slug: em-null-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56A Rev. 2), the empty bit string.
+summary: The empty bit string
+summary_source: NIST CSRC (NIST SP 800-56A Rev. 2)
 aliases: []
 related_terms:
 - bit-string

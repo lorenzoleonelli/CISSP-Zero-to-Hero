@@ -2,20 +2,13 @@
 term: identity proofing
 slug: identity-proofing
 manual_locked: false
-summary: 'Per NIST CSRC (FIPS 201-3), the process of providing sufficient information
-  (e.g., identity history, credentials, documents) to establish an identity. Per IETF
-  RFC 4949 (Informational / Cross-reference), a process that vets and verifies the
-  information that is used to establish the identity of a system entity. (See: registration.).'
+summary: The process of providing sufficient information (e.g., identity history,
+  credentials, documents) to establish an identity.
+summary_source: NIST CSRC (FIPS 201-3)
 aliases: []
 related_terms:
 - registration
-- process
-- information
 - identity
-- reference
-- system-entity
-- validate
-- verify
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -87,10 +80,4 @@ sources:
 
 ## Related Terms
 - [registration](registration.md)
-- [process](process.md)
-- [information](information.md)
 - [identity](identity.md)
-- [reference](reference.md)
-- [system-entity](system-entity.md)
-- [validate](validate.md)
-- [verify](verify.md)

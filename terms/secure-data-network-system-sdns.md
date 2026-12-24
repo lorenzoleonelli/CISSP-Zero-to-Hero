@@ -2,16 +2,21 @@
 term: Secure Data Network System (SDNS)
 slug: secure-data-network-system-sdns
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Other / Non-security term), an NSA program that developed
-  security protocols for electronic mail (see: MSP), OSIRM Layer 3 (see: SP3), OSIRM
-  Layer 4 (see: SP4), and key establishment (see: KMP).'
+summary: 'An NSA program that developed security protocols for electronic mail (see:
+  MSP), OSIRM Layer 3 (see: SP3), OSIRM Layer 4 (see: SP4), and key establishment
+  (see: KMP).'
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases:
 - Secure Data Network System
 - SDNS
 related_terms:
-- negative-control-security
-- open-systems-interconnection-osi-reference-model-osirm
 - key-establishment
+- national-security-agency-nsa
+- message-security-protocol-msp
+- open-systems-interconnection-osi-reference-model-osirm
+- security-protocol-3-sp3
+- security-protocol-4-sp4
+- key-management-plan
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,6 +30,10 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
-- [open-systems-interconnection-osi-reference-model-osirm](open-systems-interconnection-osi-reference-model-osirm.md)
 - [key-establishment](key-establishment.md)
+- [national-security-agency-nsa](national-security-agency-nsa.md)
+- [message-security-protocol-msp](message-security-protocol-msp.md)
+- [open-systems-interconnection-osi-reference-model-osirm](open-systems-interconnection-osi-reference-model-osirm.md)
+- [security-protocol-3-sp3](security-protocol-3-sp3.md)
+- [security-protocol-4-sp4](security-protocol-4-sp4.md)
+- [key-management-plan](key-management-plan.md)

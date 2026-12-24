@@ -2,15 +2,14 @@
 term: Identity as a Service (IDaaS)
 slug: identity-as-a-service-idaas
 manual_locked: false
-summary: Per CISA, a cloud-based identity and access management (IAM) offered by a
-  third-party provider.
+summary: A cloud-based identity and access management (IAM) offered by a third-party
+  provider.
+summary_source: CISA Glossary
 aliases:
 - Identity as a Service
 - IDaaS
 related_terms:
 - identity-and-access-management
-- party
-- provider
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,5 +24,3 @@ sources:
 
 ## Related Terms
 - [identity-and-access-management](identity-and-access-management.md)
-- [party](party.md)
-- [provider](provider.md)

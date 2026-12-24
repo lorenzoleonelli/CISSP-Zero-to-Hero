@@ -2,11 +2,10 @@
 term: Network Substrate Layer
 slug: network-substrate-layer
 manual_locked: false
-summary: Per IETF RFC 4949 (Informational / Cross-reference), synonym for "Network
-  Hardware Layer".
+summary: Synonym for "Network Hardware Layer".
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
-- reference
 - network-hardware-layer
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +20,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [reference](reference.md)
 - [network-hardware-layer](network-hardware-layer.md)

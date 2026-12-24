@@ -2,20 +2,14 @@
 term: Network Administrator
 slug: network-administrator
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-44 Version 2), a person who manages a local area
-  network (LAN) within an organization. Responsibilities include ensuring network
-  security, installing new applications, distributing software upgrades, monitoring
-  daily activity, enforcing licensing agreements, developing a storage management
-  program, and providing for routine backups.
+summary: A person who manages a local area network (LAN) within an organization. Responsibilities
+  include ensuring network security, installing new applications, distributing software
+  upgrades, monitoring daily activity, enforcing licensing agreements, developing
+  a storage management program, and providing for routine backups.
+summary_source: NIST CSRC (NIST SP 800-44 Version 2)
 aliases: []
 related_terms:
-- person
-- local-area-network-lan
-- network
-- negative-control-security
-- software
-- monitoring
-- activity
+- lan
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -37,10 +31,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/network_administrator
 
 ## Related Terms
-- [person](person.md)
-- [local-area-network-lan](local-area-network-lan.md)
-- [network](network.md)
-- [negative-control-security](negative-control-security.md)
-- [software](software.md)
-- [monitoring](monitoring.md)
-- [activity](activity.md)
+- [lan](lan.md)

@@ -2,16 +2,14 @@
 term: Orchestration
 slug: orchestration
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-95), defines the sequence and conditions in which
-  one Web service invokes other Web services to realize some useful function. An orchestration
-  is the pattern of interactions that a Web service agent must follow to achieve its
-  goal.
+summary: Defines the sequence and conditions in which one Web service invokes other
+  Web services to realize some useful function. An orchestration is the pattern of
+  interactions that a Web service agent must follow to achieve its goal.
+summary_source: NIST CSRC (NIST SP 800-95)
 aliases: []
 related_terms:
-- sequence
 - web-service
-- communicate-p-function
-- agent
+- ws
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,7 +23,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/orchestration
 
 ## Related Terms
-- [sequence](sequence.md)
 - [web-service](web-service.md)
-- [communicate-p-function](communicate-p-function.md)
-- [agent](agent.md)
+- [ws](ws.md)

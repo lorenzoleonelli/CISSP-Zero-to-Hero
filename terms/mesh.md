@@ -2,14 +2,13 @@
 term: Mesh
 slug: mesh
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-57 Part 2 Rev.1), a key management architecture
-  in which key processing facilities may interact with each other with no concept
-  of dominance implied by the interaction.
+summary: A key management architecture in which key processing facilities may interact
+  with each other with no concept of dominance implied by the interaction.
+summary_source: NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
 aliases: []
 related_terms:
 - key-management
 - architecture
-- processing
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,4 +24,3 @@ sources:
 ## Related Terms
 - [key-management](key-management.md)
 - [architecture](architecture.md)
-- [processing](processing.md)

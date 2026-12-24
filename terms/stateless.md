@@ -2,11 +2,11 @@
 term: Stateless
 slug: stateless
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8301), refers to a data representation or a process
-  that is self-contained and does not depend on any external data store.
+summary: Refers to a data representation or a process that is self-contained and does
+  not depend on any external data store.
+summary_source: NIST CSRC (NISTIR 8301)
 aliases: []
-related_terms:
-- process
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8301)
 > "Refers to a data representation or a process that is self-contained and does not depend on any external data store."
 > Link: https://csrc.nist.gov/glossary/term/stateless
-
-## Related Terms
-- [process](process.md)

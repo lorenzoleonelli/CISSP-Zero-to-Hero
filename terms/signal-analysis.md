@@ -2,19 +2,16 @@
 term: signal analysis
 slug: signal-analysis
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), gaining indirect knowledge
-  (inference) of communicated data by monitoring and analyzing a signal that is emitted
-  by a system and that contains the data but is not intended to communicate the data.
-  (See: emanation. Compare: traffic analysis.).'
+summary: 'Gaining indirect knowledge (inference) of communicated data by monitoring
+  and analyzing a signal that is emitted by a system and that contains the data but
+  is not intended to communicate the data. (See: emanation. Compare: traffic analysis.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - emanation
 - traffic-analysis
-- reference
-- knowledge
 - inference
-- monitoring
-- backup
+- ta
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,8 +27,5 @@ sources:
 ## Related Terms
 - [emanation](emanation.md)
 - [traffic-analysis](traffic-analysis.md)
-- [reference](reference.md)
-- [knowledge](knowledge.md)
 - [inference](inference.md)
-- [monitoring](monitoring.md)
-- [backup](backup.md)
+- [ta](ta.md)

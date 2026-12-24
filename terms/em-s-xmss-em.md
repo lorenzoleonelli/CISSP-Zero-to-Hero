@@ -2,8 +2,8 @@
 term: <em>S_XMSS</em>
 slug: em-s-xmss-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-208), a secret random value used for pseudorandom
-  key generation in XMSS.
+summary: A secret random value used for pseudorandom key generation in XMSS.
+summary_source: NIST CSRC (NIST SP 800-208)
 aliases: []
 related_terms:
 - secret

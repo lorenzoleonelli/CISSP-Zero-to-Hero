@@ -2,14 +2,14 @@
 term: correct re-identifications
 slug: correct-re-identifications
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-188), putative re-identifications that correctly
-  infer an individual's identity and associated data.
+summary: Putative re-identifications that correctly infer an individual's identity
+  and associated data.
+summary_source: NIST CSRC (NIST SP 800-188)
 aliases: []
 related_terms:
 - putative-re-identifications
-- individual
 - identity
-- associated-data
+- ad
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,6 +24,5 @@ sources:
 
 ## Related Terms
 - [putative-re-identifications](putative-re-identifications.md)
-- [individual](individual.md)
 - [identity](identity.md)
-- [associated-data](associated-data.md)
+- [ad](ad.md)

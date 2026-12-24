@@ -2,15 +2,16 @@
 term: Capability, Anomalous Event Detection Management
 slug: capability-anomalous-event-detection-management
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8011 Vol. 1), an ISCM capability that identifies routine
-  and unexpected events that can compromise security within a time frame that prevents
-  or reduces the impact (i.e., consequences) of the events to the extent possible.
+summary: An ISCM capability that identifies routine and unexpected events that can
+  compromise security within a time frame that prevents or reduces the impact (i.e.,
+  consequences) of the events to the extent possible.
+summary_source: NIST CSRC (NISTIR 8011 Vol. 1)
 aliases: []
 related_terms:
-- iscm-capability
+- capability-iscm
 - compromise
-- negative-control-security
 - impact
+- information-security-continuous-monitoring-iscm
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +25,7 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/capability_anomalous_event_detection_management
 
 ## Related Terms
-- [iscm-capability](iscm-capability.md)
+- [capability-iscm](capability-iscm.md)
 - [compromise](compromise.md)
-- [negative-control-security](negative-control-security.md)
 - [impact](impact.md)
+- [information-security-continuous-monitoring-iscm](information-security-continuous-monitoring-iscm.md)

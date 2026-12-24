@@ -2,14 +2,12 @@
 term: register
 slug: register
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 5308), a set of records (paper, electronic, or a combination)
-  maintained by a Registration Authority containing assigned names and the associated
-  information.
+summary: A set of records (paper, electronic, or a combination) maintained by a Registration
+  Authority containing assigned names and the associated information.
+summary_source: NIST CSRC (NISTIR 5308)
 aliases: []
 related_terms:
-- records
 - ra
-- information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,6 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/register
 
 ## Related Terms
-- [records](records.md)
 - [ra](ra.md)
-- [information](information.md)

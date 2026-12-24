@@ -2,12 +2,13 @@
 term: Semi-Passive Tag
 slug: semi-passive-tag
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-98), a passive tag that uses a battery to power
-  on-board circuitry or sensors but not to produce back channel signals.
+summary: A passive tag that uses a battery to power on-board circuitry or sensors
+  but not to produce back channel signals.
+summary_source: NIST CSRC (NIST SP 800-98)
 aliases: []
 related_terms:
 - passive-tag
-- channel
+- reverse-channel
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +23,4 @@ sources:
 
 ## Related Terms
 - [passive-tag](passive-tag.md)
-- [channel](channel.md)
+- [reverse-channel](reverse-channel.md)

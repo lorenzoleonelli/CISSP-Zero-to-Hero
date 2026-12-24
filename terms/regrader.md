@@ -2,16 +2,14 @@
 term: regrader
 slug: regrader
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015), a trusted process explicitly authorized
-  to re-classify and re-label data in accordance with a defined policy exception.
-  Untrusted /Unauthorized processes are such actions by the security policy.
+summary: A trusted process explicitly authorized to re-classify and re-label data
+  in accordance with a defined policy exception. Untrusted /Unauthorized processes
+  are such actions by the security policy.
+summary_source: NIST CSRC (CNSSI 4009-2015)
 aliases: []
 related_terms:
 - trusted-process
-- authorized
 - classify
-- label
-- policy
 - untrusted
 - security-policy
 review_status: needs_review
@@ -36,9 +34,6 @@ sources:
 
 ## Related Terms
 - [trusted-process](trusted-process.md)
-- [authorized](authorized.md)
 - [classify](classify.md)
-- [label](label.md)
-- [policy](policy.md)
 - [untrusted](untrusted.md)
 - [security-policy](security-policy.md)

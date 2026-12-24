@@ -2,8 +2,9 @@
 term: Application Firewall
 slug: application-firewall
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-179, NIST SP 800-41 Rev. 1), a firewall that uses
-  stateful protocol analysis to analyze network traffic for one or more applications.
+summary: A firewall that uses stateful protocol analysis to analyze network traffic
+  for one or more applications.
+summary_source: NIST CSRC (NIST SP 800-179, NIST SP 800-41 Rev. 1)
 aliases: []
 related_terms:
 - firewall

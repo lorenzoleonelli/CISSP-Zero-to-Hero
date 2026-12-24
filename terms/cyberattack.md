@@ -2,16 +2,11 @@
 term: Cyberattack
 slug: cyberattack
 manual_locked: false
-summary: Per CISA, a malicious and deliberate attempt to breach the information system.
-  Per Huntress, a cyberattack is defined as any malicious attempt to disrupt, damage,
-  or gain unauthorized access to computer systems, networks, or devices.
+summary: A malicious and deliberate attempt to breach the information system.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- breach
 - information-system
-- damage
-- unauthorized-access
-- computer
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -33,8 +28,4 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [breach](breach.md)
 - [information-system](information-system.md)
-- [damage](damage.md)
-- [unauthorized-access](unauthorized-access.md)
-- [computer](computer.md)

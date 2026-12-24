@@ -2,15 +2,13 @@
 term: <em>Physical non-deterministic random bit generator</em>
 slug: em-physical-non-deterministic-random-bit-generator-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-90B), an entropy source that uses dedicated hardware
-  or uses a physical experiment (noisy diode(s), oscillators, event sampling like
-  radioactive decay, etc.).
+summary: An entropy source that uses dedicated hardware or uses a physical experiment
+  (noisy diode(s), oscillators, event sampling like radioactive decay, etc.)
+summary_source: NIST CSRC (NIST SP 800-90B)
 aliases: []
 related_terms:
 - entropy-source
 - hardware
-- event
-- sampling
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,5 +24,3 @@ sources:
 ## Related Terms
 - [entropy-source](entropy-source.md)
 - [hardware](hardware.md)
-- [event](event.md)
-- [sampling](sampling.md)

@@ -2,16 +2,12 @@
 term: unsupervised learning
 slug: unsupervised-learning
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), a type of machine learning in which a
-  model learns based on pat­terns in unlabeled data, such as learning a function to
-  cluster or group data points.
+summary: A type of machine learning in which a model learns based on pat­terns in
+  unlabeled data, such as learning a function to cluster or group data points.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
 - machine-learning
-- model
-- communicate-p-function
-- cluster
-- group
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,7 +22,3 @@ sources:
 
 ## Related Terms
 - [machine-learning](machine-learning.md)
-- [model](model.md)
-- [communicate-p-function](communicate-p-function.md)
-- [cluster](cluster.md)
-- [group](group.md)

@@ -2,11 +2,11 @@
 term: Internal Control
 slug: internal-control
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8286), an overarching mechanism that an enterprise
-  uses to achieve and monitor enterprise objectives.
+summary: An overarching mechanism that an enterprise uses to achieve and monitor enterprise
+  objectives.
+summary_source: NIST CSRC (NISTIR 8286)
 aliases: []
-related_terms:
-- mechanism
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8286)
 > "An overarching mechanism that an enterprise uses to achieve and monitor enterprise objectives."
 > Link: https://csrc.nist.gov/glossary/term/internal_control
-
-## Related Terms
-- [mechanism](mechanism.md)

@@ -2,8 +2,9 @@
 term: least significant bit(s)
 slug: least-significant-bit-s
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38A, NIST SP 800-38B, NIST SP 800-38C, NIST SP
-  800-38D, NIST SP 800-38F), the right-most bit(s) of a bit string.
+summary: The right-most bit(s) of a bit string.
+summary_source: NIST CSRC (NIST SP 800-38A, NIST SP 800-38B, NIST SP 800-38C, NIST
+  SP 800-38D, NIST SP 800-38F)
 aliases:
 - least significant bit
 - s
@@ -13,13 +14,6 @@ aliases:
 - good engineering practice
 related_terms:
 - bit-string
-- design
-- implementation
-- information-system
-- metadata-explicit
-- specification
-- state
-- backup
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -51,10 +45,3 @@ sources:
 
 ## Related Terms
 - [bit-string](bit-string.md)
-- [design](design.md)
-- [implementation](implementation.md)
-- [information-system](information-system.md)
-- [metadata-explicit](metadata-explicit.md)
-- [specification](specification.md)
-- [state](state.md)
-- [backup](backup.md)

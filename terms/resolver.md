@@ -2,11 +2,10 @@
 term: Resolver
 slug: resolver
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8301), software that retrieves data associated with
-  some identifier.
+summary: Software that retrieves data associated with some identifier.
+summary_source: NIST CSRC (NISTIR 8301)
 aliases: []
 related_terms:
-- software
 - identifier
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/resolver
 
 ## Related Terms
-- [software](software.md)
 - [identifier](identifier.md)

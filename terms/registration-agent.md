@@ -2,12 +2,12 @@
 term: Registration agent
 slug: registration-agent
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), an FCKMS role that is responsible for registering
-  new entities and perhaps other selected information.
+summary: An FCKMS role that is responsible for registering new entities and perhaps
+  other selected information.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
 - fckms
-- information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,3 @@ sources:
 
 ## Related Terms
 - [fckms](fckms.md)
-- [information](information.md)

@@ -2,18 +2,14 @@
 term: Comparison
 slug: comparison
 manual_locked: false
-summary: Per NIST CSRC (FIPS 201-3), estimation, calculation, or measurement of similarity
-  or dissimilarity between biometric probe(s) and biometric reference(s).
+summary: Estimation, calculation, or measurement of similarity or dissimilarity between
+  biometric probe(s) and biometric reference(s).
+summary_source: NIST CSRC (FIPS 201-3)
 aliases: []
 related_terms:
-- measurement
-- similarity
-- biometric
-- probe
-- biometric-reference
 - identification
-- process
-- reference
+- biometric
+- biometric-reference
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -42,11 +38,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/comparison
 
 ## Related Terms
-- [measurement](measurement.md)
-- [similarity](similarity.md)
-- [biometric](biometric.md)
-- [probe](probe.md)
-- [biometric-reference](biometric-reference.md)
 - [identification](identification.md)
-- [process](process.md)
-- [reference](reference.md)
+- [biometric](biometric.md)
+- [biometric-reference](biometric-reference.md)

@@ -2,19 +2,16 @@
 term: classified national security information
 slug: classified-national-security-information
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-39), information that has been determined pursuant
-  to Executive Order 13526 or any predecessor order to require protection against
-  unauthorized disclosure and is marked to indicate its classified status when in
-  documentary form.
-aliases: []
+summary: Information that has been determined pursuant to Executive Order 13526 or
+  any predecessor order to require protection against unauthorized disclosure and
+  is marked to indicate its classified status when in documentary form.
+summary_source: NIST CSRC (NIST SP 800-39)
+aliases:
+- national security information (NSI)
 related_terms:
-- information
 - executive-order
-- protection
 - unauthorized-disclosure
 - classified
-- successor
-- national-security-information
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -43,10 +40,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/classified_national_security_information
 
 ## Related Terms
-- [information](information.md)
 - [executive-order](executive-order.md)
-- [protection](protection.md)
 - [unauthorized-disclosure](unauthorized-disclosure.md)
 - [classified](classified.md)
-- [successor](successor.md)
-- [national-security-information](national-security-information.md)

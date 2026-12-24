@@ -2,17 +2,14 @@
 term: deployment stage
 slug: deployment-stage
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), the stage of the machine learning pipeline
-  in which a model is deployed into a live or real-world environment for use, such
-  as being integrated into an en­terprise application or made available to end users
-  through an API.
+summary: The stage of the machine learning pipeline in which a model is deployed into
+  a live or real-world environment for use, such as being integrated into an en­terprise
+  application or made available to end users through an API.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
-- stage
 - machine-learning
-- model
-- environment
-- application
+- api
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,8 +23,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/deployment_stage
 
 ## Related Terms
-- [stage](stage.md)
 - [machine-learning](machine-learning.md)
-- [model](model.md)
-- [environment](environment.md)
-- [application](application.md)
+- [api](api.md)

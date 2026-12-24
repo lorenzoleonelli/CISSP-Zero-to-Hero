@@ -2,15 +2,13 @@
 term: critical program (or technology)
 slug: critical-program-or-technology
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-172r3), a program which significantly increases
-  capability, mission effectiveness, or extends the expected effective life of an
-  essential system/capability.
+summary: A program which significantly increases capability, mission effectiveness,
+  or extends the expected effective life of an essential system/capability.
+summary_source: NIST CSRC (NIST SP 800-172r3)
 aliases: []
 related_terms:
-- capability
 - mission
 - effectiveness
-- backup
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -32,7 +30,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/critical_program_or_technology
 
 ## Related Terms
-- [capability](capability.md)
 - [mission](mission.md)
 - [effectiveness](effectiveness.md)
-- [backup](backup.md)

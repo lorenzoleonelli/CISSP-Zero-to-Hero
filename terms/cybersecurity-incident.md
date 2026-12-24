@@ -2,18 +2,19 @@
 term: Cybersecurity Incident
 slug: cybersecurity-incident
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-61r3), an occurrence that actually or imminently
-  jeopardizes, without lawful authority, the integrity, confidentiality, or availability
-  of information or an information system; or constitutes a violation or imminent
-  threat of violation of law, security policies, security procedures, or acceptable
-  use policies.
-aliases: []
+summary: An occurrence that actually or imminently jeopardizes, without lawful authority,
+  the integrity, confidentiality, or availability of information or an information
+  system; or constitutes a violation or imminent threat of violation of law, security
+  policies, security procedures, or acceptable use policies.
+summary_source: NIST CSRC (NIST SP 800-61r3)
+aliases:
+- Computer Security Incident
+- incident
 related_terms:
-- authority
+- incident
 - integrity
 - confidentiality
 - availability
-- information
 - information-system
 - violation
 - threat
@@ -96,11 +97,10 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/cybersecurity_incident
 
 ## Related Terms
-- [authority](authority.md)
+- [incident](incident.md)
 - [integrity](integrity.md)
 - [confidentiality](confidentiality.md)
 - [availability](availability.md)
-- [information](information.md)
 - [information-system](information-system.md)
 - [violation](violation.md)
 - [threat](threat.md)

@@ -2,14 +2,14 @@
 term: DRBG Mechanism Boundary
 slug: drbg-mechanism-boundary
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-90A Rev. 1), a conceptual boundary that is used
-  to explain the operations of a DRBG mechanism and its interaction with and relation
-  to other processes. (See min-entropy.).
+summary: A conceptual boundary that is used to explain the operations of a DRBG mechanism
+  and its interaction with and relation to other processes. (See min-entropy.)
+summary_source: NIST CSRC (NIST SP 800-90A Rev. 1)
 aliases: []
 related_terms:
-- boundary
 - drbg-mechanism
 - min-entropy
+- deterministic-random-bit-generator
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,6 +23,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/drbg_mechanism_boundary
 
 ## Related Terms
-- [boundary](boundary.md)
 - [drbg-mechanism](drbg-mechanism.md)
 - [min-entropy](min-entropy.md)
+- [deterministic-random-bit-generator](deterministic-random-bit-generator.md)

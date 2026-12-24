@@ -2,8 +2,8 @@
 term: KBits
 slug: kbits
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2), the bit length of the secret keying
-  material.
+summary: The bit length of the secret keying material.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2)
 aliases: []
 related_terms:
 - bit-length

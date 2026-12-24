@@ -2,8 +2,8 @@
 term: MSB<i><sub>s</sub></i>(<i>X</i>)
 slug: msb-i-sub-s-sub-i-i-x-i
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38B, NIST SP 800-38C, NIST SP 800-38F), the bit
-  string consisting of the s left-most bits of the bit string X.
+summary: The bit string consisting of the s left-most bits of the bit string X.
+summary_source: NIST CSRC (NIST SP 800-38B, NIST SP 800-38C, NIST SP 800-38F)
 aliases: []
 related_terms:
 - bit-string

@@ -2,15 +2,14 @@
 term: Endpoint Resilience
 slug: endpoint-resilience
 manual_locked: false
-summary: 'Per Huntress, endpoint resilience is a cybersecurity strategy built on a
-  simple truth: at some point, an attack will get through.This concept moves beyond
-  just blocking threats. It focuses on an endpoint''s (laptop, server, etc.) ability
-  to withstand, contain, and rapidly recover from an active attack.'
+summary: 'Endpoint resilience is a cybersecurity strategy built on a simple truth:
+  at some point, an attack will get through.This concept moves beyond just blocking
+  threats. It focuses on an endpoint''s (laptop, server, etc.) ability to withstand,
+  contain, and rapidly recover from an active attack.'
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - cybersecurity
-- attack
-- endpoint
 - server
 - active-attack
 review_status: sourced_draft
@@ -27,7 +26,5 @@ sources:
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [attack](attack.md)
-- [endpoint](endpoint.md)
 - [server](server.md)
 - [active-attack](active-attack.md)

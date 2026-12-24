@@ -2,15 +2,14 @@
 term: MARS
 slug: mars
 manual_locked: false
-summary: Per IETF RFC 4949 (Other / Non-security term), a symmetric, 128-bit block
-  cipher with variable key length (128 to 448 bits), developed by IBM as a candidate
-  for the AES.
+summary: A symmetric, 128-bit block cipher with variable key length (128 to 448 bits),
+  developed by IBM as a candidate for the AES.
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases: []
 related_terms:
-- negative-control-security
 - block-cipher
-- variable
 - key-length
+- advanced-encryption-standard-aes
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +23,6 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
 - [block-cipher](block-cipher.md)
-- [variable](variable.md)
 - [key-length](key-length.md)
+- [advanced-encryption-standard-aes](advanced-encryption-standard-aes.md)

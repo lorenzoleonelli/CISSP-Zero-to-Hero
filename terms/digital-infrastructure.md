@@ -2,13 +2,12 @@
 term: digital infrastructure
 slug: digital-infrastructure
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-175A), the ability to store and exchange data
-  through a centralized communication system. Data communication and exchange are
-  all simplified with the right software and hardware equipment.
+summary: The ability to store and exchange data through a centralized communication
+  system. Data communication and exchange are all simplified with the right software
+  and hardware equipment.
+summary_source: NIST CSRC (NIST SP 800-175A)
 aliases: []
 related_terms:
-- backup
-- software
 - hardware
 review_status: sourced_draft
 review_reasons: []
@@ -23,6 +22,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/digital_infrastructure
 
 ## Related Terms
-- [backup](backup.md)
-- [software](software.md)
 - [hardware](hardware.md)

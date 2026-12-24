@@ -2,17 +2,14 @@
 term: traffic key
 slug: traffic-key
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a cryptographic key
-  used by a device for protecting information that is being transmitted between devices,
-  as opposed to protecting information that being is maintained in the device. (Compare:
-  storage key.).'
+summary: 'A cryptographic key used by a device for protecting information that is
+  being transmitted between devices, as opposed to protecting information that being
+  is maintained in the device. (Compare: storage key.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - storage-key
-- reference
 - cryptographic-key
-- device
-- information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,7 +24,4 @@ sources:
 
 ## Related Terms
 - [storage-key](storage-key.md)
-- [reference](reference.md)
 - [cryptographic-key](cryptographic-key.md)
-- [device](device.md)
-- [information](information.md)

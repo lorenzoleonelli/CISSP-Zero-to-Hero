@@ -2,14 +2,12 @@
 term: trusted data recipient
 slug: trusted-data-recipient
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8053), an entity that has limited access to the data
-  that it receives as a result of being bound by some administrative control such
-  as a law, regulation, or data use agreement.
+summary: an entity that has limited access to the data that it receives as a result
+  of being bound by some administrative control such as a law, regulation, or data
+  use agreement
+summary_source: NIST CSRC (NISTIR 8053)
 aliases: []
 related_terms:
-- entity
-- access
-- metadata-bound
 - data-use-agreement
 review_status: sourced_draft
 review_reasons: []
@@ -24,7 +22,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/trusted_data_recipient
 
 ## Related Terms
-- [entity](entity.md)
-- [access](access.md)
-- [metadata-bound](metadata-bound.md)
 - [data-use-agreement](data-use-agreement.md)

@@ -2,17 +2,17 @@
 term: National Cyber Security Division (NCSD)
 slug: national-cyber-security-division-ncsd
 manual_locked: false
-summary: Per CISA, a former division of the U.S. Department of Homeland Security (DHS)
-  established in June 2003 to serve as the national focal point for cybersecurity
-  and critical infrastructure protection.
+summary: A former division of the U.S. Department of Homeland Security (DHS) established
+  in June 2003 to serve as the national focal point for cybersecurity and critical
+  infrastructure protection.
+summary_source: CISA Glossary
 aliases:
 - National Cyber Security Division
 - NCSD
 related_terms:
 - department-of-homeland-security-dhs
 - cybersecurity
-- critical-infrastructure
-- protection
+- ci
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,5 +28,4 @@ sources:
 ## Related Terms
 - [department-of-homeland-security-dhs](department-of-homeland-security-dhs.md)
 - [cybersecurity](cybersecurity.md)
-- [critical-infrastructure](critical-infrastructure.md)
-- [protection](protection.md)
+- [ci](ci.md)

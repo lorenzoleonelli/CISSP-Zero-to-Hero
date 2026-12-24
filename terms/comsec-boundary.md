@@ -2,23 +2,20 @@
 term: COMSEC boundary
 slug: comsec-boundary
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2015), definable perimeter encompassing all hardware,
-  firmware, and software components performing critical COMSEC functions, such as
-  key generation, handling, and storage. Rationale: The term falls under the broader
-  term “COMSEC material”. Per IETF RFC 4949 (Normative / Defined term), "Definable
-  perimeter encompassing all hardware, firmware, and software components performing
-  critical COMSEC functions, such as key generation and key handling and storage."
-  [C4009] (Compare: cryptographic boundary.).'
+summary: 'Definable perimeter encompassing all hardware, firmware, and software components
+  performing critical COMSEC functions, such as key generation, handling, and storage.
+  Rationale: The term falls under the broader term “COMSEC material”.'
+summary_source: NIST CSRC (CNSSI 4009-2015)
 aliases: []
 related_terms:
 - cryptographic-boundary
 - perimeter
 - hardware
 - firmware
-- software
 - critical
-- administrative-incident-comsec
 - key-generation
+- comsec-material
+- administrative-incident-comsec
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -44,7 +41,7 @@ sources:
 - [perimeter](perimeter.md)
 - [hardware](hardware.md)
 - [firmware](firmware.md)
-- [software](software.md)
 - [critical](critical.md)
-- [administrative-incident-comsec](administrative-incident-comsec.md)
 - [key-generation](key-generation.md)
+- [comsec-material](comsec-material.md)
+- [administrative-incident-comsec](administrative-incident-comsec.md)

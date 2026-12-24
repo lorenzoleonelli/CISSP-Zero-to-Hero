@@ -2,14 +2,14 @@
 term: SQL Injection (SQLi)
 slug: sql-injection-sqli
 manual_locked: false
-summary: Per Huntress, a cyberattack that injects malicious SQL code into an application
-  to view or modify a database.
+summary: A cyberattack that injects malicious SQL code into an application to view
+  or modify a database.
+summary_source: Huntress Cybersecurity 101
 aliases:
 - SQL Injection
 - SQLi
 related_terms:
 - cyberattack
-- application
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,4 +24,3 @@ sources:
 
 ## Related Terms
 - [cyberattack](cyberattack.md)
-- [application](application.md)

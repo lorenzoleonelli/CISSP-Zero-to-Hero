@@ -2,9 +2,10 @@
 term: Cloud Workload Protection (CWP)
 slug: cloud-workload-protection-cwp
 manual_locked: false
-summary: Per Huntress, cloud Workload Protection, or CWP, is a cybersecurity solution
-  designed to monitor, detect, and defend runtimes like applications, containers,
-  virtual machines, and serverless functions across cloud environments.
+summary: Cloud Workload Protection, or CWP, is a cybersecurity solution designed to
+  monitor, detect, and defend runtimes like applications, containers, virtual machines,
+  and serverless functions across cloud environments.
+summary_source: Huntress Cybersecurity 101
 aliases:
 - Cloud Workload Protection
 - CWP

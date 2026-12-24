@@ -2,13 +2,11 @@
 term: outside attack
 slug: outside-attack
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), see: secondary definition
-  under "attack". Compare: outsider.).'
+summary: Reference entry for outside attack.
+summary_source: ''
 aliases: []
 related_terms:
 - outsider
-- reference
-- attack
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,5 +21,3 @@ sources:
 
 ## Related Terms
 - [outsider](outsider.md)
-- [reference](reference.md)
-- [attack](attack.md)

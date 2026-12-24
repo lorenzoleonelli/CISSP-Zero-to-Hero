@@ -2,8 +2,9 @@
 term: Script Kiddie
 slug: script-kiddie
 manual_locked: false
-summary: Per Huntress, a script kiddie is someone who uses pre-made tools or scripts
-  (created by others) to run cyberattacks.
+summary: A script kiddie is someone who uses pre-made tools or scripts (created by
+  others) to run cyberattacks.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms: []
 review_status: sourced_draft

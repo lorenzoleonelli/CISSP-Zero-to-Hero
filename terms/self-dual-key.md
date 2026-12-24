@@ -2,8 +2,9 @@
 term: Self-dual Key
 slug: self-dual-key
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-20), a key with the property that when you encrypt
-  twice with this key, the result is the initial input.
+summary: A key with the property that when you encrypt twice with this key, the result
+  is the initial input.
+summary_source: NIST CSRC (NIST SP 800-20)
 aliases: []
 related_terms:
 - encrypt

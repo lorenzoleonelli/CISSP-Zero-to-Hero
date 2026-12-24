@@ -2,14 +2,12 @@
 term: Specialized Security-Limited Functionality (SSLF) Environment
 slug: specialized-security-limited-functionality-sslf-environment
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-70 Rev. 4), a Custom environment that is highly
-  restrictive and secure; it is usually reserved for systems that have the highest
-  threats and associated impacts.
+summary: A Custom environment that is highly restrictive and secure; it is usually
+  reserved for systems that have the highest threats and associated impacts.
+summary_source: NIST CSRC (NIST SP 800-70 Rev. 4)
 aliases: []
 related_terms:
 - custom-environment
-- environment
-- negative-control-security
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -39,5 +37,3 @@ sources:
 
 ## Related Terms
 - [custom-environment](custom-environment.md)
-- [environment](environment.md)
-- [negative-control-security](negative-control-security.md)

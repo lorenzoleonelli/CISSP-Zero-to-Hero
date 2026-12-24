@@ -2,14 +2,11 @@
 term: mission-critical function
 slug: mission-critical-function
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2022), any function that, if compromised, would
-  degrade the system effectiveness in achieving the core mission for which it was
-  designed.
+summary: Any function that, if compromised, would degrade the system effectiveness
+  in achieving the core mission for which it was designed.
+summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases: []
 related_terms:
-- communicate-p-function
-- metadata-compromised
-- backup
 - effectiveness
 - mission
 review_status: sourced_draft
@@ -25,8 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/mission_critical_function
 
 ## Related Terms
-- [communicate-p-function](communicate-p-function.md)
-- [metadata-compromised](metadata-compromised.md)
-- [backup](backup.md)
 - [effectiveness](effectiveness.md)
 - [mission](mission.md)

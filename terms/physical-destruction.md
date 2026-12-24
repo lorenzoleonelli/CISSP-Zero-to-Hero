@@ -2,11 +2,10 @@
 term: physical destruction
 slug: physical-destruction
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), /threat action/ See:
-  secondary definition under "incapacitation".'
+summary: '/threat action/ See: secondary definition under "incapacitation".'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
-- reference
 - threat-action
 - incapacitation
 review_status: sourced_draft
@@ -22,6 +21,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [reference](reference.md)
 - [threat-action](threat-action.md)
 - [incapacitation](incapacitation.md)

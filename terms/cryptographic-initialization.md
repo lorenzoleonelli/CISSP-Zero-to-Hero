@@ -2,14 +2,11 @@
 term: cryptographic initialization
 slug: cryptographic-initialization
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), function used to set the
-  state of a cryptographic logic prior to key generation, encryption, or other operating
-  mode.
+summary: Function used to set the state of a cryptographic logic prior to key generation,
+  encryption, or other operating mode.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
-- communicate-p-function
-- state
-- cryptographic
 - key-generation
 - encryption
 review_status: sourced_draft
@@ -25,8 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_initialization
 
 ## Related Terms
-- [communicate-p-function](communicate-p-function.md)
-- [state](state.md)
-- [cryptographic](cryptographic.md)
 - [key-generation](key-generation.md)
 - [encryption](encryption.md)

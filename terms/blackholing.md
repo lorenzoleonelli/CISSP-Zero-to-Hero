@@ -2,13 +2,13 @@
 term: Blackholing
 slug: blackholing
 manual_locked: false
-summary: Per Huntress, blackholing is used to combat cyberattacks, especially DDoS
-  attacks, by dropping harmful traffic. This method protects networks without affecting
-  legitimate traffic. You’ll learn how it works, when to use it, and its limitations
-  in risk management.
+summary: Blackholing is used to combat cyberattacks, especially DDoS attacks, by dropping
+  harmful traffic. This method protects networks without affecting legitimate traffic.
+  You’ll learn how it works, when to use it, and its limitations in risk management.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
-- risk-management
+- capability-manage-and-assess-risk
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,4 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [risk-management](risk-management.md)
+- [capability-manage-and-assess-risk](capability-manage-and-assess-risk.md)

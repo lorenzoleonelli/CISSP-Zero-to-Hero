@@ -2,21 +2,11 @@
 term: application
 slug: application
 manual_locked: false
-summary: Per NIST CSRC (FIPS 201-3), a hardware/software system implemented to satisfy
-  a particular set of requirements. In this context, an application incorporates a
-  system used to satisfy a subset of requirements related to the verification or identification
-  of an end user’s <i>identity</i> so that the end user’s <i>identifier</i> can be
-  used to facilitate the end user’s interaction with the system.
+summary: A hardware/software system implemented to satisfy a particular set of requirements.
+summary_source: NIST CSRC (FIPS 201-3)
 aliases: []
 related_terms:
 - hardware
-- software
-- backup
-- context
-- verification
-- identification
-- end-user
-- identity
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -69,10 +59,3 @@ sources:
 
 ## Related Terms
 - [hardware](hardware.md)
-- [software](software.md)
-- [backup](backup.md)
-- [context](context.md)
-- [verification](verification.md)
-- [identification](identification.md)
-- [end-user](end-user.md)
-- [identity](identity.md)

@@ -2,17 +2,13 @@
 term: Upgrade Management System
 slug: upgrade-management-system
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7823), the hardware and software used to communicate
-  and manage the Upgrade Process. The Upgrade Management System may be included in
-  the Network Management System.
+summary: The hardware and software used to communicate and manage the Upgrade Process.
+  The Upgrade Management System may be included in the Network Management System.
+summary_source: NIST CSRC (NISTIR 7823)
 aliases: []
 related_terms:
 - hardware
-- software
 - upgrade
-- process
-- network
-- backup
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,8 +23,4 @@ sources:
 
 ## Related Terms
 - [hardware](hardware.md)
-- [software](software.md)
 - [upgrade](upgrade.md)
-- [process](process.md)
-- [network](network.md)
-- [backup](backup.md)

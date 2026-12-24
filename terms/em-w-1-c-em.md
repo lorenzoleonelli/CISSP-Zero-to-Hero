@@ -2,8 +2,9 @@
 term: <em>W-1(C)</em>
 slug: em-w-1-c-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38F), the output of the unwrapping function for
-  KW and KWP applied to the bit string C.
+summary: The output of the unwrapping function for KW and KWP applied to the bit string
+  C.
+summary_source: NIST CSRC (NIST SP 800-38F)
 aliases: []
 related_terms:
 - unwrapping-function

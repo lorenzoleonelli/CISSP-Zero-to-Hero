@@ -2,12 +2,11 @@
 term: Cloud Broker
 slug: cloud-broker
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8006), an entity that manages the use, performance,
-  and delivery of cloud services and negotiates relationships between Cloud Providers
-  and Cloud Consumers.
+summary: An entity that manages the use, performance, and delivery of cloud services
+  and negotiates relationships between Cloud Providers and Cloud Consumers
+summary_source: NIST CSRC (NISTIR 8006)
 aliases: []
-related_terms:
-- entity
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,6 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8006)
 > "An entity that manages the use, performance, and delivery of cloud services and negotiates relationships between Cloud Providers and Cloud Consumers"
 > Link: https://csrc.nist.gov/glossary/term/cloud_broker
-
-## Related Terms
-- [entity](entity.md)

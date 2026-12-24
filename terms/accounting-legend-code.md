@@ -2,22 +2,18 @@
 term: accounting legend code
 slug: accounting-legend-code
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), a numeric code used to
-  indicate the minimum accounting controls required for items of accountable COMSEC
-  material within the COMSEC material control system (CMCS). Per IETF RFC 4949 (Other
-  / Non-security term), /U.S. Government/ Numeric system used to indicate the minimum
-  accounting controls required for items of COMSEC material within the CMCS. [C4009]
-  (See: COMSEC accounting.).'
+summary: A numeric code used to indicate the minimum accounting controls required
+  for items of accountable COMSEC material within the COMSEC material control system
+  (CMCS).
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases:
-- accounting legend code (ALC)
 - ALC
+- accounting legend code (ALC)
 related_terms:
 - comsec-accounting
-- controls
 - comsec-material
-- comsec-material-control-system-cmcs
-- negative-control-security
-- backup
+- cmcs
+- administrative-incident-comsec
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -40,8 +36,6 @@ sources:
 
 ## Related Terms
 - [comsec-accounting](comsec-accounting.md)
-- [controls](controls.md)
 - [comsec-material](comsec-material.md)
-- [comsec-material-control-system-cmcs](comsec-material-control-system-cmcs.md)
-- [negative-control-security](negative-control-security.md)
-- [backup](backup.md)
+- [cmcs](cmcs.md)
+- [administrative-incident-comsec](administrative-incident-comsec.md)

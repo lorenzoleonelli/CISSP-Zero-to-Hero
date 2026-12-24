@@ -2,15 +2,13 @@
 term: Operating System (OS) Fingerprinting
 slug: operating-system-os-fingerprinting
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-115), analyzing characteristics of packets sent
-  by a target, such as packet headers or listening ports, to identify the operating
-  system in use on the target.
+summary: Analyzing characteristics of packets sent by a target, such as packet headers
+  or listening ports, to identify the operating system in use on the target.
+summary_source: NIST CSRC (NIST SP 800-115)
 aliases: []
 related_terms:
-- target
 - packet
-- identify
-- backup
+- os
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/operating_system_fingerprinting
 
 ## Related Terms
-- [target](target.md)
 - [packet](packet.md)
-- [identify](identify.md)
-- [backup](backup.md)
+- [os](os.md)

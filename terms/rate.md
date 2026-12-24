@@ -2,13 +2,12 @@
 term: Rate
 slug: rate
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-232), the number of input bits processed or output
-  bits generated per invocation of the underlying permutation.
+summary: The number of input bits processed or output bits generated per invocation
+  of the underlying permutation.
+summary_source: NIST CSRC (NIST SP 800-232)
 aliases: []
 related_terms:
 - permutation
-- sponge-construction
-- communicate-p-function
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -31,5 +30,3 @@ sources:
 
 ## Related Terms
 - [permutation](permutation.md)
-- [sponge-construction](sponge-construction.md)
-- [communicate-p-function](communicate-p-function.md)

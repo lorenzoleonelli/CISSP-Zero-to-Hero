@@ -2,14 +2,11 @@
 term: information leakage
 slug: information-leakage
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-53 Rev. 4, NIST SP 800-53 Rev. 5), the intentional
-  or unintentional release of information to an untrusted environment.
+summary: The intentional or unintentional release of information to an untrusted environment.
+summary_source: NIST CSRC (NIST SP 800-53 Rev. 4, NIST SP 800-53 Rev. 5)
 aliases: []
 related_terms:
-- release
-- information
 - untrusted
-- environment
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,7 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/information_leakage
 
 ## Related Terms
-- [release](release.md)
-- [information](information.md)
 - [untrusted](untrusted.md)
-- [environment](environment.md)

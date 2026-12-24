@@ -2,13 +2,12 @@
 term: Digital Rights Management
 slug: digital-rights-management
 manual_locked: false
-summary: Per CISA, a form of access control technology to protect and manage use of
-  digital content or devices in accordance with the content or device provider's intentions.
+summary: A form of access control technology to protect and manage use of digital
+  content or devices in accordance with the content or device provider's intentions.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- access-control
-- device
-- provider
+- ac
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +21,4 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [access-control](access-control.md)
-- [device](device.md)
-- [provider](provider.md)
+- [ac](ac.md)

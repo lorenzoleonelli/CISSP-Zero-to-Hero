@@ -2,15 +2,14 @@
 term: magnetic remanence
 slug: magnetic-remanence
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), magnetic representation of
-  residual information remaining on a magnetic medium after the medium has been cleared.
-  [NCS25] (See: clear, degauss, purge.).'
+summary: 'Magnetic representation of residual information remaining on a magnetic
+  medium after the medium has been cleared. [NCS25] (See: clear, degauss, purge.)'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - clear
 - degauss
 - purge
-- information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,4 +26,3 @@ sources:
 - [clear](clear.md)
 - [degauss](degauss.md)
 - [purge](purge.md)
-- [information](information.md)

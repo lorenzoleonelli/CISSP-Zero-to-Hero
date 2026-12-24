@@ -2,19 +2,18 @@
 term: security perimeter
 slug: security-perimeter
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a physical or logical
-  boundary that is defined for a domain or enclave and within which a particular security
-  policy or security architecture applies. (See: insider, outsider.).'
+summary: 'A physical or logical boundary that is defined for a domain or enclave and
+  within which a particular security policy or security architecture applies. (See:
+  insider, outsider.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - insider
 - outsider
-- reference
-- boundary
 - domain
 - enclave
 - security-policy
-- security-architecture
+- architecture
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,9 +29,7 @@ sources:
 ## Related Terms
 - [insider](insider.md)
 - [outsider](outsider.md)
-- [reference](reference.md)
-- [boundary](boundary.md)
 - [domain](domain.md)
 - [enclave](enclave.md)
 - [security-policy](security-policy.md)
-- [security-architecture](security-architecture.md)
+- [architecture](architecture.md)

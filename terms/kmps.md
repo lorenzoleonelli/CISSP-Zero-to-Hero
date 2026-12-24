@@ -2,14 +2,15 @@
 term: KMPS
 slug: kmps
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4), a document or set of documents
-  that describes, in detail, the organizational structure, responsible roles, and
-  organization rules for the functions identified in the Key Management Policy.
-aliases: []
+summary: A document or set of documents that describes, in detail, the organizational
+  structure, responsible roles, and organization rules for the functions identified
+  in the Key Management Policy.
+summary_source: NIST CSRC (NIST SP 800-57 Part 1 Rev. 4)
+aliases:
+- Key Management Practice Statement
+- Key Management Practices Statement
 related_terms:
 - key-management-policy
-- cryptographic-key
-- policy
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -39,5 +40,3 @@ sources:
 
 ## Related Terms
 - [key-management-policy](key-management-policy.md)
-- [cryptographic-key](cryptographic-key.md)
-- [policy](policy.md)

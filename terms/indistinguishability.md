@@ -2,18 +2,16 @@
 term: indistinguishability
 slug: indistinguishability
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), an attribute of an
-  encryption algorithm that is a formalization of the notion that the encryption of
-  some string is indistinguishable from the encryption of an equal-length string of
-  nonsense. (Compare: semantic security.).'
+summary: 'An attribute of an encryption algorithm that is a formalization of the notion
+  that the encryption of some string is indistinguishable from the encryption of an
+  equal-length string of nonsense. (Compare: semantic security.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - semantic-security
-- reference
 - attribute
 - encryption
 - algorithm
-- string
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,8 +26,6 @@ sources:
 
 ## Related Terms
 - [semantic-security](semantic-security.md)
-- [reference](reference.md)
 - [attribute](attribute.md)
 - [encryption](encryption.md)
 - [algorithm](algorithm.md)
-- [string](string.md)

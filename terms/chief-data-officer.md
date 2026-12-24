@@ -2,8 +2,9 @@
 term: Chief Data Officer
 slug: chief-data-officer
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-50r1), a senior executive responsible for the
-  utilization and governance of data across the agency or organization.
+summary: A senior executive responsible for the utilization and governance of data
+  across the agency or organization.
+summary_source: NIST CSRC (NIST SP 800-50r1)
 aliases: []
 related_terms: []
 review_status: sourced_draft

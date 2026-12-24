@@ -2,14 +2,15 @@
 term: Document Type Definition (DTD)
 slug: document-type-definition-dtd
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-95), a document defining the format of the contents
-  present between the tags in an XML or SGML document, and the way they should be
-  interpreted by the application reading the XML or SGML document.
+summary: A document defining the format of the contents present between the tags in
+  an XML or SGML document, and the way they should be interpreted by the application
+  reading the XML or SGML document.
+summary_source: NIST CSRC (NIST SP 800-95)
 aliases:
 - Document Type Definition
 - DTD
 related_terms:
-- application
+- extensible-markup-language-xml
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,4 +24,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/document_type_definition
 
 ## Related Terms
-- [application](application.md)
+- [extensible-markup-language-xml](extensible-markup-language-xml.md)

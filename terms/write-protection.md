@@ -2,12 +2,12 @@
 term: Write Protection
 slug: write-protection
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72), hardware or software
-  methods of preventing data from being written to a disk or other medium.
+summary: Hardware or software methods of preventing data from being written to a disk
+  or other medium.
+summary_source: NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72)
 aliases: []
 related_terms:
 - hardware
-- software
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,3 @@ sources:
 
 ## Related Terms
 - [hardware](hardware.md)
-- [software](software.md)

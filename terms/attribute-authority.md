@@ -2,24 +2,18 @@
 term: Attribute Authority
 slug: attribute-authority
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-32), an entity, recognized by the Federal PKI
-  Policy Authority or comparable Agency body as having the authority to verify the
-  association of attributes to an identity. Per IETF RFC 4949, 1. (N) A CA that issues
-  attribute certificates. 2. (O) "An authority [that] assigns privileges by issuing
-  attribute certificates." [X509] Deprecated Usage: The abbreviation "AA" SHOULD NOT
-  be used in an IDOC unless it is first defined in the IDOC.'
+summary: An entity, recognized by the Federal PKI Policy Authority or comparable Agency
+  body as having the authority to verify the association of attributes to an identity.
+summary_source: NIST CSRC (NIST SP 800-32)
 aliases:
-- attribute authority (AA)
 - AA
+- attribute authority (AA)
 related_terms:
-- entity
 - policy-authority
-- authority
 - verify
 - association
 - identity
-- attribute
-- deprecated
+- public-key-infrastructure-pki
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -37,15 +31,16 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/attribute_authority
 
 ### IETF RFC 4949 — IETF RFC 4949
-> "1. (N) A CA that issues attribute certificates. 2. (O) "An authority [that] assigns privileges by issuing attribute certificates." [X509] Deprecated Usage: The abbreviation "AA" SHOULD NOT be used in an IDOC unless it is first defined in the IDOC."
+> 1. (N) A CA that issues attribute certificates.
+>
+> 2. (O) "An authority [that] assigns privileges by issuing attribute certificates." [X509]
+>
+> Deprecated Usage: The abbreviation "AA" SHOULD NOT be used in an IDOC unless it is first defined in the IDOC.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [entity](entity.md)
 - [policy-authority](policy-authority.md)
-- [authority](authority.md)
 - [verify](verify.md)
 - [association](association.md)
 - [identity](identity.md)
-- [attribute](attribute.md)
-- [deprecated](deprecated.md)
+- [public-key-infrastructure-pki](public-key-infrastructure-pki.md)

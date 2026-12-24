@@ -2,19 +2,17 @@
 term: system-related security risk
 slug: system-related-security-risk
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-18r2), risk that arises through the loss of confidentiality,
-  integrity, or availability of information or systems and that considers impacts
-  to the organization (including assets, mission, functions, image, or reputation),
-  individuals, other organizations, and the Nation.
+summary: Risk that arises through the loss of confidentiality, integrity, or availability
+  of information or systems and that considers impacts to the organization (including
+  assets, mission, functions, image, or reputation), individuals, other organizations,
+  and the Nation.
+summary_source: NIST CSRC (NIST SP 800-18r2)
 aliases: []
 related_terms:
 - confidentiality
 - integrity
 - availability
-- information
 - mission
-- image
-- individuals
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -40,7 +38,4 @@ sources:
 - [confidentiality](confidentiality.md)
 - [integrity](integrity.md)
 - [availability](availability.md)
-- [information](information.md)
 - [mission](mission.md)
-- [image](image.md)
-- [individuals](individuals.md)

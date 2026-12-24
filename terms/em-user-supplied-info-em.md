@@ -2,13 +2,12 @@
 term: <em>user_supplied_info</em>
 slug: em-user-supplied-info-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-102), additional information that is provided
-  by an entity when requesting a timestamp from a TTA.
+summary: Additional information that is provided by an entity when requesting a timestamp
+  from a TTA.
+summary_source: NIST CSRC (NIST SP 800-102)
 aliases: []
 related_terms:
-- information
-- entity
-- timestamp
+- trusted-timestamp-authority-tta
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/user_supplied_info
 
 ## Related Terms
-- [information](information.md)
-- [entity](entity.md)
-- [timestamp](timestamp.md)
+- [trusted-timestamp-authority-tta](trusted-timestamp-authority-tta.md)

@@ -2,11 +2,10 @@
 term: <em>qInv</em>
 slug: em-qinv-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1), inverse of
-  q modulo p in the CRT format, i.e., q-1 mod p; an integer.
+summary: Inverse of q modulo p in the CRT format, i.e., q-1 mod p; an integer.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
 aliases: []
-related_terms:
-- inverse
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
 > "Inverse of q modulo p in the CRT format, i.e., q-1 mod p; an integer."
 > Link: https://csrc.nist.gov/glossary/term/q_inv
-
-## Related Terms
-- [inverse](inverse.md)

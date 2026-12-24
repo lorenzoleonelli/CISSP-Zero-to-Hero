@@ -2,15 +2,14 @@
 term: SSL VPN
 slug: ssl-vpn
 manual_locked: false
-summary: Per Huntress, an SSL VPN (Secure Sockets Layer Virtual Private Network) is
-  a type of VPN that allows users to access a network securely through a web browser.
-  It encrypts data, ensuring safe communication between the user and the network.
+summary: An SSL VPN (Secure Sockets Layer Virtual Private Network) is a type of VPN
+  that allows users to access a network securely through a web browser. It encrypts
+  data, ensuring safe communication between the user and the network.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - secure-sockets-layer-ssl
 - virtual-private-network-vpn
-- access
-- network
 - web-browser
 review_status: sourced_draft
 review_reasons: []
@@ -27,6 +26,4 @@ sources:
 ## Related Terms
 - [secure-sockets-layer-ssl](secure-sockets-layer-ssl.md)
 - [virtual-private-network-vpn](virtual-private-network-vpn.md)
-- [access](access.md)
-- [network](network.md)
 - [web-browser](web-browser.md)

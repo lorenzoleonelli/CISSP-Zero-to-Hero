@@ -2,7 +2,8 @@
 term: Disinfecting
 slug: disinfecting
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-83 Rev. 1), removing malware from within a file.
+summary: Removing malware from within a file.
+summary_source: NIST CSRC (NIST SP 800-83 Rev. 1)
 aliases: []
 related_terms:
 - malware

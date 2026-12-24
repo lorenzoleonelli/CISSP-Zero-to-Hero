@@ -2,17 +2,14 @@
 term: Traffic Filter
 slug: traffic-filter
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-15B, NIST SP 1800-15C), an entry in an access
-  control list that is installed on the router or switch to enforce access controls
-  on the network.
+summary: An entry in an access control list that is installed on the router or switch
+  to enforce access controls on the network.
+summary_source: NIST CSRC (NIST SP 1800-15B, NIST SP 1800-15C)
 aliases: []
 related_terms:
 - access-control-list-acl
 - router
 - switch
-- access
-- controls
-- network
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -29,6 +26,3 @@ sources:
 - [access-control-list-acl](access-control-list-acl.md)
 - [router](router.md)
 - [switch](switch.md)
-- [access](access.md)
-- [controls](controls.md)
-- [network](network.md)

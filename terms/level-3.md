@@ -2,14 +2,13 @@
 term: level 3
 slug: level-3
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8212), the risk management level that implements ISCM
-  for specific systems. Also refers to any element that is meant to be evaluated by
-  Level 3 personnel.
+summary: The risk management level that implements ISCM for specific systems. Also
+  refers to any element that is meant to be evaluated by Level 3 personnel.
+summary_source: NIST CSRC (NISTIR 8212)
 aliases: []
 related_terms:
 - risk-management-level
-- specific
-- element
+- information-security-continuous-monitoring-iscm
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,5 +23,4 @@ sources:
 
 ## Related Terms
 - [risk-management-level](risk-management-level.md)
-- [specific](specific.md)
-- [element](element.md)
+- [information-security-continuous-monitoring-iscm](information-security-continuous-monitoring-iscm.md)

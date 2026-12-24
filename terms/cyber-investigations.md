@@ -2,15 +2,13 @@
 term: Cyber Investigations
 slug: cyber-investigations
 manual_locked: false
-summary: Per CISA, the systematic process of identifying, collecting, preserving,
-  analyzing, and presenting digital evidence to detect, understand, and prosecute
-  crimes or security incidents conducted via the internet, computers, or networks.
+summary: The systematic process of identifying, collecting, preserving, analyzing,
+  and presenting digital evidence to detect, understand, and prosecute crimes or security
+  incidents conducted via the internet, computers, or networks.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- process
 - digital-evidence
-- negative-control-security
-- internet
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +22,4 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [process](process.md)
 - [digital-evidence](digital-evidence.md)
-- [negative-control-security](negative-control-security.md)
-- [internet](internet.md)

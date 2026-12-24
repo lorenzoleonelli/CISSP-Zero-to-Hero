@@ -2,18 +2,14 @@
 term: informational label
 slug: informational-label
 manual_locked: false
-summary: Per NIST CSRC (Cybersecurity Labeling of Consumer Software), provides facts
-  about properties or features of a product without any grading or evaluation. Information
-  may be displayed in a variety of ways, such as in tabular format or with icons or
-  text.
-aliases: []
+summary: Provides facts about properties or features of a product without any grading
+  or evaluation. Information may be displayed in a variety of ways, such as in tabular
+  format or with icons or text.
+summary_source: NIST CSRC (Cybersecurity Labeling of Consumer Software)
+aliases:
+- descriptive label
 related_terms:
-- cybersecurity
-- software
-- features
-- product
 - evaluation
-- information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,9 +23,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/informational_label
 
 ## Related Terms
-- [cybersecurity](cybersecurity.md)
-- [software](software.md)
-- [features](features.md)
-- [product](product.md)
 - [evaluation](evaluation.md)
-- [information](information.md)

@@ -2,9 +2,9 @@
 term: BLACK data
 slug: black-data
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), data that is protected
-  by encryption so that it can be transported or stored without fear of compromise.
-  Also known as encrypted data.
+summary: Data that is protected by encryption so that it can be transported or stored
+  without fear of compromise. Also known as encrypted data.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
 - encryption

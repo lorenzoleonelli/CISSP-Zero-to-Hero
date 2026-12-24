@@ -2,10 +2,11 @@
 term: Georedundancy
 slug: georedundancy
 manual_locked: false
-summary: Per CISA, the practice of distributing data, systems, or infrastructure across
-  multiple geographic locations to ensure availability and resilience. Georedundancy
-  supports disaster recovery and protects against outages, attacks, or natural disasters
-  affecting a single region.
+summary: The practice of distributing data, systems, or infrastructure across multiple
+  geographic locations to ensure availability and resilience. Georedundancy supports
+  disaster recovery and protects against outages, attacks, or natural disasters affecting
+  a single region.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - availability

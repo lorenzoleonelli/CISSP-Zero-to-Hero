@@ -2,23 +2,17 @@
 term: MLS
 slug: mls
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-53 Rev. 4), concept of processing information
-  with different classifications and categories that simultaneously permits access
-  by users with different security clearances and denies access to users who lack
-  authorization. Per IETF RFC 4949 (Informational / Cross-reference), see: multilevel
-  secure.'
+summary: Concept of processing information with different classifications and categories
+  that simultaneously permits access by users with different security clearances and
+  denies access to users who lack authorization.
+summary_source: NIST CSRC (NIST SP 800-53 Rev. 4)
 aliases:
+- Multi-Level Secure
+- Multi-Level Security
 - multilevel secure (MLS)
 - multilevel secure
 related_terms:
-- processing
-- information
-- access
-- negative-control-security
 - authorization
-- reference
-- information-system
-- trusted
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -43,15 +37,10 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "Describes an information system that is trusted to contain, and maintain separation between, resources (particularly stored data) of different security levels. (Examples: BLACKER, CANEWARE, KSOS, Multics, SCOMP.) Usage: Usually understood to mean that the system permits concurrent access by users who differ in their access authorizations, while denying users access to resources for which they lack authorization."
+> Describes an information system that is trusted to contain, and maintain separation between, resources (particularly stored data) of different security levels. (Examples: BLACKER, CANEWARE, KSOS, Multics, SCOMP.)
+>
+> Usage: Usually understood to mean that the system permits concurrent access by users who differ in their access authorizations, while denying users access to resources for which they lack authorization.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [processing](processing.md)
-- [information](information.md)
-- [access](access.md)
-- [negative-control-security](negative-control-security.md)
 - [authorization](authorization.md)
-- [reference](reference.md)
-- [information-system](information-system.md)
-- [trusted](trusted.md)

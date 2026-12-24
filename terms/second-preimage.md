@@ -2,13 +2,12 @@
 term: Second preimage
 slug: second-preimage
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-106), a message Ms’, that is different from a
-  given message Ms, such that its message digest is the same as the known message
-  digest of Ms.
+summary: A message Ms’, that is different from a given message Ms, such that its message
+  digest is the same as the known message digest of Ms.
+summary_source: NIST CSRC (NIST SP 800-106)
 aliases: []
 related_terms:
-- message
-- message-digest
+- md
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -30,5 +29,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/second_preimage
 
 ## Related Terms
-- [message](message.md)
-- [message-digest](message-digest.md)
+- [md](md.md)

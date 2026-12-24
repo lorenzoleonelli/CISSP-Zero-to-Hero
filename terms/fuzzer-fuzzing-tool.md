@@ -2,16 +2,14 @@
 term: Fuzzer (Fuzzing Tool)
 slug: fuzzer-fuzzing-tool
 manual_locked: false
-summary: Per CISA, a security testing tool that automatically inputs large amounts
-  of random or malformed data into software or systems to identify vulnerabilities,
-  crashes, or unexpected behavior.
+summary: A security testing tool that automatically inputs large amounts of random
+  or malformed data into software or systems to identify vulnerabilities, crashes,
+  or unexpected behavior.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - security-testing
 - random
-- software
-- identify
-- behavior
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,6 +25,3 @@ sources:
 ## Related Terms
 - [security-testing](security-testing.md)
 - [random](random.md)
-- [software](software.md)
-- [identify](identify.md)
-- [behavior](behavior.md)

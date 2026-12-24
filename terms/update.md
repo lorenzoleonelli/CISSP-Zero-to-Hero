@@ -2,20 +2,16 @@
 term: Update
 slug: update
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 1800-15B), new, improved, or fixed software, which
-  replaces older versions of the same software. For example, updating an operating
-  system brings it up-to-date with the latest drivers, system utilities, and security
-  software. The software publisher often provides updates free of charge. Per IETF
-  RFC 4949, see: "certificate update" and "key update".'
+summary: New, improved, or fixed software, which replaces older versions of the same
+  software. For example, updating an operating system brings it up-to-date with the
+  latest drivers, system utilities, and security software. The software publisher
+  often provides updates free of charge.
+summary_source: NIST CSRC (NIST SP 1800-15B)
 aliases: []
 related_terms:
 - certificate-update
 - key-update
-- software
-- backup
-- negative-control-security
-- patch
-- upgrade
+- os
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -53,8 +49,4 @@ sources:
 ## Related Terms
 - [certificate-update](certificate-update.md)
 - [key-update](key-update.md)
-- [software](software.md)
-- [backup](backup.md)
-- [negative-control-security](negative-control-security.md)
-- [patch](patch.md)
-- [upgrade](upgrade.md)
+- [os](os.md)

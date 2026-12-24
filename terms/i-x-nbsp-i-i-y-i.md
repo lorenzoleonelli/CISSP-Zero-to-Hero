@@ -2,7 +2,8 @@
 term: <i>X&nbsp;</i>:= <i>Y</i>
 slug: i-x-nbsp-i-i-y-i
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-108r1), <i>X</i> is defined to be equal to <i>Y.</i>.
+summary: <i>X</i> is defined to be equal to <i>Y.</i>
+summary_source: NIST CSRC (NIST SP 800-108r1)
 aliases: []
 related_terms: []
 review_status: sourced_draft

@@ -2,10 +2,12 @@
 term: impact value
 slug: impact-value
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-30 Rev. 1), the assessed potential
-  impact resulting from a compromise of the confidentiality, integrity, or availability
-  of an information type, expressed as a value of low, moderate, or high.
-aliases: []
+summary: The assessed potential impact resulting from a compromise of the confidentiality,
+  integrity, or availability of an information type, expressed as a value of low,
+  moderate, or high.
+summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-30 Rev. 1)
+aliases:
+- impact level
 related_terms:
 - impact
 - compromise
@@ -13,8 +15,6 @@ related_terms:
 - integrity
 - availability
 - information-type
-- value
-- unauthorized-disclosure
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -79,5 +79,3 @@ sources:
 - [integrity](integrity.md)
 - [availability](availability.md)
 - [information-type](information-type.md)
-- [value](value.md)
-- [unauthorized-disclosure](unauthorized-disclosure.md)

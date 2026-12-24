@@ -2,25 +2,14 @@
 term: certificate management
 slug: certificate-management
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), process whereby certificates
-  (as defined above) are generated, stored, protected, transferred, loaded, used,
-  and destroyed. Per IETF RFC 4949 (Informational / Cross-reference), the functions
-  that a CA may perform during the lifecycle of a digital certificate, including the
-  following: - Acquire and verify data items to bind into the certificate. - Encode
-  and sign the certificate. - Store the certificate in a directory or repository.
-  - Renew, rekey, and update the certificate. - Revoke the certificate and issue a
-  CRL. (See: archive management, certificate management, key management, security
-  architecture, token management.).'
+summary: Process whereby certificates (as defined above) are generated, stored, protected,
+  transferred, loaded, used, and destroyed.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
 - key-management
 - security-architecture
 - token-management
-- process
-- reference
-- digital-certificate
-- verify
-- certificate
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -52,15 +41,15 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/certificate_management
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "The functions that a CA may perform during the lifecycle of a digital certificate, including the following: - Acquire and verify data items to bind into the certificate. - Encode and sign the certificate. - Store the certificate in a directory or repository. - Renew, rekey, and update the certificate. - Revoke the certificate and issue a CRL. (See: archive management, certificate management, key management, security architecture, token management.)"
+> The functions that a CA may perform during the lifecycle of a digital certificate, including the following:
+> - Acquire and verify data items to bind into the certificate.
+> - Encode and sign the certificate.
+> - Store the certificate in a directory or repository.
+> - Renew, rekey, and update the certificate.
+> - Revoke the certificate and issue a CRL. (See: archive management, certificate management, key management, security architecture, token management.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [key-management](key-management.md)
 - [security-architecture](security-architecture.md)
 - [token-management](token-management.md)
-- [process](process.md)
-- [reference](reference.md)
-- [digital-certificate](digital-certificate.md)
-- [verify](verify.md)
-- [certificate](certificate.md)

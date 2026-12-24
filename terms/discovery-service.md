@@ -2,12 +2,11 @@
 term: Discovery Service
 slug: discovery-service
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-95), a service that enables agents to retrieve
-  Web services-related resource description.
+summary: A service that enables agents to retrieve Web services-related resource description.
+summary_source: NIST CSRC (NIST SP 800-95)
 aliases: []
 related_terms:
-- service
-- resource
+- ws
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,5 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/discovery_service
 
 ## Related Terms
-- [service](service.md)
-- [resource](resource.md)
+- [ws](ws.md)

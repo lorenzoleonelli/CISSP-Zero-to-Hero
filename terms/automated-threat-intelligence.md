@@ -2,9 +2,9 @@
 term: Automated Threat Intelligence
 slug: automated-threat-intelligence
 manual_locked: false
-summary: Per Huntress, automated threat intelligence is the use of technology and
-  AI to automatically collect, analyze, and act on cybersecurity threat data without
-  manual intervention.
+summary: Automated threat intelligence is the use of technology and AI to automatically
+  collect, analyze, and act on cybersecurity threat data without manual intervention.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - cybersecurity

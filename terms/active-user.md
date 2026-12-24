@@ -2,12 +2,10 @@
 term: active user
 slug: active-user
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), see: secondary definition
-  under "system user".'
+summary: Reference entry for active user.
+summary_source: ''
 aliases: []
-related_terms:
-- reference
-- system-user
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +17,3 @@ sources:
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "See: secondary definition under "system user"."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [reference](reference.md)
-- [system-user](system-user.md)

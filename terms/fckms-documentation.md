@@ -2,15 +2,15 @@
 term: FCKMS documentation
 slug: fckms-documentation
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), the documentation collected or produced
-  by the FCKMS service-providing organization (including the design documentation
-  of the CKMS that will be the foundation of the FCKMS) that states what services
-  and functions are to be provided to FCKMS service-using organizations.
+summary: The documentation collected or produced by the FCKMS service-providing organization
+  (including the design documentation of the CKMS that will be the foundation of the
+  FCKMS) that states what services and functions are to be provided to FCKMS service-using
+  organizations.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
 - fckms
-- service
-- design
+- ckms
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,5 +25,4 @@ sources:
 
 ## Related Terms
 - [fckms](fckms.md)
-- [service](service.md)
-- [design](design.md)
+- [ckms](ckms.md)

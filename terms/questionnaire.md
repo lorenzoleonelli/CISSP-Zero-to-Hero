@@ -2,12 +2,10 @@
 term: questionnaire
 slug: questionnaire
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7692), a sequence of questions to be used in determining
-  a state or condition.
+summary: A sequence of questions to be used in determining a state or condition.
+summary_source: NIST CSRC (NISTIR 7692)
 aliases: []
-related_terms:
-- sequence
-- state
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 7692)
 > "A sequence of questions to be used in determining a state or condition."
 > Link: https://csrc.nist.gov/glossary/term/questionnaire
-
-## Related Terms
-- [sequence](sequence.md)
-- [state](state.md)

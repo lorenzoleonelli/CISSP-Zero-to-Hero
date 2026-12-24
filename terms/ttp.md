@@ -2,16 +2,17 @@
 term: TTP
 slug: ttp
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-89), an entity other than the owner and verifier
-  that is trusted by the owner, the verifier or both to provide certain services.
-aliases: []
+summary: An entity other than the owner and verifier that is trusted by the owner,
+  the verifier or both to provide certain services.
+summary_source: NIST CSRC (NIST SP 800-89)
+aliases:
+- A Trusted Third Party
+- Tactic Technique Procedure
+- Tactics, Techniques and Procedures
+- Tactics, techniques, and procedures
+- trusted third party
 related_terms:
-- entity
-- owner
-- verifier
 - trusted
-- key-pair
-- trusted-party
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -47,9 +48,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/ttp
 
 ## Related Terms
-- [entity](entity.md)
-- [owner](owner.md)
-- [verifier](verifier.md)
 - [trusted](trusted.md)
-- [key-pair](key-pair.md)
-- [trusted-party](trusted-party.md)

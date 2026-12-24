@@ -2,8 +2,9 @@
 term: mission objective
 slug: mission-objective
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8406), a high-level goal that must be achieved for
-  an organization to succeed at its primary mission or purpose.
+summary: A high-level goal that must be achieved for an organization to succeed at
+  its primary mission or purpose.
+summary_source: NIST CSRC (NIST IR 8406)
 aliases: []
 related_terms:
 - mission

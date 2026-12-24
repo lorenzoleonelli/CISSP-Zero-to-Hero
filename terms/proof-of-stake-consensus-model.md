@@ -2,19 +2,16 @@
 term: Proof of stake consensus model
 slug: proof-of-stake-consensus-model
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8202), a consensus model where the blockchain network
-  is secured by users locking an amount of cryptocurrency into the blockchain network,
-  a process called staking. Participants with more stake in the system are more likely
-  to want it to succeed and to not be subverted, which gives them more weight during
-  consensus.
+summary: A consensus model where the blockchain network is secured by users locking
+  an amount of cryptocurrency into the blockchain network, a process called staking.
+  Participants with more stake in the system are more likely to want it to succeed
+  and to not be subverted, which gives them more weight during consensus.
+summary_source: NIST CSRC (NISTIR 8202)
 aliases: []
 related_terms:
 - consensus-model
 - blockchain-network
 - cryptocurrency
-- process
-- staking
-- backup
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -31,6 +28,3 @@ sources:
 - [consensus-model](consensus-model.md)
 - [blockchain-network](blockchain-network.md)
 - [cryptocurrency](cryptocurrency.md)
-- [process](process.md)
-- [staking](staking.md)
-- [backup](backup.md)

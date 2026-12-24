@@ -2,11 +2,10 @@
 term: one-source mapping
 slug: one-source-mapping
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8477), a mapping between concepts within a single
-  concept source.
+summary: A mapping between concepts within a single concept source.
+summary_source: NIST CSRC (NIST IR 8477)
 aliases: []
 related_terms:
-- mapping
 - concept-source
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/one_source_mapping
 
 ## Related Terms
-- [mapping](mapping.md)
 - [concept-source](concept-source.md)

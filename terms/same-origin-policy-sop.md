@@ -2,15 +2,15 @@
 term: Same-Origin Policy (SOP)
 slug: same-origin-policy-sop
 manual_locked: false
-summary: Per Huntress, same-Origin Policy (SOP) is a fundamental web security mechanism
-  that prevents a script loaded from one origin from interacting with resources from
-  a different origin to protect user data.
+summary: Same-Origin Policy (SOP) is a fundamental web security mechanism that prevents
+  a script loaded from one origin from interacting with resources from a different
+  origin to protect user data.
+summary_source: Huntress Cybersecurity 101
 aliases:
 - Same-Origin Policy
 - SOP
 related_terms:
-- security-mechanism
-- script
+- mechanism
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,5 +24,4 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [security-mechanism](security-mechanism.md)
-- [script](script.md)
+- [mechanism](mechanism.md)

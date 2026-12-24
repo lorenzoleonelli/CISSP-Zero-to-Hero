@@ -2,15 +2,16 @@
 term: decapsulation key
 slug: decapsulation-key
 manual_locked: false
-summary: Per NIST CSRC (FIPS 203), a cryptographic key produced by a KEM during key
-  generation and used during the decapsulation process. The decapsulation key must
-  be kept private and must be destroyed after it is no longer needed.
+summary: A cryptographic key produced by a KEM during key generation and used during
+  the decapsulation process. The decapsulation key must be kept private and must be
+  destroyed after it is no longer needed.
+summary_source: NIST CSRC (FIPS 203)
 aliases: []
 related_terms:
 - cryptographic-key
 - key-generation
 - decapsulation
-- process
+- kem-ciphertext
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -35,4 +36,4 @@ sources:
 - [cryptographic-key](cryptographic-key.md)
 - [key-generation](key-generation.md)
 - [decapsulation](decapsulation.md)
-- [process](process.md)
+- [kem-ciphertext](kem-ciphertext.md)

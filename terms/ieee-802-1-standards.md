@@ -2,14 +2,14 @@
 term: IEEE 802.1 Standards
 slug: ieee-802-1-standards
 manual_locked: false
-summary: Per Huntress, iEEE 802.1 working group creates specifications that define
-  how network devices should behave at the data link layer of the OSI model.
+summary: IEEE 802.1 working group creates specifications that define how network devices
+  should behave at the data link layer of the OSI model
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
-- group
-- network
 - data-link-layer
-- model
+- institute-of-electrical-and-electronics-engineers-ieee
+- osi
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,7 +23,6 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [group](group.md)
-- [network](network.md)
 - [data-link-layer](data-link-layer.md)
-- [model](model.md)
+- [institute-of-electrical-and-electronics-engineers-ieee](institute-of-electrical-and-electronics-engineers-ieee.md)
+- [osi](osi.md)

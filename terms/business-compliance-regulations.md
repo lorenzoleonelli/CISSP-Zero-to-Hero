@@ -2,13 +2,15 @@
 term: Business Compliance Regulations
 slug: business-compliance-regulations
 manual_locked: false
-summary: Per Huntress, business Compliance Regulations are legally mandated frameworks
-  and standards (such as HIPAA or GDPR) that organizations must follow to ensure they
-  are protecting sensitive data and operating ethically within their industry.
+summary: Business Compliance Regulations are legally mandated frameworks and standards
+  (such as HIPAA or GDPR) that organizations must follow to ensure they are protecting
+  sensitive data and operating ethically within their industry.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
-- hipaa
 - sensitive
+- health-insurance-portability-and-accountability-act
+- general-data-protection-regulation-gdpr
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -30,5 +32,6 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [hipaa](hipaa.md)
 - [sensitive](sensitive.md)
+- [health-insurance-portability-and-accountability-act](health-insurance-portability-and-accountability-act.md)
+- [general-data-protection-regulation-gdpr](general-data-protection-regulation-gdpr.md)

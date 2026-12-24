@@ -2,12 +2,12 @@
 term: Wireless Markup Language
 slug: wireless-markup-language
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7250, NISTIR 7387), a stripped down version of HTML
-  to allow mobile devices to access Web sites and pages that have been converted from
-  HTML to the more basic text format supported.
+summary: a stripped down version of HTML to allow mobile devices to access Web sites
+  and pages that have been converted from HTML to the more basic text format supported.
+summary_source: NIST CSRC (NISTIR 7250, NISTIR 7387)
 aliases: []
 related_terms:
-- access
+- hypertext-markup-language-html
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,4 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/wireless_markup_language
 
 ## Related Terms
-- [access](access.md)
+- [hypertext-markup-language-html](hypertext-markup-language-html.md)

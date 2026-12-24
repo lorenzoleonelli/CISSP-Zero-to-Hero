@@ -2,13 +2,13 @@
 term: Static key
 slug: static-key
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-227), a key that is intended for use for a relatively
-  long period of time and is typically intended for use in many instances of a cryptographic
-  key-establishment scheme. Contrast with ephemeral key.
+summary: A key that is intended for use for a relatively long period of time and is
+  typically intended for use in many instances of a cryptographic key-establishment
+  scheme. Contrast with ephemeral key.
+summary_source: NIST CSRC (NIST SP 800-227)
 aliases: []
 related_terms:
 - cryptographic-key
-- scheme
 - ephemeral-key
 review_status: needs_review
 review_reasons:
@@ -39,5 +39,4 @@ sources:
 
 ## Related Terms
 - [cryptographic-key](cryptographic-key.md)
-- [scheme](scheme.md)
 - [ephemeral-key](ephemeral-key.md)

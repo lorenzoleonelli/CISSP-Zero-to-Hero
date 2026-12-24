@@ -2,20 +2,12 @@
 term: Agent
 slug: agent
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), software programs that can interact with
-  their environment, receive information, and undertake self-directed actions in service
-  of a larger, externally-specified goal. Per Huntress, a background program that
-  performs tasks on a computer without direct user interaction.
+summary: Software programs that can interact with their environment, receive information,
+  and undertake self-directed actions in service of a larger, externally-specified
+  goal.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
-related_terms:
-- software
-- environment
-- information
-- service
-- computer
-- person
-- activity
-- ssl-vpn
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -56,13 +48,3 @@ sources:
 ### Huntress — Huntress Cybersecurity 101
 > "A background program that performs tasks on a computer without direct user interaction."
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
-
-## Related Terms
-- [software](software.md)
-- [environment](environment.md)
-- [information](information.md)
-- [service](service.md)
-- [computer](computer.md)
-- [person](person.md)
-- [activity](activity.md)
-- [ssl-vpn](ssl-vpn.md)

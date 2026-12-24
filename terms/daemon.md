@@ -2,15 +2,13 @@
 term: daemon
 slug: daemon
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a computer program
-  that is not invoked explicitly but waits until a specified condition occurs, and
-  then runs with no associated user (principal), usually for an administrative purpose.
-  (See: zombie.).'
+summary: 'A computer program that is not invoked explicitly but waits until a specified
+  condition occurs, and then runs with no associated user (principal), usually for
+  an administrative purpose. (See: zombie.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - zombie
-- reference
-- computer
 - principal
 review_status: sourced_draft
 review_reasons: []
@@ -26,6 +24,4 @@ sources:
 
 ## Related Terms
 - [zombie](zombie.md)
-- [reference](reference.md)
-- [computer](computer.md)
 - [principal](principal.md)

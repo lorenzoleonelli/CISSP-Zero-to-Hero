@@ -2,21 +2,17 @@
 term: Internet Engineering Steering Group (IESG)
 slug: internet-engineering-steering-group-iesg
 manual_locked: false
-summary: Per IETF RFC 4949 (Informational / Cross-reference), the part of the ISOC
-  responsible for technical management of IETF activities and administration of the
-  Internet Standards Process according to procedures approved by the ISOC Trustees.
-  Directly responsible for actions along the "standards track", including final approval
-  of specifications as Internet Standards. Composed of IETF Area Directors and the
-  IETF chairperson, who also chairs the IESG. (RFC 2026).
+summary: The part of the ISOC responsible for technical management of IETF activities
+  and administration of the Internet Standards Process according to procedures approved
+  by the ISOC Trustees. Directly responsible for actions along the "standards track",
+  including final approval of specifications as Internet Standards.
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases:
 - Internet Engineering Steering Group
 - IESG
 related_terms:
-- reference
-- activities
-- internet
-- process
-- approved
+- internet-society-isoc
+- internet-engineering-task-force-ietf
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,8 +26,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [reference](reference.md)
-- [activities](activities.md)
-- [internet](internet.md)
-- [process](process.md)
-- [approved](approved.md)
+- [internet-society-isoc](internet-society-isoc.md)
+- [internet-engineering-task-force-ietf](internet-engineering-task-force-ietf.md)

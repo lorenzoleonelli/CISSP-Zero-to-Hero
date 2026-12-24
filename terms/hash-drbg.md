@@ -2,11 +2,12 @@
 term: Hash_DRBG
 slug: hash-drbg
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-131A Rev.2), a DRBG specified in SP 800-90A based
-  on a hash function.
+summary: A DRBG specified in SP 800-90A based on a hash function.
+summary_source: NIST CSRC (NIST SP 800-131A Rev.2)
 aliases: []
 related_terms:
-- hash-function
+- cryptographic-hash-function
+- deterministic-random-bit-generator
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,4 +21,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/hash_drbg
 
 ## Related Terms
-- [hash-function](hash-function.md)
+- [cryptographic-hash-function](cryptographic-hash-function.md)
+- [deterministic-random-bit-generator](deterministic-random-bit-generator.md)

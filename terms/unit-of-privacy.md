@@ -2,8 +2,8 @@
 term: unit of privacy
 slug: unit-of-privacy
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-226), the choice of definition for neighboring
-  datasets.
+summary: The choice of definition for neighboring datasets.
+summary_source: NIST CSRC (NIST SP 800-226)
 aliases: []
 related_terms:
 - neighboring-datasets

@@ -2,7 +2,8 @@
 term: Group Identifier Level 2
 slug: group-identifier-level-2
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7250, NISTIR 7387), a GID1-like identifier.
+summary: a GID1-like identifier.
+summary_source: NIST CSRC (NISTIR 7250, NISTIR 7387)
 aliases: []
 related_terms:
 - identifier

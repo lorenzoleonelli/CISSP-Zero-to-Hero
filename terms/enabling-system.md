@@ -2,20 +2,15 @@
 term: enabling system
 slug: enabling-system
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1), a system that provides support
-  to the life cycle activities associated with the system of interest. Enabling systems
-  are not necessarily delivered with the system of interest and do not necessarily
-  exist in the operational environment of the system of interest.
+summary: A system that provides support to the life cycle activities associated with
+  the system of interest. Enabling systems are not necessarily delivered with the
+  system of interest and do not necessarily exist in the operational environment of
+  the system of interest.
+summary_source: NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1)
 aliases: []
 related_terms:
-- backup
-- support
 - life-cycle
-- activities
 - operational-environment
-- life-cycle-stages
-- communicate-p-function
-- operation
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -51,11 +46,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/enabling_system
 
 ## Related Terms
-- [backup](backup.md)
-- [support](support.md)
 - [life-cycle](life-cycle.md)
-- [activities](activities.md)
 - [operational-environment](operational-environment.md)
-- [life-cycle-stages](life-cycle-stages.md)
-- [communicate-p-function](communicate-p-function.md)
-- [operation](operation.md)

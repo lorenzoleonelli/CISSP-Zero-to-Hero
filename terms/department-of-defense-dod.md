@@ -2,8 +2,9 @@
 term: Department of Defense (DoD)
 slug: department-of-defense-dod
 manual_locked: false
-summary: Per CISA, an Executive branch agency of the federal government that coordinates
-  and oversees the United States Armed Forces.
+summary: An Executive branch agency of the federal government that coordinates and
+  oversees the United States Armed Forces.
+summary_source: CISA Glossary
 aliases:
 - Department of Defense
 - DoD
@@ -25,5 +26,7 @@ sources:
 > Link: https://www.cisa.gov/
 
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "Department of Defense. Usage: To avoid international misunderstanding, IDOCs SHOULD use this abbreviation only with a national qualifier (e.g., U.S. DoD)."
+> Department of Defense.
+>
+> Usage: To avoid international misunderstanding, IDOCs SHOULD use this abbreviation only with a national qualifier (e.g., U.S. DoD).
 > Link: https://datatracker.ietf.org/doc/html/rfc4949

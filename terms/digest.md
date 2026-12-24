@@ -2,13 +2,15 @@
 term: Digest
 slug: digest
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-232), output of a hash function or XOF. Per IETF
-  RFC 4949, see: message digest.'
-aliases: []
+summary: Output of a hash function or XOF.
+summary_source: NIST CSRC (NIST SP 800-232)
+aliases:
+- hash digest
 related_terms:
 - message-digest
-- hash-function
 - hash-digest
+- cryptographic-hash-function
+- extendable-output-function-xof
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -38,5 +40,6 @@ sources:
 
 ## Related Terms
 - [message-digest](message-digest.md)
-- [hash-function](hash-function.md)
 - [hash-digest](hash-digest.md)
+- [cryptographic-hash-function](cryptographic-hash-function.md)
+- [extendable-output-function-xof](extendable-output-function-xof.md)

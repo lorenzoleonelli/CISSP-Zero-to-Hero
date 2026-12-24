@@ -2,14 +2,13 @@
 term: Legacy Environment
 slug: legacy-environment
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-70 Rev. 4), a Custom environment containing older
-  systems or applications that may need to be secured to meet today’s threats, but
-  often use older, less secure communication mechanisms and need to be able to communicate
-  with other systems.
+summary: A Custom environment containing older systems or applications that may need
+  to be secured to meet today’s threats, but often use older, less secure communication
+  mechanisms and need to be able to communicate with other systems.
+summary_source: NIST CSRC (NIST SP 800-70 Rev. 4)
 aliases: []
 related_terms:
 - custom-environment
-- mechanisms
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -39,4 +38,3 @@ sources:
 
 ## Related Terms
 - [custom-environment](custom-environment.md)
-- [mechanisms](mechanisms.md)

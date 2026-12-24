@@ -2,10 +2,11 @@
 term: strong
 slug: strong
 manual_locked: false
-summary: 'Per IETF RFC 4949, 1. (I) /cryptography/ Used to describe a cryptographic
-  algorithm that would require a large amount of computational power to defeat it.
-  (See: strength, work factor, weak key.) 2. (I) /COMPUSEC/ Used to describe a security
-  mechanism that would be difficult to defeat. (See: strength, work factor.).'
+summary: '/cryptography/ Used to describe a cryptographic algorithm that would require
+  a large amount of computational power to defeat it. (See: strength, work factor,
+  weak key.) 2. (I) /COMPUSEC/ Used to describe a security mechanism that would be
+  difficult to defeat. (See: strength, work factor.)'
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
 - strength
@@ -13,8 +14,8 @@ related_terms:
 - weak-key
 - cryptography
 - cryptographic-algorithm
+- mechanism
 - compusec
-- security-mechanism
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +25,9 @@ sources:
 ---
 
 ### IETF RFC 4949 — IETF RFC 4949
-> "1. (I) /cryptography/ Used to describe a cryptographic algorithm that would require a large amount of computational power to defeat it. (See: strength, work factor, weak key.) 2. (I) /COMPUSEC/ Used to describe a security mechanism that would be difficult to defeat. (See: strength, work factor.)"
+> 1. (I) /cryptography/ Used to describe a cryptographic algorithm that would require a large amount of computational power to defeat it. (See: strength, work factor, weak key.)
+>
+> 2. (I) /COMPUSEC/ Used to describe a security mechanism that would be difficult to defeat. (See: strength, work factor.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
@@ -33,5 +36,5 @@ sources:
 - [weak-key](weak-key.md)
 - [cryptography](cryptography.md)
 - [cryptographic-algorithm](cryptographic-algorithm.md)
+- [mechanism](mechanism.md)
 - [compusec](compusec.md)
-- [security-mechanism](security-mechanism.md)

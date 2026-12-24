@@ -2,8 +2,9 @@
 term: Security dependencies
 slug: security-dependencies
 manual_locked: false
-summary: Per Huntress, security dependencies are the links or relationships between
-  components, processes, and entities within your company’s cybersecurity ecosystem.
+summary: Security dependencies are the links or relationships between components,
+  processes, and entities within your company’s cybersecurity ecosystem.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - cybersecurity

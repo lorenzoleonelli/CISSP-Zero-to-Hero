@@ -2,14 +2,13 @@
 term: physical authenticator
 slug: physical-authenticator
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4), an authenticator that the claimant proves
-  possession of as part of an authentication process.
+summary: An authenticator that the claimant proves possession of as part of an authentication
+  process.
+summary_source: NIST CSRC (NIST SP 800-63-4)
 aliases: []
 related_terms:
-- claimant
 - possession
 - authentication
-- process
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,7 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/physical_authenticator
 
 ## Related Terms
-- [claimant](claimant.md)
 - [possession](possession.md)
 - [authentication](authentication.md)
-- [process](process.md)

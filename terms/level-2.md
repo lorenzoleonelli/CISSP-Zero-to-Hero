@@ -2,17 +2,14 @@
 term: level 2
 slug: level-2
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8212), the risk management level that addresses the
-  risk strategy, policies, and procedures for a specific mission or business process
-  (but not the entire organization). Also refers to any element that is meant to be
-  evaluated by Level 2 personnel.
+summary: The risk management level that addresses the risk strategy, policies, and
+  procedures for a specific mission or business process (but not the entire organization).
+  Also refers to any element that is meant to be evaluated by Level 2 personnel.
+summary_source: NIST CSRC (NISTIR 8212)
 aliases: []
 related_terms:
 - risk-management-level
-- specific
 - mission
-- process
-- element
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,7 +24,4 @@ sources:
 
 ## Related Terms
 - [risk-management-level](risk-management-level.md)
-- [specific](specific.md)
 - [mission](mission.md)
-- [process](process.md)
-- [element](element.md)

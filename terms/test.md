@@ -2,20 +2,15 @@
 term: Test
 slug: test
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-137), a type of assessment method that is characterized
-  by the process of exercising one or more assessment objects under specified conditions
-  to compare actual with expected behavior, the results of which are used to support
-  the determination of security control effectiveness over time.
+summary: A type of assessment method that is characterized by the process of exercising
+  one or more assessment objects under specified conditions to compare actual with
+  expected behavior, the results of which are used to support the determination of
+  security control effectiveness over time.
+summary_source: NIST CSRC (NIST SP 800-137)
 aliases: []
 related_terms:
 - assessment-method
-- process
-- behavior
-- results
-- support
 - security-control-effectiveness
-- evaluation
-- metrics
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -45,10 +40,4 @@ sources:
 
 ## Related Terms
 - [assessment-method](assessment-method.md)
-- [process](process.md)
-- [behavior](behavior.md)
-- [results](results.md)
-- [support](support.md)
 - [security-control-effectiveness](security-control-effectiveness.md)
-- [evaluation](evaluation.md)
-- [metrics](metrics.md)

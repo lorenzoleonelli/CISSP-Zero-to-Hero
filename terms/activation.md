@@ -2,13 +2,13 @@
 term: activation
 slug: activation
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4), the process of inputting an activation
-  factor into a multi-factor authenticator to enable its use for authentication.
+summary: The process of inputting an activation factor into a multi-factor authenticator
+  to enable its use for authentication.
+summary_source: NIST CSRC (NIST SP 800-63-4)
 aliases: []
 related_terms:
-- process
 - activation-factor
-- multi-factor
+- mf
 - authentication
 review_status: sourced_draft
 review_reasons: []
@@ -23,7 +23,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/activation
 
 ## Related Terms
-- [process](process.md)
 - [activation-factor](activation-factor.md)
-- [multi-factor](multi-factor.md)
+- [mf](mf.md)
 - [authentication](authentication.md)

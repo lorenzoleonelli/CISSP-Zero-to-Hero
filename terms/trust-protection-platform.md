@@ -2,15 +2,13 @@
 term: Trust Protection Platform
 slug: trust-protection-platform
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D), the
-  Venafi Machine Identity Protection platform used in the example implementation described
-  in this practice guide.
-aliases: []
+summary: The Venafi Machine Identity Protection platform used in the example implementation
+  described in this practice guide.
+summary_source: NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D)
+aliases:
+- TPP
 related_terms:
 - identity
-- protection
-- platform
-- implementation
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,6 +23,3 @@ sources:
 
 ## Related Terms
 - [identity](identity.md)
-- [protection](protection.md)
-- [platform](platform.md)
-- [implementation](implementation.md)

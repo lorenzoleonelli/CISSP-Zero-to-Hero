@@ -2,18 +2,12 @@
 term: life cycle stages
 slug: life-cycle-stages
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160v1r1), period that begins when a system is
-  conceived and ends when the system is no longer available for use.
-aliases: []
-related_terms:
-- backup
-- system-development-life-cycle-sdlc
-- analysis
-- design
-- implementation
-- negative-control-security
-- life-cycle
-- supply-chain
+summary: Period that begins when a system is conceived and ends when the system is
+  no longer available for use.
+summary_source: NIST CSRC (NIST SP 800-160v1r1)
+aliases:
+- system life cycle
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -40,13 +34,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
 > "The period of time that begins when a system is conceived and ends when the system is no longer available for use. Refer to life cycle stages."
 > Link: https://csrc.nist.gov/glossary/term/life_cycle_stages
-
-## Related Terms
-- [backup](backup.md)
-- [system-development-life-cycle-sdlc](system-development-life-cycle-sdlc.md)
-- [analysis](analysis.md)
-- [design](design.md)
-- [implementation](implementation.md)
-- [negative-control-security](negative-control-security.md)
-- [life-cycle](life-cycle.md)
-- [supply-chain](supply-chain.md)

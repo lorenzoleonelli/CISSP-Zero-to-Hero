@@ -2,32 +2,14 @@
 term: insider
 slug: insider
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2015), any person with authorized access to any
-  United States Government resource to include personnel, facilities, information,
-  equipment, networks, or systems. Per IETF RFC 4949, 1. (I) A user (usually a person)
-  that accesses a system from a position that is inside the system''s security perimeter.
-  (Compare: authorized user, outsider, unauthorized user.) Tutorial: An insider has
-  been assigned a role that has more privileges to access system resources than do
-  some other types of users, or can access those resources without being constrained
-  by some access controls that are applied to outside users. For example, a salesclerk
-  is an insider who has access to the cash register, but a store customer is an outsider.
-  The actions performed by an insider in accessing the system may be either authorized
-  or unauthorized; i.e., an insider may act either as an authorized user or as an
-  unauthorized user. 2. (O) A person with authorized physical access to the system.
-  Example: In this sense, an office janitor is an insider, but a burglar or casual
-  visitor is not. [NRC98] 3. (O) A person with an organizational status that causes
-  the system or members of the organization to view access requests as being authorized.
-  Example: In this sense, a purchasing agent is an insider but a vendor is not. [NRC98].'
+summary: Any person with authorized access to any United States Government resource
+  to include personnel, facilities, information, equipment, networks, or systems.
+summary_source: NIST CSRC (CNSSI 4009-2015)
 aliases: []
 related_terms:
-- authorized-user
 - outsider
+- authorized-user
 - unauthorized-user
-- person
-- authorized
-- access
-- resource
-- information
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -74,15 +56,18 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/insider
 
 ### IETF RFC 4949 — IETF RFC 4949
-> "1. (I) A user (usually a person) that accesses a system from a position that is inside the system's security perimeter. (Compare: authorized user, outsider, unauthorized user.) Tutorial: An insider has been assigned a role that has more privileges to access system resources than do some other types of users, or can access those resources without being constrained by some access controls that are applied to outside users. For example, a salesclerk is an insider who has access to the cash register, but a store customer is an outsider. The actions performed by an insider in accessing the system may be either authorized or unauthorized; i.e., an insider may act either as an authorized user or as an unauthorized user. 2. (O) A person with authorized physical access to the system. Example: In this sense, an office janitor is an insider, but a burglar or casual visitor is not. [NRC98] 3. (O) A person with an organizational status that causes the system or members of the organization to view access requests as being authorized. Example: In this sense, a purchasing agent is an insider but a vendor is not. [NRC98]"
+> 1. (I) A user (usually a person) that accesses a system from a position that is inside the system's security perimeter. (Compare: authorized user, outsider, unauthorized user.)
+>
+> Tutorial: An insider has been assigned a role that has more privileges to access system resources than do some other types of users, or can access those resources without being constrained by some access controls that are applied to outside users. For example, a salesclerk is an insider who has access to the cash register, but a store customer is an outsider.
+>
+> The actions performed by an insider in accessing the system may be either authorized or unauthorized; i.e., an insider may act either as an authorized user or as an unauthorized user.
+>
+> 2. (O) A person with authorized physical access to the system. Example: In this sense, an office janitor is an insider, but a burglar or casual visitor is not. [NRC98]
+>
+> 3. (O) A person with an organizational status that causes the system or members of the organization to view access requests as being authorized. Example: In this sense, a purchasing agent is an insider but a vendor is not. [NRC98]
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [authorized-user](authorized-user.md)
 - [outsider](outsider.md)
+- [authorized-user](authorized-user.md)
 - [unauthorized-user](unauthorized-user.md)
-- [person](person.md)
-- [authorized](authorized.md)
-- [access](access.md)
-- [resource](resource.md)
-- [information](information.md)

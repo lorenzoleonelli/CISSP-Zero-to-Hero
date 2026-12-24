@@ -2,12 +2,11 @@
 term: Snapshot
 slug: snapshot
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-125), a record of the state of a running image,
-  generally captured as the differences between an image and the current state.
+summary: A record of the state of a running image, generally captured as the differences
+  between an image and the current state.
+summary_source: NIST CSRC (NIST SP 800-125)
 aliases: []
-related_terms:
-- state
-- image
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-125)
 > "A record of the state of a running image, generally captured as the differences between an image and the current state."
 > Link: https://csrc.nist.gov/glossary/term/snapshot
-
-## Related Terms
-- [state](state.md)
-- [image](image.md)

@@ -2,14 +2,14 @@
 term: Template Generator
 slug: template-generator
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-85B), in the PIV context a template generator
-  is a software library providing facilities for the conversion of images conformant
-  to FINGSTD to templates conformant to MINUSTD for storage on the PIV card.
+summary: In the PIV context a template generator is a software library providing facilities
+  for the conversion of images conformant to FINGSTD to templates conformant to MINUSTD
+  for storage on the PIV card.
+summary_source: NIST CSRC (NIST SP 800-85B)
 aliases: []
 related_terms:
-- context
-- software
 - piv-card
+- derived-personal-identity-verification-piv
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,6 +23,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/template_generator
 
 ## Related Terms
-- [context](context.md)
-- [software](software.md)
 - [piv-card](piv-card.md)
+- [derived-personal-identity-verification-piv](derived-personal-identity-verification-piv.md)

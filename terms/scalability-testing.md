@@ -2,12 +2,10 @@
 term: Scalability testing
 slug: scalability-testing
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), testing the ability of a system to handle
-  an increasing amount of work correctly.
+summary: Testing the ability of a system to handle an increasing amount of work correctly.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
-- testing
-- backup
 - handle
 review_status: sourced_draft
 review_reasons: []
@@ -22,6 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/scalability_testing
 
 ## Related Terms
-- [testing](testing.md)
-- [backup](backup.md)
 - [handle](handle.md)

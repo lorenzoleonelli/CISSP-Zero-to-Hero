@@ -2,14 +2,14 @@
 term: baseline configuration
 slug: baseline-configuration
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-172A), a documented set of specifications for
-  a system or a configuration item within a system that has been formally reviewed
-  and agreed on at a given point in time and which can only be changed through change
-  control procedures.
-aliases: []
+summary: A documented set of specifications for a system or a configuration item within
+  a system that has been formally reviewed and agreed on at a given point in time
+  and which can only be changed through change control procedures.
+summary_source: NIST CSRC (NIST SP 800-172A)
+aliases:
+- Configuration Baseline
 related_terms:
-- backup
-- information-system
+- ci
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -67,5 +67,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/baseline_configuration
 
 ## Related Terms
-- [backup](backup.md)
-- [information-system](information-system.md)
+- [ci](ci.md)

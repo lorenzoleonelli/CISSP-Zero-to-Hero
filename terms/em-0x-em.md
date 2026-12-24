@@ -2,12 +2,10 @@
 term: <em>0x</em>
 slug: em-0x-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-106), a string of x zero bits. For example, 05
-  = 00000.
+summary: A string of x zero bits. For example, 05 = 00000.
+summary_source: NIST CSRC (NIST SP 800-106)
 aliases: []
-related_terms:
-- string
-- bit-string
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -41,7 +39,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-90A Rev. 1)
 > "A string of x zero bits."
 > Link: https://csrc.nist.gov/glossary/term/x_power_x
-
-## Related Terms
-- [string](string.md)
-- [bit-string](bit-string.md)

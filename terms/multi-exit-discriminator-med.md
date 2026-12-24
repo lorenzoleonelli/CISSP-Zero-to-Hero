@@ -2,13 +2,15 @@
 term: Multi-Exit Discriminator (MED)
 slug: multi-exit-discriminator-med
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-54), a BGP attribute used on external links to
-  indicate preferred entry or exit points (among many) for an AS.
+summary: A BGP attribute used on external links to indicate preferred entry or exit
+  points (among many) for an AS.
+summary_source: NIST CSRC (NIST SP 800-54)
 aliases:
 - Multi-Exit Discriminator
 - MED
 related_terms:
 - attribute
+- border-gateway-protocol-bgp
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,3 +25,4 @@ sources:
 
 ## Related Terms
 - [attribute](attribute.md)
+- [border-gateway-protocol-bgp](border-gateway-protocol-bgp.md)

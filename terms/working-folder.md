@@ -2,8 +2,9 @@
 term: working folder
 slug: working-folder
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8212), the Windows folder that contains all the ISCMAx
-  assessment files to be merged into an organizational assessment.
+summary: The Windows folder that contains all the ISCMAx assessment files to be merged
+  into an organizational assessment.
+summary_source: NIST CSRC (NISTIR 8212)
 aliases: []
 related_terms: []
 review_status: sourced_draft

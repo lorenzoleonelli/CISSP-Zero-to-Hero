@@ -2,13 +2,13 @@
 term: Persistent Foothold
 slug: persistent-foothold
 manual_locked: false
-summary: Per Huntress, a persistent foothold is an attacker mechanism to automatically
-  re-trigger some malware (maybe a stub or even fully loaded malware) across potential
-  interruptions like restarts or user logoffs.
+summary: A persistent foothold is an attacker mechanism to automatically re-trigger
+  some malware (maybe a stub or even fully loaded malware) across potential interruptions
+  like restarts or user logoffs.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - attacker
-- mechanism
 - malware
 review_status: sourced_draft
 review_reasons: []
@@ -24,5 +24,4 @@ sources:
 
 ## Related Terms
 - [attacker](attacker.md)
-- [mechanism](mechanism.md)
 - [malware](malware.md)

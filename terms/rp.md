@@ -2,19 +2,18 @@
 term: RP
 slug: rp
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-17b, NIST SP 1800-17c), an entity that relies
-  upon the subscriber’s authenticator(s) and credentials or a verifier’s assertion
-  of a claimant’s identity, typically to process a transaction or grant access to
-  information or a system.
-aliases: []
+summary: An entity that relies upon the subscriber’s authenticator(s) and credentials
+  or a verifier’s assertion of a claimant’s identity, typically to process a transaction
+  or grant access to information or a system.
+summary_source: NIST CSRC (NIST SP 1800-17b, NIST SP 1800-17c)
+aliases:
+- Relying Party
+- Resource Pooling
+- resource provider
+- Responsible Person
 related_terms:
-- entity
 - subscriber
-- verifier
-- assertion
-- claimant
 - identity
-- process
 - transaction
 review_status: needs_review
 review_reasons:
@@ -44,11 +43,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/rp
 
 ## Related Terms
-- [entity](entity.md)
 - [subscriber](subscriber.md)
-- [verifier](verifier.md)
-- [assertion](assertion.md)
-- [claimant](claimant.md)
 - [identity](identity.md)
-- [process](process.md)
 - [transaction](transaction.md)

@@ -2,17 +2,15 @@
 term: next generation encryption (NGE)
 slug: next-generation-encryption-nge
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2022), an NSA portfolio of development programs
-  to support the DoD's Cryptographic Modernization Initiative to modernize the NSA-certified
-  cryptographic product inventory.
+summary: An NSA portfolio of development programs to support the DoD's Cryptographic
+  Modernization Initiative to modernize the NSA-certified cryptographic product inventory.
+summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases:
 - next generation encryption
 - NGE
 related_terms:
-- support
-- cryptographic-modernization
-- cryptographic
-- product
+- cmi
+- national-security-agency-nsa
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,7 +24,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/next_generation_encryption
 
 ## Related Terms
-- [support](support.md)
-- [cryptographic-modernization](cryptographic-modernization.md)
-- [cryptographic](cryptographic.md)
-- [product](product.md)
+- [cmi](cmi.md)
+- [national-security-agency-nsa](national-security-agency-nsa.md)

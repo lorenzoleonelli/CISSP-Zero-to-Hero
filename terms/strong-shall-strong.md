@@ -2,25 +2,17 @@
 term: <strong>Shall</strong>
 slug: strong-shall-strong
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-108r1), the term used to indicate a requirement
-  of a Federal Information Processing Standard (FIPS) or a requirement that needs
-  to be fulfilled to claim conformance with this Recommendation. Note that <strong>shall</strong>
-  may be coupled with <strong>not</strong> to become <strong>shall not</strong>.
+summary: A requirement that needs to be fulfilled to claim conformance to this Recommendation.
+  Note that <strong>shall</strong> may be coupled with <strong>not</strong> to become
+  <strong>shall not</strong>.
+summary_source: NIST CSRC (NIST SP 800-56C Rev. 2)
 aliases: []
 related_terms:
-- information
-- processing
-- claim
-- recommendation
 - strong
-- testing
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
 sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-108r1)
-  url: https://csrc.nist.gov/glossary/term/shall
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-56C Rev. 2)
   url: https://csrc.nist.gov/glossary/term/shall
@@ -29,15 +21,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/shall
 - name: NIST CSRC
   ref: NIST CSRC (FIPS 186-5)
-  url: https://csrc.nist.gov/glossary/term/shall
-- name: NIST CSRC
-  ref: NIST CSRC (FIPS 203, FIPS 204, FIPS 205)
-  url: https://csrc.nist.gov/glossary/term/shall
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-232)
-  url: https://csrc.nist.gov/glossary/term/shall
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-227)
   url: https://csrc.nist.gov/glossary/term/shall
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-102, NIST SP 800-107 Rev. 1, NIST SP 800-89)
@@ -52,9 +35,6 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-135 Rev. 1, NIST SP 800-56B Rev. 2, NIST SP 800-175B
     Rev. 1)
-  url: https://csrc.nist.gov/glossary/term/shall
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-38F)
   url: https://csrc.nist.gov/glossary/term/shall
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-56C)
@@ -73,10 +53,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/shall
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-108r1)
-> "The term used to indicate a requirement of a Federal Information Processing Standard (FIPS) or a requirement that needs to be fulfilled to claim conformance with this Recommendation. Note that <strong>shall</strong> may be coupled with <strong>not</strong> to become <strong>shall not</strong>."
-> Link: https://csrc.nist.gov/glossary/term/shall
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-56C Rev. 2)
 > "A requirement that needs to be fulfilled to claim conformance to this Recommendation. Note that <strong>shall</strong> may be coupled with <strong>not</strong> to become <strong>shall not</strong>."
 > Link: https://csrc.nist.gov/glossary/term/shall
@@ -87,18 +63,6 @@ sources:
 
 ### NIST CSRC — NIST CSRC (FIPS 186-5)
 > "Used to indicate a requirement of this standard."
-> Link: https://csrc.nist.gov/glossary/term/shall
-
-### NIST CSRC — NIST CSRC (FIPS 203, FIPS 204, FIPS 205)
-> "Used to indicate a requirement of this standard."
-> Link: https://csrc.nist.gov/glossary/term/shall
-
-### NIST CSRC — NIST CSRC (NIST SP 800-232)
-> "Term used to express a requirement that needs to be fulfilled to claim conformance to this standard."
-> Link: https://csrc.nist.gov/glossary/term/shall
-
-### NIST CSRC — NIST CSRC (NIST SP 800-227)
-> "Used to indicate a requirement of this document that will be tested by a CMVP testing lab."
 > Link: https://csrc.nist.gov/glossary/term/shall
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-102, NIST SP 800-107 Rev. 1, NIST SP 800-89)
@@ -115,10 +79,6 @@ sources:
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-135 Rev. 1, NIST SP 800-56B Rev. 2, NIST SP 800-175B Rev. 1)
 > "This term is used to indicate a requirement that needs to be fulfilled to claim conformance to this Recommendation. Note that shall may be coupled with not to become shall not."
-> Link: https://csrc.nist.gov/glossary/term/shall
-
-### NIST CSRC — NIST CSRC (NIST SP 800-38F)
-> "Is required to. Requirements apply to conforming implementations."
 > Link: https://csrc.nist.gov/glossary/term/shall
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-56C)
@@ -142,9 +102,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/shall
 
 ## Related Terms
-- [information](information.md)
-- [processing](processing.md)
-- [claim](claim.md)
-- [recommendation](recommendation.md)
 - [strong](strong.md)
-- [testing](testing.md)

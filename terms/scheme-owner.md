@@ -2,17 +2,12 @@
 term: Scheme Owner
 slug: scheme-owner
 manual_locked: false
-summary: Per NIST CSRC (Cybersecurity Labeling for Consumer IoT Products), person
-  or organization responsible for the development and maintenance of a conformity
-  assessment system or conformity assessment scheme.
+summary: Person or organization responsible for the development and maintenance of
+  a conformity assessment system or conformity assessment scheme.
+summary_source: NIST CSRC (Cybersecurity Labeling for Consumer IoT Products)
 aliases: []
 related_terms:
-- cybersecurity
-- person
 - conformity-assessment
-- backup
-- scheme
-- entity
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,9 +29,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/scheme_owner
 
 ## Related Terms
-- [cybersecurity](cybersecurity.md)
-- [person](person.md)
 - [conformity-assessment](conformity-assessment.md)
-- [backup](backup.md)
-- [scheme](scheme.md)
-- [entity](entity.md)

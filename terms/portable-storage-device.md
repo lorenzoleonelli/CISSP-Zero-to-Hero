@@ -2,22 +2,14 @@
 term: portable storage device
 slug: portable-storage-device
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-171r3), a system component that can be inserted
-  into and removed from a system and that is used to store information or data (e.g.,
-  text, video, audio, and/or image data). Such components are typically implemented
-  on magnetic, optical, or solid-state devices (e.g., compact/digital video disks,
-  flash/thumb drives, external solid-state drives, external hard disk drives, flash
-  memory cards/drives that contain nonvolatile memory).
-aliases: []
+summary: A system component that can be inserted into and removed from a system and
+  that is used to store information or data (e.g., text, video, audio, and/or image
+  data).
+summary_source: NIST CSRC (NIST SP 800-171r3)
+aliases:
+- removable media device
 related_terms:
-- system-component
-- backup
-- information
-- image
-- state
-- device
-- information-system
-- computer
+- sc
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -74,11 +66,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/portable_storage_device
 
 ## Related Terms
-- [system-component](system-component.md)
-- [backup](backup.md)
-- [information](information.md)
-- [image](image.md)
-- [state](state.md)
-- [device](device.md)
-- [information-system](information-system.md)
-- [computer](computer.md)
+- [sc](sc.md)

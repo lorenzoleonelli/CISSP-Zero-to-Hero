@@ -2,8 +2,8 @@
 term: concept type
 slug: concept-type
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8477), a category of concepts found within a particular
-  domain.
+summary: A category of concepts found within a particular domain.
+summary_source: NIST CSRC (NIST IR 8477)
 aliases: []
 related_terms:
 - category

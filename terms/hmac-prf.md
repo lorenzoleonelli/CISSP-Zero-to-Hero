@@ -2,11 +2,12 @@
 term: HMAC-PRF
 slug: hmac-prf
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-135 Rev. 1), the HMAC function being used as a
-  PRF.
+summary: The HMAC function being used as a PRF.
+summary_source: NIST CSRC (NIST SP 800-135 Rev. 1)
 aliases: []
 related_terms:
-- communicate-p-function
+- hash-message-authentication-code
+- prf
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,4 +21,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/hmac_prf
 
 ## Related Terms
-- [communicate-p-function](communicate-p-function.md)
+- [hash-message-authentication-code](hash-message-authentication-code.md)
+- [prf](prf.md)

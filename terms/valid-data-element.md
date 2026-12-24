@@ -2,14 +2,13 @@
 term: Valid Data Element
 slug: valid-data-element
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38C), a payload, an associated data string, or
-  a nonce that satisfies the restrictions of the formatting function.
+summary: A payload, an associated data string, or a nonce that satisfies the restrictions
+  of the formatting function.
+summary_source: NIST CSRC (NIST SP 800-38C)
 aliases: []
 related_terms:
 - payload
-- associated-data
-- string
-- nonce
+- ad
 - formatting-function
 review_status: sourced_draft
 review_reasons: []
@@ -25,7 +24,5 @@ sources:
 
 ## Related Terms
 - [payload](payload.md)
-- [associated-data](associated-data.md)
-- [string](string.md)
-- [nonce](nonce.md)
+- [ad](ad.md)
 - [formatting-function](formatting-function.md)

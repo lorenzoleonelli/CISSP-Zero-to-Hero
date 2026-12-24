@@ -2,14 +2,12 @@
 term: Blackbox
 slug: blackbox
 manual_locked: false
-summary: Per CISA, black Box refers to penetration testing methodology where testers
-  have no prior system knowledge, simulating real-world attacks.
+summary: Black Box refers to penetration testing methodology where testers have no
+  prior system knowledge, simulating real-world attacks
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- black
 - penetration-testing
-- backup
-- knowledge
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,7 +21,4 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [black](black.md)
 - [penetration-testing](penetration-testing.md)
-- [backup](backup.md)
-- [knowledge](knowledge.md)

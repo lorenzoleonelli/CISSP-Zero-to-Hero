@@ -2,13 +2,11 @@
 term: direct attack
 slug: direct-attack
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), see: secondary definition
-  under "attack". (Compare: indirect attack.).'
+summary: Reference entry for direct attack.
+summary_source: ''
 aliases: []
 related_terms:
 - indirect-attack
-- reference
-- attack
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,5 +21,3 @@ sources:
 
 ## Related Terms
 - [indirect-attack](indirect-attack.md)
-- [reference](reference.md)
-- [attack](attack.md)

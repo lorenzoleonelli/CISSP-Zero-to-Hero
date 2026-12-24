@@ -2,28 +2,13 @@
 term: Web Server
 slug: web-server
 manual_locked: false
-summary: Per SANS, a software process that runs on a host computer connected to the
-  Internet to respond to HTTP requests for documents from client web browsers. Per
-  NIST CSRC (NIST SP 800-44 Version 2), a computer that provides World Wide Web (WWW)
-  services on the Internet. It includes the hardware, operating system, Web server
-  software, and Web site content (Web pages). If the Web server is used internally
-  and not by the public, it may be known as an “intranet server.”. Per IETF RFC 4949
-  (Informational / Cross-reference), a software process that runs on a host computer
-  connected to a network and responds to HTTP requests made by client web browsers.
-  Per Huntress, a web server is a computer system or software that hosts websites
-  and delivers web pages to users when requested. Think of it as the engine that powers
-  the internet, making sure you can access your favorite cat videos, online shopping
-  carts, or even this very article.
+summary: A software process that runs on a host computer connected to the Internet
+  to respond to HTTP requests for documents from client web browsers.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
-- software
-- process
-- computer
-- internet
 - client
-- hardware
-- backup
-- public
+- hypertext-transfer-protocol-http
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -66,11 +51,5 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [software](software.md)
-- [process](process.md)
-- [computer](computer.md)
-- [internet](internet.md)
 - [client](client.md)
-- [hardware](hardware.md)
-- [backup](backup.md)
-- [public](public.md)
+- [hypertext-transfer-protocol-http](hypertext-transfer-protocol-http.md)

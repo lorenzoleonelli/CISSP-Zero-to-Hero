@@ -2,17 +2,16 @@
 term: National Cybersecurity Center of Excellence (NCCoE)
 slug: national-cybersecurity-center-of-excellence-nccoe
 manual_locked: false
-summary: Per CISA, a NIST public-private partnership that enables the creation of
-  practical cybersecurity solutions for specific industries or broad, cross-sector
-  technology challenges.
+summary: A NIST public-private partnership that enables the creation of practical
+  cybersecurity solutions for specific industries or broad, cross-sector technology
+  challenges
+summary_source: CISA Glossary
 aliases:
 - National Cybersecurity Center of Excellence
 - NCCoE
 related_terms:
-- public
 - cybersecurity
-- specific
-- sector
+- national-institute-of-standards-and-technology-nist
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,7 +25,5 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [public](public.md)
 - [cybersecurity](cybersecurity.md)
-- [specific](specific.md)
-- [sector](sector.md)
+- [national-institute-of-standards-and-technology-nist](national-institute-of-standards-and-technology-nist.md)

@@ -2,17 +2,13 @@
 term: breadth
 slug: breadth
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5), an attribute
-  associated with an assessment method that addresses the scope or coverage of the
-  assessment objects included with the assessment.
+summary: An attribute associated with an assessment method that addresses the scope
+  or coverage of the assessment objects included with the assessment.
+summary_source: NIST CSRC (NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5)
 aliases: []
 related_terms:
 - attribute
 - assessment-method
-- coverage
-- process
-- design
-- implementation
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -36,7 +32,3 @@ sources:
 ## Related Terms
 - [attribute](attribute.md)
 - [assessment-method](assessment-method.md)
-- [coverage](coverage.md)
-- [process](process.md)
-- [design](design.md)
-- [implementation](implementation.md)

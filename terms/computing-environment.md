@@ -2,12 +2,12 @@
 term: computing environment
 slug: computing-environment
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), workstation or server (host)
-  and its operating system, peripherals, and applications.
+summary: Workstation or server (host) and its operating system, peripherals, and applications.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
 - server
-- backup
+- os
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,4 @@ sources:
 
 ## Related Terms
 - [server](server.md)
-- [backup](backup.md)
+- [os](os.md)

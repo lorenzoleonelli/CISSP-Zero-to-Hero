@@ -2,28 +2,18 @@
 term: Address Resolution Protocol (ARP)
 slug: address-resolution-protocol-arp
 manual_locked: false
-summary: Per SANS, address Resolution Protocol (ARP) is a protocol for mapping an
-  Internet Protocol address to a physical machine address that is recognized in the
-  local network. A table, usually called the ARP cache, is used to maintain a correlation
-  between each MAC address and its corresponding IP address. ARP provides the protocol
-  rules for making this correlation and providing address conversion in both directions.
-  Per NIST CSRC (NIST SP 800-44 Version 2), a protocol used to obtain a node’s physical
-  address. A client station broadcasts an ARP request onto the network with the Internet
-  Protocol (IP) address of the target node with which it wishes to communicate, and
-  with that address the node responds by sending back its physical address so that
-  packets can be transmitted to it.
+summary: Address Resolution Protocol (ARP) is a protocol for mapping an Internet Protocol
+  address to a physical machine address that is recognized in the local network. A
+  table, usually called the ARP cache, is used to maintain a correlation between each
+  MAC address and its corresponding IP address.
+summary_source: SANS Glossary
 aliases:
 - Address Resolution Protocol
 - ARP
 related_terms:
-- protocol
-- mapping
 - internet-protocol-ip
-- address
-- network
-- cache
-- correlation
 - ip-address
+- mandatory-access-control-mac
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -52,11 +42,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/address_resolution_protocol
 
 ## Related Terms
-- [protocol](protocol.md)
-- [mapping](mapping.md)
 - [internet-protocol-ip](internet-protocol-ip.md)
-- [address](address.md)
-- [network](network.md)
-- [cache](cache.md)
-- [correlation](correlation.md)
 - [ip-address](ip-address.md)
+- [mandatory-access-control-mac](mandatory-access-control-mac.md)

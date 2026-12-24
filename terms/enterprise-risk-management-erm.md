@@ -2,21 +2,15 @@
 term: Enterprise Risk Management (ERM)
 slug: enterprise-risk-management-erm
 manual_locked: false
-summary: Per CISA, a structured approach to identifying, assessing, and managing risks
-  across an organization, including cybersecurity risks, to ensure business continuity
-  and protect assets.
+summary: A structured approach to identifying, assessing, and managing risks across
+  an organization, including cybersecurity risks, to ensure business continuity and
+  protect assets.
+summary_source: CISA Glossary
 aliases:
 - Enterprise Risk Management
 - ERM
 related_terms:
-- approach
 - cybersecurity
-- continuity
-- mission
-- trust
-- support
-- identification
-- dependencies
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -52,11 +46,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/erm
 
 ## Related Terms
-- [approach](approach.md)
 - [cybersecurity](cybersecurity.md)
-- [continuity](continuity.md)
-- [mission](mission.md)
-- [trust](trust.md)
-- [support](support.md)
-- [identification](identification.md)
-- [dependencies](dependencies.md)

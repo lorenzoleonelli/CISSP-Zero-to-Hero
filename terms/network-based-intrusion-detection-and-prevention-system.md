@@ -2,19 +2,14 @@
 term: network-based intrusion detection and prevention system
 slug: network-based-intrusion-detection-and-prevention-system
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-128, NIST SP 800-128), an intrusion detection
-  and prevention system that monitors network traffic for particular network segments
-  or devices and analyzes the network and application protocol activity to identify
-  and stop suspicious activity.
+summary: An intrusion detection and prevention system that monitors network traffic
+  for particular network segments or devices and analyzes the network and application
+  protocol activity to identify and stop suspicious activity.
+summary_source: NIST CSRC (NIST SP 800-128, NIST SP 800-128)
 aliases: []
 related_terms:
 - intrusion-detection-and-prevention-system-idps
 - network-traffic
-- network
-- application
-- protocol
-- activity
-- identify
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,8 +25,3 @@ sources:
 ## Related Terms
 - [intrusion-detection-and-prevention-system-idps](intrusion-detection-and-prevention-system-idps.md)
 - [network-traffic](network-traffic.md)
-- [network](network.md)
-- [application](application.md)
-- [protocol](protocol.md)
-- [activity](activity.md)
-- [identify](identify.md)

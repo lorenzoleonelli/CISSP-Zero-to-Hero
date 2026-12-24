@@ -2,9 +2,10 @@
 term: Indicators of Compromise (IOCs)
 slug: indicators-of-compromise-iocs
 manual_locked: false
-summary: Per Huntress, indicators of Compromise represent the digital fingerprints
-  left behind after a security incident. These are the "smoking guns" that forensic
-  investigators hunt for when piecing together what happened during a cyberattack.
+summary: Indicators of Compromise represent the digital fingerprints left behind after
+  a security incident. These are the "smoking guns" that forensic investigators hunt
+  for when piecing together what happened during a cyberattack.
+summary_source: Huntress Cybersecurity 101
 aliases:
 - Indicators of Compromise
 - IOCs

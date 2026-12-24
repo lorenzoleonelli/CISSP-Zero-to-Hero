@@ -2,19 +2,15 @@
 term: digital notary
 slug: digital-notary
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), an electronic functionary
-  analogous to a notary public. Provides a trusted timestamp for a digital document,
-  so that someone can later prove that the document existed at that point in time;
-  verifies the signature(s) on a signed document before applying the stamp. (See:
-  notarization.).'
+summary: 'An electronic functionary analogous to a notary public. Provides a trusted
+  timestamp for a digital document, so that someone can later prove that the document
+  existed at that point in time; verifies the signature(s) on a signed document before
+  applying the stamp. (See: notarization.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - notarization
-- reference
-- notary
-- public
 - trusted
-- timestamp
 - digital-document
 - signature
 review_status: sourced_draft
@@ -31,10 +27,6 @@ sources:
 
 ## Related Terms
 - [notarization](notarization.md)
-- [reference](reference.md)
-- [notary](notary.md)
-- [public](public.md)
 - [trusted](trusted.md)
-- [timestamp](timestamp.md)
 - [digital-document](digital-document.md)
 - [signature](signature.md)

@@ -2,13 +2,11 @@
 term: system owner (or program manager)
 slug: system-owner-or-program-manager
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-161r1-upd1), official responsible for the overall
-  procurement, development, integration, modification, or operation and maintenance
-  of a system.
+summary: Official responsible for the overall procurement, development, integration,
+  modification, or operation and maintenance of a system.
+summary_source: NIST CSRC (NIST SP 800-161r1-upd1)
 aliases: []
-related_terms:
-- operation
-- backup
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -42,7 +40,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-53B)
 > "Official responsible for the procurement, development, integration, modification, operation, and maintenance of a system."
 > Link: https://csrc.nist.gov/glossary/term/system_owner_or_program_manager
-
-## Related Terms
-- [operation](operation.md)
-- [backup](backup.md)

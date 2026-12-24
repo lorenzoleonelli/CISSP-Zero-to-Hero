@@ -2,18 +2,13 @@
 term: Compliance Analyst
 slug: compliance-analyst
 manual_locked: false
-summary: Per Huntress, compliance analyst is a specialist who evaluates business practices
-  to ensure adherence to regulatory and internal standards by analyzing risks, auditing
-  processes, and maintaining documentation. They work across departments to identify
-  compliance gaps, implement controls, and support organizations in avoiding penalties
-  and maintaining trust.
+summary: Compliance analyst is a specialist who evaluates business practices to ensure
+  adherence to regulatory and internal standards by analyzing risks, auditing processes,
+  and maintaining documentation.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - auditing
-- identify
-- controls
-- support
-- trust
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,7 +23,3 @@ sources:
 
 ## Related Terms
 - [auditing](auditing.md)
-- [identify](identify.md)
-- [controls](controls.md)
-- [support](support.md)
-- [trust](trust.md)

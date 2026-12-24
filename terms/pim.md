@@ -2,12 +2,12 @@
 term: PIM
 slug: pim
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7250, NISTIR 7387), data types such as contacts, calendar
-  entries, tasks, notes, memos and email that may be synchronized from PC to device
-  and vice-versa.
-aliases: []
-related_terms:
-- device
+summary: data types such as contacts, calendar entries, tasks, notes, memos and email
+  that may be synchronized from PC to device and vice-versa.
+summary_source: NIST CSRC (NISTIR 7250, NISTIR 7387)
+aliases:
+- Personal Information Management
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,6 +19,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 7250, NISTIR 7387)
 > "data types such as contacts, calendar entries, tasks, notes, memos and email that may be synchronized from PC to device and vice-versa."
 > Link: https://csrc.nist.gov/glossary/term/pim
-
-## Related Terms
-- [device](device.md)

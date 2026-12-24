@@ -2,11 +2,11 @@
 term: Personal Firewalls
 slug: personal-firewalls
 manual_locked: false
-summary: Per SANS, personal firewalls are those firewalls that are installed and run
-  on individual PCs.
+summary: Personal firewalls are those firewalls that are installed and run on individual
+  PCs.
+summary_source: SANS Glossary
 aliases: []
-related_terms:
-- individual
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +18,3 @@ sources:
 ### SANS — SANS Glossary
 > "Personal firewalls are those firewalls that are installed and run on individual PCs."
 > Link: https://www.sans.org/security-resources/glossary-of-terms
-
-## Related Terms
-- [individual](individual.md)

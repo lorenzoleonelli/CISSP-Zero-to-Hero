@@ -2,8 +2,8 @@
 term: putative re-identifications
 slug: putative-re-identifications
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-188), apparent re-identifications that may or
-  may not be correct.
+summary: Apparent re-identifications that may or may not be correct.
+summary_source: NIST CSRC (NIST SP 800-188)
 aliases: []
 related_terms: []
 review_status: sourced_draft

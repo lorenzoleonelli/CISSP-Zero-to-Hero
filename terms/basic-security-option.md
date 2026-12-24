@@ -2,11 +2,10 @@
 term: Basic Security Option
 slug: basic-security-option
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), see: secondary definition
-  under "IPSO".'
+summary: Reference entry for Basic Security Option.
+summary_source: ''
 aliases: []
-related_terms:
-- reference
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +17,3 @@ sources:
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "See: secondary definition under "IPSO"."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [reference](reference.md)

@@ -2,12 +2,12 @@
 term: consumer-grade router device
 slug: consumer-grade-router-device
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8425A), networking devices that are primarily intended
-  for residential use and can be installed by the customer. Routers forward data packets,
-  most commonly Internet Protocol (IP) packets, between networked systems.
+summary: Networking devices that are primarily intended for residential use and can
+  be installed by the customer. Routers forward data packets, most commonly Internet
+  Protocol (IP) packets, between networked systems.
+summary_source: NIST CSRC (NIST IR 8425A)
 aliases: []
 related_terms:
-- customer
 - internet-protocol-ip
 review_status: sourced_draft
 review_reasons: []
@@ -22,5 +22,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/consumer_grade_router_device
 
 ## Related Terms
-- [customer](customer.md)
 - [internet-protocol-ip](internet-protocol-ip.md)

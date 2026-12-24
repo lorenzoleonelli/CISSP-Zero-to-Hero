@@ -2,16 +2,13 @@
 term: identification
 slug: identification
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), an act or process that
-  presents an identifier to a system so that the system can recognize a system entity
-  and distinguish it from other entities. (See: authentication.).'
+summary: 'An act or process that presents an identifier to a system so that the system
+  can recognize a system entity and distinguish it from other entities. (See: authentication.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - authentication
-- reference
-- process
 - identifier
-- backup
 - system-entity
 review_status: sourced_draft
 review_reasons: []
@@ -27,8 +24,5 @@ sources:
 
 ## Related Terms
 - [authentication](authentication.md)
-- [reference](reference.md)
-- [process](process.md)
 - [identifier](identifier.md)
-- [backup](backup.md)
 - [system-entity](system-entity.md)

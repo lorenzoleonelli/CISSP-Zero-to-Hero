@@ -2,12 +2,12 @@
 term: Functional Exercise
 slug: functional-exercise
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-84), an exercise that allows personnel with operational
-  responsibilities to validate their IT plans and their operational readiness for
-  emergencies in a simulated operational environment.
+summary: An exercise that allows personnel with operational responsibilities to validate
+  their IT plans and their operational readiness for emergencies in a simulated operational
+  environment.
+summary_source: NIST CSRC (NIST SP 800-84)
 aliases: []
 related_terms:
-- exercise
 - validate
 - operational-environment
 review_status: sourced_draft
@@ -23,6 +23,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/functional_exercise
 
 ## Related Terms
-- [exercise](exercise.md)
 - [validate](validate.md)
 - [operational-environment](operational-environment.md)

@@ -2,8 +2,9 @@
 term: <em>Len</em>
 slug: em-len-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-208), the number of n-byte string elements in
-  a WOTS+ private key, public key, and signature.
+summary: The number of n-byte string elements in a WOTS+ private key, public key,
+  and signature.
+summary_source: NIST CSRC (NIST SP 800-208)
 aliases: []
 related_terms:
 - byte-string

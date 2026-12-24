@@ -2,14 +2,13 @@
 term: Honeypots
 slug: honeypots
 manual_locked: false
-summary: Per Huntress, honeypots are cybersecurity mechanisms that gather intelligence
-  on cybercriminals' identities, methods, and motivations. They use decoy targets
-  to lure cybercriminals away from legitimate targets.
+summary: Honeypots are cybersecurity mechanisms that gather intelligence on cybercriminals'
+  identities, methods, and motivations. They use decoy targets to lure cybercriminals
+  away from legitimate targets.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - cybersecurity
-- mechanisms
-- cybercriminals
 - targets
 review_status: sourced_draft
 review_reasons: []
@@ -25,6 +24,4 @@ sources:
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [mechanisms](mechanisms.md)
-- [cybercriminals](cybercriminals.md)
 - [targets](targets.md)

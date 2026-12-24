@@ -2,13 +2,15 @@
 term: TCP Fingerprinting
 slug: tcp-fingerprinting
 manual_locked: false
-summary: Per SANS, tCP fingerprinting is the user of odd packet header combinations
-  to determine a remote operating system.
+summary: TCP fingerprinting is the user of odd packet header combinations to determine
+  a remote operating system.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - packet
 - header
-- backup
+- os
+- transmission-control-protocol-tcp
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,4 +26,5 @@ sources:
 ## Related Terms
 - [packet](packet.md)
 - [header](header.md)
-- [backup](backup.md)
+- [os](os.md)
+- [transmission-control-protocol-tcp](transmission-control-protocol-tcp.md)

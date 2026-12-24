@@ -2,12 +2,11 @@
 term: Content consumer
 slug: content-consumer
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2), a product
-  that accepts existing SCAP source data stream content, processes it, and produces
-  SCAP result data streams.
+summary: A product that accepts existing SCAP source data stream content, processes
+  it, and produces SCAP result data streams
+summary_source: NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2)
 aliases: []
 related_terms:
-- product
 - scap-source-data-stream
 review_status: sourced_draft
 review_reasons: []
@@ -22,5 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/content_consumer
 
 ## Related Terms
-- [product](product.md)
 - [scap-source-data-stream](scap-source-data-stream.md)

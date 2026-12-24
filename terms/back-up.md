@@ -2,15 +2,14 @@
 term: back up
 slug: back-up
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), /verb/ Create a reserve
-  copy of data or, more generally, provide alternate means to perform system functions
-  despite loss of system resources. (See: contingency plan. Compare: archive.).'
+summary: '/verb/ Create a reserve copy of data or, more generally, provide alternate
+  means to perform system functions despite loss of system resources. (See: contingency
+  plan. Compare: archive.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
-- contingency-plan
 - archive
-- reference
-- backup
+- contingency-plan
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +23,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [contingency-plan](contingency-plan.md)
 - [archive](archive.md)
-- [reference](reference.md)
-- [backup](backup.md)
+- [contingency-plan](contingency-plan.md)

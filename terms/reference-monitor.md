@@ -2,25 +2,14 @@
 term: reference monitor
 slug: reference-monitor
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-33), the security engineering term for IT functionality
-  that (1) controls all access, (2) cannot be by-passed, (3) is tamper-resistant,
-  and (4) provides confidence that the other three items are true. Per IETF RFC 4949
-  (Informational / Cross-reference), "An access control concept that refers to an
-  abstract machine that mediates all accesses to objects by subjects." [NCS04] (See:
-  security kernel.) Tutorial: This concept was described in the Anderson report. A
-  reference monitor should be (a) complete (i.e., it mediates every access), (b) isolated
-  (i.e., it cannot be modified by other system entities), and (c) verifiable (i.e.,
-  small enough to be subjected to analysis and tests to ensure that it is correct).'
+summary: The security engineering term for IT functionality that (1) controls all
+  access, (2) cannot be by-passed, (3) is tamper-resistant, and (4) provides confidence
+  that the other three items are true.
+summary_source: NIST CSRC (NIST SP 800-33)
 aliases: []
 related_terms:
 - security-kernel
-- negative-control-security
-- controls
-- access
 - tamper
-- reference
-- access-control
-- anderson-report
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -52,15 +41,11 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/reference_monitor
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> ""An access control concept that refers to an abstract machine that mediates all accesses to objects by subjects." [NCS04] (See: security kernel.) Tutorial: This concept was described in the Anderson report. A reference monitor should be (a) complete (i.e., it mediates every access), (b) isolated (i.e., it cannot be modified by other system entities), and (c) verifiable (i.e., small enough to be subjected to analysis and tests to ensure that it is correct)."
+> "An access control concept that refers to an abstract machine that mediates all accesses to objects by subjects." [NCS04] (See: security kernel.)
+>
+> Tutorial: This concept was described in the Anderson report. A reference monitor should be (a) complete (i.e., it mediates every access), (b) isolated (i.e., it cannot be modified by other system entities), and (c) verifiable (i.e., small enough to be subjected to analysis and tests to ensure that it is correct).
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [security-kernel](security-kernel.md)
-- [negative-control-security](negative-control-security.md)
-- [controls](controls.md)
-- [access](access.md)
 - [tamper](tamper.md)
-- [reference](reference.md)
-- [access-control](access-control.md)
-- [anderson-report](anderson-report.md)

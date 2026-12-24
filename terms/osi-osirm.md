@@ -2,13 +2,12 @@
 term: OSI, OSIRM
 slug: osi-osirm
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), see: Open Systems Interconnection
-  Reference Model.'
+summary: Reference entry for OSI, OSIRM.
+summary_source: ''
 aliases: []
 related_terms:
-- interconnection
-- reference
-- model
+- osi
+- open-systems-interconnection-osi-reference-model-osirm
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +21,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [interconnection](interconnection.md)
-- [reference](reference.md)
-- [model](model.md)
+- [osi](osi.md)
+- [open-systems-interconnection-osi-reference-model-osirm](open-systems-interconnection-osi-reference-model-osirm.md)

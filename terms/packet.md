@@ -2,20 +2,13 @@
 term: Packet
 slug: packet
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-86), the logical unit of network communications
-  produced by the transport layer. Per IETF RFC 4949 (Informational / Cross-reference),
-  a block of data that is carried from a source to a destination through a communication
-  channel or, more generally, across a network. (Compare: datagram, PDU.).'
+summary: The logical unit of network communications produced by the transport layer.
+summary_source: NIST CSRC (NIST SP 800-86)
 aliases: []
 related_terms:
 - datagram
 - pdu
-- network
-- communications
 - transport-layer
-- reference
-- block
-- channel
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -39,9 +32,4 @@ sources:
 ## Related Terms
 - [datagram](datagram.md)
 - [pdu](pdu.md)
-- [network](network.md)
-- [communications](communications.md)
 - [transport-layer](transport-layer.md)
-- [reference](reference.md)
-- [block](block.md)
-- [channel](channel.md)

@@ -2,19 +2,14 @@
 term: reliable human review
 slug: reliable-human-review
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), any manual, automated,
-  or hybrid process or procedure that ensures that a human examines a digital object,
-  such as text or an image, to determine whether the object may be permitted, according
-  to some security policy, to be transferred across a controlled interface. (See:
-  guard.).'
+summary: 'Any manual, automated, or hybrid process or procedure that ensures that
+  a human examines a digital object, such as text or an image, to determine whether
+  the object may be permitted, according to some security policy, to be transferred
+  across a controlled interface. (See: guard.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - guard
-- reference
-- key-transport-automated
-- process
-- object
-- image
 - security-policy
 - controlled-interface
 review_status: sourced_draft
@@ -31,10 +26,5 @@ sources:
 
 ## Related Terms
 - [guard](guard.md)
-- [reference](reference.md)
-- [key-transport-automated](key-transport-automated.md)
-- [process](process.md)
-- [object](object.md)
-- [image](image.md)
 - [security-policy](security-policy.md)
 - [controlled-interface](controlled-interface.md)

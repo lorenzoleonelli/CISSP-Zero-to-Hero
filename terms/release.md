@@ -2,12 +2,11 @@
 term: Release
 slug: release
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7695), a collection of new and/or changed configuration
-  items which are tested and introduced into a production environment together.
+summary: A collection of new and/or changed configuration items which are tested and
+  introduced into a production environment together.
+summary_source: NIST CSRC (NISTIR 7695)
 aliases: []
-related_terms:
-- collection
-- environment
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 7695)
 > "A collection of new and/or changed configuration items which are tested and introduced into a production environment together."
 > Link: https://csrc.nist.gov/glossary/term/release
-
-## Related Terms
-- [collection](collection.md)
-- [environment](environment.md)

@@ -2,9 +2,11 @@
 term: Network Time Protocol
 slug: network-time-protocol
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2022), used in networks of all types and sizes
-  for time synchronization of servers, workstations, and other networked equipment.
-aliases: []
+summary: Used in networks of all types and sizes for time synchronization of servers,
+  workstations, and other networked equipment.
+summary_source: NIST CSRC (CNSSI 4009-2022)
+aliases:
+- NTP
 related_terms:
 - synchronization
 review_status: sourced_draft

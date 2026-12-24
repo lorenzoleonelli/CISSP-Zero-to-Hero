@@ -2,9 +2,9 @@
 term: International Data Encryption Algorithm (IDEA)
 slug: international-data-encryption-algorithm-idea
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), a patented, symmetric block
-  cipher that uses a 128-bit key and operates on 64-bit blocks. [Schn] (See: symmetric
-  cryptography.).'
+summary: 'A patented, symmetric block cipher that uses a 128-bit key and operates
+  on 64-bit blocks. [Schn] (See: symmetric cryptography.)'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases:
 - International Data Encryption Algorithm
 - IDEA

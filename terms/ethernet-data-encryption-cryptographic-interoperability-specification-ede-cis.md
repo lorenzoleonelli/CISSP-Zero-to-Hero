@@ -2,8 +2,9 @@
 term: ethernet data encryption cryptographic interoperability specification (EDE-CIS)
 slug: ethernet-data-encryption-cryptographic-interoperability-specification-ede-cis
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2022), a standard defining the requirements for
-  Ethernet encryption, similar to HAIPE but for layer 2 Ethernet devices.
+summary: A standard defining the requirements for Ethernet encryption, similar to
+  HAIPE but for layer 2 Ethernet devices.
+summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases:
 - ethernet data encryption cryptographic interoperability specification
 - EDE-CIS

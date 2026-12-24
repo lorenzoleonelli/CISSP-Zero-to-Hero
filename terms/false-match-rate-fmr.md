@@ -2,12 +2,12 @@
 term: False Match Rate (FMR)
 slug: false-match-rate-fmr
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-76-2), false Match Rate (defined over single comparisons).
+summary: False Match Rate (defined over single comparisons)
+summary_source: NIST CSRC (NIST SP 800-76-2)
 aliases:
 - False Match Rate
 - FMR
-related_terms:
-- match
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -27,6 +27,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-140E)
 > "The proportion of zero-effort impostor attempt samples falsely declared to match the compared non-self template"
 > Link: https://csrc.nist.gov/glossary/term/false_match_rate
-
-## Related Terms
-- [match](match.md)

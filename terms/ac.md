@@ -2,20 +2,14 @@
 term: AC
 slug: ac
 manual_locked: false
-summary: Per NIST CSRC (FIPS 201-3), the process of granting or denying specific requests
-  to 1) obtain and use information and related information processing services and
-  2) enter specific physical facilities (e.g., federal buildings, military establishments,
-  border crossing entrances).
-aliases: []
-related_terms:
-- process
-- specific
-- information
-- processing
-- subject
-- access
-- backup
-- network
+summary: The process of granting or denying specific requests to 1) obtain and use
+  information and related information processing services and 2) enter specific physical
+  facilities (e.g., federal buildings, military establishments, border crossing entrances).
+summary_source: NIST CSRC (FIPS 201-3)
+aliases:
+- access control
+- Alternating Current
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -127,13 +121,3 @@ sources:
 ### NIST CSRC — NIST CSRC (FIPS 201)
 > "The process of granting or denying specific requests: 1) obtain and use information and related information processing services; and 2) enter specific physical facilities (e.g., Federal buildings, military establishments, border crossing entrances)."
 > Link: https://csrc.nist.gov/glossary/term/ac
-
-## Related Terms
-- [process](process.md)
-- [specific](specific.md)
-- [information](information.md)
-- [processing](processing.md)
-- [subject](subject.md)
-- [access](access.md)
-- [backup](backup.md)
-- [network](network.md)

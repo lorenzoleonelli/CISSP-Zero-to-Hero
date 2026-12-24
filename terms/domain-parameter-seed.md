@@ -2,14 +2,13 @@
 term: Domain parameter seed
 slug: domain-parameter-seed
 manual_locked: false
-summary: Per NIST CSRC (FIPS 186-5), a string of bits that is used as input for a
-  domain parameter generation or validation process.
+summary: A string of bits that is used as input for a domain parameter generation
+  or validation process.
+summary_source: NIST CSRC (FIPS 186-5)
 aliases: []
 related_terms:
-- string
 - domain-parameter
 - validation
-- process
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,7 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/domain_parameter_seed
 
 ## Related Terms
-- [string](string.md)
 - [domain-parameter](domain-parameter.md)
 - [validation](validation.md)
-- [process](process.md)

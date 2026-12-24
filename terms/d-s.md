@@ -2,21 +2,16 @@
 term: D/S
 slug: d-s
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16D), a distributed database
-  service capable of storing information, such as certificates and CRLs, in various
-  nodes or servers distributed across a network. (In the context of this practice
-  guide, a directory services stores identity information and enables the authentication
-  and identification of people and machines.).
-aliases: []
+summary: A distributed database service capable of storing information, such as certificates
+  and CRLs, in various nodes or servers distributed across a network. (In the context
+  of this practice guide, a directory services stores identity information and enables
+  the authentication and identification of people and machines.)
+summary_source: NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16D)
+aliases:
+- Directory Service
 related_terms:
-- service
-- information
-- network
-- context
-- directory
 - identity
 - authentication
-- identification
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -38,11 +33,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/d_s
 
 ## Related Terms
-- [service](service.md)
-- [information](information.md)
-- [network](network.md)
-- [context](context.md)
-- [directory](directory.md)
 - [identity](identity.md)
 - [authentication](authentication.md)
-- [identification](identification.md)

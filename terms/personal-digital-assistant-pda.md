@@ -2,19 +2,16 @@
 term: Personal Digital Assistant (PDA)
 slug: personal-digital-assistant-pda
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-101 Rev. 1), a handheld computer that serves as
-  a tool for reading and conveying documents, electronic mail, and other electronic
-  media over a communications link, as well as for organizing personal information,
-  such as a name-and-address database, a to-do list, and an appointment calendar.
+summary: A handheld computer that serves as a tool for reading and conveying documents,
+  electronic mail, and other electronic media over a communications link, as well
+  as for organizing personal information, such as a name-and-address database, a to-do
+  list, and an appointment calendar.
+summary_source: NIST CSRC (NIST SP 800-101 Rev. 1)
 aliases:
 - Personal Digital Assistant
 - PDA
 related_terms:
-- computer
-- media
-- communications
 - personal-information
-- address
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -36,8 +33,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/personal_digital_assistant
 
 ## Related Terms
-- [computer](computer.md)
-- [media](media.md)
-- [communications](communications.md)
 - [personal-information](personal-information.md)
-- [address](address.md)

@@ -2,29 +2,22 @@
 term: key pair
 slug: key-pair
 manual_locked: false
-summary: 'Per NIST CSRC (FIPS 203), a set of two keys with the property that one key
-  can be made public while the other key must be kept private. In this standard, this
-  could refer to either the (encapsulation key, decapsulation key) key pair of a KEM
-  or the (encryption key, decryption key) key pair of a PKE. Per IETF RFC 4949 (Informational
-  / Cross-reference), a set of mathematically related keys -- a public key and a private
-  key -- that are used for asymmetric cryptography and are generated in a way that
-  makes it computationally infeasible to derive the private key from knowledge of
-  the public key. (See: Diffie-Hellman-Merkle, RSA.) Tutorial: A key pair''s owner
-  discloses the public key to other system entities so they can use the key to (a)
-  encrypt data, (b) verify a digital signature, or (c) generate a key with a key-
-  agreement algorithm. The matching private key is kept secret by the owner, who uses
-  it to (a'') decrypt data, (b'') generate a digital signature, or (c'') generate
-  a key with a key-agreement algorithm.'
-aliases: []
+summary: A set of two keys with the property that one key can be made public while
+  the other key must be kept private. In this standard, this could refer to either
+  the (encapsulation key, decapsulation key) key pair of a KEM or the (encryption
+  key, decryption key) key pair of a PKE.
+summary_source: NIST CSRC (FIPS 203)
+aliases:
+- key-establishment key pair
 related_terms:
+- key-establishment-key-pair
 - diffie-hellman-merkle
-- public
+- rivest-shamir-adleman-rsa
 - encapsulation-key
 - decapsulation-key
 - encryption-key
 - decryption-key
-- reference
-- public-key
+- kem-ciphertext
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -113,15 +106,17 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/key_pair
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "A set of mathematically related keys -- a public key and a private key -- that are used for asymmetric cryptography and are generated in a way that makes it computationally infeasible to derive the private key from knowledge of the public key. (See: Diffie-Hellman-Merkle, RSA.) Tutorial: A key pair's owner discloses the public key to other system entities so they can use the key to (a) encrypt data, (b) verify a digital signature, or (c) generate a key with a key- agreement algorithm. The matching private key is kept secret by the owner, who uses it to (a') decrypt data, (b') generate a digital signature, or (c') generate a key with a key-agreement algorithm."
+> A set of mathematically related keys -- a public key and a private key -- that are used for asymmetric cryptography and are generated in a way that makes it computationally infeasible to derive the private key from knowledge of the public key. (See: Diffie-Hellman-Merkle, RSA.)
+>
+> Tutorial: A key pair's owner discloses the public key to other system entities so they can use the key to (a) encrypt data, (b) verify a digital signature, or (c) generate a key with a key- agreement algorithm. The matching private key is kept secret by the owner, who uses it to (a') decrypt data, (b') generate a digital signature, or (c') generate a key with a key-agreement algorithm.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
+- [key-establishment-key-pair](key-establishment-key-pair.md)
 - [diffie-hellman-merkle](diffie-hellman-merkle.md)
-- [public](public.md)
+- [rivest-shamir-adleman-rsa](rivest-shamir-adleman-rsa.md)
 - [encapsulation-key](encapsulation-key.md)
 - [decapsulation-key](decapsulation-key.md)
 - [encryption-key](encryption-key.md)
 - [decryption-key](decryption-key.md)
-- [reference](reference.md)
-- [public-key](public-key.md)
+- [kem-ciphertext](kem-ciphertext.md)

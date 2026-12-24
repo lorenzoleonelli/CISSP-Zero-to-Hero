@@ -2,14 +2,12 @@
 term: HA
 slug: ha
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-113), a failover feature to ensure availability
-  during device or component interruptions.
-aliases: []
+summary: A failover feature to ensure availability during device or component interruptions.
+summary_source: NIST CSRC (NIST SP 800-113)
+aliases:
+- High Availability
 related_terms:
-- failover
 - availability
-- device
-- fckms-component-component
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,7 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/ha
 
 ## Related Terms
-- [failover](failover.md)
 - [availability](availability.md)
-- [device](device.md)
-- [fckms-component-component](fckms-component-component.md)

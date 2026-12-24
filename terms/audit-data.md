@@ -2,8 +2,8 @@
 term: audit (data)
 slug: audit-data
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2022), examination of data for quality and accuracy.
-  Per IETF RFC 4949, see: security audit.'
+summary: Examination of data for quality and accuracy.
+summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases:
 - audit
 - data
@@ -11,12 +11,6 @@ aliases:
 - Copy
 related_terms:
 - security-audit
-- examination
-- accuracy
-- information
-- specific
-- sequence
-- computer
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -48,14 +42,10 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "Information in a specific representation, usually as a sequence of symbols that have meaning. Usage: Refers to both (a) representations that can be recognized, processed, or produced by a computer or other type of machine, and (b) representations that can be handled by a human."
+> Information in a specific representation, usually as a sequence of symbols that have meaning.
+>
+> Usage: Refers to both (a) representations that can be recognized, processed, or produced by a computer or other type of machine, and (b) representations that can be handled by a human.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [security-audit](security-audit.md)
-- [examination](examination.md)
-- [accuracy](accuracy.md)
-- [information](information.md)
-- [specific](specific.md)
-- [sequence](sequence.md)
-- [computer](computer.md)

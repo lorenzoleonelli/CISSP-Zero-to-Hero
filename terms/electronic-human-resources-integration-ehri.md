@@ -2,20 +2,17 @@
 term: Electronic Human Resources Integration (EHRI)
 slug: electronic-human-resources-integration-ehri
 manual_locked: false
-summary: Per CISA, a U.S. government system that stores and manages federal employee
-  HR data. It represents a sensitive system requiring strong access controls, privacy
-  protections, and continuous monitoring.
+summary: A U.S. government system that stores and manages federal employee HR data.
+  It represents a sensitive system requiring strong access controls, privacy protections,
+  and continuous monitoring.
+summary_source: CISA Glossary
 aliases:
 - Electronic Human Resources Integration
 - EHRI
 related_terms:
-- backup
 - sensitive
 - strong
-- access
-- controls
 - privacy
-- fckms-services-protections
 - continuous-monitoring
 review_status: sourced_draft
 review_reasons: []
@@ -30,11 +27,7 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [backup](backup.md)
 - [sensitive](sensitive.md)
 - [strong](strong.md)
-- [access](access.md)
-- [controls](controls.md)
 - [privacy](privacy.md)
-- [fckms-services-protections](fckms-services-protections.md)
 - [continuous-monitoring](continuous-monitoring.md)

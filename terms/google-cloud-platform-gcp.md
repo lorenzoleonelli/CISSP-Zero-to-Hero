@@ -2,9 +2,10 @@
 term: Google Cloud Platform (GCP)
 slug: google-cloud-platform-gcp
 manual_locked: false
-summary: Per Huntress, google Cloud Platform (GCP) is a suite of cloud computing services
-  provided by Google that allows organizations to build, deploy, and scale applications
-  using the same infrastructure that powers Google’s own products.
+summary: Google Cloud Platform (GCP) is a suite of cloud computing services provided
+  by Google that allows organizations to build, deploy, and scale applications using
+  the same infrastructure that powers Google’s own products.
+summary_source: Huntress Cybersecurity 101
 aliases:
 - Google Cloud Platform
 - GCP

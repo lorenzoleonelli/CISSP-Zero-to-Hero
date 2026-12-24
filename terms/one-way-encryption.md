@@ -2,22 +2,17 @@
 term: One-Way Encryption
 slug: one-way-encryption
 manual_locked: false
-summary: 'Per SANS, irreversible transformation of plaintext to cipher text, such
-  that the plaintext cannot be recovered from the cipher text by other than exhaustive
-  procedures even if the cryptographic key is known. Per IETF RFC 4949 (Informational
-  / Cross-reference), irreversible transformation of plain text to cipher text, such
-  that the plain text cannot be recovered from the cipher text by other than exhaustive
-  procedures even if the cryptographic key is known. (See: brute force, encryption.).'
+summary: Irreversible transformation of plaintext to cipher text, such that the plaintext
+  cannot be recovered from the cipher text by other than exhaustive procedures even
+  if the cryptographic key is known.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
-- brute-force
 - encryption
-- transformation
+- brute-force
 - plaintext
 - cipher-text
 - cryptographic-key
-- reference
-- plain-text
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -39,11 +34,8 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [brute-force](brute-force.md)
 - [encryption](encryption.md)
-- [transformation](transformation.md)
+- [brute-force](brute-force.md)
 - [plaintext](plaintext.md)
 - [cipher-text](cipher-text.md)
 - [cryptographic-key](cryptographic-key.md)
-- [reference](reference.md)
-- [plain-text](plain-text.md)

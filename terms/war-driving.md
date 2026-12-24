@@ -2,12 +2,12 @@
 term: War Driving
 slug: war-driving
 manual_locked: false
-summary: Per SANS, war driving is the process of traveling around looking for wireless
-  access point signals that can be used to get network access.
+summary: War driving is the process of traveling around looking for wireless access
+  point signals that can be used to get network access.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
-- process
-- access-point-ap
+- wap
 - network-access
 review_status: sourced_draft
 review_reasons: []
@@ -22,6 +22,5 @@ sources:
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms
-- [process](process.md)
-- [access-point-ap](access-point-ap.md)
+- [wap](wap.md)
 - [network-access](network-access.md)

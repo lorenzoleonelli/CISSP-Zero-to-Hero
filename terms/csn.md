@@ -2,12 +2,14 @@
 term: CSN
 slug: csn
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), the Key Management Infrastructure
-  core node that provides central security management and data management services.
-aliases: []
+summary: The Key Management Infrastructure core node that provides central security
+  management and data management services.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
+aliases:
+- Central Service Node
+- central services node
 related_terms:
 - key-management
-- negative-control-security
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +24,3 @@ sources:
 
 ## Related Terms
 - [key-management](key-management.md)
-- [negative-control-security](negative-control-security.md)

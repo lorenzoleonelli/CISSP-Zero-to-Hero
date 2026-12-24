@@ -2,9 +2,10 @@
 term: Rationale
 slug: rationale
 manual_locked: false
-summary: 'Per NIST CSRC (NIST IR 8278Ar1), the explanation for why a Reference Document
-  Element and a Focal Document Element are related within a set theory relationship
-  mapping. This will be one of the following: syntactic, semantic, or functional.'
+summary: 'The explanation for why a Reference Document Element and a Focal Document
+  Element are related within a set theory relationship mapping. This will be one of
+  the following: syntactic, semantic, or functional.'
+summary_source: NIST CSRC (NIST IR 8278Ar1)
 aliases: []
 related_terms:
 - reference-document-element

@@ -2,12 +2,14 @@
 term: assessment element text
 slug: assessment-element-text
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-137A), a statement that should be true for a well-implemented
-  ISCM program. This statement is the evaluation criteria part of an assessment element.
+summary: A statement that should be true for a well-implemented ISCM program. This
+  statement is the evaluation criteria part of an assessment element.
+summary_source: NIST CSRC (NIST SP 800-137A)
 aliases: []
 related_terms:
 - evaluation-criteria
 - assessment-element
+- information-security-continuous-monitoring-iscm
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,3 +25,4 @@ sources:
 ## Related Terms
 - [evaluation-criteria](evaluation-criteria.md)
 - [assessment-element](assessment-element.md)
+- [information-security-continuous-monitoring-iscm](information-security-continuous-monitoring-iscm.md)

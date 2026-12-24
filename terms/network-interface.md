@@ -2,17 +2,14 @@
 term: Network Interface
 slug: network-interface
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8259), an interface that connects an IoT device to
-  a network (e.g., Ethernet, Wi-Fi, Bluetooth, Long-Term Evolution [LTE], Zigbee,
-  Ultra-Wideband [UWB]).
+summary: An interface that connects an IoT device to a network (e.g., Ethernet, Wi-Fi,
+  Bluetooth, Long-Term Evolution [LTE], Zigbee, Ultra-Wideband [UWB]).
+summary_source: NIST CSRC (NISTIR 8259)
 aliases: []
 related_terms:
-- interface
 - iot-device
-- network
 - ethernet
-- wi-fi
-- bluetooth
+- long-term-evolution-lte
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,9 +31,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/network_interface
 
 ## Related Terms
-- [interface](interface.md)
 - [iot-device](iot-device.md)
-- [network](network.md)
 - [ethernet](ethernet.md)
-- [wi-fi](wi-fi.md)
-- [bluetooth](bluetooth.md)
+- [long-term-evolution-lte](long-term-evolution-lte.md)

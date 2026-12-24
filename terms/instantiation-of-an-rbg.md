@@ -2,13 +2,14 @@
 term: Instantiation of an RBG
 slug: instantiation-of-an-rbg
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-90A Rev. 1), an instantiation of an RBG is a specific,
-  logically independent, initialized RBG. One instantiation is distinguished from
-  another by a “handle” (e.g., an identifying number).
+summary: An instantiation of an RBG is a specific, logically independent, initialized
+  RBG. One instantiation is distinguished from another by a “handle” (e.g., an identifying
+  number).
+summary_source: NIST CSRC (NIST SP 800-90A Rev. 1)
 aliases: []
 related_terms:
-- specific
 - handle
+- random-bit-generator-rbg
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,5 +23,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/instantiation_of_an_rbg
 
 ## Related Terms
-- [specific](specific.md)
 - [handle](handle.md)
+- [random-bit-generator-rbg](random-bit-generator-rbg.md)

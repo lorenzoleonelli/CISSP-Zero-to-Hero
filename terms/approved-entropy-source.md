@@ -2,11 +2,12 @@
 term: Approved entropy source
 slug: approved-entropy-source
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-90A Rev. 1), an entropy source that has been validated
-  as conforming to [NIST SP 800-90B].
+summary: An entropy source that has been validated as conforming to [NIST SP 800-90B].
+summary_source: NIST CSRC (NIST SP 800-90A Rev. 1)
 aliases: []
 related_terms:
 - entropy-source
+- national-institute-of-standards-and-technology-nist
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,3 +22,4 @@ sources:
 
 ## Related Terms
 - [entropy-source](entropy-source.md)
+- [national-institute-of-standards-and-technology-nist](national-institute-of-standards-and-technology-nist.md)

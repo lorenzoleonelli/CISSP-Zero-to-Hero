@@ -2,20 +2,13 @@
 term: Training
 slug: training
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-50r1), instruction or learning activity to enhance
-  the employee’s capacity to perform specific job functions and tasks by focusing
-  on skills, concepts, knowledge, and attitudes related to performing a job. It is
-  designed to change what employees know and how they work.
+summary: Instruction or learning activity to enhance the employee’s capacity to perform
+  specific job functions and tasks by focusing on skills, concepts, knowledge, and
+  attitudes related to performing a job. It is designed to change what employees know
+  and how they work.
+summary_source: NIST CSRC (NIST SP 800-50r1)
 aliases: []
-related_terms:
-- activity
-- capacity
-- specific
-- knowledge
-- negative-control-security
-- design
-- auditing
-- cybersecurity
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -56,13 +49,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8259B)
 > "Teaching people the knowledge and relevant and needed cybersecurity skills and competencies that will enable them to understand how to use and configure the IoT devices to enable them to most securely use the IoT devices."
 > Link: https://csrc.nist.gov/glossary/term/training
-
-## Related Terms
-- [activity](activity.md)
-- [capacity](capacity.md)
-- [specific](specific.md)
-- [knowledge](knowledge.md)
-- [negative-control-security](negative-control-security.md)
-- [design](design.md)
-- [auditing](auditing.md)
-- [cybersecurity](cybersecurity.md)

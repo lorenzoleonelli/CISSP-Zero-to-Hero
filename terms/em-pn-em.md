@@ -2,10 +2,10 @@
 term: <em>Pn</em>
 slug: em-pn-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-20), block of data representing Plaintext n.
+summary: Block of data representing Plaintext n
+summary_source: NIST CSRC (NIST SP 800-20)
 aliases: []
 related_terms:
-- block
 - plaintext
 review_status: sourced_draft
 review_reasons: []
@@ -20,5 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/p_sub_n
 
 ## Related Terms
-- [block](block.md)
 - [plaintext](plaintext.md)

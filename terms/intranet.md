@@ -2,18 +2,15 @@
 term: Intranet
 slug: intranet
 manual_locked: false
-summary: 'Per SANS, a computer network, especially one based on Internet technology,
-  that an organization uses for its own internal, and usually private, purposes and
-  that is closed to outsiders. Per IETF RFC 4949 (Informational / Cross-reference),
-  a computer network, especially one based on Internet technology, that an organization
-  uses for its own internal (and usually private) purposes and that is closed to outsiders.
-  (See: extranet, VPN.).'
+summary: A computer network, especially one based on Internet technology, that an
+  organization uses for its own internal, and usually private, purposes and that is
+  closed to outsiders.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - extranet
+- virtual-private-network-vpn
 - computer-network
-- internet
-- reference
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -36,6 +33,5 @@ sources:
 
 ## Related Terms
 - [extranet](extranet.md)
+- [virtual-private-network-vpn](virtual-private-network-vpn.md)
 - [computer-network](computer-network.md)
-- [internet](internet.md)
-- [reference](reference.md)

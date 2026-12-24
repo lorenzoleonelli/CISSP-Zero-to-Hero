@@ -2,13 +2,13 @@
 term: Blockchain Subnetwork
 slug: blockchain-subnetwork
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8301), a blockchain network that is tightly coupled
-  with one or more other blockchain networks, as found in sharding.
+summary: A blockchain network that is tightly coupled with one or more other blockchain
+  networks, as found in sharding.
+summary_source: NIST CSRC (NISTIR 8301)
 aliases: []
 related_terms:
 - blockchain-network
 - blockchain
-- sharding
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,4 +24,3 @@ sources:
 ## Related Terms
 - [blockchain-network](blockchain-network.md)
 - [blockchain](blockchain.md)
-- [sharding](sharding.md)

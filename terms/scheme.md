@@ -2,19 +2,13 @@
 term: Scheme
 slug: scheme
 manual_locked: false
-summary: Per NIST CSRC (Cybersecurity Labeling for Consumer IoT Products), set of
-  rules and procedures that describes the objects of conformity assessment, identifies
-  the specified requirements and provides the methodology for performing conformity
-  assessment.
+summary: Set of rules and procedures that describes the objects of conformity assessment,
+  identifies the specified requirements and provides the methodology for performing
+  conformity assessment.
+summary_source: NIST CSRC (Cybersecurity Labeling for Consumer IoT Products)
 aliases: []
 related_terms:
-- cybersecurity
 - conformity-assessment
-- cryptographic
-- service
-- primitive
-- protocol
-- key-establishment
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -57,10 +51,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/scheme
 
 ## Related Terms
-- [cybersecurity](cybersecurity.md)
 - [conformity-assessment](conformity-assessment.md)
-- [cryptographic](cryptographic.md)
-- [service](service.md)
-- [primitive](primitive.md)
-- [protocol](protocol.md)
-- [key-establishment](key-establishment.md)

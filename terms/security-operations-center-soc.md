@@ -2,25 +2,15 @@
 term: Security Operations Center (SoC)
 slug: security-operations-center-soc
 manual_locked: false
-summary: Per CISA, an intelligence hub for the company, gathering data from across
-  the organization's networks, servers, endpoints and other digital assets and using
-  intelligent automation to identify, prioritize and respond to potential cybersecurity
-  threats. Per Huntress, a centralized unit that deals with security issues on an
-  organizational and technical level. SOCs are typically staffed with a team of domain
-  experts (either in-house or outsourced) who focus on preventing, detecting, analyzing
-  and responding to cybersecurity incidents. A SOC acts as a central command post
-  that continuously monitors an organization’s environments and toolsets and improves
-  its security posture. Learn more about what the Huntress SOC brings to your tech
-  stack.
+summary: An intelligence hub for the company, gathering data from across the organization's
+  networks, servers, endpoints and other digital assets and using intelligent automation
+  to identify, prioritize and respond to potential cybersecurity threats.
+summary_source: CISA Glossary
 aliases:
 - Security Operations Center
 - SoC
 related_terms:
-- identify
 - cybersecurity
-- security-issues
-- domain
-- security-posture
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -42,8 +32,4 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [identify](identify.md)
 - [cybersecurity](cybersecurity.md)
-- [security-issues](security-issues.md)
-- [domain](domain.md)
-- [security-posture](security-posture.md)

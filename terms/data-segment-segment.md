@@ -2,15 +2,15 @@
 term: Data Segment (Segment)
 slug: data-segment-segment
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38A), in the CFB mode, a sequence of bits whose
-  length is a parameter that does not exceed the block size.
+summary: In the CFB mode, a sequence of bits whose length is a parameter that does
+  not exceed the block size.
+summary_source: NIST CSRC (NIST SP 800-38A)
 aliases:
 - Data Segment
 - Segment
 related_terms:
-- sequence
-- parameter
 - block-size
+- cfb
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,6 +24,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/data_segment
 
 ## Related Terms
-- [sequence](sequence.md)
-- [parameter](parameter.md)
 - [block-size](block-size.md)
+- [cfb](cfb.md)

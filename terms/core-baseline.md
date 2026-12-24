@@ -2,17 +2,14 @@
 term: Core Baseline
 slug: core-baseline
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8425), a set of&nbsp;device cybersecurity capabilities
-  and non-technical supporting capabilities needed to support common cybersecurity
-  controls that protect the customer’s devices and device data, systems, and ecosystems.
+summary: A set of&nbsp;device cybersecurity capabilities and non-technical supporting
+  capabilities needed to support common cybersecurity controls that protect the customer’s
+  devices and device data, systems, and ecosystems.
+summary_source: NIST CSRC (NISTIR 8425)
 aliases: []
 related_terms:
-- device
 - cybersecurity
 - supporting-capabilities
-- support
-- controls
-- customer
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,9 +31,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/core_baseline
 
 ## Related Terms
-- [device](device.md)
 - [cybersecurity](cybersecurity.md)
 - [supporting-capabilities](supporting-capabilities.md)
-- [support](support.md)
-- [controls](controls.md)
-- [customer](customer.md)

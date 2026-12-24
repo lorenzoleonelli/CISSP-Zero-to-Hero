@@ -2,13 +2,11 @@
 term: KE
 slug: ke
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-32), the process of exchanging public keys in
-  order to establish secure communications.
-aliases: []
-related_terms:
-- process
-- public
-- communications
+summary: The process of exchanging public keys in order to establish secure communications.
+summary_source: NIST CSRC (NIST SP 800-32)
+aliases:
+- Key Exchange
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,8 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-32)
 > "The process of exchanging public keys in order to establish secure communications."
 > Link: https://csrc.nist.gov/glossary/term/ke
-
-## Related Terms
-- [process](process.md)
-- [public](public.md)
-- [communications](communications.md)

@@ -2,7 +2,8 @@
 term: Key format
 slug: key-format
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), the data structure of a cryptographic key.
+summary: The data structure of a cryptographic key.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
 - cryptographic-key

@@ -2,14 +2,15 @@
 term: Sniffer
 slug: sniffer
 manual_locked: false
-summary: Per SANS, a sniffer is a tool that monitors network traffic as it received
-  in a network interface. Per NIST CSRC (CNSSI 4009-2015), see packet sniffer and
-  passive wiretapping.
-aliases: []
+summary: A sniffer is a tool that monitors network traffic as it received in a network
+  interface.
+summary_source: SANS Glossary
+aliases:
+- packet sniffer and passive wiretapping
 related_terms:
+- packet-sniffer-and-passive-wiretapping
 - network-traffic
 - network-interface
-- packet-sniffer-and-passive-wiretapping
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -31,6 +32,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/sniffer
 
 ## Related Terms
+- [packet-sniffer-and-passive-wiretapping](packet-sniffer-and-passive-wiretapping.md)
 - [network-traffic](network-traffic.md)
 - [network-interface](network-interface.md)
-- [packet-sniffer-and-passive-wiretapping](packet-sniffer-and-passive-wiretapping.md)

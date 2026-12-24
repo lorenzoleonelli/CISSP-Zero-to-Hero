@@ -2,21 +2,16 @@
 term: CP
 slug: cp
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2022), a named set of rules that indicates the
-  applicability of a certificate to a particular community and/or class of application
-  with common security requirements. For example, a particular CP might indicate applicability
-  of a type of certificate to the authentication of parties engaging in business-to-business
-  transactions for the trading of goods or services within a given price range.
-aliases: []
+summary: A named set of rules that indicates the applicability of a certificate to
+  a particular community and/or class of application with common security requirements.
+summary_source: NIST CSRC (CNSSI 4009-2022)
+aliases:
+- certificate policy
+- Configuration Payload
+- Contingency Planning
 related_terms:
+- contingency-planning
 - certificate
-- application
-- negative-control-security
-- authentication
-- range
-- certificate-policy
-- edi
-- information-system-contingency-plan-iscp
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -52,11 +47,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/cp
 
 ## Related Terms
+- [contingency-planning](contingency-planning.md)
 - [certificate](certificate.md)
-- [application](application.md)
-- [negative-control-security](negative-control-security.md)
-- [authentication](authentication.md)
-- [range](range.md)
-- [certificate-policy](certificate-policy.md)
-- [edi](edi.md)
-- [information-system-contingency-plan-iscp](information-system-contingency-plan-iscp.md)

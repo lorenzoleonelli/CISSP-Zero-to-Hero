@@ -2,8 +2,8 @@
 term: <em>bLen</em>
 slug: em-blen-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-133 Rev. 2), the length of the bit string B in
-  bits.
+summary: The length of the bit string B in bits
+summary_source: NIST CSRC (NIST SP 800-133 Rev. 2)
 aliases: []
 related_terms:
 - bit-string

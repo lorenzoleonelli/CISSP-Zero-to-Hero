@@ -2,19 +2,13 @@
 term: basic testing
 slug: basic-testing
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-53A Rev. 5), a test methodology that assumes no
-  knowledge of the internal structure and implementation detail of the assessment
-  object.
-aliases: []
+summary: A test methodology that assumes no knowledge of the internal structure and
+  implementation detail of the assessment object.
+summary_source: NIST CSRC (NIST SP 800-53A Rev. 5)
+aliases:
+- black box testing
 related_terms:
-- knowledge
-- implementation
 - assessment-object
-- black-box-testing
-- software
-- testing
-- application
-- backup
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -50,11 +44,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/basic_testing
 
 ## Related Terms
-- [knowledge](knowledge.md)
-- [implementation](implementation.md)
 - [assessment-object](assessment-object.md)
-- [black-box-testing](black-box-testing.md)
-- [software](software.md)
-- [testing](testing.md)
-- [application](application.md)
-- [backup](backup.md)

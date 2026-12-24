@@ -2,21 +2,24 @@
 term: credential service provider (CSP)
 slug: credential-service-provider-csp
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), a trusted entity whose
-  functions include identity proofing applicants to the identity service and registering
-  authenticators to subscriber accounts. A CSP may be an independent third party.
+summary: A trusted entity whose functions include identity proofing applicants to
+  the identity service and registering authenticators to subscriber accounts. A CSP
+  may be an independent third party.
+summary_source: NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
 aliases:
 - credential service provider
 - CSP
+- Federation Credential Service Provider
+- Identity Provider (IdP)
+- Identity Service Provider (ISP)
+- Cloud Service Provider
+- Credentials Service Provider
+- Critical Security Parameter
 related_terms:
 - trusted
-- entity
 - identity-proofing
 - identity
-- service
 - subscriber
-- party
-- registration
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -74,10 +77,6 @@ sources:
 
 ## Related Terms
 - [trusted](trusted.md)
-- [entity](entity.md)
 - [identity-proofing](identity-proofing.md)
 - [identity](identity.md)
-- [service](service.md)
 - [subscriber](subscriber.md)
-- [party](party.md)
-- [registration](registration.md)

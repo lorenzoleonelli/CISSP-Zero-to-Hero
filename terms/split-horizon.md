@@ -2,8 +2,9 @@
 term: Split Horizon
 slug: split-horizon
 manual_locked: false
-summary: Per SANS, split horizon is a algorithm for avoiding problems caused by including
-  routes in updates sent to the gateway from which they were learned.
+summary: Split horizon is a algorithm for avoiding problems caused by including routes
+  in updates sent to the gateway from which they were learned.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - algorithm

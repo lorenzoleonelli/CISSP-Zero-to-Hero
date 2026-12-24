@@ -2,12 +2,13 @@
 term: RED optical fiber line
 slug: red-optical-fiber-line
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), an optical fiber that carries
-  RED signal or that originates/terminates in RED equipment or system.
+summary: An optical fiber that carries RED signal or that originates/terminates in
+  RED equipment or system.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
 - red-signal
-- backup
+- red
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +23,4 @@ sources:
 
 ## Related Terms
 - [red-signal](red-signal.md)
-- [backup](backup.md)
+- [red](red.md)

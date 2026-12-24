@@ -2,10 +2,16 @@
 term: serial number
 slug: serial-number
 manual_locked: false
-summary: 'Per IETF RFC 4949, see: certificate serial number.'
+summary: An integer value that (a) is associated with, and may be carried in, a digital
+  certificate; (b) is assigned to the certificate by the certificate's issuer; and
+  (c) is unique among all the certificates produced by that issuer. 2.
+summary_source: 'via certificate serial number: IETF RFC 4949'
 aliases: []
 related_terms:
 - certificate-serial-number
+- digital-certificate
+- certificate
+- issuer
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,3 +26,6 @@ sources:
 
 ## Related Terms
 - [certificate-serial-number](certificate-serial-number.md)
+- [digital-certificate](digital-certificate.md)
+- [certificate](certificate.md)
+- [issuer](issuer.md)

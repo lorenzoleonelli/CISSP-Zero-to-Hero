@@ -2,13 +2,14 @@
 term: core attributes
 slug: core-attributes
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), the set of identity
-  attributes that the CSP has determined and documented to be required for identity
-  proofing and to provide services.
+summary: The set of identity attributes that the CSP has determined and documented
+  to be required for identity proofing and to provide services.
+summary_source: NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
 aliases: []
 related_terms:
 - identity
 - identity-proofing
+- credential-service-provider-csp
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,3 +25,4 @@ sources:
 ## Related Terms
 - [identity](identity.md)
 - [identity-proofing](identity-proofing.md)
+- [credential-service-provider-csp](credential-service-provider-csp.md)

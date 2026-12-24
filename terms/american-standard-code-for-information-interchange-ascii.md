@@ -2,18 +2,15 @@
 term: American Standard Code for Information Interchange (ASCII)
 slug: american-standard-code-for-information-interchange-ascii
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), a scheme that encodes 128
-  specified characters -- the numbers 0-9, the letters a-z and A-Z, some basic punctuation
-  symbols, some control codes that originated with Teletype machines, and a blank
-  space -- into the 7-bit binary integers. Forms the basis of the character set representations
-  used in most computers and many Internet standards. [FP001] (See: code.).'
+summary: A scheme that encodes 128 specified characters -- the numbers 0-9, the letters
+  a-z and A-Z, some basic punctuation symbols, some control codes that originated
+  with Teletype machines, and a blank space -- into the 7-bit binary integers.
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases:
 - American Standard Code for Information Interchange
 - ASCII
 related_terms:
 - code
-- scheme
-- internet
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -36,5 +33,3 @@ sources:
 
 ## Related Terms
 - [code](code.md)
-- [scheme](scheme.md)
-- [internet](internet.md)

@@ -2,16 +2,13 @@
 term: site
 slug: site
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a facility -- i.e.,
-  a physical space, room, or building together with its physical, personnel, administrative,
-  and other safeguards -- in which system functions are performed. (See: node.).'
+summary: 'A facility -- i.e., a physical space, room, or building together with its
+  physical, personnel, administrative, and other safeguards -- in which system functions
+  are performed. (See: node.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - node
-- reference
-- facility
-- safeguards
-- backup
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,7 +23,3 @@ sources:
 
 ## Related Terms
 - [node](node.md)
-- [reference](reference.md)
-- [facility](facility.md)
-- [safeguards](safeguards.md)
-- [backup](backup.md)

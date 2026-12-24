@@ -2,16 +2,14 @@
 term: active wiretapping
 slug: active-wiretapping
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a wiretapping attack
-  that attempts to alter data being communicated or otherwise affect data flow. (See:
-  wiretapping. Compare: active attack, passive wiretapping.).'
+summary: 'A wiretapping attack that attempts to alter data being communicated or otherwise
+  affect data flow. (See: wiretapping. Compare: active attack, passive wiretapping.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - wiretapping
 - active-attack
 - passive-wiretapping
-- reference
-- attack
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,5 +26,3 @@ sources:
 - [wiretapping](wiretapping.md)
 - [active-attack](active-attack.md)
 - [passive-wiretapping](passive-wiretapping.md)
-- [reference](reference.md)
-- [attack](attack.md)

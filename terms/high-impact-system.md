@@ -2,22 +2,18 @@
 term: high-impact system
 slug: high-impact-system
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2022), an information system in which at least
-  one security objective (i.e., confidentiality, integrity, or availability) is assigned
-  a FIPS 199 potential impact value of high. Note: For National Security Systems,
-  CNSSI No. 1253 assigns one impact value (low, moderate, or high) for each of the
-  three security objectives (confidentiality, integrity, and availability), rather
-  than using the FIPS 200 high water mark across security objectives.'
+summary: An information system in which at least one security objective (i.e., confidentiality,
+  integrity, or availability) is assigned a FIPS 199 potential impact value of high.
+summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases: []
 related_terms:
 - information-system
-- security-objective
+- it-security-objective
 - confidentiality
 - integrity
 - availability
-- impact-value
-- national-security
-- negative-control-security
+- impact-level
+- federal-information-processing-standards-fips
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -70,10 +66,9 @@ sources:
 
 ## Related Terms
 - [information-system](information-system.md)
-- [security-objective](security-objective.md)
+- [it-security-objective](it-security-objective.md)
 - [confidentiality](confidentiality.md)
 - [integrity](integrity.md)
 - [availability](availability.md)
-- [impact-value](impact-value.md)
-- [national-security](national-security.md)
-- [negative-control-security](negative-control-security.md)
+- [impact-level](impact-level.md)
+- [federal-information-processing-standards-fips](federal-information-processing-standards-fips.md)

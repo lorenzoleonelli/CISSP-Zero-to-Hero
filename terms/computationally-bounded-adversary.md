@@ -2,18 +2,15 @@
 term: computationally bounded adversary
 slug: computationally-bounded-adversary
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-227), an adversarial algorithm that is constrained
-  in running time and memory, and is thus unlikely to break a cryptosystem under consideration.
-  The nature of the constraints depends on the context, including the desired security
-  strength of the cryptosystem.
+summary: An adversarial algorithm that is constrained in running time and memory,
+  and is thus unlikely to break a cryptosystem under consideration. The nature of
+  the constraints depends on the context, including the desired security strength
+  of the cryptosystem.
+summary_source: NIST CSRC (NIST SP 800-227)
 aliases: []
 related_terms:
 - algorithm
-- break
 - cryptosystem
-- constraints
-- context
-- negative-control-security
 - strength
 review_status: sourced_draft
 review_reasons: []
@@ -29,9 +26,5 @@ sources:
 
 ## Related Terms
 - [algorithm](algorithm.md)
-- [break](break.md)
 - [cryptosystem](cryptosystem.md)
-- [constraints](constraints.md)
-- [context](context.md)
-- [negative-control-security](negative-control-security.md)
 - [strength](strength.md)

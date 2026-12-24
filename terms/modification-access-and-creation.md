@@ -2,9 +2,10 @@
 term: Modification, Access, and Creation
 slug: modification-access-and-creation
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-108, NIST SP 800-56C), message Authentication
-  Code.
-aliases: []
+summary: Message Authentication Code.
+summary_source: NIST CSRC (NIST SP 800-108, NIST SP 800-56C)
+aliases:
+- MAC
 related_terms:
 - mandatory-access-control-mac
 review_status: sourced_draft

@@ -2,9 +2,10 @@
 term: Reflexive ACLs (Cisco)
 slug: reflexive-acls-cisco
 manual_locked: false
-summary: Per SANS, reflexive ACLs for Cisco routers are a step towards making the
-  router act like a stateful firewall. The router will make filtering decisions based
-  on whether connections are a part of established traffic or not.
+summary: Reflexive ACLs for Cisco routers are a step towards making the router act
+  like a stateful firewall. The router will make filtering decisions based on whether
+  connections are a part of established traffic or not.
+summary_source: SANS Glossary
 aliases:
 - Reflexive ACLs
 - Cisco

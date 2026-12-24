@@ -2,47 +2,14 @@
 term: L2TP
 slug: l2tp
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), see: Layer 2 Tunneling Protocol.'
-aliases:
-- Layer 2 Tunneling Protocol (L2TP)
-- Layer 2 Tunneling Protocol
+redirect_to: layer-2-tunneling-protocol-l2tp
+summary: An extension of the Point-to-Point Tunneling Protocol used by an Internet
+  service provider to enable the operation of a virtual private network over the Internet.
+summary_source: SANS Glossary
+aliases: []
 related_terms:
-- vpn
-- client
-- server
-- protocol
-- network
-- open-systems-interconnection-osi-reference-model-osirm
-- negative-control-security
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
-sources:
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
+- layer-2-tunneling-protocol-l2tp
+review_status: redirect
 ---
 
-## Summary
-Per IETF RFC 4949 (Normative / Defined term), see: Layer 2 Tunneling Protocol.
-
-## Authoritative Sources
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "See: Layer 2 Tunneling Protocol."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "An Internet client-server protocol that combines aspects of PPTP and L2F and supports tunneling of PPP over an IP network or over frame relay or other switched network. (See: VPN.) Tutorial: PPP can in turn encapsulate any OSIRM Layer 3 protocol. Thus, L2TP does not specify security services; it depends on protocols layered above and below it to provide any needed security."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [vpn](vpn.md)
-- [client](client.md)
-- [server](server.md)
-- [protocol](protocol.md)
-- [network](network.md)
-- [open-systems-interconnection-osi-reference-model-osirm](open-systems-interconnection-osi-reference-model-osirm.md)
-- [negative-control-security](negative-control-security.md)
+This term is covered in [Layer 2 Tunneling Protocol (L2TP)](layer-2-tunneling-protocol-l2tp.md).

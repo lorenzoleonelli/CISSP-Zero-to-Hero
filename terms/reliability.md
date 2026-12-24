@@ -2,20 +2,14 @@
 term: reliability
 slug: reliability
 manual_locked: false
-summary: 'Per NIST CSRC (NIST IR 8401, NIST IR 8323r1), the probability of performing
-  a specified function without failure under given conditions for a specified period
-  of time. Per IETF RFC 4949 (Informational / Cross-reference), the ability of a system
-  to perform a required function under stated conditions for a specified period of
-  time. (Compare: availability, survivability.).'
+summary: The probability of performing a specified function without failure under
+  given conditions for a specified period of time.
+summary_source: NIST CSRC (NIST IR 8401, NIST IR 8323r1)
 aliases: []
 related_terms:
 - availability
 - survivability
-- communicate-p-function
 - failure
-- reference
-- backup
-- fckms-component-component
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -53,8 +47,4 @@ sources:
 ## Related Terms
 - [availability](availability.md)
 - [survivability](survivability.md)
-- [communicate-p-function](communicate-p-function.md)
 - [failure](failure.md)
-- [reference](reference.md)
-- [backup](backup.md)
-- [fckms-component-component](fckms-component-component.md)

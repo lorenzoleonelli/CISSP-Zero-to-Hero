@@ -2,18 +2,13 @@
 term: Capability, Trust Management
 slug: capability-trust-management
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-95), the willingness to take actions expecting
-  beneficial outcomes, based on assertions by other parties.
-aliases: []
-related_terms:
-- element
-- entity
-- assurance
-- identifier
-- iscm-capability
-- trusted
-- network-access
-- insider
+summary: The willingness to take actions expecting beneficial outcomes, based on assertions
+  by other parties.
+summary_source: NIST CSRC (NIST SP 800-95)
+aliases:
+- Trust
+- Trust Management
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -61,13 +56,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8320A)
 > "The confidence one element has in another that the second element will behave as expected."
 > Link: https://csrc.nist.gov/glossary/term/capability_trust_management
-
-## Related Terms
-- [element](element.md)
-- [entity](entity.md)
-- [assurance](assurance.md)
-- [identifier](identifier.md)
-- [iscm-capability](iscm-capability.md)
-- [trusted](trusted.md)
-- [network-access](network-access.md)
-- [insider](insider.md)

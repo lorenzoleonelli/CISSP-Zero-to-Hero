@@ -2,19 +2,13 @@
 term: group privacy
 slug: group-privacy
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-226), a property of differential privacy. It says
-  that if a mechanism provides differential privacy for one person, then it also provides
-  a weaker differential privacy guarantee for groups of people. The weakness of the
-  guarantee depends on the size of the group, and the definition of one person depends
-  on the unit of privacy used.
+summary: A property of differential privacy. It says that if a mechanism provides
+  differential privacy for one person, then it also provides a weaker differential
+  privacy guarantee for groups of people.
+summary_source: NIST CSRC (NIST SP 800-226)
 aliases: []
 related_terms:
 - differential-privacy
-- mechanism
-- person
-- weakness
-- group
-- unit-of-privacy
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -29,8 +23,3 @@ sources:
 
 ## Related Terms
 - [differential-privacy](differential-privacy.md)
-- [mechanism](mechanism.md)
-- [person](person.md)
-- [weakness](weakness.md)
-- [group](group.md)
-- [unit-of-privacy](unit-of-privacy.md)

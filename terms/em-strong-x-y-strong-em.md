@@ -2,11 +2,11 @@
 term: <em><strong>X • Y</strong></em>
 slug: em-strong-x-y-strong-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38D), the product of two blocks, X and Y, regarded
-  as elements of a certain binary Galois field.
+summary: The product of two blocks, X and Y, regarded as elements of a certain binary
+  Galois field.
+summary_source: NIST CSRC (NIST SP 800-38D)
 aliases: []
-related_terms:
-- product
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-38D)
 > "The product of two blocks, X and Y, regarded as elements of a certain binary Galois field."
 > Link: https://csrc.nist.gov/glossary/term/x_y_block_product
-
-## Related Terms
-- [product](product.md)

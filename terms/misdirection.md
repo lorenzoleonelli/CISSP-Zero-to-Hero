@@ -2,15 +2,13 @@
 term: misdirection
 slug: misdirection
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-172, NIST SP 800-172A, NIST SP 800-172r3), the
-  process of maintaining and employing deception resources or environments and directing
-  adversary activities to those resources or environments.
+summary: The process of maintaining and employing deception resources or environments
+  and directing adversary activities to those resources or environments.
+summary_source: NIST CSRC (NIST SP 800-172, NIST SP 800-172A, NIST SP 800-172r3)
 aliases: []
 related_terms:
-- process
 - deception
 - adversary
-- activities
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/misdirection
 
 ## Related Terms
-- [process](process.md)
 - [deception](deception.md)
 - [adversary](adversary.md)
-- [activities](activities.md)

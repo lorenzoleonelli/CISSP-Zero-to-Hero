@@ -2,12 +2,12 @@
 term: Duplicate Digital Evidence
 slug: duplicate-digital-evidence
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-72), a duplicate is an accurate digital reproduction
-  of all data objects contained on the original physical item and associated media
-  (e.g., flash memory, RAM, ROM).
+summary: A duplicate is an accurate digital reproduction of all data objects contained
+  on the original physical item and associated media (e.g., flash memory, RAM, ROM).
+summary_source: NIST CSRC (NIST SP 800-72)
 aliases: []
 related_terms:
-- media
+- random-oracle-model
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,4 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/duplicate_digital_evidence
 
 ## Related Terms
-- [media](media.md)
+- [random-oracle-model](random-oracle-model.md)

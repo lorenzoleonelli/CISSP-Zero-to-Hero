@@ -2,8 +2,9 @@
 term: Federal Communications Commission identification number
 slug: federal-communications-commission-identification-number
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7250, NISTIR 7387), an identifier found on all wireless
-  phones legally sold in the US, which is issued by the FCC.
+summary: an identifier found on all wireless phones legally sold in the US, which
+  is issued by the FCC.
+summary_source: NIST CSRC (NISTIR 7250, NISTIR 7387)
 aliases: []
 related_terms:
 - identifier

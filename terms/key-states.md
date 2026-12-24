@@ -2,17 +2,12 @@
 term: Key states
 slug: key-states
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), a categorization of the states that a key
-  can assume during its lifetime. See [NIST SP 800-57 Part 1].
+summary: A categorization of the states that a key can assume during its lifetime.
+  See [NIST SP 800-57 Part 1].
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
-- categorization
-- pre-activation-state
-- active-state
-- suspended-state
-- deactivated-state
-- compromised-state
-- destroyed-state
+- national-institute-of-standards-and-technology-nist
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,10 +29,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/key_states
 
 ## Related Terms
-- [categorization](categorization.md)
-- [pre-activation-state](pre-activation-state.md)
-- [active-state](active-state.md)
-- [suspended-state](suspended-state.md)
-- [deactivated-state](deactivated-state.md)
-- [compromised-state](compromised-state.md)
-- [destroyed-state](destroyed-state.md)
+- [national-institute-of-standards-and-technology-nist](national-institute-of-standards-and-technology-nist.md)

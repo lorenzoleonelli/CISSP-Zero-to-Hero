@@ -2,16 +2,13 @@
 term: local access
 slug: local-access
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4), access to an organizational
-  information system by a user (or process acting on behalf of a user) communicating
-  through a direct connection without the use of a network.
+summary: Access to an organizational information system by a user (or process acting
+  on behalf of a user) communicating through a direct connection without the use of
+  a network.
+summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4)
 aliases: []
 related_terms:
-- access
 - information-system
-- process
-- network
-- backup
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,8 +31,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/local_access
 
 ## Related Terms
-- [access](access.md)
 - [information-system](information-system.md)
-- [process](process.md)
-- [network](network.md)
-- [backup](backup.md)

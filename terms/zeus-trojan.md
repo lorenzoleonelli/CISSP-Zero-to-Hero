@@ -2,16 +2,15 @@
 term: Zeus trojan
 slug: zeus-trojan
 manual_locked: false
-summary: Per Huntress, the Zeus trojan (also called Zbot) is a form of malware used
-  by cybercriminals to steal sensitive information, mostly online banking credentials.
-  It silently infects a computer, logs your keystrokes, and sends your private data
-  back to attackers without you knowing.
+summary: The Zeus trojan (also called Zbot) is a form of malware used by cybercriminals
+  to steal sensitive information, mostly online banking credentials. It silently infects
+  a computer, logs your keystrokes, and sends your private data back to attackers
+  without you knowing.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - malware
-- cybercriminals
 - sensitive-information
-- computer
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,6 +25,4 @@ sources:
 
 ## Related Terms
 - [malware](malware.md)
-- [cybercriminals](cybercriminals.md)
 - [sensitive-information](sensitive-information.md)
-- [computer](computer.md)

@@ -2,16 +2,15 @@
 term: SO
 slug: so
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-161), person or organization having responsibility
-  for the development, procurement, integration, modification, operation, and maintenance,
-  and/or final disposition of an information system.
-aliases: []
+summary: Person or organization having responsibility for the development, procurement,
+  integration, modification, operation, and maintenance, and/or final disposition
+  of an information system.
+summary_source: NIST CSRC (NIST SP 800-161)
+aliases:
+- Security Object
+- System Owner
 related_terms:
-- person
-- operation
 - information-system
-- web-server
-- server
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -33,8 +32,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/so
 
 ## Related Terms
-- [person](person.md)
-- [operation](operation.md)
 - [information-system](information-system.md)
-- [web-server](web-server.md)
-- [server](server.md)

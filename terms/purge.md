@@ -2,22 +2,13 @@
 term: purge
 slug: purge
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-88r2), a method of sanitization that applies
-  physical or logical techniques to render target data recovery infeasible using state-of-the-art
-  laboratory techniques. Per IETF RFC 4949, 1. (I) Synonym for "erase". 2. (O) /U.S.
-  Government/ Use degaussing or other methods to render magnetically stored data unusable
-  and irrecoverable by any means, including laboratory methods. [C4009] (Compare:
-  /U.S. Government/ erase.).'
+summary: A method of sanitization that applies physical or logical techniques to render
+  target data recovery infeasible using state-of-the-art laboratory techniques.
+summary_source: NIST CSRC (NIST SP 800-88r2)
 aliases: []
 related_terms:
 - u
-- sanitization
-- target
 - data-recovery
-- infeasible
-- state
-- erase
-- laboratory-attack
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -56,15 +47,11 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/purge
 
 ### IETF RFC 4949 — IETF RFC 4949
-> "1. (I) Synonym for "erase". 2. (O) /U.S. Government/ Use degaussing or other methods to render magnetically stored data unusable and irrecoverable by any means, including laboratory methods. [C4009] (Compare: /U.S. Government/ erase.)"
+> 1. (I) Synonym for "erase".
+>
+> 2. (O) /U.S. Government/ Use degaussing or other methods to render magnetically stored data unusable and irrecoverable by any means, including laboratory methods. [C4009] (Compare: /U.S. Government/ erase.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [u](u.md)
-- [sanitization](sanitization.md)
-- [target](target.md)
 - [data-recovery](data-recovery.md)
-- [infeasible](infeasible.md)
-- [state](state.md)
-- [erase](erase.md)
-- [laboratory-attack](laboratory-attack.md)

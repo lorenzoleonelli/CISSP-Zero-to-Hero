@@ -2,15 +2,12 @@
 term: Banner Grabbing
 slug: banner-grabbing
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-115), the process of capturing banner information—such
-  as application type and version— that is transmitted by a remote port when a connection
-  is initiated.
+summary: The process of capturing banner information—such as application type and
+  version— that is transmitted by a remote port when a connection is initiated.
+summary_source: NIST CSRC (NIST SP 800-115)
 aliases: []
 related_terms:
-- process
 - banner
-- information
-- application
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/banner_grabbing
 
 ## Related Terms
-- [process](process.md)
 - [banner](banner.md)
-- [information](information.md)
-- [application](application.md)

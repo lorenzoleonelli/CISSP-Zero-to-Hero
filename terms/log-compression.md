@@ -2,9 +2,9 @@
 term: Log Compression
 slug: log-compression
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-92), storing a log file in a way that reduces
-  the amount of storage space needed for the file without altering the meaning of
-  its contents.
+summary: Storing a log file in a way that reduces the amount of storage space needed
+  for the file without altering the meaning of its contents.
+summary_source: NIST CSRC (NIST SP 800-92)
 aliases: []
 related_terms: []
 review_status: sourced_draft

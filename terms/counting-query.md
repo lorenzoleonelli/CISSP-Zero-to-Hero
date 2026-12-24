@@ -2,8 +2,8 @@
 term: counting query
 slug: counting-query
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-226), a query that counts the number of rows in
-  a dataset with a particular property.
+summary: A query that counts the number of rows in a dataset with a particular property.
+summary_source: NIST CSRC (NIST SP 800-226)
 aliases: []
 related_terms: []
 review_status: sourced_draft

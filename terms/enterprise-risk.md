@@ -2,8 +2,8 @@
 term: Enterprise Risk
 slug: enterprise-risk
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8286), the effect of uncertainty on enterprise mission
-  and objectives.
+summary: The effect of uncertainty on enterprise mission and objectives.
+summary_source: NIST CSRC (NISTIR 8286)
 aliases: []
 related_terms:
 - uncertainty

@@ -2,13 +2,13 @@
 term: parent assessment element
 slug: parent-assessment-element
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-137A), the assessment element in a prior process
-  step from which the current element was derived.
+summary: The assessment element in a prior process step from which the current element
+  was derived.
+summary_source: NIST CSRC (NIST SP 800-137A)
 aliases: []
 related_terms:
 - assessment-element
 - process-step
-- element
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,4 +24,3 @@ sources:
 ## Related Terms
 - [assessment-element](assessment-element.md)
 - [process-step](process-step.md)
-- [element](element.md)

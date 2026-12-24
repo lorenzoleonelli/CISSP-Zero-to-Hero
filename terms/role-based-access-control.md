@@ -2,10 +2,12 @@
 term: Role Based Access Control
 slug: role-based-access-control
 manual_locked: false
-summary: Per SANS, role based access control assigns users to roles based on their
-  organizational functions and determines authorization based on those roles.
+summary: Role based access control assigns users to roles based on their organizational
+  functions and determines authorization based on those roles.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
+- rbac
 - authorization
 review_status: sourced_draft
 review_reasons: []
@@ -20,4 +22,5 @@ sources:
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms
+- [rbac](rbac.md)
 - [authorization](authorization.md)

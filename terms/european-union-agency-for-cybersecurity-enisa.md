@@ -2,16 +2,15 @@
 term: European Union Agency for Cybersecurity (ENISA)
 slug: european-union-agency-for-cybersecurity-enisa
 manual_locked: false
-summary: Per CISA, an agency of the European Union responsible for improving cybersecurity
-  across member states by providing guidance, threat analysis, and supporting policy
-  development.
+summary: An agency of the European Union responsible for improving cybersecurity across
+  member states by providing guidance, threat analysis, and supporting policy development.
+summary_source: CISA Glossary
 aliases:
 - European Union Agency for Cybersecurity
 - ENISA
 related_terms:
 - cybersecurity
 - threat-analysis
-- policy
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,4 +26,3 @@ sources:
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
 - [threat-analysis](threat-analysis.md)
-- [policy](policy.md)

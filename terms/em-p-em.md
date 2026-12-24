@@ -2,18 +2,14 @@
 term: <em>p</em>
 slug: em-p-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56A Rev. 2), an FFC domain parameter; an odd prime
-  number that determines the size of the finite field <i>GF</i>(<i>p</i>).
+summary: An FFC domain parameter; an odd prime number that determines the size of
+  the finite field <i>GF</i>(<i>p</i>).
+summary_source: NIST CSRC (NIST SP 800-56A Rev. 2)
 aliases: []
 related_terms:
 - domain-parameter
 - prime-number
-- specific
-- first
-- factor
-- modulus
-- byte-string
-- private-key
+- ffc
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -51,9 +47,4 @@ sources:
 ## Related Terms
 - [domain-parameter](domain-parameter.md)
 - [prime-number](prime-number.md)
-- [specific](specific.md)
-- [first](first.md)
-- [factor](factor.md)
-- [modulus](modulus.md)
-- [byte-string](byte-string.md)
-- [private-key](private-key.md)
+- [ffc](ffc.md)

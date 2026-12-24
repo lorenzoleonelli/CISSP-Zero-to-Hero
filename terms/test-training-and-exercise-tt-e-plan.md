@@ -2,14 +2,14 @@
 term: Test, Training, and Exercise (TT&E) Plan
 slug: test-training-and-exercise-tt-e-plan
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-84), a plan that outlines the steps to be taken
-  to ensure that personnel are trained in their IT plan roles and responsibilities,
-  IT plans are exercised to validate their viability, and IT components or systems
-  are tested to validate their operability in the context of an IT plan.
+summary: A plan that outlines the steps to be taken to ensure that personnel are trained
+  in their IT plan roles and responsibilities, IT plans are exercised to validate
+  their viability, and IT components or systems are tested to validate their operability
+  in the context of an IT plan.
+summary_source: NIST CSRC (NIST SP 800-84)
 aliases: []
 related_terms:
 - validate
-- context
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,4 +24,3 @@ sources:
 
 ## Related Terms
 - [validate](validate.md)
-- [context](context.md)

@@ -2,14 +2,12 @@
 term: Data Logging
 slug: data-logging
 manual_locked: false
-summary: Per Huntress, data logging is the digital equivalent of the security camera
-  system. It is the process of automatically collecting and storing data from various
-  sensors and points within a system over time.
+summary: Data logging is the digital equivalent of the security camera system. It
+  is the process of automatically collecting and storing data from various sensors
+  and points within a system over time.
+summary_source: Huntress Cybersecurity 101
 aliases: []
-related_terms:
-- negative-control-security
-- backup
-- process
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,8 +19,3 @@ sources:
 ### Huntress — Huntress Cybersecurity 101
 > "Data logging is the digital equivalent of the security camera system. It is the process of automatically collecting and storing data from various sensors and points within a system over time."
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
-
-## Related Terms
-- [negative-control-security](negative-control-security.md)
-- [backup](backup.md)
-- [process](process.md)

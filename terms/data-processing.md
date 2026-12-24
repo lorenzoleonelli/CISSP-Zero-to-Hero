@@ -2,18 +2,15 @@
 term: Data Processing
 slug: data-processing
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2022), the collective set of data actions-that
-  is, the complete data life cycle, including, but not limited to: collection, retention,
-  logging, generation, transformation, use, disclosure, sharing, transmission, and
-  disposal.'
+summary: 'The collective set of data actions-that is, the complete data life cycle,
+  including, but not limited to: collection, retention, logging, generation, transformation,
+  use, disclosure, sharing, transmission, and disposal.'
+summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases: []
 related_terms:
 - data-actions
 - life-cycle
-- collection
-- transformation
 - disclosure
-- transmission
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -37,7 +34,4 @@ sources:
 ## Related Terms
 - [data-actions](data-actions.md)
 - [life-cycle](life-cycle.md)
-- [collection](collection.md)
-- [transformation](transformation.md)
 - [disclosure](disclosure.md)
-- [transmission](transmission.md)

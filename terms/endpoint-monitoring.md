@@ -2,13 +2,12 @@
 term: Endpoint Monitoring
 slug: endpoint-monitoring
 manual_locked: false
-summary: Per Huntress, endpoint monitoring involves the continuous monitoring and
-  management of devices that connect to a network, such as computers, mobile devices,
-  and servers.
+summary: Endpoint monitoring involves the continuous monitoring and management of
+  devices that connect to a network, such as computers, mobile devices, and servers.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - continuous-monitoring
-- network
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,4 +22,3 @@ sources:
 
 ## Related Terms
 - [continuous-monitoring](continuous-monitoring.md)
-- [network](network.md)

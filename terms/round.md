@@ -2,14 +2,13 @@
 term: Round
 slug: round
 manual_locked: false
-summary: Per NIST CSRC (FIPS 197), a sequence of transformations of the state that
-  is iterated&nbsp;<span class="math-tex">\(Nr\)</span>&nbsp;times in the specifications
-  of CIPHER, INVCIPHER, and EQINVCIPHER. The sequence consists of four transformations,
-  except for one iteration, in which one of the transformations is omitted.
+summary: A sequence of transformations of the state that is iterated&nbsp;<span class="math-tex">\(Nr\)</span>&nbsp;times
+  in the specifications of CIPHER, INVCIPHER, and EQINVCIPHER. The sequence consists
+  of four transformations, except for one iteration, in which one of the transformations
+  is omitted.
+summary_source: NIST CSRC (FIPS 197)
 aliases: []
 related_terms:
-- sequence
-- state
 - cipher
 review_status: sourced_draft
 review_reasons: []
@@ -24,6 +23,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/round
 
 ## Related Terms
-- [sequence](sequence.md)
-- [state](state.md)
 - [cipher](cipher.md)

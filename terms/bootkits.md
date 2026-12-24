@@ -2,18 +2,14 @@
 term: Bootkits
 slug: bootkits
 manual_locked: false
-summary: Per CISA, a bootkit is a type of malware that infects a computer's boot process,
-  giving the attacker control over the system. Bootkits are a major security threat
-  because they can bypass standard security measures and remain hidden.
+summary: A bootkit is a type of malware that infects a computer's boot process, giving
+  the attacker control over the system. Bootkits are a major security threat because
+  they can bypass standard security measures and remain hidden.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- bootkit
 - malware
-- computer
-- process
 - attacker
-- backup
-- negative-control-security
 - threat
 review_status: sourced_draft
 review_reasons: []
@@ -28,11 +24,6 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [bootkit](bootkit.md)
 - [malware](malware.md)
-- [computer](computer.md)
-- [process](process.md)
 - [attacker](attacker.md)
-- [backup](backup.md)
-- [negative-control-security](negative-control-security.md)
 - [threat](threat.md)

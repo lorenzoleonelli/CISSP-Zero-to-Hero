@@ -2,17 +2,16 @@
 term: Dwell Time
 slug: dwell-time
 manual_locked: false
-summary: Per Huntress, dwell time is how long a threat actor remains undetected inside
-  a network, measured from initial compromise to detection. The longer the dwell time,
-  the more opportunity an attacker has to escalate privileges, move laterally, and
-  steal data before deploying ransomware.
+summary: Dwell time is how long a threat actor remains undetected inside a network,
+  measured from initial compromise to detection. The longer the dwell time, the more
+  opportunity an attacker has to escalate privileges, move laterally, and steal data
+  before deploying ransomware.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
-- threat-actor
-- network
+- actor
 - compromise
 - detection
-- opportunity
 - attacker
 - ransomware
 review_status: sourced_draft
@@ -28,10 +27,8 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [threat-actor](threat-actor.md)
-- [network](network.md)
+- [actor](actor.md)
 - [compromise](compromise.md)
 - [detection](detection.md)
-- [opportunity](opportunity.md)
 - [attacker](attacker.md)
 - [ransomware](ransomware.md)

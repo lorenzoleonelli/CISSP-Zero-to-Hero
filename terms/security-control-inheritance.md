@@ -2,23 +2,18 @@
 term: security control inheritance
 slug: security-control-inheritance
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-137, NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev.
-  1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4, NISTIR 8170),
-  a situation in which an information system or application receives protection from
-  security controls (or portions of security controls) that are developed, implemented,
+summary: A situation in which an information system or application receives protection
+  from security controls (or portions of security controls) that are developed, implemented,
   assessed, authorized, and monitored by entities other than those responsible for
-  the system or application; entities either internal or external to the organization
-  where the system or application resides. See Common Control.
-aliases: []
+  the system or application; entities either internal or external to…
+summary_source: NIST CSRC (NIST SP 800-137, NIST SP 800-30 Rev. 1, NIST SP 800-37
+  Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4, NISTIR 8170)
+aliases:
+- inheritance
 related_terms:
 - situation
 - information-system
-- application
-- protection
 - security-controls
-- authorized
-- backup
-- common-control
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -50,9 +45,4 @@ sources:
 ## Related Terms
 - [situation](situation.md)
 - [information-system](information-system.md)
-- [application](application.md)
-- [protection](protection.md)
 - [security-controls](security-controls.md)
-- [authorized](authorized.md)
-- [backup](backup.md)
-- [common-control](common-control.md)

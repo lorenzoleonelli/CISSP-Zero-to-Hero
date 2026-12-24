@@ -2,22 +2,20 @@
 term: SAP
 slug: sap
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-53 Rev. 4), a program established for a specific
-  class of classified information that imposes safeguarding and access requirements
-  that exceed those normally required for information at the same classification level.
-  Per IETF RFC 4949 (Other / Non-security term), see: special access program.'
+summary: A program established for a specific class of classified information that
+  imposes safeguarding and access requirements that exceed those normally required
+  for information at the same classification level.
+summary_source: NIST CSRC (NIST SP 800-53 Rev. 4)
 aliases:
+- Special Access Program
 - special access program (SAP)
-- special access program
 related_terms:
 - special-access-program
 - formal-access-approval
 - sci
 - collateral-information
-- specific
 - classified
-- information
-- access
+- classification-level
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -50,7 +48,5 @@ sources:
 - [formal-access-approval](formal-access-approval.md)
 - [sci](sci.md)
 - [collateral-information](collateral-information.md)
-- [specific](specific.md)
 - [classified](classified.md)
-- [information](information.md)
-- [access](access.md)
+- [classification-level](classification-level.md)

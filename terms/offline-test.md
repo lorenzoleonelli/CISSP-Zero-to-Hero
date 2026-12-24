@@ -2,19 +2,15 @@
 term: Offline Test
 slug: offline-test
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-85B), offline tests use previously captured images
-  as inputs to core biometric implementations. Such tests are repeatable and can readily
-  be scaled to very large populations and large numbers of competing products. They
-  institute a level-playing field and produce robust estimates of the core biometric
-  power of an algorithm. This style of testing is particularly suited to interoperability
-  testing of a fingerprint template (see [ISOSWAP]).
+summary: Offline tests use previously captured images as inputs to core biometric
+  implementations. Such tests are repeatable and can readily be scaled to very large
+  populations and large numbers of competing products. They institute a level-playing
+  field and produce robust estimates of the core biometric power of an algorithm.
+summary_source: NIST CSRC (NIST SP 800-85B)
 aliases: []
 related_terms:
 - biometric
 - algorithm
-- testing
-- interoperability
-- fingerprint
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,6 +26,3 @@ sources:
 ## Related Terms
 - [biometric](biometric.md)
 - [algorithm](algorithm.md)
-- [testing](testing.md)
-- [interoperability](interoperability.md)
-- [fingerprint](fingerprint.md)

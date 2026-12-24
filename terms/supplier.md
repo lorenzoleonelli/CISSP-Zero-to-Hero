@@ -2,21 +2,12 @@
 term: supplier
 slug: supplier
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-161r1-upd1), organization or individual that enters
-  into an agreement with the acquirer or integrator for the supply of a product or
-  service. This includes all suppliers in the supply chain, developers or manufacturers
-  of systems, system components, or system services; systems integrators; suppliers;
-  product resellers; and third-party partners.
+summary: Organization or individual that enters into an agreement with the acquirer
+  or integrator for the supply of a product or service.
+summary_source: NIST CSRC (NIST SP 800-161r1-upd1)
 aliases: []
 related_terms:
-- individual
-- agreement
 - acquirer
-- integrator
-- product
-- service
-- supply-chain
-- backup
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -66,11 +57,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/supplier
 
 ## Related Terms
-- [individual](individual.md)
-- [agreement](agreement.md)
 - [acquirer](acquirer.md)
-- [integrator](integrator.md)
-- [product](product.md)
-- [service](service.md)
-- [supply-chain](supply-chain.md)
-- [backup](backup.md)

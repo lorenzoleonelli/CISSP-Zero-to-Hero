@@ -2,9 +2,10 @@
 term: IT Workforce Assessment for Cybersecurity (ITWAC)
 slug: it-workforce-assessment-for-cybersecurity-itwac
 manual_locked: false
-summary: Per CISA, a comprehensive, data-driven initiative launched by the federal
-  government to analyze, evaluate, and scale the capabilities of the federal civilian
-  cybersecurity workforce.
+summary: A comprehensive, data-driven initiative launched by the federal government
+  to analyze, evaluate, and scale the capabilities of the federal civilian cybersecurity
+  workforce.
+summary_source: CISA Glossary
 aliases:
 - IT Workforce Assessment for Cybersecurity
 - ITWAC

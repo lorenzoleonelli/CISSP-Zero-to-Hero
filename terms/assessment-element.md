@@ -2,13 +2,13 @@
 term: assessment element
 slug: assessment-element
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-137A, NISTIR 8212), a specific ISCM concept to
-  be evaluated in the context of a specific ISCM Process Step.
+summary: A specific ISCM concept to be evaluated in the context of a specific ISCM
+  Process Step.
+summary_source: NIST CSRC (NIST SP 800-137A, NISTIR 8212)
 aliases: []
 related_terms:
-- specific
-- context
 - process-step
+- information-security-continuous-monitoring-iscm
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/assessment_element
 
 ## Related Terms
-- [specific](specific.md)
-- [context](context.md)
 - [process-step](process-step.md)
+- [information-security-continuous-monitoring-iscm](information-security-continuous-monitoring-iscm.md)

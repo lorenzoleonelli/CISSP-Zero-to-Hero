@@ -2,16 +2,13 @@
 term: endpoint
 slug: endpoint
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4), any device that is used to access a digital
-  identity on a network, such as laptops, desktops, mobile phones, tablets, servers,
-  Internet of Things devices, and virtual environments. Per Huntress, devices like
-  computers, mobile phones, and servers that connect to and communicate with a network.
+summary: Any device that is used to access a digital identity on a network, such as
+  laptops, desktops, mobile phones, tablets, servers, Internet of Things devices,
+  and virtual environments.
+summary_source: NIST CSRC (NIST SP 800-63-4)
 aliases: []
 related_terms:
-- device
-- access
 - digital-identity
-- network
 - internet-of-things-iot
 review_status: needs_review
 review_reasons:
@@ -34,8 +31,5 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [device](device.md)
-- [access](access.md)
 - [digital-identity](digital-identity.md)
-- [network](network.md)
 - [internet-of-things-iot](internet-of-things-iot.md)

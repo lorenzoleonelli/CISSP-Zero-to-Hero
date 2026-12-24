@@ -2,16 +2,13 @@
 term: system low
 slug: system-low
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), the lowest security
-  level supported by a system at a particular time or in a particular environment.
-  (Compare: system high.).'
+summary: 'The lowest security level supported by a system at a particular time or
+  in a particular environment. (Compare: system high.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - system-high
-- reference
 - security-level
-- backup
-- environment
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,7 +23,4 @@ sources:
 
 ## Related Terms
 - [system-high](system-high.md)
-- [reference](reference.md)
 - [security-level](security-level.md)
-- [backup](backup.md)
-- [environment](environment.md)

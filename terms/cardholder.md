@@ -2,24 +2,14 @@
 term: cardholder
 slug: cardholder
 manual_locked: false
-summary: 'Per NIST CSRC (FIPS 201-3), an individual who possesses an issued PIV Card.
-  Per IETF RFC 4949, 1. (I) An entity to whom or to which a card has been issued.
-  Usage: Usually refers to a living human being, but might refer (a) to a position
-  (see: billet, role) in an organization or (b) to an automated process. (Compare:
-  user.) 2. (O) /SET/ "The holder of a valid payment card account and user of software
-  supporting electronic commerce." [SET2] A cardholder is issued a payment card by
-  an issuer. SET ensures that in the cardholder''s interactions with merchants, the
-  payment card account information remains confidential. [SET1].'
+summary: An individual who possesses an issued PIV Card.
+summary_source: NIST CSRC (FIPS 201-3)
 aliases: []
 related_terms:
 - billet
 - user
-- individual
 - piv-card
-- entity
-- automated-process
-- payment-card
-- account
+- derived-personal-identity-verification-piv
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -44,15 +34,15 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/cardholder
 
 ### IETF RFC 4949 — IETF RFC 4949
-> "1. (I) An entity to whom or to which a card has been issued. Usage: Usually refers to a living human being, but might refer (a) to a position (see: billet, role) in an organization or (b) to an automated process. (Compare: user.) 2. (O) /SET/ "The holder of a valid payment card account and user of software supporting electronic commerce." [SET2] A cardholder is issued a payment card by an issuer. SET ensures that in the cardholder's interactions with merchants, the payment card account information remains confidential. [SET1]"
+> 1. (I) An entity to whom or to which a card has been issued.
+>
+> Usage: Usually refers to a living human being, but might refer (a) to a position (see: billet, role) in an organization or (b) to an automated process. (Compare: user.)
+>
+> 2. (O) /SET/ "The holder of a valid payment card account and user of software supporting electronic commerce." [SET2] A cardholder is issued a payment card by an issuer. SET ensures that in the cardholder's interactions with merchants, the payment card account information remains confidential. [SET1]
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [billet](billet.md)
 - [user](user.md)
-- [individual](individual.md)
 - [piv-card](piv-card.md)
-- [entity](entity.md)
-- [automated-process](automated-process.md)
-- [payment-card](payment-card.md)
-- [account](account.md)
+- [derived-personal-identity-verification-piv](derived-personal-identity-verification-piv.md)

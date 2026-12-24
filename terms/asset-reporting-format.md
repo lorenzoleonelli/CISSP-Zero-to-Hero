@@ -2,13 +2,12 @@
 term: asset reporting format
 slug: asset-reporting-format
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-128), sCAP data model for expressing the transport
-  format of information about assets (components) and the relationships between assets
-  and reports.
-aliases: []
-related_terms:
-- model
-- information
+summary: SCAP data model for expressing the transport format of information about
+  assets (components) and the relationships between assets and reports.
+summary_source: NIST CSRC (NIST SP 800-128)
+aliases:
+- ARF
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -28,7 +27,3 @@ sources:
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "A format for expressing the transport format of information about assets and the relationships between assets and reports."
 > Link: https://csrc.nist.gov/glossary/term/asset_reporting_format
-
-## Related Terms
-- [model](model.md)
-- [information](information.md)

@@ -2,14 +2,12 @@
 term: fail-soft
 slug: fail-soft
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), selective termination
-  of affected, non-essential system functions when a failure occurs or is detected
-  in the system. (See: failure control.).'
+summary: 'Selective termination of affected, non-essential system functions when a
+  failure occurs or is detected in the system. (See: failure control.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - failure-control
-- reference
-- backup
 - failure
 review_status: sourced_draft
 review_reasons: []
@@ -25,6 +23,4 @@ sources:
 
 ## Related Terms
 - [failure-control](failure-control.md)
-- [reference](reference.md)
-- [backup](backup.md)
 - [failure](failure.md)

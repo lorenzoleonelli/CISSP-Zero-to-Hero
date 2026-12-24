@@ -2,25 +2,18 @@
 term: Internet Engineering Task Force (IETF)
 slug: internet-engineering-task-force-ietf
 manual_locked: false
-summary: 'Per SANS, the body that defines standard Internet operating protocols such
-  as TCP/IP. The IETF is supervised by the Internet Society Internet Architecture
-  Board (IAB). IETF members are drawn from the Internet Society''s individual and
-  organization membership. Per NIST CSRC (NIST TN 2060), the Internet Engineering
-  Task Force is the premier Internet standards body that develops open Internet standards.
-  Per IETF RFC 4949 (Informational / Cross-reference), see: Internet Engineering Task
-  Force.'
+summary: The body that defines standard Internet operating protocols such as TCP/IP.
+  The IETF is supervised by the Internet Society Internet Architecture Board (IAB).
+  IETF members are drawn from the Internet Society's individual and organization membership.
+summary_source: SANS Glossary
 aliases:
 - Internet Engineering Task Force
 - IETF
 related_terms:
-- internet
 - tcp-ip
 - internet-society-isoc
-- internet-architecture-board-iab
-- individual
-- reference
-- network
-- protocol
+- iab
+- transmission-control-protocol-tcp
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -70,11 +63,7 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [internet](internet.md)
 - [tcp-ip](tcp-ip.md)
 - [internet-society-isoc](internet-society-isoc.md)
-- [internet-architecture-board-iab](internet-architecture-board-iab.md)
-- [individual](individual.md)
-- [reference](reference.md)
-- [network](network.md)
-- [protocol](protocol.md)
+- [iab](iab.md)
+- [transmission-control-protocol-tcp](transmission-control-protocol-tcp.md)

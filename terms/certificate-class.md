@@ -2,21 +2,12 @@
 term: Certificate class
 slug: certificate-class
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-57 Part 2 Rev.1), a CA-designation (e.g., "class
-  0" or "class 1") indicating how thoroughly the CA checked the validity of the certificate.
-  Per X.509 rules, the "class" should be encoded in the certificate as a CP extension:
-  the CA can insert an object identifier (OID) that designates the set of procedures
-  applied for the issuance of the certificate. These OIDs are CA-specific and can
-  be understood only by referring to the CA''s Certification Practice Statement.'
+summary: A CA-designation (e.g., "class 0" or "class 1") indicating how thoroughly
+  the CA checked the validity of the certificate.
+summary_source: NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
 aliases: []
 related_terms:
 - certificate
-- x-509
-- extension
-- object-identifier-oid
-- issuance
-- specific
-- certification-practice-statement-cps
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -31,9 +22,3 @@ sources:
 
 ## Related Terms
 - [certificate](certificate.md)
-- [x-509](x-509.md)
-- [extension](extension.md)
-- [object-identifier-oid](object-identifier-oid.md)
-- [issuance](issuance.md)
-- [specific](specific.md)
-- [certification-practice-statement-cps](certification-practice-statement-cps.md)

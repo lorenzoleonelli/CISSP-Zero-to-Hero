@@ -2,9 +2,9 @@
 term: configuration management plan
 slug: configuration-management-plan
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-128, NIST SP 800-128), a comprehensive description
-  of the roles, responsibilities, policies, and procedures that apply when managing
-  the configuration of products and systems.
+summary: A comprehensive description of the roles, responsibilities, policies, and
+  procedures that apply when managing the configuration of products and systems.
+summary_source: NIST CSRC (NIST SP 800-128, NIST SP 800-128)
 aliases: []
 related_terms: []
 review_status: sourced_draft

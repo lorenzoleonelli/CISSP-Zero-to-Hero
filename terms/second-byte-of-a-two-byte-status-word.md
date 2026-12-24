@@ -2,7 +2,8 @@
 term: Second byte of a two-byte status word
 slug: second-byte-of-a-two-byte-status-word
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-73pt2-5), second byte of a two-byte status word.
+summary: Second byte of a two-byte status word
+summary_source: NIST CSRC (NIST SP 800-73pt2-5)
 aliases: []
 related_terms: []
 review_status: sourced_draft

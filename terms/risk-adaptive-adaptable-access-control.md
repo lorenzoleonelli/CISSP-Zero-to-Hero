@@ -2,22 +2,15 @@
 term: Risk Adaptive (Adaptable) Access Control
 slug: risk-adaptive-adaptable-access-control
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-95), in RAdAC, access privileges are granted based
-  on a combination of a user’s identity, mission need, and the level of security risk
-  that exists between the system being accessed and a user. RAdAC will use security
-  metrics, such as the strength of the authentication method, the level of assurance
-  of the session connection between the system and a user, and the physical location
-  of a user, to make its risk determination.
+summary: In RAdAC, access privileges are granted based on a combination of a user’s
+  identity, mission need, and the level of security risk that exists between the system
+  being accessed and a user.
+summary_source: NIST CSRC (NIST SP 800-95)
 aliases: []
 related_terms:
-- access
 - identity
 - mission
 - security-risk
-- backup
-- negative-control-security
-- metrics
-- strength
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -46,11 +39,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/risk_adaptive_adaptable_access_control
 
 ## Related Terms
-- [access](access.md)
 - [identity](identity.md)
 - [mission](mission.md)
 - [security-risk](security-risk.md)
-- [backup](backup.md)
-- [negative-control-security](negative-control-security.md)
-- [metrics](metrics.md)
-- [strength](strength.md)

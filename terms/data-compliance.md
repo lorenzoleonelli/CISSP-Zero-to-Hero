@@ -2,11 +2,11 @@
 term: Data compliance
 slug: data-compliance
 manual_locked: false
-summary: Per Huntress, data compliance is the practice of your company handles information
-  in line with laws and standards, proving you know how to protect sensitive data.
+summary: Data compliance is the practice of your company handles information in line
+  with laws and standards, proving you know how to protect sensitive data.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
-- information
 - sensitive
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +21,4 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [information](information.md)
 - [sensitive](sensitive.md)

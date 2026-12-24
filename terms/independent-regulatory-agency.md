@@ -2,22 +2,14 @@
 term: Independent Regulatory Agency
 slug: independent-regulatory-agency
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-59), the term 'independent regulatory agency'
-  means the Board of Governors of the Federal Reserve System, the Commodity Futures
-  Trading Commission, the Consumer Product Safety Commission, the Federal Communications
-  Commission, the Federal Deposit Insurance Corporation, the Federal Energy Regulatory
-  Commission, the Federal Housing Finance Board, the Federal Maritime Commission,
-  the Federal Trade Commission, the Interstate Commerce Commission, the Mine Enforcement
-  Safety and Health Review Commission, the National Labor Relations Board, the Nuclear
-  Regulatory Commission, the Occupational Safety and Health Review Commission, the
-  Postal Rate Commission, the Securities and Exchange Commission, and any other similar
-  agency designated by statute as a Federal independent regulatory agency or commission.
+summary: The term 'independent regulatory agency' means the Board of Governors of
+  the Federal Reserve System, the Commodity Futures Trading Commission, the Consumer
+  Product Safety Commission, the Federal Communications Commission, the Federal Deposit
+  Insurance Corporation, the Federal Energy Regulatory Commission, the Federal…
+summary_source: NIST CSRC (NIST SP 800-59)
 aliases: []
 related_terms:
-- backup
-- product
 - safety
-- communications
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -39,7 +31,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/independent_regulatory_agency
 
 ## Related Terms
-- [backup](backup.md)
-- [product](product.md)
 - [safety](safety.md)
-- [communications](communications.md)

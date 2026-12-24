@@ -2,8 +2,9 @@
 term: Quantum Computing
 slug: quantum-computing
 manual_locked: false
-summary: Per Huntress, very different from classical computing, quantum computing
-  refers to advanced computing using quantum-mechanical phenomena.
+summary: Very different from classical computing, quantum computing refers to advanced
+  computing using quantum-mechanical phenomena.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms: []
 review_status: sourced_draft

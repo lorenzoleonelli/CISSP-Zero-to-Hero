@@ -2,13 +2,12 @@
 term: CIPSO
 slug: cipso
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), see: Common IP Security
-  Option.'
+summary: Reference entry for CIPSO.
+summary_source: ''
 aliases:
 - Common IP Security Option (CIPSO)
 - Common IP Security Option
-related_terms:
-- reference
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -28,6 +27,3 @@ sources:
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "See: secondary definition under "IPSO"."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [reference](reference.md)

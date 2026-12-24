@@ -2,14 +2,13 @@
 term: uncertainty
 slug: uncertainty
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), an information-theoretic measure
-  (usually stated as a number of bits) of the minimum amount of plaintext information
-  that needs to be recovered from cipher text to learn the entire plain text that
-  was encrypted. [SP63] (See: entropy.).'
+summary: 'An information-theoretic measure (usually stated as a number of bits) of
+  the minimum amount of plaintext information that needs to be recovered from cipher
+  text to learn the entire plain text that was encrypted. [SP63] (See: entropy.)'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - entropy
-- information
 - plaintext
 - cipher-text
 - plain-text
@@ -27,7 +26,6 @@ sources:
 
 ## Related Terms
 - [entropy](entropy.md)
-- [information](information.md)
 - [plaintext](plaintext.md)
 - [cipher-text](cipher-text.md)
 - [plain-text](plain-text.md)

@@ -2,18 +2,14 @@
 term: Surveilling
 slug: surveilling
 manual_locked: false
-summary: Per CISA, the practice of monitoring computer networks and systems for threats,
-  while surveillance is the act of observing them. In the context of cybersecurity,
-  "surveillance" refers to the continuous monitoring of a network to detect and respond
-  to cyberattacks.
+summary: The practice of monitoring computer networks and systems for threats, while
+  surveillance is the act of observing them. In the context of cybersecurity, "surveillance"
+  refers to the continuous monitoring of a network to detect and respond to cyberattacks.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- monitoring
-- computer
-- context
 - cybersecurity
 - continuous-monitoring
-- network
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,9 +23,5 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [monitoring](monitoring.md)
-- [computer](computer.md)
-- [context](context.md)
 - [cybersecurity](cybersecurity.md)
 - [continuous-monitoring](continuous-monitoring.md)
-- [network](network.md)

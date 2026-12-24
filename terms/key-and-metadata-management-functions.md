@@ -2,12 +2,12 @@
 term: Key and metadata management functions
 slug: key-and-metadata-management-functions
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), functions performed by a CKMS or FCKMS in
-  order to manage keys and metadata.
+summary: Functions performed by a CKMS or FCKMS in order to manage keys and metadata.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
+- ckms
 - fckms
-- metadata
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,5 +21,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/key_and_metadata_management_functions
 
 ## Related Terms
+- [ckms](ckms.md)
 - [fckms](fckms.md)
-- [metadata](metadata.md)

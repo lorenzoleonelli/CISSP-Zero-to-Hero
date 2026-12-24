@@ -2,21 +2,14 @@
 term: min-entropy
 slug: min-entropy
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8427), a lower bound on the entropy of a random variable.
-  The precise formulation for min-entropy is&nbsp;<span class="math-tex">\((-\log_{2}
-  \max p_{i})\)</span>&nbsp;for a discrete distribution having probabilities&nbsp;<span
-  class="math-tex">\(p_{1},...,p_{k}\)</span>. Min-entropy is often used as a measure
-  of the unpredictability of a random variable.
+summary: A lower bound on the entropy of a random variable. The precise formulation
+  for min-entropy is&nbsp;<span class="math-tex">\((-\log_{2} \max p_{i})\)</span>&nbsp;for
+  a discrete distribution having probabilities&nbsp;<span class="math-tex">\(p_{1},...,p_{k}\)</span>.
+summary_source: NIST CSRC (NIST IR 8427)
 aliases: []
 related_terms:
-- metadata-bound
 - entropy
 - random-variable
-- distribution
-- value
-- information
-- event
-- attacker
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -59,11 +52,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/min_entropy
 
 ## Related Terms
-- [metadata-bound](metadata-bound.md)
 - [entropy](entropy.md)
 - [random-variable](random-variable.md)
-- [distribution](distribution.md)
-- [value](value.md)
-- [information](information.md)
-- [event](event.md)
-- [attacker](attacker.md)

@@ -2,8 +2,9 @@
 term: Rule Set Based Access Control (RSBAC)
 slug: rule-set-based-access-control-rsbac
 manual_locked: false
-summary: Per SANS, rule Set Based Access Control targets actions based on rules for
-  entities operating on objects.
+summary: Rule Set Based Access Control targets actions based on rules for entities
+  operating on objects.
+summary_source: SANS Glossary
 aliases:
 - Rule Set Based Access Control
 - RSBAC

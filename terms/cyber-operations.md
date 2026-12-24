@@ -2,22 +2,15 @@
 term: Cyber Operations
 slug: cyber-operations
 manual_locked: false
-summary: 'Per CISA, in the NICE Framework, cybersecurity work where a person: Performs
-  activities to gather evidence on criminal or foreign intelligence entities in order
-  to mitigate possible or real-time threats, protect against espionage or insider
-  threats, foreign sabotage, international terrorist activities, or to support other
-  intelligence activities. Per Huntress, cyber operations are activities that protect,
-  secure, or target computer networks and systems to achieve specific objectives.'
+summary: 'In the NICE Framework, cybersecurity work where a person: Performs activities
+  to gather evidence on criminal or foreign intelligence entities in order to mitigate
+  possible or real-time threats, protect against espionage or insider threats, foreign
+  sabotage, international terrorist activities, or to support other…'
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - cybersecurity
-- person
-- activities
-- mitigate
 - insider
-- support
-- target
-- computer
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -40,10 +33,4 @@ sources:
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [person](person.md)
-- [activities](activities.md)
-- [mitigate](mitigate.md)
 - [insider](insider.md)
-- [support](support.md)
-- [target](target.md)
-- [computer](computer.md)

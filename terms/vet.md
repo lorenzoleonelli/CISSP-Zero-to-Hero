@@ -2,15 +2,15 @@
 term: vet
 slug: vet
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), /verb/ To examine or
-  evaluate thoroughly. (Compare: authenticate, identity proofing, validate, verify.).'
+summary: '/verb/ To examine or evaluate thoroughly. (Compare: authenticate, identity
+  proofing, validate, verify.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - authenticate
-- identity-proofing
 - validate
 - verify
-- reference
+- identity-proofing
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,7 +25,6 @@ sources:
 
 ## Related Terms
 - [authenticate](authenticate.md)
-- [identity-proofing](identity-proofing.md)
 - [validate](validate.md)
 - [verify](verify.md)
-- [reference](reference.md)
+- [identity-proofing](identity-proofing.md)

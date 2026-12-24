@@ -2,12 +2,11 @@
 term: <em>TW-1(C)</em>
 slug: em-tw-1-c-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38F), the output of the unwrapping function for
-  TKW applied to the string C.
+summary: The output of the unwrapping function for TKW applied to the string C.
+summary_source: NIST CSRC (NIST SP 800-38F)
 aliases: []
 related_terms:
 - unwrapping-function
-- string
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +21,3 @@ sources:
 
 ## Related Terms
 - [unwrapping-function](unwrapping-function.md)
-- [string](string.md)

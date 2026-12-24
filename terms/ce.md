@@ -2,19 +2,18 @@
 term: CE
 slug: ce
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-88r2), a purge sanitization technique in which
-  key sanitization is applied to one or more keys providing confidentiality protections
-  for the encrypted target data, making recovery of the decrypted target data infeasible.
-aliases: []
+summary: A purge sanitization technique in which key sanitization is applied to one
+  or more keys providing confidentiality protections for the encrypted target data,
+  making recovery of the decrypted target data infeasible.
+summary_source: NIST CSRC (NIST SP 800-88r2)
+aliases:
+- cryptographic erase
 related_terms:
-- purge
+- cryptographic-erase
 - sanitization-technique
 - key-sanitization
 - confidentiality
-- fckms-services-protections
-- target
 - recovery
-- infeasible
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -50,11 +49,8 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/ce
 
 ## Related Terms
-- [purge](purge.md)
+- [cryptographic-erase](cryptographic-erase.md)
 - [sanitization-technique](sanitization-technique.md)
 - [key-sanitization](key-sanitization.md)
 - [confidentiality](confidentiality.md)
-- [fckms-services-protections](fckms-services-protections.md)
-- [target](target.md)
 - [recovery](recovery.md)
-- [infeasible](infeasible.md)

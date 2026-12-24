@@ -2,16 +2,17 @@
 term: FDE Security
 slug: fde-security
 manual_locked: false
-summary: Per Huntress, fDE encrypts everything on your hard drive, including the operating
-  system, applications, and user data. It provides automatic, transparent protection
-  without requiring users to manually encrypt files. FDE is essential for compliance
-  with data protection regulations like GDPR and HIPAA.
+summary: FDE encrypts everything on your hard drive, including the operating system,
+  applications, and user data. It provides automatic, transparent protection without
+  requiring users to manually encrypt files. FDE is essential for compliance with
+  data protection regulations like GDPR and HIPAA.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
-- backup
-- protection
+- os
 - encrypt
-- hipaa
+- general-data-protection-regulation-gdpr
+- health-insurance-portability-and-accountability-act
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,7 +26,7 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [backup](backup.md)
-- [protection](protection.md)
+- [os](os.md)
 - [encrypt](encrypt.md)
-- [hipaa](hipaa.md)
+- [general-data-protection-regulation-gdpr](general-data-protection-regulation-gdpr.md)
+- [health-insurance-portability-and-accountability-act](health-insurance-portability-and-accountability-act.md)

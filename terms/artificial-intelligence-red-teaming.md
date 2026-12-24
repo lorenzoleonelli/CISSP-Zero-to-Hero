@@ -2,14 +2,11 @@
 term: artificial intelligence red-teaming
 slug: artificial-intelligence-red-teaming
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-218A), a structured testing effort to find flaws
-  and vulnerabilities in an AI system, often in a controlled environment and in collaboration
-  with developers of AI.
+summary: A structured testing effort to find flaws and vulnerabilities in an AI system,
+  often in a controlled environment and in collaboration with developers of AI.
+summary_source: NIST CSRC (NIST SP 800-218A)
 aliases: []
-related_terms:
-- testing
-- backup
-- environment
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,8 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-218A)
 > "A structured testing effort to find flaws and vulnerabilities in an AI system, often in a controlled environment and in collaboration with developers of AI."
 > Link: https://csrc.nist.gov/glossary/term/artificial_intelligence_red_teaming
-
-## Related Terms
-- [testing](testing.md)
-- [backup](backup.md)
-- [environment](environment.md)

@@ -2,8 +2,9 @@
 term: <em>[x]m</em>
 slug: em-x-m-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38A), the binary representation of the non-negative
-  integer x, in m bits, where x<2m.
+summary: The binary representation of the non-negative integer x, in m bits, where
+  x<2m.
+summary_source: NIST CSRC (NIST SP 800-38A)
 aliases: []
 related_terms: []
 review_status: sourced_draft

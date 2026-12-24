@@ -2,11 +2,11 @@
 term: cipher text auto-key
 slug: cipher-text-auto-key
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), cryptographic logic that
-  uses previous cipher text to generate a key stream.
-aliases: []
+summary: Cryptographic logic that uses previous cipher text to generate a key stream.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
+aliases:
+- CTAK
 related_terms:
-- cryptographic
 - cipher-text
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/cipher_text_auto_key
 
 ## Related Terms
-- [cryptographic](cryptographic.md)
 - [cipher-text](cipher-text.md)

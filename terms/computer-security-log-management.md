@@ -2,8 +2,8 @@
 term: Computer Security Log Management
 slug: computer-security-log-management
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-92), log management for computer security log
-  data only.
+summary: Log management for computer security log data only.
+summary_source: NIST CSRC (NIST SP 800-92)
 aliases: []
 related_terms:
 - log-management

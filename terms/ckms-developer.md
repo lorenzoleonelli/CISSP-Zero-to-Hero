@@ -2,12 +2,12 @@
 term: CKMS developer
 slug: ckms-developer
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), the entity that assembles a CKMS as designed
-  by the CKMS designer.
+summary: The entity that assembles a CKMS as designed by the CKMS designer.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
-- entity
 - ckms-designer
+- ckms
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,5 +21,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/ckms_developer
 
 ## Related Terms
-- [entity](entity.md)
 - [ckms-designer](ckms-designer.md)
+- [ckms](ckms.md)

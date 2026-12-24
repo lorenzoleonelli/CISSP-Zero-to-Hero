@@ -2,11 +2,10 @@
 term: Signatory
 slug: signatory
 manual_locked: false
-summary: Per NIST CSRC (FIPS 204, FIPS 205), the entity that generates a digital signature
-  on data using a private key.
+summary: The entity that generates a digital signature on data using a private key.
+summary_source: NIST CSRC (FIPS 204, FIPS 205)
 aliases: []
 related_terms:
-- entity
 - digital-signature
 - private-key
 review_status: needs_review
@@ -30,6 +29,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/signatory
 
 ## Related Terms
-- [entity](entity.md)
 - [digital-signature](digital-signature.md)
 - [private-key](private-key.md)

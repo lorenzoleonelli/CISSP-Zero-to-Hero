@@ -2,19 +2,15 @@
 term: TDEA
 slug: tdea
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), an approved cryptographic
-  algorithm that specifies both the DEA cryptographic engine employed by TDEA and
-  the TDEA algorithm itself. Per IETF RFC 4949 (Informational / Cross-reference),
-  see: Triple Data Encryption Algorithm.'
-aliases: []
+summary: An approved cryptographic algorithm that specifies both the DEA cryptographic
+  engine employed by TDEA and the TDEA algorithm itself.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
+aliases:
+- Triple Data Encryption Algorithm
 related_terms:
 - triple-data-encryption-algorithm
-- approved
 - cryptographic-algorithm
-- cryptographic
 - algorithm
-- reference
-- fips-pub
 - data-encryption-algorithm
 review_status: needs_review
 review_reasons:
@@ -59,10 +55,6 @@ sources:
 
 ## Related Terms
 - [triple-data-encryption-algorithm](triple-data-encryption-algorithm.md)
-- [approved](approved.md)
 - [cryptographic-algorithm](cryptographic-algorithm.md)
-- [cryptographic](cryptographic.md)
 - [algorithm](algorithm.md)
-- [reference](reference.md)
-- [fips-pub](fips-pub.md)
 - [data-encryption-algorithm](data-encryption-algorithm.md)

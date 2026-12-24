@@ -2,11 +2,18 @@
 term: guest login
 slug: guest-login
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), see: anonymous login.'
+summary: An access control feature (actually, an access control vulnerability) in
+  many Internet hosts that enables users to gain access to general-purpose or public
+  services and resources of a host (such as allowing any user to transfer data using
+  FTP) without having a pre-established, identity-specific account (i.e., user…
+summary_source: 'via anonymous login: IETF RFC 4949 (Informational / Cross-reference)'
 aliases: []
 related_terms:
 - anonymous-login
-- reference
+- ac
+- vulnerability
+- identity
+- file-transfer-protocol-ftp
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,4 +28,7 @@ sources:
 
 ## Related Terms
 - [anonymous-login](anonymous-login.md)
-- [reference](reference.md)
+- [ac](ac.md)
+- [vulnerability](vulnerability.md)
+- [identity](identity.md)
+- [file-transfer-protocol-ftp](file-transfer-protocol-ftp.md)

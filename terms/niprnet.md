@@ -2,17 +2,15 @@
 term: NIPRNET
 slug: niprnet
 manual_locked: false
-summary: Per IETF RFC 4949 (Other / Non-security term), the U.S. DoD's common-use
-  Non-Classified Internet Protocol Router Network; the part of the Internet that is
-  wholly controlled by the U.S. DoD and is used for official DoD business.
+summary: The U.S. DoD's common-use Non-Classified Internet Protocol Router Network;
+  the part of the Internet that is wholly controlled by the U.S. DoD and is used for
+  official DoD business.
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases: []
 related_terms:
-- negative-control-security
 - classified
 - internet-protocol-ip
 - router
-- network
-- internet
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,9 +24,6 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
 - [classified](classified.md)
 - [internet-protocol-ip](internet-protocol-ip.md)
 - [router](router.md)
-- [network](network.md)
-- [internet](internet.md)

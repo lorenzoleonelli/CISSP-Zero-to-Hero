@@ -2,14 +2,12 @@
 term: Distros
 slug: distros
 manual_locked: false
-summary: Per CISA, a Linux distribution is an operating system made from a software
-  collection that includes the Linux kernel and often a package management system.
+summary: A Linux distribution is an operating system made from a software collection
+  that includes the Linux kernel and often a package management system.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- distribution
-- backup
-- software
-- collection
+- os
 - kernel
 - package-management-system
 review_status: sourced_draft
@@ -25,9 +23,6 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [distribution](distribution.md)
-- [backup](backup.md)
-- [software](software.md)
-- [collection](collection.md)
+- [os](os.md)
 - [kernel](kernel.md)
 - [package-management-system](package-management-system.md)

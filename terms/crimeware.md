@@ -2,16 +2,14 @@
 term: Crimeware
 slug: crimeware
 manual_locked: false
-summary: Per SANS, a type of malware used by cyber criminals. The malware is designed
-  to enable the cyber criminal to make money off of the infected system (such as harvesting
+summary: A type of malware used by cyber criminals. The malware is designed to enable
+  the cyber criminal to make money off of the infected system (such as harvesting
   key strokes, using the infected systems to launch Denial of Service Attacks, etc.).
-  Per CISA, a class of malware designed specifically to automate cybercrime.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - malware
 - cyber-criminals
-- cyber
-- backup
 - denial-of-service
 review_status: needs_review
 review_reasons:
@@ -36,6 +34,4 @@ sources:
 ## Related Terms
 - [malware](malware.md)
 - [cyber-criminals](cyber-criminals.md)
-- [cyber](cyber.md)
-- [backup](backup.md)
 - [denial-of-service](denial-of-service.md)

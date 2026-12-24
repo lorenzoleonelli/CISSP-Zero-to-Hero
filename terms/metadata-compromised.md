@@ -2,15 +2,14 @@
 term: Metadata (compromised)
 slug: metadata-compromised
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), sensitive metadata that has been disclosed
-  to or modified by an unauthorized entity.
+summary: Sensitive metadata that has been disclosed to or modified by an unauthorized
+  entity.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases:
 - Metadata
 - compromised
 related_terms:
 - sensitive
-- metadata
-- entity
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,5 +24,3 @@ sources:
 
 ## Related Terms
 - [sensitive](sensitive.md)
-- [metadata](metadata.md)
-- [entity](entity.md)

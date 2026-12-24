@@ -2,20 +2,17 @@
 term: Hijack Attack
 slug: hijack-attack
 manual_locked: false
-summary: 'Per SANS, a form of active wiretapping in which the attacker seizes control
-  of a previously established communication association. Per IETF RFC 4949 (Informational
-  / Cross-reference), a form of active wiretapping in which the attacker seizes control
-  of a previously established communication association. (See: man-in-the-middle attack,
-  pagejacking, piggyback attack.).'
+summary: A form of active wiretapping in which the attacker seizes control of a previously
+  established communication association.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
-- man-in-the-middle-attack-mitm
 - pagejacking
+- man-in-the-middle-attack-mitm
 - piggyback-attack
 - active-wiretapping
 - attacker
 - association
-- reference
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -37,10 +34,9 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [man-in-the-middle-attack-mitm](man-in-the-middle-attack-mitm.md)
 - [pagejacking](pagejacking.md)
+- [man-in-the-middle-attack-mitm](man-in-the-middle-attack-mitm.md)
 - [piggyback-attack](piggyback-attack.md)
 - [active-wiretapping](active-wiretapping.md)
 - [attacker](attacker.md)
 - [association](association.md)
-- [reference](reference.md)

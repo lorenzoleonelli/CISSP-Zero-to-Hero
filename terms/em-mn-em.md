@@ -2,12 +2,10 @@
 term: <em>Mn*</em>
 slug: em-mn-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38B), the final block, possibly a partial block,
-  of the formatted message.
+summary: The final block, possibly a partial block, of the formatted message.
+summary_source: NIST CSRC (NIST SP 800-38B)
 aliases: []
-related_terms:
-- block
-- message
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-38B)
 > "The final block, possibly a partial block, of the formatted message."
 > Link: https://csrc.nist.gov/glossary/term/mnstar
-
-## Related Terms
-- [block](block.md)
-- [message](message.md)

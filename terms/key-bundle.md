@@ -2,11 +2,13 @@
 term: Key Bundle
 slug: key-bundle
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-67 Rev. 2), the three DEA cryptographic keys (Key1,
-  Key2, Key3) that are used with a TDEA mode.
+summary: The three DEA cryptographic keys (Key1, Key2, Key3) that are used with a
+  TDEA mode.
+summary_source: NIST CSRC (NIST SP 800-67 Rev. 2)
 aliases: []
 related_terms:
-- cryptographic
+- data-encryption-algorithm
+- tdea
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -28,4 +30,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/key_bundle
 
 ## Related Terms
-- [cryptographic](cryptographic.md)
+- [data-encryption-algorithm](data-encryption-algorithm.md)
+- [tdea](tdea.md)

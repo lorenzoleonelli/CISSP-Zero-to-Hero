@@ -2,14 +2,12 @@
 term: Personal Firewall Appliance
 slug: personal-firewall-appliance
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-41 Rev. 1), a device that performs functions similar
-  to a personal firewall for a group of computers on a home network.
+summary: A device that performs functions similar to a personal firewall for a group
+  of computers on a home network.
+summary_source: NIST CSRC (NIST SP 800-41 Rev. 1)
 aliases: []
 related_terms:
-- device
 - personal-firewall
-- group
-- network
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,7 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/personal_firewall_appliance
 
 ## Related Terms
-- [device](device.md)
 - [personal-firewall](personal-firewall.md)
-- [group](group.md)
-- [network](network.md)

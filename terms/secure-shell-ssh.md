@@ -2,19 +2,15 @@
 term: Secure Shell (SSH)
 slug: secure-shell-ssh
 manual_locked: false
-summary: Per SANS, a program to log into another computer over a network, to execute
-  commands in a remote machine, and to move files from one machine to another.
+summary: A program to log into another computer over a network, to execute commands
+  in a remote machine, and to move files from one machine to another.
+summary_source: SANS Glossary
 aliases:
 - Secure Shell
 - SSH
 - SSH(trademark)
 - trademark
-related_terms:
-- computer
-- network
-- fortezza-trademark
-- cryptographic
-- protocol
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -41,10 +37,3 @@ sources:
 ### Huntress — Huntress Cybersecurity 101
 > "SSH, or Secure Shell, is a cryptographic protocol enabling secure communication between two systems over an unsecured network."
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
-
-## Related Terms
-- [computer](computer.md)
-- [network](network.md)
-- [fortezza-trademark](fortezza-trademark.md)
-- [cryptographic](cryptographic.md)
-- [protocol](protocol.md)

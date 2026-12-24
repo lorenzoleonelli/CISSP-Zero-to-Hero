@@ -2,16 +2,14 @@
 term: Discovery
 slug: discovery
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-95), the act of locating a machine-processable
-  description of a Web service-related resource that may have been previously unknown
-  and that meets certain functional criteria. It involves matching a set of functional
-  and other criteria with a set of resource descriptions. The goal is to find an appropriate
-  Web service-related resource.
+summary: The act of locating a machine-processable description of a Web service-related
+  resource that may have been previously unknown and that meets certain functional
+  criteria. It involves matching a set of functional and other criteria with a set
+  of resource descriptions.
+summary_source: NIST CSRC (NIST SP 800-95)
 aliases: []
 related_terms:
 - web-service
-- resource
-- matching
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,5 +24,3 @@ sources:
 
 ## Related Terms
 - [web-service](web-service.md)
-- [resource](resource.md)
-- [matching](matching.md)

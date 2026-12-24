@@ -2,11 +2,12 @@
 term: <em>eBits</em>
 slug: em-ebits-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2), the bit length of the RSA exponent
-  e.
+summary: The bit length of the RSA exponent e.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2)
 aliases: []
 related_terms:
 - bit-length
+- rivest-shamir-adleman-rsa
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -29,3 +30,4 @@ sources:
 
 ## Related Terms
 - [bit-length](bit-length.md)
+- [rivest-shamir-adleman-rsa](rivest-shamir-adleman-rsa.md)

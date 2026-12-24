@@ -2,14 +2,14 @@
 term: System Administration, Networking, and Security Institute (SANS)
 slug: system-administration-networking-and-security-institute-sans
 manual_locked: false
-summary: Per CISA, a global leader in cybersecurity training, hands-on labs, and professional
+summary: A global leader in cybersecurity training, hands-on labs, and professional
   certifications.
+summary_source: CISA Glossary
 aliases:
 - System Administration, Networking, and Security Institute
 - SANS
 related_terms:
 - cybersecurity
-- training
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,4 +24,3 @@ sources:
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [training](training.md)

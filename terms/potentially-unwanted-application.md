@@ -2,15 +2,13 @@
 term: Potentially Unwanted Application
 slug: potentially-unwanted-application
 manual_locked: false
-summary: Per Huntress, a Potentially Unwanted Application (PUA) is software that may
-  not be malicious but can cause problems like slowing down your computer, displaying
-  excessive ads, or collecting personal data without your consent. While not always
-  outright dangerous, PUAs often come bundled with other downloads or sneak onto systems
-  unnoticed.
+summary: A Potentially Unwanted Application (PUA) is software that may not be malicious
+  but can cause problems like slowing down your computer, displaying excessive ads,
+  or collecting personal data without your consent.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
-- software
-- computer
+- personal-information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,5 +22,4 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [software](software.md)
-- [computer](computer.md)
+- [personal-information](personal-information.md)

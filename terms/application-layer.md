@@ -2,15 +2,18 @@
 term: Application Layer
 slug: application-layer
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-113, NIST SP 1800-21B), layer of the TCP/IP protocol
-  stack that sends and receives data for particular applications such as DNS, HTTP,
-  and SMTP. Per IETF RFC 4949, see: Internet Protocol Suite, OSIRM.'
+summary: Layer of the TCP/IP protocol stack that sends and receives data for particular
+  applications such as DNS, HTTP, and SMTP.
+summary_source: NIST CSRC (NIST SP 800-113, NIST SP 1800-21B)
 aliases: []
 related_terms:
 - internet-protocol-suite-ips
 - open-systems-interconnection-osi-reference-model-osirm
 - tcp-ip
-- protocol
+- transmission-control-protocol-tcp
+- domain-name-system-dns
+- hypertext-transfer-protocol-http
+- simple-mail-transfer-protocol-smtp
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -35,4 +38,7 @@ sources:
 - [internet-protocol-suite-ips](internet-protocol-suite-ips.md)
 - [open-systems-interconnection-osi-reference-model-osirm](open-systems-interconnection-osi-reference-model-osirm.md)
 - [tcp-ip](tcp-ip.md)
-- [protocol](protocol.md)
+- [transmission-control-protocol-tcp](transmission-control-protocol-tcp.md)
+- [domain-name-system-dns](domain-name-system-dns.md)
+- [hypertext-transfer-protocol-http](hypertext-transfer-protocol-http.md)
+- [simple-mail-transfer-protocol-smtp](simple-mail-transfer-protocol-smtp.md)

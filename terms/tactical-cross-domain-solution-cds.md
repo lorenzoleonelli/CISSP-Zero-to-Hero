@@ -2,26 +2,18 @@
 term: tactical cross domain solution (CDS)
 slug: tactical-cross-domain-solution-cds
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2022), a CDS that operates in austere environment
-  conditions or environments where terrestrial communications are not possible. Austere
-  environment conditions include combat and intelligence, surveillance, and reconnaissance
-  (ISR) land, sea, or air vehicles. Terrestrial communications include direct connection
-  to a telecommunications provider via electrical or optical cables, or the use of
-  microwave, radio, or satellite communications. CDSs used in safety-critical environments
-  or CDSs used for direct connection between sensor and shooter (e.g., missile, gun)
-  can also be categorized as tactical.
+summary: A CDS that operates in austere environment conditions or environments where
+  terrestrial communications are not possible. Austere environment conditions include
+  combat and intelligence, surveillance, and reconnaissance (ISR) land, sea, or air
+  vehicles.
+summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases:
 - tactical cross domain solution
 - CDS
 related_terms:
 - environment-conditions
-- communications
 - reconnaissance
-- telecommunications
-- provider
-- satellite
-- safety
-- critical
+- cds
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -36,10 +28,5 @@ sources:
 
 ## Related Terms
 - [environment-conditions](environment-conditions.md)
-- [communications](communications.md)
 - [reconnaissance](reconnaissance.md)
-- [telecommunications](telecommunications.md)
-- [provider](provider.md)
-- [satellite](satellite.md)
-- [safety](safety.md)
-- [critical](critical.md)
+- [cds](cds.md)

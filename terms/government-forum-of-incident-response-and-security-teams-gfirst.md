@@ -2,15 +2,16 @@
 term: Government Forum of Incident Response and Security Teams (GFIRST)
 slug: government-forum-of-incident-response-and-security-teams-gfirst
 manual_locked: false
-summary: Per CISA, a U.S. government community that promotes collaboration, information
-  sharing, and best practices among incident response and cybersecurity professionals
-  across federal agencies.
+summary: A U.S. government community that promotes collaboration, information sharing,
+  and best practices among incident response and cybersecurity professionals across
+  federal agencies.
+summary_source: CISA Glossary
 aliases:
 - Government Forum of Incident Response and Security Teams
 - GFIRST
 related_terms:
 - information-sharing
-- incident-response
+- incident-handling
 - cybersecurity
 review_status: sourced_draft
 review_reasons: []
@@ -26,5 +27,5 @@ sources:
 
 ## Related Terms
 - [information-sharing](information-sharing.md)
-- [incident-response](incident-response.md)
+- [incident-handling](incident-handling.md)
 - [cybersecurity](cybersecurity.md)

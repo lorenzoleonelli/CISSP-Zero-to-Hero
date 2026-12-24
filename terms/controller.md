@@ -2,16 +2,12 @@
 term: Controller
 slug: controller
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3), a device or program
-  that operates automatically to regulate a controlled variable.
+summary: A device or program that operates automatically to regulate a controlled
+  variable.
+summary_source: NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3)
 aliases: []
 related_terms:
-- device
 - controlled-variable
-- functional-exercise
-- controls
-- exercise
-- activity
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -33,9 +29,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/controller
 
 ## Related Terms
-- [device](device.md)
 - [controlled-variable](controlled-variable.md)
-- [functional-exercise](functional-exercise.md)
-- [controls](controls.md)
-- [exercise](exercise.md)
-- [activity](activity.md)

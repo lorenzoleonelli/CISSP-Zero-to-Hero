@@ -2,13 +2,11 @@
 term: Update Server
 slug: update-server
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-15B), a server that provides patches and other
-  software updates to IoT devices.
+summary: A server that provides patches and other software updates to IoT devices.
+summary_source: NIST CSRC (NIST SP 1800-15B)
 aliases: []
 related_terms:
 - server
-- software
-- internet-of-things-iot
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -31,5 +29,3 @@ sources:
 
 ## Related Terms
 - [server](server.md)
-- [software](software.md)
-- [internet-of-things-iot](internet-of-things-iot.md)

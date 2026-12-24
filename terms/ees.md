@@ -2,20 +2,21 @@
 term: EES
 slug: ees
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Other / Non-security term), see: Escrowed Encryption
-  Standard.'
+summary: A U.S. Government standard [FP185] that specifies how to use a symmetric
+  encryption algorithm (SKIPJACK) and create a Law Enforcement Access Field (LEAF)
+  for implementing part of a key escrow system that enables decryption of telecommunications
+  when interception is lawfully authorized.
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases:
 - Escrowed Encryption Standard (EES)
 - Escrowed Encryption Standard
 related_terms:
-- negative-control-security
 - symmetric-encryption-algorithm
-- skipjack
 - law-enforcement-access-field-leaf
 - key-escrow
-- backup
 - decryption
-- telecommunications
+- interception
+- skipjack
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -33,15 +34,15 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "A U.S. Government standard [FP185] that specifies how to use a symmetric encryption algorithm (SKIPJACK) and create a Law Enforcement Access Field (LEAF) for implementing part of a key escrow system that enables decryption of telecommunications when interception is lawfully authorized. Tutorial: Both SKIPJACK and the LEAF are intended for use in equipment used to encrypt and decrypt sensitive, unclassified, telecommunications data."
+> A U.S. Government standard [FP185] that specifies how to use a symmetric encryption algorithm (SKIPJACK) and create a Law Enforcement Access Field (LEAF) for implementing part of a key escrow system that enables decryption of telecommunications when interception is lawfully authorized.
+>
+> Tutorial: Both SKIPJACK and the LEAF are intended for use in equipment used to encrypt and decrypt sensitive, unclassified, telecommunications data.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
 - [symmetric-encryption-algorithm](symmetric-encryption-algorithm.md)
-- [skipjack](skipjack.md)
 - [law-enforcement-access-field-leaf](law-enforcement-access-field-leaf.md)
 - [key-escrow](key-escrow.md)
-- [backup](backup.md)
 - [decryption](decryption.md)
-- [telecommunications](telecommunications.md)
+- [interception](interception.md)
+- [skipjack](skipjack.md)

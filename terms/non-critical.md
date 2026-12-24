@@ -2,10 +2,18 @@
 term: non-critical
 slug: non-critical
 manual_locked: false
-summary: 'Per IETF RFC 4949, see: critical.'
+summary: '/system resource/ A condition of a system resource such that denial of access
+  to, or lack of availability of, that resource would jeopardize a system user''s
+  ability to perform a primary function or would result in other serious consequences,
+  such as human injury or loss of life. (See: availability, precedence.'
+summary_source: 'via critical: IETF RFC 4949'
 aliases: []
 related_terms:
 - critical
+- system-resource
+- availability
+- system-user
+- precedence
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,3 +28,7 @@ sources:
 
 ## Related Terms
 - [critical](critical.md)
+- [system-resource](system-resource.md)
+- [availability](availability.md)
+- [system-user](system-user.md)
+- [precedence](precedence.md)

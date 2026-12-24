@@ -2,13 +2,11 @@
 term: <em>b</em>
 slug: em-b-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38A), the block size, in bits.
+summary: The block size, in bits.
+summary_source: NIST CSRC (NIST SP 800-38A)
 aliases: []
 related_terms:
 - block-size
-- bit-length
-- block
-- bit-string
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -38,6 +36,3 @@ sources:
 
 ## Related Terms
 - [block-size](block-size.md)
-- [bit-length](bit-length.md)
-- [block](block.md)
-- [bit-string](bit-string.md)

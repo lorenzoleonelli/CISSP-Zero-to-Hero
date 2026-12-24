@@ -2,12 +2,10 @@
 term: Scripting Language
 slug: scripting-language
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-28 Version 2), a definition of the syntax and
-  semantics for writing and interpreting scripts.
+summary: A definition of the syntax and semantics for writing and interpreting scripts.
+summary_source: NIST CSRC (NIST SP 800-28 Version 2)
 aliases: []
-related_terms:
-- syntax
-- semantics
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-28 Version 2)
 > "A definition of the syntax and semantics for writing and interpreting scripts."
 > Link: https://csrc.nist.gov/glossary/term/scripting_language
-
-## Related Terms
-- [syntax](syntax.md)
-- [semantics](semantics.md)

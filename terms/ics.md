@@ -2,18 +2,16 @@
 term: ICS
 slug: ics
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-10B), an information system used to control industrial
-  processes such as manufacturing, product handling, production, and distribution.
-aliases: []
+summary: An information system used to control industrial processes such as manufacturing,
+  product handling, production, and distribution.
+summary_source: NIST CSRC (NIST SP 1800-10B)
+aliases:
+- industrial control system
+- Industrial Control Systems
+- Intelligence Community Standard
+- Internet Connection Sharing
 related_terms:
 - information-system
-- product
-- distribution
-- supervisory-control-and-data-acquisition
-- scada
-- backup
-- critical
-- industrial-control-system
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -64,10 +62,3 @@ sources:
 
 ## Related Terms
 - [information-system](information-system.md)
-- [product](product.md)
-- [distribution](distribution.md)
-- [supervisory-control-and-data-acquisition](supervisory-control-and-data-acquisition.md)
-- [scada](scada.md)
-- [backup](backup.md)
-- [critical](critical.md)
-- [industrial-control-system](industrial-control-system.md)

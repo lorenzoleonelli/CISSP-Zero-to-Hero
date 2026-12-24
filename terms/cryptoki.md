@@ -2,13 +2,15 @@
 term: Cryptoki
 slug: cryptoki
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), a CAPI defined in PKCS #11.
-  Pronunciation: "CRYPTO-key". Derivation: Abbreviation of "cryptographic token interface".'
+summary: 'A CAPI defined in PKCS #11. Pronunciation: "CRYPTO-key". Derivation: Abbreviation
+  of "cryptographic token interface".'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - pkcs-11
 - cryptographic-token
-- interface
+- capi
+- pkcs
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,4 +26,5 @@ sources:
 ## Related Terms
 - [pkcs-11](pkcs-11.md)
 - [cryptographic-token](cryptographic-token.md)
-- [interface](interface.md)
+- [capi](capi.md)
+- [pkcs](pkcs.md)

@@ -2,20 +2,20 @@
 term: DTLS (Data Transport Layer Security)
 slug: dtls-data-transport-layer-security
 manual_locked: false
-summary: Per Huntress, datagram Transport Layer Security (DTLS) is a security protocol
-  based on TLS that provides encryption, integrity, and authentication for real-time,
-  delay-sensitive applications like VoIP and gaming that use the fast but "unreliable"
-  User Datagram Protocol (UDP).
+summary: Datagram Transport Layer Security (DTLS) is a security protocol based on
+  TLS that provides encryption, integrity, and authentication for real-time, delay-sensitive
+  applications like VoIP and gaming that use the fast but "unreliable" User Datagram
+  Protocol (UDP).
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - datagram
 - transport-layer-security-tls
-- negative-control-security
-- protocol
 - encryption
 - integrity
 - authentication
-- delay
+- sensitive
+- user-datagram-protocol-udp
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -31,9 +31,8 @@ sources:
 ## Related Terms
 - [datagram](datagram.md)
 - [transport-layer-security-tls](transport-layer-security-tls.md)
-- [negative-control-security](negative-control-security.md)
-- [protocol](protocol.md)
 - [encryption](encryption.md)
 - [integrity](integrity.md)
 - [authentication](authentication.md)
-- [delay](delay.md)
+- [sensitive](sensitive.md)
+- [user-datagram-protocol-udp](user-datagram-protocol-udp.md)

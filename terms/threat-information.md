@@ -2,17 +2,12 @@
 term: threat information
 slug: threat-information
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-137), analytical insights into trends, technologies,
-  or tactics of an adversarial nature affecting information systems security.
+summary: Analytical insights into trends, technologies, or tactics of an adversarial
+  nature affecting information systems security.
+summary_source: NIST CSRC (NIST SP 800-137)
 aliases: []
 related_terms:
 - information-security-infosec
-- information
-- threat
-- activities
-- actor
-- negative-control-security
-- threat-intelligence
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -42,9 +37,3 @@ sources:
 
 ## Related Terms
 - [information-security-infosec](information-security-infosec.md)
-- [information](information.md)
-- [threat](threat.md)
-- [activities](activities.md)
-- [actor](actor.md)
-- [negative-control-security](negative-control-security.md)
-- [threat-intelligence](threat-intelligence.md)

@@ -2,13 +2,13 @@
 term: Route Origin Attestation
 slug: route-origin-attestation
 manual_locked: false
-summary: Per NIST CSRC (NIST TN 2060), a Route Origin Attestation is a cryptographically
-  verifiable attestation that a given Internet prefix can be announced by an AS listed
-  within the attestation.
-aliases: []
+summary: A Route Origin Attestation is a cryptographically verifiable attestation
+  that a given Internet prefix can be announced by an AS listed within the attestation.
+summary_source: NIST CSRC (NIST TN 2060)
+aliases:
+- ROA
 related_terms:
-- attestation
-- internet
+- roa
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,5 +22,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/route_origin_attestation
 
 ## Related Terms
-- [attestation](attestation.md)
-- [internet](internet.md)
+- [roa](roa.md)

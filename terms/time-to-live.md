@@ -2,14 +2,13 @@
 term: Time to Live
 slug: time-to-live
 manual_locked: false
-summary: Per SANS, a value in an Internet Protocol packet that tells a network router
-  whether or not the packet has been in the network too long and should be discarded.
+summary: A value in an Internet Protocol packet that tells a network router whether
+  or not the packet has been in the network too long and should be discarded.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
-- value
 - internet-protocol-ip
 - packet
-- network
 - router
 review_status: sourced_draft
 review_reasons: []
@@ -24,8 +23,6 @@ sources:
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms
-- [value](value.md)
 - [internet-protocol-ip](internet-protocol-ip.md)
 - [packet](packet.md)
-- [network](network.md)
 - [router](router.md)

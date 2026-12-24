@@ -2,26 +2,11 @@
 term: Non-Repudiation
 slug: non-repudiation
 manual_locked: false
-summary: Per SANS, non-repudiation is the ability for a system to prove that a specific
-  user and only that specific user sent a message and that it hasn't been modified.
-  Per CISA, a property achieved through cryptographic methods to protect against an
-  individual or entity falsely denying having performed a particular action related
-  to data. Provides the capability to determine whether a given individual took a
-  particular action such as creating information, sending a message, approving information,
-  and receiving a message. Per NIST CSRC (FIPS 186-5), a service that is used to provide
-  assurance of the integrity and origin of data in such a way that the integrity and
-  origin can be verified and validated by a third party as having originated from
-  a specific entity in possession of the private key (i.e., the signatory).
+summary: Non-repudiation is the ability for a system to prove that a specific user
+  and only that specific user sent a message and that it hasn't been modified.
+summary_source: SANS Glossary
 aliases: []
-related_terms:
-- backup
-- specific
-- message
-- cryptographic
-- individual
-- entity
-- capability
-- information
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -141,13 +126,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 3)
 > "A service that is used to provide assurance of the integrity and origin of data in such a way that the integrity and origin can be verified by a third party as having originated from a specific entity in possession of the private key of the claimed signatory."
 > Link: https://csrc.nist.gov/glossary/term/non_repudiation
-
-## Related Terms
-- [backup](backup.md)
-- [specific](specific.md)
-- [message](message.md)
-- [cryptographic](cryptographic.md)
-- [individual](individual.md)
-- [entity](entity.md)
-- [capability](capability.md)
-- [information](information.md)

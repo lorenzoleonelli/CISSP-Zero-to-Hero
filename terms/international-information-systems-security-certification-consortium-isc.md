@@ -2,11 +2,11 @@
 term: International Information Systems Security Certification Consortium (ISC²)
 slug: international-information-systems-security-certification-consortium-isc
 manual_locked: false
-summary: Per CISA, a non-profit organization which specializes in training and professional
+summary: A non-profit organization which specializes in training and professional
   certifications for cybersecurity professionals.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- training
 - cybersecurity
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +21,4 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [training](training.md)
 - [cybersecurity](cybersecurity.md)

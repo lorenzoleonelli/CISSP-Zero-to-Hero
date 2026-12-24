@@ -2,13 +2,12 @@
 term: UOCAVA Systems
 slug: uocava-systems
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7711), information technology systems which support
-  various aspects of the UOCAVA voting process?.
+summary: Information technology systems which support various aspects of the UOCAVA
+  voting process?
+summary_source: NIST CSRC (NISTIR 7711)
 aliases: []
 related_terms:
 - information-technology
-- support
-- process
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,5 +22,3 @@ sources:
 
 ## Related Terms
 - [information-technology](information-technology.md)
-- [support](support.md)
-- [process](process.md)

@@ -2,18 +2,13 @@
 term: Topology
 slug: topology
 manual_locked: false
-summary: 'Per SANS, the geometric arrangement of a computer system. Common topologies
-  include a bus, star, and ring. The specific physical, i.e., real, or logical, i.e.,
-  virtual, arrangement of the elements of a network. Note 1: Two networks have the
-  same topology if the connection configuration is the same, although the networks
-  may differ in physical interconnections, distances between nodes, transmission rates,
-  and/or signal types. Note 2: The common types of network topology are illustrated.'
+summary: The geometric arrangement of a computer system. Common topologies include
+  a bus, star, and ring. The specific physical, i.e., real, or logical, i.e., virtual,
+  arrangement of the elements of a network.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - computer-system
-- specific
-- network
-- transmission
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,6 +23,3 @@ sources:
 
 ## Related Terms
 - [computer-system](computer-system.md)
-- [specific](specific.md)
-- [network](network.md)
-- [transmission](transmission.md)

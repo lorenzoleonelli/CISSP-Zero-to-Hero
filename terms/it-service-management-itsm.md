@@ -2,8 +2,9 @@
 term: IT Service Management (ITSM)
 slug: it-service-management-itsm
 manual_locked: false
-summary: Per CISA, the practice of designing, delivering, managing, and improving
-  end-to-end information technology services to meet user needs and business goals.
+summary: The practice of designing, delivering, managing, and improving end-to-end
+  information technology services to meet user needs and business goals.
+summary_source: CISA Glossary
 aliases:
 - IT Service Management
 - ITSM

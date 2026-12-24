@@ -2,14 +2,15 @@
 term: NTLM
 slug: ntlm
 manual_locked: false
-summary: Per Huntress, nTLM (New Technology LAN Manager), developed by Microsoft,
-  is a suite of security protocols designed to authenticate users on networks running
-  Windows operating systems.
+summary: NTLM (New Technology LAN Manager), developed by Microsoft, is a suite of
+  security protocols designed to authenticate users on networks running Windows operating
+  systems.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - manager
-- negative-control-security
 - authenticate
+- lan
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,5 +25,5 @@ sources:
 
 ## Related Terms
 - [manager](manager.md)
-- [negative-control-security](negative-control-security.md)
 - [authenticate](authenticate.md)
+- [lan](lan.md)

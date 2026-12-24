@@ -2,12 +2,12 @@
 term: Patch
 slug: patch
 manual_locked: false
-summary: Per SANS, a patch is a small update released by a software manufacturer to
-  fix bugs in existing programs.
+summary: A patch is a small update released by a software manufacturer to fix bugs
+  in existing programs.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - update
-- software
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,3 @@ sources:
 
 ## Related Terms
 - [update](update.md)
-- [software](software.md)

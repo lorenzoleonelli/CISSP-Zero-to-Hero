@@ -2,12 +2,11 @@
 term: <em>MacDataU, (or MacDataV)</em>
 slug: em-macdatau-or-macdatav-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1), macData associated
-  with party U (or party V, respectively), and used to generate MacTagU (or MacTagV,
-  respectively). Each is a byte string.
+summary: MacData associated with party U (or party V, respectively), and used to generate
+  MacTagU (or MacTagV, respectively). Each is a byte string.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
 aliases: []
 related_terms:
-- party
 - byte-string
 review_status: sourced_draft
 review_reasons: []
@@ -22,5 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/macdata_u
 
 ## Related Terms
-- [party](party.md)
 - [byte-string](byte-string.md)

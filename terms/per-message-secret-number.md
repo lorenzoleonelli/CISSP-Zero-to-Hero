@@ -2,12 +2,13 @@
 term: Per-message secret number
 slug: per-message-secret-number
 manual_locked: false
-summary: Per NIST CSRC (FIPS 186-5), a secret random number that is generated prior
-  to the generation of each digital signature.
+summary: A secret random number that is generated prior to the generation of each
+  digital signature.
+summary_source: NIST CSRC (FIPS 186-5)
 aliases: []
 related_terms:
 - secret
-- random-number
+- rand
 - digital-signature
 review_status: sourced_draft
 review_reasons: []
@@ -23,5 +24,5 @@ sources:
 
 ## Related Terms
 - [secret](secret.md)
-- [random-number](random-number.md)
+- [rand](rand.md)
 - [digital-signature](digital-signature.md)

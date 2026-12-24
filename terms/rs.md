@@ -2,11 +2,13 @@
 term: RS
 slug: rs
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-37 Rev. 2), develop and implement the appropriate
-  activities to take action regarding a detected cybersecurity event.
-aliases: []
+summary: Develop and implement the appropriate activities to take action regarding
+  a detected cybersecurity event.
+summary_source: NIST CSRC (NIST SP 800-37 Rev. 2)
+aliases:
+- relay station
+- Resource Server
 related_terms:
-- activities
 - cybersecurity-event
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +23,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/rs
 
 ## Related Terms
-- [activities](activities.md)
 - [cybersecurity-event](cybersecurity-event.md)

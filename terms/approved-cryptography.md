@@ -2,20 +2,19 @@
 term: approved cryptography
 slug: approved-cryptography
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), an encryption algorithm,
-  hash function, random bit generator, or similar technique that is Federal Information
-  Processing Standards (FIPS)-approved or NIST-recommended. Approved algorithms and
-  techniques are either specified or adopted in a FIPS or NIST recommendation.
+summary: An encryption algorithm, hash function, random bit generator, or similar
+  technique that is Federal Information Processing Standards (FIPS)-approved or NIST-recommended.
+  Approved algorithms and techniques are either specified or adopted in a FIPS or
+  NIST recommendation.
+summary_source: NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
 aliases: []
 related_terms:
 - encryption
 - algorithm
-- hash-function
+- cryptographic-hash-function
 - random-bit-generator-rbg
-- technique
 - federal-information-processing-standards-fips
-- approved
-- recommendation
+- national-institute-of-standards-and-technology-nist
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -39,9 +38,7 @@ sources:
 ## Related Terms
 - [encryption](encryption.md)
 - [algorithm](algorithm.md)
-- [hash-function](hash-function.md)
+- [cryptographic-hash-function](cryptographic-hash-function.md)
 - [random-bit-generator-rbg](random-bit-generator-rbg.md)
-- [technique](technique.md)
 - [federal-information-processing-standards-fips](federal-information-processing-standards-fips.md)
-- [approved](approved.md)
-- [recommendation](recommendation.md)
+- [national-institute-of-standards-and-technology-nist](national-institute-of-standards-and-technology-nist.md)

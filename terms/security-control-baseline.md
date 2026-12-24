@@ -2,19 +2,15 @@
 term: security control baseline
 slug: security-control-baseline
 manual_locked: false
-summary: Per NIST CSRC (FIPS 200, NIST SP 800-18 Rev. 1, NIST SP 800-39, NIST SP 800-53
-  Rev. 5, NIST SP 800-53B, NIST SP 800-53A Rev. 5), the set of minimum security controls
-  defined for a low-impact, moderate-impact, or high-impact information system.
+summary: The set of minimum security controls defined for a low-impact, moderate-impact,
+  or high-impact information system.
+summary_source: NIST CSRC (FIPS 200, NIST SP 800-18 Rev. 1, NIST SP 800-39, NIST SP
+  800-53 Rev. 5, NIST SP 800-53B, NIST SP 800-53A Rev. 5)
 aliases: []
 related_terms:
 - security-controls
 - impact
 - information-system
-- information-security
-- controls
-- activities
-- address
-- negative-control-security
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -68,8 +64,3 @@ sources:
 - [security-controls](security-controls.md)
 - [impact](impact.md)
 - [information-system](information-system.md)
-- [information-security](information-security.md)
-- [controls](controls.md)
-- [activities](activities.md)
-- [address](address.md)
-- [negative-control-security](negative-control-security.md)

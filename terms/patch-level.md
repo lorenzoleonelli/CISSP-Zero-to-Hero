@@ -2,14 +2,14 @@
 term: patch level
 slug: patch-level
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8011 Vol. 4), denotes either a patch level or a patch
-  set. More specifically, when patches must be applied in order, the patch level is
-  the identifier of the most recently applied patch.
+summary: Denotes either a patch level or a patch set. More specifically, when patches
+  must be applied in order, the patch level is the identifier of the most recently
+  applied patch.
+summary_source: NIST CSRC (NISTIR 8011 Vol. 4)
 aliases: []
 related_terms:
 - patch-set
 - identifier
-- patch
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,4 +25,3 @@ sources:
 ## Related Terms
 - [patch-set](patch-set.md)
 - [identifier](identifier.md)
-- [patch](patch.md)

@@ -2,8 +2,8 @@
 term: <em>min(x, y)</em>
 slug: em-min-x-y-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-107 Rev. 1), the minimum ofx and y. For example,
-  if x < y, then min(x, y) = x.
+summary: The minimum ofx and y. For example, if x < y, then min(x, y) = x.
+summary_source: NIST CSRC (NIST SP 800-107 Rev. 1)
 aliases: []
 related_terms: []
 review_status: needs_review

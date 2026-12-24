@@ -2,17 +2,14 @@
 term: special character
 slug: special-character
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), any non-alphanumeric character
-  that can be rendered on a standard, American-English keyboard. Use of a specific
-  special character may be application dependent. The list of 7-bit ASCII special
-  characters follows: ` ~! @ # $ % ^ & * _ + | } { “:? > < [ ] \; ’,. / - =.'
+summary: 'Any non-alphanumeric character that can be rendered on a standard, American-English
+  keyboard. Use of a specific special character may be application dependent. The
+  list of 7-bit ASCII special characters follows: ` ~! @ # $ % ^ & * _ + | } { “:?
+  > < [ ] \; ’,. / - ='
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
-- specific
-- application
 - american-standard-code-for-information-interchange-ascii
-- communicate-p-function
-- specification
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,8 +31,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/special_character
 
 ## Related Terms
-- [specific](specific.md)
-- [application](application.md)
 - [american-standard-code-for-information-interchange-ascii](american-standard-code-for-information-interchange-ascii.md)
-- [communicate-p-function](communicate-p-function.md)
-- [specification](specification.md)

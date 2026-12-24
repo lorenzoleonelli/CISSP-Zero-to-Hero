@@ -2,14 +2,13 @@
 term: CAIS
 slug: cais
 manual_locked: false
-summary: Per NIST CSRC (NIST CSWP 31), any system incorporating critical software
-  and in which failure can cause substantial harm to the public.
+summary: Any system incorporating critical software and in which failure can cause
+  substantial harm to the public.
+summary_source: NIST CSRC (NIST CSWP 31)
 aliases: []
 related_terms:
-- backup
 - critical-software
 - failure
-- public
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,7 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/cais
 
 ## Related Terms
-- [backup](backup.md)
 - [critical-software](critical-software.md)
 - [failure](failure.md)
-- [public](public.md)

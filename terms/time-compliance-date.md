@@ -2,13 +2,12 @@
 term: time-compliance date
 slug: time-compliance-date
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), date by which a mandatory
-  modification to a COMSEC end-item must be incorporated if the item is to remain
-  approved for operational use.
+summary: Date by which a mandatory modification to a COMSEC end-item must be incorporated
+  if the item is to remain approved for operational use.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
 - administrative-incident-comsec
-- approved
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,4 +22,3 @@ sources:
 
 ## Related Terms
 - [administrative-incident-comsec](administrative-incident-comsec.md)
-- [approved](approved.md)

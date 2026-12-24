@@ -2,10 +2,10 @@
 term: Cluster
 slug: cluster
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-86), a group of contiguous sectors.
+summary: A group of contiguous sectors.
+summary_source: NIST CSRC (NIST SP 800-86)
 aliases: []
-related_terms:
-- group
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -17,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
 > "A group of contiguous sectors."
 > Link: https://csrc.nist.gov/glossary/term/cluster
-
-## Related Terms
-- [group](group.md)

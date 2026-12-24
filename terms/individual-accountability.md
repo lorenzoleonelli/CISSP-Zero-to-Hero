@@ -2,13 +2,12 @@
 term: individual accountability
 slug: individual-accountability
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), ability to associate positively
-  the identity of a user with the time, method, and degree of access to an information
-  system.
+summary: Ability to associate positively the identity of a user with the time, method,
+  and degree of access to an information system.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
 - identity
-- access
 - information-system
 review_status: sourced_draft
 review_reasons: []
@@ -24,5 +23,4 @@ sources:
 
 ## Related Terms
 - [identity](identity.md)
-- [access](access.md)
 - [information-system](information-system.md)

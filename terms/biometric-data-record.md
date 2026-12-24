@@ -2,15 +2,13 @@
 term: Biometric Data Record
 slug: biometric-data-record
 manual_locked: false
-summary: Per NIST CSRC (FIPS 201-3), biometric sample or aggregation of biometric
-  samples at any stage of processing.
+summary: Biometric sample or aggregation of biometric samples at any stage of processing.
+summary_source: NIST CSRC (FIPS 201-3)
 aliases: []
 related_terms:
 - biometric-sample
 - aggregation
 - biometric
-- stage
-- processing
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,5 +25,3 @@ sources:
 - [biometric-sample](biometric-sample.md)
 - [aggregation](aggregation.md)
 - [biometric](biometric.md)
-- [stage](stage.md)
-- [processing](processing.md)

@@ -2,12 +2,11 @@
 term: Availability Impact
 slug: availability-impact
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7864), measures the potential impact to availability
-  of a successfully exploited misuse vulnerability. Availability refers to the accessibility
-  of information resources.
+summary: measures the potential impact to availability of a successfully exploited
+  misuse vulnerability. Availability refers to the accessibility of information resources.
+summary_source: NIST CSRC (NISTIR 7864)
 aliases: []
 related_terms:
-- measures
 - impact
 - availability
 - misuse
@@ -26,7 +25,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/availability_impact
 
 ## Related Terms
-- [measures](measures.md)
 - [impact](impact.md)
 - [availability](availability.md)
 - [misuse](misuse.md)

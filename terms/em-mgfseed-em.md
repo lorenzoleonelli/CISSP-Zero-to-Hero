@@ -2,11 +2,10 @@
 term: <em>mgfSeed</em>
 slug: em-mgfseed-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1), string from
-  which a mask is derived; a byte string.
+summary: String from which a mask is derived; a byte string.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
 aliases: []
 related_terms:
-- string
 - byte-string
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/mgfseed
 
 ## Related Terms
-- [string](string.md)
 - [byte-string](byte-string.md)

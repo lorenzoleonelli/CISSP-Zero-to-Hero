@@ -2,13 +2,11 @@
 term: inside attack
 slug: inside-attack
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), see: secondary definition
-  under "attack". Compare: insider.'
+summary: Reference entry for inside attack.
+summary_source: ''
 aliases: []
 related_terms:
 - insider
-- reference
-- attack
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,5 +21,3 @@ sources:
 
 ## Related Terms
 - [insider](insider.md)
-- [reference](reference.md)
-- [attack](attack.md)

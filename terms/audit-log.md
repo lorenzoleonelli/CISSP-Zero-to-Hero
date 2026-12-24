@@ -2,21 +2,12 @@
 term: audit log
 slug: audit-log
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-53 Rev. 4), a chronological record of information
-  system activities, including records of system accesses and operations performed
-  in a given period. Per IETF RFC 4949 (Informational / Cross-reference), synonym
-  for "security audit trail". Per Huntress, an audit log is a chronological, time-stamped
-  record of every action and event that happens within a system or network.
+summary: A chronological record of information system activities, including records
+  of system accesses and operations performed in a given period.
+summary_source: NIST CSRC (NIST SP 800-53 Rev. 4)
 aliases: []
 related_terms:
 - information-system
-- activities
-- records
-- backup
-- reference
-- security-audit-trail
-- event
-- network
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -68,10 +59,3 @@ sources:
 
 ## Related Terms
 - [information-system](information-system.md)
-- [activities](activities.md)
-- [records](records.md)
-- [backup](backup.md)
-- [reference](reference.md)
-- [security-audit-trail](security-audit-trail.md)
-- [event](event.md)
-- [network](network.md)

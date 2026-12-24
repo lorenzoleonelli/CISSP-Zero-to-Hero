@@ -2,16 +2,13 @@
 term: SOAP Header
 slug: soap-header
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-95), a collection of zero or more blocks of information
-  prepended to a SOAP message, each of which might be targeted at any SOAP receiver
-  within the message path.
+summary: A collection of zero or more blocks of information prepended to a SOAP message,
+  each of which might be targeted at any SOAP receiver within the message path.
+summary_source: NIST CSRC (NIST SP 800-95)
 aliases: []
 related_terms:
-- collection
-- information
 - soap-message
-- receiver
-- message
+- simple-object-access-protocol
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,8 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/soap_header
 
 ## Related Terms
-- [collection](collection.md)
-- [information](information.md)
 - [soap-message](soap-message.md)
-- [receiver](receiver.md)
-- [message](message.md)
+- [simple-object-access-protocol](simple-object-access-protocol.md)

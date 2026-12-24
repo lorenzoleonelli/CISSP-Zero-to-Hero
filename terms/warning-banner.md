@@ -2,16 +2,12 @@
 term: warning banner
 slug: warning-banner
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-50r1), the opening screen that informs users of
-  the implications of accessing a computer resource (e.g., consent to monitor). A
-  security banner. System use notification.
+summary: The opening screen that informs users of the implications of accessing a
+  computer resource (e.g., consent to monitor). A security banner. System use notification.
+summary_source: NIST CSRC (NIST SP 800-50r1)
 aliases: []
 related_terms:
-- computer
-- resource
-- negative-control-security
-- banner
-- backup
+- consent-banner
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,8 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/warning_banner
 
 ## Related Terms
-- [computer](computer.md)
-- [resource](resource.md)
-- [negative-control-security](negative-control-security.md)
-- [banner](banner.md)
-- [backup](backup.md)
+- [consent-banner](consent-banner.md)

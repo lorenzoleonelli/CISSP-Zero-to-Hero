@@ -2,14 +2,14 @@
 term: Portal VPN
 slug: portal-vpn
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-113), a single standard SSL connection to a Web
-  site (the portal) that allows a remote user to securely access multiple network
-  services via a standard Web browser.
+summary: A single standard SSL connection to a Web site (the portal) that allows a
+  remote user to securely access multiple network services via a standard Web browser.
+summary_source: NIST CSRC (NIST SP 800-113)
 aliases: []
 related_terms:
-- access
 - network-services
 - web-browser
+- secure-sockets-layer-ssl
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,6 +23,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/portal_vpn
 
 ## Related Terms
-- [access](access.md)
 - [network-services](network-services.md)
 - [web-browser](web-browser.md)
+- [secure-sockets-layer-ssl](secure-sockets-layer-ssl.md)

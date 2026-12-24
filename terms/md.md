@@ -2,18 +2,14 @@
 term: MD
 slug: md
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-86), a hash that uniquely identifies data. Changing
-  a single bit in the data stream used to generate the message digest will yield a
-  completely different message digest.
-aliases: []
+summary: A hash that uniquely identifies data. Changing a single bit in the data stream
+  used to generate the message digest will yield a completely different message digest.
+summary_source: NIST CSRC (NIST SP 800-86)
+aliases:
+- Mediation Device
+- Message Digest
 related_terms:
-- message-digest
-- digital-signature
-- checksum
-- hash-value-result
-- message
 - digital-fingerprint
-- hash-function
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -63,10 +59,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/md
 
 ## Related Terms
-- [message-digest](message-digest.md)
-- [digital-signature](digital-signature.md)
-- [checksum](checksum.md)
-- [hash-value-result](hash-value-result.md)
-- [message](message.md)
 - [digital-fingerprint](digital-fingerprint.md)
-- [hash-function](hash-function.md)

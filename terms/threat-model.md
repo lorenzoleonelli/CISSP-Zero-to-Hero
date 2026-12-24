@@ -2,12 +2,12 @@
 term: Threat Model
 slug: threat-model
 manual_locked: false
-summary: Per SANS, a threat model is used to describe a given threat and the harm
-  it could to do a system if it has a vulnerability.
+summary: A threat model is used to describe a given threat and the harm it could to
+  do a system if it has a vulnerability.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - threat
-- backup
 - vulnerability
 review_status: sourced_draft
 review_reasons: []
@@ -23,5 +23,4 @@ sources:
 
 ## Related Terms
 - [threat](threat.md)
-- [backup](backup.md)
 - [vulnerability](vulnerability.md)

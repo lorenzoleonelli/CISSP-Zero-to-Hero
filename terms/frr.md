@@ -2,9 +2,10 @@
 term: FRR
 slug: frr
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-76-2), false Reject Rate (defined over an authentication
-  transaction).
-aliases: []
+summary: False Reject Rate (defined over an authentication transaction)
+summary_source: NIST CSRC (NIST SP 800-76-2)
+aliases:
+- False Reject Rate
 related_terms:
 - authentication
 - transaction

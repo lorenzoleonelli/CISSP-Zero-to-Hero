@@ -2,14 +2,12 @@
 term: Rotate
 slug: rotate
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C), the process of renewing
-  a certificate in conjunction with a rekey, followed by the process of replacing
-  the existing certificate with the new certificate.
+summary: The process of renewing a certificate in conjunction with a rekey, followed
+  by the process of replacing the existing certificate with the new certificate.
+summary_source: NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C)
 aliases: []
 related_terms:
-- process
 - certificate
-- rekey
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,6 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/rotate
 
 ## Related Terms
-- [process](process.md)
 - [certificate](certificate.md)
-- [rekey](rekey.md)

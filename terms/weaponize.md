@@ -2,14 +2,13 @@
 term: Weaponize
 slug: weaponize
 manual_locked: false
-summary: Per CISA, to develop an exploit against a vulnerability into an attack tool
-  that can be deployed against a target.
+summary: To develop an exploit against a vulnerability into an attack tool that can
+  be deployed against a target.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - exploit
 - vulnerability
-- attack
-- target
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,5 +24,3 @@ sources:
 ## Related Terms
 - [exploit](exploit.md)
 - [vulnerability](vulnerability.md)
-- [attack](attack.md)
-- [target](target.md)

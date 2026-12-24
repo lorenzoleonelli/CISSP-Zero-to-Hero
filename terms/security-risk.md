@@ -2,18 +2,12 @@
 term: security risk
 slug: security-risk
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160v1r1), the effect of uncertainty on objectives
-  pertaining to asset loss and the associated consequences.
+summary: The effect of uncertainty on objectives pertaining to asset loss and the
+  associated consequences.
+summary_source: NIST CSRC (NIST SP 800-160v1r1)
 aliases: []
 related_terms:
 - uncertainty
-- asset
-- impact
-- mission
-- image
-- individuals
-- operation
-- information-system
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -36,10 +30,3 @@ sources:
 
 ## Related Terms
 - [uncertainty](uncertainty.md)
-- [asset](asset.md)
-- [impact](impact.md)
-- [mission](mission.md)
-- [image](image.md)
-- [individuals](individuals.md)
-- [operation](operation.md)
-- [information-system](information-system.md)

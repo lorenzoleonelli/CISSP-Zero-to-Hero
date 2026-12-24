@@ -2,8 +2,9 @@
 term: Women in CyberSecurity (WiCyS)
 slug: women-in-cybersecurity-wicys
 manual_locked: false
-summary: Per CISA, women make up a growing yet underrepresented part of the cybersecurity
-  workforce, facing a global industry gap estimated at 4 million open roles.
+summary: Women make up a growing yet underrepresented part of the cybersecurity workforce,
+  facing a global industry gap estimated at 4 million open roles.
+summary_source: CISA Glossary
 aliases:
 - Women in CyberSecurity
 - WiCyS

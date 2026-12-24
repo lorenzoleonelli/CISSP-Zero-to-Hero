@@ -2,9 +2,10 @@
 term: U.S. Immigration and Customs Enforcement (ICE)
 slug: u-s-immigration-and-customs-enforcement-ice
 manual_locked: false
-summary: Per CISA, a federal law enforcement agency under the Department of Homeland
-  Security (DHS) that enforces federal laws governing border control, customs, trade,
-  and immigration within the interior of the United States.
+summary: A federal law enforcement agency under the Department of Homeland Security
+  (DHS) that enforces federal laws governing border control, customs, trade, and immigration
+  within the interior of the United States.
+summary_source: CISA Glossary
 aliases:
 - U.S. Immigration and Customs Enforcement
 - ICE

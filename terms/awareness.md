@@ -2,19 +2,13 @@
 term: Awareness
 slug: awareness
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-50r1), the ability of the user to recognize and
-  avoid behaviors that could compromise cybersecurity and to act wisely and cautiously
-  to increase cybersecurity.
+summary: The ability of the user to recognize and avoid behaviors that could compromise
+  cybersecurity and to act wisely and cautiously to increase cybersecurity.
+summary_source: NIST CSRC (NIST SP 800-50r1)
 aliases: []
 related_terms:
 - compromise
 - cybersecurity
-- training
-- negative-control-security
-- individuals
-- activities
-- information
-- environment
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -45,9 +39,3 @@ sources:
 ## Related Terms
 - [compromise](compromise.md)
 - [cybersecurity](cybersecurity.md)
-- [training](training.md)
-- [negative-control-security](negative-control-security.md)
-- [individuals](individuals.md)
-- [activities](activities.md)
-- [information](information.md)
-- [environment](environment.md)

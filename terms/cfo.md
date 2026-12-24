@@ -2,9 +2,11 @@
 term: CFO
 slug: cfo
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-50r1), a senior member responsible for managing
-  the financial actions of an agency or organization.
-aliases: []
+summary: A senior member responsible for managing the financial actions of an agency
+  or organization.
+summary_source: NIST CSRC (NIST SP 800-50r1)
+aliases:
+- Chief Financial Officer
 related_terms: []
 review_status: sourced_draft
 review_reasons: []

@@ -2,11 +2,11 @@
 term: XACML
 slug: xacml
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7316), a general purpose language for specifying access
-  control policies.
+summary: A general purpose language for specifying access control policies.
+summary_source: NIST CSRC (NISTIR 7316)
 aliases: []
 related_terms:
-- access-control
+- ac
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,4 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/xacml
 
 ## Related Terms
-- [access-control](access-control.md)
+- [ac](ac.md)

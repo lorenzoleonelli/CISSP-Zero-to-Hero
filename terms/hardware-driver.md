@@ -2,12 +2,12 @@
 term: Hardware Driver
 slug: hardware-driver
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72), applications responsible
-  for establishing communication between hardware and software programs.
+summary: Applications responsible for establishing communication between hardware
+  and software programs.
+summary_source: NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72)
 aliases: []
 related_terms:
 - hardware
-- software
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,3 @@ sources:
 
 ## Related Terms
 - [hardware](hardware.md)
-- [software](software.md)

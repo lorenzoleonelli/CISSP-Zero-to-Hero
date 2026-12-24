@@ -2,11 +2,17 @@
 term: C field
 slug: c-field
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Deprecated usage), see: Compartments field.'
+summary: A 16-bit field (the "C field") that specifies compartment values in the security
+  option (option type 130) of version 4 IP's datagram header format. The valid field
+  values are assigned by the U.S. Government, as specified in RFC 791.
+summary_source: 'via Compartments field: IETF RFC 4949 (Informational / Cross-reference)'
 aliases: []
 related_terms:
 - compartments-field
-- deprecated
+- compartment
+- datagram
+- header
+- request-for-comment-rfc
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,4 +27,7 @@ sources:
 
 ## Related Terms
 - [compartments-field](compartments-field.md)
-- [deprecated](deprecated.md)
+- [compartment](compartment.md)
+- [datagram](datagram.md)
+- [header](header.md)
+- [request-for-comment-rfc](request-for-comment-rfc.md)

@@ -2,12 +2,11 @@
 term: Cost Benefit Analysis
 slug: cost-benefit-analysis
 manual_locked: false
-summary: Per SANS, a cost benefit analysis compares the cost of implementing countermeasures
+summary: A cost benefit analysis compares the cost of implementing countermeasures
   with the value of the reduced risk.
+summary_source: SANS Glossary
 aliases: []
-related_terms:
-- countermeasures
-- value
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +18,3 @@ sources:
 ### SANS — SANS Glossary
 > "A cost benefit analysis compares the cost of implementing countermeasures with the value of the reduced risk."
 > Link: https://www.sans.org/security-resources/glossary-of-terms
-
-## Related Terms
-- [countermeasures](countermeasures.md)
-- [value](value.md)

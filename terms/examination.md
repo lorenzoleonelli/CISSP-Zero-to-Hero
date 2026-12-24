@@ -2,19 +2,12 @@
 term: Examination
 slug: examination
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-101 Rev. 1), a technical review that makes the
-  evidence visible and suitable for analysis; as well as tests performed on the evidence
-  to determine the presence or absence of specific data.
+summary: A technical review that makes the evidence visible and suitable for analysis;
+  as well as tests performed on the evidence to determine the presence or absence
+  of specific data.
+summary_source: NIST CSRC (NIST SP 800-101 Rev. 1)
 aliases: []
-related_terms:
-- analysis
-- specific
-- phase
-- computer
-- network
-- forensics
-- process
-- processing
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -41,13 +34,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
 > "The second phase of the computer and network forensics process, which involves forensically processing large amounts of collected data using a combination of automated and manual methods to assess and extract data of particular interest, while preserving the integrity of the data."
 > Link: https://csrc.nist.gov/glossary/term/examination
-
-## Related Terms
-- [analysis](analysis.md)
-- [specific](specific.md)
-- [phase](phase.md)
-- [computer](computer.md)
-- [network](network.md)
-- [forensics](forensics.md)
-- [process](process.md)
-- [processing](processing.md)

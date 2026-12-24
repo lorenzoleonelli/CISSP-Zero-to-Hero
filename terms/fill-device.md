@@ -2,15 +2,13 @@
 term: fill device
 slug: fill-device
 manual_locked: false
-summary: Per IETF RFC 4949 (Normative / Defined term), /COMSEC/ A device used to transfer
-  or store keying material in electronic form or to insert keying material into cryptographic
-  equipment.
+summary: /COMSEC/ A device used to transfer or store keying material in electronic
+  form or to insert keying material into cryptographic equipment.
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
-- administrative-incident-comsec
-- device
 - keying-material
-- cryptographic
+- administrative-incident-comsec
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +22,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [administrative-incident-comsec](administrative-incident-comsec.md)
-- [device](device.md)
 - [keying-material](keying-material.md)
-- [cryptographic](cryptographic.md)
+- [administrative-incident-comsec](administrative-incident-comsec.md)

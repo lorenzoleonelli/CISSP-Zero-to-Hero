@@ -2,19 +2,17 @@
 term: (KEM) ciphertext
 slug: kem-ciphertext
 manual_locked: false
-summary: Per NIST CSRC (FIPS 203), a bit string that is produced by encapsulation
-  and used as an input to decapsulation.
+summary: A bit string that is produced by encapsulation and used as an input to decapsulation.
+summary_source: NIST CSRC (FIPS 203)
 aliases:
 - ciphertext
 - KEM
+- key-encapsulation mechanism
+- key-establishment mechanism
 related_terms:
 - bit-string
 - encapsulation
 - decapsulation
-- cryptographic
-- shared-secret-key
-- public-channel
-- key-generation
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -46,7 +44,3 @@ sources:
 - [bit-string](bit-string.md)
 - [encapsulation](encapsulation.md)
 - [decapsulation](decapsulation.md)
-- [cryptographic](cryptographic.md)
-- [shared-secret-key](shared-secret-key.md)
-- [public-channel](public-channel.md)
-- [key-generation](key-generation.md)

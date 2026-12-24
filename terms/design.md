@@ -2,13 +2,12 @@
 term: design
 slug: design
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160v1r1), process to define the architecture,
-  system elements, interfaces, and other characteristics of a system or system element.
+summary: Process to define the architecture, system elements, interfaces, and other
+  characteristics of a system or system element.
+summary_source: NIST CSRC (NIST SP 800-160v1r1)
 aliases: []
 related_terms:
-- process
 - architecture
-- backup
 - system-element
 review_status: needs_review
 review_reasons:
@@ -38,7 +37,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/design
 
 ## Related Terms
-- [process](process.md)
 - [architecture](architecture.md)
-- [backup](backup.md)
 - [system-element](system-element.md)

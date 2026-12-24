@@ -2,17 +2,15 @@
 term: Individual
 slug: individual
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-60 Vol. 1 Rev. 1, NIST SP 800-60 Vol. 2 Rev. 1),
-  a citizen of the United States or an alien lawfully admitted for permanent residence.
-  Agencies may, consistent with individual practice, choose to extend the protections
-  of the Privacy Act and E-Government Act to businesses, sole proprietors, aliens,
-  etc.
+summary: A citizen of the United States or an alien lawfully admitted for permanent
+  residence. Agencies may, consistent with individual practice, choose to extend the
+  protections of the Privacy Act and E-Government Act to businesses, sole proprietors,
+  aliens, etc.
+summary_source: NIST CSRC (NIST SP 800-60 Vol. 1 Rev. 1, NIST SP 800-60 Vol. 2 Rev.
+  1)
 aliases: []
 related_terms:
-- fckms-services-protections
 - privacy
-- person
-- group
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,7 +32,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/individual
 
 ## Related Terms
-- [fckms-services-protections](fckms-services-protections.md)
 - [privacy](privacy.md)
-- [person](person.md)
-- [group](group.md)

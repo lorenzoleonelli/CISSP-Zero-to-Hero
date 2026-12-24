@@ -2,20 +2,15 @@
 term: cryptographic key
 slug: cryptographic-key
 manual_locked: false
-summary: 'Per NIST CSRC (FIPS 201-3), a parameter used in conjunction with a cryptographic
-  algorithm that determines the specific operation of that algorithm. Per IETF RFC
-  4949 (Informational / Cross-reference), see: key. Usage: Usually shortened to just
-  "key".'
-aliases: []
+summary: A parameter used in conjunction with a cryptographic algorithm that determines
+  the specific operation of that algorithm.
+summary_source: NIST CSRC (FIPS 201-3)
+aliases:
+- Key
 related_terms:
 - key
-- parameter
 - cryptographic-algorithm
-- specific
-- operation
 - algorithm
-- reference
-- bit-string
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -45,9 +40,6 @@ sources:
   ref: NIST CSRC (NIST SP 800-12 Rev. 1, FIPS 186-5)
   url: https://csrc.nist.gov/glossary/term/cryptographic_key
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 1800-12b, FIPS 201)
-  url: https://csrc.nist.gov/glossary/term/cryptographic_key
-- name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-102)
   url: https://csrc.nist.gov/glossary/term/cryptographic_key
 - name: NIST CSRC
@@ -55,12 +47,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cryptographic_key
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-108)
-  url: https://csrc.nist.gov/glossary/term/cryptographic_key
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-133)
-  url: https://csrc.nist.gov/glossary/term/cryptographic_key
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-135 Rev. 1)
   url: https://csrc.nist.gov/glossary/term/cryptographic_key
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-20)
@@ -75,12 +61,6 @@ sources:
   ref: NIST CSRC (NIST SP 800-38C)
   url: https://csrc.nist.gov/glossary/term/cryptographic_key
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
-  url: https://csrc.nist.gov/glossary/term/cryptographic_key
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-57 Part 2)
-  url: https://csrc.nist.gov/glossary/term/cryptographic_key
-- name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-63-3)
   url: https://csrc.nist.gov/glossary/term/cryptographic_key
 - name: NIST CSRC
@@ -88,12 +68,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cryptographic_key
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-89)
-  url: https://csrc.nist.gov/glossary/term/cryptographic_key
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-90A Rev. 1)
-  url: https://csrc.nist.gov/glossary/term/cryptographic_key
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
   url: https://csrc.nist.gov/glossary/term/cryptographic_key
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-133, NIST SP 800-133 Rev.1, NIST SP 800-20, NIST SP
@@ -105,16 +79,7 @@ sources:
   ref: NIST CSRC (NIST SP 800-133 Rev.1)
   url: https://csrc.nist.gov/glossary/term/cryptographic_key
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-57 Part 1 Rev. 4)
-  url: https://csrc.nist.gov/glossary/term/cryptographic_key
-- name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-175B Rev. 1)
-  url: https://csrc.nist.gov/glossary/term/cryptographic_key
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-57 Part 1 Rev. 5)
-  url: https://csrc.nist.gov/glossary/term/cryptographic_key
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-133 Rev. 2)
   url: https://csrc.nist.gov/glossary/term/cryptographic_key
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 1800-21B)
@@ -124,9 +89,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cryptographic_key
 - name: NIST CSRC
   ref: NIST CSRC (FIPS 201)
-  url: https://csrc.nist.gov/glossary/term/cryptographic_key
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-57 Part 1 Rev. 3)
   url: https://csrc.nist.gov/glossary/term/cryptographic_key
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-63-2)
@@ -168,38 +130,20 @@ sources:
 > "A parameter used in conjunction with a cryptographic algorithm that determines its operation. Examples applicable to this Standard include: 1. The computation of a digital signature from data, and 2. The verification of a digital signature."
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_key
 
-### NIST CSRC — NIST CSRC (NIST SP 1800-12b, FIPS 201)
-> "A parameter used in conjunction with a cryptographic algorithm that determines the specific operation of that algorithm."
-> Link: https://csrc.nist.gov/glossary/term/cryptographic_key
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-102)
 > "A parameter used in conjunction with a cryptographic algorithm that determines its operation. Examples applicable to this Recommendation include: 1. The computation of a digital signature from data, and 2. The verification of a digital signature."
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_key
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-107 Rev. 1)
-> "A parameter used with a cryptographic algorithm that determines its operation in such a way that an entity with knowledge of the key can reproduce or reverse the operation, while an entity without knowledge of the key cannot. Examples applicable to this Recommendation include:
-1. The computation of a keyed-hash message authentication code.
-2. The verification of a keyed-hash message authentication code.
-3. The generation of a digital signature on a message.
-4. The verification of a digital signature."
+> A parameter used with a cryptographic algorithm that determines its operation in such a way that an entity with knowledge of the key can reproduce or reverse the operation, while an entity without knowledge of the key cannot. Examples applicable to this Recommendation include:
+> 1. The computation of a keyed-hash message authentication code.
+> 2. The verification of a keyed-hash message authentication code.
+> 3. The generation of a digital signature on a message.
+> 4. The verification of a digital signature.
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_key
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-108)
 > "A binary string used as a secret parameter by a cryptographic algorithm. In this Recommendation, a cryptographic key shall be either a truly random binary string of a length specified by the cryptographic algorithm or a pseudorandom binary string of the specified length that is computationally indistinguishable from one selected uniformly at random from the set of all binary strings of that length."
-> Link: https://csrc.nist.gov/glossary/term/cryptographic_key
-
-### NIST CSRC — NIST CSRC (NIST SP 800-133)
-> "A parameter used in conjunction with a cryptographic algorithm that determines its operation in such a way that an entity with knowledge of the key can reproduce or reverse the operation, while an entity without knowledge of the key cannot. Examples of cryptographic operations requiring the use of cryptographic keys include: 1. The transformation of plaintext data into ciphertext data, 2. The transformation of ciphertext data into plaintext data, 3. The computation of a digital signature from data, 4. The verification of a digital signature, 5. The computation of an authentication code from data, 6. The verification of an authentication code from data and a received authentication code, 7. The computation of a shared secret that is used to derive keying material. 8. The derivation of additional keying material from a key-derivation key (i.e., a pre-shared key)."
-> Link: https://csrc.nist.gov/glossary/term/cryptographic_key
-
-### NIST CSRC — NIST CSRC (NIST SP 800-135 Rev. 1)
-> "A parameter used in conjunction with a cryptographic algorithm that determines the algorithm’s operation in such a way that an entity with knowledge of the key can reproduce or reverse the operation, while an entity without knowledge of the key cannot. Examples include:
-1. The transformation of plaintext data into ciphertext data,
-2. The transformation of ciphertext data into plaintext data,
-3. The computation of a digital signature from data,
-4. The verification of a digital signature,
-5. The computation of an authentication code from data,
-6. The verification of an authentication code from data and a received authentication code."
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_key
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-20)
@@ -218,22 +162,9 @@ sources:
 > "A parameter used in the block cipher algorithm that determines the forward cipher function."
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_key
 
-### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
-> "A parameter used with a cryptographic algorithm that determines its operation."
-> Link: https://csrc.nist.gov/glossary/term/cryptographic_key
-
-### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 2)
-> "A parameter used in conjunction with a cryptographic algorithm that determines its operation in such a way that an entity with knowledge of the key can reproduce or reverse the operation, while an entity without knowledge of the key cannot. Examples include: • the transformation of plaintext data into ciphertext data,
-• the transformation of ciphertext data into plaintext data,
-• the computation of a digital signature from data,
-• the verification of a digital signature,
-• the computation of an authentication code from data,
-• the computation of a shared secret that is used to derive keying material."
-> Link: https://csrc.nist.gov/glossary/term/cryptographic_key
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-3)
-> "A value used to control cryptographic operations, such as decryption, encryption, signature generation, or signature verification. For the purposes of these guidelines, key requirements shall meet the minimum requirements stated in Table 2 of NIST SP 800-57 Part 1.
-See also Asymmetric Keys, Symmetric Key."
+> A value used to control cryptographic operations, such as decryption, encryption, signature generation, or signature verification. For the purposes of these guidelines, key requirements shall meet the minimum requirements stated in Table 2 of NIST SP 800-57 Part 1.
+> See also Asymmetric Keys, Symmetric Key.
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_key
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-67 Rev. 2, NIST SP 800-67 Rev. 1)
@@ -244,14 +175,6 @@ See also Asymmetric Keys, Symmetric Key."
 > "A parameter used in conjunction with a cryptographic algorithm that determines its operation in such a way that an entity with knowledge of the key can reproduce the operation, while an entity without knowledge of the key cannot. Examples of the use of a key that are applicable to this Recommendation include: 1. The computation of a digital signature from data, and 2. The verification of a digital signature."
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_key
 
-### NIST CSRC — NIST CSRC (NIST SP 800-90A Rev. 1)
-> "A parameter that determines the operation of a cryptographic function, such as: 1. The transformation from plaintext to ciphertext and vice versa, 2. The generation of keying material, or 3. A digital signature computation or verification."
-> Link: https://csrc.nist.gov/glossary/term/cryptographic_key
-
-### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
-> "A parameter used in conjunction with a cryptographic algorithm that determines its operation in such a way that an entity with knowledge of the key can reproduce or reverse the operation, while an entity without knowledge of the key cannot. Examples include: The transformation of plaintext data inot cipertext data, the transformation of ciphertext into plaintext data, The computation of a digital signautre from data, The verification of a digital signautre, The computation of an authentication code from data, The computation of a shared secret that is used to derive keying material."
-> Link: https://csrc.nist.gov/glossary/term/cryptographic_key
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-133, NIST SP 800-133 Rev.1, NIST SP 800-20, NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-67 Rev. 2, NIST SP 800-90A Rev. 1, NIST SP 800-175B Rev. 1, NIST SP 800-57 Part 1 Rev. 5, NIST SP 800-133 Rev. 2, NIST SP 800-57 Part 1 Rev. 3, NIST SP 800-67 Rev. 1)
 > "See cryptographic key."
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_key
@@ -260,29 +183,8 @@ See also Asymmetric Keys, Symmetric Key."
 > "A parameter used in conjunction with a cryptographic algorithm that determines its operation in such a way that an entity with knowledge of the correct key can reproduce or reverse the operation, while an entity without knowledge of the key cannot. Examples of cryptographic operations requiring the use of cryptographic keys include: 1. The transformation of plaintext data into ciphertext data, 2. The transformation of ciphertext data into plaintext data, 3. The computation of a digital signature from data, 4. The verification of a digital signature, 5. The computation of an authentication code from data, 6. The verification of an authentication code from data and a received authentication code, 7. The computation of a shared secret that is used to derive keying material. 8. The derivation of additional keying material from a keyderivation key (i.e., a pre-shared key)."
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_key
 
-### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 4)
-> "A parameter used in conjunction with a cryptographic algorithm that determines its operation in such a way that an entity with knowledge of the key can reproduce, reverse or verify the operation, while an entity without knowledge of the key cannot. Examples include: 1. The transformation of plaintext data into ciphertext data, 2. The transformation of ciphertext data into plaintext data, 3. The computation of a digital signature from data, 4. The verification of a digital signature on data, 5. The computation of an authentication code from data, 6. The verification of an authentication code from data and a received authentication code, 7. The computation of a shared secret that is used to derive keying material."
-> Link: https://csrc.nist.gov/glossary/term/cryptographic_key
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-175B Rev. 1)
 > "A parameter used in conjunction with a cryptographic algorithm that determines its operation in such a way that an entity with knowledge of the key can reproduce or reverse the operation while an entity without knowledge of the key cannot. Examples include 1. The transformation of plaintext data into ciphertext data, 2. The transformation of ciphertext data into plaintext data, 3. The computation of a digital signature from data, 4. The verification of a digital signature, 5. The computation of a message authentication code (MAC) from data, 6. The verification of a MAC received with data, 7. The computation of a shared secret that is used to derive keying material."
-> Link: https://csrc.nist.gov/glossary/term/cryptographic_key
-
-### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 5)
-> "A parameter used in conjunction with a cryptographic algorithm that determines its operation in such a way that an entity with knowledge of the key can reproduce, reverse or verify the operation while an entity without knowledge of the key cannot. Examples include: 1. The transformation of plaintext data into ciphertext data, 2. The transformation of ciphertext data into plaintext data, 3. The computation of a digital signature from data, 4. The verification of a digital signature on data, 5. The computation of an authentication code from data, 6. The verification of an authentication code from data and a received or retrieved authentication code, and 7. The computation of a shared secret that is used to derive keying material."
-> Link: https://csrc.nist.gov/glossary/term/cryptographic_key
-
-### NIST CSRC — NIST CSRC (NIST SP 800-133 Rev. 2)
-> "A parameter used in conjunction with a cryptographic algorithm that determines its operation in such a way that an entity with knowledge of the correct key can reproduce or reverse the operation, while an entity without knowledge of the key cannot. Examples of cryptographic operations requiring the use of cryptographic keys include:
-1. The transformation of plaintext data into ciphertext data,
-2. The transformation of ciphertext data into plaintext data,
-3. The computation of a digital signature from data,
-4. The verification of a digital signature,
-5. The computation of a message authentication code (MAC) from data,
-6. The verification of a MAC from data and a received MAC,
-7. The computation of a shared secret that is used to derive keying material, and
-8. The derivation of additional keying material from a keyderivation key (e.g., a pre-shared key).
-The specification of a cryptographic algorithm (as employed in a particular application) typically declares which of its parameters are keys."
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_key
 
 ### NIST CSRC — NIST CSRC (NIST SP 1800-21B)
@@ -297,10 +199,6 @@ The specification of a cryptographic algorithm (as employed in a particular appl
 > "See “Cryptographic Key”."
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_key
 
-### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 3)
-> "A parameter used in conjunction with a cryptographic algorithm that determines its operation in such a way that an entity with knowledge of the key can reproduce or reverse the operation, while an entity without knowledge of the key cannot. Examples include: 1. The transformation of plaintext data into ciphertext data, 2. The transformation of ciphertext data into plaintext data, 3. The computation of a digital signature from data, 4. The verification of a digital signature, 5. The computation of an authentication code from data, 6. The verification of an authentication code from data and a received authentication code, 7. The computation of a shared secret that is used to derive keying material."
-> Link: https://csrc.nist.gov/glossary/term/cryptographic_key
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-2)
 > "A value used to control cryptographic operations, such as decryption, encryption, signature generation or signature verification. For the purposes of this document, key requirements shall meet the minimum requirements stated in Table 2 of NIST SP 800-57 Part 1. See also Asymmetric keys, Symmetric key."
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_key
@@ -311,10 +209,5 @@ The specification of a cryptographic algorithm (as employed in a particular appl
 
 ## Related Terms
 - [key](key.md)
-- [parameter](parameter.md)
 - [cryptographic-algorithm](cryptographic-algorithm.md)
-- [specific](specific.md)
-- [operation](operation.md)
 - [algorithm](algorithm.md)
-- [reference](reference.md)
-- [bit-string](bit-string.md)

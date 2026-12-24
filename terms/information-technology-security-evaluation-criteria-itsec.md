@@ -2,21 +2,18 @@
 term: Information Technology Security Evaluation Criteria (ITSEC)
 slug: information-technology-security-evaluation-criteria-itsec
 manual_locked: false
-summary: Per IETF RFC 4949 (Normative / Defined term), a Standard [ITSEC] jointly
-  developed by France, Germany, the Netherlands, and the United Kingdom for use in
-  the European Union; accommodates a wider range of security assurance and functionality
-  combinations than the TCSEC. Superseded by the Common Criteria.
+summary: A Standard [ITSEC] jointly developed by France, Germany, the Netherlands,
+  and the United Kingdom for use in the European Union; accommodates a wider range
+  of security assurance and functionality combinations than the TCSEC. Superseded
+  by the Common Criteria.
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases:
 - Information Technology Security Evaluation Criteria
 - ITSEC
 related_terms:
-- range
-- security-assurance
+- assurance
+- cc
 - tcsec
-- common-criteria
-- information-technology
-- backup
-- evaluation-criteria
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -38,10 +35,6 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [range](range.md)
-- [security-assurance](security-assurance.md)
+- [assurance](assurance.md)
+- [cc](cc.md)
 - [tcsec](tcsec.md)
-- [common-criteria](common-criteria.md)
-- [information-technology](information-technology.md)
-- [backup](backup.md)
-- [evaluation-criteria](evaluation-criteria.md)

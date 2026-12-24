@@ -2,14 +2,16 @@
 term: 'PKCS #7'
 slug: pkcs-7
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), a standard [PKC07] (see: RFC
-  2315) from the PKCS series; defines a syntax for data that may have cryptography
-  applied to it, such as for digital signatures and digital envelopes. (See: CMS.).'
+summary: 'A standard [PKC07] (see: RFC 2315) from the PKCS series; defines a syntax
+  for data that may have cryptography applied to it, such as for digital signatures
+  and digital envelopes. (See: CMS.)'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - cms
-- syntax
 - cryptography
+- request-for-comment-rfc
+- pkcs
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,5 +26,6 @@ sources:
 
 ## Related Terms
 - [cms](cms.md)
-- [syntax](syntax.md)
 - [cryptography](cryptography.md)
+- [request-for-comment-rfc](request-for-comment-rfc.md)
+- [pkcs](pkcs.md)

@@ -2,19 +2,12 @@
 term: service
 slug: service
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-95), a software component participating in a service-oriented
-  architecture that provides functionality or participates in realizing one or more
-  capabilities.
+summary: A software component participating in a service-oriented architecture that
+  provides functionality or participates in realizing one or more capabilities.
+summary_source: NIST CSRC (NIST SP 800-95)
 aliases: []
 related_terms:
-- software
-- fckms-component-component
 - service-oriented-architecture-soa
-- support
-- activities
-- capability
-- communicate-p-function
-- entity
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -50,11 +43,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/service
 
 ## Related Terms
-- [software](software.md)
-- [fckms-component-component](fckms-component-component.md)
 - [service-oriented-architecture-soa](service-oriented-architecture-soa.md)
-- [support](support.md)
-- [activities](activities.md)
-- [capability](capability.md)
-- [communicate-p-function](communicate-p-function.md)
-- [entity](entity.md)

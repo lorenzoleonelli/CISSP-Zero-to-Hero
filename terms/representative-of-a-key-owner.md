@@ -2,7 +2,9 @@
 term: Representative (of a key owner)
 slug: representative-of-a-key-owner
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 5), see Sponsor (of a key).
+summary: A human entity that is responsible for managing a key for the non-human entity
+  (e.g., device, application or process) that is authorized to use the key.
+summary_source: 'via Sponsor (of a key): NIST CSRC (NIST SP 800-57 Part 2 Rev.1)'
 aliases: []
 related_terms:
 - sponsor-of-a-key

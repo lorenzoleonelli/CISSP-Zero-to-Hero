@@ -2,17 +2,17 @@
 term: SIS
 slug: sis
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-82r3), a system that is composed of sensors, logic
-  solvers, and final control elements whose purpose is to take the process to a safe
-  state when predetermined conditions are violated. Other terms commonly used include
-  emergency shutdown system (ESS), safety shutdown system (SSD), and safety interlock
-  system (SIS).
-aliases: []
+summary: A system that is composed of sensors, logic solvers, and final control elements
+  whose purpose is to take the process to a safe state when predetermined conditions
+  are violated. Other terms commonly used include emergency shutdown system (ESS),
+  safety shutdown system (SSD), and safety interlock system (SIS).
+summary_source: NIST CSRC (NIST SP 800-82r3)
+aliases:
+- safety instrumented system
+- Short Integer Solution
 related_terms:
-- backup
-- process
-- state
 - safety
+- software-and-systems-division
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,7 +26,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/sis
 
 ## Related Terms
-- [backup](backup.md)
-- [process](process.md)
-- [state](state.md)
 - [safety](safety.md)
+- [software-and-systems-division](software-and-systems-division.md)

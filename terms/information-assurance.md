@@ -2,25 +2,16 @@
 term: Information Assurance
 slug: information-assurance
 manual_locked: false
-summary: Per CISA, the measures that protect and defend information and information
-  systems by ensuring their availability, integrity, and confidentiality. Per IETF
-  RFC 4949 (Normative / Defined term), /U.S. Government/ "Measures that protect and
-  defend information and information systems by ensuring their availability integrity,
-  authentication, confidentiality, and non-repudiation. These measures include providing
-  for restoration of information systems by incorporating protection, detection, and
-  reaction capabilities." [C4009].
+summary: The measures that protect and defend information and information systems
+  by ensuring their availability, integrity, and confidentiality.
+summary_source: CISA Glossary
 aliases:
 - Information Assurance (IA)
 - IA
 related_terms:
-- measures
-- information
 - availability
 - integrity
 - confidentiality
-- authentication
-- non-repudiation
-- restoration
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -49,11 +40,6 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [measures](measures.md)
-- [information](information.md)
 - [availability](availability.md)
 - [integrity](integrity.md)
 - [confidentiality](confidentiality.md)
-- [authentication](authentication.md)
-- [non-repudiation](non-repudiation.md)
-- [restoration](restoration.md)

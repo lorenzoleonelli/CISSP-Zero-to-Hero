@@ -2,14 +2,14 @@
 term: NFIQ
 slug: nfiq
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-76-2), nIST Fingerprint Image Quality – an automated
-  algorithm for quantifying good fingerprint images; available as open-source.
+summary: NIST Fingerprint Image Quality – an automated algorithm for quantifying good
+  fingerprint images; available as open-source.
+summary_source: NIST CSRC (NIST SP 800-76-2)
 aliases: []
 related_terms:
 - fingerprint
-- image
-- key-transport-automated
 - algorithm
+- national-institute-of-standards-and-technology-nist
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,6 +24,5 @@ sources:
 
 ## Related Terms
 - [fingerprint](fingerprint.md)
-- [image](image.md)
-- [key-transport-automated](key-transport-automated.md)
 - [algorithm](algorithm.md)
+- [national-institute-of-standards-and-technology-nist](national-institute-of-standards-and-technology-nist.md)

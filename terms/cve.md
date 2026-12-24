@@ -2,9 +2,12 @@
 term: CVE
 slug: cve
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-21B), a dictionary of common names for publicly
-  known information system vulnerabilities.
-aliases: []
+summary: A dictionary of common names for publicly known information system vulnerabilities.
+summary_source: NIST CSRC (NIST SP 1800-21B)
+aliases:
+- Common Vulnerabilities and Exposures
+- Common Vulnerability and Exposures
+- Common Vulnerability Enumeration
 related_terms:
 - information-system
 review_status: sourced_draft

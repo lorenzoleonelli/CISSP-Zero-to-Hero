@@ -2,21 +2,18 @@
 term: privacy architect
 slug: privacy-architect
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-37 Rev. 2), individual, group, or organization
-  responsible for ensuring that the system privacy requirements necessary to protect
-  individuals’ privacy are adequately addressed in all aspects of enterprise architecture
-  including reference models, segment and solution architectures, and information
-  systems processing PII.
+summary: Individual, group, or organization responsible for ensuring that the system
+  privacy requirements necessary to protect individuals’ privacy are adequately addressed
+  in all aspects of enterprise architecture including reference models, segment and
+  solution architectures, and information systems processing PII.
+summary_source: NIST CSRC (NIST SP 800-37 Rev. 2)
 aliases: []
 related_terms:
-- individual
-- group
-- backup
 - privacy-requirements
-- individuals
 - privacy
-- architecture
-- reference
+- ea
+- segment
+- personal-identifying-information-personally-identifiable-information-pii
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,11 +27,8 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/privacy_architect
 
 ## Related Terms
-- [individual](individual.md)
-- [group](group.md)
-- [backup](backup.md)
 - [privacy-requirements](privacy-requirements.md)
-- [individuals](individuals.md)
 - [privacy](privacy.md)
-- [architecture](architecture.md)
-- [reference](reference.md)
+- [ea](ea.md)
+- [segment](segment.md)
+- [personal-identifying-information-personally-identifiable-information-pii](personal-identifying-information-personally-identifiable-information-pii.md)

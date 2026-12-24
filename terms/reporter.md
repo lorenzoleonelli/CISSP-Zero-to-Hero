@@ -2,15 +2,13 @@
 term: reporter
 slug: reporter
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-216), any entity that reports a vulnerability
-  to the Government and that may be an entity outside of the Government, within the
-  Government, or within the specific system that has the vulnerability.
+summary: Any entity that reports a vulnerability to the Government and that may be
+  an entity outside of the Government, within the Government, or within the specific
+  system that has the vulnerability.
+summary_source: NIST CSRC (NIST SP 800-216)
 aliases: []
 related_terms:
-- entity
 - vulnerability
-- specific
-- backup
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +22,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/reporter
 
 ## Related Terms
-- [entity](entity.md)
 - [vulnerability](vulnerability.md)
-- [specific](specific.md)
-- [backup](backup.md)

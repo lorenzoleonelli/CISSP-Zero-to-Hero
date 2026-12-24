@@ -2,11 +2,15 @@
 term: user identifier
 slug: user-identifier
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), see: identifier.'
+summary: A data object -- often, a printable, non-blank character string -- that definitively
+  represents a specific identity of a system entity, distinguishing that identity
+  from all others.
+summary_source: 'via identifier: IETF RFC 4949 (Informational / Cross-reference)'
 aliases: []
 related_terms:
 - identifier
-- reference
+- identity
+- system-entity
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,4 +25,5 @@ sources:
 
 ## Related Terms
 - [identifier](identifier.md)
-- [reference](reference.md)
+- [identity](identity.md)
+- [system-entity](system-entity.md)

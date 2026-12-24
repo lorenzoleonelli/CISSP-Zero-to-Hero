@@ -2,11 +2,11 @@
 term: Binomial Distribution
 slug: binomial-distribution
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-22 Rev. 1a), a random variable is binomially distributed
-  if there is an integer n and a probability p such that the random variable is the
-  number of successes in n independent Bernoulli experiments, where the probability
-  of success in a single experiment is p. In a Bernoulli experiment, there are only
-  two possible outcomes.
+summary: A random variable is binomially distributed if there is an integer n and
+  a probability p such that the random variable is the number of successes in n independent
+  Bernoulli experiments, where the probability of success in a single experiment is
+  p. In a Bernoulli experiment, there are only two possible outcomes.
+summary_source: NIST CSRC (NIST SP 800-22 Rev. 1a)
 aliases: []
 related_terms:
 - random-variable

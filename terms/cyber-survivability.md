@@ -2,17 +2,15 @@
 term: cyber survivability
 slug: cyber-survivability
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1), the ability of warfighter
-  systems to prevent, mitigate, recover from and adapt to adverse cyber-events that
-  could impact mission-related functions by applying a risk-managed approach to achieve
-  and maintain an operationally relevant risk posture throughout its life cycle.
+summary: The ability of warfighter systems to prevent, mitigate, recover from and
+  adapt to adverse cyber-events that could impact mission-related functions by applying
+  a risk-managed approach to achieve and maintain an operationally relevant risk posture
+  throughout its life cycle.
+summary_source: NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1)
 aliases: []
 related_terms:
-- mitigate
-- cyber
 - impact
 - mission
-- approach
 - life-cycle
 review_status: sourced_draft
 review_reasons: []
@@ -27,9 +25,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/cyber_survivability
 
 ## Related Terms
-- [mitigate](mitigate.md)
-- [cyber](cyber.md)
 - [impact](impact.md)
 - [mission](mission.md)
-- [approach](approach.md)
 - [life-cycle](life-cycle.md)

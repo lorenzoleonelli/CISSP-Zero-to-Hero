@@ -2,16 +2,17 @@
 term: Capability, ISCM
 slug: capability-iscm
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8011 Vol. 1), see ISCM Capability.
-aliases: []
+summary: 'A security capability with the following additional traits: • The purpose
+  (desired result) of each capability is to address specific kind(s) of attack scenarios
+  or exploits. • Each capability focuses on attacks towards specific assessment objects.
+  • There is a viable way to automate ISCM on the security capability. •…'
+summary_source: NIST CSRC (NISTIR 8011 Vol. 1)
+aliases:
+- ISCM Capability
 related_terms:
 - iscm-capability
-- security-capability
-- capability
-- address
-- specific
-- attack
-- protection
+- capability-security
+- information-security-continuous-monitoring-iscm
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,9 +35,5 @@ sources:
 
 ## Related Terms
 - [iscm-capability](iscm-capability.md)
-- [security-capability](security-capability.md)
-- [capability](capability.md)
-- [address](address.md)
-- [specific](specific.md)
-- [attack](attack.md)
-- [protection](protection.md)
+- [capability-security](capability-security.md)
+- [information-security-continuous-monitoring-iscm](information-security-continuous-monitoring-iscm.md)

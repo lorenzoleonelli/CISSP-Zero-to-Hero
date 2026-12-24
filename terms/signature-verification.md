@@ -2,11 +2,11 @@
 term: Signature verification
 slug: signature-verification
 manual_locked: false
-summary: Per NIST CSRC (FIPS 204, FIPS 205), the process of using a digital signature
-  algorithm and a public key to verify a digital signature on data.
+summary: The process of using a digital signature algorithm and a public key to verify
+  a digital signature on data.
+summary_source: NIST CSRC (FIPS 204, FIPS 205)
 aliases: []
 related_terms:
-- process
 - digital-signature-algorithm-dsa
 - public-key
 - verify
@@ -47,7 +47,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/signature_verification
 
 ## Related Terms
-- [process](process.md)
 - [digital-signature-algorithm-dsa](digital-signature-algorithm-dsa.md)
 - [public-key](public-key.md)
 - [verify](verify.md)

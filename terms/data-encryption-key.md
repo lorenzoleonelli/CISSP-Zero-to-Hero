@@ -2,13 +2,12 @@
 term: Data-encryption key
 slug: data-encryption-key
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4), a key used to encrypt and decrypt
-  information other than keys.
+summary: A key used to encrypt and decrypt information other than keys.
+summary_source: NIST CSRC (NIST SP 800-57 Part 1 Rev. 4)
 aliases: []
 related_terms:
 - encrypt
 - decrypt
-- information
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -32,4 +31,3 @@ sources:
 ## Related Terms
 - [encrypt](encrypt.md)
 - [decrypt](decrypt.md)
-- [information](information.md)

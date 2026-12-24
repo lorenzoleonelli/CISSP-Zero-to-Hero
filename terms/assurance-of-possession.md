@@ -2,17 +2,13 @@
 term: Assurance of possession
 slug: assurance-of-possession
 manual_locked: false
-summary: Per NIST CSRC (FIPS 186-5), confidence that an entity possesses a private
-  key and any associated keying material.
+summary: Confidence that an entity possesses a private key and any associated keying
+  material.
+summary_source: NIST CSRC (FIPS 186-5)
 aliases: []
 related_terms:
-- entity
 - private-key
 - keying-material
-- assurance
-- owner
-- claimed-signatory
-- signature
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -41,10 +37,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/assurance_of_possession
 
 ## Related Terms
-- [entity](entity.md)
 - [private-key](private-key.md)
 - [keying-material](keying-material.md)
-- [assurance](assurance.md)
-- [owner](owner.md)
-- [claimed-signatory](claimed-signatory.md)
-- [signature](signature.md)

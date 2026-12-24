@@ -2,8 +2,9 @@
 term: <em>rv[0…b]</em>
 slug: em-rv-0-b-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-106), for bit string rv, rv[0…b] is a substring
-  consisting of the leftmost b+1 bit(s) of rv, where b ≥ 0.
+summary: For bit string rv, rv[0…b] is a substring consisting of the leftmost b+1
+  bit(s) of rv, where b ≥ 0.
+summary_source: NIST CSRC (NIST SP 800-106)
 aliases: []
 related_terms:
 - bit-string

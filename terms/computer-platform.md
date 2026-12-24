@@ -2,17 +2,14 @@
 term: computer platform
 slug: computer-platform
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a combination of computer
-  hardware and an operating system (which may consist of software, firmware, or both)
-  for that hardware. (Compare: computer system.).'
+summary: 'A combination of computer hardware and an operating system (which may consist
+  of software, firmware, or both) for that hardware. (Compare: computer system.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - computer-system
-- reference
-- computer
 - hardware
-- backup
-- software
+- os
 - firmware
 review_status: sourced_draft
 review_reasons: []
@@ -28,9 +25,6 @@ sources:
 
 ## Related Terms
 - [computer-system](computer-system.md)
-- [reference](reference.md)
-- [computer](computer.md)
 - [hardware](hardware.md)
-- [backup](backup.md)
-- [software](software.md)
+- [os](os.md)
 - [firmware](firmware.md)

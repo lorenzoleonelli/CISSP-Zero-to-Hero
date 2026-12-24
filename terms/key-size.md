@@ -2,8 +2,9 @@
 term: Key size
 slug: key-size
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 3),
-  the length of a key in bits; used interchangeably with “Key length”.
+summary: The length of a key in bits; used interchangeably with “Key length”.
+summary_source: NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev.
+  3)
 aliases: []
 related_terms:
 - key-length

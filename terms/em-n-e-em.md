@@ -2,11 +2,12 @@
 term: <em>(n, e)</em>
 slug: em-n-e-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1), rSA public
-  key.
+summary: RSA public key.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
 aliases: []
 related_terms:
 - public-key
+- rivest-shamir-adleman-rsa
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,3 +22,4 @@ sources:
 
 ## Related Terms
 - [public-key](public-key.md)
+- [rivest-shamir-adleman-rsa](rivest-shamir-adleman-rsa.md)

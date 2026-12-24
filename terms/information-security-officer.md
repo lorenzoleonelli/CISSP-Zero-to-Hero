@@ -2,13 +2,16 @@
 term: information security officer
 slug: information-security-officer
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-128), see Senior Agency Information Security Officer.
-aliases: []
+summary: 'Note: Organizations subordinate to federal agencies may use the term Senior
+  Information Security Officer or Chief Information Security Officer to denote individuals
+  filling positions with similar responsibilities to Senior Agency Information Security
+  Officers.'
+summary_source: NIST CSRC (NIST SP 800-53 Rev. 4)
+aliases:
+- ISO
 related_terms:
-- saiso
-- senior-information-security-officer-siso
 - chief-information-security-officer
-- individuals
+- saiso
 - information-security
 review_status: needs_review
 review_reasons:
@@ -31,8 +34,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/information_security_officer
 
 ## Related Terms
-- [saiso](saiso.md)
-- [senior-information-security-officer-siso](senior-information-security-officer-siso.md)
 - [chief-information-security-officer](chief-information-security-officer.md)
-- [individuals](individuals.md)
+- [saiso](saiso.md)
 - [information-security](information-security.md)

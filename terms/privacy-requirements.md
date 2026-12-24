@@ -2,19 +2,15 @@
 term: Privacy Requirements
 slug: privacy-requirements
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-53A Rev. 5), requirements of an organization,
-  information program, or system that are derived from applicable laws, Executive
-  Orders, directives, policies, standards, instructions, regulations, procedures,
-  or organizational mission and business case needs with respect to privacy.
+summary: Requirements of an organization, information program, or system that are
+  derived from applicable laws, Executive Orders, directives, policies, standards,
+  instructions, regulations, procedures, or organizational mission and business case
+  needs with respect to privacy.
+summary_source: NIST CSRC (NIST SP 800-53A Rev. 5)
 aliases: []
 related_terms:
-- information
-- backup
 - mission
 - privacy
-- information-system
-- fckms-services-protections
-- collection
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -43,10 +39,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/privacy_requirements
 
 ## Related Terms
-- [information](information.md)
-- [backup](backup.md)
 - [mission](mission.md)
 - [privacy](privacy.md)
-- [information-system](information-system.md)
-- [fckms-services-protections](fckms-services-protections.md)
-- [collection](collection.md)

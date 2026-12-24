@@ -2,14 +2,11 @@
 term: Relationship Identifier
 slug: relationship-identifier
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7693), identifying information where the value is a
-  relationship to another asset.
+summary: Identifying information where the value is a relationship to another asset.
+summary_source: NIST CSRC (NISTIR 7693)
 aliases: []
 related_terms:
 - identifying-information
-- value
-- relationship
-- asset
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,6 +21,3 @@ sources:
 
 ## Related Terms
 - [identifying-information](identifying-information.md)
-- [value](value.md)
-- [relationship](relationship.md)
-- [asset](asset.md)

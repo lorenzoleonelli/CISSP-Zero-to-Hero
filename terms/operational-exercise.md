@@ -2,16 +2,13 @@
 term: Operational Exercise
 slug: operational-exercise
 manual_locked: false
-summary: 'Per CISA, an action-based exercise where personnel rehearse reactions to
-  an incident scenario, drawing on their understanding of plans and procedures, roles,
-  and responsibilities.
-
-  Also referred to as operations-based exercise.'
+summary: An action-based exercise where personnel rehearse reactions to an incident
+  scenario, drawing on their understanding of plans and procedures, roles, and responsibilities.
+  Also referred to as operations-based exercise.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- exercise
-- incident
-- scenario
+- computer-security-incident
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,11 +18,9 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "An action-based exercise where personnel rehearse reactions to an incident scenario, drawing on their understanding of plans and procedures, roles, and responsibilities.
-Also referred to as operations-based exercise."
+> An action-based exercise where personnel rehearse reactions to an incident scenario, drawing on their understanding of plans and procedures, roles, and responsibilities.
+> Also referred to as operations-based exercise.
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [exercise](exercise.md)
-- [incident](incident.md)
-- [scenario](scenario.md)
+- [computer-security-incident](computer-security-incident.md)

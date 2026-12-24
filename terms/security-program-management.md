@@ -2,21 +2,15 @@
 term: Security Program Management
 slug: security-program-management
 manual_locked: false
-summary: 'Per CISA, in the NICE Framework, cybersecurity work where a person: Manages
-  information security (e.g., information security) implications within the organization,
-  specific program, or other area of responsibility, to include strategic, personnel,
-  infrastructure, policy enforcement, emergency planning, security awareness, and
-  other resources (e.g., the role of a Chief Information Security Officer).'
+summary: 'In the NICE Framework, cybersecurity work where a person: Manages information
+  security (e.g., information security) implications within the organization, specific
+  program, or other area of responsibility, to include strategic, personnel, infrastructure,
+  policy enforcement, emergency planning, security awareness, and…'
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - cybersecurity
-- person
 - information-security
-- specific
-- policy
-- negative-control-security
-- awareness
-- chief-information-security-officer
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -31,10 +25,4 @@ sources:
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [person](person.md)
 - [information-security](information-security.md)
-- [specific](specific.md)
-- [policy](policy.md)
-- [negative-control-security](negative-control-security.md)
-- [awareness](awareness.md)
-- [chief-information-security-officer](chief-information-security-officer.md)

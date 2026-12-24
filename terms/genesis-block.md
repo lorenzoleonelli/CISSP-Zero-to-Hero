@@ -2,16 +2,12 @@
 term: Genesis block
 slug: genesis-block
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8202), the first block of a blockchain network; it
-  records the initial state of the system.
+summary: The first block of a blockchain network; it records the initial state of
+  the system.
+summary_source: NIST CSRC (NISTIR 8202)
 aliases: []
 related_terms:
-- first
-- block
 - blockchain-network
-- records
-- state
-- backup
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,9 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/genesis_block
 
 ## Related Terms
-- [first](first.md)
-- [block](block.md)
 - [blockchain-network](blockchain-network.md)
-- [records](records.md)
-- [state](state.md)
-- [backup](backup.md)

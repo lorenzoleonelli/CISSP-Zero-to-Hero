@@ -2,20 +2,15 @@
 term: authentication protocol
 slug: authentication-protocol
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4), a defined sequence of messages between
-  a claimant and a verifier that demonstrates that the claimant has possession and
-  control of one or more valid authenticators to establish their identity and, optionally,
-  demonstrates that the claimant is communicating with the intended verifier.
+summary: A defined sequence of messages between a claimant and a verifier that demonstrates
+  that the claimant has possession and control of one or more valid authenticators
+  to establish their identity and, optionally, demonstrates that the claimant is communicating
+  with the intended verifier.
+summary_source: NIST CSRC (NIST SP 800-63-4)
 aliases: []
 related_terms:
-- sequence
-- claimant
-- verifier
 - possession
 - identity
-- token
-- message
-- process
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -58,11 +53,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/authentication_protocol
 
 ## Related Terms
-- [sequence](sequence.md)
-- [claimant](claimant.md)
-- [verifier](verifier.md)
 - [possession](possession.md)
 - [identity](identity.md)
-- [token](token.md)
-- [message](message.md)
-- [process](process.md)

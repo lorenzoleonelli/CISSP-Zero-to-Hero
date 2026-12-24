@@ -2,14 +2,13 @@
 term: Risk Assessment Methodology
 slug: risk-assessment-methodology
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-30 Rev. 1), a risk assessment process, together
-  with a risk model, assessment approach, and analysis approach.
+summary: A risk assessment process, together with a risk model, assessment approach,
+  and analysis approach.
+summary_source: NIST CSRC (NIST SP 800-30 Rev. 1)
 aliases: []
 related_terms:
-- risk-assessment
-- process
+- ra
 - risk-model
-- approach
 - analysis-approach
 review_status: sourced_draft
 review_reasons: []
@@ -24,8 +23,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/risk_assessment_methodology
 
 ## Related Terms
-- [risk-assessment](risk-assessment.md)
-- [process](process.md)
+- [ra](ra.md)
 - [risk-model](risk-model.md)
-- [approach](approach.md)
 - [analysis-approach](analysis-approach.md)

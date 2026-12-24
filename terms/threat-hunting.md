@@ -2,16 +2,14 @@
 term: Threat Hunting
 slug: threat-hunting
 manual_locked: false
-summary: Per Huntress, proactively searching across various telemetry for threats
-  is referred to as threat hunting. This involves analyzing system logs, network traffic,
-  and other data sources to uncover malicious activity that may have evaded existing
-  security controls.
+summary: Proactively searching across various telemetry for threats is referred to
+  as threat hunting. This involves analyzing system logs, network traffic, and other
+  data sources to uncover malicious activity that may have evaded existing security
+  controls.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
-- telemetry
-- backup
 - network-traffic
-- activity
 - security-controls
 review_status: sourced_draft
 review_reasons: []
@@ -26,8 +24,5 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [telemetry](telemetry.md)
-- [backup](backup.md)
 - [network-traffic](network-traffic.md)
-- [activity](activity.md)
 - [security-controls](security-controls.md)

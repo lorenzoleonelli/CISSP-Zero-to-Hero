@@ -2,13 +2,13 @@
 term: Geometric Random Variable
 slug: geometric-random-variable
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-22 Rev. 1a), a random variable that takes the
-  value k, a non-negative integer with probability pk(1-p). The random variable x
-  is the number of successes before a failure in an infinite series of Bernoulli trials.
+summary: A random variable that takes the value k, a non-negative integer with probability
+  pk(1-p). The random variable x is the number of successes before a failure in an
+  infinite series of Bernoulli trials.
+summary_source: NIST CSRC (NIST SP 800-22 Rev. 1a)
 aliases: []
 related_terms:
 - random-variable
-- value
 - failure
 review_status: sourced_draft
 review_reasons: []
@@ -24,5 +24,4 @@ sources:
 
 ## Related Terms
 - [random-variable](random-variable.md)
-- [value](value.md)
 - [failure](failure.md)

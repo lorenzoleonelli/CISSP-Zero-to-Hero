@@ -2,11 +2,11 @@
 term: Threat Vector
 slug: threat-vector
 manual_locked: false
-summary: Per SANS, the method a threat uses to get to the target.
+summary: The method a threat uses to get to the target.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - threat
-- target
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,4 +21,3 @@ sources:
 
 ## Related Terms
 - [threat](threat.md)
-- [target](target.md)

@@ -2,13 +2,12 @@
 term: stage
 slug: stage
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1), period within
-  the life cycle of an entity that relates to the state of its description or realization.
+summary: Period within the life cycle of an entity that relates to the state of its
+  description or realization.
+summary_source: NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
 aliases: []
 related_terms:
 - life-cycle
-- entity
-- state
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,5 +22,3 @@ sources:
 
 ## Related Terms
 - [life-cycle](life-cycle.md)
-- [entity](entity.md)
-- [state](state.md)

@@ -2,15 +2,14 @@
 term: key distribution
 slug: key-distribution
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a process that delivers
-  a cryptographic key from the location where it is generated to the locations where
-  it is used in a cryptographic algorithm. (See: key establishment, key management.).'
+summary: 'A process that delivers a cryptographic key from the location where it is
+  generated to the locations where it is used in a cryptographic algorithm. (See:
+  key establishment, key management.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - key-establishment
 - key-management
-- reference
-- process
 - cryptographic-key
 - cryptographic-algorithm
 review_status: sourced_draft
@@ -28,7 +27,5 @@ sources:
 ## Related Terms
 - [key-establishment](key-establishment.md)
 - [key-management](key-management.md)
-- [reference](reference.md)
-- [process](process.md)
 - [cryptographic-key](cryptographic-key.md)
 - [cryptographic-algorithm](cryptographic-algorithm.md)

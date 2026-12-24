@@ -2,15 +2,13 @@
 term: Access control system
 slug: access-control-system
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), a set of procedures and/or processes, normally
-  automated, which allows access to a controlled area or to information to be controlled,
-  in accordance with pre-established policies and rules.
+summary: A set of procedures and/or processes, normally automated, which allows access
+  to a controlled area or to information to be controlled, in accordance with pre-established
+  policies and rules.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
-- key-transport-automated
-- access
 - controlled-area
-- information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +22,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/access_control_system
 
 ## Related Terms
-- [key-transport-automated](key-transport-automated.md)
-- [access](access.md)
 - [controlled-area](controlled-area.md)
-- [information](information.md)

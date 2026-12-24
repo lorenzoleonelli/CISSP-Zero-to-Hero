@@ -2,15 +2,14 @@
 term: IoT device
 slug: iot-device
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8425), devices that have at least one transducer (sensor
-  or actuator) for interacting directly with the physical world and at least one network
-  interface (e.g., Ethernet, Wi-Fi, Bluetooth) for interfacing with the digital world.
+summary: Devices that have at least one transducer (sensor or actuator) for interacting
+  directly with the physical world and at least one network interface (e.g., Ethernet,
+  Wi-Fi, Bluetooth) for interfacing with the digital world.
+summary_source: NIST CSRC (NISTIR 8425)
 aliases: []
 related_terms:
 - network-interface
 - ethernet
-- wi-fi
-- bluetooth
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,5 +25,3 @@ sources:
 ## Related Terms
 - [network-interface](network-interface.md)
 - [ethernet](ethernet.md)
-- [wi-fi](wi-fi.md)
-- [bluetooth](bluetooth.md)

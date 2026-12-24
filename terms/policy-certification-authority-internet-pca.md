@@ -2,21 +2,20 @@
 term: policy certification authority (Internet PCA)
 slug: policy-certification-authority-internet-pca
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), an X.509-compliant
-  CA at the second level of the Internet certification hierarchy, under the IPRA.
-  Each PCA operates under its published security policy (see: certificate policy,
-  CPS) and within constraints established by the IPRA for all PCAs. [R1422]. (See:
-  policy creation authority.).'
+summary: 'An X.509-compliant CA at the second level of the Internet certification
+  hierarchy, under the IPRA. Each PCA operates under its published security policy
+  (see: certificate policy, CPS) and within constraints established by the IPRA for
+  all PCAs. [R1422]. (See: policy creation authority.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - certificate-policy
 - cps
-- reference
-- x-509
-- internet
 - certification-hierarchy
 - security-policy
-- constraints
+- internet-policy-registration-authority-ipra
+- pca
+- certification-practice-statement-cps
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -32,9 +31,8 @@ sources:
 ## Related Terms
 - [certificate-policy](certificate-policy.md)
 - [cps](cps.md)
-- [reference](reference.md)
-- [x-509](x-509.md)
-- [internet](internet.md)
 - [certification-hierarchy](certification-hierarchy.md)
 - [security-policy](security-policy.md)
-- [constraints](constraints.md)
+- [internet-policy-registration-authority-ipra](internet-policy-registration-authority-ipra.md)
+- [pca](pca.md)
+- [certification-practice-statement-cps](certification-practice-statement-cps.md)

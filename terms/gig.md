@@ -2,17 +2,18 @@
 term: GIG
 slug: gig
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Other / Non-security term), see: Global Information Grid.'
+summary: '/U.S. DoD/ The GIG is "a globally interconnected, end-to-end set of information
+  capabilities, associated processes and personnel for collecting, processing, storing,
+  disseminating, and managing information on demand to war fighters, policy makers,
+  and support personnel." [IATF] Usage: Formerly referred to as the DII.'
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases:
 - Global Information Grid (GIG)
 - Global Information Grid
 related_terms:
 - global-information-grid
-- negative-control-security
-- information
-- processing
-- policy
-- support
+- iatf
+- defense-information-infrastructure-dii
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -35,8 +36,5 @@ sources:
 
 ## Related Terms
 - [global-information-grid](global-information-grid.md)
-- [negative-control-security](negative-control-security.md)
-- [information](information.md)
-- [processing](processing.md)
-- [policy](policy.md)
-- [support](support.md)
+- [iatf](iatf.md)
+- [defense-information-infrastructure-dii](defense-information-infrastructure-dii.md)

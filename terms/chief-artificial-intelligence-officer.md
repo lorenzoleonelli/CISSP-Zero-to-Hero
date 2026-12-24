@@ -2,12 +2,13 @@
 term: Chief Artificial Intelligence Officer
 slug: chief-artificial-intelligence-officer
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-50r1), a senior executive responsible for coordinating
-  their agency’s use of artificial intelligence (AI), promoting AI innovation in their
-  agency, and managing risks from their agency’s use of AI.
+summary: A senior executive responsible for coordinating their agency’s use of artificial
+  intelligence (AI), promoting AI innovation in their agency, and managing risks from
+  their agency’s use of AI.
+summary_source: NIST CSRC (NIST SP 800-50r1)
 aliases: []
 related_terms:
-- artificial-intelligence
+- ai
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,4 +22,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/chief_ai_officer
 
 ## Related Terms
-- [artificial-intelligence](artificial-intelligence.md)
+- [ai](ai.md)

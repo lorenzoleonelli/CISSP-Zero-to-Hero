@@ -2,18 +2,16 @@
 term: Webmaster
 slug: webmaster
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-44 Version 2), a person responsible for the implementation
-  of a Web site. Webmasters must be proficient in HTML and one or more scripting and
-  interface languages, such as JavaScript and Perl. They may or may not be responsible
-  for the underlying server, which is traditionally the responsibility of the Web
-  administrator (see above).
+summary: A person responsible for the implementation of a Web site. Webmasters must
+  be proficient in HTML and one or more scripting and interface languages, such as
+  JavaScript and Perl. They may or may not be responsible for the underlying server,
+  which is traditionally the responsibility of the Web administrator (see above).
+summary_source: NIST CSRC (NIST SP 800-44 Version 2)
 aliases: []
 related_terms:
-- person
-- implementation
-- interface
 - server
 - administrator
+- hypertext-markup-language-html
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,8 +25,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/webmaster
 
 ## Related Terms
-- [person](person.md)
-- [implementation](implementation.md)
-- [interface](interface.md)
 - [server](server.md)
 - [administrator](administrator.md)
+- [hypertext-markup-language-html](hypertext-markup-language-html.md)

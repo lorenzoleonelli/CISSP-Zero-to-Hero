@@ -2,9 +2,9 @@
 term: Aperiodic Templates Test
 slug: aperiodic-templates-test
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 6390, NISTIR 6483), the purpose of this test is to
-  reject sequences that exhibit too many occurrences of a given non-periodic (aperiodic)
-  pattern.
+summary: The purpose of this test is to reject sequences that exhibit too many occurrences
+  of a given non-periodic (aperiodic) pattern.
+summary_source: NIST CSRC (NISTIR 6390, NISTIR 6483)
 aliases: []
 related_terms: []
 review_status: sourced_draft

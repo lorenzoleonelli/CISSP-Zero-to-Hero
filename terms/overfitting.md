@@ -2,14 +2,12 @@
 term: Overfitting
 slug: overfitting
 manual_locked: false
-summary: Per CISA, an undesirable machine learning behavior that occurs when the machine
-  learning model gives accurate predictions for training data but not for new data.
+summary: An undesirable machine learning behavior that occurs when the machine learning
+  model gives accurate predictions for training data but not for new data
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - machine-learning
-- behavior
-- model
-- training
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,6 +22,3 @@ sources:
 
 ## Related Terms
 - [machine-learning](machine-learning.md)
-- [behavior](behavior.md)
-- [model](model.md)
-- [training](training.md)

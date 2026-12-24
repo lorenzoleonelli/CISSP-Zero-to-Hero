@@ -2,8 +2,9 @@
 term: Computer Worm
 slug: computer-worm
 manual_locked: false
-summary: Per Huntress, a computer worm is a standalone malware program that can replicate
-  itself and spread across networks without needing any input from you.
+summary: A computer worm is a standalone malware program that can replicate itself
+  and spread across networks without needing any input from you.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - malware

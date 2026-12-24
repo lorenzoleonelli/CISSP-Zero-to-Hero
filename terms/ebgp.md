@@ -2,12 +2,12 @@
 term: eBGP
 slug: ebgp
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-54), a BGP operation communicating routing information
-  between two or more ASes.
-aliases: []
+summary: A BGP operation communicating routing information between two or more ASes.
+summary_source: NIST CSRC (NIST SP 800-54)
+aliases:
+- Exterior Border Gateway Protocol
 related_terms:
-- operation
-- information
+- border-gateway-protocol-bgp
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,5 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/ebgp
 
 ## Related Terms
-- [operation](operation.md)
-- [information](information.md)
+- [border-gateway-protocol-bgp](border-gateway-protocol-bgp.md)

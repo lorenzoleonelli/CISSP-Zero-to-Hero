@@ -2,21 +2,14 @@
 term: Fresh
 slug: fresh
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-38D), for a newly generated key, the property
-  of being unequal to any previously used key. Per IETF RFC 4949 (Informational /
-  Cross-reference), recently generated; not replayed from some earlier interaction
-  of the protocol. Usage: Describes data contained in a PDU that is received and processed
-  for the first time. (See: liveness, nonce, replay attack.).'
+summary: For a newly generated key, the property of being unequal to any previously
+  used key.
+summary_source: NIST CSRC (NIST SP 800-38D)
 aliases: []
 related_terms:
 - liveness
 - nonce
 - replay-attack
-- reference
-- protocol
-- first
-- keying-material
-- application
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -55,15 +48,12 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/fresh
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "Recently generated; not replayed from some earlier interaction of the protocol. Usage: Describes data contained in a PDU that is received and processed for the first time. (See: liveness, nonce, replay attack.)"
+> Recently generated; not replayed from some earlier interaction of the protocol.
+>
+> Usage: Describes data contained in a PDU that is received and processed for the first time. (See: liveness, nonce, replay attack.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [liveness](liveness.md)
 - [nonce](nonce.md)
 - [replay-attack](replay-attack.md)
-- [reference](reference.md)
-- [protocol](protocol.md)
-- [first](first.md)
-- [keying-material](keying-material.md)
-- [application](application.md)

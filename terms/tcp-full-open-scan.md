@@ -2,11 +2,13 @@
 term: TCP Full Open Scan
 slug: tcp-full-open-scan
 manual_locked: false
-summary: Per SANS, tCP Full Open scans check each port by performing a full three-way
-  handshake on each port to determine if it was open.
+summary: TCP Full Open scans check each port by performing a full three-way handshake
+  on each port to determine if it was open.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - handshake
+- transmission-control-protocol-tcp
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,3 +23,4 @@ sources:
 
 ## Related Terms
 - [handshake](handshake.md)
+- [transmission-control-protocol-tcp](transmission-control-protocol-tcp.md)

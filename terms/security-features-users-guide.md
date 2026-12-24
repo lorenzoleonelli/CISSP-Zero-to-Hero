@@ -2,14 +2,12 @@
 term: Security Features Users Guide
 slug: security-features-users-guide
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015), guide or manual explaining how the security
-  mechanisms in a specific system work.
-aliases: []
-related_terms:
-- negative-control-security
-- mechanisms
-- specific
-- backup
+summary: Guide or manual explaining how the security mechanisms in a specific system
+  work.
+summary_source: NIST CSRC (CNSSI 4009-2015)
+aliases:
+- SFUG
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,9 +19,3 @@ sources:
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
 > "Guide or manual explaining how the security mechanisms in a specific system work."
 > Link: https://csrc.nist.gov/glossary/term/security_features_users_guide
-
-## Related Terms
-- [negative-control-security](negative-control-security.md)
-- [mechanisms](mechanisms.md)
-- [specific](specific.md)
-- [backup](backup.md)

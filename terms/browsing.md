@@ -2,14 +2,14 @@
 term: browsing
 slug: browsing
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), act of searching through
-  information system storage or active content to locate or acquire information, without
-  necessarily knowing the existence or format of information being sought.
+summary: Act of searching through information system storage or active content to
+  locate or acquire information, without necessarily knowing the existence or format
+  of information being sought.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
 - information-system
 - active-content
-- information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,4 +25,3 @@ sources:
 ## Related Terms
 - [information-system](information-system.md)
 - [active-content](active-content.md)
-- [information](information.md)

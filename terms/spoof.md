@@ -2,18 +2,12 @@
 term: Spoof
 slug: spoof
 manual_locked: false
-summary: 'Per SANS, attempt by an unauthorized entity to gain access to a system by
-  posing as an authorized user. Per IETF RFC 4949 (Informational / Cross-reference),
-  /threat action/ See: secondary definition under "masquerade".'
+summary: Attempt by an unauthorized entity to gain access to a system by posing as
+  an authorized user.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
-- entity
-- access
-- backup
 - authorized-user
-- reference
-- threat-action
-- masquerade
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -35,10 +29,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [entity](entity.md)
-- [access](access.md)
-- [backup](backup.md)
 - [authorized-user](authorized-user.md)
-- [reference](reference.md)
-- [threat-action](threat-action.md)
-- [masquerade](masquerade.md)

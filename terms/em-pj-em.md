@@ -2,11 +2,11 @@
 term: <em>Pj</em>
 slug: em-pj-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38A), the jth plaintext block.
+summary: The jth plaintext block.
+summary_source: NIST CSRC (NIST SP 800-38A)
 aliases: []
 related_terms:
 - plaintext
-- block
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,4 +21,3 @@ sources:
 
 ## Related Terms
 - [plaintext](plaintext.md)
-- [block](block.md)

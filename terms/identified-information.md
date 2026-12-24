@@ -2,11 +2,10 @@
 term: identified information
 slug: identified-information
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8053), information that explicitly identifies an individual.
+summary: information that explicitly identifies an individual
+summary_source: NIST CSRC (NISTIR 8053)
 aliases: []
-related_terms:
-- information
-- individual
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,7 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8053)
 > "information that explicitly identifies an individual"
 > Link: https://csrc.nist.gov/glossary/term/identified_information
-
-## Related Terms
-- [information](information.md)
-- [individual](individual.md)

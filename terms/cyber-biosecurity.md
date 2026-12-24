@@ -2,14 +2,13 @@
 term: Cyber-Biosecurity
 slug: cyber-biosecurity
 manual_locked: false
-summary: Per CISA, an emerging field that addresses the intersection of cybersecurity
-  and biosecurity, focusing on protecting biological data, processes, and systems
-  from cyber threats and malicious activities.
+summary: An emerging field that addresses the intersection of cybersecurity and biosecurity,
+  focusing on protecting biological data, processes, and systems from cyber threats
+  and malicious activities
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - cybersecurity
-- cyber
-- activities
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,5 +23,3 @@ sources:
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [cyber](cyber.md)
-- [activities](activities.md)

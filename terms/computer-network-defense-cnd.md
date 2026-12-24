@@ -2,23 +2,19 @@
 term: computer network defense (CND)
 slug: computer-network-defense-cnd
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), actions taken within protected
-  cyberspace to defeat specific threats that have breached or are threatening to breach
-  cyberspace security measures and include actions to detect, characterize, counter,
-  and mitigate threats, including malware or the unauthorized activities of users,
-  and to restore the system to a secure configuration.
+summary: Actions taken within protected cyberspace to defeat specific threats that
+  have breached or are threatening to breach cyberspace security measures and include
+  actions to detect, characterize, counter, and mitigate threats, including malware
+  or the unauthorized activities of users, and to restore the system to a secure…
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases:
 - computer network defense
 - CND
+- cyberspace defense
 related_terms:
-- specific
-- breach
-- negative-control-security
-- measures
 - counter
-- mitigate
 - malware
-- activities
+- restore
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -40,11 +36,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/computer_network_defense
 
 ## Related Terms
-- [specific](specific.md)
-- [breach](breach.md)
-- [negative-control-security](negative-control-security.md)
-- [measures](measures.md)
 - [counter](counter.md)
-- [mitigate](mitigate.md)
 - [malware](malware.md)
-- [activities](activities.md)
+- [restore](restore.md)

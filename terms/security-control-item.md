@@ -2,14 +2,14 @@
 term: Security Control Item
 slug: security-control-item
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8011 Vol. 1), see Security Control Item.
-aliases: []
+summary: All or part of a SP 800-53 security control requirement, expressed as a statement
+  for implementation and assessment. Both controls and control enhancements are treated
+  as control items.
+summary_source: NIST CSRC (NISTIR 8011 Vol. 1)
+aliases:
+- Control Item
 related_terms:
 - security-control
-- implementation
-- controls
-- negative-control-security
-- control-enhancement
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -32,7 +32,3 @@ sources:
 
 ## Related Terms
 - [security-control](security-control.md)
-- [implementation](implementation.md)
-- [controls](controls.md)
-- [negative-control-security](negative-control-security.md)
-- [control-enhancement](control-enhancement.md)

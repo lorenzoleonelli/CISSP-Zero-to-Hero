@@ -2,8 +2,9 @@
 term: Forward Proxy
 slug: forward-proxy
 manual_locked: false
-summary: Per SANS, forward Proxies are designed to be the server through which all
-  requests are made.
+summary: Forward Proxies are designed to be the server through which all requests
+  are made.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - server

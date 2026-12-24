@@ -2,12 +2,12 @@
 term: Doxware
 slug: doxware
 manual_locked: false
-summary: Per Huntress, a type of ransomware that threatens to release sensitive data
-  if the ransom is not paid.
+summary: A type of ransomware that threatens to release sensitive data if the ransom
+  is not paid.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - ransomware
-- release
 - sensitive
 review_status: sourced_draft
 review_reasons: []
@@ -23,5 +23,4 @@ sources:
 
 ## Related Terms
 - [ransomware](ransomware.md)
-- [release](release.md)
 - [sensitive](sensitive.md)

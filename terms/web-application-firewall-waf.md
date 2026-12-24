@@ -2,16 +2,15 @@
 term: Web Application Firewall (WAF)
 slug: web-application-firewall-waf
 manual_locked: false
-summary: Per Huntress, web Application Firewall (WAF) is a tool that helps protect
-  web-based applications, mobile apps, and APIs from cyber attacks by filtering and
-  monitoring HTTP traffic between them and the Internet.
+summary: Web Application Firewall (WAF) is a tool that helps protect web-based applications,
+  mobile apps, and APIs from cyber attacks by filtering and monitoring HTTP traffic
+  between them and the Internet.
+summary_source: Huntress Cybersecurity 101
 aliases:
 - Web Application Firewall
 - WAF
 related_terms:
-- cyber
-- monitoring
-- internet
+- hypertext-transfer-protocol-http
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,6 +24,4 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [cyber](cyber.md)
-- [monitoring](monitoring.md)
-- [internet](internet.md)
+- [hypertext-transfer-protocol-http](hypertext-transfer-protocol-http.md)

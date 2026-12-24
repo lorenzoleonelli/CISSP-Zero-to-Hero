@@ -2,8 +2,9 @@
 term: Pending transaction pool
 slug: pending-transaction-pool
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8202), a distributed queue where candidate transactions
-  wait until they are added to the blockchain. Also known as memory pool, or mempool.
+summary: A distributed queue where candidate transactions wait until they are added
+  to the blockchain. Also known as memory pool, or mempool.
+summary_source: NIST CSRC (NISTIR 8202)
 aliases: []
 related_terms:
 - blockchain

@@ -2,7 +2,8 @@
 term: profile
 slug: profile
 manual_locked: false
-summary: 'Per IETF RFC 4949, see: certificate profile, protection profile.'
+summary: Reference entry for profile.
+summary_source: ''
 aliases: []
 related_terms:
 - certificate-profile

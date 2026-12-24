@@ -2,12 +2,11 @@
 term: theft
 slug: theft
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), /threat action/ See:
-  secondary definitions under "interception" and "misappropriation".'
+summary: '/threat action/ See: secondary definitions under "interception" and "misappropriation".'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - misappropriation
-- reference
 - threat-action
 - interception
 review_status: sourced_draft
@@ -24,6 +23,5 @@ sources:
 
 ## Related Terms
 - [misappropriation](misappropriation.md)
-- [reference](reference.md)
 - [threat-action](threat-action.md)
 - [interception](interception.md)

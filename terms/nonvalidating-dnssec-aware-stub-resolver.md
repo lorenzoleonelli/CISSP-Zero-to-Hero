@@ -2,20 +2,12 @@
 term: Nonvalidating DNSSEC-Aware Stub Resolver
 slug: nonvalidating-dnssec-aware-stub-resolver
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-81-2), a DNSSEC-aware stub resolver that trusts
-  one or more DNSSEC-aware recursive name servers to perform most of the tasks discussed
-  in this document set on its behalf. In particular, a nonvalidating DNSSEC-aware
-  stub resolver is an entity that sends DNS queries, receives DNS responses, and is
-  capable of establishing an appropriately secured channel to a DNSSEC-aware recursive
-  name server that will provide these services on behalf of the DNSSEC-aware stub
-  resolver. See also “DNSSEC-aware stub resolver” and “validating DNSSEC-aware stub
-  resolver.”.
+summary: A DNSSEC-aware stub resolver that trusts one or more DNSSEC-aware recursive
+  name servers to perform most of the tasks discussed in this document set on its
+  behalf.
+summary_source: NIST CSRC (NIST SP 800-81-2)
 aliases: []
-related_terms:
-- resolver
-- entity
-- channel
-- server
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,9 +19,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-81-2)
 > "A DNSSEC-aware stub resolver that trusts one or more DNSSEC-aware recursive name servers to perform most of the tasks discussed in this document set on its behalf. In particular, a nonvalidating DNSSEC-aware stub resolver is an entity that sends DNS queries, receives DNS responses, and is capable of establishing an appropriately secured channel to a DNSSEC-aware recursive name server that will provide these services on behalf of the DNSSEC-aware stub resolver. See also “DNSSEC-aware stub resolver” and “validating DNSSEC-aware stub resolver.”"
 > Link: https://csrc.nist.gov/glossary/term/nonvalidating_dnssec_aware_stub_resolver
-
-## Related Terms
-- [resolver](resolver.md)
-- [entity](entity.md)
-- [channel](channel.md)
-- [server](server.md)

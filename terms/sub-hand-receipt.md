@@ -2,14 +2,13 @@
 term: sub-hand receipt
 slug: sub-hand-receipt
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), the hand receipt of COMSEC
-  material to authorized individuals by persons to whom the material has already been
-  hand receipted.
+summary: The hand receipt of COMSEC material to authorized individuals by persons
+  to whom the material has already been hand receipted.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
 - comsec-material
-- authorized
-- individuals
+- administrative-incident-comsec
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,5 +23,4 @@ sources:
 
 ## Related Terms
 - [comsec-material](comsec-material.md)
-- [authorized](authorized.md)
-- [individuals](individuals.md)
+- [administrative-incident-comsec](administrative-incident-comsec.md)

@@ -2,11 +2,10 @@
 term: Impact
 slug: impact
 manual_locked: false
-summary: Per CISA, the measurable effects of any operation or attach on an information
-  system.
+summary: The measurable effects of any operation or attach on an information system.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- operation
 - information-system
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +20,4 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [operation](operation.md)
 - [information-system](information-system.md)

@@ -2,18 +2,18 @@
 term: IR
 slug: ir
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-61r3), the remediation or mitigation of violations
-  of security policies and recommended practices.
-aliases: []
+summary: The remediation or mitigation of violations of security policies and recommended
+  practices.
+summary_source: NIST CSRC (NIST SP 800-61r3)
+aliases:
+- Identity Root
+- incident response
+- Informative Reference
+- Interagency Report
+- Internal Report
 related_terms:
-- mitigation
-- negative-control-security
 - incident-handling
-- specific
-- critical-infrastructure
-- reference
-- data-security
-- category
+- mitigation
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -56,11 +56,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/ir
 
 ## Related Terms
-- [mitigation](mitigation.md)
-- [negative-control-security](negative-control-security.md)
 - [incident-handling](incident-handling.md)
-- [specific](specific.md)
-- [critical-infrastructure](critical-infrastructure.md)
-- [reference](reference.md)
-- [data-security](data-security.md)
-- [category](category.md)
+- [mitigation](mitigation.md)

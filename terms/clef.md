@@ -2,15 +2,16 @@
 term: CLEF
 slug: clef
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), see: commercially licensed
-  evaluation facility.'
+summary: 'An organization that has official approval to evaluate the security of products
+  and systems under the Common Criteria, ITSEC, or some other standard. (Compare:
+  KLIF.)'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases:
 - commercially licensed evaluation facility (CLEF)
 - commercially licensed evaluation facility
 related_terms:
 - key-loading-and-initialization-facility-klif
-- negative-control-security
-- common-criteria
+- cc
 - information-technology-security-evaluation-criteria-itsec
 review_status: needs_review
 review_reasons:
@@ -34,6 +35,5 @@ sources:
 
 ## Related Terms
 - [key-loading-and-initialization-facility-klif](key-loading-and-initialization-facility-klif.md)
-- [negative-control-security](negative-control-security.md)
-- [common-criteria](common-criteria.md)
+- [cc](cc.md)
 - [information-technology-security-evaluation-criteria-itsec](information-technology-security-evaluation-criteria-itsec.md)

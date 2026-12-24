@@ -2,13 +2,12 @@
 term: Bit Length
 slug: bit-length
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56C Rev. 2), the number of bits in a bit string
-  (e.g., the bit length of the string 0110010101000011 is sixteen bits). The bit length
-  of the empty (i.e., null) string is zero.
+summary: The number of bits in a bit string (e.g., the bit length of the string 0110010101000011
+  is sixteen bits). The bit length of the empty (i.e., null) string is zero.
+summary_source: NIST CSRC (NIST SP 800-56C Rev. 2)
 aliases: []
 related_terms:
 - bit-string
-- string
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -45,4 +44,3 @@ sources:
 
 ## Related Terms
 - [bit-string](bit-string.md)
-- [string](string.md)

@@ -2,17 +2,15 @@
 term: assignment operation
 slug: assignment-operation
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-53A Rev. 5), see organization-defined parameters&nbsp;and
-  selection operation.
+summary: A control parameter that allows an organization to assign a specific, organization-defined
+  value to the control or control enhancement (e.g., assigning a list of roles to
+  be notified or a value for the frequency of testing).
+summary_source: NIST CSRC (NIST SP 800-53 Rev. 5, NIST SP 800-53B, NIST SP 800-53A
+  Rev. 5)
 aliases: []
 related_terms:
-- selection-operation
 - control-parameter
-- specific
-- value
 - control-enhancement
-- frequency
-- testing
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -41,10 +39,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/assignment_operation
 
 ## Related Terms
-- [selection-operation](selection-operation.md)
 - [control-parameter](control-parameter.md)
-- [specific](specific.md)
-- [value](value.md)
 - [control-enhancement](control-enhancement.md)
-- [frequency](frequency.md)
-- [testing](testing.md)

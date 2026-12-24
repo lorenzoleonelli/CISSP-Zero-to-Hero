@@ -2,16 +2,13 @@
 term: <em>TMacTagBits(X)</em>
 slug: em-tmactagbits-x-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2), a truncation function that outputs
-  the most significant (i.e., leftmost) MacTagBits bits of the input string, X, when
-  the bit length of X is greater than MacTagBits; otherwise, the function outputs
-  X. For example, T2(1011) = 10, T3(1011) = 101, and T4(1011) = 1011.
+summary: A truncation function that outputs the most significant (i.e., leftmost)
+  MacTagBits bits of the input string, X, when the bit length of X is greater than
+  MacTagBits; otherwise, the function outputs X. For example, T2(1011) = 10, T3(1011)
+  = 101, and T4(1011) = 1011.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2)
 aliases: []
 related_terms:
-- truncation
-- communicate-p-function
-- mactagbits
-- string
 - bit-length
 review_status: needs_review
 review_reasons:
@@ -34,8 +31,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/tmactagbits_x
 
 ## Related Terms
-- [truncation](truncation.md)
-- [communicate-p-function](communicate-p-function.md)
-- [mactagbits](mactagbits.md)
-- [string](string.md)
 - [bit-length](bit-length.md)

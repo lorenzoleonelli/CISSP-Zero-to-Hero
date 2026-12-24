@@ -2,11 +2,18 @@
 term: CSM
 slug: csm
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8011 Vol. 1), see Capability, Configuration Settings
-  Management.
-aliases: []
+summary: An ISCM capability that identifies configuration settings (Common Configuration
+  Enumerations [CCEs]) on devices that are likely to be used by attackers to compromise
+  a device and use it as a platform from which to extend compromise to the network.
+summary_source: 'via Capability, Configuration Settings Management: NIST CSRC (NISTIR
+  8011 Vol. 1)'
+aliases:
+- Configuration Settings Management
 related_terms:
 - capability-configuration-settings-management
+- capability-iscm
+- compromise
+- information-security-continuous-monitoring-iscm
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,3 +28,6 @@ sources:
 
 ## Related Terms
 - [capability-configuration-settings-management](capability-configuration-settings-management.md)
+- [capability-iscm](capability-iscm.md)
+- [compromise](compromise.md)
+- [information-security-continuous-monitoring-iscm](information-security-continuous-monitoring-iscm.md)

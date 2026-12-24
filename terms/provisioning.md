@@ -2,16 +2,14 @@
 term: provisioning
 slug: provisioning
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8350), the process of the network onboarding component
-  providing onboarding credentials to an IoT device [in the context of network-layer
-  onboarding].
+summary: The process of the network onboarding component providing onboarding credentials
+  to an IoT device [in the context of network-layer onboarding].
+summary_source: NIST CSRC (NIST IR 8350)
 aliases: []
 related_terms:
-- process
 - network-onboarding-component
 - onboarding-credentials
 - iot-device
-- context
 - network-layer-onboarding
 review_status: sourced_draft
 review_reasons: []
@@ -26,9 +24,7 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/provisioning
 
 ## Related Terms
-- [process](process.md)
 - [network-onboarding-component](network-onboarding-component.md)
 - [onboarding-credentials](onboarding-credentials.md)
 - [iot-device](iot-device.md)
-- [context](context.md)
 - [network-layer-onboarding](network-layer-onboarding.md)

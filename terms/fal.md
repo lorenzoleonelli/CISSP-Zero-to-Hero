@@ -2,20 +2,16 @@
 term: FAL
 slug: fal
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-17b), a category describing the assertion protocol
-  used by the federation to communicate authentication and attribute information (if
-  applicable) to a relying party.
+summary: A category describing the assertion protocol used by the federation to communicate
+  authentication and attribute information (if applicable) to a relying party.
+summary_source: NIST CSRC (NIST SP 1800-17b)
 aliases:
-- Federation Assurance Level (FAL)
 - Federation Assurance Level
+- Federation Assurance Level (FAL)
 related_terms:
 - category
-- assertion
-- protocol
-- federation
 - authentication
 - attribute
-- information
 - relying-party
 review_status: needs_review
 review_reasons:
@@ -60,10 +56,6 @@ sources:
 
 ## Related Terms
 - [category](category.md)
-- [assertion](assertion.md)
-- [protocol](protocol.md)
-- [federation](federation.md)
 - [authentication](authentication.md)
 - [attribute](attribute.md)
-- [information](information.md)
 - [relying-party](relying-party.md)

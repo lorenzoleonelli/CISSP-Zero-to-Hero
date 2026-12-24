@@ -2,13 +2,11 @@
 term: Context
 slug: context
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8062), the circumstances surrounding the system's processing
-  of PII.
+summary: The circumstances surrounding the system's processing of PII.
+summary_source: NIST CSRC (NISTIR 8062)
 aliases: []
 related_terms:
-- backup
-- processing
-- environment
+- personal-identifying-information-personally-identifiable-information-pii
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -30,6 +28,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/context
 
 ## Related Terms
-- [backup](backup.md)
-- [processing](processing.md)
-- [environment](environment.md)
+- [personal-identifying-information-personally-identifiable-information-pii](personal-identifying-information-personally-identifiable-information-pii.md)

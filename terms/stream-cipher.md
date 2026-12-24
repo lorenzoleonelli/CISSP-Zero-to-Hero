@@ -2,22 +2,13 @@
 term: Stream Cipher
 slug: stream-cipher
 manual_locked: false
-summary: 'Per SANS, a stream cipher works by encryption a message a single bit, byte,
-  or computer word at a time. Per IETF RFC 4949 (Informational / Cross-reference),
-  an encryption algorithm that breaks plain text into a stream of successive elements
-  (usually, bits) and encrypts the n-th plaintext element with the n-th element of
-  a parallel key stream, thus converting the plaintext stream into a ciphertext stream.
-  [Schn] (See: block cipher.).'
+summary: A stream cipher works by encryption a message a single bit, byte, or computer
+  word at a time.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - block-cipher
 - encryption
-- message
-- computer
-- reference
-- algorithm
-- plain-text
-- plaintext
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -41,9 +32,3 @@ sources:
 ## Related Terms
 - [block-cipher](block-cipher.md)
 - [encryption](encryption.md)
-- [message](message.md)
-- [computer](computer.md)
-- [reference](reference.md)
-- [algorithm](algorithm.md)
-- [plain-text](plain-text.md)
-- [plaintext](plaintext.md)

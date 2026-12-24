@@ -2,13 +2,13 @@
 term: BGP Peer
 slug: bgp-peer
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-54), a router running the BGP protocol that has
-  an established BGP session active.
+summary: A router running the BGP protocol that has an established BGP session active.
+summary_source: NIST CSRC (NIST SP 800-54)
 aliases: []
 related_terms:
 - router
-- protocol
 - bgp-session
+- border-gateway-protocol-bgp
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,5 +23,5 @@ sources:
 
 ## Related Terms
 - [router](router.md)
-- [protocol](protocol.md)
 - [bgp-session](bgp-session.md)
+- [border-gateway-protocol-bgp](border-gateway-protocol-bgp.md)

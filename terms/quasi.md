@@ -2,8 +2,8 @@
 term: Quasi
 slug: quasi
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38C), a bit string representation of the octet
-  length of P.
+summary: A bit string representation of the octet length of P.
+summary_source: NIST CSRC (NIST SP 800-38C)
 aliases: []
 related_terms:
 - bit-string

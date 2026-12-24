@@ -2,7 +2,8 @@
 term: Hazard
 slug: hazard
 manual_locked: false
-summary: Per CISA, a natural or man-made source or cause of harm or difficulty.
+summary: A natural or man-made source or cause of harm or difficulty.
+summary_source: CISA Glossary
 aliases: []
 related_terms: []
 review_status: sourced_draft

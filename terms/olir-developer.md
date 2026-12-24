@@ -2,18 +2,16 @@
 term: OLIR Developer
 slug: olir-developer
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8278r1, NIST IR 8278Ar1), a person, team, or organization
-  that creates an OLIR and submits it to the National OLIR Program.
-aliases: []
+summary: A person, team, or organization that creates an OLIR and submits it to the
+  National OLIR Program.
+summary_source: NIST CSRC (NIST IR 8278r1, NIST IR 8278Ar1)
+aliases:
+- Developer
+- Informative Reference Developer
 related_terms:
-- person
+- informative-reference-developer
 - olir-program
-- information
-- backup
-- information-system
-- product
-- party
-- entropy-source
+- olir
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -77,11 +75,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/olir_developer
 
 ## Related Terms
-- [person](person.md)
+- [informative-reference-developer](informative-reference-developer.md)
 - [olir-program](olir-program.md)
-- [information](information.md)
-- [backup](backup.md)
-- [information-system](information-system.md)
-- [product](product.md)
-- [party](party.md)
-- [entropy-source](entropy-source.md)
+- [olir](olir.md)

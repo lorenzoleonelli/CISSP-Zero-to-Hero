@@ -2,18 +2,14 @@
 term: write
 slug: write
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), /security model/ A
-  system operation that causes a flow of information from a subject to an object.
-  (See: access mode. Compare: read.).'
+summary: '/security model/ A system operation that causes a flow of information from
+  a subject to an object. (See: access mode. Compare: read.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
-- access-mode
 - read
-- reference
+- access-mode
 - security-model
-- backup
-- operation
-- information
 - subject
 review_status: sourced_draft
 review_reasons: []
@@ -28,11 +24,7 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [access-mode](access-mode.md)
 - [read](read.md)
-- [reference](reference.md)
+- [access-mode](access-mode.md)
 - [security-model](security-model.md)
-- [backup](backup.md)
-- [operation](operation.md)
-- [information](information.md)
 - [subject](subject.md)

@@ -2,16 +2,13 @@
 term: System initialization
 slug: system-initialization
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 3),
-  a function in the lifecycle of keying material; setting up and configuring a system
-  for secure operation.
+summary: A function in the lifecycle of keying material; setting up and configuring
+  a system for secure operation.
+summary_source: NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev.
+  3)
 aliases: []
 related_terms:
-- communicate-p-function
 - keying-material
-- backup
-- operation
-- cryptographic-key
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -33,8 +30,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/system_initialization
 
 ## Related Terms
-- [communicate-p-function](communicate-p-function.md)
 - [keying-material](keying-material.md)
-- [backup](backup.md)
-- [operation](operation.md)
-- [cryptographic-key](cryptographic-key.md)

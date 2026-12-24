@@ -2,20 +2,18 @@
 term: DLP Antivirus
 slug: dlp-antivirus
 manual_locked: false
-summary: Per Huntress, dLP antivirus, or Data Loss Prevention antivirus, is a cybersecurity
-  solution aimed at detecting and preventing unauthorized access, sharing, or leakage
-  of sensitive data. It acts as both a guard and a detective, ensuring critical information
-  doesn’t fall into the wrong hands.
+summary: DLP antivirus, or Data Loss Prevention antivirus, is a cybersecurity solution
+  aimed at detecting and preventing unauthorized access, sharing, or leakage of sensitive
+  data. It acts as both a guard and a detective, ensuring critical information doesn’t
+  fall into the wrong hands.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - data-loss-prevention
-- antivirus-av
 - cybersecurity
 - unauthorized-access
 - sensitive
-- guard
 - critical
-- information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,10 +28,7 @@ sources:
 
 ## Related Terms
 - [data-loss-prevention](data-loss-prevention.md)
-- [antivirus-av](antivirus-av.md)
 - [cybersecurity](cybersecurity.md)
 - [unauthorized-access](unauthorized-access.md)
 - [sensitive](sensitive.md)
-- [guard](guard.md)
 - [critical](critical.md)
-- [information](information.md)

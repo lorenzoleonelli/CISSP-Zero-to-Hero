@@ -2,14 +2,13 @@
 term: Corporate-Owned Personally-Enabled (COPE)
 slug: corporate-owned-personally-enabled-cope
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-21B, NIST SP 1800-21C), a device owned by an
-  enterprise and issued to an employee. Both the enterprise and the employee can install
-  applications onto the device.
+summary: A device owned by an enterprise and issued to an employee. Both the enterprise
+  and the employee can install applications onto the device.
+summary_source: NIST CSRC (NIST SP 1800-21B, NIST SP 1800-21C)
 aliases:
 - Corporate-Owned Personally-Enabled
 - COPE
-related_terms:
-- device
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,6 +20,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 1800-21B, NIST SP 1800-21C)
 > "A device owned by an enterprise and issued to an employee. Both the enterprise and the employee can install applications onto the device."
 > Link: https://csrc.nist.gov/glossary/term/corporate_owned_personally_enabled
-
-## Related Terms
-- [device](device.md)

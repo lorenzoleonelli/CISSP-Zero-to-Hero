@@ -2,11 +2,12 @@
 term: Timestamp Packet
 slug: timestamp-packet
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-102), a unit of information that is transmitted
-  by a TTA that contains timestamped_data and a timestamp_signature.
+summary: A unit of information that is transmitted by a TTA that contains timestamped_data
+  and a timestamp_signature.
+summary_source: NIST CSRC (NIST SP 800-102)
 aliases: []
 related_terms:
-- information
+- trusted-timestamp-authority-tta
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,4 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/timestamp_packet
 
 ## Related Terms
-- [information](information.md)
+- [trusted-timestamp-authority-tta](trusted-timestamp-authority-tta.md)

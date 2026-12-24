@@ -2,17 +2,17 @@
 term: Identity Key
 slug: identity-key
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7966), a private key that is used for authentication
-  in the SSH protocol; grants access to the accounts for which the corresponding public
-  key has been configured as an authorized key.
+summary: A private key that is used for authentication in the SSH protocol; grants
+  access to the accounts for which the corresponding public key has been configured
+  as an authorized key.
+summary_source: NIST CSRC (NISTIR 7966)
 aliases: []
 related_terms:
 - private-key
 - authentication
-- protocol
-- access
 - public-key
 - authorized-key
+- fortezza-trademark
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,7 +28,6 @@ sources:
 ## Related Terms
 - [private-key](private-key.md)
 - [authentication](authentication.md)
-- [protocol](protocol.md)
-- [access](access.md)
 - [public-key](public-key.md)
 - [authorized-key](authorized-key.md)
+- [fortezza-trademark](fortezza-trademark.md)

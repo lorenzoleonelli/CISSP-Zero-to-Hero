@@ -2,14 +2,12 @@
 term: training data extraction
 slug: training-data-extraction
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), the ability of an attacker to extract
-  the training data of a genera­tive model by prompting the model with specific inputs.
+summary: The ability of an attacker to extract the training data of a genera­tive
+  model by prompting the model with specific inputs.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
 - attacker
-- training
-- model
-- specific
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,6 +22,3 @@ sources:
 
 ## Related Terms
 - [attacker](attacker.md)
-- [training](training.md)
-- [model](model.md)
-- [specific](specific.md)

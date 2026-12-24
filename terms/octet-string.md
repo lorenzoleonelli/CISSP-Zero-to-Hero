@@ -2,10 +2,10 @@
 term: Octet String
 slug: octet-string
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38C), an ordered sequence of octets.
+summary: An ordered sequence of octets.
+summary_source: NIST CSRC (NIST SP 800-38C)
 aliases: []
-related_terms:
-- sequence
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -17,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-38C)
 > "An ordered sequence of octets."
 > Link: https://csrc.nist.gov/glossary/term/octet_string
-
-## Related Terms
-- [sequence](sequence.md)

@@ -2,15 +2,14 @@
 term: positioning
 slug: positioning
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8323r1), the ability to accurately and precisely determine
-  one’s location and orientation two-dimensionally (or three-dimensionally, when required)
-  referenced to a standard reference frame, such as the World Geodetic System 1984,
-  WGS 84, or the International Terrestrial Reference Frame ITRF2020.
+summary: The ability to accurately and precisely determine one’s location and orientation
+  two-dimensionally (or three-dimensionally, when required) referenced to a standard
+  reference frame, such as the World Geodetic System 1984, WGS 84, or the International
+  Terrestrial Reference Frame ITRF2020.
+summary_source: NIST CSRC (NIST IR 8323r1)
 aliases: []
 related_terms:
-- reference
 - world-geodetic-system-1984
-- wgs-84
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -32,6 +31,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/positioning
 
 ## Related Terms
-- [reference](reference.md)
 - [world-geodetic-system-1984](world-geodetic-system-1984.md)
-- [wgs-84](wgs-84.md)

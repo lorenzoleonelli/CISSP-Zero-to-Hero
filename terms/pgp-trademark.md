@@ -2,13 +2,12 @@
 term: PGP(trademark)
 slug: pgp-trademark
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Other / Non-security term), see: Pretty Good Privacy(trademark).'
+summary: Reference entry for PGP(trademark).
+summary_source: ''
 aliases:
 - PGP
 - trademark
 related_terms:
-- negative-control-security
-- privacy
 - fortezza-trademark
 review_status: sourced_draft
 review_reasons: []
@@ -23,6 +22,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
-- [privacy](privacy.md)
 - [fortezza-trademark](fortezza-trademark.md)

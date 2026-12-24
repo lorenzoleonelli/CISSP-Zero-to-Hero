@@ -2,18 +2,15 @@
 term: IATF
 slug: iatf
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Other / Non-security term), see: Information Assurance
-  Technical Framework.'
+summary: A publicly available document [IATF], developed through a collaborative effort
+  by organizations in the U.S. Government and industry, and issued by NSA.
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases:
 - Information Assurance Technical Framework (IATF)
 - Information Assurance Technical Framework
 related_terms:
 - iso-17799
-- negative-control-security
-- backup
-- reference-document
-- information
-- awareness
+- national-security-agency-nsa
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -36,8 +33,4 @@ sources:
 
 ## Related Terms
 - [iso-17799](iso-17799.md)
-- [negative-control-security](negative-control-security.md)
-- [backup](backup.md)
-- [reference-document](reference-document.md)
-- [information](information.md)
-- [awareness](awareness.md)
+- [national-security-agency-nsa](national-security-agency-nsa.md)

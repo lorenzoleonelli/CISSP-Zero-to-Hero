@@ -2,19 +2,14 @@
 term: common carrier
 slug: common-carrier
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4), in a telecommunications
-  context, a telecommunications company that holds itself out to the public for hire
-  to provide communications transmission services. Note: In the United States, such
-  companies are usually subject to regulation by federal and state regulatory commissions.'
+summary: 'In a telecommunications context, a telecommunications company that holds
+  itself out to the public for hire to provide communications transmission services.
+  Note: In the United States, such companies are usually subject to regulation by
+  federal and state regulatory commissions.'
+summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4)
 aliases: []
 related_terms:
-- telecommunications
-- context
-- public
-- communications
-- transmission
 - subject
-- state
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -35,8 +30,8 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/common_carrier
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
-> "In a telecommunications context, a telecommunications company that holds itself out to the public for hire to provide communications transmission services.
-Note: In the United States, such companies are usually subject to regulation by federal and state regulatory commissions."
+> In a telecommunications context, a telecommunications company that holds itself out to the public for hire to provide communications transmission services.
+> Note: In the United States, such companies are usually subject to regulation by federal and state regulatory commissions.
 > Link: https://csrc.nist.gov/glossary/term/common_carrier
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 5)
@@ -44,10 +39,4 @@ Note: In the United States, such companies are usually subject to regulation by 
 > Link: https://csrc.nist.gov/glossary/term/common_carrier
 
 ## Related Terms
-- [telecommunications](telecommunications.md)
-- [context](context.md)
-- [public](public.md)
-- [communications](communications.md)
-- [transmission](transmission.md)
 - [subject](subject.md)
-- [state](state.md)

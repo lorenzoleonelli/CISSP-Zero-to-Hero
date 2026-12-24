@@ -2,12 +2,12 @@
 term: Logic bombs
 slug: logic-bombs
 manual_locked: false
-summary: Per SANS, logic bombs are programs or snippets of code that execute when
-  a certain predefined event occurs. Logic bombs may also be set to go off on a certain
-  date or when a specified set of circumstances occurs.
+summary: Logic bombs are programs or snippets of code that execute when a certain
+  predefined event occurs. Logic bombs may also be set to go off on a certain date
+  or when a specified set of circumstances occurs.
+summary_source: SANS Glossary
 aliases: []
-related_terms:
-- event
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,6 +19,3 @@ sources:
 ### SANS — SANS Glossary
 > "Logic bombs are programs or snippets of code that execute when a certain predefined event occurs. Logic bombs may also be set to go off on a certain date or when a specified set of circumstances occurs."
 > Link: https://www.sans.org/security-resources/glossary-of-terms
-
-## Related Terms
-- [event](event.md)

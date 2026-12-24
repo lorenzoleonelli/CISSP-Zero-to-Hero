@@ -2,17 +2,13 @@
 term: ML
 slug: ml
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-55v1), the development and use of computer systems
-  that adapt and learn from data with the goal of improving accuracy. Per Huntress,
-  machine learning lets computers learn from data and make decisions or predictions
-  without being programmed to do so.
+summary: The development and use of computer systems that adapt and learn from data
+  with the goal of improving accuracy.
+summary_source: NIST CSRC (NIST SP 800-55v1)
 aliases:
+- machine learning
 - Machine Learning (ML)
-- Machine Learning
-related_terms:
-- computer
-- accuracy
-- machine-learning
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -32,8 +28,3 @@ sources:
 ### Huntress — Huntress Cybersecurity 101
 > "Machine learning lets computers learn from data and make decisions or predictions without being programmed to do so."
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
-
-## Related Terms
-- [computer](computer.md)
-- [accuracy](accuracy.md)
-- [machine-learning](machine-learning.md)

@@ -2,9 +2,10 @@
 term: File Signature Anomaly
 slug: file-signature-anomaly
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-101 Rev. 1), a mismatch between the internal file
-  header and its external file name extension; a file name inconsistent with the content
-  of the file (e.g., renaming a graphics file with a non-graphics extension).
+summary: A mismatch between the internal file header and its external file name extension;
+  a file name inconsistent with the content of the file (e.g., renaming a graphics
+  file with a non-graphics extension).
+summary_source: NIST CSRC (NIST SP 800-101 Rev. 1)
 aliases: []
 related_terms:
 - file-header

@@ -2,13 +2,14 @@
 term: OTAR
 slug: otar
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), see: over-the-air rekeying.'
+summary: Changing a key in a remote cryptographic device by sending a new key directly
+  to the device via a channel that the device is protecting. [C4009]
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases:
 - over-the-air rekeying (OTAR)
 - over-the-air rekeying
 related_terms:
 - cryptographic-device
-- device
 - channel
 review_status: needs_review
 review_reasons:
@@ -32,5 +33,4 @@ sources:
 
 ## Related Terms
 - [cryptographic-device](cryptographic-device.md)
-- [device](device.md)
 - [channel](channel.md)

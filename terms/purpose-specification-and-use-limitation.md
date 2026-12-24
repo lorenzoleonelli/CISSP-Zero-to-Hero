@@ -2,20 +2,17 @@
 term: purpose specification and use limitation
 slug: purpose-specification-and-use-limitation
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2022), a privacy principle (FIPP) that addresses
-  an organization's notice to individuals regarding the specific purpose for which
-  PII is collected and restricting an organization's use, processing, storage, maintenance,
-  dissemination, or disclosure of PII for a purpose that is explained in the notice
-  and is compatible with the purpose for which the PII was collected, or that is otherwise
-  legally authorized.
+summary: A privacy principle (FIPP) that addresses an organization's notice to individuals
+  regarding the specific purpose for which PII is collected and restricting an organization's
+  use, processing, storage, maintenance, dissemination, or disclosure of PII for a
+  purpose that is explained in the notice and is compatible with…
+summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases: []
 related_terms:
 - privacy
-- individuals
-- specific
-- processing
 - disclosure
-- authorized
+- fair-information-practice-principles
+- personal-identifying-information-personally-identifiable-information-pii
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,8 +27,6 @@ sources:
 
 ## Related Terms
 - [privacy](privacy.md)
-- [individuals](individuals.md)
-- [specific](specific.md)
-- [processing](processing.md)
 - [disclosure](disclosure.md)
-- [authorized](authorized.md)
+- [fair-information-practice-principles](fair-information-practice-principles.md)
+- [personal-identifying-information-personally-identifiable-information-pii](personal-identifying-information-personally-identifiable-information-pii.md)

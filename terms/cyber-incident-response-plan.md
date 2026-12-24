@@ -2,13 +2,13 @@
 term: Cyber Incident Response Plan
 slug: cyber-incident-response-plan
 manual_locked: false
-summary: Per CISA, a documented, written set of instructions and procedures that helps
-  an organization detect, respond to, and recover from cybersecurity attacks, data
-  breaches, and network disruption.
+summary: A documented, written set of instructions and procedures that helps an organization
+  detect, respond to, and recover from cybersecurity attacks, data breaches, and network
+  disruption.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - cybersecurity
-- network
 - disruption
 review_status: sourced_draft
 review_reasons: []
@@ -24,5 +24,4 @@ sources:
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [network](network.md)
 - [disruption](disruption.md)

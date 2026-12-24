@@ -2,14 +2,12 @@
 term: concept relationship style
 slug: concept-relationship-style
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8477), an explicitly defined convention for characterizing
-  relationships for a use case.
-aliases: []
-related_terms:
-- relationship
-- concept-crosswalk
-- set-theory-relationship-mapping
-- supportive-relationship-mapping
+summary: An explicitly defined convention for characterizing relationships for a use
+  case.
+summary_source: NIST CSRC (NIST IR 8477)
+aliases:
+- relationship style
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -29,9 +27,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST IR 8278r1, NIST IR 8278Ar1)
 > "An explicitly defined convention for characterizing relationships for a user case. OLIR supports three concept relationship styles: concept crosswalk, set theory relationship mapping, and supportive relationship mapping."
 > Link: https://csrc.nist.gov/glossary/term/concept_relationship_style
-
-## Related Terms
-- [relationship](relationship.md)
-- [concept-crosswalk](concept-crosswalk.md)
-- [set-theory-relationship-mapping](set-theory-relationship-mapping.md)
-- [supportive-relationship-mapping](supportive-relationship-mapping.md)

@@ -2,11 +2,10 @@
 term: <em>Cn</em>
 slug: em-cn-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-20), block of data representing the Ciphertext
-  n.
+summary: Block of data representing the Ciphertext n
+summary_source: NIST CSRC (NIST SP 800-20)
 aliases: []
 related_terms:
-- block
 - ciphertext
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/cn_symbol
 
 ## Related Terms
-- [block](block.md)
 - [ciphertext](ciphertext.md)

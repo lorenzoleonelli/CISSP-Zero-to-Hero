@@ -2,13 +2,13 @@
 term: SAO
 slug: sao
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-79-2), senior Authorizing Official; A senior organization
-  official that has budgetary control, provides oversight, develops policy, and has
-  authority over all functions and services provided by the issuer.
+summary: Senior Authorizing Official; A senior organization official that has budgetary
+  control, provides oversight, develops policy, and has authority over all functions
+  and services provided by the issuer.
+summary_source: NIST CSRC (NIST SP 800-79-2)
 aliases: []
 related_terms:
-- policy
-- authority
+- ao
 - issuer
 review_status: sourced_draft
 review_reasons: []
@@ -23,6 +23,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/sao
 
 ## Related Terms
-- [policy](policy.md)
-- [authority](authority.md)
+- [ao](ao.md)
 - [issuer](issuer.md)

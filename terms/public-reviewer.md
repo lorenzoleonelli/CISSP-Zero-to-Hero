@@ -2,12 +2,13 @@
 term: Public Reviewer
 slug: public-reviewer
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-70 Rev. 4), a member of the general public who
-  reviews a candidate checklist and sends comments to NIST.
+summary: A member of the general public who reviews a candidate checklist and sends
+  comments to NIST.
+summary_source: NIST CSRC (NIST SP 800-70 Rev. 4)
 aliases: []
 related_terms:
-- public
 - candidate-checklist
+- national-institute-of-standards-and-technology-nist
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -29,5 +30,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/public_reviewer
 
 ## Related Terms
-- [public](public.md)
 - [candidate-checklist](candidate-checklist.md)
+- [national-institute-of-standards-and-technology-nist](national-institute-of-standards-and-technology-nist.md)

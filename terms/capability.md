@@ -2,18 +2,13 @@
 term: Capability
 slug: capability
 manual_locked: false
-summary: Per CISA, the means to accomplish a mission, function, or objective. Per
-  NIST CSRC (NIST IR 8355), a person’s potential to accomplish something.
-aliases: []
+summary: The means to accomplish a mission, function, or objective.
+summary_source: CISA Glossary
+aliases:
+- Capability, Security
 related_terms:
-- mission
-- communicate-p-function
-- person
-- controls
-- information-security
-- privacy
-- negative-control-security
 - capability-security
+- mission
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -77,11 +72,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/capability
 
 ## Related Terms
-- [mission](mission.md)
-- [communicate-p-function](communicate-p-function.md)
-- [person](person.md)
-- [controls](controls.md)
-- [information-security](information-security.md)
-- [privacy](privacy.md)
-- [negative-control-security](negative-control-security.md)
 - [capability-security](capability-security.md)
+- [mission](mission.md)

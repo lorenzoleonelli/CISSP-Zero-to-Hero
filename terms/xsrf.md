@@ -2,15 +2,17 @@
 term: XSRF
 slug: xsrf
 manual_locked: false
-summary: Per Huntress, xSRF, commonly referred to as CSRF, is a type of web vulnerability
-  where an attacker tricks a legitimate user’s browser into making an unwanted action
-  on a trusted site where the user is authenticated.
+summary: XSRF, commonly referred to as CSRF, is a type of web vulnerability where
+  an attacker tricks a legitimate user’s browser into making an unwanted action on
+  a trusted site where the user is authenticated.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - vulnerability
 - attacker
 - browser
 - trusted
+- cross-site-request-forgery-csrf
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,3 +30,4 @@ sources:
 - [attacker](attacker.md)
 - [browser](browser.md)
 - [trusted](trusted.md)
+- [cross-site-request-forgery-csrf](cross-site-request-forgery-csrf.md)

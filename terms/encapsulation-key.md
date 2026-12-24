@@ -2,17 +2,15 @@
 term: encapsulation key
 slug: encapsulation-key
 manual_locked: false
-summary: Per NIST CSRC (FIPS 203), a cryptographic key produced by a KEM during key
-  generation and used during the encapsulation process. The encapsulation key can
-  be made public.
+summary: A cryptographic key produced by a KEM during key generation and used during
+  the encapsulation process. The encapsulation key can be made public.
+summary_source: NIST CSRC (FIPS 203)
 aliases: []
 related_terms:
 - cryptographic-key
 - key-generation
 - encapsulation
-- process
-- public
-- algorithm
+- kem-ciphertext
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -37,6 +35,4 @@ sources:
 - [cryptographic-key](cryptographic-key.md)
 - [key-generation](key-generation.md)
 - [encapsulation](encapsulation.md)
-- [process](process.md)
-- [public](public.md)
-- [algorithm](algorithm.md)
+- [kem-ciphertext](kem-ciphertext.md)

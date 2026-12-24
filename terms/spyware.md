@@ -2,35 +2,15 @@
 term: Spyware
 slug: spyware
 manual_locked: false
-summary: 'Per CISA, software that is secretly or surreptitiously installed into an
-  information system without the knowledge of the system user or owner. Per NIST CSRC
-  (CNSSI 4009-2015, NIST SP 800-128, NIST SP 800-53 Rev. 5, NIST SP 800-128, NIST
-  SP 800-53 Rev. 4), software that is secretly or surreptitiously installed into an
-  information system to gather information on individuals or organizations without
-  their knowledge; a type of malicious code. Per IETF RFC 4949 (Deprecated usage),
-  /slang/ Software that an intruder has installed surreptitiously on a networked computer
-  to gather data from that computer and send it through the network to the intruder
-  or some other interested party. (See: malicious logic, Trojan horse.) Deprecated
-  Usage: IDOCs that use this term SHOULD state a definition for it because the term
-  is used in many ways and could easily be misunderstood. Tutorial: Some examples
-  of the types of data that might be gathered by spyware are application files, passwords,
-  email addresses, usage histories, and keystrokes. Some examples of motivations for
-  gathering the data are blackmail, financial fraud, identity theft, industrial espionage,
-  market research, and voyeurism. Per Huntress, spyware is a type of malicious software
-  that secretly installs on a device to monitor user activity and collect sensitive
-  information—such as passwords, financial data, and browsing behavior—without the
-  user’s knowledge. It operates in the background and transmits the stolen data to
-  attackers, often leading to privacy violations, identity theft, or financial loss.'
+summary: Software that is secretly or surreptitiously installed into an information
+  system without the knowledge of the system user or owner.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - malicious-logic
 - trojan-horse
-- software
 - information-system
-- knowledge
 - system-user
-- owner
-- information
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -101,7 +81,11 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/spyware
 
 ### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
-> "/slang/ Software that an intruder has installed surreptitiously on a networked computer to gather data from that computer and send it through the network to the intruder or some other interested party. (See: malicious logic, Trojan horse.) Deprecated Usage: IDOCs that use this term SHOULD state a definition for it because the term is used in many ways and could easily be misunderstood. Tutorial: Some examples of the types of data that might be gathered by spyware are application files, passwords, email addresses, usage histories, and keystrokes. Some examples of motivations for gathering the data are blackmail, financial fraud, identity theft, industrial espionage, market research, and voyeurism."
+> /slang/ Software that an intruder has installed surreptitiously on a networked computer to gather data from that computer and send it through the network to the intruder or some other interested party. (See: malicious logic, Trojan horse.)
+>
+> Deprecated Usage: IDOCs that use this term SHOULD state a definition for it because the term is used in many ways and could easily be misunderstood.
+>
+> Tutorial: Some examples of the types of data that might be gathered by spyware are application files, passwords, email addresses, usage histories, and keystrokes. Some examples of motivations for gathering the data are blackmail, financial fraud, identity theft, industrial espionage, market research, and voyeurism.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ### Huntress — Huntress Cybersecurity 101
@@ -111,9 +95,5 @@ sources:
 ## Related Terms
 - [malicious-logic](malicious-logic.md)
 - [trojan-horse](trojan-horse.md)
-- [software](software.md)
 - [information-system](information-system.md)
-- [knowledge](knowledge.md)
 - [system-user](system-user.md)
-- [owner](owner.md)
-- [information](information.md)

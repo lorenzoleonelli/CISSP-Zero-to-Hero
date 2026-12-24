@@ -2,18 +2,16 @@
 term: key-establishment key pair
 slug: key-establishment-key-pair
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-57 Part 2), a public key and its corresponding
-  private key; a key pair is used with a public key algorithm.
-aliases: []
+summary: A public key and its corresponding private key; a key pair is used with a
+  public key algorithm.
+summary_source: NIST CSRC (NIST SP 800-57 Part 2)
+aliases:
+- Key pair
 related_terms:
 - public-key
 - private-key
 - key-pair
 - algorithm
-- public
-- scheme
-- static-key-pair
-- ephemeral-key-pair
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -89,7 +87,3 @@ sources:
 - [private-key](private-key.md)
 - [key-pair](key-pair.md)
 - [algorithm](algorithm.md)
-- [public](public.md)
-- [scheme](scheme.md)
-- [static-key-pair](static-key-pair.md)
-- [ephemeral-key-pair](ephemeral-key-pair.md)

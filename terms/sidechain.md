@@ -2,13 +2,12 @@
 term: Sidechain
 slug: sidechain
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8301), a blockchain with its own consensus mechanism
-  and set of nodes that is connected to another blockchain through a two-way bridge.
+summary: A blockchain with its own consensus mechanism and set of nodes that is connected
+  to another blockchain through a two-way bridge.
+summary_source: NIST CSRC (NISTIR 8301)
 aliases: []
 related_terms:
 - blockchain
-- mechanism
-- bridge
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,5 +22,3 @@ sources:
 
 ## Related Terms
 - [blockchain](blockchain.md)
-- [mechanism](mechanism.md)
-- [bridge](bridge.md)

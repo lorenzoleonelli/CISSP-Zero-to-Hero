@@ -2,17 +2,15 @@
 term: smart token
 slug: smart-token
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a device that conforms
-  to the definition of "smart card" except that rather than having the standard dimensions
-  of a credit card, the token is packaged in some other form, such as a military dog
-  tag or a door key. (See: smart card, cryptographic token.).'
+summary: 'A device that conforms to the definition of "smart card" except that rather
+  than having the standard dimensions of a credit card, the token is packaged in some
+  other form, such as a military dog tag or a door key. (See: smart card, cryptographic
+  token.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - smart-card
 - cryptographic-token
-- reference
-- device
-- token
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,6 +26,3 @@ sources:
 ## Related Terms
 - [smart-card](smart-card.md)
 - [cryptographic-token](cryptographic-token.md)
-- [reference](reference.md)
-- [device](device.md)
-- [token](token.md)

@@ -2,23 +2,15 @@
 term: good engineering practice(s)
 slug: good-engineering-practice-s
 manual_locked: false
-summary: Per IETF RFC 4949 (Normative / Defined term), a term used to specify or characterize
-  design, implementation, installation, or operating practices for an information
-  system, when a more explicit specification is not possible. Generally understood
-  to refer to the state of the engineering art for commercial systems that have problems
-  and solutions equivalent to the system in question.
+summary: A term used to specify or characterize design, implementation, installation,
+  or operating practices for an information system, when a more explicit specification
+  is not possible.
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases:
 - good engineering practice
 - s
 related_terms:
-- design
-- implementation
 - information-system
-- metadata-explicit
-- specification
-- state
-- backup
-- question
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -32,11 +24,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [design](design.md)
-- [implementation](implementation.md)
 - [information-system](information-system.md)
-- [metadata-explicit](metadata-explicit.md)
-- [specification](specification.md)
-- [state](state.md)
-- [backup](backup.md)
-- [question](question.md)

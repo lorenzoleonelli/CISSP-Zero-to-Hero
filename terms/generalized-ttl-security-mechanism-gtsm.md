@@ -2,14 +2,14 @@
 term: Generalized TTL Security Mechanism (GTSM)
 slug: generalized-ttl-security-mechanism-gtsm
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-54), a configuration in which BGP peers set the
-  TTL value to 255 as a means of preventing forged packets from distant attackers.
+summary: A configuration in which BGP peers set the TTL value to 255 as a means of
+  preventing forged packets from distant attackers.
+summary_source: NIST CSRC (NIST SP 800-54)
 aliases:
 - Generalized TTL Security Mechanism
 - GTSM
 related_terms:
-- peers
-- value
+- border-gateway-protocol-bgp
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,5 +23,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/generalized_ttl_security_mechanism
 
 ## Related Terms
-- [peers](peers.md)
-- [value](value.md)
+- [border-gateway-protocol-bgp](border-gateway-protocol-bgp.md)

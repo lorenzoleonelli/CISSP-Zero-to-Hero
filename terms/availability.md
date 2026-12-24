@@ -2,41 +2,18 @@
 term: Availability
 slug: availability
 manual_locked: false
-summary: 'Per SANS, availability is the need to ensure that the business purpose of
-  the system can be met and that it is accessible to those who need to use it. Per
-  CISA, the property of being accessible and usable upon demand. In cybersecurity,
-  applies to assets such as information or information systems. Per NIST CSRC (NISTIR
-  7946), measures an attacker’s ability to disrupt or prevent access to services or
-  data. Vulnerabilities that impact availability can affect hardware, software, and
-  network resources, such as flooding network bandwidth, consuming large amounts of
-  memory, CPU cycles, or unnecessary power consumption. Per IETF RFC 4949, 1. (I)
-  The property of a system or a system resource being accessible, or usable or operational
-  upon demand, by an authorized system entity, according to performance specifications
-  for the system; i.e., a system is available if it provides services according to
-  the system design whenever users request them. (See: critical, denial of service.
-  Compare: precedence, reliability, survivability.) 2. (O) "The property of being
-  accessible and usable upon demand by an authorized entity." [I7498-2] 3. (D) "Timely,
-  reliable access to data and information services for authorized users." [C4009]
-  Deprecated Definition: IDOCs SHOULD NOT use the term with definition 3; the definition
-  mixes "availability" with "reliability", which is a different property. (See: reliability.)
-  Tutorial: Availability requirements can be specified by quantitative metrics, but
-  sometimes are stated qualitatively, such as in the following: - "Flexible tolerance
-  for delay" may mean that brief system outages do not endanger mission accomplishment,
-  but extended outages may endanger the mission. - "Minimum tolerance for delay" may
-  mean that mission accomplishment requires the system to provide requested services
-  in a short time.'
+summary: Availability is the need to ensure that the business purpose of the system
+  can be met and that it is accessible to those who need to use it.
+summary_source: SANS Glossary
 aliases:
 - availability (PNT)
 - PNT
 related_terms:
 - critical
-- denial-of-service
 - precedence
 - reliability
 - survivability
-- backup
-- cybersecurity
-- information
+- denial-of-service
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -194,15 +171,22 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/availability_pnt
 
 ### IETF RFC 4949 — IETF RFC 4949
-> "1. (I) The property of a system or a system resource being accessible, or usable or operational upon demand, by an authorized system entity, according to performance specifications for the system; i.e., a system is available if it provides services according to the system design whenever users request them. (See: critical, denial of service. Compare: precedence, reliability, survivability.) 2. (O) "The property of being accessible and usable upon demand by an authorized entity." [I7498-2] 3. (D) "Timely, reliable access to data and information services for authorized users." [C4009] Deprecated Definition: IDOCs SHOULD NOT use the term with definition 3; the definition mixes "availability" with "reliability", which is a different property. (See: reliability.) Tutorial: Availability requirements can be specified by quantitative metrics, but sometimes are stated qualitatively, such as in the following: - "Flexible tolerance for delay" may mean that brief system outages do not endanger mission accomplishment, but extended outages may endanger the mission. - "Minimum tolerance for delay" may mean that mission accomplishment requires the system to provide requested services in a short time."
+> 1. (I) The property of a system or a system resource being accessible, or usable or operational upon demand, by an authorized system entity, according to performance specifications for the system; i.e., a system is available if it provides services according to the system design whenever users request them. (See: critical, denial of service. Compare: precedence, reliability, survivability.)
+>
+> 2. (O) "The property of being accessible and usable upon demand by an authorized entity." [I7498-2]
+>
+> 3. (D) "Timely, reliable access to data and information services for authorized users." [C4009]
+>
+> Deprecated Definition: IDOCs SHOULD NOT use the term with definition 3; the definition mixes "availability" with "reliability", which is a different property. (See: reliability.)
+>
+> Tutorial: Availability requirements can be specified by quantitative metrics, but sometimes are stated qualitatively, such as in the following:
+> - "Flexible tolerance for delay" may mean that brief system outages do not endanger mission accomplishment, but extended outages may endanger the mission.
+> - "Minimum tolerance for delay" may mean that mission accomplishment requires the system to provide requested services in a short time.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [critical](critical.md)
-- [denial-of-service](denial-of-service.md)
 - [precedence](precedence.md)
 - [reliability](reliability.md)
 - [survivability](survivability.md)
-- [backup](backup.md)
-- [cybersecurity](cybersecurity.md)
-- [information](information.md)
+- [denial-of-service](denial-of-service.md)

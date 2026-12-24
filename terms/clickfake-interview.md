@@ -2,13 +2,13 @@
 term: ClickFake Interview
 slug: clickfake-interview
 manual_locked: false
-summary: Per Huntress, a clickfake interview is a fake job interview designed by cybercriminals
+summary: A clickfake interview is a fake job interview designed by cybercriminals
   to deceive targets into clicking malicious links, downloading malware, or sharing
   sensitive information. Think of it as a social engineering trap aimed at job seekers
   and companies alike.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
-- cybercriminals
 - targets
 - malware
 - sensitive-information
@@ -26,7 +26,6 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [cybercriminals](cybercriminals.md)
 - [targets](targets.md)
 - [malware](malware.md)
 - [sensitive-information](sensitive-information.md)

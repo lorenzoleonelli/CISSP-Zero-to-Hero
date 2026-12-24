@@ -2,9 +2,9 @@
 term: Signature validation
 slug: signature-validation
 manual_locked: false
-summary: Per NIST CSRC (FIPS 186-5), the (mathematical) verification of the digital
-  signature and obtaining the appropriate assurances (e.g., public key validity, private
-  key possession, etc.).
+summary: The (mathematical) verification of the digital signature and obtaining the
+  appropriate assurances (e.g., public key validity, private key possession, etc.).
+summary_source: NIST CSRC (FIPS 186-5)
 aliases: []
 related_terms:
 - verification
@@ -12,7 +12,6 @@ related_terms:
 - public-key
 - private-key
 - possession
-- public
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -53,4 +52,3 @@ sources:
 - [public-key](public-key.md)
 - [private-key](private-key.md)
 - [possession](possession.md)
-- [public](public.md)

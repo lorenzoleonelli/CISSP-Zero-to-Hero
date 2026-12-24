@@ -2,18 +2,14 @@
 term: information security architecture
 slug: information-security-architecture
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-30 Rev. 1), a description of the structure and
-  behavior for an enterprise’s security processes, information security systems, personnel
-  and organizational sub-units, showing their alignment with the enterprise’s mission
-  and strategic plans.
+summary: A description of the structure and behavior for an enterprise’s security
+  processes, information security systems, personnel and organizational sub-units,
+  showing their alignment with the enterprise’s mission and strategic plans.
+summary_source: NIST CSRC (NIST SP 800-30 Rev. 1)
 aliases: []
 related_terms:
-- behavior
-- negative-control-security
 - information-security
 - mission
-- architecture
-- security-architecture
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -56,9 +52,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/information_security_architecture
 
 ## Related Terms
-- [behavior](behavior.md)
-- [negative-control-security](negative-control-security.md)
 - [information-security](information-security.md)
 - [mission](mission.md)
-- [architecture](architecture.md)
-- [security-architecture](security-architecture.md)

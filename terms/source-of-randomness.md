@@ -2,17 +2,19 @@
 term: Source of Randomness
 slug: source-of-randomness
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-90A Rev. 1), a component of a DRBG (which consists
-  of a DRBG mechanism and a randomness source) that outputs bitstrings that are used
-  as entropy input by the DRBG mechanism. The randomness source can be an entropy
-  source or an RBG.
-aliases: []
+summary: A component of a DRBG (which consists of a DRBG mechanism and a randomness
+  source) that outputs bitstrings that are used as entropy input by the DRBG mechanism.
+  The randomness source can be an entropy source or an RBG.
+summary_source: NIST CSRC (NIST SP 800-90A Rev. 1)
+aliases:
+- Randomness Source
 related_terms:
-- fckms-component-component
-- drbg-mechanism
 - randomness-source
+- drbg-mechanism
 - entropy-input
 - entropy-source
+- deterministic-random-bit-generator
+- random-bit-generator-rbg
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,8 +36,9 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/source_of_randomness
 
 ## Related Terms
-- [fckms-component-component](fckms-component-component.md)
-- [drbg-mechanism](drbg-mechanism.md)
 - [randomness-source](randomness-source.md)
+- [drbg-mechanism](drbg-mechanism.md)
 - [entropy-input](entropy-input.md)
 - [entropy-source](entropy-source.md)
+- [deterministic-random-bit-generator](deterministic-random-bit-generator.md)
+- [random-bit-generator-rbg](random-bit-generator-rbg.md)

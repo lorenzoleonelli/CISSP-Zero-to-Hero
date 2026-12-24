@@ -2,13 +2,13 @@
 term: role certificate
 slug: role-certificate
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), an organizational certificate
-  that is issued to a system entity that is a member of the set of users that have
-  identities that are assigned to the same role. (See: role-based access control.).'
+summary: 'An organizational certificate that is issued to a system entity that is
+  a member of the set of users that have identities that are assigned to the same
+  role. (See: role-based access control.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - rbac
-- reference
 - organizational-certificate
 - system-entity
 review_status: sourced_draft
@@ -25,6 +25,5 @@ sources:
 
 ## Related Terms
 - [rbac](rbac.md)
-- [reference](reference.md)
 - [organizational-certificate](organizational-certificate.md)
 - [system-entity](system-entity.md)

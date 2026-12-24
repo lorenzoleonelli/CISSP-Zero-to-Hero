@@ -2,18 +2,12 @@
 term: interface
 slug: interface
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-213), a boundary between the IoT device and entities
-  where interactions take place. There are two types of interfaces: network and local.'
+summary: 'A boundary between the IoT device and entities where interactions take place.
+  There are two types of interfaces: network and local.'
+summary_source: NIST CSRC (NIST SP 800-213)
 aliases: []
 related_terms:
-- boundary
 - iot-device
-- network
-- backup
-- software
-- service-oriented-architecture-soa
-- specification
-- service
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -57,11 +51,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/interface
 
 ## Related Terms
-- [boundary](boundary.md)
 - [iot-device](iot-device.md)
-- [network](network.md)
-- [backup](backup.md)
-- [software](software.md)
-- [service-oriented-architecture-soa](service-oriented-architecture-soa.md)
-- [specification](specification.md)
-- [service](service.md)

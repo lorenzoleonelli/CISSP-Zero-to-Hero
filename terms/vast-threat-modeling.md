@@ -2,14 +2,13 @@
 term: VAST Threat Modeling
 slug: vast-threat-modeling
 manual_locked: false
-summary: Per Huntress, vAST stands for Visual, Agile, and Simple Threat modeling—a
-  methodology that transforms the traditionally slow, resource-intensive process of
-  threat modeling into a sustainable, repeatable practice.
+summary: VAST stands for Visual, Agile, and Simple Threat modeling—a methodology that
+  transforms the traditionally slow, resource-intensive process of threat modeling
+  into a sustainable, repeatable practice.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - threat-modeling
-- resource
-- process
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,5 +23,3 @@ sources:
 
 ## Related Terms
 - [threat-modeling](threat-modeling.md)
-- [resource](resource.md)
-- [process](process.md)

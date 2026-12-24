@@ -2,10 +2,16 @@
 term: entity
 slug: entity
 manual_locked: false
-summary: 'Per IETF RFC 4949, see: system entity.'
+summary: 'An active part of a system -- a person, a set of persons (e.g., some kind
+  of organization), an automated process, or a set of processes (see: subsystem) --
+  that has a specific set of capabilities. (Compare: subject, user.)'
+summary_source: 'via system entity: IETF RFC 4949 (Informational / Cross-reference)'
 aliases: []
 related_terms:
 - system-entity
+- automated-process
+- subsystem
+- subject
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,3 +26,6 @@ sources:
 
 ## Related Terms
 - [system-entity](system-entity.md)
+- [automated-process](automated-process.md)
+- [subsystem](subsystem.md)
+- [subject](subject.md)

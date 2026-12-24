@@ -2,16 +2,12 @@
 term: reference validation mechanism
 slug: reference-validation-mechanism
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160v1r1), an implementation of the reference monitor
-  concept that validates each access to resources against a list of authorized accesses
-  allowed.
+summary: An implementation of the reference monitor concept that validates each access
+  to resources against a list of authorized accesses allowed.
+summary_source: NIST CSRC (NIST SP 800-160v1r1)
 aliases: []
 related_terms:
-- implementation
 - reference-monitor-concept
-- access
-- authorized
-- allowed
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,8 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/reference_validation_mechanism
 
 ## Related Terms
-- [implementation](implementation.md)
 - [reference-monitor-concept](reference-monitor-concept.md)
-- [access](access.md)
-- [authorized](authorized.md)
-- [allowed](allowed.md)

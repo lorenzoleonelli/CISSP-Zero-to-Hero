@@ -2,14 +2,12 @@
 term: Industrial Control System
 slug: industrial-control-system
 manual_locked: false
-summary: Per CISA, an information system used to control industrial processes such
-  as manufacturing, product handling, production, and distribution or to control infrastructure
-  assets.
+summary: An information system used to control industrial processes such as manufacturing,
+  product handling, production, and distribution or to control infrastructure assets.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - information-system
-- product
-- distribution
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,5 +22,3 @@ sources:
 
 ## Related Terms
 - [information-system](information-system.md)
-- [product](product.md)
-- [distribution](distribution.md)

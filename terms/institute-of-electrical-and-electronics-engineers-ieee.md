@@ -2,9 +2,9 @@
 term: Institute of Electrical and Electronics Engineers (IEEE)
 slug: institute-of-electrical-and-electronics-engineers-ieee
 manual_locked: false
-summary: 'Per CISA, the world''s largest technical professional organization dedicated
-  to advancing technology for the benefit of humanity. Per IETF RFC 4949 (Normative
-  / Defined term), see: Institute of Electrical and Electronics Engineers, Inc.'
+summary: The world's largest technical professional organization dedicated to advancing
+  technology for the benefit of humanity.
+summary_source: CISA Glossary
 aliases:
 - Institute of Electrical and Electronics Engineers
 - IEEE
@@ -12,8 +12,6 @@ aliases:
 - Institute of Electrical and Electronics Engineers, Inc.
 related_terms:
 - sils
-- association
-- individual
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -43,5 +41,3 @@ sources:
 
 ## Related Terms
 - [sils](sils.md)
-- [association](association.md)
-- [individual](individual.md)

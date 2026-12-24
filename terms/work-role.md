@@ -2,15 +2,11 @@
 term: Work Role
 slug: work-role
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-181 Rev. 1), a way of describing a grouping of
-  work for which someone is responsible or accountable.
+summary: A way of describing a grouping of work for which someone is responsible or
+  accountable.
+summary_source: NIST CSRC (NIST SP 800-181 Rev. 1)
 aliases: []
-related_terms:
-- individual
-- software
-- application
-- approach
-- learners
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -37,10 +33,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-50r1)
 > "A grouping of work for which someone is responsible or accountable. Not synonymous with a job title or occupation, though they may coincide, depending on the organization. For example, the work role of “software developer” may apply to those with varying job titles, such as software engineers, coders, and application developers. Conversely, multiple roles could be combined to create a particular job. This additive approach supports improved modularity and illustrates the fact that all learners in the workforce perform numerous tasks in various roles, regardless of their job titles."
 > Link: https://csrc.nist.gov/glossary/term/work_role
-
-## Related Terms
-- [individual](individual.md)
-- [software](software.md)
-- [application](application.md)
-- [approach](approach.md)
-- [learners](learners.md)

@@ -2,16 +2,12 @@
 term: Role-based authentication
 slug: role-based-authentication
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), a process that provides assurance of an
-  entity’s role by means of an authentication mechanism that verifies the role of
-  the entity. Contrast with identity-based authentication.
+summary: A process that provides assurance of an entity’s role by means of an authentication
+  mechanism that verifies the role of the entity. Contrast with identity-based authentication
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
-- process
-- assurance
-- entity
 - authentication
-- mechanism
 - identity-based-authentication
 review_status: sourced_draft
 review_reasons: []
@@ -26,9 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/role_based_authentication
 
 ## Related Terms
-- [process](process.md)
-- [assurance](assurance.md)
-- [entity](entity.md)
 - [authentication](authentication.md)
-- [mechanism](mechanism.md)
 - [identity-based-authentication](identity-based-authentication.md)

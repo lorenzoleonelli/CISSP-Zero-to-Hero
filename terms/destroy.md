@@ -2,19 +2,12 @@
 term: destroy
 slug: destroy
 manual_locked: false
-summary: Per NIST CSRC (FIPS 186-5), an action applied to a key or a piece of secret
-  data. After a key or a piece of secret data is destroyed, no information about its
-  value can be recovered.
+summary: An action applied to a key or a piece of secret data. After a key or a piece
+  of secret data is destroyed, no information about its value can be recovered.
+summary_source: NIST CSRC (FIPS 186-5)
 aliases: []
 related_terms:
 - secret
-- information
-- value
-- sanitization
-- target
-- data-recovery
-- infeasible
-- state
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -33,9 +26,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/destroy
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-227)
-  url: https://csrc.nist.gov/glossary/term/destroy
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015)
   url: https://csrc.nist.gov/glossary/term/destroy
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-56A Rev. 2)
@@ -71,10 +61,6 @@ sources:
 > "An action applied to a key or other piece of secret data. After a key or piece of secret data is destroyed, no information about its value can be recovered."
 > Link: https://csrc.nist.gov/glossary/term/destroy
 
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
-> "A method of erasing electronically stored data, cryptographic keys, and credentials service providers (CSPs) by altering or deleting the contents of the data storage to prevent recovery of the data."
-> Link: https://csrc.nist.gov/glossary/term/destroy
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-56A Rev. 2)
 > "In this Recommendation, to destroy is an action applied to a key or a piece of secret data. After a key or a piece of secret data is destroyed, no information about its value can be recovered."
 > Link: https://csrc.nist.gov/glossary/term/destroy
@@ -93,10 +79,3 @@ sources:
 
 ## Related Terms
 - [secret](secret.md)
-- [information](information.md)
-- [value](value.md)
-- [sanitization](sanitization.md)
-- [target](target.md)
-- [data-recovery](data-recovery.md)
-- [infeasible](infeasible.md)
-- [state](state.md)

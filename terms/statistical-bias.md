@@ -2,12 +2,11 @@
 term: statistical bias
 slug: statistical-bias
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-226), a form of bias that occurs when the expected
-  value of a released statistic does not match the true statistic.
+summary: A form of bias that occurs when the expected value of a released statistic
+  does not match the true statistic.
+summary_source: NIST CSRC (NIST SP 800-226)
 aliases: []
-related_terms:
-- value
-- match
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-226)
 > "A form of bias that occurs when the expected value of a released statistic does not match the true statistic."
 > Link: https://csrc.nist.gov/glossary/term/statistical_bias
-
-## Related Terms
-- [value](value.md)
-- [match](match.md)

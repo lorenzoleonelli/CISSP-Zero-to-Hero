@@ -2,8 +2,8 @@
 term: semiblock
 slug: semiblock
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38F), given a block cipher, a bit string whose
-  length is half of the block size.
+summary: Given a block cipher, a bit string whose length is half of the block size.
+summary_source: NIST CSRC (NIST SP 800-38F)
 aliases: []
 related_terms:
 - block-cipher

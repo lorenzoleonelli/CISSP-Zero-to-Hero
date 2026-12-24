@@ -2,22 +2,17 @@
 term: POP
 slug: pop
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-16D), a mailbox access protocol defined by IETF
-  RFC 1939. POP is one of the most commonly used mailbox access protocols.
+summary: A mailbox access protocol defined by IETF RFC 1939. POP is one of the most
+  commonly used mailbox access protocols.
+summary_source: NIST CSRC (NIST SP 1800-16D)
 aliases:
-- Post Office Protocol (POP)
 - Post Office Protocol
 - Proof of possession (POP)
+- Post Office Protocol (POP)
 - Proof of possession
 related_terms:
-- access
-- protocol
-- verification
-- process
-- assurance
-- owner
-- key-pair
-- private-key
+- internet-engineering-task-force-ietf
+- request-for-comment-rfc
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -62,11 +57,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/post_office_protocol
 
 ## Related Terms
-- [access](access.md)
-- [protocol](protocol.md)
-- [verification](verification.md)
-- [process](process.md)
-- [assurance](assurance.md)
-- [owner](owner.md)
-- [key-pair](key-pair.md)
-- [private-key](private-key.md)
+- [internet-engineering-task-force-ietf](internet-engineering-task-force-ietf.md)
+- [request-for-comment-rfc](request-for-comment-rfc.md)

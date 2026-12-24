@@ -2,12 +2,11 @@
 term: <em>Conditioning (of noise source output)</em>
 slug: em-conditioning-of-noise-source-output-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-90B), a method of processing the raw data to reduce
-  bias and/or ensure that the entropy rate of the conditioned output is no less than
-  some specified amount.
+summary: A method of processing the raw data to reduce bias and/or ensure that the
+  entropy rate of the conditioned output is no less than some specified amount.
+summary_source: NIST CSRC (NIST SP 800-90B)
 aliases: []
 related_terms:
-- processing
 - entropy
 review_status: sourced_draft
 review_reasons: []
@@ -22,5 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/conditioning
 
 ## Related Terms
-- [processing](processing.md)
 - [entropy](entropy.md)

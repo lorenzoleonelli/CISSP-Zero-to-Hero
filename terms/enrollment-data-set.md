@@ -2,15 +2,13 @@
 term: Enrollment Data Set
 slug: enrollment-data-set
 manual_locked: false
-summary: Per NIST CSRC (FIPS 201-3), a record that includes information about a biometric
-  enrollment (i.e., name and role of the acquiring agent, office and organization,
-  time, place, and acquisition method).
+summary: A record that includes information about a biometric enrollment (i.e., name
+  and role of the acquiring agent, office and organization, time, place, and acquisition
+  method).
+summary_source: NIST CSRC (FIPS 201-3)
 aliases: []
 related_terms:
-- information
 - biometric
-- enrollment
-- agent
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +22,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/enrollment_data_set
 
 ## Related Terms
-- [information](information.md)
 - [biometric](biometric.md)
-- [enrollment](enrollment.md)
-- [agent](agent.md)

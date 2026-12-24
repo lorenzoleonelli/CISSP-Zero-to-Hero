@@ -2,14 +2,12 @@
 term: Filesystem virtualization
 slug: filesystem-virtualization
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-190), a form of virtualization that allows multiple
-  containers to share the same physical storage without the ability to access or alter
-  the storage of other containers.
+summary: A form of virtualization that allows multiple containers to share the same
+  physical storage without the ability to access or alter the storage of other containers.
+summary_source: NIST CSRC (NIST SP 800-190)
 aliases: []
 related_terms:
 - virtualization
-- share
-- access
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,5 +22,3 @@ sources:
 
 ## Related Terms
 - [virtualization](virtualization.md)
-- [share](share.md)
-- [access](access.md)

@@ -2,11 +2,12 @@
 term: Asset Reporting Format Report
 slug: asset-reporting-format-report
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7694), the collection of all assets, report requests,
-  reports, and relationships for a given instance of ARF.
+summary: The collection of all assets, report requests, reports, and relationships
+  for a given instance of ARF.
+summary_source: NIST CSRC (NISTIR 7694)
 aliases: []
 related_terms:
-- collection
+- asset-reporting-format
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,4 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/asset_reporting_format_report
 
 ## Related Terms
-- [collection](collection.md)
+- [asset-reporting-format](asset-reporting-format.md)

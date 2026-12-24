@@ -2,14 +2,13 @@
 term: attack sensing, warning, and response
 slug: attack-sensing-warning-and-response
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a set of security services
-  that cooperate with audit service to detect and react to indications of threat actions,
-  including both inside and outside attacks. (See: indicator.).'
+summary: 'A set of security services that cooperate with audit service to detect and
+  react to indications of threat actions, including both inside and outside attacks.
+  (See: indicator.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - indicator
-- reference
-- negative-control-security
 - audit-service
 - threat
 review_status: sourced_draft
@@ -26,7 +25,5 @@ sources:
 
 ## Related Terms
 - [indicator](indicator.md)
-- [reference](reference.md)
-- [negative-control-security](negative-control-security.md)
 - [audit-service](audit-service.md)
 - [threat](threat.md)

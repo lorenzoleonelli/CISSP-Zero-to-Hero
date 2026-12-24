@@ -2,19 +2,15 @@
 term: COMSEC account
 slug: comsec-account
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), an administrative entity
-  identified by an account number, used to maintain accountability, custody and control
-  of COMSEC material. Per IETF RFC 4949 (Other / Non-security term), /U.S. Government/
-  "Administrative entity, identified by an account number, used to maintain accountability,
-  custody, and control of COMSEC material." [C4009] (See: COMSEC custodian.).'
+summary: An administrative entity identified by an account number, used to maintain
+  accountability, custody and control of COMSEC material.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
 - comsec-custodian
-- entity
-- account
 - accountability
 - comsec-material
-- negative-control-security
+- administrative-incident-comsec
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -37,8 +33,6 @@ sources:
 
 ## Related Terms
 - [comsec-custodian](comsec-custodian.md)
-- [entity](entity.md)
-- [account](account.md)
 - [accountability](accountability.md)
 - [comsec-material](comsec-material.md)
-- [negative-control-security](negative-control-security.md)
+- [administrative-incident-comsec](administrative-incident-comsec.md)

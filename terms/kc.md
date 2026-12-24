@@ -2,14 +2,15 @@
 term: KC
 slug: kc
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-227), a procedure that provides assurance to one
-  party (i.e., key-confirmation recipient) that another party (i.e., key-confirmation
-  provider) possesses the correct secret keying material and/or shared secret from
-  which that secret keying material is derived.
-aliases: []
+summary: A procedure that provides assurance to one party (i.e., key-confirmation
+  recipient) that another party (i.e., key-confirmation provider) possesses the correct
+  secret keying material and/or shared secret from which that secret keying material
+  is derived.
+summary_source: NIST CSRC (NIST SP 800-227)
+aliases:
+- key confirmation
+- Key-Confirmation
 related_terms:
-- assurance
-- party
 - key-confirmation-recipient
 - key-confirmation-provider
 - secret-keying-material
@@ -27,8 +28,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/kc
 
 ## Related Terms
-- [assurance](assurance.md)
-- [party](party.md)
 - [key-confirmation-recipient](key-confirmation-recipient.md)
 - [key-confirmation-provider](key-confirmation-provider.md)
 - [secret-keying-material](secret-keying-material.md)

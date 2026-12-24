@@ -2,12 +2,11 @@
 term: Assurance- signature
 slug: assurance-signature
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-89), a digital signature on a private-key-possession
-  assurance message.
+summary: A digital signature on a private-key-possession assurance message.
+summary_source: NIST CSRC (NIST SP 800-89)
 aliases: []
 related_terms:
 - digital-signature
-- possession
 - assurance-message
 review_status: sourced_draft
 review_reasons: []
@@ -23,5 +22,4 @@ sources:
 
 ## Related Terms
 - [digital-signature](digital-signature.md)
-- [possession](possession.md)
 - [assurance-message](assurance-message.md)

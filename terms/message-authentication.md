@@ -2,12 +2,11 @@
 term: Message authentication
 slug: message-authentication
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152, NIST SP 800-57 Part 2 Rev.1), a process that
-  provides assurance of the integrity of messages, documents or stored data.
+summary: A process that provides assurance of the integrity of messages, documents
+  or stored data.
+summary_source: NIST CSRC (NIST SP 800-152, NIST SP 800-57 Part 2 Rev.1)
 aliases: []
 related_terms:
-- process
-- assurance
 - integrity
 review_status: sourced_draft
 review_reasons: []
@@ -22,6 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/message_authentication
 
 ## Related Terms
-- [process](process.md)
-- [assurance](assurance.md)
 - [integrity](integrity.md)

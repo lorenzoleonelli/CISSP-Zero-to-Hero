@@ -2,12 +2,12 @@
 term: Sybil Attack
 slug: sybil-attack
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8301), a cybersecurity attack wherein an attacker creates
-  multiple accounts and pretends to be many persons at once.
+summary: A cybersecurity attack wherein an attacker creates multiple accounts and
+  pretends to be many persons at once.
+summary_source: NIST CSRC (NISTIR 8301)
 aliases: []
 related_terms:
 - cybersecurity
-- attack
 - attacker
 review_status: sourced_draft
 review_reasons: []
@@ -23,5 +23,4 @@ sources:
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [attack](attack.md)
 - [attacker](attacker.md)

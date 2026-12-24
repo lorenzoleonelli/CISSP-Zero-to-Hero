@@ -2,14 +2,13 @@
 term: Global System for Mobile Communications (GSM)
 slug: global-system-for-mobile-communications-gsm
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-101 Rev. 1, NISTIR 7250), a set of standards for
-  second generation, cellular networks currently maintained by the 3rd Generation
-  Partnership Project (3GPP).
+summary: A set of standards for second generation, cellular networks currently maintained
+  by the 3rd Generation Partnership Project (3GPP).
+summary_source: NIST CSRC (NIST SP 800-101 Rev. 1, NISTIR 7250)
 aliases:
 - Global System for Mobile Communications
 - GSM
-related_terms:
-- project
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -36,6 +35,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 7250)
 > "A set of standards for second generation, cellular networks currently maintained by the 3rd Generation Partnership Project (3GPP)."
 > Link: https://csrc.nist.gov/glossary/term/gsm
-
-## Related Terms
-- [project](project.md)

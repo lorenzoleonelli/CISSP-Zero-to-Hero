@@ -2,18 +2,13 @@
 term: assurance
 slug: assurance
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-53A Rev. 5), grounds for justified confidence
-  that a [security or privacy] claim has been or will be achieved.
-aliases: []
+summary: Grounds for justified confidence that a [security or privacy] claim has been
+  or will be achieved.
+summary_source: NIST CSRC (NIST SP 800-53A Rev. 5)
+aliases:
+- Security Assurance
 related_terms:
-- negative-control-security
 - privacy
-- claim
-- features
-- architecture
-- information-system
-- security-policy
-- security-controls
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -126,11 +121,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/assurance
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
 - [privacy](privacy.md)
-- [claim](claim.md)
-- [features](features.md)
-- [architecture](architecture.md)
-- [information-system](information-system.md)
-- [security-policy](security-policy.md)
-- [security-controls](security-controls.md)

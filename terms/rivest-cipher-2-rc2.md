@@ -2,16 +2,17 @@
 term: 'Rivest Cipher #2 (RC2)'
 slug: rivest-cipher-2-rc2
 manual_locked: false
-summary: Per IETF RFC 4949 (Normative / Defined term), a proprietary, variable-key-length
-  block cipher invented by Ron Rivest for RSA Data Security, Inc.
+summary: A proprietary, variable-key-length block cipher invented by Ron Rivest for
+  RSA Data Security, Inc.
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases:
 - 'Rivest Cipher #2'
 - RC2
 related_terms:
 - proprietary
-- variable
 - block-cipher
 - data-security
+- rivest-shamir-adleman-rsa
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,6 +27,6 @@ sources:
 
 ## Related Terms
 - [proprietary](proprietary.md)
-- [variable](variable.md)
 - [block-cipher](block-cipher.md)
 - [data-security](data-security.md)
+- [rivest-shamir-adleman-rsa](rivest-shamir-adleman-rsa.md)

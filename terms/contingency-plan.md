@@ -2,20 +2,17 @@
 term: contingency plan
 slug: contingency-plan
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a plan for emergency
-  response, backup operations, and post- disaster recovery in a system as part of
-  a security program to ensure availability of critical system resources and facilitate
-  continuity of operations in a crisis. [NCS04] (See: availability.).'
+summary: 'A plan for emergency response, backup operations, and post- disaster recovery
+  in a system as part of a security program to ensure availability of critical system
+  resources and facilitate continuity of operations in a crisis. [NCS04] (See: availability.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - availability
-- reference
 - emergency-response
 - backup
 - disaster-recovery-plan
-- negative-control-security
 - critical
-- continuity
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,10 +27,7 @@ sources:
 
 ## Related Terms
 - [availability](availability.md)
-- [reference](reference.md)
 - [emergency-response](emergency-response.md)
 - [backup](backup.md)
 - [disaster-recovery-plan](disaster-recovery-plan.md)
-- [negative-control-security](negative-control-security.md)
 - [critical](critical.md)
-- [continuity](continuity.md)

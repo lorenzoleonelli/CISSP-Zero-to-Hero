@@ -2,13 +2,13 @@
 term: protocol suite
 slug: protocol-suite
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a complementary collection
-  of communication protocols used in a computer network. (See: IPS, OSI.).'
+summary: 'A complementary collection of communication protocols used in a computer
+  network. (See: IPS, OSI.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
+- internet-protocol-suite-ips
 - osi
-- reference
-- collection
 - computer-network
 review_status: sourced_draft
 review_reasons: []
@@ -23,7 +23,6 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
+- [internet-protocol-suite-ips](internet-protocol-suite-ips.md)
 - [osi](osi.md)
-- [reference](reference.md)
-- [collection](collection.md)
 - [computer-network](computer-network.md)

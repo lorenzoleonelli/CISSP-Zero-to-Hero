@@ -2,15 +2,12 @@
 term: closed storage
 slug: closed-storage
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), the storage of classified
-  information in properly secured General Services Administration-approved security
-  containers.
+summary: The storage of classified information in properly secured General Services
+  Administration-approved security containers.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
 - classified
-- information
-- approved
-- negative-control-security
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,6 +22,3 @@ sources:
 
 ## Related Terms
 - [classified](classified.md)
-- [information](information.md)
-- [approved](approved.md)
-- [negative-control-security](negative-control-security.md)

@@ -2,11 +2,10 @@
 term: Body
 slug: body
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-45 Version 2), the section of an email message
-  that contains the actual content of the message.
+summary: The section of an email message that contains the actual content of the message.
+summary_source: NIST CSRC (NIST SP 800-45 Version 2)
 aliases: []
-related_terms:
-- message
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-45 Version 2)
 > "The section of an email message that contains the actual content of the message."
 > Link: https://csrc.nist.gov/glossary/term/body
-
-## Related Terms
-- [message](message.md)

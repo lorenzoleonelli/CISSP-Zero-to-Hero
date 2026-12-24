@@ -2,11 +2,11 @@
 term: Hashing algorithm
 slug: hashing-algorithm
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-106), a sequence of steps to execute a cryptographic
-  hash function (see Cryptographic hash function).
+summary: A sequence of steps to execute a cryptographic hash function (see Cryptographic
+  hash function).
+summary_source: NIST CSRC (NIST SP 800-106)
 aliases: []
 related_terms:
-- sequence
 - cryptographic-hash-function
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/hashing_algorithm
 
 ## Related Terms
-- [sequence](sequence.md)
 - [cryptographic-hash-function](cryptographic-hash-function.md)

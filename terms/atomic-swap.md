@@ -2,9 +2,9 @@
 term: Atomic Swap
 slug: atomic-swap
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8301), an exchange of tokens that does not involve
-  the intervention of any trusted intermediary and automatically reverts if all of
-  the provisions are not met.
+summary: An exchange of tokens that does not involve the intervention of any trusted
+  intermediary and automatically reverts if all of the provisions are not met.
+summary_source: NIST CSRC (NISTIR 8301)
 aliases: []
 related_terms:
 - trusted

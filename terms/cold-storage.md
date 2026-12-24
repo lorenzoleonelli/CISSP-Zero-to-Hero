@@ -2,8 +2,9 @@
 term: Cold Storage
 slug: cold-storage
 manual_locked: false
-summary: Per Huntress, cold storage is a method of archiving data by storing the data
-  on a database that is typically not quickly accessible.
+summary: Cold storage is a method of archiving data by storing the data on a database
+  that is typically not quickly accessible.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms: []
 review_status: sourced_draft

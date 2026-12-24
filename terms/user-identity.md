@@ -2,11 +2,12 @@
 term: user identity
 slug: user-identity
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), see: identity.'
+summary: Identity is whom someone or what something is, for example, the name by which
+  something is known.
+summary_source: 'via Identity: SANS Glossary'
 aliases: []
 related_terms:
 - identity
-- reference
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,4 +22,3 @@ sources:
 
 ## Related Terms
 - [identity](identity.md)
-- [reference](reference.md)

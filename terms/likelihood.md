@@ -2,13 +2,11 @@
 term: likelihood
 slug: likelihood
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-161), a weighted factor based on a subjective
-  analysis of the probability that a given threat is capable of exploiting a given
-  vulnerability.
+summary: A weighted factor based on a subjective analysis of the probability that
+  a given threat is capable of exploiting a given vulnerability
+summary_source: NIST CSRC (NIST SP 800-161)
 aliases: []
 related_terms:
-- factor
-- analysis
 - threat
 - vulnerability
 review_status: needs_review
@@ -46,7 +44,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/likelihood
 
 ## Related Terms
-- [factor](factor.md)
-- [analysis](analysis.md)
 - [threat](threat.md)
 - [vulnerability](vulnerability.md)

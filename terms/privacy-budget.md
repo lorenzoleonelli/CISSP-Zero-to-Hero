@@ -2,13 +2,12 @@
 term: privacy budget
 slug: privacy-budget
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-226), an upper bound on allowable cumulative privacy
-  loss across all analyses that process a single dataset.
+summary: An upper bound on allowable cumulative privacy loss across all analyses that
+  process a single dataset.
+summary_source: NIST CSRC (NIST SP 800-226)
 aliases: []
 related_terms:
-- metadata-bound
 - privacy-loss
-- process
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/privacy_budget
 
 ## Related Terms
-- [metadata-bound](metadata-bound.md)
 - [privacy-loss](privacy-loss.md)
-- [process](process.md)

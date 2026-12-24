@@ -2,11 +2,11 @@
 term: <em>[x]s</em>
 slug: em-x-s-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38C), the binary representation of the non-negative
-  integer x, in s bits, where x<2s.
+summary: The binary representation of the non-negative integer x, in s bits, where
+  x<2s.
+summary_source: NIST CSRC (NIST SP 800-38C)
 aliases: []
-related_terms:
-- string
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -33,6 +33,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-38F)
 > "The binary representation of the non-negative integer x as a string of s bits, where x < 2s."
 > Link: https://csrc.nist.gov/glossary/term/bracket_x_sub_s
-
-## Related Terms
-- [string](string.md)

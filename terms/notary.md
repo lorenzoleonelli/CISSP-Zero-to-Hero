@@ -2,13 +2,12 @@
 term: Notary
 slug: notary
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8301), a trusted entity that submits transactions across
-  blockchains on behalf of users, often with respect to tokens the users have previously
-  locked up.
+summary: A trusted entity that submits transactions across blockchains on behalf of
+  users, often with respect to tokens the users have previously locked up.
+summary_source: NIST CSRC (NISTIR 8301)
 aliases: []
 related_terms:
 - trusted
-- entity
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,4 +22,3 @@ sources:
 
 ## Related Terms
 - [trusted](trusted.md)
-- [entity](entity.md)

@@ -2,10 +2,10 @@
 term: plan of action and milestones
 slug: plan-of-action-and-milestones
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2022), a tool that identifies tasks that need to
-  be accomplished. It details resources required to accomplish the elements of the
-  plan, any milestones in meeting the tasks, and scheduled completion dates for the
-  milestones.
+summary: A tool that identifies tasks that need to be accomplished. It details resources
+  required to accomplish the elements of the plan, any milestones in meeting the tasks,
+  and scheduled completion dates for the milestones.
+summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases: []
 related_terms: []
 review_status: needs_review

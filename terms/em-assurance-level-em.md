@@ -2,8 +2,9 @@
 term: <em>assurance_level</em>
 slug: em-assurance-level-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-89), the level of assurance (e.g., HIGH, MEDIUM,
-  or LOW) that a claimed signatory possesses the private signature key.
+summary: The level of assurance (e.g., HIGH, MEDIUM, or LOW) that a claimed signatory
+  possesses the private signature key.
+summary_source: NIST CSRC (NIST SP 800-89)
 aliases: []
 related_terms:
 - level-of-assurance

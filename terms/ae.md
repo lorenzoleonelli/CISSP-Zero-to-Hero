@@ -2,15 +2,17 @@
 term: AE
 slug: ae
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38D), the function of GCM in which the plaintext
-  is encrypted into the ciphertext, and an authentication tag is generated on the
-  AAD and the ciphertext.
-aliases: []
+summary: The function of GCM in which the plaintext is encrypted into the ciphertext,
+  and an authentication tag is generated on the AAD and the ciphertext.
+summary_source: NIST CSRC (NIST SP 800-38D)
+aliases:
+- Authenticated Encryption
 related_terms:
-- communicate-p-function
 - plaintext
 - ciphertext
 - authentication-tag
+- galois-counter-mode
+- aad
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +26,8 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/ae
 
 ## Related Terms
-- [communicate-p-function](communicate-p-function.md)
 - [plaintext](plaintext.md)
 - [ciphertext](ciphertext.md)
 - [authentication-tag](authentication-tag.md)
+- [galois-counter-mode](galois-counter-mode.md)
+- [aad](aad.md)

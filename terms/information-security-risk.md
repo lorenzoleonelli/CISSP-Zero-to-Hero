@@ -2,21 +2,17 @@
 term: information security risk
 slug: information-security-risk
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015), the risk to organizational operations (including
-  mission, functions, image, reputation), organizational assets, individuals, other
-  organizations, and the Nation due to the potential for unauthorized access, use,
-  disclosure, disruption, modification, or destruction of information and/or information
-  systems. See risk.
+summary: The risk to organizational operations (including mission, functions, image,
+  reputation), organizational assets, individuals, other organizations, and the Nation
+  due to the potential for unauthorized access, use, disclosure, disruption, modification,
+  or destruction of information and/or information systems. See risk.
+summary_source: NIST CSRC (CNSSI 4009-2015)
 aliases: []
 related_terms:
 - mission
-- image
-- individuals
 - unauthorized-access
 - disclosure
 - disruption
-- information
-- backup
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -62,10 +58,6 @@ sources:
 
 ## Related Terms
 - [mission](mission.md)
-- [image](image.md)
-- [individuals](individuals.md)
 - [unauthorized-access](unauthorized-access.md)
 - [disclosure](disclosure.md)
 - [disruption](disruption.md)
-- [information](information.md)
-- [backup](backup.md)

@@ -2,9 +2,10 @@
 term: Extended ACLs (Cisco)
 slug: extended-acls-cisco
 manual_locked: false
-summary: Per SANS, extended ACLs are a more powerful form of Standard ACLs on Cisco
-  routers. They can make filtering decisions based on IP addresses (source or destination),
+summary: Extended ACLs are a more powerful form of Standard ACLs on Cisco routers.
+  They can make filtering decisions based on IP addresses (source or destination),
   Ports (source or destination), protocols, and whether a session is established.
+summary_source: SANS Glossary
 aliases:
 - Extended ACLs
 - Cisco
@@ -14,10 +15,6 @@ aliases:
 - Standard ACLs
 related_terms:
 - session
-- router
-- stateful-firewall
-- packet
-- ip-address
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -47,7 +44,3 @@ sources:
 
 ## Related Terms
 - [session](session.md)
-- [router](router.md)
-- [stateful-firewall](stateful-firewall.md)
-- [packet](packet.md)
-- [ip-address](ip-address.md)

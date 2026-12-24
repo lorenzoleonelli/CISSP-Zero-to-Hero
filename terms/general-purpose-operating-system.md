@@ -2,8 +2,9 @@
 term: General-purpose operating system
 slug: general-purpose-operating-system
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-190), a host operating system that can be used
-  to run many kinds of applications, not just applications in containers.
+summary: A host operating system that can be used to run many kinds of applications,
+  not just applications in containers.
+summary_source: NIST CSRC (NIST SP 800-190)
 aliases: []
 related_terms:
 - host-operating-system

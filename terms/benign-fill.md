@@ -2,19 +2,18 @@
 term: benign fill
 slug: benign-fill
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), process by which keying material
-  is generated, distributed, and placed into an ECU without exposure to any human
-  or other system entity, except the cryptographic module that consumes and uses the
-  material. (See: benign.).'
+summary: 'Process by which keying material is generated, distributed, and placed into
+  an ECU without exposure to any human or other system entity, except the cryptographic
+  module that consumes and uses the material. (See: benign.)'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - benign
-- process
 - keying-material
 - exposure
 - other-system
-- entity
 - cryptographic-module
+- ecu
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -29,9 +28,8 @@ sources:
 
 ## Related Terms
 - [benign](benign.md)
-- [process](process.md)
 - [keying-material](keying-material.md)
 - [exposure](exposure.md)
 - [other-system](other-system.md)
-- [entity](entity.md)
 - [cryptographic-module](cryptographic-module.md)
+- [ecu](ecu.md)

@@ -2,8 +2,9 @@
 term: Information Security or InfoSec
 slug: information-security-or-infosec
 manual_locked: false
-summary: Per Huntress, infoSec is the policies and procedures put in place by the
-  organization to protect sensitive data from unauthorized access.
+summary: InfoSec is the policies and procedures put in place by the organization to
+  protect sensitive data from unauthorized access.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - information-security

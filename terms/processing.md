@@ -2,18 +2,15 @@
 term: processing
 slug: processing
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), an operation or set
-  of operations performed on personal information that can include, but is not limited
-  to, the collection, retention, logging, generation, transformation, use, disclosure,
-  transfer, or disposal of personal information.
+summary: An operation or set of operations performed on personal information that
+  can include, but is not limited to, the collection, retention, logging, generation,
+  transformation, use, disclosure, transfer, or disposal of personal information.
+summary_source: NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
 aliases: []
 related_terms:
-- operation
-- personal-information
-- collection
-- transformation
-- disclosure
 - data-processing
+- personal-information
+- disclosure
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -56,9 +53,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/processing
 
 ## Related Terms
-- [operation](operation.md)
-- [personal-information](personal-information.md)
-- [collection](collection.md)
-- [transformation](transformation.md)
-- [disclosure](disclosure.md)
 - [data-processing](data-processing.md)
+- [personal-information](personal-information.md)
+- [disclosure](disclosure.md)

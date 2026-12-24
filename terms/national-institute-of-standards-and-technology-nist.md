@@ -2,30 +2,22 @@
 term: National Institute of Standards and Technology (NIST)
 slug: national-institute-of-standards-and-technology-nist
 manual_locked: false
-summary: 'Per SANS, national Institute of Standards and Technology, a unit of the
-  US Commerce Department. Formerly known as the National Bureau of Standards, NIST
-  promotes and maintains measurement standards. It also has active programs for encouraging
-  and assisting industry and science to develop and use these standards. Per CISA,
-  a non-regulatory federal agency within the U.S. Department of Commerce that develops
-  measurement standards, technology, and guidelines to promote industrial competitiveness
-  and innovation. Per IETF RFC 4949 (Normative / Defined term), a U.S. Department
-  of Commerce organization that promotes U.S. economic growth by working with industry
-  to develop and apply technology, measurements, and standards. Has primary U.S. Government
-  responsibility for INFOSEC standards for sensitive unclassified information. (See:
-  ANSI, DES, DSA, DSS, FIPS, NIAP, NSA.). Per Huntress, nIST is a US agency advancing
-  measurement science, standards, and technology to enhance economic security.'
+summary: National Institute of Standards and Technology, a unit of the US Commerce
+  Department. Formerly known as the National Bureau of Standards, NIST promotes and
+  maintains measurement standards. It also has active programs for encouraging and
+  assisting industry and science to develop and use these standards.
+summary_source: SANS Glossary
 aliases:
 - National Institute of Standards and Technology
 - NIST
 related_terms:
 - american-national-standards-institute-ansi
+- data-encryption-standard-des
+- digital-signature-algorithm-dsa
+- digital-signature-standard-dss
 - fips
 - national-information-assurance-partnership-niap
-- measurement
-- federal-agency
-- information-security
-- sensitive
-- unclassified
+- national-security-agency-nsa
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -69,10 +61,9 @@ sources:
 
 ## Related Terms
 - [american-national-standards-institute-ansi](american-national-standards-institute-ansi.md)
+- [data-encryption-standard-des](data-encryption-standard-des.md)
+- [digital-signature-algorithm-dsa](digital-signature-algorithm-dsa.md)
+- [digital-signature-standard-dss](digital-signature-standard-dss.md)
 - [fips](fips.md)
 - [national-information-assurance-partnership-niap](national-information-assurance-partnership-niap.md)
-- [measurement](measurement.md)
-- [federal-agency](federal-agency.md)
-- [information-security](information-security.md)
-- [sensitive](sensitive.md)
-- [unclassified](unclassified.md)
+- [national-security-agency-nsa](national-security-agency-nsa.md)

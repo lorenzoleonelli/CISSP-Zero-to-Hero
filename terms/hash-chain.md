@@ -2,16 +2,16 @@
 term: Hash chain
 slug: hash-chain
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8202), an append-only data structure where data is
-  bundled into data blocks that include a hash of the previous data block’s data within
-  the newest data block. This data structure provides evidence of tampering because
-  any modification to a data block will change the hash digest recorded by the following
-  data block.
+summary: An append-only data structure where data is bundled into data blocks that
+  include a hash of the previous data block’s data within the newest data block. This
+  data structure provides evidence of tampering because any modification to a data
+  block will change the hash digest recorded by the following data block.
+summary_source: NIST CSRC (NISTIR 8202)
 aliases: []
 related_terms:
 - block
 - tampering
-- hash-digest
+- digest
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,4 +27,4 @@ sources:
 ## Related Terms
 - [block](block.md)
 - [tampering](tampering.md)
-- [hash-digest](hash-digest.md)
+- [digest](digest.md)

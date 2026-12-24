@@ -2,11 +2,13 @@
 term: Contingency Planning
 slug: contingency-planning
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-34 Rev. 1), see Information System Contingency
-  Plan.
-aliases: []
+summary: The development of a contingency plan.
+summary_source: NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev.
+  5, NIST SP 800-57 Part 1 Rev. 3)
+aliases:
+- CP
+- Information System Contingency Plan
 related_terms:
-- information-system-contingency-plan-iscp
 - contingency-plan
 review_status: needs_review
 review_reasons:
@@ -30,5 +32,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/contingency_planning
 
 ## Related Terms
-- [information-system-contingency-plan-iscp](information-system-contingency-plan-iscp.md)
 - [contingency-plan](contingency-plan.md)

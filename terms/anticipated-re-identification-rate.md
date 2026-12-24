@@ -2,12 +2,11 @@
 term: anticipated re-identification rate
 slug: anticipated-re-identification-rate
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-188), when an organization contemplates performing
-  re-identification, the re-identification rate that the resulting de-identified data
-  are likely to have.
+summary: When an organization contemplates performing re-identification, the re-identification
+  rate that the resulting de-identified data are likely to have.
+summary_source: NIST CSRC (NIST SP 800-188)
 aliases: []
 related_terms:
-- identification
 - re-identification-rate
 review_status: sourced_draft
 review_reasons: []
@@ -22,5 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/anticipated_re_identification_rate
 
 ## Related Terms
-- [identification](identification.md)
 - [re-identification-rate](re-identification-rate.md)

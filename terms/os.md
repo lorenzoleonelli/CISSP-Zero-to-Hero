@@ -2,18 +2,14 @@
 term: OS
 slug: os
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), a collection of software that manages computer
-  hardware resources and provides common services for computer programs.
-aliases: []
+summary: A collection of software that manages computer hardware resources and provides
+  common services for computer programs.
+summary_source: NIST CSRC (NIST SP 800-152)
+aliases:
+- operating system
+- Operations System
 related_terms:
-- collection
-- software
-- computer
 - hardware
-- application
-- first
-- fckms-component-component
-- kernel
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -63,11 +59,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/os
 
 ## Related Terms
-- [collection](collection.md)
-- [software](software.md)
-- [computer](computer.md)
 - [hardware](hardware.md)
-- [application](application.md)
-- [first](first.md)
-- [fckms-component-component](fckms-component-component.md)
-- [kernel](kernel.md)

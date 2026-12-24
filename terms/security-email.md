@@ -2,14 +2,12 @@
 term: Security Email
 slug: security-email
 manual_locked: false
-summary: Per Huntress, a security email is a message designed or processed to protect
-  its content, the email sender, and the recipient from cyber threats such as phishing,
-  malware, or unauthorized access.
+summary: A security email is a message designed or processed to protect its content,
+  the email sender, and the recipient from cyber threats such as phishing, malware,
+  or unauthorized access.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
-- message
-- sender
-- cyber
 - phishing
 - malware
 - unauthorized-access
@@ -26,9 +24,6 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [message](message.md)
-- [sender](sender.md)
-- [cyber](cyber.md)
 - [phishing](phishing.md)
 - [malware](malware.md)
 - [unauthorized-access](unauthorized-access.md)

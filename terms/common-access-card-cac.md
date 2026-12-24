@@ -2,18 +2,17 @@
 term: Common Access Card (CAC)
 slug: common-access-card-cac
 manual_locked: false
-summary: Per CISA, common Access Card (CAC) is the standard, credit-card-sized smart
-  card identification. It uses an embedded chip for two-factor authentication, physical
-  access to facilities, and digital access to secure computer networks.
+summary: Common Access Card (CAC) is the standard, credit-card-sized smart card identification.
+  It uses an embedded chip for two-factor authentication, physical access to facilities,
+  and digital access to secure computer networks.
+summary_source: CISA Glossary
 aliases:
 - Common Access Card
 - CAC
 related_terms:
+- call-admission-control-cac
 - smart-card
-- identification
-- two-factor-authentication
-- access
-- computer
+- 2fa
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,8 +26,6 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
+- [call-admission-control-cac](call-admission-control-cac.md)
 - [smart-card](smart-card.md)
-- [identification](identification.md)
-- [two-factor-authentication](two-factor-authentication.md)
-- [access](access.md)
-- [computer](computer.md)
+- [2fa](2fa.md)

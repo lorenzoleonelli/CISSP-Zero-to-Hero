@@ -2,21 +2,16 @@
 term: Blockchain
 slug: blockchain
 manual_locked: false
-summary: Per CISA, blockchain technology enhances cybersecurity by replacing centralized
-  systems with a decentralized, immutable, and cryptographically secure ledger. It
-  reduces single points of failure, secures IoT networks, and provides transparent
-  data integrity. Key benefits include improved authentication, tamper-proof storage,
-  and reduced fraud, though it faces risks from 51% attacks and node-level hacking.
+summary: Blockchain technology enhances cybersecurity by replacing centralized systems
+  with a decentralized, immutable, and cryptographically secure ledger. It reduces
+  single points of failure, secures IoT networks, and provides transparent data integrity.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - blockchain-technology
 - cybersecurity
-- immutable
-- ledger
 - failure
 - data-integrity
-- authentication
-- tamper
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -32,9 +27,5 @@ sources:
 ## Related Terms
 - [blockchain-technology](blockchain-technology.md)
 - [cybersecurity](cybersecurity.md)
-- [immutable](immutable.md)
-- [ledger](ledger.md)
 - [failure](failure.md)
 - [data-integrity](data-integrity.md)
-- [authentication](authentication.md)
-- [tamper](tamper.md)

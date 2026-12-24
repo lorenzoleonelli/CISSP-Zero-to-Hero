@@ -2,11 +2,11 @@
 term: restoration
 slug: restoration
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), the process of changing
-  the status of a suspended (i.e., temporarily invalid) certificate to valid.
+summary: The process of changing the status of a suspended (i.e., temporarily invalid)
+  certificate to valid.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
-- process
 - certificate
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/restoration
 
 ## Related Terms
-- [process](process.md)
 - [certificate](certificate.md)

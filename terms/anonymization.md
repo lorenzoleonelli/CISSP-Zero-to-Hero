@@ -2,11 +2,11 @@
 term: anonymization
 slug: anonymization
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-188), a process that removes the association between
-  the identifying dataset and the data subject.
+summary: A process that removes the association between the identifying dataset and
+  the data subject.
+summary_source: NIST CSRC (NIST SP 800-188)
 aliases: []
 related_terms:
-- process
 - association
 - subject
 review_status: needs_review
@@ -30,6 +30,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/anonymization
 
 ## Related Terms
-- [process](process.md)
 - [association](association.md)
 - [subject](subject.md)

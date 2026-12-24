@@ -2,11 +2,10 @@
 term: <em>Digitization</em>
 slug: em-digitization-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-90B), the process of generating bits from the
-  noise source.
+summary: The process of generating bits from the noise source.
+summary_source: NIST CSRC (NIST SP 800-90B)
 aliases: []
-related_terms:
-- process
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-90B)
 > "The process of generating bits from the noise source."
 > Link: https://csrc.nist.gov/glossary/term/digitization
-
-## Related Terms
-- [process](process.md)

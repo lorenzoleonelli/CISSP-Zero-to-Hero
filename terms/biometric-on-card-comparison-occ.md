@@ -2,22 +2,23 @@
 term: Biometric On-Card Comparison (OCC)
 slug: biometric-on-card-comparison-occ
 manual_locked: false
-summary: Per NIST CSRC (FIPS 201-3), a one-to-one comparison of fingerprint biometric
-  data records transmitted to the PIV Card with a biometric reference previously stored
-  on the PIV Card. In this Standard, OCC is used as a means of performing card activation
-  and as part of Biometric On- Card Comparison Authentication (OCC-AUTH).
+summary: A one-to-one comparison of fingerprint biometric data records transmitted
+  to the PIV Card with a biometric reference previously stored on the PIV Card. In
+  this Standard, OCC is used as a means of performing card activation and as part
+  of Biometric On- Card Comparison Authentication (OCC-AUTH).
+summary_source: NIST CSRC (FIPS 201-3)
 aliases:
 - Biometric On-Card Comparison
 - OCC
 related_terms:
 - one-to-one
-- comparison
 - fingerprint
 - biometric-data
-- records
 - piv-card
 - biometric-reference
-- activation
+- biometric
+- authentication
+- biometric-on-card-comparison-authentication-occ-auth
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -32,10 +33,10 @@ sources:
 
 ## Related Terms
 - [one-to-one](one-to-one.md)
-- [comparison](comparison.md)
 - [fingerprint](fingerprint.md)
 - [biometric-data](biometric-data.md)
-- [records](records.md)
 - [piv-card](piv-card.md)
 - [biometric-reference](biometric-reference.md)
-- [activation](activation.md)
+- [biometric](biometric.md)
+- [authentication](authentication.md)
+- [biometric-on-card-comparison-authentication-occ-auth](biometric-on-card-comparison-authentication-occ-auth.md)

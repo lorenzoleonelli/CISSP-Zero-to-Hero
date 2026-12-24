@@ -2,14 +2,13 @@
 term: GNU
 slug: gnu
 manual_locked: false
-summary: Per SANS, gNU is a Unix-like operating system that comes with source code
-  that can be copied, modified, and redistributed. The GNU project was started in
-  1983 by Richard Stallman and others, who formed the Free Software Foundation.
+summary: GNU is a Unix-like operating system that comes with source code that can
+  be copied, modified, and redistributed. The GNU project was started in 1983 by Richard
+  Stallman and others, who formed the Free Software Foundation.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
-- backup
-- project
-- software
+- os
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,6 +22,4 @@ sources:
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms
-- [backup](backup.md)
-- [project](project.md)
-- [software](software.md)
+- [os](os.md)

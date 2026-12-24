@@ -2,12 +2,12 @@
 term: Trunking
 slug: trunking
 manual_locked: false
-summary: Per SANS, trunking is connecting switched together so that they can share
-  VLAN information between them.
+summary: Trunking is connecting switched together so that they can share VLAN information
+  between them.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
-- share
-- information
+- virtual-local-area-network
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,5 +21,4 @@ sources:
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms
-- [share](share.md)
-- [information](information.md)
+- [virtual-local-area-network](virtual-local-area-network.md)

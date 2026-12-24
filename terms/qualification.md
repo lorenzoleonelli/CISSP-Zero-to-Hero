@@ -2,12 +2,11 @@
 term: qualification
 slug: qualification
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1), process of demonstrating
-  whether an entity is capable of fulfilling specified requirements.
+summary: Process of demonstrating whether an entity is capable of fulfilling specified
+  requirements.
+summary_source: NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
 aliases: []
-related_terms:
-- process
-- entity
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
 > "Process of demonstrating whether an entity is capable of fulfilling specified requirements."
 > Link: https://csrc.nist.gov/glossary/term/qualification
-
-## Related Terms
-- [process](process.md)
-- [entity](entity.md)

@@ -2,22 +2,14 @@
 term: logic bomb
 slug: logic-bomb
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022, NIST SP 800-12 Rev. 1),
-  a piece of code intentionally inserted into a software system that will set off
-  a malicious function when specified conditions are met. Per IETF RFC 4949 (Informational
-  / Cross-reference), malicious logic that activates when specified conditions are
-  met. Usually intended to cause denial of service or otherwise damage system resources.
-  (See: Trojan horse, virus, worm.).'
+summary: A piece of code intentionally inserted into a software system that will set
+  off a malicious function when specified conditions are met.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022, NIST SP 800-12 Rev. 1)
 aliases: []
 related_terms:
-- trojan-horse
 - virus
 - worm
-- software
-- backup
-- communicate-p-function
-- reference
-- malicious-logic
+- trojan-horse
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -39,11 +31,6 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [trojan-horse](trojan-horse.md)
 - [virus](virus.md)
 - [worm](worm.md)
-- [software](software.md)
-- [backup](backup.md)
-- [communicate-p-function](communicate-p-function.md)
-- [reference](reference.md)
-- [malicious-logic](malicious-logic.md)
+- [trojan-horse](trojan-horse.md)

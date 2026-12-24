@@ -2,20 +2,15 @@
 term: IoT Platform
 slug: iot-platform
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8259), a piece of IoT device hardware with supporting
-  software already installed and configured for a manufacturer’s use as the basis
-  of a new IoT device. An IoT platform might also offer third-party services or applications,
-  or a software development kit to help expedite IoT application development.
+summary: A piece of IoT device hardware with supporting software already installed
+  and configured for a manufacturer’s use as the basis of a new IoT device. An IoT
+  platform might also offer third-party services or applications, or a software development
+  kit to help expedite IoT application development.
+summary_source: NIST CSRC (NISTIR 8259)
 aliases: []
 related_terms:
 - iot-device
 - hardware
-- software
-- party
-- application
-- vendor
-- support
-- endpoint
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -39,9 +34,3 @@ sources:
 ## Related Terms
 - [iot-device](iot-device.md)
 - [hardware](hardware.md)
-- [software](software.md)
-- [party](party.md)
-- [application](application.md)
-- [vendor](vendor.md)
-- [support](support.md)
-- [endpoint](endpoint.md)

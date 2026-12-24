@@ -2,12 +2,11 @@
 term: decipherment
 slug: decipherment
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Deprecated usage), synonym for "decryption". Deprecated
-  Definition: IDOCs SHOULD NOT use this term as a synonym for "decryption". However,
-  see the Usage note under "encryption".'
+summary: 'Synonym for "decryption". Deprecated Definition: IDOCs SHOULD NOT use this
+  term as a synonym for "decryption". However, see the Usage note under "encryption".'
+summary_source: IETF RFC 4949 (Deprecated usage)
 aliases: []
 related_terms:
-- deprecated
 - decryption
 - encryption
 review_status: sourced_draft
@@ -19,10 +18,11 @@ sources:
 ---
 
 ### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
-> "Synonym for "decryption". Deprecated Definition: IDOCs SHOULD NOT use this term as a synonym for "decryption". However, see the Usage note under "encryption"."
+> Synonym for "decryption".
+>
+> Deprecated Definition: IDOCs SHOULD NOT use this term as a synonym for "decryption". However, see the Usage note under "encryption".
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [deprecated](deprecated.md)
 - [decryption](decryption.md)
 - [encryption](encryption.md)

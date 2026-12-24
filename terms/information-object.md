@@ -2,13 +2,11 @@
 term: information object
 slug: information-object
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 5308), a well-defined piece of information, definition,
-  or specification that requires a name to identify its use in an instance of communication.
+summary: A well-defined piece of information, definition, or specification that requires
+  a name to identify its use in an instance of communication.
+summary_source: NIST CSRC (NISTIR 5308)
 aliases: []
-related_terms:
-- information
-- specification
-- identify
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,8 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 5308)
 > "A well-defined piece of information, definition, or specification that requires a name to identify its use in an instance of communication."
 > Link: https://csrc.nist.gov/glossary/term/information_object
-
-## Related Terms
-- [information](information.md)
-- [specification](specification.md)
-- [identify](identify.md)

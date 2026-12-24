@@ -2,9 +2,9 @@
 term: Canaries
 slug: canaries
 manual_locked: false
-summary: Per Huntress, named after the songbirds, Ransomware Canaries describe the
-  physical or virtual devices that mimic other devices to lure attackers, helping
-  study their behaviors.
+summary: Named after the songbirds, Ransomware Canaries describe the physical or virtual
+  devices that mimic other devices to lure attackers, helping study their behaviors.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - ransomware

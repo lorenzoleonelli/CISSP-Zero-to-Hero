@@ -2,15 +2,13 @@
 term: superencryption
 slug: superencryption
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), an encryption operation
-  for which the plaintext input to be transformed is the ciphertext output of a previous
-  encryption operation. (Compare: hybrid encryption.).'
+summary: 'An encryption operation for which the plaintext input to be transformed
+  is the ciphertext output of a previous encryption operation. (Compare: hybrid encryption.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - hybrid-encryption
-- reference
 - encryption
-- operation
 - plaintext
 - ciphertext
 review_status: sourced_draft
@@ -27,8 +25,6 @@ sources:
 
 ## Related Terms
 - [hybrid-encryption](hybrid-encryption.md)
-- [reference](reference.md)
 - [encryption](encryption.md)
-- [operation](operation.md)
 - [plaintext](plaintext.md)
 - [ciphertext](ciphertext.md)

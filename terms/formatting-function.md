@@ -2,15 +2,13 @@
 term: Formatting Function
 slug: formatting-function
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38C), the function that transforms the payload,
-  associated data, and nonce into a sequence of complete blocks.
+summary: The function that transforms the payload, associated data, and nonce into
+  a sequence of complete blocks.
+summary_source: NIST CSRC (NIST SP 800-38C)
 aliases: []
 related_terms:
-- communicate-p-function
 - payload
-- associated-data
-- nonce
-- sequence
+- ad
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,8 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/formatting_function
 
 ## Related Terms
-- [communicate-p-function](communicate-p-function.md)
 - [payload](payload.md)
-- [associated-data](associated-data.md)
-- [nonce](nonce.md)
-- [sequence](sequence.md)
+- [ad](ad.md)

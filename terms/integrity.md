@@ -2,15 +2,9 @@
 term: Integrity
 slug: integrity
 manual_locked: false
-summary: 'Per SANS, integrity is the need to ensure that information has not been
-  changed accidentally or deliberately, and that it is accurate and complete. Per
-  CISA, the property whereby information, an information system, or a component of
-  a system has not been modified or destroyed in an unauthorized manner.
-
-  A state in which information has remained unaltered from the point it was produced
-  by a source, during transmission, storage, and eventual receipt by the destination.
-  Per IETF RFC 4949, see: data integrity, datagram integrity service, correctness
-  integrity, source integrity, stream integrity service, system integrity.'
+summary: Integrity is the need to ensure that information has not been changed accidentally
+  or deliberately, and that it is accurate and complete.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - data-integrity
@@ -19,8 +13,6 @@ related_terms:
 - source-integrity
 - stream-integrity-service
 - system-integrity
-- information
-- information-system
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -41,8 +33,8 @@ sources:
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ### CISA — CISA Glossary
-> "The property whereby information, an information system, or a component of a system has not been modified or destroyed in an unauthorized manner.
-A state in which information has remained unaltered from the point it was produced by a source, during transmission, storage, and eventual receipt by the destination."
+> The property whereby information, an information system, or a component of a system has not been modified or destroyed in an unauthorized manner.
+> A state in which information has remained unaltered from the point it was produced by a source, during transmission, storage, and eventual receipt by the destination.
 > Link: https://www.cisa.gov/
 
 ### IETF RFC 4949 — IETF RFC 4949
@@ -56,5 +48,3 @@ A state in which information has remained unaltered from the point it was produc
 - [source-integrity](source-integrity.md)
 - [stream-integrity-service](stream-integrity-service.md)
 - [system-integrity](system-integrity.md)
-- [information](information.md)
-- [information-system](information-system.md)

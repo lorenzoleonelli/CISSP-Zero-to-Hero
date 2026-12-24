@@ -2,13 +2,11 @@
 term: Recipient-usage period
 slug: recipient-usage-period
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4), the period of time during which
-  the protected information is processed (e.g., decrypted).
+summary: The period of time during which the protected information is processed (e.g.,
+  decrypted).
+summary_source: NIST CSRC (NIST SP 800-57 Part 1 Rev. 4)
 aliases: []
-related_terms:
-- information
-- cryptoperiod
-- symmetric-key
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -35,8 +33,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 3)
 > "The period of time during the cryptoperiod of a symmetric key during which the protected information is processed."
 > Link: https://csrc.nist.gov/glossary/term/recipient_usage_period
-
-## Related Terms
-- [information](information.md)
-- [cryptoperiod](cryptoperiod.md)
-- [symmetric-key](symmetric-key.md)

@@ -2,8 +2,9 @@
 term: Qualitative Assessment
 slug: qualitative-assessment
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-55v1, NIST SP 800-55v2), the use of a set of methods,
-  principles, or rules for assessing risk based on nonnumerical categories or levels.
+summary: The use of a set of methods, principles, or rules for assessing risk based
+  on nonnumerical categories or levels.
+summary_source: NIST CSRC (NIST SP 800-55v1, NIST SP 800-55v2)
 aliases: []
 related_terms: []
 review_status: needs_review

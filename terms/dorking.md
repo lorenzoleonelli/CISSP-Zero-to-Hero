@@ -2,13 +2,11 @@
 term: Dorking
 slug: dorking
 manual_locked: false
-summary: Per CISA, using search techniques to hack into vulnerable sites or search
-  for information that is not available in public search results.
+summary: Using search techniques to hack into vulnerable sites or search for information
+  that is not available in public search results.
+summary_source: CISA Glossary
 aliases: []
-related_terms:
-- information
-- public
-- results
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,8 +18,3 @@ sources:
 ### CISA — CISA Glossary
 > "Using search techniques to hack into vulnerable sites or search for information that is not available in public search results."
 > Link: https://www.cisa.gov/
-
-## Related Terms
-- [information](information.md)
-- [public](public.md)
-- [results](results.md)

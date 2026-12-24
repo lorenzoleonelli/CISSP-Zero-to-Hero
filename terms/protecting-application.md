@@ -2,13 +2,10 @@
 term: protecting application
 slug: protecting-application
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2022), an application that controls access to protected
-  resources.
+summary: An application that controls access to protected resources.
+summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases: []
-related_terms:
-- application
-- controls
-- access
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,8 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "An application that controls access to protected resources."
 > Link: https://csrc.nist.gov/glossary/term/protecting_application
-
-## Related Terms
-- [application](application.md)
-- [controls](controls.md)
-- [access](access.md)

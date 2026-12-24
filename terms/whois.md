@@ -2,10 +2,10 @@
 term: WHOIS
 slug: whois
 manual_locked: false
-summary: Per SANS, an IP for finding information about resources on networks.
+summary: An IP for finding information about resources on networks.
+summary_source: SANS Glossary
 aliases: []
-related_terms:
-- information
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -17,6 +17,3 @@ sources:
 ### SANS — SANS Glossary
 > "An IP for finding information about resources on networks."
 > Link: https://www.sans.org/security-resources/glossary-of-terms
-
-## Related Terms
-- [information](information.md)

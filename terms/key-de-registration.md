@@ -2,19 +2,14 @@
 term: Key de-registration
 slug: key-de-registration
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 3),
-  a function in the lifecycle of keying material; the marking of all keying material
-  records and associations to indicate that the key is no longer in use.
+summary: A function in the lifecycle of keying material; the marking of all keying
+  material records and associations to indicate that the key is no longer in use.
+summary_source: NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev.
+  3)
 aliases: []
 related_terms:
-- communicate-p-function
 - keying-material
 - marking
-- records
-- stage
-- ra
-- cryptographic-key
-- information
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -43,11 +38,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/key_de_registration
 
 ## Related Terms
-- [communicate-p-function](communicate-p-function.md)
 - [keying-material](keying-material.md)
 - [marking](marking.md)
-- [records](records.md)
-- [stage](stage.md)
-- [ra](ra.md)
-- [cryptographic-key](cryptographic-key.md)
-- [information](information.md)

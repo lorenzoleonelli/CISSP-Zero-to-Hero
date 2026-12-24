@@ -2,13 +2,11 @@
 term: I
 slug: i
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-20), input Block.
+summary: Input Block
+summary_source: NIST CSRC (NIST SP 800-20)
 aliases: []
 related_terms:
 - input-block
-- byte-string
-- key-pair
-- identifier
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -31,6 +29,3 @@ sources:
 
 ## Related Terms
 - [input-block](input-block.md)
-- [byte-string](byte-string.md)
-- [key-pair](key-pair.md)
-- [identifier](identifier.md)

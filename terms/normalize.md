@@ -2,11 +2,11 @@
 term: Normalize
 slug: normalize
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-86), the process by which differently formatted
-  data is converted into a standardized format and labeled consistently.
+summary: The process by which differently formatted data is converted into a standardized
+  format and labeled consistently.
+summary_source: NIST CSRC (NIST SP 800-86)
 aliases: []
-related_terms:
-- process
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
 > "The process by which differently formatted data is converted into a standardized format and labeled consistently."
 > Link: https://csrc.nist.gov/glossary/term/normalize
-
-## Related Terms
-- [process](process.md)

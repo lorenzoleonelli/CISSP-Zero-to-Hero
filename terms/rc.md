@@ -2,12 +2,13 @@
 term: RC
 slug: rc
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-37 Rev. 2), develop and implement the appropriate
-  activities to maintain plans for resilience and to restore any capabilities or services
-  that were impaired due to a cybersecurity event.
-aliases: []
+summary: Develop and implement the appropriate activities to maintain plans for resilience
+  and to restore any capabilities or services that were impaired due to a cybersecurity
+  event.
+summary_source: NIST CSRC (NIST SP 800-37 Rev. 2)
+aliases:
+- resource consumer
 related_terms:
-- activities
 - resilience
 - restore
 - cybersecurity-event
@@ -24,7 +25,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/rc
 
 ## Related Terms
-- [activities](activities.md)
 - [resilience](resilience.md)
 - [restore](restore.md)
 - [cybersecurity-event](cybersecurity-event.md)

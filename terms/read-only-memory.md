@@ -2,9 +2,10 @@
 term: Read-Only Memory
 slug: read-only-memory
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-88r2), a pre-recorded ISM that can only be read
-  from and not written to.
-aliases: []
+summary: A pre-recorded ISM that can only be read from and not written to.
+summary_source: NIST CSRC (NIST SP 800-88r2)
+aliases:
+- ROM
 related_terms: []
 review_status: needs_review
 review_reasons:

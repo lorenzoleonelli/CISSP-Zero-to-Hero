@@ -2,16 +2,12 @@
 term: QEMU (Quick Emulator)
 slug: qemu-quick-emulator
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-125A), a software module that is a component of
-  the hypervisor platform that supports full virtualization by providing emulation
-  of various hardware devices.
+summary: A software module that is a component of the hypervisor platform that supports
+  full virtualization by providing emulation of various hardware devices.
+summary_source: NIST CSRC (NIST SP 800-125A)
 aliases: []
 related_terms:
-- software
-- module
-- fckms-component-component
-- hypervisor
-- platform
+- cryptographic-module
 - virtualization
 - hardware
 review_status: sourced_draft
@@ -27,10 +23,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/qemu
 
 ## Related Terms
-- [software](software.md)
-- [module](module.md)
-- [fckms-component-component](fckms-component-component.md)
-- [hypervisor](hypervisor.md)
-- [platform](platform.md)
+- [cryptographic-module](cryptographic-module.md)
 - [virtualization](virtualization.md)
 - [hardware](hardware.md)

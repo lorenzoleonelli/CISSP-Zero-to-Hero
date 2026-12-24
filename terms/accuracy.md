@@ -2,20 +2,15 @@
 term: accuracy
 slug: accuracy
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-188), closeness of computations or estimates to
-  the exact or true values that the statistics were intended to measure.
+summary: Closeness of computations or estimates to the exact or true values that the
+  statistics were intended to measure.
+summary_source: NIST CSRC (NIST SP 800-188)
 aliases:
 - accuracy (absolute)
 - absolute
 - accuracy (relative)
 - relative
-related_terms:
-- value
-- reference
-- backup
-- wgs-84
-- agreement
-- navigation
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -56,11 +51,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8323, NIST IR 8323r1)
 > "The degree of agreement between measured or calculated values among the devices and applications dependent on the position, navigation, or time data at an instant in time."
 > Link: https://csrc.nist.gov/glossary/term/accuracy_relative
-
-## Related Terms
-- [value](value.md)
-- [reference](reference.md)
-- [backup](backup.md)
-- [wgs-84](wgs-84.md)
-- [agreement](agreement.md)
-- [navigation](navigation.md)

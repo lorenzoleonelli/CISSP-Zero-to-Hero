@@ -2,10 +2,10 @@
 term: Subdirectory
 slug: subdirectory
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-86), a directory contained within another directory.
+summary: A directory contained within another directory.
+summary_source: NIST CSRC (NIST SP 800-86)
 aliases: []
-related_terms:
-- directory
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -17,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
 > "A directory contained within another directory."
 > Link: https://csrc.nist.gov/glossary/term/subdirectory
-
-## Related Terms
-- [directory](directory.md)

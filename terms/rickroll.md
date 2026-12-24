@@ -2,12 +2,12 @@
 term: Rickroll
 slug: rickroll
 manual_locked: false
-summary: Per CISA, is an internet prank and meme where someone is tricked into clicking
-  a disguised link that unexpectedly opens the music video for Rick Astley's 1987
-  hit song, "Never Gonna Give You Up".
+summary: Is an internet prank and meme where someone is tricked into clicking a disguised
+  link that unexpectedly opens the music video for Rick Astley's 1987 hit song, "Never
+  Gonna Give You Up".
+summary_source: CISA Glossary
 aliases: []
-related_terms:
-- internet
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,6 +19,3 @@ sources:
 ### CISA — CISA Glossary
 > "Is an internet prank and meme where someone is tricked into clicking a disguised link that unexpectedly opens the music video for Rick Astley's 1987 hit song, "Never Gonna Give You Up"."
 > Link: https://www.cisa.gov/
-
-## Related Terms
-- [internet](internet.md)

@@ -2,24 +2,20 @@
 term: CDS
 slug: cds
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-37 Rev. 1, NIST SP 800-53 Rev. 4), a form of controlled
-  interface that provides the ability to manually and/or automatically access and
-  transfer information between different security domains. A CDS may consist of one
-  or more devices.
+summary: A form of controlled interface that provides the ability to manually and/or
+  automatically access and transfer information between different security domains.
+  A CDS may consist of one or more devices.
+summary_source: NIST CSRC (NIST SP 800-37 Rev. 1, NIST SP 800-53 Rev. 4)
 aliases:
+- Card Design Standard
+- Cross Domain Solution
+- Cross-Domain Solutions
 - point-to-point cross domain solution (CDS)
 - point-to-point cross domain solution
 - tactical cross domain solution (CDS)
 - tactical cross domain solution
 related_terms:
 - controlled-interface
-- access
-- information
-- negative-control-security
-- authorization
-- boundary
-- network
-- environment-conditions
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -49,10 +45,3 @@ sources:
 
 ## Related Terms
 - [controlled-interface](controlled-interface.md)
-- [access](access.md)
-- [information](information.md)
-- [negative-control-security](negative-control-security.md)
-- [authorization](authorization.md)
-- [boundary](boundary.md)
-- [network](network.md)
-- [environment-conditions](environment-conditions.md)

@@ -2,15 +2,14 @@
 term: PII Processing
 slug: pii-processing
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8228), an operation or set of operations performed
-  upon PII that can include, but is not limited to, the collection, retention, logging,
-  generation, transformation, use, disclosure, transfer, and disposal of PII.
+summary: An operation or set of operations performed upon PII that can include, but
+  is not limited to, the collection, retention, logging, generation, transformation,
+  use, disclosure, transfer, and disposal of PII.
+summary_source: NIST CSRC (NISTIR 8228)
 aliases: []
 related_terms:
-- operation
-- collection
-- transformation
 - disclosure
+- personal-identifying-information-personally-identifiable-information-pii
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +23,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/pii_processing
 
 ## Related Terms
-- [operation](operation.md)
-- [collection](collection.md)
-- [transformation](transformation.md)
 - [disclosure](disclosure.md)
+- [personal-identifying-information-personally-identifiable-information-pii](personal-identifying-information-personally-identifiable-information-pii.md)

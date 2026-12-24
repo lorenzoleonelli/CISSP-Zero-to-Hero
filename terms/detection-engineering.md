@@ -2,16 +2,13 @@
 term: Detection Engineering
 slug: detection-engineering
 manual_locked: false
-summary: Per Huntress, detection engineering is the process of designing, building,
-  and refining custom ways to spot cyber threats in real time. Instead of relying
-  only on what vendors provide, it means rolling up your sleeves to craft and maintain
-  security rules that actually fit your environment.
+summary: Detection engineering is the process of designing, building, and refining
+  custom ways to spot cyber threats in real time. Instead of relying only on what
+  vendors provide, it means rolling up your sleeves to craft and maintain security
+  rules that actually fit your environment.
+summary_source: Huntress Cybersecurity 101
 aliases: []
-related_terms:
-- process
-- cyber
-- negative-control-security
-- environment
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -31,9 +28,3 @@ sources:
 ### Huntress — Huntress Cybersecurity 101
 > "Detection engineering is the process of designing, building, and refining custom ways to spot cyber threats in real time."
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
-
-## Related Terms
-- [process](process.md)
-- [cyber](cyber.md)
-- [negative-control-security](negative-control-security.md)
-- [environment](environment.md)

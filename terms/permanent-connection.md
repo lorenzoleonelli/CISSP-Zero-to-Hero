@@ -2,12 +2,12 @@
 term: permanent connection
 slug: permanent-connection
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-47 Rev. 1), a perpetual communication channel.
-  Permanent connections are most often made via a dedicated circuit.
+summary: A perpetual communication channel. Permanent connections are most often made
+  via a dedicated circuit.
+summary_source: NIST CSRC (NIST SP 800-47 Rev. 1)
 aliases: []
 related_terms:
 - channel
-- circuit
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,3 @@ sources:
 
 ## Related Terms
 - [channel](channel.md)
-- [circuit](circuit.md)

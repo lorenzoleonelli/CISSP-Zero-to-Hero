@@ -2,17 +2,15 @@
 term: Full Disk Access (FDA)
 slug: full-disk-access-fda
 manual_locked: false
-summary: Per Huntress, a macOS TCC permission that allows software to access sensitive
-  user information.
+summary: A macOS TCC permission that allows software to access sensitive user information.
+summary_source: Huntress Cybersecurity 101
 aliases:
 - Full Disk Access
 - FDA
 related_terms:
 - permission
-- software
-- access
 - sensitive
-- information
+- transparency-consent-control-tcc
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,7 +25,5 @@ sources:
 
 ## Related Terms
 - [permission](permission.md)
-- [software](software.md)
-- [access](access.md)
 - [sensitive](sensitive.md)
-- [information](information.md)
+- [transparency-consent-control-tcc](transparency-consent-control-tcc.md)

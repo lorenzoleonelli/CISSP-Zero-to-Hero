@@ -2,17 +2,12 @@
 term: cryptanalytically relevant quantum computer
 slug: cryptanalytically-relevant-quantum-computer
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-227), a device capable of using quantum algorithms
-  to break a cryptosystem that is secure against classical (i.e., non-quantum) computers.
+summary: A device capable of using quantum algorithms to break a cryptosystem that
+  is secure against classical (i.e., non-quantum) computers.
+summary_source: NIST CSRC (NIST SP 800-227)
 aliases: []
 related_terms:
-- device
-- break
 - cryptosystem
-- computer
-- cryptographic
-- infeasible
-- attack
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,10 +29,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/cryptanalytically_relevant_quantum_computer
 
 ## Related Terms
-- [device](device.md)
-- [break](break.md)
 - [cryptosystem](cryptosystem.md)
-- [computer](computer.md)
-- [cryptographic](cryptographic.md)
-- [infeasible](infeasible.md)
-- [attack](attack.md)

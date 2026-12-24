@@ -2,13 +2,13 @@
 term: Preimage
 slug: preimage
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-106), a message Ms that produces a given message
-  digest when it is processed by a hash function.
+summary: A message Ms that produces a given message digest when it is processed by
+  a hash function.
+summary_source: NIST CSRC (NIST SP 800-106)
 aliases: []
 related_terms:
-- message
-- message-digest
-- hash-function
+- md
+- cryptographic-hash-function
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -30,6 +30,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/preimage
 
 ## Related Terms
-- [message](message.md)
-- [message-digest](message-digest.md)
-- [hash-function](hash-function.md)
+- [md](md.md)
+- [cryptographic-hash-function](cryptographic-hash-function.md)

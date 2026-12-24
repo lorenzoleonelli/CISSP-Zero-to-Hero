@@ -2,9 +2,10 @@
 term: U.S. Secret Service (USSS)
 slug: u-s-secret-service-usss
 manual_locked: false
-summary: Per CISA, a federal law enforcement agency under the Department of Homeland
-  Security (DHS) that has a dual mission of protecting national and visiting leaders
-  and investigating financial and cybercrimes.
+summary: A federal law enforcement agency under the Department of Homeland Security
+  (DHS) that has a dual mission of protecting national and visiting leaders and investigating
+  financial and cybercrimes.
+summary_source: CISA Glossary
 aliases:
 - U.S. Secret Service
 - USSS

@@ -2,10 +2,10 @@
 term: <em>Bi</em>
 slug: em-bi-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38C), the ith block of the formatted input.
+summary: The ith block of the formatted input.
+summary_source: NIST CSRC (NIST SP 800-38C)
 aliases: []
-related_terms:
-- block
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -17,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-38C)
 > "The ith block of the formatted input."
 > Link: https://csrc.nist.gov/glossary/term/bi
-
-## Related Terms
-- [block](block.md)

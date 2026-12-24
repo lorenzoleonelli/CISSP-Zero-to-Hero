@@ -2,13 +2,13 @@
 term: Oversight & Development
 slug: oversight-development
 manual_locked: false
-summary: Per CISA, a NICE Framework category consisting of specialty areas providing
-  leadership, management, direction, and/or development and advocacy so that all individuals
-  and the organization may effectively conduct cybersecurity work.
+summary: A NICE Framework category consisting of specialty areas providing leadership,
+  management, direction, and/or development and advocacy so that all individuals and
+  the organization may effectively conduct cybersecurity work.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - category
-- individuals
 - cybersecurity
 review_status: sourced_draft
 review_reasons: []
@@ -24,5 +24,4 @@ sources:
 
 ## Related Terms
 - [category](category.md)
-- [individuals](individuals.md)
 - [cybersecurity](cybersecurity.md)

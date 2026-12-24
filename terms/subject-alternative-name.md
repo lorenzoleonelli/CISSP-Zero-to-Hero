@@ -2,11 +2,12 @@
 term: Subject Alternative Name
 slug: subject-alternative-name
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D), a field
-  in an X.509 certificate that identifies one or more fully qualified domain names,
-  IP addresses, email addresses, URIs, or UPNs to be associated with the public key
-  contained in a certificate.
-aliases: []
+summary: A field in an X.509 certificate that identifies one or more fully qualified
+  domain names, IP addresses, email addresses, URIs, or UPNs to be associated with
+  the public key contained in a certificate.
+summary_source: NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D)
+aliases:
+- SAN
 related_terms:
 - x-509-certificate
 - domain

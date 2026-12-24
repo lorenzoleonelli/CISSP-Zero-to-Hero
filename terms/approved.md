@@ -2,29 +2,23 @@
 term: approved
 slug: approved
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-108r1), an algorithm or technique for a specific
-  cryptographic use that is specified in a FIPS or NIST Recommendation, adopted in
-  a FIPS or NIST Recommendation, or specified in a list of NIST-approved security
-  functions.
+summary: An algorithm or technique for a specific cryptographic use that is specified
+  in a FIPS or NIST Recommendation, adopted in a FIPS or NIST Recommendation, or specified
+  in a list of NIST-approved security functions.
+summary_source: NIST CSRC (NIST SP 800-108r1)
 aliases: []
 related_terms:
 - algorithm
-- technique
-- specific
-- cryptographic
-- recommendation
 - nist-approved
 - security-functions
-- information
+- federal-information-processing-standards-fips
+- national-institute-of-standards-and-technology-nist
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-108r1)
-  url: https://csrc.nist.gov/glossary/term/approved
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-56C Rev. 2)
   url: https://csrc.nist.gov/glossary/term/approved
 - name: NIST CSRC
   ref: NIST CSRC (FIPS 203, FIPS 204, FIPS 205, NIST SP 800-227, NIST IR 8547)
@@ -103,10 +97,6 @@ sources:
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-108r1)
 > "An algorithm or technique for a specific cryptographic use that is specified in a FIPS or NIST Recommendation, adopted in a FIPS or NIST Recommendation, or specified in a list of NIST-approved security functions."
-> Link: https://csrc.nist.gov/glossary/term/approved
-
-### NIST CSRC — NIST CSRC (NIST SP 800-56C Rev. 2)
-> "An algorithm or technique that is either 1) specified in a Federal Information Processing Standard (FIPS) or NIST Recommendation, 2) adopted in a FIPS or NIST Recommendation, or 3) specified in a list of NIST-approved security functions."
 > Link: https://csrc.nist.gov/glossary/term/approved
 
 ### NIST CSRC — NIST CSRC (FIPS 203, FIPS 204, FIPS 205, NIST SP 800-227, NIST IR 8547)
@@ -207,10 +197,7 @@ sources:
 
 ## Related Terms
 - [algorithm](algorithm.md)
-- [technique](technique.md)
-- [specific](specific.md)
-- [cryptographic](cryptographic.md)
-- [recommendation](recommendation.md)
 - [nist-approved](nist-approved.md)
 - [security-functions](security-functions.md)
-- [information](information.md)
+- [federal-information-processing-standards-fips](federal-information-processing-standards-fips.md)
+- [national-institute-of-standards-and-technology-nist](national-institute-of-standards-and-technology-nist.md)

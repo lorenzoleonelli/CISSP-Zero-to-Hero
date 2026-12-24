@@ -2,13 +2,12 @@
 term: securely resilient
 slug: securely-resilient
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160 Vol. 2, NIST SP 800-160 Vol. 2 Rev. 1), the
-  ability of a system to preserve a secure state despite disruption, to include the
-  system transitions between normal and degraded modes. Securely resilient is a primary
-  objective of systems security engineering.
+summary: The ability of a system to preserve a secure state despite disruption, to
+  include the system transitions between normal and degraded modes. Securely resilient
+  is a primary objective of systems security engineering.
+summary_source: NIST CSRC (NIST SP 800-160 Vol. 2, NIST SP 800-160 Vol. 2 Rev. 1)
 aliases: []
 related_terms:
-- backup
 - secure-state
 - disruption
 - systems-security-engineering
@@ -25,7 +24,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/securely_resilient
 
 ## Related Terms
-- [backup](backup.md)
 - [secure-state](secure-state.md)
 - [disruption](disruption.md)
 - [systems-security-engineering](systems-security-engineering.md)

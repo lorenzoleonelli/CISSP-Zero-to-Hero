@@ -2,18 +2,14 @@
 term: static code analyzer
 slug: static-code-analyzer
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8011 Vol. 4), a tool that analyzes source code without
-  executing the code. Static code analyzers are designed to review bodies of source
-  code (at the programming language level) or compiled code (at the machine language
-  level) to identify poor coding practices. Static code analyzers provide feedback
-  to developers during the code development phase on security flaws that might be
-  introduced into code.
+summary: A tool that analyzes source code without executing the code. Static code
+  analyzers are designed to review bodies of source code (at the programming language
+  level) or compiled code (at the machine language level) to identify poor coding
+  practices.
+summary_source: NIST CSRC (NISTIR 8011 Vol. 4)
 aliases: []
 related_terms:
 - static
-- identify
-- phase
-- negative-control-security
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,6 +24,3 @@ sources:
 
 ## Related Terms
 - [static](static.md)
-- [identify](identify.md)
-- [phase](phase.md)
-- [negative-control-security](negative-control-security.md)

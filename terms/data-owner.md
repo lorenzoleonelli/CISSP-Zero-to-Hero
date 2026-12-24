@@ -2,14 +2,10 @@
 term: Data Owner
 slug: data-owner
 manual_locked: false
-summary: Per SANS, a Data Owner is the entity having responsibility and authority
-  for the data. Per IETF RFC 4949 (Normative / Defined term), the organization that
-  has the final statutory and operational authority for specified information.
+summary: A Data Owner is the entity having responsibility and authority for the data.
+summary_source: SANS Glossary
 aliases: []
-related_terms:
-- entity
-- authority
-- information
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -29,8 +25,3 @@ sources:
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
 > "The organization that has the final statutory and operational authority for specified information."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [entity](entity.md)
-- [authority](authority.md)
-- [information](information.md)

@@ -2,22 +2,15 @@
 term: CMAC
 slug: cmac
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-108, NIST SP 800-56C), cipher-based Message Authentication
-  Code (as specified in NIST SP 800-38B). Per IETF RFC 4949 (Normative / Defined term),
-  a message authentication code [SP38B] that is based on a symmetric block cipher.
-  (See: block cipher.) Derivation: Cipher-based MAC. (Compare: HMAC.) Tutorial: Because
-  CMAC is based on approved, symmetric-key block ciphers, such as AES, CMAC can be
-  considered a mode of operation for those block ciphers. (See: mode of operation.).'
+summary: Cipher-based Message Authentication Code (as specified in NIST SP 800-38B).
+summary_source: NIST CSRC (NIST SP 800-108, NIST SP 800-56C)
 aliases: []
 related_terms:
 - block-cipher
 - hmac
 - mode-of-operation-mode
 - cipher-based-message-authentication-code
-- mandatory-access-control-mac
-- cipher
-- approved
-- block
+- national-institute-of-standards-and-technology-nist
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -35,7 +28,11 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/cmac
 
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "A message authentication code [SP38B] that is based on a symmetric block cipher. (See: block cipher.) Derivation: Cipher-based MAC. (Compare: HMAC.) Tutorial: Because CMAC is based on approved, symmetric-key block ciphers, such as AES, CMAC can be considered a mode of operation for those block ciphers. (See: mode of operation.)"
+> A message authentication code [SP38B] that is based on a symmetric block cipher. (See: block cipher.)
+>
+> Derivation: Cipher-based MAC. (Compare: HMAC.)
+>
+> Tutorial: Because CMAC is based on approved, symmetric-key block ciphers, such as AES, CMAC can be considered a mode of operation for those block ciphers. (See: mode of operation.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
@@ -43,7 +40,4 @@ sources:
 - [hmac](hmac.md)
 - [mode-of-operation-mode](mode-of-operation-mode.md)
 - [cipher-based-message-authentication-code](cipher-based-message-authentication-code.md)
-- [mandatory-access-control-mac](mandatory-access-control-mac.md)
-- [cipher](cipher.md)
-- [approved](approved.md)
-- [block](block.md)
+- [national-institute-of-standards-and-technology-nist](national-institute-of-standards-and-technology-nist.md)

@@ -2,19 +2,17 @@
 term: Federal Profile
 slug: federal-profile
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-213), profile of the IoT device cybersecurity
-  capability core baseline [NISTIR 8259A] and non-technical supporting capability
-  core baseline [NISTIR 8259B] to provide security guidance provided to federal government
-  organizations related to IoT devices.
+summary: Profile of the IoT device cybersecurity capability core baseline [NISTIR
+  8259A] and non-technical supporting capability core baseline [NISTIR 8259B] to provide
+  security guidance provided to federal government organizations related to IoT devices.
+summary_source: NIST CSRC (NIST SP 800-213)
 aliases: []
 related_terms:
 - profile
 - iot-device
 - cybersecurity
-- capability
 - core-baseline
 - non-technical-supporting-capability-core-baseline
-- negative-control-security
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -31,7 +29,5 @@ sources:
 - [profile](profile.md)
 - [iot-device](iot-device.md)
 - [cybersecurity](cybersecurity.md)
-- [capability](capability.md)
 - [core-baseline](core-baseline.md)
 - [non-technical-supporting-capability-core-baseline](non-technical-supporting-capability-core-baseline.md)
-- [negative-control-security](negative-control-security.md)

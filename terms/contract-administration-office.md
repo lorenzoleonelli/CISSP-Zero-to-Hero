@@ -2,9 +2,9 @@
 term: Contract administration office
 slug: contract-administration-office
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-161), an office that performs— (1) Assigned post-award
-  functions related to the administration of contracts; and (2) Assigned pre-award
-  functions.
+summary: An office that performs— (1) Assigned post-award functions related to the
+  administration of contracts; and (2) Assigned pre-award functions.
+summary_source: NIST CSRC (NIST SP 800-161)
 aliases: []
 related_terms: []
 review_status: needs_review

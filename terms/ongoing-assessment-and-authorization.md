@@ -2,23 +2,14 @@
 term: ongoing assessment and authorization
 slug: ongoing-assessment-and-authorization
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2015), maintaining ongoing awareness of information
-  security, vulnerabilities, and threats to support organizational risk management
-  decisions. Note: The terms “continuous” and “ongoing” in this context mean that
-  security controls and organizational risks are assessed and analyzed at a frequency
-  sufficient to support risk-based security decisions to adequately protect organization
-  information. See organizational information security continuous monitoring and automated
-  security monitoring.'
+summary: Maintaining ongoing awareness of information security, vulnerabilities, and
+  threats to support organizational risk management decisions.
+summary_source: NIST CSRC (CNSSI 4009-2015)
 aliases: []
 related_terms:
-- awareness
+- information-security-continuous-monitoring-iscm
 - information-security
-- support
-- risk-management
-- context
-- security-controls
-- frequency
-- negative-control-security
+- capability-manage-and-assess-risk
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -54,11 +45,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/ongoing_assessment_and_authorization
 
 ## Related Terms
-- [awareness](awareness.md)
+- [information-security-continuous-monitoring-iscm](information-security-continuous-monitoring-iscm.md)
 - [information-security](information-security.md)
-- [support](support.md)
-- [risk-management](risk-management.md)
-- [context](context.md)
-- [security-controls](security-controls.md)
-- [frequency](frequency.md)
-- [negative-control-security](negative-control-security.md)
+- [capability-manage-and-assess-risk](capability-manage-and-assess-risk.md)

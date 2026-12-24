@@ -2,21 +2,16 @@
 term: RPKI
 slug: rpki
 manual_locked: false
-summary: Per NIST CSRC (NIST TN 2060), the Resource Public Key Infrastructure is a
-  framework aimed to secure the Internet’s routing infrastructure, in particular the
-  routing information such as the IP address prefix and Originator mapping embedded
-  in the BGP protocol. It provides certificates that are used to verify if the originating
-  AS is permitted to publish the embedded IP address prefix(es).
-aliases: []
+summary: The Resource Public Key Infrastructure is a framework aimed to secure the
+  Internet’s routing infrastructure, in particular the routing information such as
+  the IP address prefix and Originator mapping embedded in the BGP protocol.
+summary_source: NIST CSRC (NIST TN 2060)
+aliases:
+- Resource Public Key Infrastructure
 related_terms:
 - resource-public-key-infrastructure
-- internet
-- information
 - ip-address
-- originator
-- mapping
-- protocol
-- verify
+- border-gateway-protocol-bgp
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -31,10 +26,5 @@ sources:
 
 ## Related Terms
 - [resource-public-key-infrastructure](resource-public-key-infrastructure.md)
-- [internet](internet.md)
-- [information](information.md)
 - [ip-address](ip-address.md)
-- [originator](originator.md)
-- [mapping](mapping.md)
-- [protocol](protocol.md)
-- [verify](verify.md)
+- [border-gateway-protocol-bgp](border-gateway-protocol-bgp.md)

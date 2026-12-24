@@ -2,20 +2,14 @@
 term: awareness training
 slug: awareness-training
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-50r1), the foundational cybersecurity or privacy
-  training program for all personnel. It is designed to help learners understand the
-  roles that they play in protecting information, cybersecurity, and privacy-related
-  assets. It often consists of instructor-led and online courses, exercises, or other
-  methods that inform learners of the acceptable uses of and risks to the organization’s
-  systems.
+summary: The foundational cybersecurity or privacy training program for all personnel.
+  It is designed to help learners understand the roles that they play in protecting
+  information, cybersecurity, and privacy-related assets.
+summary_source: NIST CSRC (NIST SP 800-50r1)
 aliases: []
 related_terms:
 - cybersecurity
 - privacy
-- training
-- learners
-- information
-- acceptable
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -31,7 +25,3 @@ sources:
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
 - [privacy](privacy.md)
-- [training](training.md)
-- [learners](learners.md)
-- [information](information.md)
-- [acceptable](acceptable.md)

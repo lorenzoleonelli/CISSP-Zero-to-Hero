@@ -2,21 +2,21 @@
 term: non-discretionary access control
 slug: non-discretionary-access-control
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-53 Rev. 4), a means of restricting access to objects
-  based on the sensitivity (as represented by a security label) of the information
-  contained in the objects and the formal authorization (i.e., clearance, formal access
-  approvals, and need-to-know) of subjects to access information of such sensitivity.
-  Mandatory Access Control is a type of nondiscretionary access control.
-aliases: []
+summary: A means of restricting access to objects based on the sensitivity (as represented
+  by a security label) of the information contained in the objects and the formal
+  authorization (i.e., clearance, formal access approvals, and need-to-know) of subjects
+  to access information of such sensitivity.
+summary_source: NIST CSRC (NIST SP 800-53 Rev. 4)
+aliases:
+- Mandatory Access Control
+- mandatory access control (MAC)
+- NDAC
 related_terms:
-- access
-- sensitivity
+- mandatory-access-control-mac
 - security-label
-- information
 - formal
 - authorization
 - clearance
-- mandatory-access-control-mac
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -32,9 +32,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/non_discretionary_access_control
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-44 Version 2)
-  url: https://csrc.nist.gov/glossary/term/non_discretionary_access_control
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-53 Rev. 4, NIST SP 800-53 Rev. 5)
   url: https://csrc.nist.gov/glossary/term/non_discretionary_access_control
 ---
 
@@ -54,16 +51,9 @@ sources:
 > "A means of restricting access to system resources based on the sensitivity (as represented by a label) of the information contained in the system resource and the formal authorization (i.e., clearance) of users to access information of such sensitivity."
 > Link: https://csrc.nist.gov/glossary/term/non_discretionary_access_control
 
-### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4, NIST SP 800-53 Rev. 5)
-> "See Mandatory Access Control."
-> Link: https://csrc.nist.gov/glossary/term/non_discretionary_access_control
-
 ## Related Terms
-- [access](access.md)
-- [sensitivity](sensitivity.md)
+- [mandatory-access-control-mac](mandatory-access-control-mac.md)
 - [security-label](security-label.md)
-- [information](information.md)
 - [formal](formal.md)
 - [authorization](authorization.md)
 - [clearance](clearance.md)
-- [mandatory-access-control-mac](mandatory-access-control-mac.md)

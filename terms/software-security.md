@@ -2,13 +2,13 @@
 term: Software Security
 slug: software-security
 manual_locked: false
-summary: Per Huntress, software security means designing, developing, and maintaining
-  software so that it resists attacks or accidental failures. Its main goal is to
-  keep software safe from being misused, altered, or broken—even when hackers or mistakes
-  try to take it down.
+summary: Software security means designing, developing, and maintaining software so
+  that it resists attacks or accidental failures. Its main goal is to keep software
+  safe from being misused, altered, or broken—even when hackers or mistakes try to
+  take it down.
+summary_source: Huntress Cybersecurity 101
 aliases: []
-related_terms:
-- software
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,6 +20,3 @@ sources:
 ### Huntress — Huntress Cybersecurity 101
 > "Software security means designing, developing, and maintaining software so that it resists attacks or accidental failures. Its main goal is to keep software safe from being misused, altered, or broken—even when hackers or mistakes try to take it down."
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
-
-## Related Terms
-- [software](software.md)

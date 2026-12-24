@@ -2,12 +2,12 @@
 term: public channel
 slug: public-channel
 manual_locked: false
-summary: Per NIST CSRC (FIPS 203), a communication channel between two parties. Such
-  a channel can be observed and possibly also corrupted by third parties.
+summary: A communication channel between two parties. Such a channel can be observed
+  and possibly also corrupted by third parties.
+summary_source: NIST CSRC (FIPS 203)
 aliases: []
 related_terms:
 - channel
-- metadata-compromised
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -30,4 +30,3 @@ sources:
 
 ## Related Terms
 - [channel](channel.md)
-- [metadata-compromised](metadata-compromised.md)

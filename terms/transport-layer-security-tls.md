@@ -2,25 +2,22 @@
 term: Transport Layer Security (TLS)
 slug: transport-layer-security-tls
 manual_locked: false
-summary: 'Per SANS, a protocol that ensures privacy between communicating applications
-  and their users on the Internet. When a server and client communicate, TLS ensures
-  that no third party may eavesdrop or tamper with any message. TLS is the successor
-  to the Secure Sockets Layer. Per NIST CSRC (NISTIR 7711), an authentication and
-  encryption protocol widely implemented in browsers and Web servers. HTTP traffic
-  transmitted using TLS is known as HTTPS. Per IETF RFC 4949 (Informational / Cross-reference),
-  see: Transport Layer Security.'
+summary: A protocol that ensures privacy between communicating applications and their
+  users on the Internet. When a server and client communicate, TLS ensures that no
+  third party may eavesdrop or tamper with any message. TLS is the successor to the
+  Secure Sockets Layer.
+summary_source: SANS Glossary
 aliases:
 - Transport Layer Security
 - TLS
+- Secure Sockets Layer (SSL)
 related_terms:
 - tlsp
-- protocol
 - privacy
-- internet
 - server
 - client
-- party
 - tamper
+- secure-sockets-layer-ssl
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -38,9 +35,6 @@ sources:
   ref: NIST CSRC (NIST SP 800-95)
   url: https://csrc.nist.gov/glossary/term/transport_layer_security
 - name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022, NIST SP 1800-21B)
-  url: https://csrc.nist.gov/glossary/term/transport_layer_security
-- name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-95)
   url: https://csrc.nist.gov/glossary/term/transport_layer_security
 - name: NIST CSRC
@@ -48,9 +42,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/transport_layer_security
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-63-3)
-  url: https://csrc.nist.gov/glossary/term/transport_layer_security
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
   url: https://csrc.nist.gov/glossary/term/transport_layer_security
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-63-3)
@@ -88,10 +79,6 @@ sources:
 > "Provides privacy and data integrity between two communicating applications. It is designed to encapsulate other protocols, such as HTTP. TLS v1.0 was released in 1999, providing slight modifications to SSL 3.0."
 > Link: https://csrc.nist.gov/glossary/term/transport_layer_security
 
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022, NIST SP 1800-21B)
-> "A security protocol providing privacy and data integrity between two communicating applications. The protocol is composed of two layers: the TLS Record Protocol and the TLS Handshake Protocol."
-> Link: https://csrc.nist.gov/glossary/term/transport_layer_security
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-95)
 > "Provides privacy and reliability between two communicating applications. It is designed to encapsulate other protocols, such as HTTP. SSL v3.0 was released in 1996. It has been succeeded by IETF's TLS."
 > Link: https://csrc.nist.gov/glossary/term/transport_layer_security
@@ -102,10 +89,6 @@ sources:
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-3)
 > "An authentication and security protocol widely implemented in browsers and web servers. TLS is defined by RFC 5246. TLS is similar to the older SSL protocol, and TLS 1.0 is effectively SSL version 3.1. NIST SP 800-52, Guidelines for the Selection and Use of Transport Layer Security (TLS) Implementations, specifies how TLS is to be used in government applications."
-> Link: https://csrc.nist.gov/glossary/term/transport_layer_security
-
-### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
-> "An authentication and security protocol that is widely implemented in browsers and web servers. TLS is defined by RFC 5246 and RFC 8446. TLS is similar to the older Secure Sockets Layer (SSL) protocol, and TLS 1.0 is effectively SSL version 3.1. [NIST SP 800-52] specifies how TLS is to be used in government applications."
 > Link: https://csrc.nist.gov/glossary/term/transport_layer_security
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-3)
@@ -129,15 +112,15 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "TLS is an Internet protocol [R4346] that is based on, and very similar to, SSL Version 3.0. (Compare: TLSP.) Tutorial: The TLS protocol is misnamed. The name misleadingly suggests that TLS is situated in the IPS Transport Layer, but TLS is always layered above a reliable Transport-Layer protocol (usually TCP) and either layered immediately below or integrated with an Application-Layer protocol (often HTTP)."
+> TLS is an Internet protocol [R4346] that is based on, and very similar to, SSL Version 3.0. (Compare: TLSP.)
+>
+> Tutorial: The TLS protocol is misnamed. The name misleadingly suggests that TLS is situated in the IPS Transport Layer, but TLS is always layered above a reliable Transport-Layer protocol (usually TCP) and either layered immediately below or integrated with an Application-Layer protocol (often HTTP).
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [tlsp](tlsp.md)
-- [protocol](protocol.md)
 - [privacy](privacy.md)
-- [internet](internet.md)
 - [server](server.md)
 - [client](client.md)
-- [party](party.md)
 - [tamper](tamper.md)
+- [secure-sockets-layer-ssl](secure-sockets-layer-ssl.md)

@@ -2,14 +2,12 @@
 term: System Integrator
 slug: system-integrator
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-161r1-upd1), those organizations that provide
-  customized services to the acquirer including for example, custom development, test,
-  operations, and maintenance.
+summary: Those organizations that provide customized services to the acquirer including
+  for example, custom development, test, operations, and maintenance.
+summary_source: NIST CSRC (NIST SP 800-161r1-upd1)
 aliases: []
 related_terms:
 - acquirer
-- integrator
-- communicate-p-function
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -39,5 +37,3 @@ sources:
 
 ## Related Terms
 - [acquirer](acquirer.md)
-- [integrator](integrator.md)
-- [communicate-p-function](communicate-p-function.md)

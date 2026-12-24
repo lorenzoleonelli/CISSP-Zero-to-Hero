@@ -2,13 +2,12 @@
 term: Quantum Cryptography
 slug: quantum-cryptography
 manual_locked: false
-summary: Per Huntress, quantum cryptography is an advanced cybersecurity technique
-  that uses the principles of quantum mechanics to secure data and communications.
+summary: Quantum cryptography is an advanced cybersecurity technique that uses the
+  principles of quantum mechanics to secure data and communications.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - cybersecurity
-- technique
-- communications
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,5 +22,3 @@ sources:
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [technique](technique.md)
-- [communications](communications.md)

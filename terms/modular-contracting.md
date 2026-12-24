@@ -2,15 +2,12 @@
 term: Modular Contracting
 slug: modular-contracting
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-161), under modular contracting, an executive
-  agency’s need for a system is satisfied in successive acquisitions of interoperable
-  increments. Each increment complies with common or commercially accepted standards
-  applicable to information technology so that the increments are compatible with
-  other increments of information technology comprising the system.
+summary: Under modular contracting, an executive agency’s need for a system is satisfied
+  in successive acquisitions of interoperable increments.
+summary_source: NIST CSRC (NIST SP 800-161)
 aliases: []
 related_terms:
-- backup
-- information-technology
+- federal-agency
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -32,5 +29,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/modular_contracting
 
 ## Related Terms
-- [backup](backup.md)
-- [information-technology](information-technology.md)
+- [federal-agency](federal-agency.md)

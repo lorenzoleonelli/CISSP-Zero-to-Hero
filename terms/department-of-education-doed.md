@@ -2,15 +2,14 @@
 term: Department of Education (DoED)
 slug: department-of-education-doed
 manual_locked: false
-summary: Per CISA, a cabinet-level agency of the federal government that establishes
-  policy for, administers, and coordinates most federal assistance to education in
-  the United States.
+summary: A cabinet-level agency of the federal government that establishes policy
+  for, administers, and coordinates most federal assistance to education in the United
+  States.
+summary_source: CISA Glossary
 aliases:
 - Department of Education
 - DoED
-related_terms:
-- policy
-- education
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,7 +21,3 @@ sources:
 ### CISA — CISA Glossary
 > "A cabinet-level agency of the federal government that establishes policy for, administers, and coordinates most federal assistance to education in the United States."
 > Link: https://www.cisa.gov/
-
-## Related Terms
-- [policy](policy.md)
-- [education](education.md)

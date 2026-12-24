@@ -2,8 +2,9 @@
 term: Digest Authentication
 slug: digest-authentication
 manual_locked: false
-summary: Per SANS, digest Authentication allows a web client to compute MD5 hashes
-  of the password to prove it has the password.
+summary: Digest Authentication allows a web client to compute MD5 hashes of the password
+  to prove it has the password.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - client

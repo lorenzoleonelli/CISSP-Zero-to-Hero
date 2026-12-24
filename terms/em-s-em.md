@@ -2,17 +2,11 @@
 term: <em>s</em>
 slug: em-s-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-22 Rev. 1a), the standard deviation of a random
-  variable =Öò(x-m)2f ( x )dx.
+summary: The standard deviation of a random variable =Öò(x-m)2f ( x )dx.
+summary_source: NIST CSRC (NIST SP 800-22 Rev. 1a)
 aliases: []
 related_terms:
 - random-variable
-- data-segment-segment
-- negative-control-security
-- strength
-- randomness-extraction
-- digital-signature
-- string
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -70,9 +64,3 @@ sources:
 
 ## Related Terms
 - [random-variable](random-variable.md)
-- [data-segment-segment](data-segment-segment.md)
-- [negative-control-security](negative-control-security.md)
-- [strength](strength.md)
-- [randomness-extraction](randomness-extraction.md)
-- [digital-signature](digital-signature.md)
-- [string](string.md)

@@ -2,20 +2,12 @@
 term: Threat Agent
 slug: threat-agent
 manual_locked: false
-summary: Per CISA, an individual, group, organization, or government that conducts
-  or has the intent to conduct detrimental activities. Per IETF RFC 4949 (Informational
-  / Cross-reference), a system entity that performs a threat action, or an event that
-  results in a threat action.
+summary: An individual, group, organization, or government that conducts or has the
+  intent to conduct detrimental activities.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- individual
-- group
 - intent
-- activities
-- reference
-- system-entity
-- threat-action
-- event
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -37,11 +29,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [individual](individual.md)
-- [group](group.md)
 - [intent](intent.md)
-- [activities](activities.md)
-- [reference](reference.md)
-- [system-entity](system-entity.md)
-- [threat-action](threat-action.md)
-- [event](event.md)

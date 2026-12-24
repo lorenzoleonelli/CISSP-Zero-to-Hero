@@ -2,16 +2,12 @@
 term: Host operating system
 slug: host-operating-system
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-125), in a hosted virtualization solution, the
-  OS that the hypervisor runs on top of.
+summary: In a hosted virtualization solution, the OS that the hypervisor runs on top
+  of.
+summary_source: NIST CSRC (NIST SP 800-125)
 aliases: []
 related_terms:
 - hosted-virtualization
-- hypervisor
-- backup
-- kernel
-- application-virtualization
-- architecture
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,8 +30,3 @@ sources:
 
 ## Related Terms
 - [hosted-virtualization](hosted-virtualization.md)
-- [hypervisor](hypervisor.md)
-- [backup](backup.md)
-- [kernel](kernel.md)
-- [application-virtualization](application-virtualization.md)
-- [architecture](architecture.md)

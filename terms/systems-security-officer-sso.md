@@ -2,13 +2,16 @@
 term: systems security officer (SSO)
 slug: systems-security-officer-sso
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015), see information systems security officer
-  (ISSO).
+summary: A person responsible for enforcement or administration of the security policy
+  that applies to the system.
+summary_source: 'via System Security Officer (SSO): SANS Glossary'
 aliases:
 - systems security officer
 - SSO
+- information systems security officer (ISSO)
 related_terms:
-- information-security-infosec
+- system-security-officer-sso
+- security-policy
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +25,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/systems_security_officer
 
 ## Related Terms
-- [information-security-infosec](information-security-infosec.md)
+- [system-security-officer-sso](system-security-officer-sso.md)
+- [security-policy](security-policy.md)

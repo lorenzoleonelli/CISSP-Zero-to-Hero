@@ -2,21 +2,14 @@
 term: VRF
 slug: vrf
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-161, NISTIR 7622), confirmation, through the provision
-  of objective evidence, that specified requirements have been fulfilled (e.g., an
-  entity’s requirements have been correctly defined, or an entity’s attributes have
-  been correctly presented; or a procedure or function performs as intended and leads
-  to the expected outcome).
+summary: Confirmation, through the provision of objective evidence, that specified
+  requirements have been fulfilled (e.g., an entity’s requirements have been correctly
+  defined, or an entity’s attributes have been correctly presented; or a procedure
+  or function performs as intended and leads to the expected outcome).
+summary_source: NIST CSRC (NIST SP 800-161, NISTIR 7622)
 aliases: []
 related_terms:
-- entity
-- communicate-p-function
-- outcome
-- process
-- testing
-- media
-- information
-- phase
+- identity-verification
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -59,11 +52,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/vrf
 
 ## Related Terms
-- [entity](entity.md)
-- [communicate-p-function](communicate-p-function.md)
-- [outcome](outcome.md)
-- [process](process.md)
-- [testing](testing.md)
-- [media](media.md)
-- [information](information.md)
-- [phase](phase.md)
+- [identity-verification](identity-verification.md)

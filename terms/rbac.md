@@ -2,27 +2,17 @@
 term: RBAC
 slug: rbac
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4), access control based
-  on user roles (i.e., a collection of access authorizations a user receives based
-  on an explicit or implicit assumption of a given role). Role permissions may be
-  inherited through a role hierarchy and typically reflect the permissions needed
-  to perform defined functions within an organization. A given role may apply to a
-  single individual or to several individuals. Per IETF RFC 4949 (Normative / Defined
-  term), see: role-based access control, rule-based access control. Deprecated Usage:
-  IDOCs that use this term SHOULD state a definition for it because the abbreviation
-  is ambiguous.'
+summary: Access control based on user roles (i.e., a collection of access authorizations
+  a user receives based on an explicit or implicit assumption of a given role). Role
+  permissions may be inherited through a role hierarchy and typically reflect the
+  permissions needed to perform defined functions within an organization.
+summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4)
 aliases:
+- Role Based Access Control
+- Role-Based Access Control
 - role-based access control (RBAC)
-- role-based access control
 related_terms:
-- access-control
-- collection
-- access
-- metadata-explicit
-- metadata-implicit
-- assumption
-- permissions
-- individual
+- ac
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -61,15 +51,10 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/role_based_access_control
 
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "See: role-based access control, rule-based access control. Deprecated Usage: IDOCs that use this term SHOULD state a definition for it because the abbreviation is ambiguous."
+> See: role-based access control, rule-based access control.
+>
+> Deprecated Usage: IDOCs that use this term SHOULD state a definition for it because the abbreviation is ambiguous.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [access-control](access-control.md)
-- [collection](collection.md)
-- [access](access.md)
-- [metadata-explicit](metadata-explicit.md)
-- [metadata-implicit](metadata-implicit.md)
-- [assumption](assumption.md)
-- [permissions](permissions.md)
-- [individual](individual.md)
+- [ac](ac.md)

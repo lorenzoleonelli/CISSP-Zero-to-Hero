@@ -2,26 +2,15 @@
 term: backup
 slug: backup
 manual_locked: false
-summary: 'Per NIST CSRC (NIST CSWP 50), a copy of files and programs made to facilitate
-  recovery. Per IETF RFC 4949 (Informational / Cross-reference), /noun or adjective/
-  Refers to alternate means of performing system functions despite loss of system
-  resources. (See: contingency plan). Example: A reserve copy of data, preferably
-  one that is stored separately from the original, for use if the original becomes
-  lost or damaged. (Compare: archive.). Per Huntress, typically involving online or
-  offsite storage, a backup or backing up saves data to a separate location to ensure
-  its recovery in case of loss or damage.'
+summary: A copy of files and programs made to facilitate recovery.
+summary_source: NIST CSRC (NIST CSWP 50)
 aliases:
 - Backup (system)
 - system
 related_terms:
-- contingency-plan
 - archive
+- contingency-plan
 - recovery
-- reference
-- damage
-- information
-- cryptoperiod
-- key-information
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -99,7 +88,9 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/backup_system
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "/noun or adjective/ Refers to alternate means of performing system functions despite loss of system resources. (See: contingency plan). Example: A reserve copy of data, preferably one that is stored separately from the original, for use if the original becomes lost or damaged. (Compare: archive.)"
+> /noun or adjective/ Refers to alternate means of performing system functions despite loss of system resources. (See: contingency plan).
+>
+> Example: A reserve copy of data, preferably one that is stored separately from the original, for use if the original becomes lost or damaged. (Compare: archive.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ### Huntress — Huntress Cybersecurity 101
@@ -107,11 +98,6 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [contingency-plan](contingency-plan.md)
 - [archive](archive.md)
+- [contingency-plan](contingency-plan.md)
 - [recovery](recovery.md)
-- [reference](reference.md)
-- [damage](damage.md)
-- [information](information.md)
-- [cryptoperiod](cryptoperiod.md)
-- [key-information](key-information.md)

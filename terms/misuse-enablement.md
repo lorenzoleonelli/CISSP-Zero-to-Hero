@@ -2,16 +2,13 @@
 term: misuse enablement
 slug: misuse-enablement
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), in the AML context, a circumvention of
-  technical restrictions imposed by the AI system’s owner on its use, such as restrictions
-  designed to prevent a GenAI system from producing outputs that could cause harm
-  to others.
+summary: In the AML context, a circumvention of technical restrictions imposed by
+  the AI system’s owner on its use, such as restrictions designed to prevent a GenAI
+  system from producing outputs that could cause harm to others.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
-- context
-- backup
-- owner
-- genai
+- adversarial-machine-learning
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,7 +22,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/misuse_enablement
 
 ## Related Terms
-- [context](context.md)
-- [backup](backup.md)
-- [owner](owner.md)
-- [genai](genai.md)
+- [adversarial-machine-learning](adversarial-machine-learning.md)

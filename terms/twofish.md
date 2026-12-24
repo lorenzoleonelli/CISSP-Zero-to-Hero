@@ -2,16 +2,15 @@
 term: Twofish
 slug: twofish
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Other / Non-security term), a symmetric, 128-bit block
-  cipher with variable key length (128, 192, or 256 bits), developed by Counterpane
-  Labs as a candidate for the AES. (See: Blowfish.).'
+summary: 'A symmetric, 128-bit block cipher with variable key length (128, 192, or
+  256 bits), developed by Counterpane Labs as a candidate for the AES. (See: Blowfish.)'
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases: []
 related_terms:
 - blowfish
-- negative-control-security
 - block-cipher
-- variable
 - key-length
+- advanced-encryption-standard-aes
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,7 +25,6 @@ sources:
 
 ## Related Terms
 - [blowfish](blowfish.md)
-- [negative-control-security](negative-control-security.md)
 - [block-cipher](block-cipher.md)
-- [variable](variable.md)
 - [key-length](key-length.md)
+- [advanced-encryption-standard-aes](advanced-encryption-standard-aes.md)

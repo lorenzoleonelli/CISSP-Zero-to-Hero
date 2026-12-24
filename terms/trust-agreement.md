@@ -2,16 +2,17 @@
 term: trust agreement
 slug: trust-agreement
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), a set of conditions
-  under which a CSP, IdP, and RP are allowed to participate in a federation transaction
-  to establish an authentication session between the subscriber and the RP.
+summary: A set of conditions under which a CSP, IdP, and RP are allowed to participate
+  in a federation transaction to establish an authentication session between the subscriber
+  and the RP.
+summary_source: NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
 aliases: []
 related_terms:
-- allowed
 - federation-transaction
 - authentication
 - session
 - subscriber
+- credential-service-provider-csp
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,8 +26,8 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/trust_agreement
 
 ## Related Terms
-- [allowed](allowed.md)
 - [federation-transaction](federation-transaction.md)
 - [authentication](authentication.md)
 - [session](session.md)
 - [subscriber](subscriber.md)
+- [credential-service-provider-csp](credential-service-provider-csp.md)

@@ -2,14 +2,14 @@
 term: Scalability
 slug: scalability
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-113), the ability to support more users, concurrent
-  sessions, and throughput than a single SSL VPN device can typically handle.
+summary: The ability to support more users, concurrent sessions, and throughput than
+  a single SSL VPN device can typically handle.
+summary_source: NIST CSRC (NIST SP 800-113)
 aliases: []
 related_terms:
-- support
-- ssl-vpn
-- device
 - handle
+- secure-sockets-layer-ssl
+- virtual-private-network-vpn
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,7 +23,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/scalability
 
 ## Related Terms
-- [support](support.md)
-- [ssl-vpn](ssl-vpn.md)
-- [device](device.md)
 - [handle](handle.md)
+- [secure-sockets-layer-ssl](secure-sockets-layer-ssl.md)
+- [virtual-private-network-vpn](virtual-private-network-vpn.md)

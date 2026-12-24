@@ -2,14 +2,12 @@
 term: tailored control baseline
 slug: tailored-control-baseline
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-37 Rev. 2, NIST SP 800-53B), a set of controls
-  resulting from the application of tailoring guidance to a control baseline. See
-  tailoring.
+summary: A set of controls resulting from the application of tailoring guidance to
+  a control baseline. See tailoring.
+summary_source: NIST CSRC (NIST SP 800-37 Rev. 2, NIST SP 800-53B)
 aliases: []
 related_terms:
-- controls
-- application
-- control-baseline
+- baseline
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -31,6 +29,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/tailored_control_baseline
 
 ## Related Terms
-- [controls](controls.md)
-- [application](application.md)
-- [control-baseline](control-baseline.md)
+- [baseline](baseline.md)

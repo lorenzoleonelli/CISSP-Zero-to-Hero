@@ -2,24 +2,21 @@
 term: Secure Electronic Transactions (SET)
 slug: secure-electronic-transactions-set
 manual_locked: false
-summary: Per SANS, secure Electronic Transactions is a protocol developed for credit
-  card transactions in which all parties (customers, merchant, and bank) are authenticated
-  using digital signatures, encryption protects the message and provides integrity,
-  and provides end-to-end security for credit card transactions online.
+summary: Secure Electronic Transactions is a protocol developed for credit card transactions
+  in which all parties (customers, merchant, and bank) are authenticated using digital
+  signatures, encryption protects the message and provides integrity, and provides
+  end-to-end security for credit card transactions online.
+summary_source: SANS Glossary
 aliases:
 - Secure Electronic Transactions
 - SET
 - SET(trademark)
 - trademark
 related_terms:
-- protocol
 - merchant
 - encryption
-- message
 - integrity
 - end-to-end-security
-- transaction
-- fortezza-trademark
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -41,11 +38,7 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [protocol](protocol.md)
 - [merchant](merchant.md)
 - [encryption](encryption.md)
-- [message](message.md)
 - [integrity](integrity.md)
 - [end-to-end-security](end-to-end-security.md)
-- [transaction](transaction.md)
-- [fortezza-trademark](fortezza-trademark.md)

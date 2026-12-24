@@ -2,17 +2,16 @@
 term: CCB
 slug: ccb
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-128), a group of qualified people with responsibility
-  for the process of regulating and approving changes to hardware, firmware, software,
-  and documentation throughout the development and operational life cycle of an information
-  system.
-aliases: []
+summary: A group of qualified people with responsibility for the process of regulating
+  and approving changes to hardware, firmware, software, and documentation throughout
+  the development and operational life cycle of an information system.
+summary_source: NIST CSRC (NIST SP 800-128)
+aliases:
+- Change Control Board
+- Configuration Control Board
 related_terms:
-- group
-- process
 - hardware
 - firmware
-- software
 - life-cycle
 - information-system
 review_status: sourced_draft
@@ -28,10 +27,7 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/ccb
 
 ## Related Terms
-- [group](group.md)
-- [process](process.md)
 - [hardware](hardware.md)
 - [firmware](firmware.md)
-- [software](software.md)
 - [life-cycle](life-cycle.md)
 - [information-system](information-system.md)

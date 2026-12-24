@@ -2,8 +2,8 @@
 term: Source content
 slug: source-content
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2), part or all
-  of SCAP source data streams.
+summary: Part or all of SCAP source data streams.
+summary_source: NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2)
 aliases: []
 related_terms: []
 review_status: sourced_draft

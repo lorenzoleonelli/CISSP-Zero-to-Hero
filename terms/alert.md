@@ -2,13 +2,11 @@
 term: Alert
 slug: alert
 manual_locked: false
-summary: Per CISA, a notification that a specific attack has been detected or directed
-  at an organization's information systems.
+summary: A notification that a specific attack has been detected or directed at an
+  organization's information systems.
+summary_source: CISA Glossary
 aliases: []
-related_terms:
-- specific
-- attack
-- information
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,8 +18,3 @@ sources:
 ### CISA — CISA Glossary
 > "A notification that a specific attack has been detected or directed at an organization's information systems."
 > Link: https://www.cisa.gov/
-
-## Related Terms
-- [specific](specific.md)
-- [attack](attack.md)
-- [information](information.md)

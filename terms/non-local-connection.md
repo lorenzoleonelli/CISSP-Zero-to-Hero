@@ -2,13 +2,11 @@
 term: Non-local Connection
 slug: non-local-connection
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8183, NISTIR 8183 Rev. 1), a connection to the manufacturing
-  system affording the user access to system resources and system functionality while
-  physically not present.
+summary: A connection to the manufacturing system affording the user access to system
+  resources and system functionality while physically not present.
+summary_source: NIST CSRC (NISTIR 8183, NISTIR 8183 Rev. 1)
 aliases: []
-related_terms:
-- backup
-- access
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,7 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8183, NISTIR 8183 Rev. 1)
 > "A connection to the manufacturing system affording the user access to system resources and system functionality while physically not present."
 > Link: https://csrc.nist.gov/glossary/term/non_local_connection
-
-## Related Terms
-- [backup](backup.md)
-- [access](access.md)

@@ -2,18 +2,13 @@
 term: encryption key
 slug: encryption-key
 manual_locked: false
-summary: Per NIST CSRC (FIPS 203), a cryptographic key that is used with a PKE in
-  order to encrypt plaintexts into ciphertexts. The encryption key can be made public.
+summary: A cryptographic key that is used with a PKE in order to encrypt plaintexts
+  into ciphertexts. The encryption key can be made public.
+summary_source: NIST CSRC (FIPS 203)
 aliases: []
 related_terms:
 - cryptographic-key
 - encrypt
-- public
-- payload
-- asymmetric-cryptography
-- public-key
-- symmetric-cryptography
-- symmetric-key
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -37,9 +32,3 @@ sources:
 ## Related Terms
 - [cryptographic-key](cryptographic-key.md)
 - [encrypt](encrypt.md)
-- [public](public.md)
-- [payload](payload.md)
-- [asymmetric-cryptography](asymmetric-cryptography.md)
-- [public-key](public-key.md)
-- [symmetric-cryptography](symmetric-cryptography.md)
-- [symmetric-key](symmetric-key.md)

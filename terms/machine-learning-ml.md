@@ -2,8 +2,9 @@
 term: Machine Learning (ML)
 slug: machine-learning-ml
 manual_locked: false
-summary: Per Huntress, machine learning lets computers learn from data and make decisions
-  or predictions without being programmed to do so.
+summary: Machine learning lets computers learn from data and make decisions or predictions
+  without being programmed to do so.
+summary_source: Huntress Cybersecurity 101
 aliases:
 - Machine Learning
 - ML

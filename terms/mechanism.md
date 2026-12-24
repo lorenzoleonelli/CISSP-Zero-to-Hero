@@ -2,18 +2,11 @@
 term: mechanism
 slug: mechanism
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160v1r1), a process or system that is used to
-  produce a particular result.
-aliases: []
-related_terms:
-- process
-- backup
-- device
-- negative-control-security
-- communicate-p-function
-- strength
-- service
-- assurance
+summary: A process or system that is used to produce a particular result.
+summary_source: NIST CSRC (NIST SP 800-160v1r1)
+aliases:
+- security mechanism
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -75,13 +68,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
 > "A method, tool, or procedure that is the realization of security requirements. Note 1: A security mechanism exists in machine, technology, human, and physical forms. Note 2: A security mechanism reflects security and trust principles. Note 3: A security mechanism may enforce security policy and therefore must have capabilities consistent with the intent of the security policy."
 > Link: https://csrc.nist.gov/glossary/term/mechanism
-
-## Related Terms
-- [process](process.md)
-- [backup](backup.md)
-- [device](device.md)
-- [negative-control-security](negative-control-security.md)
-- [communicate-p-function](communicate-p-function.md)
-- [strength](strength.md)
-- [service](service.md)
-- [assurance](assurance.md)

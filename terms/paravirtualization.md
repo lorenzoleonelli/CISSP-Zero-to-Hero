@@ -2,11 +2,11 @@
 term: Paravirtualization
 slug: paravirtualization
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-125), a method for a hypervisor to offer interfaces
-  to a guest OS that the guest OS can use instead of the normal hardware interfaces.
+summary: A method for a hypervisor to offer interfaces to a guest OS that the guest
+  OS can use instead of the normal hardware interfaces.
+summary_source: NIST CSRC (NIST SP 800-125)
 aliases: []
 related_terms:
-- hypervisor
 - hardware
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/paravirtualization
 
 ## Related Terms
-- [hypervisor](hypervisor.md)
 - [hardware](hardware.md)

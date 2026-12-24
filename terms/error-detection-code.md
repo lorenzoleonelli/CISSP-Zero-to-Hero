@@ -2,11 +2,11 @@
 term: error detection code
 slug: error-detection-code
 manual_locked: false
-summary: Per IETF RFC 4949 (Informational / Cross-reference), a checksum designed
-  to detect, but not correct, accidental (i.e., unintentional) changes in data.
+summary: A checksum designed to detect, but not correct, accidental (i.e., unintentional)
+  changes in data.
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
-- reference
 - checksum
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +21,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [reference](reference.md)
 - [checksum](checksum.md)

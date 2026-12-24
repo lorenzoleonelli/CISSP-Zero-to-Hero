@@ -2,19 +2,17 @@
 term: Electronic Crime (eCrime)
 slug: electronic-crime-ecrime
 manual_locked: false
-summary: Per CISA, criminal activities carried out using computers, networks, or digital
-  systems. This includes fraud, identity theft, ransomware attacks, phishing, and
-  other cyber-enabled or cyber-dependent crimes.
+summary: Criminal activities carried out using computers, networks, or digital systems.
+  This includes fraud, identity theft, ransomware attacks, phishing, and other cyber-enabled
+  or cyber-dependent crimes.
+summary_source: CISA Glossary
 aliases:
 - Electronic Crime
 - eCrime
 related_terms:
-- activities
 - identity
-- theft
 - ransomware
 - phishing
-- cyber
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,9 +26,6 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [activities](activities.md)
 - [identity](identity.md)
-- [theft](theft.md)
 - [ransomware](ransomware.md)
 - [phishing](phishing.md)
-- [cyber](cyber.md)

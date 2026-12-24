@@ -2,16 +2,15 @@
 term: OLIR Template
 slug: olir-template
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8278Ar1), a spreadsheet that contains the fields necessary
-  for creating a well-formed OLIR for submission to the OLIR Program. It serves as
-  the starting point for the Developer.
+summary: A spreadsheet that contains the fields necessary for creating a well-formed
+  OLIR for submission to the OLIR Program. It serves as the starting point for the
+  Developer.
+summary_source: NIST CSRC (NIST IR 8278Ar1)
 aliases: []
 related_terms:
 - well-formed
 - olir-program
-- reference
-- cybersecurity
-- website
+- olir
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -42,6 +41,4 @@ sources:
 ## Related Terms
 - [well-formed](well-formed.md)
 - [olir-program](olir-program.md)
-- [reference](reference.md)
-- [cybersecurity](cybersecurity.md)
-- [website](website.md)
+- [olir](olir.md)

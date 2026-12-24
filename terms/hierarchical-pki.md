@@ -2,15 +2,16 @@
 term: hierarchical PKI
 slug: hierarchical-pki
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a PKI architecture
-  based on a certification hierarchy. (Compare: mesh PKI, trust-file PKI.).'
+summary: 'A PKI architecture based on a certification hierarchy. (Compare: mesh PKI,
+  trust-file PKI.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - mesh-pki
 - trust-file-pki
-- reference
 - architecture
 - certification-hierarchy
+- public-key-infrastructure-pki
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,6 +27,6 @@ sources:
 ## Related Terms
 - [mesh-pki](mesh-pki.md)
 - [trust-file-pki](trust-file-pki.md)
-- [reference](reference.md)
 - [architecture](architecture.md)
 - [certification-hierarchy](certification-hierarchy.md)
+- [public-key-infrastructure-pki](public-key-infrastructure-pki.md)

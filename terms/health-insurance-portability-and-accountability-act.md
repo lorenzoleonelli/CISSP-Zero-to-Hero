@@ -2,20 +2,15 @@
 term: Health Insurance Portability and Accountability Act
 slug: health-insurance-portability-and-accountability-act
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-188), a federal statute that called on the federal
-  Department of Health and Human Services to establish regulatory standards to protect
-  the privacy and security of individually identifiable health information. Per Huntress,
-  a US federal law established in 1996, HIPAA mandates the protection and confidential
-  handling of people’s medical information.
+summary: A federal statute that called on the federal Department of Health and Human
+  Services to establish regulatory standards to protect the privacy and security of
+  individually identifiable health information.
+summary_source: NIST CSRC (NIST SP 800-188)
 aliases:
-- Health Insurance Portability and Accountability Act (HIPAA)
 - HIPAA
+- Health Insurance Portability and Accountability Act (HIPAA)
 related_terms:
 - privacy
-- negative-control-security
-- information
-- hipaa
-- protection
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -45,7 +40,3 @@ sources:
 
 ## Related Terms
 - [privacy](privacy.md)
-- [negative-control-security](negative-control-security.md)
-- [information](information.md)
-- [hipaa](hipaa.md)
-- [protection](protection.md)

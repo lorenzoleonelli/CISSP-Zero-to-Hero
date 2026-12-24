@@ -2,8 +2,8 @@
 term: <em>F</em>
 slug: em-f-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-22 Rev. 1a), standard Normal Cumulative Distribution
-  Function (see Section 5.5.3).
+summary: Standard Normal Cumulative Distribution Function (see Section 5.5.3).
+summary_source: NIST CSRC (NIST SP 800-22 Rev. 1a)
 aliases: []
 related_terms:
 - standard-normal-cumulative-distribution-function

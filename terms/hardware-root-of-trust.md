@@ -2,15 +2,15 @@
 term: Hardware root of trust
 slug: hardware-root-of-trust
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-19B), an inherently trusted combination of hardware
-  and firmware that maintains the integrity of information.
+summary: An inherently trusted combination of hardware and firmware that maintains
+  the integrity of information.
+summary_source: NIST CSRC (NIST SP 1800-19B)
 aliases: []
 related_terms:
 - trusted
 - hardware
 - firmware
 - integrity
-- information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,4 +28,3 @@ sources:
 - [hardware](hardware.md)
 - [firmware](firmware.md)
 - [integrity](integrity.md)
-- [information](information.md)

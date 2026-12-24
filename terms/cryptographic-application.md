@@ -2,11 +2,10 @@
 term: Cryptographic application
 slug: cryptographic-application
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-57 Part 2 Rev.1), an application that performs
-  a cryptographic function.
+summary: An application that performs a cryptographic function.
+summary_source: NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
 aliases: []
 related_terms:
-- application
 - cryptographic-function
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_application
 
 ## Related Terms
-- [application](application.md)
 - [cryptographic-function](cryptographic-function.md)

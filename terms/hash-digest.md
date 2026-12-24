@@ -2,18 +2,14 @@
 term: hash digest
 slug: hash-digest
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-102), the result of applying a hash function to
-  data.
-aliases: []
+summary: The result of applying a hash function to data.
+summary_source: NIST CSRC (NIST SP 800-102)
+aliases:
+- Digest
+- Hash value
 related_terms:
-- hash-function
-- cryptographic-hash-function
-- message
 - message-digest
-- bit-string
-- information
-- digest
-- value
+- cryptographic-hash-function
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -78,11 +74,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/hash_digest
 
 ## Related Terms
-- [hash-function](hash-function.md)
-- [cryptographic-hash-function](cryptographic-hash-function.md)
-- [message](message.md)
 - [message-digest](message-digest.md)
-- [bit-string](bit-string.md)
-- [information](information.md)
-- [digest](digest.md)
-- [value](value.md)
+- [cryptographic-hash-function](cryptographic-hash-function.md)

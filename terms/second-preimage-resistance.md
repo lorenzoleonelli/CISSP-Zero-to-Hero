@@ -2,16 +2,14 @@
 term: Second preimage resistance
 slug: second-preimage-resistance
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-106), an expected property of a cryptographic
-  hash function whereby it is computationally infeasible to find a second preimage
-  of a known message digest, See “Second preimage”.
+summary: An expected property of a cryptographic hash function whereby it is computationally
+  infeasible to find a second preimage of a known message digest, See “Second preimage”.
+summary_source: NIST CSRC (NIST SP 800-106)
 aliases: []
 related_terms:
 - cryptographic-hash-function
-- infeasible
 - second-preimage
-- message-digest
-- hash-function
+- md
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,7 +32,5 @@ sources:
 
 ## Related Terms
 - [cryptographic-hash-function](cryptographic-hash-function.md)
-- [infeasible](infeasible.md)
 - [second-preimage](second-preimage.md)
-- [message-digest](message-digest.md)
-- [hash-function](hash-function.md)
+- [md](md.md)

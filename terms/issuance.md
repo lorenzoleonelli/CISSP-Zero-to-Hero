@@ -2,11 +2,10 @@
 term: Issuance
 slug: issuance
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7682), agreeing on the type of token that will be used
-  for future authentication.
+summary: Agreeing on the type of token that will be used for future authentication
+summary_source: NIST CSRC (NISTIR 7682)
 aliases: []
 related_terms:
-- token
 - authentication
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/issuance
 
 ## Related Terms
-- [token](token.md)
 - [authentication](authentication.md)

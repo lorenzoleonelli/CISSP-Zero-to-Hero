@@ -2,13 +2,13 @@
 term: RED signal
 slug: red-signal
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), any electronic emission
-  (e.g., plain text, key, key stream, subkey stream, initial fill, or control signal)
-  that would divulge national security information if recovered.
+summary: Any electronic emission (e.g., plain text, key, key stream, subkey stream,
+  initial fill, or control signal) that would divulge national security information
+  if recovered.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
 - plain-text
-- subkey
 - national-security-information
 review_status: sourced_draft
 review_reasons: []
@@ -24,5 +24,4 @@ sources:
 
 ## Related Terms
 - [plain-text](plain-text.md)
-- [subkey](subkey.md)
 - [national-security-information](national-security-information.md)

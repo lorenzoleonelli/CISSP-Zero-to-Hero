@@ -2,15 +2,15 @@
 term: General Packet Radio Service (GPRS)
 slug: general-packet-radio-service-gprs
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-101 Rev. 1, NISTIR 7250, NISTIR 7387), a packet
-  switching enhancement to GSM and TDMA wireless networks to increase data transmission
-  speeds.
+summary: A packet switching enhancement to GSM and TDMA wireless networks to increase
+  data transmission speeds.
+summary_source: NIST CSRC (NIST SP 800-101 Rev. 1, NISTIR 7250, NISTIR 7387)
 aliases:
 - General Packet Radio Service
 - GPRS
 related_terms:
 - packet
-- transmission
+- global-system-for-mobile-communications-gsm
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -33,4 +33,4 @@ sources:
 
 ## Related Terms
 - [packet](packet.md)
-- [transmission](transmission.md)
+- [global-system-for-mobile-communications-gsm](global-system-for-mobile-communications-gsm.md)

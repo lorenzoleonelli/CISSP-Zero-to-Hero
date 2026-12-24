@@ -2,14 +2,12 @@
 term: formal methods
 slug: formal-methods
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), a mathematically rigorous technique for
-  the specification, development, and verification of software systems.
+summary: A mathematically rigorous technique for the specification, development, and
+  verification of software systems.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
-- technique
-- specification
 - verification
-- software
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,7 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/formal_methods
 
 ## Related Terms
-- [technique](technique.md)
-- [specification](specification.md)
 - [verification](verification.md)
-- [software](software.md)

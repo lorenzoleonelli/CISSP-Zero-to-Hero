@@ -2,15 +2,13 @@
 term: Crytojacking
 slug: crytojacking
 manual_locked: false
-summary: Per Huntress, cryptojacking is when someone secretly uses your computer or
-  device to mine cryptocurrency without your knowledge or consent.
+summary: Cryptojacking is when someone secretly uses your computer or device to mine
+  cryptocurrency without your knowledge or consent.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - cryptojacking
-- computer
-- device
 - cryptocurrency
-- knowledge
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,7 +23,4 @@ sources:
 
 ## Related Terms
 - [cryptojacking](cryptojacking.md)
-- [computer](computer.md)
-- [device](device.md)
 - [cryptocurrency](cryptocurrency.md)
-- [knowledge](knowledge.md)

@@ -2,18 +2,18 @@
 term: COMSEC Material Control System (CMCS)
 slug: comsec-material-control-system-cmcs
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Other / Non-security term), /U.S. Government/ "Logistics
-  and accounting system through which COMSEC material marked ''CRYPTO'' is distributed,
-  controlled, and safeguarded." [C4009] (See: COMSEC account, COMSEC custodian.).'
+summary: '/U.S. Government/ "Logistics and accounting system through which COMSEC
+  material marked ''CRYPTO'' is distributed, controlled, and safeguarded." [C4009]
+  (See: COMSEC account, COMSEC custodian.)'
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases:
 - COMSEC Material Control System
 - CMCS
 related_terms:
 - comsec-account
 - comsec-custodian
-- negative-control-security
-- backup
 - comsec-material
+- administrative-incident-comsec
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -29,6 +29,5 @@ sources:
 ## Related Terms
 - [comsec-account](comsec-account.md)
 - [comsec-custodian](comsec-custodian.md)
-- [negative-control-security](negative-control-security.md)
-- [backup](backup.md)
 - [comsec-material](comsec-material.md)
+- [administrative-incident-comsec](administrative-incident-comsec.md)

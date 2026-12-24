@@ -2,13 +2,13 @@
 term: Server-Side
 slug: server-side
 manual_locked: false
-summary: Per CISA, refers to operations, calculations, and data processing that happen
-  on a remote web server rather than on a user's local device or web browser.
+summary: Refers to operations, calculations, and data processing that happen on a
+  remote web server rather than on a user's local device or web browser.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - data-processing
 - web-server
-- device
 - web-browser
 review_status: sourced_draft
 review_reasons: []
@@ -25,5 +25,4 @@ sources:
 ## Related Terms
 - [data-processing](data-processing.md)
 - [web-server](web-server.md)
-- [device](device.md)
 - [web-browser](web-browser.md)

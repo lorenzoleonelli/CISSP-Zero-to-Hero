@@ -2,18 +2,10 @@
 term: Competency
 slug: competency
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-181 Rev. 1), a mechanism for organizations to
-  assess learners.
+summary: A mechanism for organizations to assess learners.
+summary_source: NIST CSRC (NIST SP 800-181 Rev. 1)
 aliases: []
-related_terms:
-- mechanism
-- learners
-- individual
-- context
-- work-role
-- knowledge
-- person
-- capability
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -47,13 +39,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-181)
 > "defines a competency as the capability of applying or using knowledge, skills, abilities, behaviors, and personal characteristics to successfully perform critical work tasks, specific functions, or operate in a given role or position."
 > Link: https://csrc.nist.gov/glossary/term/competency
-
-## Related Terms
-- [mechanism](mechanism.md)
-- [learners](learners.md)
-- [individual](individual.md)
-- [context](context.md)
-- [work-role](work-role.md)
-- [knowledge](knowledge.md)
-- [person](person.md)
-- [capability](capability.md)

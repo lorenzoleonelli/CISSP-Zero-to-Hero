@@ -2,21 +2,13 @@
 term: Identity and Access Management
 slug: identity-and-access-management
 manual_locked: false
-summary: Per CISA, the methods and processes used to manage subjects and their authentication
-  and authorizations to access specific objects. Per NIST CSRC (NIST SP 800-175A),
-  broadly refers to the administration of individual identities within a system, such
-  as a company, a network or even a country. In enterprise IT, identity management
-  is about establishing and managing the roles and access privileges of individual
-  network users.
-aliases: []
+summary: The methods and processes used to manage subjects and their authentication
+  and authorizations to access specific objects.
+summary_source: CISA Glossary
+aliases:
+- IAM
 related_terms:
 - authentication
-- access
-- specific
-- individual
-- backup
-- network
-- identity
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -39,9 +31,3 @@ sources:
 
 ## Related Terms
 - [authentication](authentication.md)
-- [access](access.md)
-- [specific](specific.md)
-- [individual](individual.md)
-- [backup](backup.md)
-- [network](network.md)
-- [identity](identity.md)

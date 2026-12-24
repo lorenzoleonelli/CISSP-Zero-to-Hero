@@ -2,8 +2,9 @@
 term: Socket Pair
 slug: socket-pair
 manual_locked: false
-summary: Per SANS, a way to uniquely specify a connection, i.e., source IP address,
-  source port, destination IP address, destination port.
+summary: A way to uniquely specify a connection, i.e., source IP address, source port,
+  destination IP address, destination port.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - ip-address

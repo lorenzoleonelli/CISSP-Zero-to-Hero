@@ -2,7 +2,10 @@
 term: MHS
 slug: mhs
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), see: message handling system.'
+summary: 'Synonym for the Internet electronic mail system. Deprecated Term: IDOCs
+  SHOULD NOT use this term, because it could be confused with Message Handling System.
+  Instead, use "Internet electronic mail" or some other, more specific term.'
+summary_source: 'via message handling system: IETF RFC 4949 (Deprecated usage)'
 aliases: []
 related_terms:
 - message-handling-system

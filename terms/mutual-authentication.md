@@ -2,16 +2,14 @@
 term: mutual authentication
 slug: mutual-authentication
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-171 Rev. 2, NIST SP 800-172), the process of both
-  entities involved in a transaction verifying each other. See bidirectional authentication.
-aliases: []
+summary: The process of both entities involved in a transaction verifying each other.
+  See bidirectional authentication.
+summary_source: NIST CSRC (NIST SP 800-171 Rev. 2, NIST SP 800-172)
+aliases:
+- bidirectional authentication
 related_terms:
-- process
 - transaction
 - bidirectional-authentication
-- activity
-- authenticate
-- authentication
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -49,9 +47,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/mutual_authentication
 
 ## Related Terms
-- [process](process.md)
 - [transaction](transaction.md)
 - [bidirectional-authentication](bidirectional-authentication.md)
-- [activity](activity.md)
-- [authenticate](authenticate.md)
-- [authentication](authentication.md)

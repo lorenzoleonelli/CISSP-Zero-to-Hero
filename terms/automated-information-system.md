@@ -2,7 +2,11 @@
 term: automated information system
 slug: automated-information-system
 manual_locked: false
-summary: 'Per IETF RFC 4949, see: information system.'
+summary: An organized assembly of computing and communication resources and procedures
+  -- i.e., equipment and services, together with their supporting infrastructure,
+  facilities, and personnel -- that create, collect, record, process, store, transport,
+  retrieve, display, disseminate, control, or dispose of information to…
+summary_source: 'via information system: IETF RFC 4949 (Informational / Cross-reference)'
 aliases: []
 related_terms:
 - information-system

@@ -2,18 +2,16 @@
 term: Key revocation
 slug: key-revocation
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 3),
-  a function in the lifecycle of keying material; a process whereby a notice is made
-  available to affected entities that keying material should be removed from operational
-  use prior to the end of the established cryptoperiod of that keying material.
+summary: A function in the lifecycle of keying material; a process whereby a notice
+  is made available to affected entities that keying material should be removed from
+  operational use prior to the end of the established cryptoperiod of that keying
+  material.
+summary_source: NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev.
+  3)
 aliases: []
 related_terms:
-- communicate-p-function
 - keying-material
-- process
 - cryptoperiod
-- stage
-- cryptographic-key
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -42,9 +40,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/key_revocation
 
 ## Related Terms
-- [communicate-p-function](communicate-p-function.md)
 - [keying-material](keying-material.md)
-- [process](process.md)
 - [cryptoperiod](cryptoperiod.md)
-- [stage](stage.md)
-- [cryptographic-key](cryptographic-key.md)

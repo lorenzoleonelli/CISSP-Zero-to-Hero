@@ -2,21 +2,18 @@
 term: payment gateway
 slug: payment-gateway
 manual_locked: false
-summary: Per IETF RFC 4949 (Other / Non-security term), /SET/ A system operated by
-  an acquirer, or a third party designated by an acquirer, to provide electronic commerce
-  services to the merchants in support of the acquirer, and which interfaces to the
-  acquirer to support the authorization, capture, and processing of merchant payment
-  messages, including payment instructions from cardholders. [SET1, SET2].
+summary: /SET/ A system operated by an acquirer, or a third party designated by an
+  acquirer, to provide electronic commerce services to the merchants in support of
+  the acquirer, and which interfaces to the acquirer to support the authorization,
+  capture, and processing of merchant payment messages, including payment…
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases: []
 related_terms:
-- negative-control-security
-- backup
 - acquirer
-- party
-- electronic-commerce
-- support
+- e-commerce
 - authorization
-- capture
+- merchant
+- fortezza-trademark
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,11 +27,8 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
-- [backup](backup.md)
 - [acquirer](acquirer.md)
-- [party](party.md)
-- [electronic-commerce](electronic-commerce.md)
-- [support](support.md)
+- [e-commerce](e-commerce.md)
 - [authorization](authorization.md)
-- [capture](capture.md)
+- [merchant](merchant.md)
+- [fortezza-trademark](fortezza-trademark.md)

@@ -2,13 +2,12 @@
 term: expire
 slug: expire
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), /credential/ Cease
-  to be valid (i.e., change from being valid to being invalid) because its assigned
-  lifetime has been exceeded. (See: certificate expiration.).'
+summary: '/credential/ Cease to be valid (i.e., change from being valid to being invalid)
+  because its assigned lifetime has been exceeded. (See: certificate expiration.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - certificate-expiration
-- reference
 - credential
 review_status: sourced_draft
 review_reasons: []
@@ -24,5 +23,4 @@ sources:
 
 ## Related Terms
 - [certificate-expiration](certificate-expiration.md)
-- [reference](reference.md)
 - [credential](credential.md)

@@ -2,20 +2,18 @@
 term: API
 slug: api
 manual_locked: false
-summary: 'Per NIST CSRC (NISTIR 5153), a system access point or library function that
-  has a well-defined syntax and is accessible from application programs or user code
-  to provide well-defined functionality. Per IETF RFC 4949 (Informational / Cross-reference),
-  see: application programming interface.'
+summary: A system access point or library function that has a well-defined syntax
+  and is accessible from application programs or user code to provide well-defined
+  functionality.
+summary_source: NIST CSRC (NISTIR 5153)
 aliases:
+- American Petroleum Institute
+- Application Program Interface
+- application programming interface
+- Applications Programming Interface
 - Application Programming Interface (API)
-- Application Programming Interface
 related_terms:
-- backup
 - access-point-ap
-- communicate-p-function
-- syntax
-- application
-- reference
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -44,9 +42,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [backup](backup.md)
 - [access-point-ap](access-point-ap.md)
-- [communicate-p-function](communicate-p-function.md)
-- [syntax](syntax.md)
-- [application](application.md)
-- [reference](reference.md)

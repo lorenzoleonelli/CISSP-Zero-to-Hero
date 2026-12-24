@@ -2,10 +2,11 @@
 term: Rainbow Table
 slug: rainbow-table
 manual_locked: false
-summary: Per Huntress, a rainbow table is a large, precomputed database that maps
-  plaintext passwords to their hash values. They store chains of possible passwords
-  and their hashes, giving attackers a shortcut to cracking hashes without the computational
-  cost of guessing each password interactively.
+summary: A rainbow table is a large, precomputed database that maps plaintext passwords
+  to their hash values. They store chains of possible passwords and their hashes,
+  giving attackers a shortcut to cracking hashes without the computational cost of
+  guessing each password interactively.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - plaintext

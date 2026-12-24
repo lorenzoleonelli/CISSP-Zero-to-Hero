@@ -2,17 +2,19 @@
 term: Security Capability
 slug: security-capability
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-53A Rev. 5), see capability.
-aliases: []
+summary: A combination of mutually-reinforcing security controls (i.e., safeguards
+  and countermeasures) implemented by technical means (i.e., functionality in hardware,
+  software, and firmware), physical means (i.e., physical devices and protective measures),
+  and procedural means (i.e., procedures performed by individuals).
+summary_source: NIST CSRC (NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4)
+aliases:
+- Capability, Security
 related_terms:
+- capability-security
 - capability
 - security-controls
-- safeguards
-- countermeasures
 - hardware
-- software
 - firmware
-- measures
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -48,11 +50,8 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/security_capability
 
 ## Related Terms
+- [capability-security](capability-security.md)
 - [capability](capability.md)
 - [security-controls](security-controls.md)
-- [safeguards](safeguards.md)
-- [countermeasures](countermeasures.md)
 - [hardware](hardware.md)
-- [software](software.md)
 - [firmware](firmware.md)
-- [measures](measures.md)

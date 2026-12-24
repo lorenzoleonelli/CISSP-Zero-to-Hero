@@ -2,20 +2,21 @@
 term: categorization
 slug: categorization
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-175A), the process of determining the security
-  category for information or an information system. Security categorization methodologies
-  are described in CNSS Instruction 1253 for national security systems and in FIPS
-  Publication 199 for other than national security systems.
-aliases: []
+summary: The process of determining the security category for information or an information
+  system. Security categorization methodologies are described in CNSS Instruction
+  1253 for national security systems and in FIPS Publication 199 for other than national
+  security systems.
+summary_source: NIST CSRC (NIST SP 800-175A)
+aliases:
+- security categorization
 related_terms:
-- process
-- negative-control-security
-- category
-- information
-- information-system
 - security-categorization
+- sc
+- information-system
 - national-security
 - fips-pub
+- committee-on-national-security-systems-cnss
+- federal-information-processing-standards-fips
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -81,11 +82,10 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/categorization
 
 ## Related Terms
-- [process](process.md)
-- [negative-control-security](negative-control-security.md)
-- [category](category.md)
-- [information](information.md)
-- [information-system](information-system.md)
 - [security-categorization](security-categorization.md)
+- [sc](sc.md)
+- [information-system](information-system.md)
 - [national-security](national-security.md)
 - [fips-pub](fips-pub.md)
+- [committee-on-national-security-systems-cnss](committee-on-national-security-systems-cnss.md)
+- [federal-information-processing-standards-fips](federal-information-processing-standards-fips.md)

@@ -2,15 +2,12 @@
 term: hypermedia
 slug: hypermedia
 manual_locked: false
-summary: Per IETF RFC 4949 (Informational / Cross-reference), a generalization of
-  hypertext; any media that contain hyperlinks that point to material in the same
-  or another data object.
+summary: A generalization of hypertext; any media that contain hyperlinks that point
+  to material in the same or another data object.
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
-- reference
 - hypertext
-- media
-- object
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +21,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [reference](reference.md)
 - [hypertext](hypertext.md)
-- [media](media.md)
-- [object](object.md)

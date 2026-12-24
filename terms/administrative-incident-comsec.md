@@ -2,15 +2,17 @@
 term: administrative incident (COMSEC)
 slug: administrative-incident-comsec
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), a violation of procedures
-  or practices dangerous to security that is not serious enough to jeopardize the
-  integrity of a controlled cryptographic item (CCI), but requires corrective action
-  to ensure the violation does not recur or possibly lead to a reportable COMSEC incident.
+summary: A violation of procedures or practices dangerous to security that is not
+  serious enough to jeopardize the integrity of a controlled cryptographic item (CCI),
+  but requires corrective action to ensure the violation does not recur or possibly
+  lead to a reportable COMSEC incident.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases:
 - administrative incident
 - COMSEC
 - Tier 0 (central facility) (COMSEC)
 - Tier 0 (central facility)
+- central facility
 - Tier 3 (COMSEC)
 - Tier 3
 - communication security (COMSEC)
@@ -19,11 +21,9 @@ related_terms:
 - cryptology
 - signal-security
 - violation
-- negative-control-security
 - integrity
-- controlled-cryptographic-item-cci
+- cci
 - comsec-incident
-- facility
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -58,7 +58,9 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/tier_3
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "Measures that implement and assure security services in a communication system, particularly those that provide data confidentiality and data integrity and that authenticate communicating entities. Usage: COMSEC is usually understood to include (a) cryptography and its related algorithms and key management methods and processes, devices that implement those algorithms and processes, and the lifecycle management of the devices and keying material. Also, COMSEC is sometimes more broadly understood as further including (b) traffic-flow confidentiality, (c) TRANSEC, and (d) steganography [Kahn]. (See: cryptology, signal security.)"
+> Measures that implement and assure security services in a communication system, particularly those that provide data confidentiality and data integrity and that authenticate communicating entities.
+>
+> Usage: COMSEC is usually understood to include (a) cryptography and its related algorithms and key management methods and processes, devices that implement those algorithms and processes, and the lifecycle management of the devices and keying material. Also, COMSEC is sometimes more broadly understood as further including (b) traffic-flow confidentiality, (c) TRANSEC, and (d) steganography [Kahn]. (See: cryptology, signal security.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
@@ -69,8 +71,6 @@ sources:
 - [cryptology](cryptology.md)
 - [signal-security](signal-security.md)
 - [violation](violation.md)
-- [negative-control-security](negative-control-security.md)
 - [integrity](integrity.md)
-- [controlled-cryptographic-item-cci](controlled-cryptographic-item-cci.md)
+- [cci](cci.md)
 - [comsec-incident](comsec-incident.md)
-- [facility](facility.md)

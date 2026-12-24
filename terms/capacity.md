@@ -2,8 +2,8 @@
 term: capacity
 slug: capacity
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-232), the width of the underlying permutation
-  minus the rate.
+summary: The width of the underlying permutation minus the rate.
+summary_source: NIST CSRC (NIST SP 800-232)
 aliases: []
 related_terms:
 - permutation

@@ -2,16 +2,15 @@
 term: delta CRL
 slug: delta-crl
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a partial CRL that
-  only contains entries for certificates that have been revoked since the issuance
-  of a prior, base CRL [X509]. This method can be used to partition CRLs that become
-  too large and unwieldy. (Compare: CRL distribution point.).'
+summary: 'A partial CRL that only contains entries for certificates that have been
+  revoked since the issuance of a prior, base CRL [X509]. This method can be used
+  to partition CRLs that become too large and unwieldy. (Compare: CRL distribution
+  point.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - crl-distribution-point
-- reference
-- issuance
-- partition
+- certificate-revocation-list-crl
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,6 +25,4 @@ sources:
 
 ## Related Terms
 - [crl-distribution-point](crl-distribution-point.md)
-- [reference](reference.md)
-- [issuance](issuance.md)
-- [partition](partition.md)
+- [certificate-revocation-list-crl](certificate-revocation-list-crl.md)

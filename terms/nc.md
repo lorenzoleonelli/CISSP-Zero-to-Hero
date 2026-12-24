@@ -2,19 +2,16 @@
 term: NC
 slug: nc
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56C Rev. 2), a varying value that has, at most,
-  a negligible chance of repeating; for example, a random value that is generated
-  anew for each use, a timestamp, a sequence number, or some combination of these.
-aliases: []
+summary: A varying value that has, at most, a negligible chance of repeating; for
+  example, a random value that is generated anew for each use, a timestamp, a sequence
+  number, or some combination of these.
+summary_source: NIST CSRC (NIST SP 800-56C Rev. 2)
+aliases:
+- Nonce
+- Non-component
 related_terms:
-- value
-- negligible
+- nonce
 - random-value
-- timestamp
-- sequence
-- secret
-- context
-- party
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -127,11 +124,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/nc
 
 ## Related Terms
-- [value](value.md)
-- [negligible](negligible.md)
+- [nonce](nonce.md)
 - [random-value](random-value.md)
-- [timestamp](timestamp.md)
-- [sequence](sequence.md)
-- [secret](secret.md)
-- [context](context.md)
-- [party](party.md)

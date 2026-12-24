@@ -2,27 +2,14 @@
 term: Ciphertext
 slug: ciphertext
 manual_locked: false
-summary: 'Per SANS, ciphertext is the encrypted form of the message being sent. Per
-  CISA, ciphertext is the unreadable, encrypted form of data (plaintext) created by
-  applying an encryption algorithm, designed to ensure confidentiality during storage
-  or transmission. It remains unintelligible without the correct decryption key. Ciphertext
-  is critical for securing data at rest and in transit. Per NIST CSRC (FIPS 203),
-  a bit string that is produced by encapsulation and used as an input to decapsulation.
-  Per IETF RFC 4949, 1. (O) /noun/ Synonym for "cipher text" [I7498-2]. 2. (I) /adjective/
-  Referring to cipher text. Usage: Commonly used instead of "cipher-text". (Compare:
-  cleartext, plaintext.).'
+summary: Ciphertext is the encrypted form of the message being sent.
+summary_source: SANS Glossary
 aliases:
 - (KEM) ciphertext
 - KEM
 related_terms:
 - cleartext
 - plaintext
-- message
-- encryption
-- algorithm
-- confidentiality
-- transmission
-- decryption-key
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -127,15 +114,11 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/ciphertext
 
 ### IETF RFC 4949 — IETF RFC 4949
-> "1. (O) /noun/ Synonym for "cipher text" [I7498-2]. 2. (I) /adjective/ Referring to cipher text. Usage: Commonly used instead of "cipher-text". (Compare: cleartext, plaintext.)"
+> 1. (O) /noun/ Synonym for "cipher text" [I7498-2].
+>
+> 2. (I) /adjective/ Referring to cipher text. Usage: Commonly used instead of "cipher-text". (Compare: cleartext, plaintext.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [cleartext](cleartext.md)
 - [plaintext](plaintext.md)
-- [message](message.md)
-- [encryption](encryption.md)
-- [algorithm](algorithm.md)
-- [confidentiality](confidentiality.md)
-- [transmission](transmission.md)
-- [decryption-key](decryption-key.md)

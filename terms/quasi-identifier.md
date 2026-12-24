@@ -2,13 +2,11 @@
 term: quasi-identifier
 slug: quasi-identifier
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-188), a variable that can be used to identify
-  an individual through association with another variable.
+summary: A variable that can be used to identify an individual through association
+  with another variable.
+summary_source: NIST CSRC (NIST SP 800-188)
 aliases: []
 related_terms:
-- variable
-- identify
-- individual
 - association
 review_status: sourced_draft
 review_reasons: []
@@ -23,7 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/quasi_identifier
 
 ## Related Terms
-- [variable](variable.md)
-- [identify](identify.md)
-- [individual](individual.md)
 - [association](association.md)

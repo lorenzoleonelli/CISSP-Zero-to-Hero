@@ -2,14 +2,10 @@
 term: Whitebox
 slug: whitebox
 manual_locked: false
-summary: Per CISA, a form of testing that is performed with knowledge of a target
-  system's internals.
+summary: A form of testing that is performed with knowledge of a target system's internals.
+summary_source: CISA Glossary
 aliases: []
-related_terms:
-- testing
-- knowledge
-- target
-- backup
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,9 +17,3 @@ sources:
 ### CISA — CISA Glossary
 > "A form of testing that is performed with knowledge of a target system's internals."
 > Link: https://www.cisa.gov/
-
-## Related Terms
-- [testing](testing.md)
-- [knowledge](knowledge.md)
-- [target](target.md)
-- [backup](backup.md)

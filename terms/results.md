@@ -2,13 +2,11 @@
 term: results
 slug: results
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7692), all data acquired from using a questionnaire,
-  such as the answers to individual questions and the final result for the entire
-  questionnaire.
+summary: All data acquired from using a questionnaire, such as the answers to individual
+  questions and the final result for the entire questionnaire.
+summary_source: NIST CSRC (NISTIR 7692)
 aliases: []
-related_terms:
-- questionnaire
-- individual
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,7 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 7692)
 > "All data acquired from using a questionnaire, such as the answers to individual questions and the final result for the entire questionnaire."
 > Link: https://csrc.nist.gov/glossary/term/results
-
-## Related Terms
-- [questionnaire](questionnaire.md)
-- [individual](individual.md)

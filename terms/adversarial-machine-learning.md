@@ -2,9 +2,11 @@
 term: Adversarial Machine Learning
 slug: adversarial-machine-learning
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), attacks that exploit the statistical,
-  data-based nature of ma­chine learning systems.
-aliases: []
+summary: Attacks that exploit the statistical, data-based nature of ma­chine learning
+  systems.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
+aliases:
+- AML
 related_terms:
 - exploit
 review_status: sourced_draft

@@ -2,18 +2,17 @@
 term: Threat Signaling
 slug: threat-signaling
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-15B), real-time signaling of DDoS-related telemetry
-  and threat-handling requests and data between elements concerned with DDoS attack
-  detection, classification, trace back, and mitigation.
+summary: Real-time signaling of DDoS-related telemetry and threat-handling requests
+  and data between elements concerned with DDoS attack detection, classification,
+  trace back, and mitigation.
+summary_source: NIST CSRC (NIST SP 1800-15B)
 aliases: []
 related_terms:
-- telemetry
 - threat
 - ddos-attack
 - detection
 - classification
 - mitigation
-- traceback
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -35,10 +34,8 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/threat_signaling
 
 ## Related Terms
-- [telemetry](telemetry.md)
 - [threat](threat.md)
 - [ddos-attack](ddos-attack.md)
 - [detection](detection.md)
 - [classification](classification.md)
 - [mitigation](mitigation.md)
-- [traceback](traceback.md)

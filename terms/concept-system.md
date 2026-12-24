@@ -2,8 +2,9 @@
 term: concept system
 slug: concept-system
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8477), a “set of concepts structured in one or more
-  related domains according to the concept relations among its concepts.”.
+summary: A “set of concepts structured in one or more related domains according to
+  the concept relations among its concepts.”
+summary_source: NIST CSRC (NIST IR 8477)
 aliases: []
 related_terms: []
 review_status: sourced_draft

@@ -2,22 +2,16 @@
 term: Ephemeral key pair
 slug: ephemeral-key-pair
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56A Rev. 2), a key pair, consisting of a public
-  key (i.e., an ephemeral public key) and a private key (i.e., an ephemeral private
-  key) that is intended for a very short period of use. The key pair is ordinarily
-  used in exactly one transaction of a cryptographic scheme; an exception to this
-  is when the ephemeral key pair is used in multiple transactions for a key-transport
-  broadcast. Contrast with a static key pair.
+summary: A key pair, consisting of a public key (i.e., an ephemeral public key) and
+  a private key (i.e., an ephemeral private key) that is intended for a very short
+  period of use.
+summary_source: NIST CSRC (NIST SP 800-56A Rev. 2)
 aliases: []
 related_terms:
 - key-pair
 - public-key
 - ephemeral
 - private-key
-- transaction
-- cryptographic
-- scheme
-- broadcast
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -43,7 +37,3 @@ sources:
 - [public-key](public-key.md)
 - [ephemeral](ephemeral.md)
 - [private-key](private-key.md)
-- [transaction](transaction.md)
-- [cryptographic](cryptographic.md)
-- [scheme](scheme.md)
-- [broadcast](broadcast.md)

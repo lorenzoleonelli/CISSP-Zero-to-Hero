@@ -2,22 +2,18 @@
 term: Central Intelligence Agency (CIA)
 slug: central-intelligence-agency-cia
 manual_locked: false
-summary: Per CISA, the Central Intelligence Agency (CIA) is an independent U.S. government
-  agency established in 1947 responsible for gathering, analyzing, and disseminating
-  foreign intelligence to support national security. It operates primarily overseas,
-  conducting clandestine human source intelligence, counterintelligence, and covert
-  actions at the direction of the President, rather than focusing on domestic law
-  enforcement.
+summary: The Central Intelligence Agency (CIA) is an independent U.S. government agency
+  established in 1947 responsible for gathering, analyzing, and disseminating foreign
+  intelligence to support national security.
+summary_source: CISA Glossary
 aliases:
 - Central Intelligence Agency
 - CIA
+- Confidentiality, Integrity, and Availability
+- confidentiality, integrity, availability
+- Cryptographic Information Application
 related_terms:
-- support
 - national-security
-- confidentiality
-- assurance
-- integrity
-- availability
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -39,9 +35,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/cia
 
 ## Related Terms
-- [support](support.md)
 - [national-security](national-security.md)
-- [confidentiality](confidentiality.md)
-- [assurance](assurance.md)
-- [integrity](integrity.md)
-- [availability](availability.md)

@@ -2,9 +2,11 @@
 term: Chief Learning Officer
 slug: chief-learning-officer
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-50r1), a senior-level executive who oversees all
-  learning and employee development programs within an agency or organization.
-aliases: []
+summary: A senior-level executive who oversees all learning and employee development
+  programs within an agency or organization.
+summary_source: NIST CSRC (NIST SP 800-50r1)
+aliases:
+- CLO
 related_terms: []
 review_status: sourced_draft
 review_reasons: []

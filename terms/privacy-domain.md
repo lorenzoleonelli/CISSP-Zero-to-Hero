@@ -2,13 +2,12 @@
 term: privacy domain
 slug: privacy-domain
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-53 Rev. 5), a domain that implements a privacy
-  policy.
+summary: A domain that implements a privacy policy.
+summary_source: NIST CSRC (NIST SP 800-53 Rev. 5)
 aliases: []
 related_terms:
 - domain
 - privacy
-- policy
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,4 +23,3 @@ sources:
 ## Related Terms
 - [domain](domain.md)
 - [privacy](privacy.md)
-- [policy](policy.md)

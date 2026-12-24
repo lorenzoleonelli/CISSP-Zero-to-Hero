@@ -2,26 +2,16 @@
 term: subscriber
 slug: subscriber
 manual_locked: false
-summary: 'Per NIST CSRC (FIPS 186-5), an entity that has applied for and received
-  a certificate from a Certificate Authority. Per IETF RFC 4949 (Informational / Cross-reference),
-  /PKI/ A user that is registered in a PKI and, therefore, can be named in the "subject"
-  field of a certificate issued by a CA in that PKI. (See: registration, user.) Usage:
-  This term is needed to distinguish registered users from two other kinds of PKI
-  users: - Users that access the PKI but are not identified to it: For example, a
-  relying party may access a PKI repository to obtain the certificate of some other
-  party. (See: access.) - Users that do not access the PKI: For example, a relying
-  party (see: certificate user) may use a digital certificate that was obtained from
-  a database that is not part of the PKI that issued the certificate.'
+summary: An entity that has applied for and received a certificate from a Certificate
+  Authority.
+summary_source: NIST CSRC (FIPS 186-5)
 aliases: []
 related_terms:
 - registration
 - user
 - access
-- entity
 - certificate
 - ca
-- reference
-- subject
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -95,15 +85,16 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/subscriber
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "/PKI/ A user that is registered in a PKI and, therefore, can be named in the "subject" field of a certificate issued by a CA in that PKI. (See: registration, user.) Usage: This term is needed to distinguish registered users from two other kinds of PKI users: - Users that access the PKI but are not identified to it: For example, a relying party may access a PKI repository to obtain the certificate of some other party. (See: access.) - Users that do not access the PKI: For example, a relying party (see: certificate user) may use a digital certificate that was obtained from a database that is not part of the PKI that issued the certificate."
+> /PKI/ A user that is registered in a PKI and, therefore, can be named in the "subject" field of a certificate issued by a CA in that PKI. (See: registration, user.)
+>
+> Usage: This term is needed to distinguish registered users from two other kinds of PKI users:
+> - Users that access the PKI but are not identified to it: For example, a relying party may access a PKI repository to obtain the certificate of some other party. (See: access.)
+> - Users that do not access the PKI: For example, a relying party (see: certificate user) may use a digital certificate that was obtained from a database that is not part of the PKI that issued the certificate.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [registration](registration.md)
 - [user](user.md)
 - [access](access.md)
-- [entity](entity.md)
 - [certificate](certificate.md)
 - [ca](ca.md)
-- [reference](reference.md)
-- [subject](subject.md)

@@ -2,13 +2,15 @@
 term: BGP Path Validation
 slug: bgp-path-validation
 manual_locked: false
-summary: Per NIST CSRC (NIST TN 2060), bGP Path Validation specifies a mechanism described
-  in RFC 8205 that allows verifying a path an UPDATE traversed by verifying the validity
-  of the signatures over the relevant data.
+summary: BGP Path Validation specifies a mechanism described in RFC 8205 that allows
+  verifying a path an UPDATE traversed by verifying the validity of the signatures
+  over the relevant data.
+summary_source: NIST CSRC (NIST TN 2060)
 aliases: []
 related_terms:
-- mechanism
 - update
+- border-gateway-protocol-bgp
+- request-for-comment-rfc
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,5 +24,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/bgp_path_validation
 
 ## Related Terms
-- [mechanism](mechanism.md)
 - [update](update.md)
+- [border-gateway-protocol-bgp](border-gateway-protocol-bgp.md)
+- [request-for-comment-rfc](request-for-comment-rfc.md)

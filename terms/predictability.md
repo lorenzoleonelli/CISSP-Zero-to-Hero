@@ -2,18 +2,11 @@
 term: Predictability
 slug: predictability
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-50r1, NIST SP 800-18r2), enabling reliable assumptions
-  by individuals, owners, and operators about data and their processing by a system,
-  product, or service.
+summary: Enabling reliable assumptions by individuals, owners, and operators about
+  data and their processing by a system, product, or service.
+summary_source: NIST CSRC (NIST SP 800-50r1, NIST SP 800-18r2)
 aliases: []
-related_terms:
-- individuals
-- processing
-- backup
-- product
-- service
-- personal-information
-- information-system
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -61,12 +54,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8062)
 > "Enabling of reliable assumptions by individuals, owners, and operators about PII and its processing by a system."
 > Link: https://csrc.nist.gov/glossary/term/predictability
-
-## Related Terms
-- [individuals](individuals.md)
-- [processing](processing.md)
-- [backup](backup.md)
-- [product](product.md)
-- [service](service.md)
-- [personal-information](personal-information.md)
-- [information-system](information-system.md)

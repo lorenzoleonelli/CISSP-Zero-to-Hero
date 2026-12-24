@@ -2,13 +2,15 @@
 term: Enhanced Data for GSM Evolution (EDGE)
 slug: enhanced-data-for-gsm-evolution-edge
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-101 Rev. 1, NISTIR 7250, NISTIR 7387), an upgrade
-  to GPRS to provide higher data rates by joining multiple time slots.
+summary: An upgrade to GPRS to provide higher data rates by joining multiple time
+  slots.
+summary_source: NIST CSRC (NIST SP 800-101 Rev. 1, NISTIR 7250, NISTIR 7387)
 aliases:
 - Enhanced Data for GSM Evolution
 - EDGE
 related_terms:
 - upgrade
+- general-packet-radio-service-gprs
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,3 +25,4 @@ sources:
 
 ## Related Terms
 - [upgrade](upgrade.md)
+- [general-packet-radio-service-gprs](general-packet-radio-service-gprs.md)

@@ -2,14 +2,14 @@
 term: Personally Identifiable Information (PII)
 slug: personally-identifiable-information-pii
 manual_locked: false
-summary: Per Huntress, personally identifiable information (PII) refers to any data
-  that can directly or indirectly identify an individual.
+summary: Personally identifiable information (PII) refers to any data that can directly
+  or indirectly identify an individual.
+summary_source: Huntress Cybersecurity 101
 aliases:
 - Personally Identifiable Information
 - PII
 related_terms:
-- identify
-- individual
+- personal-identifying-information-personally-identifiable-information-pii
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,5 +23,4 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [identify](identify.md)
-- [individual](individual.md)
+- [personal-identifying-information-personally-identifiable-information-pii](personal-identifying-information-personally-identifiable-information-pii.md)

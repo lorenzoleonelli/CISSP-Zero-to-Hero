@@ -2,13 +2,11 @@
 term: Version Scanning
 slug: version-scanning
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-115), the process of identifying the service application
-  and application version currently in use.
+summary: The process of identifying the service application and application version
+  currently in use.
+summary_source: NIST CSRC (NIST SP 800-115)
 aliases: []
-related_terms:
-- process
-- service
-- application
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,8 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-115)
 > "The process of identifying the service application and application version currently in use."
 > Link: https://csrc.nist.gov/glossary/term/version_scanning
-
-## Related Terms
-- [process](process.md)
-- [service](service.md)
-- [application](application.md)

@@ -2,11 +2,11 @@
 term: learners
 slug: learners
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8355), individuals who perform cybersecurity work,
-  including students, job seekers, and employees.
+summary: Individuals who perform cybersecurity work, including students, job seekers,
+  and employees.
+summary_source: NIST CSRC (NIST IR 8355)
 aliases: []
 related_terms:
-- individuals
 - cybersecurity
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/learners
 
 ## Related Terms
-- [individuals](individuals.md)
 - [cybersecurity](cybersecurity.md)

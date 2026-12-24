@@ -2,20 +2,15 @@
 term: Secure channel
 slug: secure-channel
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2022), a MACsec security relationship used to provide
-  security guarantees for frames transmitted from one member of a Connectivity Association
-  (CA) to the others. An SC is supported by a sequence of Secure Associations (SAs)
-  thus allowing the periodic use of fresh keys without terminating the relationship.
+summary: A MACsec security relationship used to provide security guarantees for frames
+  transmitted from one member of a Connectivity Association (CA) to the others. An
+  SC is supported by a sequence of Secure Associations (SAs) thus allowing the periodic
+  use of fresh keys without terminating the relationship.
+summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases: []
 related_terms:
-- negative-control-security
-- relationship
 - frames
 - association
-- sequence
-- fresh
-- confidentiality
-- integrity
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -51,11 +46,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/secure_channel
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
-- [relationship](relationship.md)
 - [frames](frames.md)
 - [association](association.md)
-- [sequence](sequence.md)
-- [fresh](fresh.md)
-- [confidentiality](confidentiality.md)
-- [integrity](integrity.md)

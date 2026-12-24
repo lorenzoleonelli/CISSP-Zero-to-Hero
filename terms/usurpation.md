@@ -2,20 +2,18 @@
 term: usurpation
 slug: usurpation
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a circumstance or event
-  that results in control of system services or functions by an unauthorized entity.
-  This type of threat consequence can be caused by the following types of threat actions:
-  misappropriation, misuse. (See: access control.).'
+summary: 'A circumstance or event that results in control of system services or functions
+  by an unauthorized entity. This type of threat consequence can be caused by the
+  following types of threat actions: misappropriation, misuse. (See: access control.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - access-control
-- reference
-- event
-- results
-- backup
-- entity
 - threat-consequence
 - threat
+- misappropriation
+- misuse
+- ac
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,10 +28,8 @@ sources:
 
 ## Related Terms
 - [access-control](access-control.md)
-- [reference](reference.md)
-- [event](event.md)
-- [results](results.md)
-- [backup](backup.md)
-- [entity](entity.md)
 - [threat-consequence](threat-consequence.md)
 - [threat](threat.md)
+- [misappropriation](misappropriation.md)
+- [misuse](misuse.md)
+- [ac](ac.md)

@@ -2,20 +2,21 @@
 term: CAPSTONE
 slug: capstone
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), an integrated microcircuit
-  (in MYK-8x series manufactured by Mykotronx, Inc.) that implements SKIPJACK, KEA,
-  DSA, SHA, and basic mathematical functions needed to support asymmetric cryptography;
-  has a non-deterministic random number generator; and supports key escrow. (See:
-  FORTEZZA. Compare: CLIPPER.).'
+summary: 'An integrated microcircuit (in MYK-8x series manufactured by Mykotronx,
+  Inc.) that implements SKIPJACK, KEA, DSA, SHA, and basic mathematical functions
+  needed to support asymmetric cryptography; has a non-deterministic random number
+  generator; and supports key escrow. (See: FORTEZZA. Compare: CLIPPER.)'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - fortezza-trademark
 - clipper
-- skipjack
-- support
 - asymmetric-cryptography
-- random-number-generator
+- deterministic-random-bit-generator
 - key-escrow
+- skipjack
+- kea
+- digital-signature-algorithm-dsa
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -31,8 +32,9 @@ sources:
 ## Related Terms
 - [fortezza-trademark](fortezza-trademark.md)
 - [clipper](clipper.md)
-- [skipjack](skipjack.md)
-- [support](support.md)
 - [asymmetric-cryptography](asymmetric-cryptography.md)
-- [random-number-generator](random-number-generator.md)
+- [deterministic-random-bit-generator](deterministic-random-bit-generator.md)
 - [key-escrow](key-escrow.md)
+- [skipjack](skipjack.md)
+- [kea](kea.md)
+- [digital-signature-algorithm-dsa](digital-signature-algorithm-dsa.md)

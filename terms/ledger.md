@@ -2,7 +2,8 @@
 term: Ledger
 slug: ledger
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8202), a record of transactions.
+summary: A record of transactions.
+summary_source: NIST CSRC (NISTIR 8202)
 aliases: []
 related_terms: []
 review_status: sourced_draft

@@ -2,16 +2,15 @@
 term: proofing agent
 slug: proofing-agent
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), an agent of the CSP
-  who is trained to attend identity proofing sessions and can make limited risk-based
-  decisions, such as physically inspecting identity evidence and comparing the applicant
-  to the identity evidence.
+summary: An agent of the CSP who is trained to attend identity proofing sessions and
+  can make limited risk-based decisions, such as physically inspecting identity evidence
+  and comparing the applicant to the identity evidence.
+summary_source: NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
 aliases: []
 related_terms:
-- agent
 - identity-proofing
 - identity
-- applicant
+- credential-service-provider-csp
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,7 +24,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/proofing_agent
 
 ## Related Terms
-- [agent](agent.md)
 - [identity-proofing](identity-proofing.md)
 - [identity](identity.md)
-- [applicant](applicant.md)
+- [credential-service-provider-csp](credential-service-provider-csp.md)

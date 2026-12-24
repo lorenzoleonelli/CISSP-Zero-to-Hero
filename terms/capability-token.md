@@ -2,21 +2,21 @@
 term: capability token
 slug: capability-token
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a token (usually an
-  unforgeable data object) that gives the bearer or holder the right to access a system
-  resource. Possession of the token is accepted by a system as proof that the holder
-  has been authorized to access the resource indicated by the token. (See: attribute
-  certificate, capability list, credential, digital certificate, ticket, token.).'
+summary: A token (usually an unforgeable data object) that gives the bearer or holder
+  the right to access a system resource. Possession of the token is accepted by a
+  system as proof that the holder has been authorized to access the resource indicated
+  by the token.
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
-- attribute-certificate
-- capability-list
 - credential
-- digital-certificate
 - ticket
 - token
-- reference
+- attribute-certificate
+- capability-list
+- digital-certificate
 - unforgeable
+- system-resource
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,11 +30,11 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [attribute-certificate](attribute-certificate.md)
-- [capability-list](capability-list.md)
 - [credential](credential.md)
-- [digital-certificate](digital-certificate.md)
 - [ticket](ticket.md)
 - [token](token.md)
-- [reference](reference.md)
+- [attribute-certificate](attribute-certificate.md)
+- [capability-list](capability-list.md)
+- [digital-certificate](digital-certificate.md)
 - [unforgeable](unforgeable.md)
+- [system-resource](system-resource.md)

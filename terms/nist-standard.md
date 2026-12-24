@@ -2,12 +2,13 @@
 term: NIST standard
 slug: nist-standard
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-175B Rev. 1), federal Information Processing Standard
-  (FIPS) or Special Publication (SP).
+summary: Federal Information Processing Standard (FIPS) or Special Publication (SP).
+summary_source: NIST CSRC (NIST SP 800-175B Rev. 1)
 aliases: []
 related_terms:
-- information
-- processing
+- fips
+- sp
+- federal-information-processing-standards-fips
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,5 +22,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/nist_standard
 
 ## Related Terms
-- [information](information.md)
-- [processing](processing.md)
+- [fips](fips.md)
+- [sp](sp.md)
+- [federal-information-processing-standards-fips](federal-information-processing-standards-fips.md)

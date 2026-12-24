@@ -2,20 +2,21 @@
 term: emergency response
 slug: emergency-response
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Other / Non-security term), an urgent response to a fire,
-  flood, civil commotion, natural disaster, bomb threat, or other serious situation,
-  with the intent of protecting lives, limiting damage to property, and minimizing
-  disruption of system operations. [FP087] (See: availability, CERT, emergency plan.).'
+summary: 'An urgent response to a fire, flood, civil commotion, natural disaster,
+  bomb threat, or other serious situation, with the intent of protecting lives, limiting
+  damage to property, and minimizing disruption of system operations. [FP087] (See:
+  availability, CERT, emergency plan.)'
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases: []
 related_terms:
 - availability
 - computer-emergency-response-team-cert
 - emergency-plan
-- negative-control-security
-- response
 - natural-disaster
 - threat
 - situation
+- intent
+- disruption
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -32,8 +33,8 @@ sources:
 - [availability](availability.md)
 - [computer-emergency-response-team-cert](computer-emergency-response-team-cert.md)
 - [emergency-plan](emergency-plan.md)
-- [negative-control-security](negative-control-security.md)
-- [response](response.md)
 - [natural-disaster](natural-disaster.md)
 - [threat](threat.md)
 - [situation](situation.md)
+- [intent](intent.md)
+- [disruption](disruption.md)

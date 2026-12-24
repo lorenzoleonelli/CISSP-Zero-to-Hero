@@ -2,17 +2,14 @@
 term: Information Technology
 slug: information-technology
 manual_locked: false
-summary: Per CISA, any equipment or interconnected system or subsystem of equipment
-  that processes, transmits, receives, or interchanges data or information.
+summary: Any equipment or interconnected system or subsystem of equipment that processes,
+  transmits, receives, or interchanges data or information.
+summary_source: CISA Glossary
 aliases:
 - Information Technology (IT)
 - IT
 related_terms:
-- backup
 - subsystem
-- information
-- software
-- process
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,8 +31,4 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [backup](backup.md)
 - [subsystem](subsystem.md)
-- [information](information.md)
-- [software](software.md)
-- [process](process.md)

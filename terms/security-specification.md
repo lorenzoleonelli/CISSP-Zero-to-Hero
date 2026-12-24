@@ -2,19 +2,14 @@
 term: security specification
 slug: security-specification
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-53A Rev. 5), an assessment object that includes
-  document-based artifacts (e.g., policies, procedures, plans, system security requirements,
-  functional specifications, architectural designs) associated with a system.
-aliases: []
+summary: An assessment object that includes document-based artifacts (e.g., policies,
+  procedures, plans, system security requirements, functional specifications, architectural
+  designs) associated with a system.
+summary_source: NIST CSRC (NIST SP 800-53A Rev. 5)
+aliases:
+- specification
 related_terms:
 - assessment-object
-- backup
-- negative-control-security
-- information-item
-- design
-- behavior
-- service
-- process
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -65,10 +60,3 @@ sources:
 
 ## Related Terms
 - [assessment-object](assessment-object.md)
-- [backup](backup.md)
-- [negative-control-security](negative-control-security.md)
-- [information-item](information-item.md)
-- [design](design.md)
-- [behavior](behavior.md)
-- [service](service.md)
-- [process](process.md)

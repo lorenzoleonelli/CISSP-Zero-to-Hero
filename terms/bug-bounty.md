@@ -2,15 +2,11 @@
 term: bug bounty
 slug: bug-bounty
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-216), a method of compensating individuals for
-  reporting software errors, flaws, or faults (“bugs”) that might allow for security
-  exploitation or vulnerabilities.
+summary: A method of compensating individuals for reporting software errors, flaws,
+  or faults (“bugs”) that might allow for security exploitation or vulnerabilities.
+summary_source: NIST CSRC (NIST SP 800-216)
 aliases: []
-related_terms:
-- individuals
-- reporting
-- software
-- negative-control-security
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,9 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-216)
 > "A method of compensating individuals for reporting software errors, flaws, or faults (“bugs”) that might allow for security exploitation or vulnerabilities."
 > Link: https://csrc.nist.gov/glossary/term/bug_bounty
-
-## Related Terms
-- [individuals](individuals.md)
-- [reporting](reporting.md)
-- [software](software.md)
-- [negative-control-security](negative-control-security.md)

@@ -2,20 +2,14 @@
 term: Catphish
 slug: catphish
 manual_locked: false
-summary: Per CISA, catfishing in cybersecurity is the creation of a fake online persona
-  to deceive, exploit, or defraud victims, often for financial gain, data theft, or
-  romance scams. Attackers steal identities to build trust on social media or dating
-  apps, using tactics like grooming, extortion (sextortion), or phishing for corporate
-  secrets.
+summary: Catfishing in cybersecurity is the creation of a fake online persona to deceive,
+  exploit, or defraud victims, often for financial gain, data theft, or romance scams.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - cybersecurity
 - exploit
 - data-theft
-- trust
-- media
-- sextortion
-- phishing
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -32,7 +26,3 @@ sources:
 - [cybersecurity](cybersecurity.md)
 - [exploit](exploit.md)
 - [data-theft](data-theft.md)
-- [trust](trust.md)
-- [media](media.md)
-- [sextortion](sextortion.md)
-- [phishing](phishing.md)

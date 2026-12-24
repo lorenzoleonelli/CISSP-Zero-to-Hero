@@ -2,13 +2,14 @@
 term: Field Site
 slug: field-site
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3), a subsystem that
-  is identified by physical, geographical, or logical segmentation within the ICS.
-  A field site may contain RTUs, PLCs, actuators, sensors, HMIs, and associated communications.
+summary: A subsystem that is identified by physical, geographical, or logical segmentation
+  within the ICS. A field site may contain RTUs, PLCs, actuators, sensors, HMIs, and
+  associated communications.
+summary_source: NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3)
 aliases: []
 related_terms:
 - subsystem
-- communications
+- ics
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,4 +24,4 @@ sources:
 
 ## Related Terms
 - [subsystem](subsystem.md)
-- [communications](communications.md)
+- [ics](ics.md)

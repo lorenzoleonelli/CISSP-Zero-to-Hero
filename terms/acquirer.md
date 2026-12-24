@@ -2,22 +2,10 @@
 term: acquirer
 slug: acquirer
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-161r1-upd1), organization or entity that acquires
-  or procures a product or service. Per IETF RFC 4949, 1. (O) /SET/ "The financial
-  institution that establishes an account with a merchant and processes payment card
-  authorizations and payments." [SET1] 2. (O) /SET/ "The institution (or its agent)
-  that acquires from the card acceptor the financial data relating to the transaction
-  and initiates that data into an interchange system." [SET2].
+summary: Organization or entity that acquires or procures a product or service.
+summary_source: NIST CSRC (NIST SP 800-161r1-upd1)
 aliases: []
-related_terms:
-- entity
-- product
-- service
-- financial-institution
-- account
-- merchant
-- payment-card
-- agent
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -49,15 +37,7 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/acquirer
 
 ### IETF RFC 4949 — IETF RFC 4949
-> "1. (O) /SET/ "The financial institution that establishes an account with a merchant and processes payment card authorizations and payments." [SET1] 2. (O) /SET/ "The institution (or its agent) that acquires from the card acceptor the financial data relating to the transaction and initiates that data into an interchange system." [SET2]"
+> 1. (O) /SET/ "The financial institution that establishes an account with a merchant and processes payment card authorizations and payments." [SET1]
+>
+> 2. (O) /SET/ "The institution (or its agent) that acquires from the card acceptor the financial data relating to the transaction and initiates that data into an interchange system." [SET2]
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [entity](entity.md)
-- [product](product.md)
-- [service](service.md)
-- [financial-institution](financial-institution.md)
-- [account](account.md)
-- [merchant](merchant.md)
-- [payment-card](payment-card.md)
-- [agent](agent.md)

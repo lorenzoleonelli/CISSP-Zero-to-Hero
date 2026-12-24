@@ -2,19 +2,16 @@
 term: clean system
 slug: clean-system
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a computer system in
-  which the operating system and application system software and files have been freshly
-  installed from trusted software distribution media. (Compare: secure state.).'
+summary: 'A computer system in which the operating system and application system software
+  and files have been freshly installed from trusted software distribution media.
+  (Compare: secure state.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - secure-state
-- reference
 - computer-system
-- backup
-- application
-- software
+- os
 - trusted
-- distribution
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -29,10 +26,6 @@ sources:
 
 ## Related Terms
 - [secure-state](secure-state.md)
-- [reference](reference.md)
 - [computer-system](computer-system.md)
-- [backup](backup.md)
-- [application](application.md)
-- [software](software.md)
+- [os](os.md)
 - [trusted](trusted.md)
-- [distribution](distribution.md)

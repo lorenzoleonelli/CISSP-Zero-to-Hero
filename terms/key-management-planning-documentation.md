@@ -2,13 +2,14 @@
 term: Key management planning documentation
 slug: key-management-planning-documentation
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-57 Part 2 Rev.1), the Key Management Specification,
-  CKMS Security Policy and CKMS Practice Statement.
+summary: The Key Management Specification, CKMS Security Policy and CKMS Practice
+  Statement
+summary_source: NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
 aliases: []
 related_terms:
 - key-management
-- specification
 - ckms-security-policy
+- ckms
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,5 +24,5 @@ sources:
 
 ## Related Terms
 - [key-management](key-management.md)
-- [specification](specification.md)
 - [ckms-security-policy](ckms-security-policy.md)
+- [ckms](ckms.md)

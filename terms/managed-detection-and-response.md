@@ -2,21 +2,15 @@
 term: Managed Detection and Response
 slug: managed-detection-and-response
 manual_locked: false
-summary: Per Huntress, managed Detection and Response (MDR) has emerged as a critical
-  service that combines advanced technology with human expertise to safeguard businesses
-  against cyberattacks.
+summary: Managed Detection and Response (MDR) has emerged as a critical service that
+  combines advanced technology with human expertise to safeguard businesses against
+  cyberattacks.
+summary_source: Huntress Cybersecurity 101
 aliases:
 - Managed Detection and Response (MDR)
 - MDR
 related_terms:
-- managed-detection-and-response-mdr
 - critical
-- service
-- cybersecurity
-- threat-hunting
-- monitoring
-- response
-- information
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -38,11 +32,4 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [managed-detection-and-response-mdr](managed-detection-and-response-mdr.md)
 - [critical](critical.md)
-- [service](service.md)
-- [cybersecurity](cybersecurity.md)
-- [threat-hunting](threat-hunting.md)
-- [monitoring](monitoring.md)
-- [response](response.md)
-- [information](information.md)

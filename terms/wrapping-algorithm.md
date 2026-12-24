@@ -2,12 +2,13 @@
 term: wrapping algorithm
 slug: wrapping-algorithm
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), an encryption algorithm that
-  is specifically intended for use in encrypting keys. (See: KEK, wrap.).'
+summary: 'An encryption algorithm that is specifically intended for use in encrypting
+  keys. (See: KEK, wrap.)'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
-- kek
 - wrap
+- kek
 - encryption
 - algorithm
 review_status: sourced_draft
@@ -23,7 +24,7 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [kek](kek.md)
 - [wrap](wrap.md)
+- [kek](kek.md)
 - [encryption](encryption.md)
 - [algorithm](algorithm.md)

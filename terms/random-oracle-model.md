@@ -2,8 +2,10 @@
 term: random oracle model
 slug: random-oracle-model
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-88 Rev. 1), see Read-Only Memory.
-aliases: []
+summary: A pre-recorded ISM that can only be read from and not written to.
+summary_source: 'via Read-Only Memory: NIST CSRC (NIST SP 800-88r2)'
+aliases:
+- ROM
 related_terms:
 - read-only-memory
 review_status: sourced_draft

@@ -2,13 +2,11 @@
 term: <em>Predictor</em>
 slug: em-predictor-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-90B), a function that predicts the next value
-  in a sequence, based on previously observed values in the sequence.
+summary: A function that predicts the next value in a sequence, based on previously
+  observed values in the sequence.
+summary_source: NIST CSRC (NIST SP 800-90B)
 aliases: []
-related_terms:
-- communicate-p-function
-- value
-- sequence
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,8 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-90B)
 > "A function that predicts the next value in a sequence, based on previously observed values in the sequence."
 > Link: https://csrc.nist.gov/glossary/term/predictor
-
-## Related Terms
-- [communicate-p-function](communicate-p-function.md)
-- [value](value.md)
-- [sequence](sequence.md)

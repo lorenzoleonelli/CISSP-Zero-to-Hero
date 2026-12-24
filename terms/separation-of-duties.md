@@ -2,22 +2,13 @@
 term: Separation of Duties
 slug: separation-of-duties
 manual_locked: false
-summary: 'Per SANS, separation of duties is the principle of splitting privileges
-  among multiple individuals or systems. Per IETF RFC 4949 (Informational / Cross-reference),
-  the practice of dividing the steps in a system process among different individual
-  entities (i.e., different users or different roles) so as to prevent a single entity
-  acting alone from being able to subvert the process. Usage: a.k.a. "separation of
-  privilege". (See: administrative security, dual control.).'
+summary: Separation of duties is the principle of splitting privileges among multiple
+  individuals or systems.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - administrative-security
 - dual-control
-- individuals
-- reference
-- backup
-- process
-- individual
-- entity
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -41,9 +32,3 @@ sources:
 ## Related Terms
 - [administrative-security](administrative-security.md)
 - [dual-control](dual-control.md)
-- [individuals](individuals.md)
-- [reference](reference.md)
-- [backup](backup.md)
-- [process](process.md)
-- [individual](individual.md)
-- [entity](entity.md)

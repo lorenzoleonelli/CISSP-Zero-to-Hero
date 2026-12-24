@@ -2,11 +2,10 @@
 term: Disk-to-Disk Copy
 slug: disk-to-disk-copy
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-86), copying the contents of media directly to
-  another media.
+summary: Copying the contents of media directly to another media.
+summary_source: NIST CSRC (NIST SP 800-86)
 aliases: []
-related_terms:
-- media
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
 > "Copying the contents of media directly to another media."
 > Link: https://csrc.nist.gov/glossary/term/disk_to_disk_copy
-
-## Related Terms
-- [media](media.md)

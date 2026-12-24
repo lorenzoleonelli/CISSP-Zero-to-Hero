@@ -2,12 +2,11 @@
 term: CKMS vendor
 slug: ckms-vendor
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), the entity that markets the CKMS to CKMS
-  service providers.
+summary: The entity that markets the CKMS to CKMS service providers.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
-- entity
-- service
+- ckms
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,5 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/ckms_vendor
 
 ## Related Terms
-- [entity](entity.md)
-- [service](service.md)
+- [ckms](ckms.md)

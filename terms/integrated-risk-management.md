@@ -2,16 +2,14 @@
 term: Integrated Risk Management
 slug: integrated-risk-management
 manual_locked: false
-summary: Per CISA, the structured approach that enables an enterprise or organization
-  to share risk information and risk analysis and to synchronize independent yet complementary
+summary: The structured approach that enables an enterprise or organization to share
+  risk information and risk analysis and to synchronize independent yet complementary
   risk management strategies to unify efforts across the enterprise.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- approach
-- share
-- information
 - risk-analysis
-- risk-management
+- capability-manage-and-assess-risk
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,8 +23,5 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [approach](approach.md)
-- [share](share.md)
-- [information](information.md)
 - [risk-analysis](risk-analysis.md)
-- [risk-management](risk-management.md)
+- [capability-manage-and-assess-risk](capability-manage-and-assess-risk.md)

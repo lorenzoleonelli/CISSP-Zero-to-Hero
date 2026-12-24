@@ -2,9 +2,9 @@
 term: post-quantum algorithm
 slug: post-quantum-algorithm
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-227, NIST IR 8547), a cryptographic algorithm
-  that is believed to be secure, even against adversaries who possess a cryptanalytically
-  relevant quantum computer.
+summary: A cryptographic algorithm that is believed to be secure, even against adversaries
+  who possess a cryptanalytically relevant quantum computer.
+summary_source: NIST CSRC (NIST SP 800-227, NIST IR 8547)
 aliases: []
 related_terms:
 - cryptographic-algorithm

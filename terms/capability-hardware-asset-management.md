@@ -2,15 +2,16 @@
 term: Capability, Hardware Asset Management
 slug: capability-hardware-asset-management
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8011 Vol. 1), an ISCM capability that identifies unmanaged
-  devices that are likely to be used by attackers as a platform from which to extend
-  compromise of the network to be mitigated.
-aliases: []
+summary: An ISCM capability that identifies unmanaged devices that are likely to be
+  used by attackers as a platform from which to extend compromise of the network to
+  be mitigated.
+summary_source: NIST CSRC (NISTIR 8011 Vol. 1)
+aliases:
+- Hardware Asset Management
 related_terms:
-- iscm-capability
-- platform
+- capability-iscm
 - compromise
-- network
+- information-security-continuous-monitoring-iscm
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -32,7 +33,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/capability_hardware_asset_management
 
 ## Related Terms
-- [iscm-capability](iscm-capability.md)
-- [platform](platform.md)
+- [capability-iscm](capability-iscm.md)
 - [compromise](compromise.md)
-- [network](network.md)
+- [information-security-continuous-monitoring-iscm](information-security-continuous-monitoring-iscm.md)

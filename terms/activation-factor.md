@@ -2,13 +2,14 @@
 term: activation factor
 slug: activation-factor
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4), an additional authentication factor that
-  is used to enable successful authentication with a multi-factor authenticator.
+summary: An additional authentication factor that is used to enable successful authentication
+  with a multi-factor authenticator.
+summary_source: NIST CSRC (NIST SP 800-63-4)
 aliases: []
 related_terms:
 - authentication-factor
 - authentication
-- multi-factor
+- mf
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,4 +25,4 @@ sources:
 ## Related Terms
 - [authentication-factor](authentication-factor.md)
 - [authentication](authentication.md)
-- [multi-factor](multi-factor.md)
+- [mf](mf.md)

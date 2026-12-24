@@ -2,16 +2,15 @@
 term: information security program plan
 slug: information-security-program-plan
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-18r2), formal document that provides an overview
-  of the security requirements for an organization-wide information security program
-  and describes the program management controls and common controls in place or planned
-  for meeting those requirements. [SP800‑37] from [OMBA‑130].
+summary: Formal document that provides an overview of the security requirements for
+  an organization-wide information security program and describes the program management
+  controls and common controls in place or planned for meeting those requirements.
+  [SP800‑37] from [OMBA‑130]
+summary_source: NIST CSRC (NIST SP 800-18r2)
 aliases: []
 related_terms:
 - formal
-- negative-control-security
 - information-security
-- controls
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -37,6 +36,4 @@ sources:
 
 ## Related Terms
 - [formal](formal.md)
-- [negative-control-security](negative-control-security.md)
 - [information-security](information-security.md)
-- [controls](controls.md)

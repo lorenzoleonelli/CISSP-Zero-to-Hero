@@ -2,15 +2,16 @@
 term: penetration-resistant architecture
 slug: penetration-resistant-architecture
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-172r3), an architecture that uses technology and
-  procedures to limit the opportunities for an adversary to compromise an organizational
-  system and achieve a persistent presence in the system.
-aliases: []
+summary: An architecture that uses technology and procedures to limit the opportunities
+  for an adversary to compromise an organizational system and achieve a persistent
+  presence in the system.
+summary_source: NIST CSRC (NIST SP 800-172r3)
+aliases:
+- PRA
 related_terms:
 - architecture
 - adversary
 - compromise
-- backup
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -35,4 +36,3 @@ sources:
 - [architecture](architecture.md)
 - [adversary](adversary.md)
 - [compromise](compromise.md)
-- [backup](backup.md)

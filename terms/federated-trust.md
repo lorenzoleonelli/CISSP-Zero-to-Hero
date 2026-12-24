@@ -2,15 +2,12 @@
 term: Federated Trust
 slug: federated-trust
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-95), trust established within a federation, enabling
-  each of the mutually trusting realms to share and use trust information (e.g., credentials)
-  obtained from any of the other mutually trusting realms.
+summary: Trust established within a federation, enabling each of the mutually trusting
+  realms to share and use trust information (e.g., credentials) obtained from any
+  of the other mutually trusting realms.
+summary_source: NIST CSRC (NIST SP 800-95)
 aliases: []
-related_terms:
-- trust
-- federation
-- share
-- information
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,9 +19,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-95)
 > "Trust established within a federation, enabling each of the mutually trusting realms to share and use trust information (e.g., credentials) obtained from any of the other mutually trusting realms."
 > Link: https://csrc.nist.gov/glossary/term/federated_trust
-
-## Related Terms
-- [trust](trust.md)
-- [federation](federation.md)
-- [share](share.md)
-- [information](information.md)

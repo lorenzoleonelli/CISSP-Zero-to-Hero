@@ -2,14 +2,16 @@
 term: PIP
 slug: pip
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-162), serves as the retrieval source of attributes,
-  or the data required for policy evaluation to provide the information needed by
-  the policy decision point to make the decisions.
-aliases: []
+summary: Serves as the retrieval source of attributes, or the data required for policy
+  evaluation to provide the information needed by the policy decision point to make
+  the decisions.
+summary_source: NIST CSRC (NIST SP 800-162)
+aliases:
+- policy information point
+- Published Internet Protocol
 related_terms:
-- policy
 - evaluation
-- information
+- pdp
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,6 +25,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/pip
 
 ## Related Terms
-- [policy](policy.md)
 - [evaluation](evaluation.md)
-- [information](information.md)
+- [pdp](pdp.md)

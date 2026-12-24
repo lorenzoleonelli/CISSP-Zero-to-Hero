@@ -2,18 +2,15 @@
 term: least trust
 slug: least-trust
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), the principle that
-  a security architecture should be designed in a way that minimizes (a) the number
-  of components that require trust and (b) the extent to which each component is trusted.
-  (Compare: least privilege, trust level.).'
+summary: 'The principle that a security architecture should be designed in a way that
+  minimizes (a) the number of components that require trust and (b) the extent to
+  which each component is trusted. (Compare: least privilege, trust level.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - least-privilege
 - trust-level
-- reference
-- security-architecture
-- trust
-- fckms-component-component
+- architecture
 - trusted
 review_status: sourced_draft
 review_reasons: []
@@ -30,8 +27,5 @@ sources:
 ## Related Terms
 - [least-privilege](least-privilege.md)
 - [trust-level](trust-level.md)
-- [reference](reference.md)
-- [security-architecture](security-architecture.md)
-- [trust](trust.md)
-- [fckms-component-component](fckms-component-component.md)
+- [architecture](architecture.md)
 - [trusted](trusted.md)

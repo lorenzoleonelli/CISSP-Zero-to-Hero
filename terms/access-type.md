@@ -2,17 +2,12 @@
 term: access type
 slug: access-type
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2022), the nature of an access right to a particular
-  device, program, or file (e.g., read, write, execute, append, modify, delete, or
-  create).
+summary: The nature of an access right to a particular device, program, or file (e.g.,
+  read, write, execute, append, modify, delete, or create).
+summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases: []
 related_terms:
 - access-right
-- device
-- write
-- privilege
-- object
-- access
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -35,8 +30,3 @@ sources:
 
 ## Related Terms
 - [access-right](access-right.md)
-- [device](device.md)
-- [write](write.md)
-- [privilege](privilege.md)
-- [object](object.md)
-- [access](access.md)

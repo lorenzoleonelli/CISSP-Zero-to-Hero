@@ -2,18 +2,14 @@
 term: Privacy Control Assessor
 slug: privacy-control-assessor
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-53A Rev. 5), the individual, group, or organization
-  responsible for conducting a security or privacy control assessment.
-aliases: []
+summary: The individual, group, or organization responsible for conducting a security
+  or privacy control assessment.
+summary_source: NIST CSRC (NIST SP 800-53A Rev. 5)
+aliases:
+- Assessor
 related_terms:
-- individual
-- group
-- negative-control-security
-- privacy-control-assessment
-- security-control
 - assessor
-- assessment-activities
-- party
+- privacy-control-assessment
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -64,11 +60,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/privacy_control_assessor
 
 ## Related Terms
-- [individual](individual.md)
-- [group](group.md)
-- [negative-control-security](negative-control-security.md)
-- [privacy-control-assessment](privacy-control-assessment.md)
-- [security-control](security-control.md)
 - [assessor](assessor.md)
-- [assessment-activities](assessment-activities.md)
-- [party](party.md)
+- [privacy-control-assessment](privacy-control-assessment.md)

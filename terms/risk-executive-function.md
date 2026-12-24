@@ -2,27 +2,19 @@
 term: risk executive (function)
 slug: risk-executive-function
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-128, NIST SP 800-30 Rev. 1, NIST SP 800-39, NIST
-  SP 800-53 Rev. 4), an individual or group within an organization that helps to ensure
-  that: (i) security risk-related considerations for individual information systems,
-  to include the authorization decisions for those systems, are viewed from an organization-wide
-  perspective with regard to the overall strategic goals and objectives of the organization
-  in carrying out its missions and business functions; and (ii) managing risk from
-  individual information systems is consistent across the organization, reflects organizational
-  risk tolerance, and is considered along with other organizational risks affecting
-  mission/business success.'
+summary: 'An individual or group within an organization that helps to ensure that:
+  (i) security risk-related considerations for individual information systems, to
+  include the authorization decisions for those systems, are viewed from an organization-wide
+  perspective with regard to the overall strategic goals and objectives of…'
+summary_source: NIST CSRC (NIST SP 800-128, NIST SP 800-30 Rev. 1, NIST SP 800-39,
+  NIST SP 800-53 Rev. 4)
 aliases:
 - risk executive
 - function
+- RE(f)
 related_terms:
-- individual
-- group
 - security-risk
-- information
 - authorization
-- mission
-- information-system-related-security-risks
-- senior-accountable-official-for-risk-management
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -94,11 +86,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/risk_executive
 
 ## Related Terms
-- [individual](individual.md)
-- [group](group.md)
 - [security-risk](security-risk.md)
-- [information](information.md)
 - [authorization](authorization.md)
-- [mission](mission.md)
-- [information-system-related-security-risks](information-system-related-security-risks.md)
-- [senior-accountable-official-for-risk-management](senior-accountable-official-for-risk-management.md)

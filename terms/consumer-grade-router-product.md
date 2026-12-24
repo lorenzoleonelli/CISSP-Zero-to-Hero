@@ -2,15 +2,13 @@
 term: consumer-grade router product
 slug: consumer-grade-router-product
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8425A), consumer-grade router device and any additional
-  product components (e.g., backend, smartphone application) that are necessary to
-  use the consumer-grade router device beyond basic operational features.
+summary: Consumer-grade router device and any additional product components (e.g.,
+  backend, smartphone application) that are necessary to use the consumer-grade router
+  device beyond basic operational features.
+summary_source: NIST CSRC (NIST IR 8425A)
 aliases: []
 related_terms:
 - consumer-grade-router-device
-- product
-- application
-- features
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,6 +23,3 @@ sources:
 
 ## Related Terms
 - [consumer-grade-router-device](consumer-grade-router-device.md)
-- [product](product.md)
-- [application](application.md)
-- [features](features.md)

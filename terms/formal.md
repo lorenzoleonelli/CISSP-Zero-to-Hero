@@ -2,16 +2,13 @@
 term: formal
 slug: formal
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), expressed in a restricted
-  syntax language with defined semantics based on well-established mathematical concepts.
-  [CCIB] (Compare: informal, semiformal.).'
+summary: 'Expressed in a restricted syntax language with defined semantics based on
+  well-established mathematical concepts. [CCIB] (Compare: informal, semiformal.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - informal
 - semiformal
-- reference
-- syntax
-- semantics
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,6 +24,3 @@ sources:
 ## Related Terms
 - [informal](informal.md)
 - [semiformal](semiformal.md)
-- [reference](reference.md)
-- [syntax](syntax.md)
-- [semantics](semantics.md)

@@ -2,9 +2,10 @@
 term: Weapons System
 slug: weapons-system
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-59), a 'weapons system' is a combination of one
-  or more weapons with all related equipment, materials, services, personnel, and
-  means of delivery and deployment (if applicable) required for self- sufficiency.
+summary: A 'weapons system' is a combination of one or more weapons with all related
+  equipment, materials, services, personnel, and means of delivery and deployment
+  (if applicable) required for self- sufficiency.
+summary_source: NIST CSRC (NIST SP 800-59)
 aliases: []
 related_terms: []
 review_status: needs_review

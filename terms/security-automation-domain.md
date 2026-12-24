@@ -2,8 +2,9 @@
 term: Security Automation Domain
 slug: security-automation-domain
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-137), an information security area that includes
-  a grouping of tools, technologies, and data.
+summary: An information security area that includes a grouping of tools, technologies,
+  and data.
+summary_source: NIST CSRC (NIST SP 800-137)
 aliases: []
 related_terms:
 - information-security

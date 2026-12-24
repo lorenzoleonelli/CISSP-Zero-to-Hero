@@ -2,14 +2,11 @@
 term: audit record reduction
 slug: audit-record-reduction
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-53 Rev. 5), a process that manipulates collected
-  audit information and organizes it into a summary format that is more meaningful
-  to analysts.
+summary: A process that manipulates collected audit information and organizes it into
+  a summary format that is more meaningful to analysts.
+summary_source: NIST CSRC (NIST SP 800-53 Rev. 5)
 aliases: []
-related_terms:
-- process
-- audit-data
-- information
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,8 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 5)
 > "A process that manipulates collected audit information and organizes it into a summary format that is more meaningful to analysts."
 > Link: https://csrc.nist.gov/glossary/term/audit_record_reduction
-
-## Related Terms
-- [process](process.md)
-- [audit-data](audit-data.md)
-- [information](information.md)

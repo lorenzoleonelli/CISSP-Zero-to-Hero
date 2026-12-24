@@ -2,12 +2,12 @@
 term: Semi-Qualitative Risk Analysis
 slug: semi-qualitative-risk-analysis
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8286), a method for risk analysis with qualitative
-  categories assigned numeric values to allow for the calculation of numeric results.
+summary: A method for risk analysis with qualitative categories assigned numeric values
+  to allow for the calculation of numeric results.
+summary_source: NIST CSRC (NISTIR 8286)
 aliases: []
 related_terms:
 - risk-analysis
-- results
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,3 @@ sources:
 
 ## Related Terms
 - [risk-analysis](risk-analysis.md)
-- [results](results.md)

@@ -2,13 +2,13 @@
 term: Securely Provision
 slug: securely-provision
 manual_locked: false
-summary: Per CISA, a NICE Framework category consisting of specialty areas concerned
-  with conceptualizing, designing, and building secure IT systems, with responsibility
-  for some aspect of the systems' development.
+summary: A NICE Framework category consisting of specialty areas concerned with conceptualizing,
+  designing, and building secure IT systems, with responsibility for some aspect of
+  the systems' development.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - category
-- aspect
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,4 +23,3 @@ sources:
 
 ## Related Terms
 - [category](category.md)
-- [aspect](aspect.md)

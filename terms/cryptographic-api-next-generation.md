@@ -2,11 +2,12 @@
 term: 'Cryptographic API: Next Generation'
 slug: cryptographic-api-next-generation
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D), the
-  long-term replacement for the Cryptographic Application Programming Interface (CAPI).
+summary: The long-term replacement for the Cryptographic Application Programming Interface
+  (CAPI).
+summary_source: NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D)
 aliases: []
 related_terms:
-- cryptographic-application-programming-interface-capi
+- capi
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,4 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_api_next_generation
 
 ## Related Terms
-- [cryptographic-application-programming-interface-capi](cryptographic-application-programming-interface-capi.md)
+- [capi](capi.md)

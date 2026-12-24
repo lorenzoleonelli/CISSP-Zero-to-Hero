@@ -2,13 +2,10 @@
 term: online service
 slug: online-service
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), a service that is accessed
-  remotely via a network, typically the internet.
+summary: A service that is accessed remotely via a network, typically the internet.
+summary_source: NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
 aliases: []
-related_terms:
-- service
-- network
-- internet
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,8 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
 > "A service that is accessed remotely via a network, typically the internet."
 > Link: https://csrc.nist.gov/glossary/term/online_service
-
-## Related Terms
-- [service](service.md)
-- [network](network.md)
-- [internet](internet.md)

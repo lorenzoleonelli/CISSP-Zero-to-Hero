@@ -2,18 +2,13 @@
 term: Qualified Products List
 slug: qualified-products-list
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8074 Vol. 2), a list of products that have met the
-  qualification requirements stated in the applicable specification, including appropriate
-  product identification and test or qualification reference number, with the name
-  and plant address of the manufacturer and distributor, as applicable.
+summary: a list of products that have met the qualification requirements stated in
+  the applicable specification, including appropriate product identification and test
+  or qualification reference number, with the name and plant address of the manufacturer
+  and distributor, as applicable.
+summary_source: NIST CSRC (NISTIR 8074 Vol. 2)
 aliases: []
-related_terms:
-- qualification
-- specification
-- product
-- identification
-- reference
-- address
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,11 +20,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8074 Vol. 2)
 > "a list of products that have met the qualification requirements stated in the applicable specification, including appropriate product identification and test or qualification reference number, with the name and plant address of the manufacturer and distributor, as applicable."
 > Link: https://csrc.nist.gov/glossary/term/qualified_products_list
-
-## Related Terms
-- [qualification](qualification.md)
-- [specification](specification.md)
-- [product](product.md)
-- [identification](identification.md)
-- [reference](reference.md)
-- [address](address.md)

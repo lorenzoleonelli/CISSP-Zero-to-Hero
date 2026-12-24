@@ -2,11 +2,11 @@
 term: Closed Source Operating System
 slug: closed-source-operating-system
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-101 Rev. 1), source code for an operating system
-  is not publically available.
+summary: Source code for an operating system is not publically available.
+summary_source: NIST CSRC (NIST SP 800-101 Rev. 1)
 aliases: []
 related_terms:
-- backup
+- os
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,4 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/closed_source_operating_system
 
 ## Related Terms
-- [backup](backup.md)
+- [os](os.md)

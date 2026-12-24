@@ -2,17 +2,16 @@
 term: positive control (security)
 slug: positive-control-security
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2022), active form of security monitoring where
-  an unexpected result generates an alarm. Note: The unexpected result generates an
-  alarm because a positive control test was executed against a registered data set
-  in which the correct result is very well-known, but the expected result was not
-  returned or observed.'
+summary: 'Active form of security monitoring where an unexpected result generates
+  an alarm. Note: The unexpected result generates an alarm because a positive control
+  test was executed against a registered data set in which the correct result is very
+  well-known, but the expected result was not returned or observed.'
+summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases:
 - positive control
 - security
 related_terms:
 - negative-control-security
-- monitoring
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,4 +26,3 @@ sources:
 
 ## Related Terms
 - [negative-control-security](negative-control-security.md)
-- [monitoring](monitoring.md)

@@ -2,22 +2,15 @@
 term: Logging as a Service (LaaS)
 slug: logging-as-a-service-laas
 manual_locked: false
-summary: Per CISA, an IT architectural model for centrally ingesting and collecting
-  any type of log files coming from any given source or location such as servers,
-  applications, and devices. Per Huntress, laaS (Logging as a Service) is cloud-based
-  solution that centralizes log management from applications, servers, and network
-  devices, providing organizations with scalable monitoring and analysis capabilities
-  without maintaining on-premises infrastructure.
+summary: An IT architectural model for centrally ingesting and collecting any type
+  of log files coming from any given source or location such as servers, applications,
+  and devices
+summary_source: CISA Glossary
 aliases:
 - Logging as a Service
 - LaaS
 related_terms:
-- model
 - log-files
-- log-management
-- network
-- monitoring
-- analysis
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -39,9 +32,4 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [model](model.md)
 - [log-files](log-files.md)
-- [log-management](log-management.md)
-- [network](network.md)
-- [monitoring](monitoring.md)
-- [analysis](analysis.md)

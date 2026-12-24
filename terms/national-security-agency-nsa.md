@@ -2,14 +2,11 @@
 term: National Security Agency (NSA)
 slug: national-security-agency-nsa
 manual_locked: false
-summary: 'Per CISA, an intelligence agency of the United States Department of Defense
-  responsible for global monitoring, collection, and processing of information for
-  foreign intelligence and counterintelligence purposes, as well as protecting U.S.
-  communications networks and information systems. Per IETF RFC 4949 (Normative /
-  Defined term), a U.S. DoD organization that has primary U.S. Government responsibility
-  for INFOSEC standards for classified information and for sensitive unclassified
-  information handled by national security systems. (See: FORTEZZA, KEA, MISSI, national
-  security system, NIAP, NIST, SKIPJACK.).'
+summary: An intelligence agency of the United States Department of Defense responsible
+  for global monitoring, collection, and processing of information for foreign intelligence
+  and counterintelligence purposes, as well as protecting U.S. communications networks
+  and information systems.
+summary_source: CISA Glossary
 aliases:
 - National Security Agency
 - NSA

@@ -2,12 +2,13 @@
 term: base point
 slug: base-point
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-186), a fixed elliptic curve point that generates
-  the group used for elliptic curve cryptography.
+summary: A fixed elliptic curve point that generates the group used for elliptic curve
+  cryptography.
+summary_source: NIST CSRC (NIST SP 800-186)
 aliases: []
 related_terms:
-- group
-- elliptic-curve-cryptography
+- ec
+- ecc
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,5 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/base_point
 
 ## Related Terms
-- [group](group.md)
-- [elliptic-curve-cryptography](elliptic-curve-cryptography.md)
+- [ec](ec.md)
+- [ecc](ecc.md)

@@ -2,13 +2,12 @@
 term: Loop-Back Mode
 slug: loop-back-mode
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-72), an operating system facility that allows
-  a device to be mounted via a loopback address and viewed logically on the PC.
+summary: An operating system facility that allows a device to be mounted via a loopback
+  address and viewed logically on the PC.
+summary_source: NIST CSRC (NIST SP 800-72)
 aliases: []
 related_terms:
-- backup
-- facility
-- device
+- os
 - loopback-address
 review_status: sourced_draft
 review_reasons: []
@@ -23,7 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/loop_back_mode
 
 ## Related Terms
-- [backup](backup.md)
-- [facility](facility.md)
-- [device](device.md)
+- [os](os.md)
 - [loopback-address](loopback-address.md)

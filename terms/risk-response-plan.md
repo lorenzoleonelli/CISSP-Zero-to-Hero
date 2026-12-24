@@ -2,16 +2,16 @@
 term: risk response plan
 slug: risk-response-plan
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-161r1-upd1), a summary of potential consequence(s)
-  of the successful exploitation of a specific vulnerability or vulnerabilities by
-  a threat agent, as well as mitigating strategies and C-SCRM controls.
+summary: A summary of potential consequence(s) of the successful exploitation of a
+  specific vulnerability or vulnerabilities by a threat agent, as well as mitigating
+  strategies and C-SCRM controls.
+summary_source: NIST CSRC (NIST SP 800-161r1-upd1)
 aliases: []
 related_terms:
 - consequence
-- specific
 - vulnerability
 - threat-agent
-- controls
+- scrm
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,7 +26,6 @@ sources:
 
 ## Related Terms
 - [consequence](consequence.md)
-- [specific](specific.md)
 - [vulnerability](vulnerability.md)
 - [threat-agent](threat-agent.md)
-- [controls](controls.md)
+- [scrm](scrm.md)

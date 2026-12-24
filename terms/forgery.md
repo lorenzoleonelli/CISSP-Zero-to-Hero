@@ -2,9 +2,9 @@
 term: forgery
 slug: forgery
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-232), a (ciphertext, tag) pair produced by an
-  adversary who is not knowledgeable of the secret key and yet is accepted as valid
-  by the verified decryption procedure.
+summary: A (ciphertext, tag) pair produced by an adversary who is not knowledgeable
+  of the secret key and yet is accepted as valid by the verified decryption procedure.
+summary_source: NIST CSRC (NIST SP 800-232)
 aliases: []
 related_terms:
 - ciphertext

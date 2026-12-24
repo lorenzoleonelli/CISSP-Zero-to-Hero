@@ -2,14 +2,13 @@
 term: computer abuse
 slug: computer-abuse
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), intentional or reckless
-  misuse, alteration, disruption, or destruction of information processing resources.
+summary: Intentional or reckless misuse, alteration, disruption, or destruction of
+  information processing resources.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
 - misuse
 - disruption
-- information
-- processing
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,5 +24,3 @@ sources:
 ## Related Terms
 - [misuse](misuse.md)
 - [disruption](disruption.md)
-- [information](information.md)
-- [processing](processing.md)

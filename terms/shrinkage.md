@@ -2,13 +2,10 @@
 term: Shrinkage
 slug: shrinkage
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-98), product loss or theft that results in declining
-  revenue.
+summary: Product loss or theft that results in declining revenue.
+summary_source: NIST CSRC (NIST SP 800-98)
 aliases: []
-related_terms:
-- product
-- theft
-- results
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,8 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-98)
 > "Product loss or theft that results in declining revenue."
 > Link: https://csrc.nist.gov/glossary/term/shrinkage
-
-## Related Terms
-- [product](product.md)
-- [theft](theft.md)
-- [results](results.md)

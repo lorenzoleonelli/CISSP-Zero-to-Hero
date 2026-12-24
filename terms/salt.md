@@ -2,30 +2,18 @@
 term: salt
 slug: salt
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-56C Rev. 2), as used in this Recommendation,
-  a byte string (which may be secret or non-secret) that is used as a MAC key by either:
-  1) a MAC-based auxiliary function H employed in one-step key derivation or 2) a
-  MAC employed in the randomness-extraction step during two-step key derivation. Per
-  IETF RFC 4949 (Informational / Cross-reference), a data value used to vary the results
-  of a computation in a security mechanism, so that an exposed computational result
-  from one instance of applying the mechanism cannot be reused by an attacker in another
-  instance. (Compare: initialization value.) Example: A password-based access control
-  mechanism might protect against capture or accidental disclosure of its password
-  file by applying a one-way encryption algorithm to passwords before storing them
-  in the file. To increase the difficulty of off-line, dictionary attacks that match
-  encrypted values of potential passwords against a copy of the password file, the
-  mechanism can concatenate each password with its own random salt value before applying
-  the one-way function.'
+summary: 'As used in this Recommendation, a byte string (which may be secret or non-secret)
+  that is used as a MAC key by either: 1) a MAC-based auxiliary function H employed
+  in one-step key derivation or 2) a MAC employed in the randomness-extraction step
+  during two-step key derivation.'
+summary_source: NIST CSRC (NIST SP 800-56C Rev. 2)
 aliases: []
 related_terms:
 - initialization-value-iv
-- recommendation
 - byte-string
 - secret
-- mac-key
-- communicate-p-function
 - key-derivation
-- reference
+- mandatory-access-control-mac
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -85,15 +73,14 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/salt
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "A data value used to vary the results of a computation in a security mechanism, so that an exposed computational result from one instance of applying the mechanism cannot be reused by an attacker in another instance. (Compare: initialization value.) Example: A password-based access control mechanism might protect against capture or accidental disclosure of its password file by applying a one-way encryption algorithm to passwords before storing them in the file. To increase the difficulty of off-line, dictionary attacks that match encrypted values of potential passwords against a copy of the password file, the mechanism can concatenate each password with its own random salt value before applying the one-way function."
+> A data value used to vary the results of a computation in a security mechanism, so that an exposed computational result from one instance of applying the mechanism cannot be reused by an attacker in another instance. (Compare: initialization value.)
+>
+> Example: A password-based access control mechanism might protect against capture or accidental disclosure of its password file by applying a one-way encryption algorithm to passwords before storing them in the file. To increase the difficulty of off-line, dictionary attacks that match encrypted values of potential passwords against a copy of the password file, the mechanism can concatenate each password with its own random salt value before applying the one-way function.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [initialization-value-iv](initialization-value-iv.md)
-- [recommendation](recommendation.md)
 - [byte-string](byte-string.md)
 - [secret](secret.md)
-- [mac-key](mac-key.md)
-- [communicate-p-function](communicate-p-function.md)
 - [key-derivation](key-derivation.md)
-- [reference](reference.md)
+- [mandatory-access-control-mac](mandatory-access-control-mac.md)

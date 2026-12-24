@@ -2,41 +2,19 @@
 term: Virtual Private Network (VPN)
 slug: virtual-private-network-vpn
 manual_locked: false
-summary: 'Per SANS, a restricted-use, logical (i.e., artificial or simulated) computer
-  network that is constructed from the system resources of a relatively public, physical
-  (i.e., real) network (such as the Internet), often by using encryption (located
-  at hosts or gateways), and often by tunneling links of the virtual network across
-  the real network. For example, if a corporation has LANs at several different sites,
-  each connected to the Internet by a firewall, the corporation could create a VPN
-  by (a) using encrypted tunnels to connect from firewall to firewall across the Internet
-  and (b) not allowing any other traffic through the firewalls. A VPN is generally
-  less expensive to build and operate than a dedicated real network, because the virtual
-  network shares the cost of system resources with other users of the real network.
-  Per IETF RFC 4949 (Informational / Cross-reference), a restricted-use, logical (i.e.,
-  artificial or simulated) computer network that is constructed from the system resources
-  of a relatively public, physical (i.e., real) network (e.g., the Internet), often
-  by using encryption (located at hosts or gateways), and often by tunneling links
-  of the virtual network across the real network. (See: tunnel.) Tutorial: A VPN is
-  generally less expensive to build and operate than a dedicated real network, because
-  the virtual network shares the cost of system resources with other users of the
-  underlying real network. For example, if a corporation has LANs at several different
-  sites, each connected to the Internet by a firewall, the corporation could create
-  a VPN by using encrypted tunnels to connect from firewall to firewall across the
-  Internet. Per Huntress, a VPN, or Virtual Private Network, is a service that creates
-  a secure, encrypted connection between your device and the internet. It helps protect
-  your online activity from prying eyes, ensuring your information stays private.'
+summary: A restricted-use, logical (i.e., artificial or simulated) computer network
+  that is constructed from the system resources of a relatively public, physical (i.e.,
+  real) network (such as the Internet), often by using encryption (located at hosts
+  or gateways), and often by tunneling links of the virtual network across the…
+summary_source: SANS Glossary
 aliases:
 - Virtual Private Network
 - VPN
+- Virtual Private Networking
 related_terms:
 - tunnel
 - computer-network
-- backup
-- public
-- network
-- internet
 - encryption
-- firewall
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -91,7 +69,9 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/vpn
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "A restricted-use, logical (i.e., artificial or simulated) computer network that is constructed from the system resources of a relatively public, physical (i.e., real) network (e.g., the Internet), often by using encryption (located at hosts or gateways), and often by tunneling links of the virtual network across the real network. (See: tunnel.) Tutorial: A VPN is generally less expensive to build and operate than a dedicated real network, because the virtual network shares the cost of system resources with other users of the underlying real network. For example, if a corporation has LANs at several different sites, each connected to the Internet by a firewall, the corporation could create a VPN by using encrypted tunnels to connect from firewall to firewall across the Internet."
+> A restricted-use, logical (i.e., artificial or simulated) computer network that is constructed from the system resources of a relatively public, physical (i.e., real) network (e.g., the Internet), often by using encryption (located at hosts or gateways), and often by tunneling links of the virtual network across the real network. (See: tunnel.)
+>
+> Tutorial: A VPN is generally less expensive to build and operate than a dedicated real network, because the virtual network shares the cost of system resources with other users of the underlying real network. For example, if a corporation has LANs at several different sites, each connected to the Internet by a firewall, the corporation could create a VPN by using encrypted tunnels to connect from firewall to firewall across the Internet.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
@@ -109,9 +89,4 @@ sources:
 ## Related Terms
 - [tunnel](tunnel.md)
 - [computer-network](computer-network.md)
-- [backup](backup.md)
-- [public](public.md)
-- [network](network.md)
-- [internet](internet.md)
 - [encryption](encryption.md)
-- [firewall](firewall.md)

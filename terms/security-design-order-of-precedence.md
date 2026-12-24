@@ -2,15 +2,12 @@
 term: security design order of precedence
 slug: security-design-order-of-precedence
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160v1r1), a design approach for minimizing the
-  design basis for loss potential and using architectural features to provide structure
-  for implementing engineered security features and devices.
+summary: A design approach for minimizing the design basis for loss potential and
+  using architectural features to provide structure for implementing engineered security
+  features and devices.
+summary_source: NIST CSRC (NIST SP 800-160v1r1)
 aliases: []
-related_terms:
-- design
-- approach
-- features
-- negative-control-security
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,9 +19,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "A design approach for minimizing the design basis for loss potential and using architectural features to provide structure for implementing engineered security features and devices."
 > Link: https://csrc.nist.gov/glossary/term/security_design_order_of_precedence
-
-## Related Terms
-- [design](design.md)
-- [approach](approach.md)
-- [features](features.md)
-- [negative-control-security](negative-control-security.md)

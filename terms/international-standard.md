@@ -2,8 +2,8 @@
 term: International Standard
 slug: international-standard
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), see: secondary definition
-  under "ISO".'
+summary: Reference entry for International Standard.
+summary_source: ''
 aliases: []
 related_terms: []
 review_status: sourced_draft

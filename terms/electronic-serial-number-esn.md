@@ -2,12 +2,14 @@
 term: Electronic Serial Number (ESN)
 slug: electronic-serial-number-esn
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-101 Rev. 1, NISTIR 7250, NISTIR 7387), a unique
-  32-bit number programmed into CDMA phones when they are manufactured.
+summary: A unique 32-bit number programmed into CDMA phones when they are manufactured.
+summary_source: NIST CSRC (NIST SP 800-101 Rev. 1, NISTIR 7250, NISTIR 7387)
 aliases:
 - Electronic Serial Number
 - ESN
-related_terms: []
+- Extended Sequence Number
+related_terms:
+- cdma
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -27,3 +29,6 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 7250, NISTIR 7387)
 > "A unique 32-bit number programmed into CDMA phones when they are manufactured."
 > Link: https://csrc.nist.gov/glossary/term/esn
+
+## Related Terms
+- [cdma](cdma.md)

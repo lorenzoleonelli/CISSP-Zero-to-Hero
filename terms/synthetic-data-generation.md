@@ -2,12 +2,11 @@
 term: synthetic data generation
 slug: synthetic-data-generation
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-188), a process in which seed data are used to
-  create artificial data that have some of the statistical characteristics of the
-  seed data.
+summary: A process in which seed data are used to create artificial data that have
+  some of the statistical characteristics of the seed data.
+summary_source: NIST CSRC (NIST SP 800-188)
 aliases: []
-related_terms:
-- process
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -27,6 +26,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8053)
 > "a process in which seed data is used to create artificial data that has some of the statistical characteristics as the seed data"
 > Link: https://csrc.nist.gov/glossary/term/synthetic_data_generation
-
-## Related Terms
-- [process](process.md)

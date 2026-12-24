@@ -2,15 +2,15 @@
 term: PKINIT
 slug: pkinit
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), abbreviation for "Public
-  Key Cryptography for Initial Authentication in Kerberos" (RFC 4556). (See: Tutorial
-  under "Kerberos".).'
+summary: 'Abbreviation for "Public Key Cryptography for Initial Authentication in
+  Kerberos" (RFC 4556). (See: Tutorial under "Kerberos".)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
-- reference
-- public-key-cryptography
+- asymmetric-key-cryptography
 - authentication
 - kerberos
+- request-for-comment-rfc
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +24,7 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [reference](reference.md)
-- [public-key-cryptography](public-key-cryptography.md)
+- [asymmetric-key-cryptography](asymmetric-key-cryptography.md)
 - [authentication](authentication.md)
 - [kerberos](kerberos.md)
+- [request-for-comment-rfc](request-for-comment-rfc.md)

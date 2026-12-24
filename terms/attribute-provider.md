@@ -2,15 +2,14 @@
 term: attribute provider
 slug: attribute-provider
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4), the provider of an identity API that provides
-  access to a subscriber’s attributes without necessarily asserting that the subscriber
-  is present to the RP.
+summary: The provider of an identity API that provides access to a subscriber’s attributes
+  without necessarily asserting that the subscriber is present to the RP.
+summary_source: NIST CSRC (NIST SP 800-63-4)
 aliases: []
 related_terms:
-- provider
 - identity-api
-- access
 - subscriber
+- api
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +23,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/attribute_provider
 
 ## Related Terms
-- [provider](provider.md)
 - [identity-api](identity-api.md)
-- [access](access.md)
 - [subscriber](subscriber.md)
+- [api](api.md)

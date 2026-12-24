@@ -2,12 +2,12 @@
 term: adj-RIB-In
 slug: adj-rib-in
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-54), routes learned from inbound update messages
-  from BGP peers.
+summary: Routes learned from inbound update messages from BGP peers.
+summary_source: NIST CSRC (NIST SP 800-54)
 aliases: []
 related_terms:
 - update
-- peers
+- border-gateway-protocol-bgp
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,4 @@ sources:
 
 ## Related Terms
 - [update](update.md)
-- [peers](peers.md)
+- [border-gateway-protocol-bgp](border-gateway-protocol-bgp.md)

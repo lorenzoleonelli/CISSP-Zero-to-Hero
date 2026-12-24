@@ -2,11 +2,11 @@
 term: CRL extension
 slug: crl-extension
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), see: extension.'
+summary: The set of individual products to which a WFN refers.
+summary_source: 'via Extension: NIST CSRC (NISTIR 7696)'
 aliases: []
 related_terms:
 - extension
-- reference
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,4 +21,3 @@ sources:
 
 ## Related Terms
 - [extension](extension.md)
-- [reference](reference.md)

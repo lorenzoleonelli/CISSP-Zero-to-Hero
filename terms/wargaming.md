@@ -2,14 +2,12 @@
 term: Wargaming
 slug: wargaming
 manual_locked: false
-summary: Per CISA, an interactive technique that immerses potential cyber incident
-  responders in a simulated cyber scenario.
+summary: An interactive technique that immerses potential cyber incident responders
+  in a simulated cyber scenario.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- technique
 - cyber-incident
-- cyber
-- scenario
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,7 +21,4 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [technique](technique.md)
 - [cyber-incident](cyber-incident.md)
-- [cyber](cyber.md)
-- [scenario](scenario.md)

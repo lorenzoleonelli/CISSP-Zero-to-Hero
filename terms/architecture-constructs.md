@@ -2,11 +2,11 @@
 term: Architecture Constructs
 slug: architecture-constructs
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7497), design structures that can serve as the basic
-  building blocks for a Notional Architecture.
+summary: Design structures that can serve as the basic building blocks for a Notional
+  Architecture.
+summary_source: NIST CSRC (NISTIR 7497)
 aliases: []
 related_terms:
-- design
 - architecture
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/architecture_constructs
 
 ## Related Terms
-- [design](design.md)
 - [architecture](architecture.md)

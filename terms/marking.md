@@ -2,7 +2,8 @@
 term: marking
 slug: marking
 manual_locked: false
-summary: 'Per IETF RFC 4949, see: time stamp, security marking.'
+summary: Reference entry for marking.
+summary_source: ''
 aliases: []
 related_terms:
 - time-stamp

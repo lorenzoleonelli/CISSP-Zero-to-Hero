@@ -2,15 +2,13 @@
 term: Container runtime
 slug: container-runtime
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-190), the environment for each container; comprised
-  of binaries coordinating multiple operating system components that isolate resources
-  and resource usage for running containers.
+summary: The environment for each container; comprised of binaries coordinating multiple
+  operating system components that isolate resources and resource usage for running
+  containers.
+summary_source: NIST CSRC (NIST SP 800-190)
 aliases: []
 related_terms:
-- environment
-- container
-- backup
-- resource
+- os
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +22,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/container_runtime
 
 ## Related Terms
-- [environment](environment.md)
-- [container](container.md)
-- [backup](backup.md)
-- [resource](resource.md)
+- [os](os.md)

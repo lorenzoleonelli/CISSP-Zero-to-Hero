@@ -2,20 +2,16 @@
 term: Distributed Authentication Security Service (DASS)
 slug: distributed-authentication-security-service-dass
 manual_locked: false
-summary: Per IETF RFC 4949 (Informational / Cross-reference), an experimental Internet
-  protocol [R1507] that uses cryptographic mechanisms to provide strong, mutual authentication
-  services in a distributed environment.
+summary: An experimental Internet protocol [R1507] that uses cryptographic mechanisms
+  to provide strong, mutual authentication services in a distributed environment.
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases:
 - Distributed Authentication Security Service
 - DASS
 related_terms:
-- reference
 - internet-protocol-ip
-- cryptographic
-- mechanisms
 - strong
-- mutual-authentication
-- environment
+- bidirectional-authentication
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -29,10 +25,6 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [reference](reference.md)
 - [internet-protocol-ip](internet-protocol-ip.md)
-- [cryptographic](cryptographic.md)
-- [mechanisms](mechanisms.md)
 - [strong](strong.md)
-- [mutual-authentication](mutual-authentication.md)
-- [environment](environment.md)
+- [bidirectional-authentication](bidirectional-authentication.md)

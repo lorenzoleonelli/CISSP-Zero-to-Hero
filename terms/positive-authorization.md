@@ -2,19 +2,16 @@
 term: positive authorization
 slug: positive-authorization
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), the principle that
-  a security architecture should be designed so that access to system resources is
-  permitted only when explicitly granted; i.e., in the absence of an explicit authorization
-  that grants access, the default action shall be to refuse access. (See: authorization,
-  access.).'
+summary: 'The principle that a security architecture should be designed so that access
+  to system resources is permitted only when explicitly granted; i.e., in the absence
+  of an explicit authorization that grants access, the default action shall be to
+  refuse access. (See: authorization, access.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - authorization
 - access
-- reference
-- security-architecture
-- backup
-- metadata-explicit
+- architecture
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,7 +27,4 @@ sources:
 ## Related Terms
 - [authorization](authorization.md)
 - [access](access.md)
-- [reference](reference.md)
-- [security-architecture](security-architecture.md)
-- [backup](backup.md)
-- [metadata-explicit](metadata-explicit.md)
+- [architecture](architecture.md)

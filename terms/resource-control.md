@@ -2,19 +2,16 @@
 term: resource control
 slug: resource-control
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), a capability in which an attacker controls
-  one or more external resources consumed by a machine learning model at inference
-  time, particularly for GenAI systems such as retrieval-augmented generation applications.
+summary: A capability in which an attacker controls one or more external resources
+  consumed by a machine learning model at inference time, particularly for GenAI systems
+  such as retrieval-augmented generation applications.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
-- capability
 - attacker
-- controls
 - machine-learning
-- model
 - inference
-- genai
-- retrieval-augmented-generation
+- rag
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,11 +25,7 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/resource_control
 
 ## Related Terms
-- [capability](capability.md)
 - [attacker](attacker.md)
-- [controls](controls.md)
 - [machine-learning](machine-learning.md)
-- [model](model.md)
 - [inference](inference.md)
-- [genai](genai.md)
-- [retrieval-augmented-generation](retrieval-augmented-generation.md)
+- [rag](rag.md)

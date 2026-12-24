@@ -2,21 +2,19 @@
 term: PKI-Card Authentication (PKI-CAK)
 slug: pki-card-authentication-pki-cak
 manual_locked: false
-summary: Per NIST CSRC (FIPS 201-3), a PIV authentication mechanism that is implemented
-  by an asymmetric key challenge/response protocol using the card authentication key
-  of the PIV Card and a contact or contactless reader.
+summary: A PIV authentication mechanism that is implemented by an asymmetric key challenge/response
+  protocol using the card authentication key of the PIV Card and a contact or contactless
+  reader.
+summary_source: NIST CSRC (FIPS 201-3)
 aliases:
 - PKI-Card Authentication
 - PKI-CAK
 related_terms:
 - authentication
-- mechanism
 - asymmetric-key
-- challenge
-- response
-- protocol
 - authentication-key
 - piv-card
+- derived-personal-identity-verification-piv
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -31,10 +29,7 @@ sources:
 
 ## Related Terms
 - [authentication](authentication.md)
-- [mechanism](mechanism.md)
 - [asymmetric-key](asymmetric-key.md)
-- [challenge](challenge.md)
-- [response](response.md)
-- [protocol](protocol.md)
 - [authentication-key](authentication-key.md)
 - [piv-card](piv-card.md)
+- [derived-personal-identity-verification-piv](derived-personal-identity-verification-piv.md)

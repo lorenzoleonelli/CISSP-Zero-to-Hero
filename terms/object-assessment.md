@@ -2,18 +2,14 @@
 term: Object, Assessment
 slug: object-assessment
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-53A Rev. 4), the item (i.e., specifications, mechanisms,
-  activities, individuals) upon which an assessment method is applied during an assessment.
-aliases: []
+summary: The item (i.e., specifications, mechanisms, activities, individuals) upon
+  which an assessment method is applied during an assessment.
+summary_source: NIST CSRC (NIST SP 800-53A Rev. 4)
+aliases:
+- Assessment Object
+- Object
 related_terms:
-- mechanisms
-- activities
-- individuals
 - assessment-method
-- backup
-- entity
-- records
-- information
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -70,11 +66,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/object_assessment
 
 ## Related Terms
-- [mechanisms](mechanisms.md)
-- [activities](activities.md)
-- [individuals](individuals.md)
 - [assessment-method](assessment-method.md)
-- [backup](backup.md)
-- [entity](entity.md)
-- [records](records.md)
-- [information](information.md)

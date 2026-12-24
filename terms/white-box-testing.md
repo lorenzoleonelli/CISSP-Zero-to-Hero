@@ -2,19 +2,15 @@
 term: White Box Testing
 slug: white-box-testing
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-137, NIST SP 800-53A Rev. 4), a test methodology
-  that assumes explicit and substantial knowledge of the internal structure and implementation
-  detail of the assessment object. Also known as white box testing.
-aliases: []
+summary: A test methodology that assumes explicit and substantial knowledge of the
+  internal structure and implementation detail of the assessment object. Also known
+  as white box testing.
+summary_source: NIST CSRC (NIST SP 800-137, NIST SP 800-53A Rev. 4)
+aliases:
+- Comprehensive Testing
 related_terms:
-- metadata-explicit
-- knowledge
-- implementation
-- assessment-object
 - comprehensive-testing
-- clear
-- testing
-- software
+- assessment-object
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -43,11 +39,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/white_box_testing
 
 ## Related Terms
-- [metadata-explicit](metadata-explicit.md)
-- [knowledge](knowledge.md)
-- [implementation](implementation.md)
-- [assessment-object](assessment-object.md)
 - [comprehensive-testing](comprehensive-testing.md)
-- [clear](clear.md)
-- [testing](testing.md)
-- [software](software.md)
+- [assessment-object](assessment-object.md)

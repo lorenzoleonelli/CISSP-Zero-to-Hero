@@ -2,14 +2,14 @@
 term: Ephemeral Port
 slug: ephemeral-port
 manual_locked: false
-summary: Per SANS, also called a transient port or a temporary port. Usually is on
-  the client side. It is set up when a client application wants to connect to a server
-  and is destroyed when the client application terminates. It has a number chosen
-  at random that is greater than 1023.
+summary: Also called a transient port or a temporary port. Usually is on the client
+  side. It is set up when a client application wants to connect to a server and is
+  destroyed when the client application terminates. It has a number chosen at random
+  that is greater than 1023.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - client
-- application
 - server
 - random
 review_status: sourced_draft
@@ -26,6 +26,5 @@ sources:
 
 ## Related Terms
 - [client](client.md)
-- [application](application.md)
 - [server](server.md)
 - [random](random.md)

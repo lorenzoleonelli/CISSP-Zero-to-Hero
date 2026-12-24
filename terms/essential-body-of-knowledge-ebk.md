@@ -2,13 +2,13 @@
 term: Essential Body of Knowledge (EBK)
 slug: essential-body-of-knowledge-ebk
 manual_locked: false
-summary: Per CISA, the complete set of concepts, terms and activities that make up
-  a professional domain.
+summary: The complete set of concepts, terms and activities that make up a professional
+  domain.
+summary_source: CISA Glossary
 aliases:
 - Essential Body of Knowledge
 - EBK
 related_terms:
-- activities
 - domain
 review_status: sourced_draft
 review_reasons: []
@@ -23,5 +23,4 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [activities](activities.md)
 - [domain](domain.md)

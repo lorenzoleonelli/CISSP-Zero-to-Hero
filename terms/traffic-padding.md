@@ -2,12 +2,11 @@
 term: traffic padding
 slug: traffic-padding
 manual_locked: false
-summary: Per IETF RFC 4949 (Informational / Cross-reference), "The generation of spurious
-  instances of communication, spurious data units, and/or spurious data within data
-  units." [I7498-2].
+summary: '"The generation of spurious instances of communication, spurious data units,
+  and/or spurious data within data units." [I7498-2]'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
-related_terms:
-- reference
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,6 +18,3 @@ sources:
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > ""The generation of spurious instances of communication, spurious data units, and/or spurious data within data units." [I7498-2]"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [reference](reference.md)

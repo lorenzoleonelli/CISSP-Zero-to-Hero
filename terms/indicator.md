@@ -2,20 +2,13 @@
 term: Indicator
 slug: indicator
 manual_locked: false
-summary: 'Per CISA, an occurrence or sign that an incident may have occurred or may
-  be in progress. Per IETF RFC 4949 (Normative / Defined term), an action -- either
-  specific, generalized, or theoretical -- that an adversary might be expected to
-  take in preparation for an attack. [C4009] (See: "attack sensing, warning, and response".
-  Compare: message indicator.).'
+summary: An occurrence or sign that an incident may have occurred or may be in progress.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - response
 - message-indicator-mi
-- incident
-- specific
-- adversary
-- attack
-- attack-sensing-warning-and-response
+- computer-security-incident
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -39,8 +32,4 @@ sources:
 ## Related Terms
 - [response](response.md)
 - [message-indicator-mi](message-indicator-mi.md)
-- [incident](incident.md)
-- [specific](specific.md)
-- [adversary](adversary.md)
-- [attack](attack.md)
-- [attack-sensing-warning-and-response](attack-sensing-warning-and-response.md)
+- [computer-security-incident](computer-security-incident.md)

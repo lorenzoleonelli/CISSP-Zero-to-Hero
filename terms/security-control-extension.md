@@ -2,17 +2,14 @@
 term: security control extension
 slug: security-control-extension
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2022), a statement, used in security control overlays,
-  that extends the basic capability of a security control by specifying additional
-  functionality, altering the strength mechanism, or adding or limiting implementation
-  options.
+summary: A statement, used in security control overlays, that extends the basic capability
+  of a security control by specifying additional functionality, altering the strength
+  mechanism, or adding or limiting implementation options.
+summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases: []
 related_terms:
 - security-control
-- capability
 - strength
-- mechanism
-- implementation
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,7 +24,4 @@ sources:
 
 ## Related Terms
 - [security-control](security-control.md)
-- [capability](capability.md)
 - [strength](strength.md)
-- [mechanism](mechanism.md)
-- [implementation](implementation.md)

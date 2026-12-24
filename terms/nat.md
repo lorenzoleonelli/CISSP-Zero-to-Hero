@@ -2,20 +2,14 @@
 term: NAT
 slug: nat
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-77), a mechanism for mapping addresses on one
-  network to addresses on another network, typically private addresses to public addresses.
+summary: A mechanism for mapping addresses on one network to addresses on another
+  network, typically private addresses to public addresses.
+summary_source: NIST CSRC (NIST SP 800-77)
 aliases:
-- Network Address Translation (NAT)
 - Network Address Translation
-related_terms:
-- mechanism
-- mapping
-- network
-- public
-- process
-- backup
-- external-network
-- schema
+- Network Address Translator
+- Network Address Translation (NAT)
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -56,13 +50,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 1800-15C)
 > "A function by which internet protocol (IP) addresses within a packet are replaced with different IP addresses. This function is most commonly performed by either routers or firewalls. It enables private IP networks that use unregistered IP addresses to connect to the internet. NAT operates on a router, usually connecting two networks together, and translates the private (not globally unique) addresses in the internal network into legal addresses before packets are forwarded to another network."
 > Link: https://csrc.nist.gov/glossary/term/network_address_translation
-
-## Related Terms
-- [mechanism](mechanism.md)
-- [mapping](mapping.md)
-- [network](network.md)
-- [public](public.md)
-- [process](process.md)
-- [backup](backup.md)
-- [external-network](external-network.md)
-- [schema](schema.md)

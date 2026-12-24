@@ -2,14 +2,13 @@
 term: Trojan Bitcoin Miner
 slug: trojan-bitcoin-miner
 manual_locked: false
-summary: Per Huntress, a Trojan Bitcoin miner is a piece of malware that hijacks your
-  computer’s resources to mine cryptocurrency without your knowledge or consent.
+summary: A Trojan Bitcoin miner is a piece of malware that hijacks your computer’s
+  resources to mine cryptocurrency without your knowledge or consent.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - malware
-- computer
 - cryptocurrency
-- knowledge
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,6 +23,4 @@ sources:
 
 ## Related Terms
 - [malware](malware.md)
-- [computer](computer.md)
 - [cryptocurrency](cryptocurrency.md)
-- [knowledge](knowledge.md)

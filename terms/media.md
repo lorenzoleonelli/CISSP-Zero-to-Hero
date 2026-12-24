@@ -2,15 +2,11 @@
 term: media
 slug: media
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-88r2), material on which data may be recorded,
-  such as paper, punched cards, film, magnetic tape, magnetic disks, solid state devices,
-  or optical discs.
+summary: Material on which data may be recorded, such as paper, punched cards, film,
+  magnetic tape, magnetic disks, solid state devices, or optical discs.
+summary_source: NIST CSRC (NIST SP 800-88r2)
 aliases: []
-related_terms:
-- state
-- information
-- backup
-- information-system
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -94,9 +90,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 5)
 > "Physical devices or writing surfaces including magnetic tapes, optical disks, magnetic disks, Large-Scale Integration memory chips, and printouts (but excluding display media) onto which information is recorded, stored, or printed within a system."
 > Link: https://csrc.nist.gov/glossary/term/media
-
-## Related Terms
-- [state](state.md)
-- [information](information.md)
-- [backup](backup.md)
-- [information-system](information-system.md)

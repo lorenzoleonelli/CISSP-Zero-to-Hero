@@ -2,9 +2,10 @@
 term: code book
 slug: code-book
 manual_locked: false
-summary: 'Per IETF RFC 4949, 1. (I) Document containing a systematically arranged
-  list of plaintext units and their ciphertext equivalents. [C4009] 2. (I) An encryption
-  algorithm that uses a word substitution technique. [C4009] (See: code, ECB.).'
+summary: 'Document containing a systematically arranged list of plaintext units and
+  their ciphertext equivalents. [C4009] 2. (I) An encryption algorithm that uses a
+  word substitution technique. [C4009] (See: code, ECB.)'
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
 - code
@@ -14,7 +15,6 @@ related_terms:
 - encryption
 - algorithm
 - substitution
-- technique
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +24,9 @@ sources:
 ---
 
 ### IETF RFC 4949 — IETF RFC 4949
-> "1. (I) Document containing a systematically arranged list of plaintext units and their ciphertext equivalents. [C4009] 2. (I) An encryption algorithm that uses a word substitution technique. [C4009] (See: code, ECB.)"
+> 1. (I) Document containing a systematically arranged list of plaintext units and their ciphertext equivalents. [C4009]
+>
+> 2. (I) An encryption algorithm that uses a word substitution technique. [C4009] (See: code, ECB.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
@@ -35,4 +37,3 @@ sources:
 - [encryption](encryption.md)
 - [algorithm](algorithm.md)
 - [substitution](substitution.md)
-- [technique](technique.md)

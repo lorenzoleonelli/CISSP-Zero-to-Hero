@@ -2,19 +2,16 @@
 term: Digital Signature Algorithm (DSA)
 slug: digital-signature-algorithm-dsa
 manual_locked: false
-summary: 'Per SANS, an asymmetric cryptographic algorithm that produces a digital
-  signature in the form of a pair of large numbers. The signature is computed using
-  rules and parameters such that the identity of the signer and the integrity of the
-  signed data can be verified. Per NIST CSRC (NIST SP 800-15), the digital signature
-  algorithm specified in FIPS PUB 186. Per IETF RFC 4949 (Normative / Defined term),
-  an asymmetric cryptographic algorithm for a digital signature in the form of a pair
-  of large numbers. The signature is computed using rules and parameters such that
-  the identity of the signer and the integrity of the signed data can be verified.
-  (See: DSS.).'
+summary: An asymmetric cryptographic algorithm that produces a digital signature in
+  the form of a pair of large numbers. The signature is computed using rules and parameters
+  such that the identity of the signer and the integrity of the signed data can be
+  verified.
+summary_source: SANS Glossary
 aliases:
 - Digital Signature Algorithm
 - DSA
 related_terms:
+- digital-signature-standard-dss
 - cryptographic-algorithm
 - digital-signature
 - signature
@@ -22,7 +19,6 @@ related_terms:
 - signer
 - integrity
 - signed-data
-- fips-pub
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -79,6 +75,7 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
+- [digital-signature-standard-dss](digital-signature-standard-dss.md)
 - [cryptographic-algorithm](cryptographic-algorithm.md)
 - [digital-signature](digital-signature.md)
 - [signature](signature.md)
@@ -86,4 +83,3 @@ sources:
 - [signer](signer.md)
 - [integrity](integrity.md)
 - [signed-data](signed-data.md)
-- [fips-pub](fips-pub.md)

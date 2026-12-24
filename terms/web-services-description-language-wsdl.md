@@ -2,19 +2,15 @@
 term: Web Services Description Language (WSDL)
 slug: web-services-description-language-wsdl
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-95), an XML format for describing network services
-  as a set of endpoints operating on messages containing either document- oriented
-  or procedure-oriented information. WSDL complements the UDDI standard by providing
-  a uniform way of describing the abstract interface and protocol bindings and deployment
-  details of arbitrary network services.
+summary: An XML format for describing network services as a set of endpoints operating
+  on messages containing either document- oriented or procedure-oriented information.
+summary_source: NIST CSRC (NIST SP 800-95)
 aliases:
 - Web Services Description Language
 - WSDL
 related_terms:
 - network-services
-- information
-- interface
-- protocol
+- extensible-markup-language-xml
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -29,6 +25,4 @@ sources:
 
 ## Related Terms
 - [network-services](network-services.md)
-- [information](information.md)
-- [interface](interface.md)
-- [protocol](protocol.md)
+- [extensible-markup-language-xml](extensible-markup-language-xml.md)

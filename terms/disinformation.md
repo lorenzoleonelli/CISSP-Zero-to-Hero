@@ -2,17 +2,13 @@
 term: disinformation
 slug: disinformation
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-172, NIST SP 800-172r3), the process of providing
-  deliberately deceptive information to adversaries to mislead or confuse them regarding
-  the security posture of the system or organization or the state of cyber preparedness.
+summary: The process of providing deliberately deceptive information to adversaries
+  to mislead or confuse them regarding the security posture of the system or organization
+  or the state of cyber preparedness.
+summary_source: NIST CSRC (NIST SP 800-172, NIST SP 800-172r3)
 aliases: []
 related_terms:
-- process
-- information
 - security-posture
-- backup
-- state
-- cyber
 - preparedness
 review_status: sourced_draft
 review_reasons: []
@@ -27,10 +23,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/disinformation
 
 ## Related Terms
-- [process](process.md)
-- [information](information.md)
 - [security-posture](security-posture.md)
-- [backup](backup.md)
-- [state](state.md)
-- [cyber](cyber.md)
 - [preparedness](preparedness.md)

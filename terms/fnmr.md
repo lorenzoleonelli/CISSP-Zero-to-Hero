@@ -2,9 +2,10 @@
 term: FNMR
 slug: fnmr
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-76-2), false Non-Match Rate (defined over single
-  comparisons).
-aliases: []
+summary: False Non-Match Rate (defined over single comparisons)
+summary_source: NIST CSRC (NIST SP 800-76-2)
+aliases:
+- False Non-Match Rate
 related_terms:
 - false-non-match-rate
 review_status: sourced_draft

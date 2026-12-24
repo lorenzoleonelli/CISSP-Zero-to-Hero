@@ -2,18 +2,15 @@
 term: Activities
 slug: activities
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-53A Rev. 5), an assessment object that includes
-  specific protection-related pursuits or actions supporting a system that involves
-  people (e.g., conducting system backup operations, monitoring network traffic).
+summary: An assessment object that includes specific protection-related pursuits or
+  actions supporting a system that involves people (e.g., conducting system backup
+  operations, monitoring network traffic).
+summary_source: NIST CSRC (NIST SP 800-53A Rev. 5)
 aliases: []
 related_terms:
 - assessment-object
-- specific
-- protection
 - backup
-- monitoring
 - network-traffic
-- information-system
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -36,9 +33,5 @@ sources:
 
 ## Related Terms
 - [assessment-object](assessment-object.md)
-- [specific](specific.md)
-- [protection](protection.md)
 - [backup](backup.md)
-- [monitoring](monitoring.md)
 - [network-traffic](network-traffic.md)
-- [information-system](information-system.md)

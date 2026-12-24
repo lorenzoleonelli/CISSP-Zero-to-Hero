@@ -2,13 +2,13 @@
 term: protocol control information (PCI)
 slug: protocol-control-information-pci
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), see: secondary definition
-  under "protocol data unit".'
+summary: Reference entry for protocol control information (PCI).
+summary_source: ''
 aliases:
 - protocol control information
 - PCI
 related_terms:
-- pdu
+- pci
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [pdu](pdu.md)
+- [pci](pci.md)

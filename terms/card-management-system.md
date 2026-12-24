@@ -2,14 +2,12 @@
 term: card management system
 slug: card-management-system
 manual_locked: false
-summary: Per NIST CSRC (FIPS 201-3), the system that manages the lifecycle of a PIV
-  Card application.
+summary: The system that manages the lifecycle of a PIV Card application.
+summary_source: NIST CSRC (FIPS 201-3)
 aliases: []
 related_terms:
-- backup
 - piv-card
-- application
-- life-cycle
+- derived-personal-identity-verification-piv
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -31,7 +29,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/card_management_system
 
 ## Related Terms
-- [backup](backup.md)
 - [piv-card](piv-card.md)
-- [application](application.md)
-- [life-cycle](life-cycle.md)
+- [derived-personal-identity-verification-piv](derived-personal-identity-verification-piv.md)

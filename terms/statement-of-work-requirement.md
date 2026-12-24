@@ -2,8 +2,9 @@
 term: statement of work requirement
 slug: statement-of-work-requirement
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-37 Rev. 2), a type of requirement that represents
-  an action that is performed operationally or during system development.
+summary: A type of requirement that represents an action that is performed operationally
+  or during system development.
+summary_source: NIST CSRC (NIST SP 800-37 Rev. 2)
 aliases: []
 related_terms:
 - system-development

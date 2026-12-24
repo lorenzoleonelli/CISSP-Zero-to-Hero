@@ -2,18 +2,17 @@
 term: Federal Coordination Body
 slug: federal-coordination-body
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-216), a group of cooperating entities that collectively
-  provide high-level vulnerability disclosure coordination among government agencies;
-  the FCB represents the primary mechanism by which vulnerabilities should be reported
-  to the Government and for the Government to produce advisories about government
-  vulnerabilities.
-aliases: []
+summary: A group of cooperating entities that collectively provide high-level vulnerability
+  disclosure coordination among government agencies; the FCB represents the primary
+  mechanism by which vulnerabilities should be reported to the Government and for
+  the Government to produce advisories about government vulnerabilities.
+summary_source: NIST CSRC (NIST SP 800-216)
+aliases:
+- FCB
 related_terms:
-- group
 - vulnerability
 - disclosure
-- coordination
-- mechanism
+- fcb
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,8 +26,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/federal_coordination_body
 
 ## Related Terms
-- [group](group.md)
 - [vulnerability](vulnerability.md)
 - [disclosure](disclosure.md)
-- [coordination](coordination.md)
-- [mechanism](mechanism.md)
+- [fcb](fcb.md)

@@ -2,13 +2,12 @@
 term: integrity violation
 slug: integrity-violation
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), in the AML context, an AI system being
-  forced to misperform against its intended objectives, producing outputs or predictions
-  that align with the at­tacker’s objective.
+summary: In the AML context, an AI system being forced to misperform against its intended
+  objectives, producing outputs or predictions that align with the at­tacker’s objective.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
-- context
-- backup
+- adversarial-machine-learning
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,5 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/integrity_violation
 
 ## Related Terms
-- [context](context.md)
-- [backup](backup.md)
+- [adversarial-machine-learning](adversarial-machine-learning.md)

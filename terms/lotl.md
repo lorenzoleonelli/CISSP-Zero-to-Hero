@@ -2,21 +2,15 @@
 term: LOTL
 slug: lotl
 manual_locked: false
-summary: Per Huntress, living Off the Land (LOTL) attacks are a type of cyberattack
-  where threat actors use legitimate, trusted tools and software already present on
-  a target system to carry out malicious activities. Attackers exploit built-in system
-  utilities, administrative tools, and legitimate applications to avoid detection
-  and achieve their objectives.
+summary: Living Off the Land (LOTL) attacks are a type of cyberattack where threat
+  actors use legitimate, trusted tools and software already present on a target system
+  to carry out malicious activities.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - cyberattack
 - threat
 - trusted
-- software
-- target
-- backup
-- activities
-- exploit
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -33,8 +27,3 @@ sources:
 - [cyberattack](cyberattack.md)
 - [threat](threat.md)
 - [trusted](trusted.md)
-- [software](software.md)
-- [target](target.md)
-- [backup](backup.md)
-- [activities](activities.md)
-- [exploit](exploit.md)

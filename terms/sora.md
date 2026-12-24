@@ -2,15 +2,18 @@
 term: SORA
 slug: sora
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Other / Non-security term), see: SSO-PIN ORA.'
+summary: /MISSI/ A MISSI organizational RA that operates in a mode in which the ORA
+  performs all card management functions and, therefore, requires knowledge of the
+  SSO PIN for FORTEZZA PC cards issued to end users.
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases:
 - SSO-PIN ORA (SORA)
 - SSO-PIN ORA
 related_terms:
-- negative-control-security
 - missi
-- knowledge
-- sso-pin
+- ora
+- system-security-officer-sso
+- personal-identification-number-pin
 - fortezza-trademark
 review_status: needs_review
 review_reasons:
@@ -33,8 +36,8 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
 - [missi](missi.md)
-- [knowledge](knowledge.md)
-- [sso-pin](sso-pin.md)
+- [ora](ora.md)
+- [system-security-officer-sso](system-security-officer-sso.md)
+- [personal-identification-number-pin](personal-identification-number-pin.md)
 - [fortezza-trademark](fortezza-trademark.md)

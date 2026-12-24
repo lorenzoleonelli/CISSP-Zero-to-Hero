@@ -2,8 +2,8 @@
 term: <em>lg(x)</em>
 slug: em-lg-x-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38B, NIST SP 800-38C), the base 2 logarithm of
-  the positive real number x.
+summary: The base 2 logarithm of the positive real number x.
+summary_source: NIST CSRC (NIST SP 800-38B, NIST SP 800-38C)
 aliases: []
 related_terms: []
 review_status: sourced_draft

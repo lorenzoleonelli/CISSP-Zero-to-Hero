@@ -2,17 +2,16 @@
 term: Specification Limit
 slug: specification-limit
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8011 Vol. 1), a condition indicating that risk has
-  exceeded acceptable levels and that immediate action is needed to reduce the risk,
-  or the system/assessment object may need to be removed from production (lose authority
-  to operate).
-aliases: []
+summary: A condition indicating that risk has exceeded acceptable levels and that
+  immediate action is needed to reduce the risk, or the system/assessment object may
+  need to be removed from production (lose authority to operate).
+summary_source: NIST CSRC (NISTIR 8011 Vol. 1)
+aliases:
+- Limit, Specification
 related_terms:
-- acceptable
-- backup
+- limit-specification
 - assessment-object
 - authority-to-operate
-- limit-specification
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,8 +33,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/specification_limit
 
 ## Related Terms
-- [acceptable](acceptable.md)
-- [backup](backup.md)
+- [limit-specification](limit-specification.md)
 - [assessment-object](assessment-object.md)
 - [authority-to-operate](authority-to-operate.md)
-- [limit-specification](limit-specification.md)

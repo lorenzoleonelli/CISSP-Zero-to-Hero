@@ -2,17 +2,17 @@
 term: Double Tagging
 slug: double-tagging
 manual_locked: false
-summary: Per Huntress, double Tagging is a sophisticated network attack where a hacker
-  adds an extra VLAN tag to a data packet to bypass security controls and gain unauthorized
-  access to a different VLAN.
+summary: Double Tagging is a sophisticated network attack where a hacker adds an extra
+  VLAN tag to a data packet to bypass security controls and gain unauthorized access
+  to a different VLAN.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
-- network
-- attack
 - hacker
 - packet
 - security-controls
 - unauthorized-access
+- virtual-local-area-network
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,9 +26,8 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [network](network.md)
-- [attack](attack.md)
 - [hacker](hacker.md)
 - [packet](packet.md)
 - [security-controls](security-controls.md)
 - [unauthorized-access](unauthorized-access.md)
+- [virtual-local-area-network](virtual-local-area-network.md)

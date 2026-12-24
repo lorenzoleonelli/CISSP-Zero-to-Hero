@@ -2,19 +2,15 @@
 term: split tunneling
 slug: split-tunneling
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-113), a method that routes organization-specific
-  traffic through the SSL VPN tunnel, but routes other traffic through the remote
-  user's default gateway.
+summary: A method that routes organization-specific traffic through the SSL VPN tunnel,
+  but routes other traffic through the remote user's default gateway.
+summary_source: NIST CSRC (NIST SP 800-113)
 aliases: []
 related_terms:
-- specific
-- ssl-vpn
 - tunnel
 - gateway
-- process
-- device
-- backup
-- resource
+- secure-sockets-layer-ssl
+- virtual-private-network-vpn
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -43,11 +39,7 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/split_tunneling
 
 ## Related Terms
-- [specific](specific.md)
-- [ssl-vpn](ssl-vpn.md)
 - [tunnel](tunnel.md)
 - [gateway](gateway.md)
-- [process](process.md)
-- [device](device.md)
-- [backup](backup.md)
-- [resource](resource.md)
+- [secure-sockets-layer-ssl](secure-sockets-layer-ssl.md)
+- [virtual-private-network-vpn](virtual-private-network-vpn.md)

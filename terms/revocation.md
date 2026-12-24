@@ -2,10 +2,17 @@
 term: revocation
 slug: revocation
 manual_locked: false
-summary: 'Per IETF RFC 4949, see: certificate revocation.'
+summary: 'The event that occurs when a CA declares that a previously valid digital
+  certificate issued by that CA has become invalid; usually stated with an effective
+  date. Tutorial: In X.509, a revocation is announced to potential certificate users
+  by issuing a CRL that mentions the certificate.'
+summary_source: 'via certificate revocation: IETF RFC 4949 (Informational / Cross-reference)'
 aliases: []
 related_terms:
 - certificate-revocation
+- digital-certificate
+- certificate
+- certificate-revocation-list-crl
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,3 +27,6 @@ sources:
 
 ## Related Terms
 - [certificate-revocation](certificate-revocation.md)
+- [digital-certificate](digital-certificate.md)
+- [certificate](certificate.md)
+- [certificate-revocation-list-crl](certificate-revocation-list-crl.md)

@@ -2,15 +2,14 @@
 term: Domain Controller
 slug: domain-controller
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-82 Rev. 2), a server responsible for managing
-  domain information, such as login identification and passwords.
-aliases: []
+summary: A server responsible for managing domain information, such as login identification
+  and passwords.
+summary_source: NIST CSRC (NIST SP 800-82 Rev. 2)
+aliases:
+- DC
 related_terms:
 - server
 - domain
-- information
-- login
-- identification
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,6 +25,3 @@ sources:
 ## Related Terms
 - [server](server.md)
 - [domain](domain.md)
-- [information](information.md)
-- [login](login.md)
-- [identification](identification.md)

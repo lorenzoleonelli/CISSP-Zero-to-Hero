@@ -2,15 +2,16 @@
 term: Derived PIV Application
 slug: derived-piv-application
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-157), a standardized application residing on a
-  removable, hardware cryptographic token that hosts a Derived PIV Credential and
-  associated mandatory and optional elements.
+summary: A standardized application residing on a removable, hardware cryptographic
+  token that hosts a Derived PIV Credential and associated mandatory and optional
+  elements.
+summary_source: NIST CSRC (NIST SP 800-157)
 aliases: []
 related_terms:
-- application
 - hardware
 - cryptographic-token
 - derived-piv-credential
+- derived-personal-identity-verification-piv
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -32,7 +33,7 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/derived_piv_application
 
 ## Related Terms
-- [application](application.md)
 - [hardware](hardware.md)
 - [cryptographic-token](cryptographic-token.md)
 - [derived-piv-credential](derived-piv-credential.md)
+- [derived-personal-identity-verification-piv](derived-personal-identity-verification-piv.md)

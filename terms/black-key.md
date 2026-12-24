@@ -2,14 +2,15 @@
 term: BLACK key
 slug: black-key
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), a key that is protected with
-  a key-encrypting key and that must be decrypted before use. (See: BLACK. Compare:
-  RED key.).'
+summary: 'A key that is protected with a key-encrypting key and that must be decrypted
+  before use. (See: BLACK. Compare: RED key.)'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - black
 - red-key
 - kek
+- red
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,3 +27,4 @@ sources:
 - [black](black.md)
 - [red-key](red-key.md)
 - [kek](kek.md)
+- [red](red.md)

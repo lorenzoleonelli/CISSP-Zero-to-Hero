@@ -2,19 +2,13 @@
 term: audit trail
 slug: audit-trail
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-53 Rev. 4), a chronological record that reconstructs
-  and examines the sequence of activities surrounding or leading to a specific operation,
-  procedure, or event in a security-relevant transaction from inception to final result.
-  Per IETF RFC 4949 (Informational / Cross-reference), see: security audit trail.'
+summary: A chronological record that reconstructs and examines the sequence of activities
+  surrounding or leading to a specific operation, procedure, or event in a security-relevant
+  transaction from inception to final result.
+summary_source: NIST CSRC (NIST SP 800-53 Rev. 4)
 aliases: []
 related_terms:
 - security-audit-trail
-- sequence
-- activities
-- specific
-- operation
-- event
-- negative-control-security
 - transaction
 review_status: needs_review
 review_reasons:
@@ -73,10 +67,4 @@ sources:
 
 ## Related Terms
 - [security-audit-trail](security-audit-trail.md)
-- [sequence](sequence.md)
-- [activities](activities.md)
-- [specific](specific.md)
-- [operation](operation.md)
-- [event](event.md)
-- [negative-control-security](negative-control-security.md)
 - [transaction](transaction.md)

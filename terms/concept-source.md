@@ -2,11 +2,10 @@
 term: concept source
 slug: concept-source
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8477), a document or other resource that contains
-  definitions of concepts.
+summary: A document or other resource that contains definitions of concepts.
+summary_source: NIST CSRC (NIST IR 8477)
 aliases: []
-related_terms:
-- resource
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST IR 8477)
 > "A document or other resource that contains definitions of concepts."
 > Link: https://csrc.nist.gov/glossary/term/concept_source
-
-## Related Terms
-- [resource](resource.md)

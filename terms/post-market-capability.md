@@ -2,13 +2,13 @@
 term: Post-Market Capability
 slug: post-market-capability
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8228), a cybersecurity or privacy capability an organization
-  selects, acquires, and deploys itself; any capability that is not pre-market.
+summary: A cybersecurity or privacy capability an organization selects, acquires,
+  and deploys itself; any capability that is not pre-market.
+summary_source: NIST CSRC (NISTIR 8228)
 aliases: []
 related_terms:
 - cybersecurity
 - privacy-capability
-- capability
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,4 +24,3 @@ sources:
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
 - [privacy-capability](privacy-capability.md)
-- [capability](capability.md)

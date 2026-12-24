@@ -2,8 +2,8 @@
 term: Mobile Subscriber Integrated Services Digital Network (MSISDN)
 slug: mobile-subscriber-integrated-services-digital-network-msisdn
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-101 Rev. 1, NISTIR 7250, NISTIR 7387), the international
-  telephone number assigned to a cellular subscriber.
+summary: The international telephone number assigned to a cellular subscriber.
+summary_source: NIST CSRC (NIST SP 800-101 Rev. 1, NISTIR 7250, NISTIR 7387)
 aliases:
 - Mobile Subscriber Integrated Services Digital Network
 - MSISDN

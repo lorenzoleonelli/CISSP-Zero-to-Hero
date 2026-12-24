@@ -2,14 +2,13 @@
 term: Script
 slug: script
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-28 Version 2), a sequence of instructions, ranging
-  from a simple list of operating system commands to full-blown programming language
-  statements, which can be executed automatically by an interpreter.
+summary: A sequence of instructions, ranging from a simple list of operating system
+  commands to full-blown programming language statements, which can be executed automatically
+  by an interpreter.
+summary_source: NIST CSRC (NIST SP 800-28 Version 2)
 aliases: []
 related_terms:
-- sequence
-- backup
-- interpreter
+- os
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,6 +22,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/script
 
 ## Related Terms
-- [sequence](sequence.md)
-- [backup](backup.md)
-- [interpreter](interpreter.md)
+- [os](os.md)

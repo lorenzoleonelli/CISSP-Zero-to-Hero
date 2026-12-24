@@ -2,21 +2,20 @@
 term: acceptable risk
 slug: acceptable-risk
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a risk that is understood
-  and tolerated by a system''s user, operator, owner, or accreditor, usually because
-  the cost or difficulty of implementing an effective countermeasure for the associated
-  vulnerability exceeds the expectation of loss. (See: adequate security, risk, "second
-  law" under "Courtney''s laws".).'
+summary: 'A risk that is understood and tolerated by a system''s user, operator, owner,
+  or accreditor, usually because the cost or difficulty of implementing an effective
+  countermeasure for the associated vulnerability exceeds the expectation of loss.
+  (See: adequate security, risk, "second law" under "Courtney''s laws".)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
-- adequate-security
 - risk
-- reference
-- backup
+- adequate-security
 - operator
-- owner
 - accreditor
 - countermeasure
+- vulnerability
+- courtney-s-laws
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,11 +29,10 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [adequate-security](adequate-security.md)
 - [risk](risk.md)
-- [reference](reference.md)
-- [backup](backup.md)
+- [adequate-security](adequate-security.md)
 - [operator](operator.md)
-- [owner](owner.md)
 - [accreditor](accreditor.md)
 - [countermeasure](countermeasure.md)
+- [vulnerability](vulnerability.md)
+- [courtney-s-laws](courtney-s-laws.md)

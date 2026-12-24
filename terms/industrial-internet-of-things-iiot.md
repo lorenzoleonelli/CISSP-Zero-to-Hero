@@ -2,14 +2,13 @@
 term: Industrial Internet of Things (IIoT)
 slug: industrial-internet-of-things-iiot
 manual_locked: false
-summary: Per CISA, the collection of sensors, instruments and autonomous devices connected
-  through the internet to industrial applications.
+summary: The collection of sensors, instruments and autonomous devices connected through
+  the internet to industrial applications.
+summary_source: CISA Glossary
 aliases:
 - Industrial Internet of Things
 - IIoT
-related_terms:
-- collection
-- internet
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -29,7 +28,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-172)
 > "The sensors, instruments, machines, and other devices that are networked together and use Internet connectivity to enhance industrial and manufacturing business processes and applications."
 > Link: https://csrc.nist.gov/glossary/term/industrial_internet_of_things
-
-## Related Terms
-- [collection](collection.md)
-- [internet](internet.md)

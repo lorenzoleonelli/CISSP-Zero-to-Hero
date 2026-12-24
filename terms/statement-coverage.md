@@ -2,11 +2,11 @@
 term: Statement coverage
 slug: statement-coverage
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7878), this is the simplest of coverage criteria –
-  the percentage of statements exercised by the test set.
+summary: This is the simplest of coverage criteria – the percentage of statements
+  exercised by the test set.
+summary_source: NIST CSRC (NISTIR 7878)
 aliases: []
-related_terms:
-- coverage
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 7878)
 > "This is the simplest of coverage criteria – the percentage of statements exercised by the test set."
 > Link: https://csrc.nist.gov/glossary/term/statement_coverage
-
-## Related Terms
-- [coverage](coverage.md)

@@ -2,19 +2,13 @@
 term: Integrator
 slug: integrator
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7622), an organization that customizes (e.g., combines,
-  adds, optimizes) elements, processes, and systems. The integrator function can be
-  performed by acquirer, integrator, or supplier organizations.
+summary: An organization that customizes (e.g., combines, adds, optimizes) elements,
+  processes, and systems. The integrator function can be performed by acquirer, integrator,
+  or supplier organizations.
+summary_source: NIST CSRC (NISTIR 7622)
 aliases: []
 related_terms:
-- communicate-p-function
 - acquirer
-- supplier
-- value
-- information
-- application
-- knowledge
-- double-spend-attack
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -43,11 +37,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/integrator
 
 ## Related Terms
-- [communicate-p-function](communicate-p-function.md)
 - [acquirer](acquirer.md)
-- [supplier](supplier.md)
-- [value](value.md)
-- [information](information.md)
-- [application](application.md)
-- [knowledge](knowledge.md)
-- [double-spend-attack](double-spend-attack.md)

@@ -2,13 +2,11 @@
 term: test action
 slug: test-action
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7692), the action to be performed based on the response
-  to a particular question. Examples of test actions are asking another question or
-  calculating a result.
+summary: The action to be performed based on the response to a particular question.
+  Examples of test actions are asking another question or calculating a result.
+summary_source: NIST CSRC (NISTIR 7692)
 aliases: []
-related_terms:
-- response
-- question
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,7 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 7692)
 > "The action to be performed based on the response to a particular question. Examples of test actions are asking another question or calculating a result."
 > Link: https://csrc.nist.gov/glossary/term/test_action
-
-## Related Terms
-- [response](response.md)
-- [question](question.md)

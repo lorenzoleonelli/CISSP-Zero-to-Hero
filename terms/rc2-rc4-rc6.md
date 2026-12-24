@@ -2,11 +2,13 @@
 term: RC2, RC4, RC6
 slug: rc2-rc4-rc6
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), see: Rivest Cipher #2, #4,
-  #6.'
+summary: Reference entry for RC2, RC4, RC6.
+summary_source: ''
 aliases: []
 related_terms:
 - rivest-cipher-2-rc2
+- rivest-cipher-4-rc4
+- rivest-cipher-6-rc6
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,3 +23,5 @@ sources:
 
 ## Related Terms
 - [rivest-cipher-2-rc2](rivest-cipher-2-rc2.md)
+- [rivest-cipher-4-rc4](rivest-cipher-4-rc4.md)
+- [rivest-cipher-6-rc6](rivest-cipher-6-rc6.md)

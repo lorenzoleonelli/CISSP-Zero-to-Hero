@@ -2,22 +2,10 @@
 term: Event
 slug: event
 manual_locked: false
-summary: Per SANS, an event is an observable occurrence in a system or network. Per
-  CISA, any observable occurrence within a system or network, such as a login attempt,
-  file access, or system alert. Events may be benign or may indicate potential security
-  incidents. Per NIST CSRC (NIST SP 800-61r3), any observable occurrence involving
-  computing assets, including physical and virtual platforms, networks, services,
-  and cloud environments.
+summary: An event is an observable occurrence in a system or network.
+summary_source: SANS Glossary
 aliases: []
-related_terms:
-- observable
-- backup
-- network
-- login
-- access
-- alert
-- benign
-- negative-control-security
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -38,16 +26,10 @@ sources:
   ref: NIST CSRC (CNSSI 4009-2015, NIST SP 800-61 Rev. 2)
   url: https://csrc.nist.gov/glossary/term/event
 - name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015)
-  url: https://csrc.nist.gov/glossary/term/event
-- name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-92)
   url: https://csrc.nist.gov/glossary/term/event
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-37 Rev. 2)
-  url: https://csrc.nist.gov/glossary/term/event
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-160 Vol. 2, NIST SP 800-160 Vol. 2 Rev. 1)
   url: https://csrc.nist.gov/glossary/term/event
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-53 Rev. 5)
@@ -81,20 +63,12 @@ sources:
 > "Any observable occurrence in a network or system."
 > Link: https://csrc.nist.gov/glossary/term/event
 
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
-> "Actions taken through the use of an information system or network that result in an actual or potentially adverse effect on an information system, network, and/or the information residing therein. See incident. See also event, security-relevant event, and intrusion."
-> Link: https://csrc.nist.gov/glossary/term/event
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-92)
 > "Something that occurs within a system or network."
 > Link: https://csrc.nist.gov/glossary/term/event
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2)
 > "Any observable occurrence in a network or information system."
-> Link: https://csrc.nist.gov/glossary/term/event
-
-### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 2, NIST SP 800-160 Vol. 2 Rev. 1)
-> "Actions taken through the use of an information system or network that result in an actual or potentially adverse effect on an information system, network, and/or the information residing therein."
 > Link: https://csrc.nist.gov/glossary/term/event
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 5)
@@ -108,13 +82,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
 > "Occurrence or change of a particular set of circumstances."
 > Link: https://csrc.nist.gov/glossary/term/event
-
-## Related Terms
-- [observable](observable.md)
-- [backup](backup.md)
-- [network](network.md)
-- [login](login.md)
-- [access](access.md)
-- [alert](alert.md)
-- [benign](benign.md)
-- [negative-control-security](negative-control-security.md)

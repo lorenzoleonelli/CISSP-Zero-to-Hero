@@ -2,12 +2,12 @@
 term: reusability
 slug: reusability
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2022), the ability to use a system, system component,
-  or data for a different purpose or to achieve a different goal than originally intended.
+summary: The ability to use a system, system component, or data for a different purpose
+  or to achieve a different goal than originally intended.
+summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases: []
 related_terms:
-- backup
-- system-component
+- sc
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,5 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/reusability
 
 ## Related Terms
-- [backup](backup.md)
-- [system-component](system-component.md)
+- [sc](sc.md)

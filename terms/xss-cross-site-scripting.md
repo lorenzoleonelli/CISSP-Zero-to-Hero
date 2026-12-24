@@ -2,13 +2,14 @@
 term: XSS (Cross-Site Scripting)
 slug: xss-cross-site-scripting
 manual_locked: false
-summary: Per Huntress, xSS (cross-site scripting) is a code injection attack where
-  malicious code is inserted into a legitimate website.
+summary: XSS (cross-site scripting) is a code injection attack where malicious code
+  is inserted into a legitimate website.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - injection-attack
 - malicious-code
-- website
+- cross-site-scripting-xss
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,4 +25,4 @@ sources:
 ## Related Terms
 - [injection-attack](injection-attack.md)
 - [malicious-code](malicious-code.md)
-- [website](website.md)
+- [cross-site-scripting-xss](cross-site-scripting-xss.md)

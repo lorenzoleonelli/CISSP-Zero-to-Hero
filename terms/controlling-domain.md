@@ -2,12 +2,12 @@
 term: controlling domain
 slug: controlling-domain
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), the domain that assumes
-  the greater risk and thus enforces the most restrictive policy.
+summary: The domain that assumes the greater risk and thus enforces the most restrictive
+  policy.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
 - domain
-- policy
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,3 @@ sources:
 
 ## Related Terms
 - [domain](domain.md)
-- [policy](policy.md)

@@ -2,16 +2,17 @@
 term: symmetric-key cryptography
 slug: symmetric-key-cryptography
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8547), a cryptographic algorithm that uses the same
-  secret key for its operation and, if applicable, for reversing the effects of the
-  operation (e.g., an AES key for encryption and decryption).
+summary: A cryptographic algorithm that uses the same secret key for its operation
+  and, if applicable, for reversing the effects of the operation (e.g., an AES key
+  for encryption and decryption).
+summary_source: NIST CSRC (NIST IR 8547)
 aliases: []
 related_terms:
 - cryptographic-algorithm
 - secret-key
-- operation
 - encryption
 - decryption
+- advanced-encryption-standard-aes
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,6 +28,6 @@ sources:
 ## Related Terms
 - [cryptographic-algorithm](cryptographic-algorithm.md)
 - [secret-key](secret-key.md)
-- [operation](operation.md)
 - [encryption](encryption.md)
 - [decryption](decryption.md)
+- [advanced-encryption-standard-aes](advanced-encryption-standard-aes.md)

@@ -2,12 +2,13 @@
 term: <em>nBits</em>
 slug: em-nbits-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2), the bit length of the RSA modulus
-  n.
+summary: The bit length of the RSA modulus n.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2)
 aliases: []
 related_terms:
 - bit-length
 - modulus
+- rivest-shamir-adleman-rsa
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -31,3 +32,4 @@ sources:
 ## Related Terms
 - [bit-length](bit-length.md)
 - [modulus](modulus.md)
+- [rivest-shamir-adleman-rsa](rivest-shamir-adleman-rsa.md)

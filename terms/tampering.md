@@ -2,12 +2,11 @@
 term: tampering
 slug: tampering
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), /threat action/ See:
-  secondary definitions under "corruption" and "misuse".'
+summary: '/threat action/ See: secondary definitions under "corruption" and "misuse".'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - misuse
-- reference
 - threat-action
 - corruption
 review_status: sourced_draft
@@ -24,6 +23,5 @@ sources:
 
 ## Related Terms
 - [misuse](misuse.md)
-- [reference](reference.md)
 - [threat-action](threat-action.md)
 - [corruption](corruption.md)

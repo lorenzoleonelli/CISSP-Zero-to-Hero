@@ -2,9 +2,9 @@
 term: Soft fork
 slug: soft-fork
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8202), a change to a blockchain implementation that
-  is backwards compatible. Non-updated nodes can continue to transact with updated
-  nodes.
+summary: A change to a blockchain implementation that is backwards compatible. Non-updated
+  nodes can continue to transact with updated nodes.
+summary_source: NIST CSRC (NISTIR 8202)
 aliases: []
 related_terms:
 - blockchain-implementation

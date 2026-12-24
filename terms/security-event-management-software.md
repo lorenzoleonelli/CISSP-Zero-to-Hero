@@ -2,14 +2,12 @@
 term: Security Event Management Software
 slug: security-event-management-software
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-86), software that imports security event information
-  from multiple data sources, normalizes the data, and correlates events among the
-  data sources.
+summary: Software that imports security event information from multiple data sources,
+  normalizes the data, and correlates events among the data sources.
+summary_source: NIST CSRC (NIST SP 800-86)
 aliases: []
 related_terms:
-- software
 - security-event
-- information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,6 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/security_event_management_software
 
 ## Related Terms
-- [software](software.md)
 - [security-event](security-event.md)
-- [information](information.md)

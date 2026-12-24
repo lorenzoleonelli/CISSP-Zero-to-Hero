@@ -2,11 +2,11 @@
 term: T(x, l)
 slug: t-x-l
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-133 Rev. 2), truncation of the bit string x to
-  the leftmost l bits of x, where l ≤ the length of x in bits.
+summary: Truncation of the bit string x to the leftmost l bits of x, where l ≤ the
+  length of x in bits
+summary_source: NIST CSRC (NIST SP 800-133 Rev. 2)
 aliases: []
 related_terms:
-- truncation
 - bit-string
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/tx_l
 
 ## Related Terms
-- [truncation](truncation.md)
 - [bit-string](bit-string.md)

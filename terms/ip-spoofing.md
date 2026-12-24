@@ -2,10 +2,10 @@
 term: IP Spoofing
 slug: ip-spoofing
 manual_locked: false
-summary: Per SANS, the technique of supplying a false IP address.
+summary: The technique of supplying a false IP address.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
-- technique
 - ip-address
 review_status: sourced_draft
 review_reasons: []
@@ -20,5 +20,4 @@ sources:
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms
-- [technique](technique.md)
 - [ip-address](ip-address.md)

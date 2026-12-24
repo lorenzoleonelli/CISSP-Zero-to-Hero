@@ -2,18 +2,15 @@
 term: Colloquium for Information Systems Security Education (CISSE)
 slug: colloquium-for-information-systems-security-education-cisse
 manual_locked: false
-summary: Per CISA, the Colloquium for Information Systems Security Education (CISSE)
-  is the nation's longest-running professional organization and annual conference
-  (founded in 1996) dedicated to advancing cybersecurity education. It unites educators,
-  researchers, and industry leaders to shape curriculum, foster workforce development,
-  and promote best practices in cybersecurity training.
+summary: The Colloquium for Information Systems Security Education (CISSE) is the
+  nation's longest-running professional organization and annual conference (founded
+  in 1996) dedicated to advancing cybersecurity education.
+summary_source: CISA Glossary
 aliases:
 - Colloquium for Information Systems Security Education
 - CISSE
 related_terms:
 - cybersecurity
-- education
-- training
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,5 +25,3 @@ sources:
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [education](education.md)
-- [training](training.md)

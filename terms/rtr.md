@@ -2,21 +2,17 @@
 term: RTR
 slug: rtr
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3, NISTIR 8183, NISTIR
-  8183A Vol. 1, NISTIR 8183A Vol. 2, NISTIR 8183A Vol. 3, NISTIR 8183 Rev. 1), a computer
-  that is a gateway between two networks at OSI layer 3 and that relays and directs
-  data packets through that inter-network. The most common form of router operates
-  on IP packets.
-aliases: []
+summary: A computer that is a gateway between two networks at OSI layer 3 and that
+  relays and directs data packets through that inter-network. The most common form
+  of router operates on IP packets.
+summary_source: NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3, NISTIR 8183, NISTIR
+  8183A Vol. 1, NISTIR 8183A Vol. 2, NISTIR 8183A Vol. 3, NISTIR 8183 Rev. 1)
+aliases:
+- Root of Trust for Reporting
 related_terms:
-- computer
 - gateway
-- network
 - router
-- device
-- packet
-- open-system
-- interconnection
+- osi
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -53,11 +49,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/rtr
 
 ## Related Terms
-- [computer](computer.md)
 - [gateway](gateway.md)
-- [network](network.md)
 - [router](router.md)
-- [device](device.md)
-- [packet](packet.md)
-- [open-system](open-system.md)
-- [interconnection](interconnection.md)
+- [osi](osi.md)

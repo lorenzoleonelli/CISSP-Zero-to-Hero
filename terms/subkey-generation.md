@@ -2,8 +2,8 @@
 term: Subkey Generation
 slug: subkey-generation
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38B), an algorithm that derives subkeys from a
-  key.
+summary: An algorithm that derives subkeys from a key.
+summary_source: NIST CSRC (NIST SP 800-38B)
 aliases: []
 related_terms:
 - algorithm

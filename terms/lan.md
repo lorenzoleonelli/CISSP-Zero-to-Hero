@@ -2,20 +2,14 @@
 term: LAN
 slug: lan
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-82r3), a group of computers and other devices
-  dispersed over a relatively limited area and connected by a communications link
-  that enables any device to interact with any other on the network. Per IETF RFC
-  4949 (Informational / Cross-reference), abbreviation for "local area network" [R1983].
-  (See: [FP191].).'
+summary: A group of computers and other devices dispersed over a relatively limited
+  area and connected by a communications link that enables any device to interact
+  with any other on the network.
+summary_source: NIST CSRC (NIST SP 800-82r3)
 aliases:
+- local area network
 - Local Area Network (LAN)
-- Local Area Network
-related_terms:
-- group
-- communications
-- device
-- network
-- reference
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -42,10 +36,3 @@ sources:
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "Abbreviation for "local area network" [R1983]. (See: [FP191].)"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [group](group.md)
-- [communications](communications.md)
-- [device](device.md)
-- [network](network.md)
-- [reference](reference.md)

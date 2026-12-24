@@ -2,12 +2,13 @@
 term: Primary system
 slug: primary-system
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), an FCKMS module that is currently active.
-  Contrast with Backup (system).
+summary: An FCKMS module that is currently active. Contrast with Backup (system).
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
 - fckms-module
-- backup-system
+- backup
+- fckms
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +23,5 @@ sources:
 
 ## Related Terms
 - [fckms-module](fckms-module.md)
-- [backup-system](backup-system.md)
+- [backup](backup.md)
+- [fckms](fckms.md)

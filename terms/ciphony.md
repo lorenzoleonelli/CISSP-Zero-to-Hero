@@ -2,13 +2,10 @@
 term: ciphony
 slug: ciphony
 manual_locked: false
-summary: Per IETF RFC 4949 (Other / Non-security term), the process of encrypting
-  audio information.
+summary: The process of encrypting audio information.
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases: []
-related_terms:
-- negative-control-security
-- process
-- information
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,8 +17,3 @@ sources:
 ### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
 > "The process of encrypting audio information."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [negative-control-security](negative-control-security.md)
-- [process](process.md)
-- [information](information.md)

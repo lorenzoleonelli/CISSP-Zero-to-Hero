@@ -2,19 +2,12 @@
 term: Header
 slug: header
 manual_locked: false
-summary: Per SANS, a header is the extra information in a packet that is needed for
-  the protocol stack to process the packet. Per NIST CSRC (NIST SP 800-113), a portion
-  of a packet that contains layer-specific information such as addresses.
+summary: A header is the extra information in a packet that is needed for the protocol
+  stack to process the packet.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
-- information
 - packet
-- protocol
-- process
-- specific
-- message
-- sender
-- subject
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -43,11 +36,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/header
 
 ## Related Terms
-- [information](information.md)
 - [packet](packet.md)
-- [protocol](protocol.md)
-- [process](process.md)
-- [specific](specific.md)
-- [message](message.md)
-- [sender](sender.md)
-- [subject](subject.md)

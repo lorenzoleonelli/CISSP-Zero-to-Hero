@@ -2,20 +2,19 @@
 term: fail-secure
 slug: fail-secure
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a mode of termination
-  of system functions that prevents loss of secure state when a failure occurs or
-  is detected in the system (but the failure still might cause damage to some system
-  resource or system entity). (See: failure control. Compare: fail-safe.).'
+summary: 'A mode of termination of system functions that prevents loss of secure state
+  when a failure occurs or is detected in the system (but the failure still might
+  cause damage to some system resource or system entity). (See: failure control. Compare:
+  fail-safe.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
-- failure-control
 - fail-safe
-- reference
-- backup
+- failure-control
 - secure-state
 - failure
-- damage
 - system-resource
+- system-entity
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -29,11 +28,9 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [failure-control](failure-control.md)
 - [fail-safe](fail-safe.md)
-- [reference](reference.md)
-- [backup](backup.md)
+- [failure-control](failure-control.md)
 - [secure-state](secure-state.md)
 - [failure](failure.md)
-- [damage](damage.md)
 - [system-resource](system-resource.md)
+- [system-entity](system-entity.md)

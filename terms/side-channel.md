@@ -2,21 +2,16 @@
 term: side channel
 slug: side-channel
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), allows an attacker to infer information
-  about a secret by observing the non­functional characteristics of a program (e.g.,
-  execution time or memory) or mea­suring or exploiting the indirect coincidental
-  effects of the system or its hardware (e.g., power consumption variation, electromagnetic
-  emanations) while the pro­gram is executing. Most commonly, such attacks aim to
-  exfiltrate sensitive infor­mation, including cryptographic keys.
+summary: Allows an attacker to infer information about a secret by observing the non­functional
+  characteristics of a program (e.g., execution time or memory) or mea­suring or exploiting
+  the indirect coincidental effects of the system or its hardware (e.g., power consumption
+  variation, electromagnetic emanations) while the…
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
 - attacker
-- information
 - secret
-- backup
 - hardware
-- sensitive
-- cryptographic
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -31,9 +26,5 @@ sources:
 
 ## Related Terms
 - [attacker](attacker.md)
-- [information](information.md)
 - [secret](secret.md)
-- [backup](backup.md)
 - [hardware](hardware.md)
-- [sensitive](sensitive.md)
-- [cryptographic](cryptographic.md)

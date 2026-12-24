@@ -2,11 +2,11 @@
 term: Approved hash algorithms
 slug: approved-hash-algorithms
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-107 Rev. 1), hash algorithms specified in FIPS
-  180-4.
+summary: Hash algorithms specified in FIPS 180-4.
+summary_source: NIST CSRC (NIST SP 800-107 Rev. 1)
 aliases: []
 related_terms:
-- cryptographic-hash
+- federal-information-processing-standards-fips
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -28,4 +28,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/approved_hash_algorithms
 
 ## Related Terms
-- [cryptographic-hash](cryptographic-hash.md)
+- [federal-information-processing-standards-fips](federal-information-processing-standards-fips.md)

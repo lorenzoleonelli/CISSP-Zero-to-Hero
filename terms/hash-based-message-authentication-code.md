@@ -2,11 +2,12 @@
 term: Hash- Based Message Authentication Code
 slug: hash-based-message-authentication-code
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-108, NIST SP 800-56C), keyed-hash Message Authentication
-  Code (as specified in FIPS 198-1).
+summary: Keyed-hash Message Authentication Code (as specified in FIPS 198-1).
+summary_source: NIST CSRC (NIST SP 800-108, NIST SP 800-56C)
 aliases: []
 related_terms:
-- keyed-hash-message-authentication-code
+- em-hmac-hash-em
+- federal-information-processing-standards-fips
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -28,4 +29,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/hash__based_message_authentication_code
 
 ## Related Terms
-- [keyed-hash-message-authentication-code](keyed-hash-message-authentication-code.md)
+- [em-hmac-hash-em](em-hmac-hash-em.md)
+- [federal-information-processing-standards-fips](federal-information-processing-standards-fips.md)

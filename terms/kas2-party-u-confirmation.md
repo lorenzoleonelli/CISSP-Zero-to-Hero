@@ -2,13 +2,11 @@
 term: KAS2-Party_U-confirmation
 slug: kas2-party-u-confirmation
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1), key-Agreement
-  Scheme 2 with confirmation by party U. Previously known as KAS2-initiator-confirmation.
+summary: Key-Agreement Scheme 2 with confirmation by party U. Previously known as
+  KAS2-initiator-confirmation.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
 aliases: []
-related_terms:
-- agreement
-- scheme
-- party
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,8 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
 > "Key-Agreement Scheme 2 with confirmation by party U. Previously known as KAS2-initiator-confirmation."
 > Link: https://csrc.nist.gov/glossary/term/kas2_party_u_confirmation
-
-## Related Terms
-- [agreement](agreement.md)
-- [scheme](scheme.md)
-- [party](party.md)

@@ -2,14 +2,13 @@
 term: CBEFF Nested Structure
 slug: cbeff-nested-structure
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 6529-A), a CBEFF Nested Structure consists of a Root
-  Header followed by Sub-Headers, one or more CBEFF Basic Structures, and an optional
-  Signature Block.
+summary: A CBEFF Nested Structure consists of a Root Header followed by Sub-Headers,
+  one or more CBEFF Basic Structures, and an optional Signature Block
+summary_source: NIST CSRC (NISTIR 6529-A)
 aliases: []
 related_terms:
 - header
 - signature
-- block
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,4 +24,3 @@ sources:
 ## Related Terms
 - [header](header.md)
 - [signature](signature.md)
-- [block](block.md)

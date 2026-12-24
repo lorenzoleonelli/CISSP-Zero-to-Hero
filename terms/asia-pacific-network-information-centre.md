@@ -2,11 +2,12 @@
 term: Asia-Pacific Network Information Centre
 slug: asia-pacific-network-information-centre
 manual_locked: false
-summary: Per NIST CSRC (NIST TN 2060), the Regional Internet Registry for the Asia
-  Pacific region that allocates and registers Internet resources in its region.
-aliases: []
+summary: The Regional Internet Registry for the Asia Pacific region that allocates
+  and registers Internet resources in its region.
+summary_source: NIST CSRC (NIST TN 2060)
+aliases:
+- APNIC
 related_terms:
-- internet
 - registry
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +22,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/asia_pacific_network_information_centre
 
 ## Related Terms
-- [internet](internet.md)
 - [registry](registry.md)

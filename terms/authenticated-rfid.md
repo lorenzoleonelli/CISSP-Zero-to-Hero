@@ -2,8 +2,9 @@
 term: Authenticated RFID
 slug: authenticated-rfid
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-98), the use of digital signature technology to
-  provide evidence of the authenticity of a tag and possibly chain of custody events.
+summary: The use of digital signature technology to provide evidence of the authenticity
+  of a tag and possibly chain of custody events.
+summary_source: NIST CSRC (NIST SP 800-98)
 aliases: []
 related_terms:
 - digital-signature

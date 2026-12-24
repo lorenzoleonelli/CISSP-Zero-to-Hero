@@ -2,11 +2,10 @@
 term: <em>Rb</em>
 slug: em-rb-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38B), the constant string for subkey generation
-  for a cipher with block size b.
+summary: The constant string for subkey generation for a cipher with block size b.
+summary_source: NIST CSRC (NIST SP 800-38B)
 aliases: []
 related_terms:
-- string
 - subkey-generation
 - cipher
 - block-size
@@ -23,7 +22,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/r_sub_b
 
 ## Related Terms
-- [string](string.md)
 - [subkey-generation](subkey-generation.md)
 - [cipher](cipher.md)
 - [block-size](block-size.md)

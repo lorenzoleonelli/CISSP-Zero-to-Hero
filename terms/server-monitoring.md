@@ -2,19 +2,13 @@
 term: Server Monitoring
 slug: server-monitoring
 manual_locked: false
-summary: Per Huntress, server monitoring is the practice of continuously tracking
-  and analyzing server performance, health, and security to ensure optimal operation
-  and prevent downtime. It involves collecting real-time data about server resources,
-  applications, and network connectivity to identify issues before they impact business
-  operations.
+summary: Server monitoring is the practice of continuously tracking and analyzing
+  server performance, health, and security to ensure optimal operation and prevent
+  downtime.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - server
-- negative-control-security
-- operation
-- network
-- identify
-- impact
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -29,8 +23,3 @@ sources:
 
 ## Related Terms
 - [server](server.md)
-- [negative-control-security](negative-control-security.md)
-- [operation](operation.md)
-- [network](network.md)
-- [identify](identify.md)
-- [impact](impact.md)

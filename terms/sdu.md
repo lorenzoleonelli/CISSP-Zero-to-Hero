@@ -2,13 +2,12 @@
 term: SDU
 slug: sdu
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), see: "service data unit" under
-  "protocol data unit".'
+summary: Reference entry for SDU.
+summary_source: ''
 aliases:
 - service data unit (SDU)
 - service data unit
-related_terms:
-- pdu
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -28,6 +27,3 @@ sources:
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
 > "See: secondary definition under "protocol data unit"."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [pdu](pdu.md)

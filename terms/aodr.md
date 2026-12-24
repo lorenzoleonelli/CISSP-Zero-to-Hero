@@ -2,12 +2,14 @@
 term: AODR
 slug: aodr
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-53A Rev. 4), an organizational official acting
-  on behalf of an authorizing official in carrying out and coordinating the required
-  activities associated with security authorization or privacy authorization.
-aliases: []
+summary: An organizational official acting on behalf of an authorizing official in
+  carrying out and coordinating the required activities associated with security authorization
+  or privacy authorization.
+summary_source: NIST CSRC (NIST SP 800-53A Rev. 4)
+aliases:
+- Authorizing Official Designated Representative
 related_terms:
-- activities
+- ao
 - security-authorization
 - privacy
 - authorization
@@ -32,7 +34,7 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/aodr
 
 ## Related Terms
-- [activities](activities.md)
+- [ao](ao.md)
 - [security-authorization](security-authorization.md)
 - [privacy](privacy.md)
 - [authorization](authorization.md)

@@ -2,7 +2,8 @@
 term: label
 slug: label
 manual_locked: false
-summary: 'Per IETF RFC 4949, see: time stamp, security label.'
+summary: Reference entry for label.
+summary_source: ''
 aliases: []
 related_terms:
 - time-stamp

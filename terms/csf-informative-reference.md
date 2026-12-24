@@ -2,16 +2,12 @@
 term: CSF Informative Reference
 slug: csf-informative-reference
 manual_locked: false
-summary: Per NIST CSRC (NIST Cybersecurity Framework 2.0), a mapping that indicates
-  a relationship between a CSF Core outcome and an existing standard, guideline, regulation,
-  or other content.
+summary: A mapping that indicates a relationship between a CSF Core outcome and an
+  existing standard, guideline, regulation, or other content.
+summary_source: NIST CSRC (NIST Cybersecurity Framework 2.0)
 aliases: []
 related_terms:
-- cybersecurity
-- mapping
-- relationship
 - csf-core
-- outcome
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,8 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/csf_informative_reference
 
 ## Related Terms
-- [cybersecurity](cybersecurity.md)
-- [mapping](mapping.md)
-- [relationship](relationship.md)
 - [csf-core](csf-core.md)
-- [outcome](outcome.md)

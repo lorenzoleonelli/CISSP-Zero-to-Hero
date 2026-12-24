@@ -2,11 +2,10 @@
 term: <em>padding</em>
 slug: em-padding-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-106), a string consisting of a single “1” bit,
-  followed by zero or more “0” bits.
+summary: A string consisting of a single “1” bit, followed by zero or more “0” bits.
+summary_source: NIST CSRC (NIST SP 800-106)
 aliases: []
-related_terms:
-- string
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-106)
 > "A string consisting of a single “1” bit, followed by zero or more “0” bits."
 > Link: https://csrc.nist.gov/glossary/term/padding
-
-## Related Terms
-- [string](string.md)

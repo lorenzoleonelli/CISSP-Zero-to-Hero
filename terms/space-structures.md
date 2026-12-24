@@ -2,8 +2,9 @@
 term: space structures
 slug: space-structures
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8270), any human-made assets in space, including “space
-  debris” or “space junk” that is no longer in use for any business or mission need.
+summary: Any human-made assets in space, including “space debris” or “space junk”
+  that is no longer in use for any business or mission need.
+summary_source: NIST CSRC (NIST IR 8270)
 aliases: []
 related_terms:
 - mission

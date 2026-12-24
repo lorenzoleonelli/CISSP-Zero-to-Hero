@@ -2,15 +2,13 @@
 term: query access
 slug: query-access
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), a capability with which an attacker can
-  issue queries to a trained machine learning model and obtain predictions or generations.
+summary: A capability with which an attacker can issue queries to a trained machine
+  learning model and obtain predictions or generations.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
-- capability
 - attacker
-- issue
 - machine-learning
-- model
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,8 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/query_access
 
 ## Related Terms
-- [capability](capability.md)
 - [attacker](attacker.md)
-- [issue](issue.md)
 - [machine-learning](machine-learning.md)
-- [model](model.md)

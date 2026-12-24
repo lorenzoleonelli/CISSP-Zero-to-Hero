@@ -2,15 +2,13 @@
 term: Sponge Construction
 slug: sponge-construction
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-185), the method originally specified in [Cryptographic
-  sponge functions, version 0.1] for defining a function from the following: 1) an
-  underlying function on bit strings of a fixed length, 2) a padding rule, and 3)
-  a rate. Both the input and the output of the resulting function are bit strings
-  that can be arbitrarily long.'
+summary: 'The method originally specified in [Cryptographic sponge functions, version
+  0.1] for defining a function from the following: 1) an underlying function on bit
+  strings of a fixed length, 2) a padding rule, and 3) a rate. Both the input and
+  the output of the resulting function are bit strings that can be arbitrarily long.'
+summary_source: NIST CSRC (NIST SP 800-185)
 aliases: []
-related_terms:
-- cryptographic
-- communicate-p-function
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,7 +20,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-185)
 > "The method originally specified in [Cryptographic sponge functions, version 0.1] for defining a function from the following: 1) an underlying function on bit strings of a fixed length, 2) a padding rule, and 3) a rate. Both the input and the output of the resulting function are bit strings that can be arbitrarily long."
 > Link: https://csrc.nist.gov/glossary/term/sponge_construction
-
-## Related Terms
-- [cryptographic](cryptographic.md)
-- [communicate-p-function](communicate-p-function.md)

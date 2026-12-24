@@ -2,16 +2,14 @@
 term: IoT Product Developer
 slug: iot-product-developer
 manual_locked: false
-summary: Per NIST CSRC (Cybersecurity Labeling for Consumer IoT Products), the entity
-  that creates an assembled final IoT product. Some cybersecurity outcomes may be
-  supported by the IoT product developer’s suppliers or other contracted third-parties
-  with support responsibilities related to the IoT product or its components.
+summary: The entity that creates an assembled final IoT product. Some cybersecurity
+  outcomes may be supported by the IoT product developer’s suppliers or other contracted
+  third-parties with support responsibilities related to the IoT product or its components.
+summary_source: NIST CSRC (Cybersecurity Labeling for Consumer IoT Products)
 aliases: []
 related_terms:
-- cybersecurity
-- entity
 - iot-product
-- support
+- cybersecurity
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,7 +23,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/iot_product_developer
 
 ## Related Terms
-- [cybersecurity](cybersecurity.md)
-- [entity](entity.md)
 - [iot-product](iot-product.md)
-- [support](support.md)
+- [cybersecurity](cybersecurity.md)

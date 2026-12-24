@@ -2,12 +2,13 @@
 term: <em>KeyData</em>
 slug: em-keydata-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1), keying material
-  other than that which is used for the MacKey employed in key confirmation.
+summary: Keying material other than that which is used for the MacKey employed in
+  key confirmation.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
 aliases: []
 related_terms:
 - keying-material
-- key-confirmation
+- kc
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +23,4 @@ sources:
 
 ## Related Terms
 - [keying-material](keying-material.md)
-- [key-confirmation](key-confirmation.md)
+- [kc](kc.md)

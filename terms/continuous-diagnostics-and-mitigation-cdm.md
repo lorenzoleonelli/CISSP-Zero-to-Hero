@@ -2,7 +2,10 @@
 term: Continuous Diagnostics and Mitigation (CDM)
 slug: continuous-diagnostics-and-mitigation-cdm
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8011 Vol. 1), see Continuous Diagnostics and Mitigation.
+summary: A Congressionally established program to provide adequate, risk-based, and
+  cost-effective cybersecurity assessments and more efficiently allocate cybersecurity
+  resources targeted at federal civilian organizations.
+summary_source: NIST CSRC (NISTIR 8011 Vol. 1)
 aliases:
 - Continuous Diagnostics and Mitigation
 - CDM

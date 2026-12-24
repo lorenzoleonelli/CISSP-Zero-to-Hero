@@ -2,18 +2,21 @@
 term: UICC
 slug: uicc
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-101 Rev. 1), an integrated circuit card that
-  securely stores the international mobile subscriber identity (IMSI) and the related
-  cryptographic key used to identify and authenticate subscribers on mobile devices.
-  A UICC may be referred to as a: SIM, USIM, RUIM or CSIM, and is used interchangeably
-  with those terms.'
-aliases: []
+summary: 'An integrated circuit card that securely stores the international mobile
+  subscriber identity (IMSI) and the related cryptographic key used to identify and
+  authenticate subscribers on mobile devices. A UICC may be referred to as a: SIM,
+  USIM, RUIM or CSIM, and is used interchangeably with those terms.'
+summary_source: NIST CSRC (NIST SP 800-101 Rev. 1)
+aliases:
+- Universal Integrated Circuit Card
 related_terms:
-- circuit
-- international-mobile-subscriber-identity-imsi
+- intelligence-community-ic
+- imsi
 - cryptographic-key
-- identify
 - authenticate
+- sim
+- umts-subscriber-identity-module-usim
+- cdma-subscriber-identity-module-csim
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,8 +30,10 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/uicc
 
 ## Related Terms
-- [circuit](circuit.md)
-- [international-mobile-subscriber-identity-imsi](international-mobile-subscriber-identity-imsi.md)
+- [intelligence-community-ic](intelligence-community-ic.md)
+- [imsi](imsi.md)
 - [cryptographic-key](cryptographic-key.md)
-- [identify](identify.md)
 - [authenticate](authenticate.md)
+- [sim](sim.md)
+- [umts-subscriber-identity-module-usim](umts-subscriber-identity-module-usim.md)
+- [cdma-subscriber-identity-module-csim](cdma-subscriber-identity-module-csim.md)

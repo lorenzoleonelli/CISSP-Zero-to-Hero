@@ -2,15 +2,14 @@
 term: Traitorware
 slug: traitorware
 manual_locked: false
-summary: Per Huntress, legitimate applications often abused by attackers, such as
-  eM Client, PerfectData Software, and Newsletter Software Supermailer. These applications
-  may appear harmless but can be exploited for malicious activities like phishing,
-  data exfiltration, and financial fraud.
+summary: Legitimate applications often abused by attackers, such as eM Client, PerfectData
+  Software, and Newsletter Software Supermailer. These applications may appear harmless
+  but can be exploited for malicious activities like phishing, data exfiltration,
+  and financial fraud.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - client
-- software
-- activities
 - phishing
 - data-exfiltration
 review_status: sourced_draft
@@ -27,7 +26,5 @@ sources:
 
 ## Related Terms
 - [client](client.md)
-- [software](software.md)
-- [activities](activities.md)
 - [phishing](phishing.md)
 - [data-exfiltration](data-exfiltration.md)

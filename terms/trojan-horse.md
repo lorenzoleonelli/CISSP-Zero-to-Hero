@@ -2,29 +2,18 @@
 term: Trojan Horse
 slug: trojan-horse
 manual_locked: false
-summary: 'Per SANS, a computer program that appears to have a useful function, but
-  also has a hidden and potentially malicious function that evades security mechanisms,
-  sometimes by exploiting legitimate authorizations of a system entity that invokes
-  the program. Per CISA, a computer program that appears to have a useful function,
-  but also has a hidden and potentially malicious function that evades security mechanisms,
-  sometimes by exploiting legitimate authorizations of a system entity that invokes
-  the program. Per IETF RFC 4949 (Informational / Cross-reference), a computer program
-  that appears to have a useful function, but also has a hidden and potentially malicious
-  function that evades security mechanisms, sometimes by exploiting legitimate authorizations
-  of a system entity that invokes the program. (See: malware, spyware. Compare: logic
-  bomb, virus, worm.). Per Huntress, a Trojan horse, or simply a Trojan, is malware
-  disguised as legitimate software. It tricks you into downloading or running it,
-  and once inside your system, it causes damage or steals sensitive data.'
+summary: A computer program that appears to have a useful function, but also has a
+  hidden and potentially malicious function that evades security mechanisms, sometimes
+  by exploiting legitimate authorizations of a system entity that invokes the program.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - malware
 - spyware
-- logic-bomb
 - virus
 - worm
-- computer
-- communicate-p-function
-- negative-control-security
+- logic-bomb
+- system-entity
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -62,9 +51,7 @@ sources:
 ## Related Terms
 - [malware](malware.md)
 - [spyware](spyware.md)
-- [logic-bomb](logic-bomb.md)
 - [virus](virus.md)
 - [worm](worm.md)
-- [computer](computer.md)
-- [communicate-p-function](communicate-p-function.md)
-- [negative-control-security](negative-control-security.md)
+- [logic-bomb](logic-bomb.md)
+- [system-entity](system-entity.md)

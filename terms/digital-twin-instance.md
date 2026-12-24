@@ -2,18 +2,12 @@
 term: digital twin instance
 slug: digital-twin-instance
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8356), a digital data structure, object, or entity
-  in a computer software environment that represents a specific physical instance
-  of a real-world object whose type or class is given by an associated digital twin
-  definition.
+summary: A digital data structure, object, or entity in a computer software environment
+  that represents a specific physical instance of a real-world object whose type or
+  class is given by an associated digital twin definition.
+summary_source: NIST CSRC (NIST IR 8356)
 aliases: []
 related_terms:
-- object
-- entity
-- computer
-- software
-- environment
-- specific
 - digital-twin-definition
 review_status: sourced_draft
 review_reasons: []
@@ -28,10 +22,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/digital_twin_instance
 
 ## Related Terms
-- [object](object.md)
-- [entity](entity.md)
-- [computer](computer.md)
-- [software](software.md)
-- [environment](environment.md)
-- [specific](specific.md)
 - [digital-twin-definition](digital-twin-definition.md)

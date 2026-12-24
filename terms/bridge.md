@@ -2,18 +2,14 @@
 term: Bridge
 slug: bridge
 manual_locked: false
-summary: 'Per SANS, a product that connects a local area network (LAN) to another
-  local area network that uses the same protocol (for example, Ethernet or token ring).
-  Per IETF RFC 4949 (Informational / Cross-reference), a gateway for traffic flowing
-  at OSIRM Layer 2 between two networks (usually two LANs). (Compare: bridge CA, router.).'
+summary: A product that connects a local area network (LAN) to another local area
+  network that uses the same protocol (for example, Ethernet or token ring).
+summary_source: SANS Glossary
 aliases: []
 related_terms:
-- bridge-ca
 - router
-- product
-- local-area-network-lan
+- bridge-ca
 - lan
-- protocol
 - ethernet
 - token-ring
 review_status: needs_review
@@ -37,11 +33,8 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [bridge-ca](bridge-ca.md)
 - [router](router.md)
-- [product](product.md)
-- [local-area-network-lan](local-area-network-lan.md)
+- [bridge-ca](bridge-ca.md)
 - [lan](lan.md)
-- [protocol](protocol.md)
 - [ethernet](ethernet.md)
 - [token-ring](token-ring.md)

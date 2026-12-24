@@ -2,8 +2,8 @@
 term: coalition partner
 slug: coalition-partner
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), a nation in an ad hoc defense
-  arrangement with the United States.
+summary: A nation in an ad hoc defense arrangement with the United States.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms: []
 review_status: sourced_draft

@@ -2,13 +2,10 @@
 term: Application Translation
 slug: application-translation
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-113), a function that converts information from
-  one protocol to another.
+summary: A function that converts information from one protocol to another.
+summary_source: NIST CSRC (NIST SP 800-113)
 aliases: []
-related_terms:
-- communicate-p-function
-- information
-- protocol
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,8 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-113)
 > "A function that converts information from one protocol to another."
 > Link: https://csrc.nist.gov/glossary/term/application_translation
-
-## Related Terms
-- [communicate-p-function](communicate-p-function.md)
-- [information](information.md)
-- [protocol](protocol.md)

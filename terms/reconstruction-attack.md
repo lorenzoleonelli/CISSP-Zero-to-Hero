@@ -2,13 +2,12 @@
 term: reconstruction attack
 slug: reconstruction-attack
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-226), a privacy attack that uses published statistics
-  to reconstruct individual data points from the original private dataset.
+summary: A privacy attack that uses published statistics to reconstruct individual
+  data points from the original private dataset.
+summary_source: NIST CSRC (NIST SP 800-226)
 aliases: []
 related_terms:
 - privacy
-- attack
-- individual
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,5 +22,3 @@ sources:
 
 ## Related Terms
 - [privacy](privacy.md)
-- [attack](attack.md)
-- [individual](individual.md)

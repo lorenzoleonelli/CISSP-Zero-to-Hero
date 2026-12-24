@@ -2,23 +2,19 @@
 term: CUI
 slug: cui
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-53 Rev. 4), a categorical designation that refers
-  to unclassified information that does not meet the standards for National Security
-  Classification under Executive Order 12958, as amended, but is (i) pertinent to
-  the national interests of the United States or to the important interests of entities
-  outside the federal government, and (ii) under law or policy requires protection
-  from unauthorized disclosure, special handling safeguards, or prescribed limits
-  on exchange or dissemination.
-aliases: []
+summary: A categorical designation that refers to unclassified information that does
+  not meet the standards for National Security Classification under Executive Order
+  12958, as amended, but is (i) pertinent to the national interests of the United
+  States or to the important interests of entities outside the federal government…
+summary_source: NIST CSRC (NIST SP 800-53 Rev. 4)
+aliases:
+- Controlled Unclassified Information
+- Controlled, Unclassified information
 related_terms:
 - unclassified
-- information
 - national-security
 - classification
 - executive-order
-- policy
-- protection
-- unauthorized-disclosure
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -48,10 +44,6 @@ sources:
 
 ## Related Terms
 - [unclassified](unclassified.md)
-- [information](information.md)
 - [national-security](national-security.md)
 - [classification](classification.md)
 - [executive-order](executive-order.md)
-- [policy](policy.md)
-- [protection](protection.md)
-- [unauthorized-disclosure](unauthorized-disclosure.md)

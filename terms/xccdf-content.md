@@ -2,11 +2,11 @@
 term: XCCDF Content
 slug: xccdf-content
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7511 Rev. 4), a file conforming to the XCCDF schema.
+summary: A file conforming to the XCCDF schema.
+summary_source: NIST CSRC (NISTIR 7511 Rev. 4)
 aliases: []
 related_terms:
 - extensible-configuration-checklist-description-format-xccdf
-- schema
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,4 +21,3 @@ sources:
 
 ## Related Terms
 - [extensible-configuration-checklist-description-format-xccdf](extensible-configuration-checklist-description-format-xccdf.md)
-- [schema](schema.md)

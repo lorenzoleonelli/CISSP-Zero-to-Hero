@@ -2,11 +2,11 @@
 term: Wardriving
 slug: wardriving
 manual_locked: false
-summary: Per CISA, attackers searching for wireless networks with vulnerabilities
-  while moving around an area in a moving vehicle.
+summary: Attackers searching for wireless networks with vulnerabilities while moving
+  around an area in a moving vehicle
+summary_source: CISA Glossary
 aliases: []
-related_terms:
-- vehicle
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +18,3 @@ sources:
 ### CISA — CISA Glossary
 > "Attackers searching for wireless networks with vulnerabilities while moving around an area in a moving vehicle"
 > Link: https://www.cisa.gov/
-
-## Related Terms
-- [vehicle](vehicle.md)

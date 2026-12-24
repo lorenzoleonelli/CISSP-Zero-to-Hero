@@ -2,14 +2,12 @@
 term: Zero Trust Security
 slug: zero-trust-security
 manual_locked: false
-summary: Per Huntress, zero Trust is a security concept requiring all users to be
-  authenticated and authorized before granting access to applications and data.
+summary: Zero Trust is a security concept requiring all users to be authenticated
+  and authorized before granting access to applications and data.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - zero-trust
-- negative-control-security
-- authorized
-- access
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,6 +22,3 @@ sources:
 
 ## Related Terms
 - [zero-trust](zero-trust.md)
-- [negative-control-security](negative-control-security.md)
-- [authorized](authorized.md)
-- [access](access.md)

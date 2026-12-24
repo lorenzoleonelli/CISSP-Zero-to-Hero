@@ -2,11 +2,10 @@
 term: spoofing attack
 slug: spoofing-attack
 manual_locked: false
-summary: Per IETF RFC 4949 (Informational / Cross-reference), synonym for "masquerade
-  attack".
+summary: Synonym for "masquerade attack".
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
-- reference
 - masquerade-attack
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +20,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [reference](reference.md)
 - [masquerade-attack](masquerade-attack.md)

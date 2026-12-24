@@ -2,10 +2,8 @@
 term: Indicators of Compromise (IoC)
 slug: indicators-of-compromise-ioc
 manual_locked: false
-summary: Per CISA, clues and evidence of a data breach. Per Huntress, indicators of
-  Compromise represent the digital fingerprints left behind after a security incident.
-  These are the "smoking guns" that forensic investigators hunt for when piecing together
-  what happened during a cyberattack.
+summary: Clues and evidence of a data breach.
+summary_source: CISA Glossary
 aliases:
 - Indicators of Compromise
 - IoC
@@ -13,12 +11,6 @@ aliases:
 - IOCs
 related_terms:
 - data-breach
-- security-incident
-- cyberattack
-- network-traffic
-- negative-control-security
-- breach
-- backup
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -48,9 +40,3 @@ sources:
 
 ## Related Terms
 - [data-breach](data-breach.md)
-- [security-incident](security-incident.md)
-- [cyberattack](cyberattack.md)
-- [network-traffic](network-traffic.md)
-- [negative-control-security](negative-control-security.md)
-- [breach](breach.md)
-- [backup](backup.md)

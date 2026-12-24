@@ -2,9 +2,10 @@
 term: Backup (system)
 slug: backup-system
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), the process of copying information or processing
-  status to a redundant system, service, device or medium that can provide the needed
-  processing capability when needed.
+summary: The process of copying information or processing status to a redundant system,
+  service, device or medium that can provide the needed processing capability when
+  needed.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases:
 - Backup
 - system
@@ -14,13 +15,6 @@ aliases:
 - trustworthiness
 related_terms:
 - security-architecture
-- process
-- information
-- processing
-- backup
-- service
-- device
-- capability
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -59,15 +53,10 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/trustworthiness_system
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "Synonym for "information system". Usage: This is a generic definition, and is the one with which the term is used in this Glossary. However, IDOCs that use the term, especially IDOCs that are protocol specifications, SHOULD state a more specific definition. Also, IDOCs that specify security features, services, and assurances need to define which system components and system resources are inside the applicable security perimeter and which are outside. (See: security architecture.)"
+> Synonym for "information system".
+>
+> Usage: This is a generic definition, and is the one with which the term is used in this Glossary. However, IDOCs that use the term, especially IDOCs that are protocol specifications, SHOULD state a more specific definition. Also, IDOCs that specify security features, services, and assurances need to define which system components and system resources are inside the applicable security perimeter and which are outside. (See: security architecture.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [security-architecture](security-architecture.md)
-- [process](process.md)
-- [information](information.md)
-- [processing](processing.md)
-- [backup](backup.md)
-- [service](service.md)
-- [device](device.md)
-- [capability](capability.md)

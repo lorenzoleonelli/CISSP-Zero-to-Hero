@@ -2,14 +2,12 @@
 term: regression analysis
 slug: regression-analysis
 manual_locked: false
-summary: Per SANS, the use of scripted tests which are used to test software for all
-  possible input is should expect. Typically developers will create a set of regression
-  tests that are executed before a new version of a software is released. Also see
-  "fuzzing".
+summary: The use of scripted tests which are used to test software for all possible
+  input is should expect. Typically developers will create a set of regression tests
+  that are executed before a new version of a software is released. Also see "fuzzing".
+summary_source: SANS Glossary
 aliases: []
 related_terms:
-- software
-- regression
 - fuzzing
 review_status: sourced_draft
 review_reasons: []
@@ -24,6 +22,4 @@ sources:
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms
-- [software](software.md)
-- [regression](regression.md)
 - [fuzzing](fuzzing.md)

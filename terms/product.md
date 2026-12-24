@@ -2,17 +2,10 @@
 term: product
 slug: product
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160v1r1), result of a process.
+summary: Result of a process.
+summary_source: NIST CSRC (NIST SP 800-160v1r1)
 aliases: []
-related_terms:
-- process
-- hardware
-- software
-- usability
-- computer
-- application
-- backup
-- systems-engineering
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -53,13 +46,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
 > "Result of a process. Note: A system as a “product” is what is delivered by systems engineering."
 > Link: https://csrc.nist.gov/glossary/term/product
-
-## Related Terms
-- [process](process.md)
-- [hardware](hardware.md)
-- [software](software.md)
-- [usability](usability.md)
-- [computer](computer.md)
-- [application](application.md)
-- [backup](backup.md)
-- [systems-engineering](systems-engineering.md)

@@ -2,9 +2,10 @@
 term: cybersecurity event
 slug: cybersecurity-event
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160 Vol. 2, NIST Cybersecurity Framework Version
-  1.1, NIST SP 800-160 Vol. 2 Rev. 1), a cybersecurity change that may have an impact
-  on organizational operations (including mission, capabilities, or reputation).
+summary: A cybersecurity change that may have an impact on organizational operations
+  (including mission, capabilities, or reputation).
+summary_source: NIST CSRC (NIST SP 800-160 Vol. 2, NIST Cybersecurity Framework Version
+  1.1, NIST SP 800-160 Vol. 2 Rev. 1)
 aliases: []
 related_terms:
 - cybersecurity

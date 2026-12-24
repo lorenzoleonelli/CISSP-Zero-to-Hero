@@ -2,16 +2,14 @@
 term: business-case analysis
 slug: business-case-analysis
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), an extended form of cost-benefit
-  analysis that considers factors beyond financial metrics, including security factors
-  such as the requirement for security services, their technical and programmatic
-  feasibility, their qualitative benefits, and associated risks. (See: risk analysis.).'
+summary: 'An extended form of cost-benefit analysis that considers factors beyond
+  financial metrics, including security factors such as the requirement for security
+  services, their technical and programmatic feasibility, their qualitative benefits,
+  and associated risks. (See: risk analysis.)'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - risk-analysis
-- analysis
-- metrics
-- negative-control-security
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,6 +24,3 @@ sources:
 
 ## Related Terms
 - [risk-analysis](risk-analysis.md)
-- [analysis](analysis.md)
-- [metrics](metrics.md)
-- [negative-control-security](negative-control-security.md)

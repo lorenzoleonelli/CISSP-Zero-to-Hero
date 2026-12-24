@@ -2,26 +2,15 @@
 term: BIND
 slug: bind
 manual_locked: false
-summary: 'Per SANS, bIND stands for Berkeley Internet Name Domain and is an implementation
-  of DNS. DNS is used for domain name to IP address resolution. Per NIST CSRC (NISTIR
-  7695), to deterministically transform a logical construct into a machine-readable
-  representation suitable for machine interchange and processing. The result of this
-  transformation is called a binding. A binding may also be referred to as the “bound
-  form” of its associated logical construct. Per IETF RFC 4949 (Informational / Cross-reference),
-  to inseparably associate by applying some security mechanism. Example: A CA creates
-  a public-key certificate by using a digital signature to bind together (a) a subject
-  name, (b) a public key, and usually (c) some additional data items (e.g., "X.509
-  public- key certificate").'
+summary: BIND stands for Berkeley Internet Name Domain and is an implementation of
+  DNS. DNS is used for domain name to IP address resolution.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
-- internet
 - domain
-- implementation
 - domain-name
 - ip-address
-- resolution
-- machine-readable
-- processing
+- domain-name-system-dns
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -46,15 +35,13 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/bind
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "To inseparably associate by applying some security mechanism. Example: A CA creates a public-key certificate by using a digital signature to bind together (a) a subject name, (b) a public key, and usually (c) some additional data items (e.g., "X.509 public- key certificate")."
+> To inseparably associate by applying some security mechanism.
+>
+> Example: A CA creates a public-key certificate by using a digital signature to bind together (a) a subject name, (b) a public key, and usually (c) some additional data items (e.g., "X.509 public- key certificate").
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [internet](internet.md)
 - [domain](domain.md)
-- [implementation](implementation.md)
 - [domain-name](domain-name.md)
 - [ip-address](ip-address.md)
-- [resolution](resolution.md)
-- [machine-readable](machine-readable.md)
-- [processing](processing.md)
+- [domain-name-system-dns](domain-name-system-dns.md)

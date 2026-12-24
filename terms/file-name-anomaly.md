@@ -2,9 +2,10 @@
 term: File Name Anomaly
 slug: file-name-anomaly
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-72), a mismatch between the internal file header
-  and it external extension; a file name inconsistent with the content of the file
-  (e.g., renaming a graphics file with a non-graphics extension).
+summary: A mismatch between the internal file header and it external extension; a
+  file name inconsistent with the content of the file (e.g., renaming a graphics file
+  with a non-graphics extension).
+summary_source: NIST CSRC (NIST SP 800-72)
 aliases: []
 related_terms:
 - file-header

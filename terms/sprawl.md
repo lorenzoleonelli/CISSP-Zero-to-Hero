@@ -2,7 +2,8 @@
 term: Sprawl
 slug: sprawl
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-125), the proliferation of images.
+summary: The proliferation of images.
+summary_source: NIST CSRC (NIST SP 800-125)
 aliases: []
 related_terms: []
 review_status: sourced_draft

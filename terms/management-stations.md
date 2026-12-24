@@ -2,11 +2,10 @@
 term: Management stations
 slug: management-stations
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7682), systems with which only IT and network administrators
-  interact.
+summary: Systems with which only IT and network administrators interact
+summary_source: NIST CSRC (NISTIR 7682)
 aliases: []
-related_terms:
-- network
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 7682)
 > "Systems with which only IT and network administrators interact"
 > Link: https://csrc.nist.gov/glossary/term/management_stations
-
-## Related Terms
-- [network](network.md)

@@ -2,17 +2,14 @@
 term: Object Naming Service
 slug: object-naming-service
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-98), an inter-enterprise subsystem for the EPCglobal
-  Network that provides network resolution services that direct EPC queries to the
-  location where information associated with that EPC can be accessed by authorized
-  users.
-aliases: []
+summary: An inter-enterprise subsystem for the EPCglobal Network that provides network
+  resolution services that direct EPC queries to the location where information associated
+  with that EPC can be accessed by authorized users.
+summary_source: NIST CSRC (NIST SP 800-98)
+aliases:
+- ONS
 related_terms:
 - inter-enterprise-subsystem
-- network
-- resolution
-- information
-- authorized
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,7 +24,3 @@ sources:
 
 ## Related Terms
 - [inter-enterprise-subsystem](inter-enterprise-subsystem.md)
-- [network](network.md)
-- [resolution](resolution.md)
-- [information](information.md)
-- [authorized](authorized.md)

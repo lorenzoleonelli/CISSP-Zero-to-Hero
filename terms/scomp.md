@@ -2,15 +2,14 @@
 term: SCOMP
 slug: scomp
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), secure COMmunications Processor;
-  an enhanced, MLS version of the Honeywell Level 6 minicomputer. It was the first
-  system to be rated in TCSEC Class A1. (See: KSOS.).'
+summary: 'Secure COMmunications Processor; an enhanced, MLS version of the Honeywell
+  Level 6 minicomputer. It was the first system to be rated in TCSEC Class A1. (See:
+  KSOS.)'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - kernelized-secure-operating-system-ksos
-- communications
-- first
-- backup
+- mls
 - tcsec
 review_status: sourced_draft
 review_reasons: []
@@ -26,7 +25,5 @@ sources:
 
 ## Related Terms
 - [kernelized-secure-operating-system-ksos](kernelized-secure-operating-system-ksos.md)
-- [communications](communications.md)
-- [first](first.md)
-- [backup](backup.md)
+- [mls](mls.md)
 - [tcsec](tcsec.md)

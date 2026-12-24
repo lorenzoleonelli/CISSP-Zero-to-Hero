@@ -2,14 +2,12 @@
 term: Registrar
 slug: registrar
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8149), also known as a Registration Agent, a person
-  who performs the enrollment process.
+summary: Also known as a Registration Agent, a person who performs the enrollment
+  process.
+summary_source: NIST CSRC (NISTIR 8149)
 aliases: []
 related_terms:
 - registration-agent
-- person
-- enrollment
-- process
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,6 +22,3 @@ sources:
 
 ## Related Terms
 - [registration-agent](registration-agent.md)
-- [person](person.md)
-- [enrollment](enrollment.md)
-- [process](process.md)

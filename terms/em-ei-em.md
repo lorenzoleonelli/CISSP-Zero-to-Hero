@@ -2,7 +2,8 @@
 term: <em>ei</em>
 slug: em-ei-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-22 Rev. 1a), the ith bit in the original sequencee.
+summary: The ith bit in the original sequencee.
+summary_source: NIST CSRC (NIST SP 800-22 Rev. 1a)
 aliases: []
 related_terms: []
 review_status: sourced_draft

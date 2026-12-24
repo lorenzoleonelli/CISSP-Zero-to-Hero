@@ -2,17 +2,14 @@
 term: Forensics
 slug: forensics
 manual_locked: false
-summary: Per CISA, short for digital forensics; the practice of collecting, preserving,
-  analyzing, and presenting digital evidence from systems and networks for investigative
-  or legal purposes. Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), the practice
-  of gathering, retaining, and analyzing computer-related data for investigative purposes
-  in a manner that maintains the integrity of the data.
+summary: Short for digital forensics; the practice of collecting, preserving, analyzing,
+  and presenting digital evidence from systems and networks for investigative or legal
+  purposes.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- digital-forensics
+- computer-forensics
 - digital-evidence
-- computer
-- integrity
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,7 +31,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/forensics
 
 ## Related Terms
-- [digital-forensics](digital-forensics.md)
+- [computer-forensics](computer-forensics.md)
 - [digital-evidence](digital-evidence.md)
-- [computer](computer.md)
-- [integrity](integrity.md)

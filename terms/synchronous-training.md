@@ -2,14 +2,11 @@
 term: synchronous training
 slug: synchronous-training
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-50r1), training in which instructors and learners
-  are scheduled to participate together in a virtual or physical classroom-based learning
-  environment.
+summary: Training in which instructors and learners are scheduled to participate together
+  in a virtual or physical classroom-based learning environment.
+summary_source: NIST CSRC (NIST SP 800-50r1)
 aliases: []
-related_terms:
-- training
-- learners
-- environment
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,8 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-50r1)
 > "Training in which instructors and learners are scheduled to participate together in a virtual or physical classroom-based learning environment."
 > Link: https://csrc.nist.gov/glossary/term/synchronous_training
-
-## Related Terms
-- [training](training.md)
-- [learners](learners.md)
-- [environment](environment.md)

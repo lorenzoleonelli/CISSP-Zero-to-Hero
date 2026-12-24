@@ -2,17 +2,15 @@
 term: failover
 slug: failover
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4), the capability to
-  switch over automatically (typically without human intervention or warning) to a
-  redundant or standby information system upon the failure or abnormal termination
-  of the previously active system.
+summary: The capability to switch over automatically (typically without human intervention
+  or warning) to a redundant or standby information system upon the failure or abnormal
+  termination of the previously active system.
+summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4)
 aliases: []
 related_terms:
-- capability
 - switch
 - information-system
 - failure
-- backup
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,8 +32,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/failover
 
 ## Related Terms
-- [capability](capability.md)
 - [switch](switch.md)
 - [information-system](information-system.md)
 - [failure](failure.md)
-- [backup](backup.md)

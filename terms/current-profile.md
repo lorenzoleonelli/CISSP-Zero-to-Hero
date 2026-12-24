@@ -2,12 +2,11 @@
 term: Current Profile
 slug: current-profile
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8183A Vol. 1, NISTIR 8183A Vol. 2, NISTIR 8183A Vol.
-  3), the ‘as is’ state of system cybersecurity.
+summary: the ‘as is’ state of system cybersecurity
+summary_source: NIST CSRC (NISTIR 8183A Vol. 1, NISTIR 8183A Vol. 2, NISTIR 8183A
+  Vol. 3)
 aliases: []
 related_terms:
-- state
-- backup
 - cybersecurity
 review_status: needs_review
 review_reasons:
@@ -30,6 +29,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/current_profile
 
 ## Related Terms
-- [state](state.md)
-- [backup](backup.md)
 - [cybersecurity](cybersecurity.md)

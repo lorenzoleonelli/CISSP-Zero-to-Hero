@@ -2,13 +2,13 @@
 term: CPE Name Matching
 slug: cpe-name-matching
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7696), a one-to-one source-to-target comparison of
-  CPE names. CPE name matching has two phases.
+summary: A one-to-one source-to-target comparison of CPE names. CPE name matching
+  has two phases
+summary_source: NIST CSRC (NISTIR 7696)
 aliases: []
 related_terms:
 - one-to-one
-- target
-- comparison
+- common-platform-enumeration-cpe
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,5 +23,4 @@ sources:
 
 ## Related Terms
 - [one-to-one](one-to-one.md)
-- [target](target.md)
-- [comparison](comparison.md)
+- [common-platform-enumeration-cpe](common-platform-enumeration-cpe.md)

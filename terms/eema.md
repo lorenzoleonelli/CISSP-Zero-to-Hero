@@ -2,8 +2,8 @@
 term: EEMA
 slug: eema
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7427), www.eema.org (pka European Electronic Messaging
-  Association).
+summary: www.eema.org (pka European Electronic Messaging Association)
+summary_source: NIST CSRC (NISTIR 7427)
 aliases: []
 related_terms:
 - association

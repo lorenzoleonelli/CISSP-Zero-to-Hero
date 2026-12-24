@@ -2,15 +2,13 @@
 term: Technology Research and Development
 slug: technology-research-and-development
 manual_locked: false
-summary: 'Per CISA, in the NICE Framework, cybersecurity work where a person: Conducts
-  technology assessment and integration processes; provides and supports a prototype
-  capability and/or evaluates its utility.'
+summary: 'In the NICE Framework, cybersecurity work where a person: Conducts technology
+  assessment and integration processes; provides and supports a prototype capability
+  and/or evaluates its utility.'
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - cybersecurity
-- person
-- capability
-- utility
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,6 +23,3 @@ sources:
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [person](person.md)
-- [capability](capability.md)
-- [utility](utility.md)

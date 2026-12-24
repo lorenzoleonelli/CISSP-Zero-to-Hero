@@ -2,14 +2,15 @@
 term: SF
 slug: sf
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-17b, NIST SP 1800-17c), a characteristic of an
-  authentication system or an authenticator that requires only one authentication
-  factor (something you know, something you have, or something you are) for successful
-  authentication.
-aliases: []
+summary: A characteristic of an authentication system or an authenticator that requires
+  only one authentication factor (something you know, something you have, or something
+  you are) for successful authentication.
+summary_source: NIST CSRC (NIST SP 1800-17b, NIST SP 1800-17c)
+aliases:
+- Single Factor
+- Standard Form
 related_terms:
 - authentication
-- backup
 - authentication-factor
 review_status: sourced_draft
 review_reasons: []
@@ -25,5 +26,4 @@ sources:
 
 ## Related Terms
 - [authentication](authentication.md)
-- [backup](backup.md)
 - [authentication-factor](authentication-factor.md)

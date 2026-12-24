@@ -2,15 +2,11 @@
 term: Outside(r) Threat
 slug: outside-r-threat
 manual_locked: false
-summary: Per CISA, a person or group of persons external to an organization who are
-  not authorized to access its assets and pose a potential risk to the organization
-  and its assets.
+summary: A person or group of persons external to an organization who are not authorized
+  to access its assets and pose a potential risk to the organization and its assets.
+summary_source: CISA Glossary
 aliases: []
-related_terms:
-- person
-- group
-- authorized
-- access
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,9 +18,3 @@ sources:
 ### CISA — CISA Glossary
 > "A person or group of persons external to an organization who are not authorized to access its assets and pose a potential risk to the organization and its assets."
 > Link: https://www.cisa.gov/
-
-## Related Terms
-- [person](person.md)
-- [group](group.md)
-- [authorized](authorized.md)
-- [access](access.md)

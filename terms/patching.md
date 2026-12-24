@@ -2,16 +2,10 @@
 term: Patching
 slug: patching
 manual_locked: false
-summary: Per SANS, patching is the process of updating software to a different version.
-  Per NIST CSRC (NIST SP 800-40 Rev. 4, NIST SP 1800-31B), the act of applying a change
-  to installed software – such as firmware, operating systems, or applications – that
-  corrects security or functionality problems or adds new capabilities.
+summary: Patching is the process of updating software to a different version.
+summary_source: SANS Glossary
 aliases: []
-related_terms:
-- process
-- software
-- firmware
-- negative-control-security
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -31,9 +25,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-40 Rev. 4, NIST SP 1800-31B)
 > "The act of applying a change to installed software – such as firmware, operating systems, or applications – that corrects security or functionality problems or adds new capabilities."
 > Link: https://csrc.nist.gov/glossary/term/patching
-
-## Related Terms
-- [process](process.md)
-- [software](software.md)
-- [firmware](firmware.md)
-- [negative-control-security](negative-control-security.md)

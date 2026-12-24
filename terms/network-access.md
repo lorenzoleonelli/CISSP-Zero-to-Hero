@@ -2,19 +2,13 @@
 term: network access
 slug: network-access
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-171r3), access to a system by a user (or a process
-  acting on behalf of a user) communicating through a network (e.g., local area network,
-  wide area network, the internet).
+summary: Access to a system by a user (or a process acting on behalf of a user) communicating
+  through a network (e.g., local area network, wide area network, the internet).
+summary_source: NIST CSRC (NIST SP 800-171r3)
 aliases: []
 related_terms:
-- access
-- backup
-- process
-- network
 - lan
-- internet
-- information-system
-- local-access
+- wan
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -73,11 +67,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/network_access
 
 ## Related Terms
-- [access](access.md)
-- [backup](backup.md)
-- [process](process.md)
-- [network](network.md)
 - [lan](lan.md)
-- [internet](internet.md)
-- [information-system](information-system.md)
-- [local-access](local-access.md)
+- [wan](wan.md)

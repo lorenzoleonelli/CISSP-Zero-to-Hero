@@ -2,15 +2,12 @@
 term: Reference Document
 slug: reference-document
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8278r1, NIST IR 8278Ar1), a document being compared
-  to a Focal Document, such as traditional documents, products, services, education
-  materials, and training.
+summary: A document being compared to a Focal Document, such as traditional documents,
+  products, services, education materials, and training.
+summary_source: NIST CSRC (NIST IR 8278r1, NIST IR 8278Ar1)
 aliases: []
 related_terms:
 - focal-document
-- education
-- training
-- cybersecurity
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -47,6 +44,3 @@ sources:
 
 ## Related Terms
 - [focal-document](focal-document.md)
-- [education](education.md)
-- [training](training.md)
-- [cybersecurity](cybersecurity.md)

@@ -2,14 +2,11 @@
 term: <em>Dictionary</em>
 slug: em-dictionary-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-90B), a dynamic-length data structure that stores
-  a collection of elements or values, where a unique label identifies each element.
-  The label can be any data type.
+summary: A dynamic-length data structure that stores a collection of elements or values,
+  where a unique label identifies each element. The label can be any data type.
+summary_source: NIST CSRC (NIST SP 800-90B)
 aliases: []
-related_terms:
-- collection
-- label
-- element
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,8 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-90B)
 > "A dynamic-length data structure that stores a collection of elements or values, where a unique label identifies each element. The label can be any data type."
 > Link: https://csrc.nist.gov/glossary/term/dictionary
-
-## Related Terms
-- [collection](collection.md)
-- [label](label.md)
-- [element](element.md)

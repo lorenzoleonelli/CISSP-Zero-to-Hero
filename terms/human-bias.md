@@ -2,11 +2,11 @@
 term: human bias
 slug: human-bias
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-226), a form of bias that results from failures
-  in the heuristics humans use to make decisions.
+summary: A form of bias that results from failures in the heuristics humans use to
+  make decisions.
+summary_source: NIST CSRC (NIST SP 800-226)
 aliases: []
-related_terms:
-- results
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-226)
 > "A form of bias that results from failures in the heuristics humans use to make decisions."
 > Link: https://csrc.nist.gov/glossary/term/human_bias
-
-## Related Terms
-- [results](results.md)

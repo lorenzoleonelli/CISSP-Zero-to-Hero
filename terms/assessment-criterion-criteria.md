@@ -2,17 +2,17 @@
 term: Assessment Criterion/Criteria
 slug: assessment-criterion-criteria
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8011 Vol. 1), a rule (or rules) of logic to allow the
-  automated or manual detection of defects. Typically, the assessment criterion in
-  ISCM defines what in the desired state specification is compared to what in the
-  actual state and the conditions that indicate a defect.
+summary: A rule (or rules) of logic to allow the automated or manual detection of
+  defects. Typically, the assessment criterion in ISCM defines what in the desired
+  state specification is compared to what in the actual state and the conditions that
+  indicate a defect.
+summary_source: NIST CSRC (NISTIR 8011 Vol. 1)
 aliases: []
 related_terms:
-- key-transport-automated
 - detection
-- desired-state-specification
+- desired-state
 - actual-state
-- defect
+- information-security-continuous-monitoring-iscm
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,8 +26,7 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/assessment_criterion
 
 ## Related Terms
-- [key-transport-automated](key-transport-automated.md)
 - [detection](detection.md)
-- [desired-state-specification](desired-state-specification.md)
+- [desired-state](desired-state.md)
 - [actual-state](actual-state.md)
-- [defect](defect.md)
+- [information-security-continuous-monitoring-iscm](information-security-continuous-monitoring-iscm.md)

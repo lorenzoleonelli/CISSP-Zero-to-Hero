@@ -2,13 +2,13 @@
 term: EDR vs MDR vs XDR
 slug: edr-vs-mdr-vs-xdr
 manual_locked: false
-summary: Per Huntress, learn the differences between endpoint detection and response
-  (EDR), managed detection and response (MDR) and extended detection and response
-  (XDR).
+summary: Learn the differences between endpoint detection and response (EDR), managed
+  detection and response (MDR) and extended detection and response (XDR).
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - endpoint-detection-and-response-edr
-- managed-detection-and-response-mdr
+- managed-detection-and-response
 - extended-detection-and-response-xdr
 review_status: sourced_draft
 review_reasons: []
@@ -24,5 +24,5 @@ sources:
 
 ## Related Terms
 - [endpoint-detection-and-response-edr](endpoint-detection-and-response-edr.md)
-- [managed-detection-and-response-mdr](managed-detection-and-response-mdr.md)
+- [managed-detection-and-response](managed-detection-and-response.md)
 - [extended-detection-and-response-xdr](extended-detection-and-response-xdr.md)

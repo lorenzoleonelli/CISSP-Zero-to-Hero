@@ -2,15 +2,13 @@
 term: cryptographic system survey
 slug: cryptographic-system-survey
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), management technique in
-  which actual holders of a cryptographic system express opinions on the system's
-  suitability and provide usage information for technical evaluations.
+summary: Management technique in which actual holders of a cryptographic system express
+  opinions on the system's suitability and provide usage information for technical
+  evaluations.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
-- technique
 - cryptographic-system
-- backup
-- information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +22,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_system_survey
 
 ## Related Terms
-- [technique](technique.md)
 - [cryptographic-system](cryptographic-system.md)
-- [backup](backup.md)
-- [information](information.md)

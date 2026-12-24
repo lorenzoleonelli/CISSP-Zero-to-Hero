@@ -2,16 +2,15 @@
 term: <em>Z</em>
 slug: em-z-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56A Rev. 2), a shared secret (represented as a
-  byte string) that is used to derive secret keying material using a key derivation
-  method.
+summary: A shared secret (represented as a byte string) that is used to derive secret
+  keying material using a key derivation method.
+summary_source: NIST CSRC (NIST SP 800-56A Rev. 2)
 aliases: []
 related_terms:
 - shared-secret
 - byte-string
 - secret-keying-material
 - key-derivation
-- key-derivation-method
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -44,4 +43,3 @@ sources:
 - [byte-string](byte-string.md)
 - [secret-keying-material](secret-keying-material.md)
 - [key-derivation](key-derivation.md)
-- [key-derivation-method](key-derivation-method.md)

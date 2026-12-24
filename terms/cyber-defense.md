@@ -2,18 +2,12 @@
 term: Cyber-Defense
 slug: cyber-defense
 manual_locked: false
-summary: Per CISA, refers to the practices, strategies, and technologies employed
-  to protect computer systems, networks, and data from cyber threats and unauthorized
-  access.
+summary: Refers to the practices, strategies, and technologies employed to protect
+  computer systems, networks, and data from cyber threats and unauthorized access.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- computer
-- cyber
 - unauthorized-access
-- activity
-- monitoring
-- detection
-- response
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -35,10 +29,4 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [computer](computer.md)
-- [cyber](cyber.md)
 - [unauthorized-access](unauthorized-access.md)
-- [activity](activity.md)
-- [monitoring](monitoring.md)
-- [detection](detection.md)
-- [response](response.md)

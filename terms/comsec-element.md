@@ -2,16 +2,15 @@
 term: COMSEC element
 slug: comsec-element
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2015), removable item of COMSEC equipment, assembly,
-  or subassembly; normally consisting of a single piece or group of replaceable parts.
-  Rationale: The term falls under the broader term “COMSEC material”.'
+summary: 'Removable item of COMSEC equipment, assembly, or subassembly; normally consisting
+  of a single piece or group of replaceable parts. Rationale: The term falls under
+  the broader term “COMSEC material”.'
+summary_source: NIST CSRC (CNSSI 4009-2015)
 aliases: []
 related_terms:
 - comsec-equipment
-- assembly
-- group
-- rationale
 - comsec-material
+- administrative-incident-comsec
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,7 +25,5 @@ sources:
 
 ## Related Terms
 - [comsec-equipment](comsec-equipment.md)
-- [assembly](assembly.md)
-- [group](group.md)
-- [rationale](rationale.md)
 - [comsec-material](comsec-material.md)
+- [administrative-incident-comsec](administrative-incident-comsec.md)

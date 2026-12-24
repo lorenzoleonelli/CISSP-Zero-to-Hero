@@ -2,11 +2,10 @@
 term: process outcome
 slug: process-outcome
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1), observable result
-  of the successful achievement of the process purpose.
+summary: Observable result of the successful achievement of the process purpose.
+summary_source: NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
 aliases: []
 related_terms:
-- observable
 - process-purpose
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/process_outcome
 
 ## Related Terms
-- [observable](observable.md)
 - [process-purpose](process-purpose.md)

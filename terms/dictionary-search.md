@@ -2,15 +2,15 @@
 term: Dictionary Search
 slug: dictionary-search
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7697), the process of determining which identifier
-  names within a CPE dictionary are members of a source name that represents a set
-  of products.
+summary: The process of determining which identifier names within a CPE dictionary
+  are members of a source name that represents a set of products.
+summary_source: NIST CSRC (NISTIR 7697)
 aliases: []
 related_terms:
-- process
 - identifier
 - cpe-dictionary
 - source-name
+- common-platform-enumeration-cpe
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +24,7 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/dictionary_search
 
 ## Related Terms
-- [process](process.md)
 - [identifier](identifier.md)
 - [cpe-dictionary](cpe-dictionary.md)
 - [source-name](source-name.md)
+- [common-platform-enumeration-cpe](common-platform-enumeration-cpe.md)

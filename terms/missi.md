@@ -2,17 +2,18 @@
 term: MISSI
 slug: missi
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Other / Non-security term), multilevel Information System
-  Security Initiative, an NSA program to encourage development of interoperable, modular
-  products for constructing secure network information systems in support of a wide
-  variety of U.S. Government missions. (See: MSP, SP3, SP4.).'
+summary: 'Multilevel Information System Security Initiative, an NSA program to encourage
+  development of interoperable, modular products for constructing secure network information
+  systems in support of a wide variety of U.S. Government missions. (See: MSP, SP3,
+  SP4.)'
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases: []
 related_terms:
-- negative-control-security
+- message-security-protocol-msp
+- security-protocol-3-sp3
+- security-protocol-4-sp4
 - information-system
-- network
-- information
-- support
+- national-security-agency-nsa
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,8 +27,8 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
+- [message-security-protocol-msp](message-security-protocol-msp.md)
+- [security-protocol-3-sp3](security-protocol-3-sp3.md)
+- [security-protocol-4-sp4](security-protocol-4-sp4.md)
 - [information-system](information-system.md)
-- [network](network.md)
-- [information](information.md)
-- [support](support.md)
+- [national-security-agency-nsa](national-security-agency-nsa.md)

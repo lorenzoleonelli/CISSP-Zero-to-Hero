@@ -2,18 +2,11 @@
 term: Octet
 slug: octet
 manual_locked: false
-summary: 'Per SANS, a sequence of eight bits. An octet is an eight-bit byte. Per NIST
-  CSRC (NIST SP 800-38C), a string of eight bits. Per IETF RFC 4949 (Informational
-  / Cross-reference), a data unit of eight bits. (Compare: byte.) Usage: This term
-  is used in networking (especially in OSI standards) in preference to "byte", because
-  some systems use "byte" for data storage units of a size other than eight bits.'
+summary: A sequence of eight bits. An octet is an eight-bit byte.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - byte
-- sequence
-- string
-- reference
-- group
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -52,12 +45,10 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/octet
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "A data unit of eight bits. (Compare: byte.) Usage: This term is used in networking (especially in OSI standards) in preference to "byte", because some systems use "byte" for data storage units of a size other than eight bits."
+> A data unit of eight bits. (Compare: byte.)
+>
+> Usage: This term is used in networking (especially in OSI standards) in preference to "byte", because some systems use "byte" for data storage units of a size other than eight bits.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [byte](byte.md)
-- [sequence](sequence.md)
-- [string](string.md)
-- [reference](reference.md)
-- [group](group.md)

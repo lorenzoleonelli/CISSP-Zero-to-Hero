@@ -2,13 +2,13 @@
 term: Traffic Light Protocol
 slug: traffic-light-protocol
 manual_locked: false
-summary: Per CISA, a set of designations employing four colors (RED, AMBER, GREEN,
-  and WHITE) used to ensure that sensitive information is shared with the correct
-  audience.
+summary: A set of designations employing four colors (RED, AMBER, GREEN, and WHITE)
+  used to ensure that sensitive information is shared with the correct audience.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - sensitive-information
-- audience
+- red
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,4 +23,4 @@ sources:
 
 ## Related Terms
 - [sensitive-information](sensitive-information.md)
-- [audience](audience.md)
+- [red](red.md)

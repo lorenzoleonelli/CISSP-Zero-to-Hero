@@ -2,12 +2,10 @@
 term: device onboarder
 slug: device-onboarder
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8350), the person or a proxy that is performing onboarding.
+summary: The person or a proxy that is performing onboarding.
+summary_source: NIST CSRC (NIST IR 8350)
 aliases: []
-related_terms:
-- person
-- proxy
-- onboarding
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,8 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST IR 8350)
 > "The person or a proxy that is performing onboarding."
 > Link: https://csrc.nist.gov/glossary/term/device_onboarder
-
-## Related Terms
-- [person](person.md)
-- [proxy](proxy.md)
-- [onboarding](onboarding.md)

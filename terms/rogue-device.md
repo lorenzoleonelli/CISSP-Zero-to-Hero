@@ -2,10 +2,10 @@
 term: Rogue Device
 slug: rogue-device
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-115), an unauthorized node on a network.
+summary: An unauthorized node on a network.
+summary_source: NIST CSRC (NIST SP 800-115)
 aliases: []
-related_terms:
-- network
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -17,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-115)
 > "An unauthorized node on a network."
 > Link: https://csrc.nist.gov/glossary/term/rogue_device
-
-## Related Terms
-- [network](network.md)

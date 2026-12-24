@@ -2,20 +2,15 @@
 term: biometric reference
 slug: biometric-reference
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), one or more stored biometric
-  samples, templates, or models attributed to an individual and used as the object
-  of biometric comparison in a database, such as a facial image stored digitally on
-  a passport, fingerprint minutiae template on a National ID card, or Gaussian Mixture
-  Model for speaker recognition.
+summary: One or more stored biometric samples, templates, or models attributed to
+  an individual and used as the object of biometric comparison in a database, such
+  as a facial image stored digitally on a passport, fingerprint minutiae template
+  on a National ID card, or Gaussian Mixture Model for speaker recognition.
+summary_source: NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
 aliases: []
 related_terms:
 - biometric
-- individual
-- object
-- comparison
-- image
 - fingerprint
-- model
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,9 +25,4 @@ sources:
 
 ## Related Terms
 - [biometric](biometric.md)
-- [individual](individual.md)
-- [object](object.md)
-- [comparison](comparison.md)
-- [image](image.md)
 - [fingerprint](fingerprint.md)
-- [model](model.md)

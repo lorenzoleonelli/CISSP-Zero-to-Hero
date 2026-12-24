@@ -2,15 +2,14 @@
 term: application interconnection
 slug: application-interconnection
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-47 Rev. 1), a logical communications link between
-  two or more applications operated by different organizations or within the same
-  organization but within different authorization boundaries used to exchange information
-  or provide information services (e.g., authentication, logging).
+summary: A logical communications link between two or more applications operated by
+  different organizations or within the same organization but within different authorization
+  boundaries used to exchange information or provide information services (e.g., authentication,
+  logging).
+summary_source: NIST CSRC (NIST SP 800-47 Rev. 1)
 aliases: []
 related_terms:
-- communications
 - authorization
-- information
 - authentication
 review_status: sourced_draft
 review_reasons: []
@@ -25,7 +24,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/application_interconnection
 
 ## Related Terms
-- [communications](communications.md)
 - [authorization](authorization.md)
-- [information](information.md)
 - [authentication](authentication.md)

@@ -2,13 +2,11 @@
 term: Benchmark Producer
 slug: benchmark-producer
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7275 Rev. 4), a product that generates XCCDF benchmark
-  documents.
+summary: A product that generates XCCDF benchmark documents.
+summary_source: NIST CSRC (NISTIR 7275 Rev. 4)
 aliases: []
 related_terms:
-- product
 - extensible-configuration-checklist-description-format-xccdf
-- benchmark
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/benchmark_producer
 
 ## Related Terms
-- [product](product.md)
 - [extensible-configuration-checklist-description-format-xccdf](extensible-configuration-checklist-description-format-xccdf.md)
-- [benchmark](benchmark.md)

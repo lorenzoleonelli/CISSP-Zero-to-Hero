@@ -2,21 +2,19 @@
 term: Geolocation Internet Protocol (GeoIP)
 slug: geolocation-internet-protocol-geoip
 manual_locked: false
-summary: Per CISA, a method of determining the geographic location of a device based
-  on its IP address. GeoIP is used for threat detection, fraud prevention, access
-  control, and monitoring suspicious login activity.
+summary: A method of determining the geographic location of a device based on its
+  IP address. GeoIP is used for threat detection, fraud prevention, access control,
+  and monitoring suspicious login activity.
+summary_source: CISA Glossary
 aliases:
 - Geolocation Internet Protocol
 - GeoIP
 related_terms:
-- device
 - ip-address
 - threat
 - detection
 - fraud-prevention
-- access-control
-- monitoring
-- login
+- ac
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,11 +28,8 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [device](device.md)
 - [ip-address](ip-address.md)
 - [threat](threat.md)
 - [detection](detection.md)
 - [fraud-prevention](fraud-prevention.md)
-- [access-control](access-control.md)
-- [monitoring](monitoring.md)
-- [login](login.md)
+- [ac](ac.md)

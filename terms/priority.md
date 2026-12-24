@@ -2,18 +2,13 @@
 term: priority
 slug: priority
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), /information system/
-  Precedence for processing an event or data object, determined by security importance
-  or other factors. (See: precedence.).'
+summary: '/information system/ Precedence for processing an event or data object,
+  determined by security importance or other factors. (See: precedence.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - precedence
-- reference
 - information-system
-- processing
-- event
-- object
-- negative-control-security
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,9 +23,4 @@ sources:
 
 ## Related Terms
 - [precedence](precedence.md)
-- [reference](reference.md)
 - [information-system](information-system.md)
-- [processing](processing.md)
-- [event](event.md)
-- [object](object.md)
-- [negative-control-security](negative-control-security.md)

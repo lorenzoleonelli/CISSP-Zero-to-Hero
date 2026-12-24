@@ -2,13 +2,12 @@
 term: Small Computer System Interface
 slug: small-computer-system-interface
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-88 Rev. 1), a magnetic media interface specification.
-  Small Computer System Interface.
-aliases: []
+summary: A magnetic media interface specification. Small Computer System Interface.
+summary_source: NIST CSRC (NIST SP 800-88 Rev. 1)
+aliases:
+- SCSI
 related_terms:
-- media
-- interface
-- specification
+- scsi
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/small_computer_system_interface
 
 ## Related Terms
-- [media](media.md)
-- [interface](interface.md)
-- [specification](specification.md)
+- [scsi](scsi.md)

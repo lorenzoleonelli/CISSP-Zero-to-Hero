@@ -2,11 +2,10 @@
 term: Component specification
 slug: component-specification
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2), one of the
-  individual specifications that comprises SCAP.
+summary: One of the individual specifications that comprises SCAP.
+summary_source: NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2)
 aliases: []
-related_terms:
-- individual
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2)
 > "One of the individual specifications that comprises SCAP."
 > Link: https://csrc.nist.gov/glossary/term/component_specification
-
-## Related Terms
-- [individual](individual.md)

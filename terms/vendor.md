@@ -2,11 +2,10 @@
 term: Vendor
 slug: vendor
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 4734), a commercial supplier of software or hardware.
+summary: A commercial supplier of software or hardware.
+summary_source: NIST CSRC (NISTIR 4734)
 aliases: []
 related_terms:
-- supplier
-- software
 - hardware
 review_status: sourced_draft
 review_reasons: []
@@ -21,6 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/vendor
 
 ## Related Terms
-- [supplier](supplier.md)
-- [software](software.md)
 - [hardware](hardware.md)

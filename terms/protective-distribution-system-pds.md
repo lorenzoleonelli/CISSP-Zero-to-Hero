@@ -2,17 +2,15 @@
 term: protective distribution system (PDS)
 slug: protective-distribution-system-pds
 manual_locked: false
-summary: Per IETF RFC 4949 (Normative / Defined term), a wireline or fiber-optic communication
-  system used to transmit cleartext classified information through an area of lesser
-  classification or control. [N7003].
+summary: A wireline or fiber-optic communication system used to transmit cleartext
+  classified information through an area of lesser classification or control. [N7003]
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases:
 - protective distribution system
 - PDS
 related_terms:
-- backup
 - cleartext
 - classified
-- information
 - classification
 review_status: sourced_draft
 review_reasons: []
@@ -27,8 +25,6 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [backup](backup.md)
 - [cleartext](cleartext.md)
 - [classified](classified.md)
-- [information](information.md)
 - [classification](classification.md)

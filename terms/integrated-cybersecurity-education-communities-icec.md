@@ -2,17 +2,15 @@
 term: Integrated Cybersecurity Education Communities (ICEC)
 slug: integrated-cybersecurity-education-communities-icec
 manual_locked: false
-summary: Per CISA, a collaborative framework that embeds cybersecurity training, awareness,
+summary: A collaborative framework that embeds cybersecurity training, awareness,
   and workforce development across multiple academic levels, technical and non-technical
   disciplines, and public-private partnerships.
+summary_source: CISA Glossary
 aliases:
 - Integrated Cybersecurity Education Communities
 - ICEC
 related_terms:
 - cybersecurity
-- training
-- awareness
-- public
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,6 +25,3 @@ sources:
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [training](training.md)
-- [awareness](awareness.md)
-- [public](public.md)

@@ -2,8 +2,9 @@
 term: Prime number
 slug: prime-number
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2), an integer greater than 1 that has
-  no positive integer factors other than 1 and itself.
+summary: An integer greater than 1 that has no positive integer factors other than
+  1 and itself.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2)
 aliases: []
 related_terms: []
 review_status: needs_review

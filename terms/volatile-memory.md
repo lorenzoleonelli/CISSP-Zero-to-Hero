@@ -2,9 +2,10 @@
 term: Volatile Memory
 slug: volatile-memory
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72), memory that loses
-  its content when power is turned off or lost.
-aliases: []
+summary: Memory that loses its content when power is turned off or lost.
+summary_source: NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72)
+aliases:
+- VM
 related_terms: []
 review_status: sourced_draft
 review_reasons: []

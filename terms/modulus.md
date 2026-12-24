@@ -2,13 +2,14 @@
 term: modulus
 slug: modulus
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), the defining constant
-  in modular arithmetic, and usually a part of the public key in asymmetric cryptography
-  that is based on modular arithmetic. (See: Diffie-Hellman-Merkle, RSA.).'
+summary: 'The defining constant in modular arithmetic, and usually a part of the public
+  key in asymmetric cryptography that is based on modular arithmetic. (See: Diffie-Hellman-Merkle,
+  RSA.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - diffie-hellman-merkle
-- reference
+- rivest-shamir-adleman-rsa
 - public-key
 - asymmetric-cryptography
 review_status: sourced_draft
@@ -25,6 +26,6 @@ sources:
 
 ## Related Terms
 - [diffie-hellman-merkle](diffie-hellman-merkle.md)
-- [reference](reference.md)
+- [rivest-shamir-adleman-rsa](rivest-shamir-adleman-rsa.md)
 - [public-key](public-key.md)
 - [asymmetric-cryptography](asymmetric-cryptography.md)

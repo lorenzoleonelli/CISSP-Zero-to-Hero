@@ -2,22 +2,14 @@
 term: controlled interface
 slug: controlled-interface
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-137, NIST SP 800-37 Rev. 1,
-  NIST SP 800-53 Rev. 4), a boundary with a set of mechanisms that enforces the security
-  policies and controls the flow of information between interconnected information
-  systems. Per IETF RFC 4949 (Informational / Cross-reference), a mechanism that facilitates
-  the adjudication of the different security policies of interconnected systems. (See:
-  domain, guard.).'
+summary: A boundary with a set of mechanisms that enforces the security policies and
+  controls the flow of information between interconnected information systems.
+summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-137, NIST SP 800-37 Rev. 1,
+  NIST SP 800-53 Rev. 4)
 aliases: []
 related_terms:
 - domain
 - guard
-- boundary
-- mechanisms
-- negative-control-security
-- controls
-- information
-- reference
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -49,9 +41,3 @@ sources:
 ## Related Terms
 - [domain](domain.md)
 - [guard](guard.md)
-- [boundary](boundary.md)
-- [mechanisms](mechanisms.md)
-- [negative-control-security](negative-control-security.md)
-- [controls](controls.md)
-- [information](information.md)
-- [reference](reference.md)

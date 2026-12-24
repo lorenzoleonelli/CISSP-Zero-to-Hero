@@ -2,15 +2,12 @@
 term: Tier I Checklist
 slug: tier-i-checklist
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7511 Rev. 4), a checklist in the National Checklist
-  Repository that is prose-based, such as narrative descriptions of how a person can
-  manually alter a product’s configuration.
+summary: A checklist in the National Checklist Repository that is prose-based, such
+  as narrative descriptions of how a person can manually alter a product’s configuration.
+summary_source: NIST CSRC (NISTIR 7511 Rev. 4)
 aliases: []
 related_terms:
-- checklist
 - repository
-- person
-- product
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/tier_i_checklist
 
 ## Related Terms
-- [checklist](checklist.md)
 - [repository](repository.md)
-- [person](person.md)
-- [product](product.md)

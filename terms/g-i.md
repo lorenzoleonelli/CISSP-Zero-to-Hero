@@ -2,11 +2,11 @@
 term: G-I
 slug: g-i
 manual_locked: false
-summary: Per SANS, gateway A network point that acts as an entrance to another network.
+summary: Gateway A network point that acts as an entrance to another network.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - gateway
-- network
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,4 +21,3 @@ sources:
 
 ## Related Terms
 - [gateway](gateway.md)
-- [network](network.md)

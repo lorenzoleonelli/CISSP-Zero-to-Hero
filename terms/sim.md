@@ -2,13 +2,16 @@
 term: SIM
 slug: sim
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7250, NISTIR 7387), a smart card chip specialized for
-  use in GSM equipment.
+summary: A smart card chip specialized for use in GSM equipment.
+summary_source: NIST CSRC (NISTIR 7250, NISTIR 7387)
 aliases:
-- Subscriber Identity Module (SIM)
+- Security Information Management
+- Subsciber Identity Module
 - Subscriber Identity Module
+- Subscriber Identity Module (SIM)
 related_terms:
 - smart-card
+- global-system-for-mobile-communications-gsm
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -31,3 +34,4 @@ sources:
 
 ## Related Terms
 - [smart-card](smart-card.md)
+- [global-system-for-mobile-communications-gsm](global-system-for-mobile-communications-gsm.md)

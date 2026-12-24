@@ -2,8 +2,8 @@
 term: information system component inventory
 slug: information-system-component-inventory
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-128, NIST SP 800-128), a descriptive record of
-  components within an information system.
+summary: A descriptive record of components within an information system.
+summary_source: NIST CSRC (NIST SP 800-128, NIST SP 800-128)
 aliases: []
 related_terms:
 - information-system

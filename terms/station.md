@@ -2,12 +2,12 @@
 term: Station
 slug: station
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-48 Rev. 1), a client device in a wireless network.
-aliases: []
+summary: A client device in a wireless network.
+summary_source: NIST CSRC (NIST SP 800-48 Rev. 1)
+aliases:
+- STA
 related_terms:
 - client
-- device
-- network
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,5 +22,3 @@ sources:
 
 ## Related Terms
 - [client](client.md)
-- [device](device.md)
-- [network](network.md)

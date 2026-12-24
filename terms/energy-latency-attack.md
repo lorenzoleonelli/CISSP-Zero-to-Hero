@@ -2,16 +2,14 @@
 term: energy-latency attack
 slug: energy-latency-attack
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), an attack that exploits the performance
-  dependency on hardware and model optimizations to negate the effects of hardware
-  optimizations, increase computational latency, increase hardware temperature, and
-  massively increase the amount of energy consumed.
+summary: An attack that exploits the performance dependency on hardware and model
+  optimizations to negate the effects of hardware optimizations, increase computational
+  latency, increase hardware temperature, and massively increase the amount of energy
+  consumed.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
-- attack
 - hardware
-- model
-- latency
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,7 +23,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/energy_latency_attack
 
 ## Related Terms
-- [attack](attack.md)
 - [hardware](hardware.md)
-- [model](model.md)
-- [latency](latency.md)

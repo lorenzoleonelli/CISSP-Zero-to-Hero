@@ -2,8 +2,9 @@
 term: Tuple Density
 slug: tuple-density
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7878), sum of t and the fraction of the covered (t+1)-tuples
-  out of all possible (t+1)-tuples.
+summary: Sum of t and the fraction of the covered (t+1)-tuples out of all possible
+  (t+1)-tuples.
+summary_source: NIST CSRC (NISTIR 7878)
 aliases: []
 related_terms: []
 review_status: sourced_draft

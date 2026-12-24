@@ -2,30 +2,12 @@
 term: Cloud Computing
 slug: cloud-computing
 manual_locked: false
-summary: Per SANS, utilization of remote servers in the data-center of a cloud provider
-  to store, manage, and process your data instead of using local computer systems.
-  Per CISA, cloud computing is the on-demand delivery of IT resources - including
-  servers, storage, databases, and software - over the internet with pay-as-you-go
-  pricing. Instead of buying and maintaining physical data centers, users access technology
-  services on an as-needed basis from providers. It offers high scalability, flexibility,
-  and cost efficiency, allowing organizations to reduce IT overhead. Per NIST CSRC
-  (CNSSI 4009-2015, NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D, NIST IR
-  8401), a model for enabling ubiquitous, convenient, on-demand network access to
-  a shared pool of configurable computing resources (e.g., networks, servers, storage,
-  applications, and services) that can be rapidly provisioned and released with minimal
-  management effort or service provider interaction. Per Huntress, cloud computing
-  provides online access to shared pools of configurable computing resources like
-  servers, storage, applications, and services.
+summary: Utilization of remote servers in the data-center of a cloud provider to store,
+  manage, and process your data instead of using local computer systems.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - cloud-provider
-- process
-- computer
-- software
-- internet
-- access
-- scalability
-- model
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -70,10 +52,3 @@ sources:
 
 ## Related Terms
 - [cloud-provider](cloud-provider.md)
-- [process](process.md)
-- [computer](computer.md)
-- [software](software.md)
-- [internet](internet.md)
-- [access](access.md)
-- [scalability](scalability.md)
-- [model](model.md)

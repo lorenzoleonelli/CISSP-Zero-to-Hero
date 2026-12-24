@@ -2,13 +2,11 @@
 term: <em>T</em>
 slug: em-t-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38B), the MAC.
+summary: The MAC.
+summary_source: NIST CSRC (NIST SP 800-38B)
 aliases: []
 related_terms:
-- variable
-- authentication-tag
-- octet-length
-- bit-length
+- mandatory-access-control-mac
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -51,7 +49,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/t
 
 ## Related Terms
-- [variable](variable.md)
-- [authentication-tag](authentication-tag.md)
-- [octet-length](octet-length.md)
-- [bit-length](bit-length.md)
+- [mandatory-access-control-mac](mandatory-access-control-mac.md)

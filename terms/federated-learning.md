@@ -2,17 +2,13 @@
 term: federated learning
 slug: federated-learning
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), a type of machine learning in which a
-  model is trained in a decentral­ized fashion using multiple data sources without
-  pooling or combining the data in any centralized location. Federated learning allows
-  entities or devices to collabo­ratively train a global model by exchanging model
-  updates without directly sharing the data that each entity controls.
+summary: A type of machine learning in which a model is trained in a decentral­ized
+  fashion using multiple data sources without pooling or combining the data in any
+  centralized location.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
 - machine-learning
-- model
-- entity
-- controls
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,6 +23,3 @@ sources:
 
 ## Related Terms
 - [machine-learning](machine-learning.md)
-- [model](model.md)
-- [entity](entity.md)
-- [controls](controls.md)

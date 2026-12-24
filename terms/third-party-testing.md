@@ -2,17 +2,12 @@
 term: Third-party testing
 slug: third-party-testing
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), independent testing by an organization that
-  was not involved in the design and implementation of the object being tested (e.g.,
-  a system or device) and is not intended as the eventual user of that object.
+summary: Independent testing by an organization that was not involved in the design
+  and implementation of the object being tested (e.g., a system or device) and is
+  not intended as the eventual user of that object.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
-related_terms:
-- testing
-- design
-- implementation
-- object
-- backup
-- device
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,11 +19,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "Independent testing by an organization that was not involved in the design and implementation of the object being tested (e.g., a system or device) and is not intended as the eventual user of that object."
 > Link: https://csrc.nist.gov/glossary/term/third_party_testing
-
-## Related Terms
-- [testing](testing.md)
-- [design](design.md)
-- [implementation](implementation.md)
-- [object](object.md)
-- [backup](backup.md)
-- [device](device.md)

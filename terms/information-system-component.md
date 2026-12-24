@@ -2,28 +2,27 @@
 term: information system component
 slug: information-system-component
 manual_locked: false
-summary: Per NIST CSRC (FIPS 201-3), an element of a large system—such as an identity
-  card, issuer, card reader, or identity verification support—within the PIV system.
-aliases: []
+summary: An element of a large system—such as an identity card, issuer, card reader,
+  or identity verification support—within the PIV system.
+summary_source: NIST CSRC (FIPS 201-3)
+aliases:
+- Component
+- information technology product
+- ISC
 related_terms:
-- element
-- backup
+- information-system-boundary
+- system-component
 - identity
 - issuer
-- card-reader
+- card-interface-device
 - identity-verification
-- support
-- information-system
+- derived-personal-identity-verification-piv
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (FIPS 201-3)
-  url: https://csrc.nist.gov/glossary/term/information_system_component
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-137, NIST SP 800-161, NIST SP 800-30 Rev. 1, NIST SP
-    800-37 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4)
   url: https://csrc.nist.gov/glossary/term/information_system_component
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4)
@@ -65,10 +64,6 @@ sources:
 
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
 > "An element of a large system—such as an identity card, issuer, card reader, or identity verification support—within the PIV system."
-> Link: https://csrc.nist.gov/glossary/term/information_system_component
-
-### NIST CSRC — NIST CSRC (NIST SP 800-137, NIST SP 800-161, NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4)
-> "All components of an information system to be authorized for operation by an authorizing official and excludes separately authorized systems, to which the information system is connected."
 > Link: https://csrc.nist.gov/glossary/term/information_system_component
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4)
@@ -120,11 +115,10 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/information_system_component
 
 ## Related Terms
-- [element](element.md)
-- [backup](backup.md)
+- [information-system-boundary](information-system-boundary.md)
+- [system-component](system-component.md)
 - [identity](identity.md)
 - [issuer](issuer.md)
-- [card-reader](card-reader.md)
+- [card-interface-device](card-interface-device.md)
 - [identity-verification](identity-verification.md)
-- [support](support.md)
-- [information-system](information-system.md)
+- [derived-personal-identity-verification-piv](derived-personal-identity-verification-piv.md)

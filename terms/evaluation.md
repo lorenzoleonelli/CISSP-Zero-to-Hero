@@ -2,18 +2,18 @@
 term: evaluation
 slug: evaluation
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), assessment of an information
-  system against defined security criteria (for example, against the TCSEC or against
-  a profile based on the Common Criteria). (Compare: certification.).'
+summary: 'Assessment of an information system against defined security criteria (for
+  example, against the TCSEC or against a profile based on the Common Criteria). (Compare:
+  certification.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - certification
-- reference
 - information-system
 - security-criteria
-- tcsec
 - profile
-- common-criteria
+- cc
+- tcsec
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,9 +28,8 @@ sources:
 
 ## Related Terms
 - [certification](certification.md)
-- [reference](reference.md)
 - [information-system](information-system.md)
 - [security-criteria](security-criteria.md)
-- [tcsec](tcsec.md)
 - [profile](profile.md)
-- [common-criteria](common-criteria.md)
+- [cc](cc.md)
+- [tcsec](tcsec.md)

@@ -2,11 +2,11 @@
 term: DLL Hijacking
 slug: dll-hijacking
 manual_locked: false
-summary: Per Huntress, dLL hijacking is a classic technique for exploiting how Windows
-  applications search for and load Dynamic Link Library (DLL) files.
+summary: DLL hijacking is a classic technique for exploiting how Windows applications
+  search for and load Dynamic Link Library (DLL) files.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
-- technique
 - dynamic-link-library
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +21,4 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [technique](technique.md)
 - [dynamic-link-library](dynamic-link-library.md)

@@ -2,19 +2,17 @@
 term: Spillage
 slug: spillage
 manual_locked: false
-summary: Per CISA, a security incident where sensitive, proprietary, or classified
-  information is transferred onto an information system, network, or environment that
-  is not authorized to store or process it.
+summary: A security incident where sensitive, proprietary, or classified information
+  is transferred onto an information system, network, or environment that is not authorized
+  to store or process it.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - security-incident
 - sensitive
 - proprietary
 - classified
-- information
 - information-system
-- network
-- environment
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -32,7 +30,4 @@ sources:
 - [sensitive](sensitive.md)
 - [proprietary](proprietary.md)
 - [classified](classified.md)
-- [information](information.md)
 - [information-system](information-system.md)
-- [network](network.md)
-- [environment](environment.md)

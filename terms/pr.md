@@ -2,12 +2,14 @@
 term: PR
 slug: pr
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-37 Rev. 2), develop and implement the appropriate
-  safeguards to ensure delivery of critical infrastructure services.
-aliases: []
+summary: Develop and implement the appropriate safeguards to ensure delivery of critical
+  infrastructure services.
+summary_source: NIST CSRC (NIST SP 800-37 Rev. 2)
+aliases:
+- Protect
+- protect (CSF function)
 related_terms:
-- safeguards
-- critical-infrastructure
+- ci
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,5 +23,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/pr
 
 ## Related Terms
-- [safeguards](safeguards.md)
-- [critical-infrastructure](critical-infrastructure.md)
+- [ci](ci.md)

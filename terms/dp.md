@@ -2,19 +2,15 @@
 term: DP
 slug: dp
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-188), a rigorous mathematical definition of disclosure
-  that considers the risk that an individual's confidential data may be learned as
-  a result of a mathematical analysis based on that data being made publicly available.
-aliases: []
+summary: A rigorous mathematical definition of disclosure that considers the risk
+  that an individual's confidential data may be learned as a result of a mathematical
+  analysis based on that data being made publicly available.
+summary_source: NIST CSRC (NIST SP 800-188)
+aliases:
+- differential privacy
+- digital policy
 related_terms:
 - disclosure
-- individual
-- analysis
-- privacy
-- individuals
-- consequence
-- collection
-- release
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -44,10 +40,3 @@ sources:
 
 ## Related Terms
 - [disclosure](disclosure.md)
-- [individual](individual.md)
-- [analysis](analysis.md)
-- [privacy](privacy.md)
-- [individuals](individuals.md)
-- [consequence](consequence.md)
-- [collection](collection.md)
-- [release](release.md)

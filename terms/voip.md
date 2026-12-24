@@ -2,16 +2,13 @@
 term: VoIP
 slug: voip
 manual_locked: false
-summary: Per Huntress, voIP (Voice over Internet Protocol) is a technology that enables
-  voice calls and communications to be transmitted over the internet instead of traditional
-  phone lines by converting voice into digital data sent via internet protocols.
+summary: VoIP (Voice over Internet Protocol) is a technology that enables voice calls
+  and communications to be transmitted over the internet instead of traditional phone
+  lines by converting voice into digital data sent via internet protocols.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - internet-protocol-ip
-- communications
-- internet
-- network
-- backup
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,7 +31,3 @@ sources:
 
 ## Related Terms
 - [internet-protocol-ip](internet-protocol-ip.md)
-- [communications](communications.md)
-- [internet](internet.md)
-- [network](network.md)
-- [backup](backup.md)

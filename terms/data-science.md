@@ -2,13 +2,12 @@
 term: data science
 slug: data-science
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-218A), the field that combines domain expertise,
-  programming skills, and knowledge of mathematics and statistics to extract meaningful
-  insights from data.
+summary: The field that combines domain expertise, programming skills, and knowledge
+  of mathematics and statistics to extract meaningful insights from data.
+summary_source: NIST CSRC (NIST SP 800-218A)
 aliases: []
 related_terms:
 - domain
-- knowledge
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,4 +22,3 @@ sources:
 
 ## Related Terms
 - [domain](domain.md)
-- [knowledge](knowledge.md)

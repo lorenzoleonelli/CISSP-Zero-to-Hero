@@ -2,11 +2,11 @@
 term: KTS-OAEP-basic
 slug: kts-oaep-basic
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1), the basic
-  form of the key-transport Scheme with Optimal Asymmetric Encryption Padding.
+summary: The basic form of the key-transport Scheme with Optimal Asymmetric Encryption
+  Padding.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
 aliases: []
 related_terms:
-- scheme
 - encryption
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/kts_oaep_basic
 
 ## Related Terms
-- [scheme](scheme.md)
 - [encryption](encryption.md)

@@ -2,7 +2,10 @@
 term: watermarking
 slug: watermarking
 manual_locked: false
-summary: 'Per IETF RFC 4949, see: digital watermarking.'
+summary: Computing techniques for inseparably embedding unobtrusive marks or labels
+  as bits in digital data -- text, graphics, images, video, or audio -- and for detecting
+  or extracting the marks later.
+summary_source: 'via digital watermarking: IETF RFC 4949 (Informational / Cross-reference)'
 aliases: []
 related_terms:
 - digital-watermarking

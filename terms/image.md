@@ -2,16 +2,11 @@
 term: Image
 slug: image
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72), an exact bit-stream
-  copy of all electronic data on a device, performed in a manner that ensures the
-  information is not altered.
+summary: An exact bit-stream copy of all electronic data on a device, performed in
+  a manner that ensures the information is not altered.
+summary_source: NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72)
 aliases: []
-related_terms:
-- device
-- information
-- directory
-- package
-- container
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -38,10 +33,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-190)
 > "A package that contains all the files required to run a container."
 > Link: https://csrc.nist.gov/glossary/term/image
-
-## Related Terms
-- [device](device.md)
-- [information](information.md)
-- [directory](directory.md)
-- [package](package.md)
-- [container](container.md)

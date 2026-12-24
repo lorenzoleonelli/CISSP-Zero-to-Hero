@@ -2,17 +2,13 @@
 term: formal access approval
 slug: formal-access-approval
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Other / Non-security term), /U.S. Government/ Documented
-  approval by a data owner to allow access to a particular category of information
-  in a system. (See: category.).'
+summary: '/U.S. Government/ Documented approval by a data owner to allow access to
+  a particular category of information in a system. (See: category.)'
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases: []
 related_terms:
 - category
-- negative-control-security
 - data-owner
-- access
-- information
-- backup
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,8 +23,4 @@ sources:
 
 ## Related Terms
 - [category](category.md)
-- [negative-control-security](negative-control-security.md)
 - [data-owner](data-owner.md)
-- [access](access.md)
-- [information](information.md)
-- [backup](backup.md)

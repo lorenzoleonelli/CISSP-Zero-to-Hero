@@ -2,20 +2,14 @@
 term: Attacker
 slug: attacker
 manual_locked: false
-summary: Per CISA, an individual, group, organization, or government that executes
-  an attack. A party acting with malicious intent to compromise an information system.
-  Per NIST CSRC (NIST SP 800-188), a person who seeks to exploit potential vulnerabilities
-  of a system.
+summary: An individual, group, organization, or government that executes an attack.
+  A party acting with malicious intent to compromise an information system.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- individual
-- group
-- attack
-- party
 - intent
 - compromise
 - information-system
-- person
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -58,11 +52,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/attacker
 
 ## Related Terms
-- [individual](individual.md)
-- [group](group.md)
-- [attack](attack.md)
-- [party](party.md)
 - [intent](intent.md)
 - [compromise](compromise.md)
 - [information-system](information-system.md)
-- [person](person.md)

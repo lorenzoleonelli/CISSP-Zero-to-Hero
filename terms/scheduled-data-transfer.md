@@ -2,8 +2,8 @@
 term: scheduled data transfer
 slug: scheduled-data-transfer
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-47 Rev. 1), a connection used to transfer data
-  on a regular, recurring basis.
+summary: A connection used to transfer data on a regular, recurring basis.
+summary_source: NIST CSRC (NIST SP 800-47 Rev. 1)
 aliases: []
 related_terms: []
 review_status: sourced_draft

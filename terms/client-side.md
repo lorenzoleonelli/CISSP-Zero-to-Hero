@@ -2,13 +2,13 @@
 term: Client-side
 slug: client-side
 manual_locked: false
-summary: Per CISA, client-side refers to operations, code (like JavaScript), or rendering
-  that occurs directly on a user's local device (browser or app) rather than on a
-  remote server. It represents the front-end, focusing on user interaction, UI rendering,
+summary: Client-side refers to operations, code (like JavaScript), or rendering that
+  occurs directly on a user's local device (browser or app) rather than on a remote
+  server. It represents the front-end, focusing on user interaction, UI rendering,
   and immediate feedback.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- device
 - browser
 - server
 - front-end
@@ -25,7 +25,6 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [device](device.md)
 - [browser](browser.md)
 - [server](server.md)
 - [front-end](front-end.md)

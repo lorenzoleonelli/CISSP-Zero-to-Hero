@@ -2,14 +2,12 @@
 term: False Negative
 slug: false-negative
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-83 Rev. 1), an instance in which a security tool
-  intended to detect a particular threat fails to do so.
+summary: An instance in which a security tool intended to detect a particular threat
+  fails to do so.
+summary_source: NIST CSRC (NIST SP 800-83 Rev. 1)
 aliases: []
 related_terms:
-- negative-control-security
 - threat
-- activity
-- benign
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -31,7 +29,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/false_negative
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
 - [threat](threat.md)
-- [activity](activity.md)
-- [benign](benign.md)

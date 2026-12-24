@@ -2,16 +2,15 @@
 term: behavior analysis
 slug: behavior-analysis
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), the act of examining malware
-  interactions within its operating environment including file systems, the registry
-  (if on Windows), the network, as well as other processes and Operating System components.
+summary: The act of examining malware interactions within its operating environment
+  including file systems, the registry (if on Windows), the network, as well as other
+  processes and Operating System components.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
 - malware
-- environment
 - registry
-- network
-- backup
+- os
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,7 +25,5 @@ sources:
 
 ## Related Terms
 - [malware](malware.md)
-- [environment](environment.md)
 - [registry](registry.md)
-- [network](network.md)
-- [backup](backup.md)
+- [os](os.md)

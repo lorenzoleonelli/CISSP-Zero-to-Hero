@@ -2,7 +2,8 @@
 term: <em>MacTagLen</em>
 slug: em-mactaglen-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2), the byte length of MacTag.
+summary: The byte length of MacTag.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2)
 aliases: []
 related_terms:
 - byte-length

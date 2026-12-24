@@ -2,21 +2,15 @@
 term: ISU
 slug: isu
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-128), individual, or (system) process acting
-  on behalf of an individual, authorized to access an information system.
-
-  [Note: With respect to SecCM, an information system user is an individual who uses
-  the information system functions, initiates change requests, and assists with functional
-  testing.].'
-aliases: []
+summary: 'Individual, or (system) process acting on behalf of an individual, authorized
+  to access an information system. [Note: With respect to SecCM, an information system
+  user is an individual who uses the information system functions, initiates change
+  requests, and assists with functional testing.]'
+summary_source: NIST CSRC (NIST SP 800-128)
+aliases:
+- Information System User
 related_terms:
-- individual
-- backup
-- process
-- authorized
-- access
 - information-system
-- security-configuration-management-seccm
 - information-system-user
 review_status: sourced_draft
 review_reasons: []
@@ -27,16 +21,10 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-128)
-> "Individual, or (system) process acting on behalf of an individual, authorized to access an information system.
-[Note: With respect to SecCM, an information system user is an individual who uses the information system functions, initiates change requests, and assists with functional testing.]"
+> Individual, or (system) process acting on behalf of an individual, authorized to access an information system.
+> [Note: With respect to SecCM, an information system user is an individual who uses the information system functions, initiates change requests, and assists with functional testing.]
 > Link: https://csrc.nist.gov/glossary/term/isu
 
 ## Related Terms
-- [individual](individual.md)
-- [backup](backup.md)
-- [process](process.md)
-- [authorized](authorized.md)
-- [access](access.md)
 - [information-system](information-system.md)
-- [security-configuration-management-seccm](security-configuration-management-seccm.md)
 - [information-system-user](information-system-user.md)

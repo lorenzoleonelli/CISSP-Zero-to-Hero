@@ -2,11 +2,10 @@
 term: accreditation boundary
 slug: accreditation-boundary
 manual_locked: false
-summary: Per IETF RFC 4949 (Other / Non-security term), synonym for "security perimeter".
-  [C4009].
+summary: Synonym for "security perimeter". [C4009]
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases: []
 related_terms:
-- negative-control-security
 - security-perimeter
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +20,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
 - [security-perimeter](security-perimeter.md)

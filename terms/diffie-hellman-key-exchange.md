@@ -2,13 +2,12 @@
 term: Diffie-Hellman key exchange
 slug: diffie-hellman-key-exchange
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56A Rev. 2), the (non-cofactor) FFC Diffie-Hellman
-  key-agreement primitive.
+summary: The (non-cofactor) FFC Diffie-Hellman key-agreement primitive.
+summary_source: NIST CSRC (NIST SP 800-56A Rev. 2)
 aliases: []
 related_terms:
-- diffie-hellman
-- agreement
-- primitive
+- dh
+- ffc
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +21,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/diffie_hellman_key_exchange
 
 ## Related Terms
-- [diffie-hellman](diffie-hellman.md)
-- [agreement](agreement.md)
-- [primitive](primitive.md)
+- [dh](dh.md)
+- [ffc](ffc.md)

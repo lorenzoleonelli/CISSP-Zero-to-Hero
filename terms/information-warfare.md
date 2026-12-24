@@ -2,8 +2,9 @@
 term: Information Warfare
 slug: information-warfare
 manual_locked: false
-summary: Per SANS, information Warfare is the competition between offensive and defensive
-  players over information resources.
+summary: Information Warfare is the competition between offensive and defensive players
+  over information resources.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - information-resources

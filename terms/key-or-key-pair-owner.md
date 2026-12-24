@@ -2,11 +2,11 @@
 term: Key (or key pair) owner
 slug: key-or-key-pair-owner
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-57 Part 2 Rev.1), one or more entities that are
-  authorized to use a symmetric key or the private key of an asymmetric key pair.
+summary: One or more entities that are authorized to use a symmetric key or the private
+  key of an asymmetric key pair.
+summary_source: NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
 aliases: []
 related_terms:
-- authorized
 - symmetric-key
 - private-key
 - asymmetric-key
@@ -23,7 +23,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/key_or_key_pair_owner
 
 ## Related Terms
-- [authorized](authorized.md)
 - [symmetric-key](symmetric-key.md)
 - [private-key](private-key.md)
 - [asymmetric-key](asymmetric-key.md)

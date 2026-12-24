@@ -2,15 +2,14 @@
 term: <i>K<sub>OUT</sub></i>
 slug: i-k-sub-out-sub-i
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-108r1), output keying material that is derived
-  from the key-derivation key <i>K<sub>IN</sub></i> and other data that were used
-  as input to a key-derivation function.
+summary: Output keying material that is derived from the key-derivation key <i>K<sub>IN</sub></i>
+  and other data that were used as input to a key-derivation function.
+summary_source: NIST CSRC (NIST SP 800-108r1)
 aliases: []
 related_terms:
 - keying-material
-- key-derivation-key
-- i-k-sub-in-sub-i
-- key-derivation-function
+- kdk
+- kdf
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,6 +24,5 @@ sources:
 
 ## Related Terms
 - [keying-material](keying-material.md)
-- [key-derivation-key](key-derivation-key.md)
-- [i-k-sub-in-sub-i](i-k-sub-in-sub-i.md)
-- [key-derivation-function](key-derivation-function.md)
+- [kdk](kdk.md)
+- [kdf](kdf.md)

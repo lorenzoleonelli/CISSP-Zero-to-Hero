@@ -2,19 +2,18 @@
 term: COMSEC incident
 slug: comsec-incident
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), any occurrence that potentially
-  jeopardizes the security of COMSEC material or the secure transmission of national
-  security information. COMSEC Incident includes Cryptographic Incident, Personnel
-  Incident, Physical Incident, and Protective Technology/Package Incident.
+summary: Any occurrence that potentially jeopardizes the security of COMSEC material
+  or the secure transmission of national security information. COMSEC Incident includes
+  Cryptographic Incident, Personnel Incident, Physical Incident, and Protective Technology/Package
+  Incident.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
-- negative-control-security
 - comsec-material
-- transmission
 - national-security-information
-- cryptographic
-- incident
+- computer-security-incident
 - package
+- administrative-incident-comsec
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,10 +27,8 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/comsec_incident
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
 - [comsec-material](comsec-material.md)
-- [transmission](transmission.md)
 - [national-security-information](national-security-information.md)
-- [cryptographic](cryptographic.md)
-- [incident](incident.md)
+- [computer-security-incident](computer-security-incident.md)
 - [package](package.md)
+- [administrative-incident-comsec](administrative-incident-comsec.md)

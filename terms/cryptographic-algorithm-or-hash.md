@@ -2,9 +2,10 @@
 term: Cryptographic Algorithm or Hash
 slug: cryptographic-algorithm-or-hash
 manual_locked: false
-summary: Per SANS, an algorithm that employs the science of cryptography, including
-  encryption algorithms, cryptographic hash algorithms, digital signature algorithms,
-  and key agreement algorithms.
+summary: An algorithm that employs the science of cryptography, including encryption
+  algorithms, cryptographic hash algorithms, digital signature algorithms, and key
+  agreement algorithms.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - algorithm

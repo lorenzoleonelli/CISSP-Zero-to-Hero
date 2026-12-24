@@ -2,17 +2,13 @@
 term: Inspection
 slug: inspection
 manual_locked: false
-summary: Per NIST CSRC (Cybersecurity Labeling for Consumer IoT Products), examination
-  of an object of conformity assessment and determination of its conformity with detailed
-  requirements or, on the basis of professional judgement, with general requirements.
+summary: Examination of an object of conformity assessment and determination of its
+  conformity with detailed requirements or, on the basis of professional judgement,
+  with general requirements.
+summary_source: NIST CSRC (Cybersecurity Labeling for Consumer IoT Products)
 aliases: []
 related_terms:
-- cybersecurity
-- examination
-- object
 - conformity-assessment
-- information-system
-- security-policy
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,9 +30,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/inspection
 
 ## Related Terms
-- [cybersecurity](cybersecurity.md)
-- [examination](examination.md)
-- [object](object.md)
 - [conformity-assessment](conformity-assessment.md)
-- [information-system](information-system.md)
-- [security-policy](security-policy.md)

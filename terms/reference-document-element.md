@@ -2,8 +2,9 @@
 term: Reference Document Element
 slug: reference-document-element
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8278r1, NIST IR 8278Ar1), a discrete section, sentence,
-  phrase, or other identifiable piece of content from a Reference Document.
+summary: A discrete section, sentence, phrase, or other identifiable piece of content
+  from a Reference Document.
+summary_source: NIST CSRC (NIST IR 8278r1, NIST IR 8278Ar1)
 aliases: []
 related_terms:
 - reference-document

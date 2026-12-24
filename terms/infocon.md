@@ -2,20 +2,18 @@
 term: INFOCON
 slug: infocon
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Other / Non-security term), see: information operations
-  condition.'
+summary: '/U.S. DoD/ A comprehensive defense posture and response based on the status
+  of information systems, military operations, and intelligence assessments of adversary
+  capabilities and intent. (See: threat) Derivation: From DEFCON, i.e., defense condition.
+  Tutorial: The U.S.'
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases:
 - information operations condition (INFOCON)
 - information operations condition
 related_terms:
-- negative-control-security
-- response
-- information
 - adversary
 - intent
 - threat
-- activity
-- attack
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -33,15 +31,14 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> "/U.S. DoD/ A comprehensive defense posture and response based on the status of information systems, military operations, and intelligence assessments of adversary capabilities and intent. (See: threat) Derivation: From DEFCON, i.e., defense condition. Tutorial: The U.S. DoD defines five INFOCON levels: NORMAL (normal activity), ALPHA (increased risk of attack), BRAVO (specific risk of attack), CHARLIE (limited attack), and DELTA (general attack)."
+> /U.S. DoD/ A comprehensive defense posture and response based on the status of information systems, military operations, and intelligence assessments of adversary capabilities and intent. (See: threat)
+>
+> Derivation: From DEFCON, i.e., defense condition.
+>
+> Tutorial: The U.S. DoD defines five INFOCON levels: NORMAL (normal activity), ALPHA (increased risk of attack), BRAVO (specific risk of attack), CHARLIE (limited attack), and DELTA (general attack).
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
-- [response](response.md)
-- [information](information.md)
 - [adversary](adversary.md)
 - [intent](intent.md)
 - [threat](threat.md)
-- [activity](activity.md)
-- [attack](attack.md)

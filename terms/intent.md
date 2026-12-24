@@ -2,10 +2,10 @@
 term: Intent
 slug: intent
 manual_locked: false
-summary: Per CISA, a state of mind or desire to achieve an objective.
+summary: A state of mind or desire to achieve an objective.
+summary_source: CISA Glossary
 aliases: []
-related_terms:
-- state
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -17,6 +17,3 @@ sources:
 ### CISA — CISA Glossary
 > "A state of mind or desire to achieve an objective."
 > Link: https://www.cisa.gov/
-
-## Related Terms
-- [state](state.md)

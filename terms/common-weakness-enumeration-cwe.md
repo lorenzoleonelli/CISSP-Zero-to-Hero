@@ -2,17 +2,15 @@
 term: common weakness enumeration (CWE)
 slug: common-weakness-enumeration-cwe
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, NISTIR 8011 Vol. 4), a taxonomy for identifying
-  the common sources of software flaws (e.g., buffer overflows, failure to check input
-  data).
+summary: A taxonomy for identifying the common sources of software flaws (e.g., buffer
+  overflows, failure to check input data).
+summary_source: NIST CSRC (CNSSI 4009-2015, NISTIR 8011 Vol. 4)
 aliases:
 - common weakness enumeration
 - CWE
 related_terms:
-- taxonomy
-- software
-- failure
 - weakness
+- failure
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -41,7 +39,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/common_weakness_enumeration
 
 ## Related Terms
-- [taxonomy](taxonomy.md)
-- [software](software.md)
-- [failure](failure.md)
 - [weakness](weakness.md)
+- [failure](failure.md)

@@ -2,15 +2,12 @@
 term: system context
 slug: system-context
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160v1r1), the specific system elements, boundaries,
-  interconnections, interactions, and operational environment that define a system.
+summary: The specific system elements, boundaries, interconnections, interactions,
+  and operational environment that define a system.
+summary_source: NIST CSRC (NIST SP 800-160v1r1)
 aliases: []
 related_terms:
-- specific
-- backup
 - operational-environment
-- environment
-- operation
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -32,8 +29,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/system_context
 
 ## Related Terms
-- [specific](specific.md)
-- [backup](backup.md)
 - [operational-environment](operational-environment.md)
-- [environment](environment.md)
-- [operation](operation.md)

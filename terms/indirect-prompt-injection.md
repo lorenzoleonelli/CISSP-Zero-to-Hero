@@ -2,8 +2,9 @@
 term: indirect prompt injection
 slug: indirect-prompt-injection
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), a type of prompt injection executed through
-  resource control rather than through user-provided input as in a direct prompt injection.
+summary: A type of prompt injection executed through resource control rather than
+  through user-provided input as in a direct prompt injection.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
 - prompt-injection

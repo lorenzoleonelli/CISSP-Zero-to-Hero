@@ -2,15 +2,15 @@
 term: level of assurance
 slug: level-of-assurance
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-12b), oMB Memorandum M-04-04 describes four levels
-  of identity assurance and references NIST technical standards and guidelines, which
-  are developed for agencies to use in identifying the appropriate authentication
-  technologies that meet their requirements.
+summary: OMB Memorandum M-04-04 describes four levels of identity assurance and references
+  NIST technical standards and guidelines, which are developed for agencies to use
+  in identifying the appropriate authentication technologies that meet their requirements.
+summary_source: NIST CSRC (NIST SP 1800-12b)
 aliases: []
 related_terms:
 - identity
-- assurance
 - authentication
+- national-institute-of-standards-and-technology-nist
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,5 +25,5 @@ sources:
 
 ## Related Terms
 - [identity](identity.md)
-- [assurance](assurance.md)
 - [authentication](authentication.md)
+- [national-institute-of-standards-and-technology-nist](national-institute-of-standards-and-technology-nist.md)

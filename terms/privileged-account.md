@@ -2,15 +2,13 @@
 term: privileged account
 slug: privileged-account
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015), an information system account with approved
-  authorizations of a privileged user.
+summary: An information system account with approved authorizations of a privileged
+  user.
+summary_source: NIST CSRC (CNSSI 4009-2015)
 aliases: []
 related_terms:
 - information-system
-- account
-- approved
 - privileged-user
-- backup
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -47,7 +45,4 @@ sources:
 
 ## Related Terms
 - [information-system](information-system.md)
-- [account](account.md)
-- [approved](approved.md)
 - [privileged-user](privileged-user.md)
-- [backup](backup.md)

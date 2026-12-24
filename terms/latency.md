@@ -2,11 +2,10 @@
 term: Latency
 slug: latency
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2022), the delay in processing or in availability.
+summary: The delay in processing or in availability.
+summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases: []
 related_terms:
-- delay
-- processing
 - availability
 review_status: needs_review
 review_reasons:
@@ -29,6 +28,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/latency
 
 ## Related Terms
-- [delay](delay.md)
-- [processing](processing.md)
 - [availability](availability.md)

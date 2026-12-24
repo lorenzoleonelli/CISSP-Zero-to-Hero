@@ -2,11 +2,17 @@
 term: validation
 slug: validation
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), see: validate vs. verify.'
+summary: 'Usage: To ensure consistency and align with ordinary English usage, IDOCs
+  SHOULD comply with the following two rules: Rule 1: Use "validate" when referring
+  to a process intended to establish the soundness or correctness of a construct (e.g.,
+  "certificate validation").'
+summary_source: 'via validate vs. verify: IETF RFC 4949'
 aliases: []
 related_terms:
-- reference
 - validate-vs-verify
+- validate
+- correctness
+- certificate-validation
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,5 +26,7 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [reference](reference.md)
 - [validate-vs-verify](validate-vs-verify.md)
+- [validate](validate.md)
+- [correctness](correctness.md)
+- [certificate-validation](certificate-validation.md)

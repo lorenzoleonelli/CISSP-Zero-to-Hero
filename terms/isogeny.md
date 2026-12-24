@@ -2,12 +2,12 @@
 term: isogeny
 slug: isogeny
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-186), a (non-constant) mapping from an elliptic
-  curve to a second elliptic curve, which preserves point addition and fixes the identity
-  point.
+summary: A (non-constant) mapping from an elliptic curve to a second elliptic curve,
+  which preserves point addition and fixes the identity point.
+summary_source: NIST CSRC (NIST SP 800-186)
 aliases: []
 related_terms:
-- mapping
+- ec
 - identity
 review_status: sourced_draft
 review_reasons: []
@@ -22,5 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/isogeny
 
 ## Related Terms
-- [mapping](mapping.md)
+- [ec](ec.md)
 - [identity](identity.md)

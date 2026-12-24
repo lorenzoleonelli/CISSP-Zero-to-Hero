@@ -2,14 +2,14 @@
 term: Secure Messaging Key Authentication (SM-AUTH)
 slug: secure-messaging-key-authentication-sm-auth
 manual_locked: false
-summary: Per NIST CSRC (FIPS 201-3), an authentication mechanism where the secure
-  messaging key and associated certificate are used for authentication.
+summary: An authentication mechanism where the secure messaging key and associated
+  certificate are used for authentication.
+summary_source: NIST CSRC (FIPS 201-3)
 aliases:
 - Secure Messaging Key Authentication
 - SM-AUTH
 related_terms:
 - authentication
-- mechanism
 - certificate
 review_status: sourced_draft
 review_reasons: []
@@ -25,5 +25,4 @@ sources:
 
 ## Related Terms
 - [authentication](authentication.md)
-- [mechanism](mechanism.md)
 - [certificate](certificate.md)

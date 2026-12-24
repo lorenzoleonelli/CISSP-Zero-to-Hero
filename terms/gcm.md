@@ -2,8 +2,12 @@
 term: GCM
 slug: gcm
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38D), galois/Counter Mode.
-aliases: []
+summary: Galois/Counter Mode
+summary_source: NIST CSRC (NIST SP 800-38D)
+aliases:
+- Galois Counter Mode
+- Galois/Counter Mode
+- Google Cloud Messenger
 related_terms:
 - galois-counter-mode
 review_status: sourced_draft

@@ -2,11 +2,10 @@
 term: Person
 slug: person
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7693), any person considered as an asset by the management
-  domain.
+summary: Any person considered as an asset by the management domain.
+summary_source: NIST CSRC (NISTIR 7693)
 aliases: []
 related_terms:
-- asset
 - domain
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/person
 
 ## Related Terms
-- [asset](asset.md)
 - [domain](domain.md)

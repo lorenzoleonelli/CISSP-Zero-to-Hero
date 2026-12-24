@@ -2,14 +2,15 @@
 term: Product Category
 slug: product-category
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-70 Rev. 4), the main product category of the IT
-  product (e.g., firewall, IDS, operating system, web server).
+summary: The main product category of the IT product (e.g., firewall, IDS, operating
+  system, web server).
+summary_source: NIST CSRC (NIST SP 800-70 Rev. 4)
 aliases: []
 related_terms:
-- product
 - firewall
-- backup
+- os
 - web-server
+- ids
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,7 +24,7 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/product_category
 
 ## Related Terms
-- [product](product.md)
 - [firewall](firewall.md)
-- [backup](backup.md)
+- [os](os.md)
 - [web-server](web-server.md)
+- [ids](ids.md)

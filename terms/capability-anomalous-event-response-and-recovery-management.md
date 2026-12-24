@@ -2,14 +2,17 @@
 term: Capability, Anomalous Event Response and Recovery Management
 slug: capability-anomalous-event-response-and-recovery-management
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8011 Vol. 1), see Capability, Anomalous Event Response
-  and Recovery Management.
-aliases: []
+summary: An ISCM capability that ensures that both routine and unexpected events that
+  require a response to maintain functionality and security are responded to (once
+  identified) within a time frame that prevents or reduces the impact (i.e., consequences)
+  of the events to the extent possible.
+summary_source: NIST CSRC (NISTIR 8011 Vol. 1)
+aliases:
+- Anomalous Event Response and Recovery Management
 related_terms:
-- iscm-capability
-- response
-- negative-control-security
+- capability-iscm
 - impact
+- information-security-continuous-monitoring-iscm
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -31,7 +34,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/capability_anomalous_event_response_and_recovery_management
 
 ## Related Terms
-- [iscm-capability](iscm-capability.md)
-- [response](response.md)
-- [negative-control-security](negative-control-security.md)
+- [capability-iscm](capability-iscm.md)
 - [impact](impact.md)
+- [information-security-continuous-monitoring-iscm](information-security-continuous-monitoring-iscm.md)

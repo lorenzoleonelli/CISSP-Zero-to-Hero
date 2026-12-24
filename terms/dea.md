@@ -2,25 +2,18 @@
 term: DEA
 slug: dea
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-20), the algorithm specified in FIPS PUB 46-3,
-  Data Encryption Algorithm (DEA). Per IETF RFC 4949 (Normative / Defined term), a
-  symmetric block cipher, defined in the U.S. Government''s DES. DEA uses a 64-bit
-  key, of which 56 bits are independently chosen and 8 are parity bits, and maps a
-  64-bit block into another 64-bit block. [FP046] (See: AES, symmetric cryptography.)
-  Usage: This algorithm is usually referred to as "DES". The algorithm has also been
-  adopted in standards outside the Government (e.g., [A3092]).'
+summary: The algorithm specified in FIPS PUB 46-3, Data Encryption Algorithm (DEA).
+summary_source: NIST CSRC (NIST SP 800-20)
 aliases:
-- Data Encryption Algorithm (DEA)
 - Data Encryption Algorithm
+- Data Encryption Algorithm (DEA)
 related_terms:
-- symmetric-cryptography
 - data-encryption-algorithm
+- advanced-encryption-standard-aes
+- symmetric-cryptography
 - algorithm
 - fips-pub
-- data-encryption-algorithm-dea
-- block-cipher
-- block
-- cryptographic
+- federal-information-processing-standards-fips
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -62,7 +55,9 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/dea
 
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "A symmetric block cipher, defined in the U.S. Government's DES. DEA uses a 64-bit key, of which 56 bits are independently chosen and 8 are parity bits, and maps a 64-bit block into another 64-bit block. [FP046] (See: AES, symmetric cryptography.) Usage: This algorithm is usually referred to as "DES". The algorithm has also been adopted in standards outside the Government (e.g., [A3092])."
+> A symmetric block cipher, defined in the U.S. Government's DES. DEA uses a 64-bit key, of which 56 bits are independently chosen and 8 are parity bits, and maps a 64-bit block into another 64-bit block. [FP046] (See: AES, symmetric cryptography.)
+>
+> Usage: This algorithm is usually referred to as "DES". The algorithm has also been adopted in standards outside the Government (e.g., [A3092]).
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
@@ -70,11 +65,9 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [symmetric-cryptography](symmetric-cryptography.md)
 - [data-encryption-algorithm](data-encryption-algorithm.md)
+- [advanced-encryption-standard-aes](advanced-encryption-standard-aes.md)
+- [symmetric-cryptography](symmetric-cryptography.md)
 - [algorithm](algorithm.md)
 - [fips-pub](fips-pub.md)
-- [data-encryption-algorithm-dea](data-encryption-algorithm-dea.md)
-- [block-cipher](block-cipher.md)
-- [block](block.md)
-- [cryptographic](cryptographic.md)
+- [federal-information-processing-standards-fips](federal-information-processing-standards-fips.md)

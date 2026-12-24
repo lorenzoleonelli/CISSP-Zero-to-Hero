@@ -2,18 +2,13 @@
 term: recovery and reconstitution
 slug: recovery-and-reconstitution
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2022), actions taken during or after an incident
-  or event to restore functions and capability to fully operational states.
+summary: Actions taken during or after an incident or event to restore functions and
+  capability to fully operational states.
+summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases: []
 related_terms:
-- incident
-- event
+- computer-security-incident
 - restore
-- capability
-- mission
-- recovery
-- reconstitution
-- metrics
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -35,11 +30,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/recovery_and_reconstitution
 
 ## Related Terms
-- [incident](incident.md)
-- [event](event.md)
+- [computer-security-incident](computer-security-incident.md)
 - [restore](restore.md)
-- [capability](capability.md)
-- [mission](mission.md)
-- [recovery](recovery.md)
-- [reconstitution](reconstitution.md)
-- [metrics](metrics.md)

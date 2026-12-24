@@ -2,7 +2,8 @@
 term: SHA1
 slug: sha1
 manual_locked: false
-summary: Per SANS, a one way cryptographic hash function. Also see "MD5".
+summary: A one way cryptographic hash function. Also see "MD5"
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - cryptographic-hash-function

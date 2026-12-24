@@ -2,8 +2,9 @@
 term: confidential algorithm
 slug: confidential-algorithm
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2022), cryptographic algorithm that is not publicly
-  available (e.g. proprietary or classified).
+summary: Cryptographic algorithm that is not publicly available (e.g. proprietary
+  or classified).
+summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases: []
 related_terms:
 - cryptographic-algorithm

@@ -2,21 +2,13 @@
 term: Server
 slug: server
 manual_locked: false
-summary: Per SANS, a system entity that provides a service in response to requests
-  from other system entities called clients. Per NIST CSRC (NIST SP 800-32), a system
-  entity that provides a service in response to requests from clients. Per IETF RFC
-  4949 (Informational / Cross-reference), a system entity that provides a service
-  in response to requests from other system entities called clients.
+summary: A system entity that provides a service in response to requests from other
+  system entities called clients.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - system-entity
-- service
-- response
 - other-system
-- reference
-- computer
-- device
-- network
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -61,10 +53,4 @@ sources:
 
 ## Related Terms
 - [system-entity](system-entity.md)
-- [service](service.md)
-- [response](response.md)
 - [other-system](other-system.md)
-- [reference](reference.md)
-- [computer](computer.md)
-- [device](device.md)
-- [network](network.md)

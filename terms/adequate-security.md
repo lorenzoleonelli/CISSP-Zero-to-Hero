@@ -2,31 +2,20 @@
 term: adequate security
 slug: adequate-security
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-160v1r1), meets minimum tolerable levels of security
-  as determined by analysis, experience, or a combination of both and is as secure
-  as reasonably practicable (i.e., incremental improvement in security would require
-  an intolerable or disproportionate deterioration of meeting other system objectives,
-  such as those for system performance, or would violate system constraints). Per
-  IETF RFC 4949 (Other / Non-security term), /U.S. DoD/ "Security commensurate with
-  the risk and magnitude of harm resulting from the loss, misuse, or unauthorized
-  access to or modification of information." (See: acceptable risk, residual risk.).'
+summary: Security commensurate with the risk and the magnitude of harm resulting from
+  the loss, misuse, or unauthorized access to or modification of information.
+summary_source: NIST CSRC (FIPS 200, CNSSI 4009-2015, CNSSI 4009-2022, NIST SP 800-128,
+  NIST SP 800-18 Rev. 1, NIST SP 800-53A Rev. 4)
 aliases: []
 related_terms:
 - acceptable-risk
 - residual-risk
-- negative-control-security
-- analysis
-- other-system
-- backup
-- constraints
 - misuse
+- unauthorized-access
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
 sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-160v1r1)
-  url: https://csrc.nist.gov/glossary/term/adequate_security
 - name: NIST CSRC
   ref: NIST CSRC (FIPS 200, CNSSI 4009-2015, CNSSI 4009-2022, NIST SP 800-128, NIST
     SP 800-18 Rev. 1, NIST SP 800-53A Rev. 4)
@@ -51,10 +40,6 @@ sources:
   ref: IETF RFC 4949 (Other / Non-security term)
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
-
-### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
-> "Meets minimum tolerable levels of security as determined by analysis, experience, or a combination of both and is as secure as reasonably practicable (i.e., incremental improvement in security would require an intolerable or disproportionate deterioration of meeting other system objectives, such as those for system performance, or would violate system constraints)."
-> Link: https://csrc.nist.gov/glossary/term/adequate_security
 
 ### NIST CSRC — NIST CSRC (FIPS 200, CNSSI 4009-2015, CNSSI 4009-2022, NIST SP 800-128, NIST SP 800-18 Rev. 1, NIST SP 800-53A Rev. 4)
 > "Security commensurate with the risk and the magnitude of harm resulting from the loss, misuse, or unauthorized access to or modification of information."
@@ -87,9 +72,5 @@ sources:
 ## Related Terms
 - [acceptable-risk](acceptable-risk.md)
 - [residual-risk](residual-risk.md)
-- [negative-control-security](negative-control-security.md)
-- [analysis](analysis.md)
-- [other-system](other-system.md)
-- [backup](backup.md)
-- [constraints](constraints.md)
 - [misuse](misuse.md)
+- [unauthorized-access](unauthorized-access.md)

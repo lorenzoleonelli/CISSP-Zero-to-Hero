@@ -2,17 +2,17 @@
 term: Cyberespionage
 slug: cyberespionage
 manual_locked: false
-summary: Per CISA, cyber spying, is a type of cyberattack in which an unauthorized
-  user attempts to access sensitive or classified data or intellectual property (IP)
-  for economic gain, competitive advantage or political reasons.
+summary: Cyber spying, is a type of cyberattack in which an unauthorized user attempts
+  to access sensitive or classified data or intellectual property (IP) for economic
+  gain, competitive advantage or political reasons.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- cyber
 - cyberattack
 - unauthorized-user
-- access
 - sensitive
 - classified
+- internet-protocol-ip
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,9 +26,8 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [cyber](cyber.md)
 - [cyberattack](cyberattack.md)
 - [unauthorized-user](unauthorized-user.md)
-- [access](access.md)
 - [sensitive](sensitive.md)
 - [classified](classified.md)
+- [internet-protocol-ip](internet-protocol-ip.md)

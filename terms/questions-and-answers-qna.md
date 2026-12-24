@@ -2,8 +2,9 @@
 term: Questions and Answers (QnA)
 slug: questions-and-answers-qna
 manual_locked: false
-summary: Per CISA, a structured method, session, or format consisting of alternating
-  questions and answers.
+summary: A structured method, session, or format consisting of alternating questions
+  and answers.
+summary_source: CISA Glossary
 aliases:
 - Questions and Answers
 - QnA

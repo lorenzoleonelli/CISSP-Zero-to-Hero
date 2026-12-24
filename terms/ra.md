@@ -2,25 +2,22 @@
 term: RA
 slug: ra
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-137, NIST SP 1800-21B), the process of identifying
-  risks to organizational operations (including mission, functions, image, reputation),
-  organizational assets, individuals, other organizations, and the Nation, resulting
-  from the operation of an information system. Part of risk management, incorporates
-  threat and vulnerability analyses, and considers mitigations provided by security
-  controls planned or in place. Synonymous with risk analysis. Per IETF RFC 4949 (Informational
-  / Cross-reference), see: registration authority.'
+summary: The process of identifying risks to organizational operations (including
+  mission, functions, image, reputation), organizational assets, individuals, other
+  organizations, and the Nation, resulting from the operation of an information system.
+summary_source: NIST CSRC (NIST SP 800-137, NIST SP 1800-21B)
 aliases:
+- Receiver Address
+- Reference Architecture
+- Registration Authority
+- Risk Assessment
 - Registration authority (RA)
-- Registration authority
 related_terms:
-- ora
 - registration
+- ora
 - distinguished-name-dn
-- process
 - mission
-- image
-- individuals
-- operation
+- information-system
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -105,8 +102,8 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/ra
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-39)
-> "The process of identifying risks to organizational operations (including mission, functions, image, reputation), organizational assets, individuals, other organizations, and the Nation, resulting from the operation of an information system.
-Part of risk management, incorporates threat and vulnerability analyses, and considers mitigations provided by security controls planned or in place. Synonymous with risk analysis."
+> The process of identifying risks to organizational operations (including mission, functions, image, reputation), organizational assets, individuals, other organizations, and the Nation, resulting from the operation of an information system.
+> Part of risk management, incorporates threat and vulnerability analyses, and considers mitigations provided by security controls planned or in place. Synonymous with risk analysis.
 > Link: https://csrc.nist.gov/glossary/term/ra
 
 ### NIST CSRC — NIST CSRC (NIST SP 1800-25B, NIST SP 1800-26B, NIST SP 800-63-2, NIST SP 1800-10B)
@@ -130,8 +127,8 @@ Part of risk management, incorporates threat and vulnerability analyses, and con
 > Link: https://csrc.nist.gov/glossary/term/ra
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
-> "The process of identifying risks to organizational operations (including mission, functions, image, reputation), organizational assets, individuals, other organizations, and the Nation, resulting from the operation of an information system.
-Part of risk management, incorporates threat and vulnerability analyses, and considers mitigations provided by security controls planned or in place. Synonymous with risk analysis."
+> The process of identifying risks to organizational operations (including mission, functions, image, reputation), organizational assets, individuals, other organizations, and the Nation, resulting from the operation of an information system.
+> Part of risk management, incorporates threat and vulnerability analyses, and considers mitigations provided by security controls planned or in place. Synonymous with risk analysis.
 > Link: https://csrc.nist.gov/glossary/term/ra
 
 ### NIST CSRC — NIST CSRC (NIST SP 1800-16D)
@@ -147,8 +144,8 @@ Part of risk management, incorporates threat and vulnerability analyses, and con
 > Link: https://csrc.nist.gov/glossary/term/ra
 
 ### NIST CSRC — NIST CSRC (NISTIR 8183)
-> "The process of identifying risks to agency operations (including mission, functions, image, or reputation), agency assets, or individuals by determining the probability of occurrence, the resulting impact, and additional security controls that would mitigate this impact.
-Part of risk management, synonymous with risk analysis. Incorporates threat and vulnerability analyses."
+> The process of identifying risks to agency operations (including mission, functions, image, or reputation), agency assets, or individuals by determining the probability of occurrence, the resulting impact, and additional security controls that would mitigate this impact.
+> Part of risk management, synonymous with risk analysis. Incorporates threat and vulnerability analyses.
 > Link: https://csrc.nist.gov/glossary/term/ra
 
 ### NIST CSRC — NIST CSRC (NISTIR 8323)
@@ -168,15 +165,25 @@ Part of risk management, synonymous with risk analysis. Incorporates threat and 
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ### IETF RFC 4949 — IETF RFC 4949
-> "1. (I) An optional PKI entity (separate from the CAs) that does not sign either digital certificates or CRLs but has responsibility for recording or verifying some or all of the information (particularly the identities of subjects) needed by a CA to issue certificates and CRLs and to perform other certificate management functions. (See: ORA, registration.) 2. (I) /PKIX/ An optional PKI component, separate from the CA(s). The functions that the RA performs will vary from case to case but may include identity authentication and name assignment, key generation and archiving of key pairs, token distribution, and revocation reporting. [R4210] Tutorial: Sometimes, a CA may perform all certificate management functions for all end users for which the CA signs certificates. Other times, such as in a large or geographically dispersed community, it may be necessary or desirable to offload secondary CA functions and delegate them to an assistant, while the CA retains the primary functions (signing certificates and CRLs). The tasks that are delegated to an RA by a CA may include personal authentication, name assignment, token distribution, revocation reporting, key generation, and archiving. An RA is an optional PKI entity, separate from the CA, that is assigned secondary functions. The duties assigned to RAs vary from case to case but may include the following: - Verifying a subject's identity, i.e., performing personal authentication functions. - Assigning a name to a subject. (See: distinguished name.) - Verifying that a subject is entitled to have the attributes requested for a certificate. - Verifying that a subject possesses the private key that matches the public key requested for a certificate. - Performing functions beyond mere registration, such as generating key pairs, distributing tokens, handling revocation reports, and archiving data. (Such functions may be assigned to a PKI component that is separate from both the CA and the RA.) 3. (O) /SET/ "An independent third-party organization that processes payment card applications for multiple payment card brands and forwards applications to the appropriate financial institutions." [SET2]"
+> 1. (I) An optional PKI entity (separate from the CAs) that does not sign either digital certificates or CRLs but has responsibility for recording or verifying some or all of the information (particularly the identities of subjects) needed by a CA to issue certificates and CRLs and to perform other certificate management functions. (See: ORA, registration.)
+>
+> 2. (I) /PKIX/ An optional PKI component, separate from the CA(s). The functions that the RA performs will vary from case to case but may include identity authentication and name assignment, key generation and archiving of key pairs, token distribution, and revocation reporting. [R4210]
+>
+> Tutorial: Sometimes, a CA may perform all certificate management functions for all end users for which the CA signs certificates. Other times, such as in a large or geographically dispersed community, it may be necessary or desirable to offload secondary CA functions and delegate them to an assistant, while the CA retains the primary functions (signing certificates and CRLs). The tasks that are delegated to an RA by a CA may include personal authentication, name assignment, token distribution, revocation reporting, key generation, and archiving.
+>
+> An RA is an optional PKI entity, separate from the CA, that is assigned secondary functions. The duties assigned to RAs vary from case to case but may include the following:
+> - Verifying a subject's identity, i.e., performing personal authentication functions.
+> - Assigning a name to a subject. (See: distinguished name.)
+> - Verifying that a subject is entitled to have the attributes requested for a certificate.
+> - Verifying that a subject possesses the private key that matches the public key requested for a certificate.
+> - Performing functions beyond mere registration, such as generating key pairs, distributing tokens, handling revocation reports, and archiving data. (Such functions may be assigned to a PKI component that is separate from both the CA and the RA.)
+>
+> 3. (O) /SET/ "An independent third-party organization that processes payment card applications for multiple payment card brands and forwards applications to the appropriate financial institutions." [SET2]
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [ora](ora.md)
 - [registration](registration.md)
+- [ora](ora.md)
 - [distinguished-name-dn](distinguished-name-dn.md)
-- [process](process.md)
 - [mission](mission.md)
-- [image](image.md)
-- [individuals](individuals.md)
-- [operation](operation.md)
+- [information-system](information-system.md)

@@ -2,15 +2,15 @@
 term: impossible
 slug: impossible
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Other / Non-security term), cannot be done in any reasonable
-  amount of time. (See: break, brute force, strength, work factor.).'
+summary: 'Cannot be done in any reasonable amount of time. (See: break, brute force,
+  strength, work factor.)'
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases: []
 related_terms:
 - break
-- brute-force
 - strength
+- brute-force
 - work-factor
-- negative-control-security
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,7 +25,6 @@ sources:
 
 ## Related Terms
 - [break](break.md)
-- [brute-force](brute-force.md)
 - [strength](strength.md)
+- [brute-force](brute-force.md)
 - [work-factor](work-factor.md)
-- [negative-control-security](negative-control-security.md)

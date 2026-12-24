@@ -2,19 +2,15 @@
 term: Cybersecurity Manager
 slug: cybersecurity-manager
 manual_locked: false
-summary: Per Huntress, a cybersecurity manager oversees an organization's security
-  operations, leading teams to protect against cyber threats and ensure compliance
-  with security policies. They bridge the gap between technical security measures
-  and business strategy, managing both people and technology to maintain a strong
-  security posture.
+summary: A cybersecurity manager oversees an organization's security operations, leading
+  teams to protect against cyber threats and ensure compliance with security policies.
+  They bridge the gap between technical security measures and business strategy, managing
+  both people and technology to maintain a strong security posture.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - security-operations-secops
-- cyber
-- negative-control-security
-- bridge
 - technical-security
-- measures
 - strong
 - security-posture
 review_status: sourced_draft
@@ -31,10 +27,6 @@ sources:
 
 ## Related Terms
 - [security-operations-secops](security-operations-secops.md)
-- [cyber](cyber.md)
-- [negative-control-security](negative-control-security.md)
-- [bridge](bridge.md)
 - [technical-security](technical-security.md)
-- [measures](measures.md)
 - [strong](strong.md)
 - [security-posture](security-posture.md)

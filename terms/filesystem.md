@@ -2,13 +2,11 @@
 term: Filesystem
 slug: filesystem
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-72), a software mechanism that defines the way
-  that files are named, stored, organized, and accessed on logical volumes of partitioned
-  memory.
+summary: A software mechanism that defines the way that files are named, stored, organized,
+  and accessed on logical volumes of partitioned memory.
+summary_source: NIST CSRC (NIST SP 800-72)
 aliases: []
-related_terms:
-- software
-- mechanism
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -28,7 +26,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
 > "A method for naming, storing, organizing, and accessing files on logical volumes."
 > Link: https://csrc.nist.gov/glossary/term/filesystem
-
-## Related Terms
-- [software](software.md)
-- [mechanism](mechanism.md)

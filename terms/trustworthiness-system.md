@@ -2,23 +2,18 @@
 term: trustworthiness (system)
 slug: trustworthiness-system
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-37 Rev. 2), the degree to which an information
-  system (including the information technology components that are used to build the
-  system) can be expected to preserve the confidentiality, integrity, and availability
-  of the information being processed, stored, or transmitted by the system across
-  the full range of threats and individuals’ privacy.
+summary: The degree to which an information system (including the information technology
+  components that are used to build the system) can be expected to preserve the confidentiality,
+  integrity, and availability of the information being processed, stored, or transmitted
+  by the system across the full range of threats and…
+summary_source: NIST CSRC (NIST SP 800-37 Rev. 2)
 aliases:
 - trustworthiness
 - system
 related_terms:
 - information-system
 - information-technology
-- backup
-- confidentiality
-- integrity
-- availability
-- information
-- range
+- central-intelligence-agency-cia
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -42,9 +37,4 @@ sources:
 ## Related Terms
 - [information-system](information-system.md)
 - [information-technology](information-technology.md)
-- [backup](backup.md)
-- [confidentiality](confidentiality.md)
-- [integrity](integrity.md)
-- [availability](availability.md)
-- [information](information.md)
-- [range](range.md)
+- [central-intelligence-agency-cia](central-intelligence-agency-cia.md)

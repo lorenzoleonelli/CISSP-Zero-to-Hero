@@ -2,7 +2,8 @@
 term: C, CU, CV
 slug: c-cu-cv
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2), ciphertext (expressed as a byte string).
+summary: Ciphertext (expressed as a byte string).
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2)
 aliases: []
 related_terms:
 - ciphertext

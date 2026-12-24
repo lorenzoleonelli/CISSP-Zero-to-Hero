@@ -2,14 +2,11 @@
 term: access authority
 slug: access-authority
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), an entity responsible for
-  monitoring and granting access privileges for other authorized entities.
+summary: An entity responsible for monitoring and granting access privileges for other
+  authorized entities.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
-related_terms:
-- entity
-- monitoring
-- access
-- authorized
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,9 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "An entity responsible for monitoring and granting access privileges for other authorized entities."
 > Link: https://csrc.nist.gov/glossary/term/access_authority
-
-## Related Terms
-- [entity](entity.md)
-- [monitoring](monitoring.md)
-- [access](access.md)
-- [authorized](authorized.md)

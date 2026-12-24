@@ -2,13 +2,10 @@
 term: <em>Estimator</em>
 slug: em-estimator-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-90B), a technique for estimating the value of
-  a parameter.
+summary: A technique for estimating the value of a parameter.
+summary_source: NIST CSRC (NIST SP 800-90B)
 aliases: []
-related_terms:
-- technique
-- value
-- parameter
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,8 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-90B)
 > "A technique for estimating the value of a parameter."
 > Link: https://csrc.nist.gov/glossary/term/estimator
-
-## Related Terms
-- [technique](technique.md)
-- [value](value.md)
-- [parameter](parameter.md)

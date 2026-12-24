@@ -2,7 +2,8 @@
 term: MASK
 slug: mask
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2), a byte string.
+summary: a byte string.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2)
 aliases: []
 related_terms:
 - byte-string

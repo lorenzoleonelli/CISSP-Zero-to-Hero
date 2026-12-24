@@ -2,19 +2,17 @@
 term: cryptographic application programming interface (CAPI)
 slug: cryptographic-application-programming-interface-capi
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), the source code formats
-  and procedures through which an application program accesses cryptographic services,
-  which are defined abstractly compared to their actual implementation. Example, see:
-  PKCS #11, [R2628].'
+summary: 'The source code formats and procedures through which an application program
+  accesses cryptographic services, which are defined abstractly compared to their
+  actual implementation. Example, see: PKCS #11, [R2628].'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases:
 - cryptographic application programming interface
 - CAPI
 related_terms:
 - pkcs-11
-- reference
 - application-program
-- cryptographic
-- implementation
+- pkcs
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -29,7 +27,5 @@ sources:
 
 ## Related Terms
 - [pkcs-11](pkcs-11.md)
-- [reference](reference.md)
 - [application-program](application-program.md)
-- [cryptographic](cryptographic.md)
-- [implementation](implementation.md)
+- [pkcs](pkcs.md)

@@ -2,18 +2,16 @@
 term: Privacy Breach
 slug: privacy-breach
 manual_locked: false
-summary: Per NIST CSRC (NIST Privacy Framework Version 1.0), the loss of control,
-  compromise, unauthorized disclosure, unauthorized acquisition, or any similar occurrence
-  where (1) a person other than an authorized user accesses or potentially accesses
-  data or (2) an authorized user accesses data for an other than authorized purpose.
+summary: The loss of control, compromise, unauthorized disclosure, unauthorized acquisition,
+  or any similar occurrence where (1) a person other than an authorized user accesses
+  or potentially accesses data or (2) an authorized user accesses data for an other
+  than authorized purpose.
+summary_source: NIST CSRC (NIST Privacy Framework Version 1.0)
 aliases: []
 related_terms:
-- privacy
 - compromise
 - unauthorized-disclosure
-- person
 - authorized-user
-- authorized
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,9 +25,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/privacy_breach
 
 ## Related Terms
-- [privacy](privacy.md)
 - [compromise](compromise.md)
 - [unauthorized-disclosure](unauthorized-disclosure.md)
-- [person](person.md)
 - [authorized-user](authorized-user.md)
-- [authorized](authorized.md)

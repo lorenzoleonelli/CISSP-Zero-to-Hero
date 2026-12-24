@@ -2,21 +2,14 @@
 term: learning program
 slug: learning-program
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-50r1), consists of numerous elements led by the
-  learning program managers, who develop a strategic plan to deliver a right-sized
-  program to reduce organizational cybersecurity and privacy risks via workforce education
-  and training. Operates throughout the year and incorporates plans for ongoing improvements
-  that are based on rigorous assessments and metrics that support compliance and other
-  mandated reporting.
+summary: Consists of numerous elements led by the learning program managers, who develop
+  a strategic plan to deliver a right-sized program to reduce organizational cybersecurity
+  and privacy risks via workforce education and training.
+summary_source: NIST CSRC (NIST SP 800-50r1)
 aliases: []
 related_terms:
 - cybersecurity
 - privacy
-- education
-- training
-- metrics
-- support
-- reporting
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -32,8 +25,3 @@ sources:
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
 - [privacy](privacy.md)
-- [education](education.md)
-- [training](training.md)
-- [metrics](metrics.md)
-- [support](support.md)
-- [reporting](reporting.md)

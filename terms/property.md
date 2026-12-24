@@ -2,13 +2,12 @@
 term: '*-property'
 slug: property
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), synonym for "confinement property"
-  in the context of the Bell- LaPadula model. Pronunciation: star property.'
+summary: 'Synonym for "confinement property" in the context of the Bell- LaPadula
+  model. Pronunciation: star property.'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - confinement-property
-- context
-- model
 - star-property
 review_status: sourced_draft
 review_reasons: []
@@ -24,6 +23,4 @@ sources:
 
 ## Related Terms
 - [confinement-property](confinement-property.md)
-- [context](context.md)
-- [model](model.md)
 - [star-property](star-property.md)

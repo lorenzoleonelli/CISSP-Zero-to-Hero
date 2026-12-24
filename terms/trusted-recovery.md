@@ -2,21 +2,13 @@
 term: trusted recovery
 slug: trusted-recovery
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), ability to ensure recovery
-  without compromise after a system failure. Per IETF RFC 4949 (Informational / Cross-reference),
-  a process that, after a system has experienced a failure or an attack, restores
-  the system to normal operation (or to a secure state) without causing a security
-  compromise. (See: recovery.).'
+summary: Ability to ensure recovery without compromise after a system failure.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
 - recovery
 - compromise
-- backup
 - failure
-- reference
-- process
-- attack
-- normal-operation
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -40,9 +32,4 @@ sources:
 ## Related Terms
 - [recovery](recovery.md)
 - [compromise](compromise.md)
-- [backup](backup.md)
 - [failure](failure.md)
-- [reference](reference.md)
-- [process](process.md)
-- [attack](attack.md)
-- [normal-operation](normal-operation.md)

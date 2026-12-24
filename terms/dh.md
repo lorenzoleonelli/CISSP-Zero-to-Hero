@@ -2,17 +2,15 @@
 term: DH
 slug: dh
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-113), a method used to securely exchange or establish
-  secret keys across an insecure network. Ephemeral Diffie-Hellman is used to create
-  temporary or single-use secret keys.
-aliases: []
+summary: A method used to securely exchange or establish secret keys across an insecure
+  network. Ephemeral Diffie-Hellman is used to create temporary or single-use secret
+  keys.
+summary_source: NIST CSRC (NIST SP 800-113)
+aliases:
+- Diffie-Hellman
 related_terms:
 - secret
-- network
 - ephemeral
-- diffie-hellman
-- agreement
-- primitive
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -35,8 +33,4 @@ sources:
 
 ## Related Terms
 - [secret](secret.md)
-- [network](network.md)
 - [ephemeral](ephemeral.md)
-- [diffie-hellman](diffie-hellman.md)
-- [agreement](agreement.md)
-- [primitive](primitive.md)

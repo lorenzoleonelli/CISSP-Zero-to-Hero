@@ -2,12 +2,11 @@
 term: joint authorization
 slug: joint-authorization
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-37 Rev. 1), security authorization
-  involving multiple authorizing officials.
+summary: Security authorization involving multiple authorizing officials.
+summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-37 Rev. 1)
 aliases: []
 related_terms:
 - security-authorization
-- authorization
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -30,4 +29,3 @@ sources:
 
 ## Related Terms
 - [security-authorization](security-authorization.md)
-- [authorization](authorization.md)

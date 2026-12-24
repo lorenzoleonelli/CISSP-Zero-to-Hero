@@ -2,15 +2,12 @@
 term: Trusted Party
 slug: trusted-party
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-226), a party that can be expected to keep sensitive
-  data safe and not disclose it to others.
+summary: A party that can be expected to keep sensitive data safe and not disclose
+  it to others.
+summary_source: NIST CSRC (NIST SP 800-226)
 aliases: []
 related_terms:
-- party
 - sensitive
-- trusted
-- cryptographic
-- entity
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -46,8 +43,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/trusted_party
 
 ## Related Terms
-- [party](party.md)
 - [sensitive](sensitive.md)
-- [trusted](trusted.md)
-- [cryptographic](cryptographic.md)
-- [entity](entity.md)

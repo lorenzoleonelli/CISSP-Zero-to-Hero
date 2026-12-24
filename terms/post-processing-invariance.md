@@ -2,14 +2,13 @@
 term: post‐processing invariance
 slug: post-processing-invariance
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-226), a property of differential privacy. It says
-  that the output of a differentially private mechanism remains differentially private,
-  even if further processing is performed on it.
+summary: A property of differential privacy. It says that the output of a differentially
+  private mechanism remains differentially private, even if further processing is
+  performed on it.
+summary_source: NIST CSRC (NIST SP 800-226)
 aliases: []
 related_terms:
 - differential-privacy
-- mechanism
-- processing
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,5 +23,3 @@ sources:
 
 ## Related Terms
 - [differential-privacy](differential-privacy.md)
-- [mechanism](mechanism.md)
-- [processing](processing.md)

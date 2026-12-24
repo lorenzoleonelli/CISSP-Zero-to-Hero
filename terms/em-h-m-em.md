@@ -2,10 +2,11 @@
 term: <em>H(M)</em>
 slug: em-h-m-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-102), a hash value that is generated on M.
+summary: A hash value that is generated on M.
+summary_source: NIST CSRC (NIST SP 800-102)
 aliases: []
 related_terms:
-- hash-value
+- hash-digest
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,4 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/hm
 
 ## Related Terms
-- [hash-value](hash-value.md)
+- [hash-digest](hash-digest.md)

@@ -2,14 +2,14 @@
 term: DoH protocol
 slug: doh-protocol
 manual_locked: false
-summary: Per Huntress, dNS over HTTPS (DoH) is a protocol that ensures privacy and
-  security by encrypting your DNS queries.
+summary: DNS over HTTPS (DoH) is a protocol that ensures privacy and security by encrypting
+  your DNS queries.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
-- https
-- protocol
 - privacy
-- negative-control-security
+- domain-name-system-dns
+- https
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,7 +23,6 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [https](https.md)
-- [protocol](protocol.md)
 - [privacy](privacy.md)
-- [negative-control-security](negative-control-security.md)
+- [domain-name-system-dns](domain-name-system-dns.md)
+- [https](https.md)

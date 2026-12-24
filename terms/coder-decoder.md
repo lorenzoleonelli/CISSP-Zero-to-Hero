@@ -2,12 +2,11 @@
 term: Coder-Decoder
 slug: coder-decoder
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-58), coder/decoder, which converts analog voice
-  into digital data and back again, and may also compress and decompress the data
-  for more efficient transmission.
+summary: coder/decoder, which converts analog voice into digital data and back again,
+  and may also compress and decompress the data for more efficient transmission.
+summary_source: NIST CSRC (NIST SP 800-58)
 aliases: []
-related_terms:
-- transmission
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,6 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-58)
 > "coder/decoder, which converts analog voice into digital data and back again, and may also compress and decompress the data for more efficient transmission."
 > Link: https://csrc.nist.gov/glossary/term/coder_decoder
-
-## Related Terms
-- [transmission](transmission.md)

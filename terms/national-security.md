@@ -2,11 +2,11 @@
 term: national security
 slug: national-security
 manual_locked: false
-summary: Per IETF RFC 4949 (Other / Non-security term), /U.S. Government/ The national
-  defense or foreign relations of the United States of America.
+summary: /U.S. Government/ The national defense or foreign relations of the United
+  States of America.
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases: []
-related_terms:
-- negative-control-security
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +18,3 @@ sources:
 ### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
 > "/U.S. Government/ The national defense or foreign relations of the United States of America."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [negative-control-security](negative-control-security.md)

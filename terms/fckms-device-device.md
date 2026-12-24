@@ -2,17 +2,15 @@
 term: FCKMS Device (Device)
 slug: fckms-device-device
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), any combination of FCKMS components that
-  serve a specific purpose (e.g., firewalls, routers, transmission devices, cryptographic
-  modules, and data storage devices).
+summary: Any combination of FCKMS components that serve a specific purpose (e.g.,
+  firewalls, routers, transmission devices, cryptographic modules, and data storage
+  devices).
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases:
 - FCKMS Device
 - Device
 related_terms:
 - fckms
-- specific
-- transmission
-- cryptographic
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,6 +25,3 @@ sources:
 
 ## Related Terms
 - [fckms](fckms.md)
-- [specific](specific.md)
-- [transmission](transmission.md)
-- [cryptographic](cryptographic.md)

@@ -2,10 +2,10 @@
 term: El Gamal algorithm
 slug: el-gamal-algorithm
 manual_locked: false
-summary: Per IETF RFC 4949 (Normative / Defined term), an algorithm for asymmetric
-  cryptography, invented in 1985 by Taher El Gamal, that is based on the difficulty
-  of calculating discrete logarithms and can be used for both encryption and digital
-  signatures. [ElGa].
+summary: An algorithm for asymmetric cryptography, invented in 1985 by Taher El Gamal,
+  that is based on the difficulty of calculating discrete logarithms and can be used
+  for both encryption and digital signatures. [ElGa]
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - algorithm

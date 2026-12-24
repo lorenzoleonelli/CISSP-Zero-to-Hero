@@ -2,19 +2,16 @@
 term: <em>r</em>
 slug: em-r-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-108r1), an integer that is less than or equal
-  to 32, whose value is the bit length of the agreed-upon binary encoding of a counter
-  <i>i</i> used as input during invocations of the PRF employed by a KDF.
+summary: An integer that is less than or equal to 32, whose value is the bit length
+  of the agreed-upon binary encoding of a counter <i>i</i> used as input during invocations
+  of the PRF employed by a KDF.
+summary_source: NIST CSRC (NIST SP 800-108r1)
 aliases: []
 related_terms:
-- value
 - bit-length
 - counter
-- counter-mode-ctr
-- algorithm
-- block
-- operation
-- randomized-message
+- prf
+- kdf
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -57,11 +54,7 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/r
 
 ## Related Terms
-- [value](value.md)
 - [bit-length](bit-length.md)
 - [counter](counter.md)
-- [counter-mode-ctr](counter-mode-ctr.md)
-- [algorithm](algorithm.md)
-- [block](block.md)
-- [operation](operation.md)
-- [randomized-message](randomized-message.md)
+- [prf](prf.md)
+- [kdf](kdf.md)

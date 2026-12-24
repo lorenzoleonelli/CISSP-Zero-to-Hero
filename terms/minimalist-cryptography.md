@@ -2,8 +2,9 @@
 term: Minimalist Cryptography
 slug: minimalist-cryptography
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-98), cryptography that can be implemented on devices
-  with very limited memory and computing capabilities, such as RFID tags.
+summary: Cryptography that can be implemented on devices with very limited memory
+  and computing capabilities, such as RFID tags.
+summary_source: NIST CSRC (NIST SP 800-98)
 aliases: []
 related_terms:
 - cryptography

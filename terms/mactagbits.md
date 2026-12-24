@@ -2,12 +2,12 @@
 term: MacTagBits
 slug: mactagbits
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2), the bit length of the MAC tag such
-  that MacTagBits = 8 ´ MacTagLen.
+summary: The bit length of the MAC tag such that MacTagBits = 8 ´ MacTagLen.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2)
 aliases: []
 related_terms:
 - bit-length
-- mac-tag
+- mandatory-access-control-mac
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,4 @@ sources:
 
 ## Related Terms
 - [bit-length](bit-length.md)
-- [mac-tag](mac-tag.md)
+- [mandatory-access-control-mac](mandatory-access-control-mac.md)

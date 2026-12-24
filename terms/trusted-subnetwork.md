@@ -2,17 +2,14 @@
 term: trusted subnetwork
 slug: trusted-subnetwork
 manual_locked: false
-summary: Per IETF RFC 4949 (Informational / Cross-reference), a subnetwork containing
-  hosts and routers that trust each other not to engage in active or passive attacks.
-  (There also is an assumption that the underlying communication channels, such as
-  telephone lines or a LAN, are protected from attack.).
+summary: A subnetwork containing hosts and routers that trust each other not to engage
+  in active or passive attacks. (There also is an assumption that the underlying communication
+  channels, such as telephone lines or a LAN, are protected from attack.)
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
-- reference
 - subnetwork
-- trust
-- assumption
-- attack
+- lan
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,8 +23,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [reference](reference.md)
 - [subnetwork](subnetwork.md)
-- [trust](trust.md)
-- [assumption](assumption.md)
-- [attack](attack.md)
+- [lan](lan.md)

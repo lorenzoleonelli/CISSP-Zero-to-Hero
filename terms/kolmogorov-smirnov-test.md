@@ -2,8 +2,9 @@
 term: Kolmogorov-Smirnov Test
 slug: kolmogorov-smirnov-test
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-22 Rev. 1a), a statistical test that may be used
-  to determine if a set of data comes from a particular probability distribution.
+summary: A statistical test that may be used to determine if a set of data comes from
+  a particular probability distribution.
+summary_source: NIST CSRC (NIST SP 800-22 Rev. 1a)
 aliases: []
 related_terms:
 - probability-distribution

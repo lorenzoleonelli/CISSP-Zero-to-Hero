@@ -2,14 +2,14 @@
 term: access policy
 slug: access-policy
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a kind of "security
-  policy". (See: access, access control.).'
+summary: 'A kind of "security policy". (See: access, access control.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - access
 - access-control
-- reference
 - security-policy
+- ac
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,5 +25,5 @@ sources:
 ## Related Terms
 - [access](access.md)
 - [access-control](access-control.md)
-- [reference](reference.md)
 - [security-policy](security-policy.md)
+- [ac](ac.md)

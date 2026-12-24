@@ -2,14 +2,14 @@
 term: Assessment Boundary
 slug: assessment-boundary
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8011 Vol. 1), the scope of (assessment objects included
-  in) an organization’s ISCM implementation to which assessment of objects is applied.
-  Typically, assessment boundary includes an entire network to its outside perimeter.
+summary: The scope of (assessment objects included in) an organization’s ISCM implementation
+  to which assessment of objects is applied. Typically, assessment boundary includes
+  an entire network to its outside perimeter.
+summary_source: NIST CSRC (NISTIR 8011 Vol. 1)
 aliases: []
 related_terms:
-- implementation
-- network
 - perimeter
+- information-security-continuous-monitoring-iscm
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,6 +23,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/assessment_boundary
 
 ## Related Terms
-- [implementation](implementation.md)
-- [network](network.md)
 - [perimeter](perimeter.md)
+- [information-security-continuous-monitoring-iscm](information-security-continuous-monitoring-iscm.md)

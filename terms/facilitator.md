@@ -2,13 +2,10 @@
 term: Facilitator
 slug: facilitator
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-84), a person that leads a discussion among exercise
-  participants.
+summary: A person that leads a discussion among exercise participants.
+summary_source: NIST CSRC (NIST SP 800-84)
 aliases: []
-related_terms:
-- person
-- discussion
-- exercise
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,8 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-84)
 > "A person that leads a discussion among exercise participants."
 > Link: https://csrc.nist.gov/glossary/term/facilitator
-
-## Related Terms
-- [person](person.md)
-- [discussion](discussion.md)
-- [exercise](exercise.md)

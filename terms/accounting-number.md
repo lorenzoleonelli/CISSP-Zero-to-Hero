@@ -2,13 +2,13 @@
 term: accounting number
 slug: accounting-number
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), a number assigned to an
-  individual item of COMSEC material at its point of origin to facilitate its handling
-  and accounting.
+summary: A number assigned to an individual item of COMSEC material at its point of
+  origin to facilitate its handling and accounting.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
-- individual
 - comsec-material
+- administrative-incident-comsec
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,5 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/accounting_number
 
 ## Related Terms
-- [individual](individual.md)
 - [comsec-material](comsec-material.md)
+- [administrative-incident-comsec](administrative-incident-comsec.md)

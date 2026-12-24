@@ -2,12 +2,11 @@
 term: Data Encryption
 slug: data-encryption
 manual_locked: false
-summary: Per Huntress, data encryption is the process of converting readable data
-  (plaintext) into an unreadable format (ciphertext) using mathematical algorithms
-  and secret keys.
+summary: Data encryption is the process of converting readable data (plaintext) into
+  an unreadable format (ciphertext) using mathematical algorithms and secret keys.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
-- process
 - plaintext
 - ciphertext
 - secret
@@ -24,7 +23,6 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [process](process.md)
 - [plaintext](plaintext.md)
 - [ciphertext](ciphertext.md)
 - [secret](secret.md)

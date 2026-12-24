@@ -2,15 +2,14 @@
 term: <em>x -1 mod n</em>
 slug: em-x-1-mod-n-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2), the multiplicative inverse of the
-  integer x modulo the positive integer n. This quantity is defined if and only if
-  x is relatively prime to n. For the purposes of this Recommendation, y = x-1 mod
-  n is the unique integer satisfying the following two conditions:.
+summary: 'The multiplicative inverse of the integer x modulo the positive integer
+  n. This quantity is defined if and only if x is relatively prime to n. For the purposes
+  of this Recommendation, y = x-1 mod n is the unique integer satisfying the following
+  two conditions:'
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2)
 aliases: []
 related_terms:
-- inverse
 - relatively-prime
-- recommendation
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -32,6 +31,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/x__1_mod_n
 
 ## Related Terms
-- [inverse](inverse.md)
 - [relatively-prime](relatively-prime.md)
-- [recommendation](recommendation.md)

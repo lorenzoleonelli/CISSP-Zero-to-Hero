@@ -2,15 +2,14 @@
 term: Credential Stuffing
 slug: credential-stuffing
 manual_locked: false
-summary: Per Huntress, credential stuffing is a type of cyberattack where stolen username-password
+summary: Credential stuffing is a type of cyberattack where stolen username-password
   combos (from past breaches) are reused in automated login attempts across various
   platforms.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - cyberattack
 - password
-- key-transport-automated
-- login
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,5 +25,3 @@ sources:
 ## Related Terms
 - [cyberattack](cyberattack.md)
 - [password](password.md)
-- [key-transport-automated](key-transport-automated.md)
-- [login](login.md)

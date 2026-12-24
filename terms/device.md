@@ -2,20 +2,12 @@
 term: Device
 slug: device
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), a combination of components that function
-  together to serve a specific purpose.
+summary: A combination of components that function together to serve a specific purpose.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases:
 - FCKMS Device (Device)
 - FCKMS Device
-related_terms:
-- communicate-p-function
-- specific
-- key-transport-automated
-- assessment-object
-- addressable
-- fckms-component-component
-- network
-- negative-control-security
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -42,13 +34,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "Any combination of FCKMS components that serve a specific purpose (e.g., firewalls, routers, transmission devices, cryptographic modules, and data storage devices)."
 > Link: https://csrc.nist.gov/glossary/term/fckms_device
-
-## Related Terms
-- [communicate-p-function](communicate-p-function.md)
-- [specific](specific.md)
-- [key-transport-automated](key-transport-automated.md)
-- [assessment-object](assessment-object.md)
-- [addressable](addressable.md)
-- [fckms-component-component](fckms-component-component.md)
-- [network](network.md)
-- [negative-control-security](negative-control-security.md)

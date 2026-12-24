@@ -2,18 +2,16 @@
 term: classify
 slug: classify
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), to officially designate
-  an information item or type of information as being classified and assigned to a
-  specific security level. (See: classified, declassify, security level.).'
+summary: 'To officially designate an information item or type of information as being
+  classified and assigned to a specific security level. (See: classified, declassify,
+  security level.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - classified
 - declassify
 - security-level
-- reference
 - information-item
-- information
-- specific
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,7 +28,4 @@ sources:
 - [classified](classified.md)
 - [declassify](declassify.md)
 - [security-level](security-level.md)
-- [reference](reference.md)
 - [information-item](information-item.md)
-- [information](information.md)
-- [specific](specific.md)

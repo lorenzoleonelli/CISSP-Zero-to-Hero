@@ -2,11 +2,11 @@
 term: Feature Phone
 slug: feature-phone
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-101 Rev. 1), a mobile device that primarily provide
-  users with simple voice and text messaging services.
+summary: A mobile device that primarily provide users with simple voice and text messaging
+  services.
+summary_source: NIST CSRC (NIST SP 800-101 Rev. 1)
 aliases: []
-related_terms:
-- device
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1)
 > "A mobile device that primarily provide users with simple voice and text messaging services."
 > Link: https://csrc.nist.gov/glossary/term/feature_phone
-
-## Related Terms
-- [device](device.md)

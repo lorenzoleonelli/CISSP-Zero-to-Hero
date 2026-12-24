@@ -2,8 +2,9 @@
 term: Boot Record Infector
 slug: boot-record-infector
 manual_locked: false
-summary: Per SANS, a boot record infector is a piece of malware that inserts malicious
-  code into the boot sector of a disk.
+summary: A boot record infector is a piece of malware that inserts malicious code
+  into the boot sector of a disk.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - malware

@@ -2,18 +2,15 @@
 term: Weaponization
 slug: weaponization
 manual_locked: false
-summary: Per CISA, an attacker creates malware or malicious payloads to use against
-  the target by designing new forms of malware. Modifying existing programs to better
-  match the vulnerabilities they're trying to exploit. Per Huntress, in cybersecurity,
-  weaponization uses non-harmful tools or documents maliciously to inflict harm.
+summary: An attacker creates malware or malicious payloads to use against the target
+  by designing new forms of malware. Modifying existing programs to better match the
+  vulnerabilities they're trying to exploit
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - attacker
 - malware
-- target
-- match
 - exploit
-- cybersecurity
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -37,7 +34,4 @@ sources:
 ## Related Terms
 - [attacker](attacker.md)
 - [malware](malware.md)
-- [target](target.md)
-- [match](match.md)
 - [exploit](exploit.md)
-- [cybersecurity](cybersecurity.md)

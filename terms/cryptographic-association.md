@@ -2,16 +2,14 @@
 term: cryptographic association
 slug: cryptographic-association
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a security association
-  that involves the use of cryptography to provide security services for data exchanged
-  by the associated entities. (See: ISAKMP.).'
+summary: 'A security association that involves the use of cryptography to provide
+  security services for data exchanged by the associated entities. (See: ISAKMP.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - internet-security-association-and-key-management-protocol-isakmp
-- reference
 - specialty-area-sa
 - cryptography
-- negative-control-security
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,7 +24,5 @@ sources:
 
 ## Related Terms
 - [internet-security-association-and-key-management-protocol-isakmp](internet-security-association-and-key-management-protocol-isakmp.md)
-- [reference](reference.md)
 - [specialty-area-sa](specialty-area-sa.md)
 - [cryptography](cryptography.md)
-- [negative-control-security](negative-control-security.md)

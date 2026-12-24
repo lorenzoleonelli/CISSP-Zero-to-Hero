@@ -2,13 +2,12 @@
 term: Stack Mashing
 slug: stack-mashing
 manual_locked: false
-summary: Per SANS, stack mashing is the technique of using a buffer overflow to trick
-  a computer into executing arbitrary code.
+summary: Stack mashing is the technique of using a buffer overflow to trick a computer
+  into executing arbitrary code.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
-- technique
 - buffer-overflow
-- computer
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +21,4 @@ sources:
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms
-- [technique](technique.md)
 - [buffer-overflow](buffer-overflow.md)
-- [computer](computer.md)

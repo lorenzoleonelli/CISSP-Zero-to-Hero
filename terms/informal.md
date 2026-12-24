@@ -2,8 +2,8 @@
 term: informal
 slug: informal
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), expressed in natural language.
-  [CCIB] (Compare: formal, semiformal.).'
+summary: 'Expressed in natural language. [CCIB] (Compare: formal, semiformal.)'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - formal

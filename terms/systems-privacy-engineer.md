@@ -2,13 +2,12 @@
 term: systems privacy engineer
 slug: systems-privacy-engineer
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-37 Rev. 2), individual assigned responsibility
-  for conducting systems privacy engineering activities.
+summary: Individual assigned responsibility for conducting systems privacy engineering
+  activities.
+summary_source: NIST CSRC (NIST SP 800-37 Rev. 2)
 aliases: []
 related_terms:
-- individual
 - systems-privacy-engineering
-- activities
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/systems_privacy_engineer
 
 ## Related Terms
-- [individual](individual.md)
 - [systems-privacy-engineering](systems-privacy-engineering.md)
-- [activities](activities.md)

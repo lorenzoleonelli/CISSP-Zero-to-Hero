@@ -2,11 +2,10 @@
 term: Probative Data
 slug: probative-data
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72), information that
-  reveals the truth of an allegation.
+summary: Information that reveals the truth of an allegation.
+summary_source: NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72)
 aliases: []
-related_terms:
-- information
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72)
 > "Information that reveals the truth of an allegation."
 > Link: https://csrc.nist.gov/glossary/term/probative_data
-
-## Related Terms
-- [information](information.md)

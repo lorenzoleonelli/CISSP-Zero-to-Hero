@@ -2,43 +2,14 @@
 term: Risk Analysis
 slug: risk-analysis
 manual_locked: false
-summary: 'Per CISA, the systematic examination of the components and characteristics
-  of risk. Per NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1), the process of identifying
-  risks to organizational operations (including mission, functions, image, reputation),
-  organizational assets, individuals, other organizations, and the Nation, resulting
-  from the operation of an information system. A part of risk management incorporates
-  threat and vulnerability analyses, and considers mitigations provided by security
-  controls planned or in place. Per IETF RFC 4949 (Informational / Cross-reference),
-  an assessment process that systematically (a) identifies valuable system resources
-  and threats to those resources, (b) quantifies loss exposures (i.e., loss potential)
-  based on estimated frequencies and costs of occurrence, and (c) (optionally) recommends
-  how to allocate available resources to countermeasures so as to minimize total exposure.
-  (See: risk management, business-case analysis. Compare: threat analysis.) Tutorial:
-  Usually, it is financially and technically infeasible to avoid or transfer all risks
-  (see: "first corollary" of "second law" under "Courtney''s laws"), and some residual
-  risks will remain, even after all available countermeasures have been deployed (see:
-  "second corollary" of "second law" under "Courtney''s laws"). Thus, a risk analysis
-  typically lists risks in order of cost and criticality, thereby determining where
-  countermeasures should be applied first. [FP031, R2196] In some contexts, it is
-  infeasible or inadvisable to attempt a complete or quantitative risk analysis because
-  needed data, time, and expertise are not available. Instead, basic answers to questions
-  about threats and risks may be already built into institutional security policies.
-  For example, U.S. DoD policies for data confidentiality "do not explicitly itemize
-  the range of expected threats" but instead "reflect an operational approach... by
-  stating the particular management controls that must be used to achieve [confidentiality]...
-  Thus, they avoid listing threats, which would represent a severe risk in itself,
-  and avoid the risk of poor security design implicit in taking a fresh approach to
-  each new problem". [NRC91].'
-aliases: []
+summary: The systematic examination of the components and characteristics of risk.
+summary_source: CISA Glossary
+aliases:
+- risk assessment
 related_terms:
 - risk-management
 - business-case-analysis
 - threat-analysis
-- examination
-- process
-- mission
-- image
-- individuals
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -172,13 +143,13 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/risk_analysis
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 2)
-> "The process of identifying risks to organizational operations
-(including mission, functions, image, reputation), organizational
-assets, individuals, other organizations, and the Nation, resulting
-from the operation of an information system. Part of risk
-management, incorporates threat and vulnerability analyses,
-and considers mitigations provided by security controls planned
-or in place."
+> The process of identifying risks to organizational operations
+> (including mission, functions, image, reputation), organizational
+> assets, individuals, other organizations, and the Nation, resulting
+> from the operation of an information system. Part of risk
+> management, incorporates threat and vulnerability analyses,
+> and considers mitigations provided by security controls planned
+> or in place.
 > Link: https://csrc.nist.gov/glossary/term/risk_analysis
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5)
@@ -206,15 +177,14 @@ or in place."
 > Link: https://csrc.nist.gov/glossary/term/risk_analysis
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "An assessment process that systematically (a) identifies valuable system resources and threats to those resources, (b) quantifies loss exposures (i.e., loss potential) based on estimated frequencies and costs of occurrence, and (c) (optionally) recommends how to allocate available resources to countermeasures so as to minimize total exposure. (See: risk management, business-case analysis. Compare: threat analysis.) Tutorial: Usually, it is financially and technically infeasible to avoid or transfer all risks (see: "first corollary" of "second law" under "Courtney's laws"), and some residual risks will remain, even after all available countermeasures have been deployed (see: "second corollary" of "second law" under "Courtney's laws"). Thus, a risk analysis typically lists risks in order of cost and criticality, thereby determining where countermeasures should be applied first. [FP031, R2196] In some contexts, it is infeasible or inadvisable to attempt a complete or quantitative risk analysis because needed data, time, and expertise are not available. Instead, basic answers to questions about threats and risks may be already built into institutional security policies. For example, U.S. DoD policies for data confidentiality "do not explicitly itemize the range of expected threats" but instead "reflect an operational approach... by stating the particular management controls that must be used to achieve [confidentiality]... Thus, they avoid listing threats, which would represent a severe risk in itself, and avoid the risk of poor security design implicit in taking a fresh approach to each new problem". [NRC91]"
+> An assessment process that systematically (a) identifies valuable system resources and threats to those resources, (b) quantifies loss exposures (i.e., loss potential) based on estimated frequencies and costs of occurrence, and (c) (optionally) recommends how to allocate available resources to countermeasures so as to minimize total exposure. (See: risk management, business-case analysis. Compare: threat analysis.)
+>
+> Tutorial: Usually, it is financially and technically infeasible to avoid or transfer all risks (see: "first corollary" of "second law" under "Courtney's laws"), and some residual risks will remain, even after all available countermeasures have been deployed (see: "second corollary" of "second law" under "Courtney's laws"). Thus, a risk analysis typically lists risks in order of cost and criticality, thereby determining where countermeasures should be applied first. [FP031, R2196]
+>
+> In some contexts, it is infeasible or inadvisable to attempt a complete or quantitative risk analysis because needed data, time, and expertise are not available. Instead, basic answers to questions about threats and risks may be already built into institutional security policies. For example, U.S. DoD policies for data confidentiality "do not explicitly itemize the range of expected threats" but instead "reflect an operational approach ... by stating the particular management controls that must be used to achieve [confidentiality] ... Thus, they avoid listing threats, which would represent a severe risk in itself, and avoid the risk of poor security design implicit in taking a fresh approach to each new problem". [NRC91]
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [risk-management](risk-management.md)
 - [business-case-analysis](business-case-analysis.md)
 - [threat-analysis](threat-analysis.md)
-- [examination](examination.md)
-- [process](process.md)
-- [mission](mission.md)
-- [image](image.md)
-- [individuals](individuals.md)

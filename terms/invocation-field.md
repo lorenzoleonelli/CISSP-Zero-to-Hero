@@ -2,15 +2,12 @@
 term: Invocation Field
 slug: invocation-field
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38D), in the deterministic construction of IVs,
-  the field that identifies the sets of inputs to the authenticated encryption function
-  in a particular device or context.
+summary: In the deterministic construction of IVs, the field that identifies the sets
+  of inputs to the authenticated encryption function in a particular device or context.
+summary_source: NIST CSRC (NIST SP 800-38D)
 aliases: []
 related_terms:
-- authenticated-encryption
-- communicate-p-function
-- device
-- context
+- ae
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/invocation_field
 
 ## Related Terms
-- [authenticated-encryption](authenticated-encryption.md)
-- [communicate-p-function](communicate-p-function.md)
-- [device](device.md)
-- [context](context.md)
+- [ae](ae.md)

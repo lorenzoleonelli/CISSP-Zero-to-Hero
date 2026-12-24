@@ -2,19 +2,18 @@
 term: type 1 key
 slug: type-1-key
 manual_locked: false
-summary: Per IETF RFC 4949 (Other / Non-security term), /cryptography, U.S. Government/
-  "Generated and distributed under the auspices of NSA for use in a cryptographic
-  device for the protection of classified and sensitive national security information."
-  [C4009].
+summary: /cryptography, U.S. Government/ "Generated and distributed under the auspices
+  of NSA for use in a cryptographic device for the protection of classified and sensitive
+  national security information." [C4009]
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases: []
 related_terms:
-- negative-control-security
 - cryptography
 - cryptographic-device
-- protection
 - classified
 - sensitive
 - national-security-information
+- national-security-agency-nsa
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,10 +27,9 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
 - [cryptography](cryptography.md)
 - [cryptographic-device](cryptographic-device.md)
-- [protection](protection.md)
 - [classified](classified.md)
 - [sensitive](sensitive.md)
 - [national-security-information](national-security-information.md)
+- [national-security-agency-nsa](national-security-agency-nsa.md)

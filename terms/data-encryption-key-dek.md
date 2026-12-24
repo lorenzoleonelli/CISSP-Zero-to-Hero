@@ -2,17 +2,16 @@
 term: data encryption key (DEK)
 slug: data-encryption-key-dek
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a cryptographic key
-  that is used to encipher application data. (Compare: key-encrypting key.).'
+summary: 'A cryptographic key that is used to encipher application data. (Compare:
+  key-encrypting key.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases:
 - data encryption key
 - DEK
 related_terms:
 - kek
-- reference
 - cryptographic-key
 - encipher
-- application
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -35,7 +34,5 @@ sources:
 
 ## Related Terms
 - [kek](kek.md)
-- [reference](reference.md)
 - [cryptographic-key](cryptographic-key.md)
 - [encipher](encipher.md)
-- [application](application.md)

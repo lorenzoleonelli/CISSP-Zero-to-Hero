@@ -2,8 +2,9 @@
 term: <em>W(S)</em>
 slug: em-w-s-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38F), the output of the wrapping function for
-  KW and KWP applied to the bit string S.
+summary: The output of the wrapping function for KW and KWP applied to the bit string
+  S.
+summary_source: NIST CSRC (NIST SP 800-38F)
 aliases: []
 related_terms:
 - wrapping-function

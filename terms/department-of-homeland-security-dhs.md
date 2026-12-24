@@ -2,14 +2,13 @@
 term: Department of Homeland Security (DHS)
 slug: department-of-homeland-security-dhs
 manual_locked: false
-summary: Per CISA, a cabinet-level executive department of the U.S. federal government
-  responsible for public security, border control, emergency response, and cybersecurity.
+summary: A cabinet-level executive department of the U.S. federal government responsible
+  for public security, border control, emergency response, and cybersecurity.
+summary_source: CISA Glossary
 aliases:
 - Department of Homeland Security
 - DHS
 related_terms:
-- public
-- negative-control-security
 - emergency-response
 - cybersecurity
 review_status: sourced_draft
@@ -25,7 +24,5 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [public](public.md)
-- [negative-control-security](negative-control-security.md)
 - [emergency-response](emergency-response.md)
 - [cybersecurity](cybersecurity.md)

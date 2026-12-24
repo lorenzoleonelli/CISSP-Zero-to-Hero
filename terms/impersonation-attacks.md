@@ -2,13 +2,12 @@
 term: Impersonation Attacks
 slug: impersonation-attacks
 manual_locked: false
-summary: Per CISA, an attack type targeted phishing attack where a malicious actor
-  pretends to be someone else or other entities to steal sensitive data.
+summary: An attack type targeted phishing attack where a malicious actor pretends
+  to be someone else or other entities to steal sensitive data
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- attack
 - phishing
-- actor
 - sensitive
 review_status: sourced_draft
 review_reasons: []
@@ -23,7 +22,5 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [attack](attack.md)
 - [phishing](phishing.md)
-- [actor](actor.md)
 - [sensitive](sensitive.md)

@@ -2,14 +2,15 @@
 term: SDE
 slug: sde
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), see: Secure Data Exchange.'
+summary: A LAN security protocol defined by the IEEE 802.10 standard.
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases:
 - Secure Data Exchange (SDE)
 - Secure Data Exchange
 related_terms:
-- negative-control-security
-- protocol
 - ieee-802-10
+- lan
+- institute-of-electrical-and-electronics-engineers-ieee
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -31,6 +32,6 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
-- [protocol](protocol.md)
 - [ieee-802-10](ieee-802-10.md)
+- [lan](lan.md)
+- [institute-of-electrical-and-electronics-engineers-ieee](institute-of-electrical-and-electronics-engineers-ieee.md)

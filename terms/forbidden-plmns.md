@@ -2,14 +2,13 @@
 term: Forbidden PLMNs
 slug: forbidden-plmns
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-101 Rev. 1), a list of Public Land Mobile Networks
-  (PLMNs) maintained on the SIM that the mobile phone cannot automatically contact,
-  usually because service was declined by a foreign provider.
+summary: A list of Public Land Mobile Networks (PLMNs) maintained on the SIM that
+  the mobile phone cannot automatically contact, usually because service was declined
+  by a foreign provider.
+summary_source: NIST CSRC (NIST SP 800-101 Rev. 1)
 aliases: []
 related_terms:
-- public
-- service
-- provider
+- sim
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -31,6 +30,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/forbidden_plmns
 
 ## Related Terms
-- [public](public.md)
-- [service](service.md)
-- [provider](provider.md)
+- [sim](sim.md)

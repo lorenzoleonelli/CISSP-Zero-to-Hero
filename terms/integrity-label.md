@@ -2,17 +2,16 @@
 term: integrity label
 slug: integrity-label
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a security label that
-  tells the degree of confidence that may be placed in the data, and may also tell
-  what countermeasures are required to be applied to protect the data from alteration
-  and destruction. (See: integrity. Compare: classification label.).'
+summary: 'A security label that tells the degree of confidence that may be placed
+  in the data, and may also tell what countermeasures are required to be applied to
+  protect the data from alteration and destruction. (See: integrity. Compare: classification
+  label.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - integrity
 - classification-label
-- reference
 - security-label
-- countermeasures
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,6 +27,4 @@ sources:
 ## Related Terms
 - [integrity](integrity.md)
 - [classification-label](classification-label.md)
-- [reference](reference.md)
 - [security-label](security-label.md)
-- [countermeasures](countermeasures.md)

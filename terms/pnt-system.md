@@ -2,11 +2,13 @@
 term: PNT system
 slug: pnt-system
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8323, NIST IR 8323r1), the components, processes, and
-  parameters that collectively produce the final PNT solution for the consumer.
+summary: The components, processes, and parameters that collectively produce the final
+  PNT solution for the consumer.
+summary_source: NIST CSRC (NISTIR 8323, NIST IR 8323r1)
 aliases: []
 related_terms:
 - pnt-solution
+- availability
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,3 +23,4 @@ sources:
 
 ## Related Terms
 - [pnt-solution](pnt-solution.md)
+- [availability](availability.md)

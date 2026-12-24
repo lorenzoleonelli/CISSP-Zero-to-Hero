@@ -2,14 +2,13 @@
 term: model privacy attacks
 slug: model-privacy-attacks
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), an attack against machine learning models
-  to extract sensitive in­formation about the model.
+summary: An attack against machine learning models to extract sensitive in­formation
+  about the model.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
-- attack
 - machine-learning
 - sensitive
-- model
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,7 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/model_privacy_attacks
 
 ## Related Terms
-- [attack](attack.md)
 - [machine-learning](machine-learning.md)
 - [sensitive](sensitive.md)
-- [model](model.md)

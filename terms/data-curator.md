@@ -2,8 +2,9 @@
 term: data curator
 slug: data-curator
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-226), in a trust model for differential privacy,
-  the data curator is where the data is aggregated.
+summary: In a trust model for differential privacy, the data curator is where the
+  data is aggregated.
+summary_source: NIST CSRC (NIST SP 800-226)
 aliases: []
 related_terms:
 - trust-model

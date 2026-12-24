@@ -2,14 +2,14 @@
 term: Reverse Engineer
 slug: reverse-engineer
 manual_locked: false
-summary: Per Huntress, reverse engineering is like solving a digital puzzle, where
-  each piece of software holds secrets waiting to be unraveled. For cybersecurity
-  professionals, reverse engineering is a powerful tool for understanding software
-  vulnerabilities, analyzing malware, and fortifying digital defenses.
+summary: Reverse engineering is like solving a digital puzzle, where each piece of
+  software holds secrets waiting to be unraveled. For cybersecurity professionals,
+  reverse engineering is a powerful tool for understanding software vulnerabilities,
+  analyzing malware, and fortifying digital defenses.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - reverse-engineering
-- software
 - cybersecurity
 - malware
 review_status: sourced_draft
@@ -26,6 +26,5 @@ sources:
 
 ## Related Terms
 - [reverse-engineering](reverse-engineering.md)
-- [software](software.md)
 - [cybersecurity](cybersecurity.md)
 - [malware](malware.md)

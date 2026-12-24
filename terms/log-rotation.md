@@ -2,14 +2,11 @@
 term: Log Rotation
 slug: log-rotation
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-92), closing a log file and opening a new log
-  file when the first log file is considered to be complete. Per Huntress, log rotation
-  is an automated process used to manage log file sizes by systematically renaming
-  old files and creating new ones.
+summary: Closing a log file and opening a new log file when the first log file is
+  considered to be complete.
+summary_source: NIST CSRC (NIST SP 800-92)
 aliases: []
-related_terms:
-- first
-- automated-process
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -29,7 +26,3 @@ sources:
 ### Huntress — Huntress Cybersecurity 101
 > "Log rotation is an automated process used to manage log file sizes by systematically renaming old files and creating new ones."
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
-
-## Related Terms
-- [first](first.md)
-- [automated-process](automated-process.md)

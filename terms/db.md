@@ -2,15 +2,12 @@
 term: DB
 slug: db
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3), a repository of
-  information that usually holds plant-wide information including process data, recipes,
-  personnel data, and financial data.
+summary: A repository of information that usually holds plant-wide information including
+  process data, recipes, personnel data, and financial data.
+summary_source: NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3)
 aliases: []
 related_terms:
 - repository
-- information
-- process
-- backup
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -33,6 +30,3 @@ sources:
 
 ## Related Terms
 - [repository](repository.md)
-- [information](information.md)
-- [process](process.md)
-- [backup](backup.md)

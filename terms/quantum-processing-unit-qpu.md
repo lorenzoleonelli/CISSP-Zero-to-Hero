@@ -2,18 +2,14 @@
 term: Quantum Processing Unit (QPU)
 slug: quantum-processing-unit-qpu
 manual_locked: false
-summary: Per CISA, a Quantum Processing Unit is the core processor of a quantum computer,
-  utilizing quantum mechanics - specifically superposition and entanglement - to perform
-  complex calculations. As the brain of a quantum system, the QPU manipulates qubits
-  to solve problems in optimization, drug discovery, and AI much faster than classical
-  computers.
+summary: A Quantum Processing Unit is the core processor of a quantum computer, utilizing
+  quantum mechanics - specifically superposition and entanglement - to perform complex
+  calculations.
+summary_source: CISA Glossary
 aliases:
 - Quantum Processing Unit
 - QPU
-related_terms:
-- computer
-- backup
-- discovery
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,8 +21,3 @@ sources:
 ### CISA — CISA Glossary
 > "A Quantum Processing Unit is the core processor of a quantum computer, utilizing quantum mechanics - specifically superposition and entanglement - to perform complex calculations. As the brain of a quantum system, the QPU manipulates qubits to solve problems in optimization, drug discovery, and AI much faster than classical computers"
 > Link: https://www.cisa.gov/
-
-## Related Terms
-- [computer](computer.md)
-- [backup](backup.md)
-- [discovery](discovery.md)

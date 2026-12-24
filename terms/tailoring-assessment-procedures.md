@@ -2,16 +2,13 @@
 term: tailoring assessment procedures
 slug: tailoring-assessment-procedures
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-53A Rev. 5), the process by which assessment procedures
-  defined in SP 800-53A are adjusted or scoped to match the characteristics of a system
-  under assessment, providing organizations with the flexibility needed to meet specific
-  organizational requirements and avoid overly constrained assessment approaches.
+summary: The process by which assessment procedures defined in SP 800-53A are adjusted
+  or scoped to match the characteristics of a system under assessment, providing organizations
+  with the flexibility needed to meet specific organizational requirements and avoid
+  overly constrained assessment approaches.
+summary_source: NIST CSRC (NIST SP 800-53A Rev. 5)
 aliases: []
-related_terms:
-- process
-- match
-- backup
-- specific
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,9 +20,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-53A Rev. 5)
 > "The process by which assessment procedures defined in SP 800-53A are adjusted or scoped to match the characteristics of a system under assessment, providing organizations with the flexibility needed to meet specific organizational requirements and avoid overly constrained assessment approaches."
 > Link: https://csrc.nist.gov/glossary/term/tailoring_assessment_procedures
-
-## Related Terms
-- [process](process.md)
-- [match](match.md)
-- [backup](backup.md)
-- [specific](specific.md)

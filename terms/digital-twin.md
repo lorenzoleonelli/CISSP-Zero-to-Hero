@@ -2,11 +2,12 @@
 term: digital twin
 slug: digital-twin
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8356), the virtual (i.e., digital) representation
-  of a physical or perceived real-world entity, concept, or notion.
-aliases: []
-related_terms:
-- entity
+summary: The virtual (i.e., digital) representation of a physical or perceived real-world
+  entity, concept, or notion.
+summary_source: NIST CSRC (NIST IR 8356)
+aliases:
+- DT
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +19,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST IR 8356)
 > "The virtual (i.e., digital) representation of a physical or perceived real-world entity, concept, or notion."
 > Link: https://csrc.nist.gov/glossary/term/digital_twin
-
-## Related Terms
-- [entity](entity.md)

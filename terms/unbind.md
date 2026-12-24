@@ -2,8 +2,8 @@
 term: Unbind
 slug: unbind
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7695), to deterministically transform a binding into
-  its logical-form construct.
+summary: To deterministically transform a binding into its logical-form construct.
+summary_source: NIST CSRC (NISTIR 7695)
 aliases: []
 related_terms: []
 review_status: sourced_draft

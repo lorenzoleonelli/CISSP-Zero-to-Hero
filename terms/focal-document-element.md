@@ -2,12 +2,12 @@
 term: Focal Document Element
 slug: focal-document-element
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8278r1, NIST IR 8278Ar1), a discrete section, sentence,
-  phrase, or other identifiable piece of content from a Focal Document.
+summary: A discrete section, sentence, phrase, or other identifiable piece of content
+  from a Focal Document.
+summary_source: NIST CSRC (NIST IR 8278r1, NIST IR 8278Ar1)
 aliases: []
 related_terms:
 - focal-document
-- controls
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -30,4 +30,3 @@ sources:
 
 ## Related Terms
 - [focal-document](focal-document.md)
-- [controls](controls.md)

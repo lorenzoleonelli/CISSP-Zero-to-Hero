@@ -2,50 +2,31 @@
 term: Manage Boundaries
 slug: manage-boundaries
 manual_locked: false
-summary: 'Per NIST CSRC (NISTIR 8011 Vol. 1), an ISCM capability that addresses the
-  following network and physical boundary areas: Physical Boundaries – Ensure that
-  movement (of people, media, equipment, etc.) into and out of the physical facility
-  does not compromise security. Filters – Ensure that traffic into and out of the
-  network (and thus out of the physical facility protection) does not compromise security.
-  Do the same for enclaves that subdivide the network. Other – Ensure that information
-  is protected (with adequate strength) when needed to protect confidentiality and
-  integrity, whether that information is in transit or at rest.'
+summary: 'An ISCM capability that addresses the following network and physical boundary
+  areas: Physical Boundaries – Ensure that movement (of people, media, equipment,
+  etc.) into and out of the physical facility does not compromise security.'
+summary_source: 'via Capability, Boundary Management: NIST CSRC (NISTIR 8011 Vol.
+  1)'
 aliases: []
 related_terms:
-- iscm-capability
-- network
-- boundary
-- media
-- facility
+- capability-boundary-management
+- capability-iscm
 - compromise
-- negative-control-security
-- protection
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- information-security-continuous-monitoring-iscm
+review_status: sourced_draft
+review_reasons: []
 sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NISTIR 8011 Vol. 1)
-  url: https://csrc.nist.gov/glossary/term/manage_boundaries
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8011 Vol. 1)
   url: https://csrc.nist.gov/glossary/term/manage_boundaries
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
-> "An ISCM capability that addresses the following network and physical boundary areas: Physical Boundaries – Ensure that movement (of people, media, equipment, etc.) into and out of the physical facility does not compromise security. Filters – Ensure that traffic into and out of the network (and thus out of the physical facility protection) does not compromise security. Do the same for enclaves that subdivide the network. Other – Ensure that information is protected (with adequate strength) when needed to protect confidentiality and integrity, whether that information is in transit or at rest."
-> Link: https://csrc.nist.gov/glossary/term/manage_boundaries
-
-### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
 > "See Capability, Boundary Management."
 > Link: https://csrc.nist.gov/glossary/term/manage_boundaries
 
 ## Related Terms
-- [iscm-capability](iscm-capability.md)
-- [network](network.md)
-- [boundary](boundary.md)
-- [media](media.md)
-- [facility](facility.md)
+- [capability-boundary-management](capability-boundary-management.md)
+- [capability-iscm](capability-iscm.md)
 - [compromise](compromise.md)
-- [negative-control-security](negative-control-security.md)
-- [protection](protection.md)
+- [information-security-continuous-monitoring-iscm](information-security-continuous-monitoring-iscm.md)

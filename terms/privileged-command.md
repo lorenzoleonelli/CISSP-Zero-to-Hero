@@ -2,15 +2,13 @@
 term: privileged command
 slug: privileged-command
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4), a human-initiated
-  command executed on an information system involving the control, monitoring, or
-  administration of the system including security functions and associated security-relevant
-  information.
+summary: A human-initiated command executed on an information system involving the
+  control, monitoring, or administration of the system including security functions
+  and associated security-relevant information.
+summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4)
 aliases: []
 related_terms:
 - information-system
-- monitoring
-- backup
 - security-functions
 - security-relevant-information
 review_status: needs_review
@@ -35,7 +33,5 @@ sources:
 
 ## Related Terms
 - [information-system](information-system.md)
-- [monitoring](monitoring.md)
-- [backup](backup.md)
 - [security-functions](security-functions.md)
 - [security-relevant-information](security-relevant-information.md)

@@ -2,12 +2,12 @@
 term: distributed self-assessment
 slug: distributed-self-assessment
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-137A), the least formal type of assessment; the
-  element judgments are based on the evaluations by small groups that work in parallel.
+summary: The least formal type of assessment; the element judgments are based on the
+  evaluations by small groups that work in parallel.
+summary_source: NIST CSRC (NIST SP 800-137A)
 aliases: []
 related_terms:
 - formal
-- element
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -30,4 +30,3 @@ sources:
 
 ## Related Terms
 - [formal](formal.md)
-- [element](element.md)

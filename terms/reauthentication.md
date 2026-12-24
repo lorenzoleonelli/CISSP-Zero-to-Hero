@@ -2,11 +2,11 @@
 term: reauthentication
 slug: reauthentication
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4), the process of confirming the subscriber’s
-  continued presence and intent to be authenticated during an extended usage session.
+summary: The process of confirming the subscriber’s continued presence and intent
+  to be authenticated during an extended usage session.
+summary_source: NIST CSRC (NIST SP 800-63-4)
 aliases: []
 related_terms:
-- process
 - subscriber
 - intent
 - session
@@ -23,7 +23,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/reauthentication
 
 ## Related Terms
-- [process](process.md)
 - [subscriber](subscriber.md)
 - [intent](intent.md)
 - [session](session.md)

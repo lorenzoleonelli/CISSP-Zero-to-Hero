@@ -2,8 +2,8 @@
 term: Network Extension
 slug: network-extension
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-113), a method of providing partial or complete
-  network access to remote users.
+summary: A method of providing partial or complete network access to remote users.
+summary_source: NIST CSRC (NIST SP 800-113)
 aliases: []
 related_terms:
 - network-access

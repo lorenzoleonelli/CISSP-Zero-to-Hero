@@ -2,10 +2,17 @@
 term: robustness
 slug: robustness
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), see: level of robustness.'
+summary: '/U.S. DoD/ A characterization of (a) the strength of a security function,
+  mechanism, service, or solution and (b) the assurance (or confidence) that it is
+  implemented and functioning. [Cons, IATF] (See: level of concern.)'
+summary_source: 'via level of robustness: IETF RFC 4949 (Normative / Defined term)'
 aliases: []
 related_terms:
 - level-of-robustness
+- strength
+- security-function
+- level-of-concern
+- iatf
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,3 +27,7 @@ sources:
 
 ## Related Terms
 - [level-of-robustness](level-of-robustness.md)
+- [strength](strength.md)
+- [security-function](security-function.md)
+- [level-of-concern](level-of-concern.md)
+- [iatf](iatf.md)

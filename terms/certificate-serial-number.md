@@ -2,14 +2,12 @@
 term: certificate serial number
 slug: certificate-serial-number
 manual_locked: false
-summary: Per IETF RFC 4949, 1. (I) An integer value that (a) is associated with, and
-  may be carried in, a digital certificate; (b) is assigned to the certificate by
-  the certificate's issuer; and (c) is unique among all the certificates produced
-  by that issuer. 2. (O) "An integer value, unique within the issuing CA, [that] is
-  unambiguously associated with a certificate issued by that CA." [X509].
+summary: An integer value that (a) is associated with, and may be carried in, a digital
+  certificate; (b) is assigned to the certificate by the certificate's issuer; and
+  (c) is unique among all the certificates produced by that issuer. 2.
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- value
 - digital-certificate
 - certificate
 - issuer
@@ -22,11 +20,12 @@ sources:
 ---
 
 ### IETF RFC 4949 — IETF RFC 4949
-> "1. (I) An integer value that (a) is associated with, and may be carried in, a digital certificate; (b) is assigned to the certificate by the certificate's issuer; and (c) is unique among all the certificates produced by that issuer. 2. (O) "An integer value, unique within the issuing CA, [that] is unambiguously associated with a certificate issued by that CA." [X509]"
+> 1. (I) An integer value that (a) is associated with, and may be carried in, a digital certificate; (b) is assigned to the certificate by the certificate's issuer; and (c) is unique among all the certificates produced by that issuer.
+>
+> 2. (O) "An integer value, unique within the issuing CA, [that] is unambiguously associated with a certificate issued by that CA." [X509]
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [value](value.md)
 - [digital-certificate](digital-certificate.md)
 - [certificate](certificate.md)
 - [issuer](issuer.md)

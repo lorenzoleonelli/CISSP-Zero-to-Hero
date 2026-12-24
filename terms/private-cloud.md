@@ -2,14 +2,14 @@
 term: Private cloud
 slug: private-cloud
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-145), the cloud infrastructure is provisioned
-  for exclusive use by a single organization comprising multiple consumers (e.g.,
-  business units). It may be owned, managed, and operated by the organization, a third
-  party, or some combination of them, and it may exist on or off premises.
+summary: The cloud infrastructure is provisioned for exclusive use by a single organization
+  comprising multiple consumers (e.g., business units). It may be owned, managed,
+  and operated by the organization, a third party, or some combination of them, and
+  it may exist on or off premises.
+summary_source: NIST CSRC (NIST SP 800-145)
 aliases: []
 related_terms:
 - cloud-infrastructure
-- party
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,4 +24,3 @@ sources:
 
 ## Related Terms
 - [cloud-infrastructure](cloud-infrastructure.md)
-- [party](party.md)

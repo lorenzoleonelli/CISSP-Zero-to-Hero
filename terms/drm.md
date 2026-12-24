@@ -2,14 +2,15 @@
 term: DRM
 slug: drm
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8278r1), a potential mapping between Reference Document
-  Elements identified by finding elements from two or more Reference Documents that
-  map to the same Focal Document Element.
-aliases: []
+summary: A potential mapping between Reference Document Elements identified by finding
+  elements from two or more Reference Documents that map to the same Focal Document
+  Element.
+summary_source: NIST CSRC (NIST IR 8278r1)
+aliases:
+- Derived Relationship Mapping
+- Digital Rights Management
 related_terms:
-- mapping
 - reference-document
-- reference
 - focal-document-element
 review_status: sourced_draft
 review_reasons: []
@@ -24,7 +25,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/drm
 
 ## Related Terms
-- [mapping](mapping.md)
 - [reference-document](reference-document.md)
-- [reference](reference.md)
 - [focal-document-element](focal-document-element.md)

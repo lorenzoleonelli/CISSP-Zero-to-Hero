@@ -2,14 +2,11 @@
 term: tainting
 slug: tainting
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-172, NIST SP 800-172r3), the process of embedding
-  covert capabilities in information, systems, or system components to allow organizations
-  to be alerted to the exfiltration of information.
+summary: The process of embedding covert capabilities in information, systems, or
+  system components to allow organizations to be alerted to the exfiltration of information.
+summary_source: NIST CSRC (NIST SP 800-172, NIST SP 800-172r3)
 aliases: []
 related_terms:
-- process
-- information
-- backup
 - exfiltration
 review_status: sourced_draft
 review_reasons: []
@@ -24,7 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/tainting
 
 ## Related Terms
-- [process](process.md)
-- [information](information.md)
-- [backup](backup.md)
 - [exfiltration](exfiltration.md)

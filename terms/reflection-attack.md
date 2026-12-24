@@ -2,17 +2,14 @@
 term: reflection attack
 slug: reflection-attack
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), an attack in which
-  a valid data transmission is replayed to the originator by an attacker who intercepts
-  the original transmission. (Compare: indirect attack, replay attack.).'
+summary: 'An attack in which a valid data transmission is replayed to the originator
+  by an attacker who intercepts the original transmission. (Compare: indirect attack,
+  replay attack.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - indirect-attack
 - replay-attack
-- reference
-- attack
-- transmission
-- originator
 - attacker
 review_status: sourced_draft
 review_reasons: []
@@ -29,8 +26,4 @@ sources:
 ## Related Terms
 - [indirect-attack](indirect-attack.md)
 - [replay-attack](replay-attack.md)
-- [reference](reference.md)
-- [attack](attack.md)
-- [transmission](transmission.md)
-- [originator](originator.md)
 - [attacker](attacker.md)

@@ -2,15 +2,14 @@
 term: CPE Name
 slug: cpe-name
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7511 Rev. 4), an identifier for a unique uniform resource
-  identifier (URI) assigned to a specific platform type that conforms to the CPE specification.
+summary: An identifier for a unique uniform resource identifier (URI) assigned to
+  a specific platform type that conforms to the CPE specification.
+summary_source: NIST CSRC (NISTIR 7511 Rev. 4)
 aliases: []
 related_terms:
 - identifier
 - uniform-resource-identifier-uri
-- specific
-- platform
-- specification
+- common-platform-enumeration-cpe
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,6 +25,4 @@ sources:
 ## Related Terms
 - [identifier](identifier.md)
 - [uniform-resource-identifier-uri](uniform-resource-identifier-uri.md)
-- [specific](specific.md)
-- [platform](platform.md)
-- [specification](specification.md)
+- [common-platform-enumeration-cpe](common-platform-enumeration-cpe.md)

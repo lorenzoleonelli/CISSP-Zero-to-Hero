@@ -2,14 +2,14 @@
 term: Statistical Test (of a Hypothesis)
 slug: statistical-test-of-a-hypothesis
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-22 Rev. 1a), a function of the data (binary stream)
-  which is computed and used to decide whether or not to reject the null hypothesis.
-  A systematic statistical rule whose purpose is to generate a conclusion regarding
-  whether the experimenter should accept or reject the null hypothesis Ho.
+summary: A function of the data (binary stream) which is computed and used to decide
+  whether or not to reject the null hypothesis. A systematic statistical rule whose
+  purpose is to generate a conclusion regarding whether the experimenter should accept
+  or reject the null hypothesis Ho.
+summary_source: NIST CSRC (NIST SP 800-22 Rev. 1a)
 aliases: []
 related_terms:
-- communicate-p-function
-- hypothesis-alternative
+- hypothesis-null
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,5 +23,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/statistical_test
 
 ## Related Terms
-- [communicate-p-function](communicate-p-function.md)
-- [hypothesis-alternative](hypothesis-alternative.md)
+- [hypothesis-null](hypothesis-null.md)

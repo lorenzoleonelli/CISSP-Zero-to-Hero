@@ -2,13 +2,13 @@
 term: ITDR (Identity Threat Detection and Response)
 slug: itdr-identity-threat-detection-and-response
 manual_locked: false
-summary: Per Huntress, a cybersecurity discipline that focuses on helping organizations
-  and individuals protect their identity infrastructure and assist with remediation
-  related to identity-centric attacks.
+summary: A cybersecurity discipline that focuses on helping organizations and individuals
+  protect their identity infrastructure and assist with remediation related to identity-centric
+  attacks.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - cybersecurity
-- individuals
 - identity
 review_status: sourced_draft
 review_reasons: []
@@ -24,5 +24,4 @@ sources:
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [individuals](individuals.md)
 - [identity](identity.md)

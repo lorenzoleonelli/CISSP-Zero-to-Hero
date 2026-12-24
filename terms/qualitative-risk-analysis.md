@@ -2,8 +2,9 @@
 term: Qualitative Risk Analysis
 slug: qualitative-risk-analysis
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8286), a method for risk analysis that is based on
-  the assignment of a descriptor such as low, medium, or high.
+summary: A method for risk analysis that is based on the assignment of a descriptor
+  such as low, medium, or high.
+summary_source: NIST CSRC (NISTIR 8286)
 aliases: []
 related_terms:
 - risk-analysis

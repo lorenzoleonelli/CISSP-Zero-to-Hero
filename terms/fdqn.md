@@ -2,15 +2,12 @@
 term: FDQN
 slug: fdqn
 manual_locked: false
-summary: Per Huntress, fDQN stands for Fully Qualified Domain Name and is the complete
-  address of a resource on the Internet or a private network.
+summary: FDQN stands for Fully Qualified Domain Name and is the complete address of
+  a resource on the Internet or a private network.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
-- fully-qualified-domain-name
-- address
-- resource
-- internet
-- network
+- fqdn
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,8 +21,4 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [fully-qualified-domain-name](fully-qualified-domain-name.md)
-- [address](address.md)
-- [resource](resource.md)
-- [internet](internet.md)
-- [network](network.md)
+- [fqdn](fqdn.md)

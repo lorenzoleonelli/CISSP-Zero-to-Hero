@@ -2,14 +2,14 @@
 term: continuity
 slug: continuity
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8323, NIST IR 8323r1), the probability that the specified
-  PNT system performance will be maintained for the duration of a phase of operation,
-  presuming that the PNT system was available at the beginning of that phase of operation.
+summary: The probability that the specified PNT system performance will be maintained
+  for the duration of a phase of operation, presuming that the PNT system was available
+  at the beginning of that phase of operation.
+summary_source: NIST CSRC (NISTIR 8323, NIST IR 8323r1)
 aliases: []
 related_terms:
 - pnt-system
-- phase
-- operation
+- availability
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,5 +24,4 @@ sources:
 
 ## Related Terms
 - [pnt-system](pnt-system.md)
-- [phase](phase.md)
-- [operation](operation.md)
+- [availability](availability.md)

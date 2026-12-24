@@ -2,12 +2,15 @@
 term: IP Security Option
 slug: ip-security-option
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), see: Internet Protocol
-  Security Option.'
+summary: Refers to one of three types of IP security options, which are fields that
+  may be added to an IP datagram for carrying security information about the datagram.
+summary_source: 'via Internet Protocol Security Option (IPSO): IETF RFC 4949 (Informational
+  / Cross-reference)'
 aliases: []
 related_terms:
 - internet-protocol-security-option-ipso
-- reference
+- datagram
+- security-information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +25,5 @@ sources:
 
 ## Related Terms
 - [internet-protocol-security-option-ipso](internet-protocol-security-option-ipso.md)
-- [reference](reference.md)
+- [datagram](datagram.md)
+- [security-information](security-information.md)

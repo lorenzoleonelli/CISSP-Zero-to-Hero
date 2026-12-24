@@ -2,8 +2,9 @@
 term: Cyber Security Education Consortium (CSEC)
 slug: cyber-security-education-consortium-csec
 manual_locked: false
-summary: Per CISA, a National Science Foundation (NSF) Advanced Technological Education
-  (ATE) Regional Center of Excellence led by the University of Tulsa.
+summary: A National Science Foundation (NSF) Advanced Technological Education (ATE)
+  Regional Center of Excellence led by the University of Tulsa.
+summary_source: CISA Glossary
 aliases:
 - Cyber Security Education Consortium
 - CSEC

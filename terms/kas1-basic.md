@@ -2,12 +2,10 @@
 term: KAS1-basic
 slug: kas1-basic
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1), the basic
-  form of Key-Agreement Scheme 1.
+summary: The basic form of Key-Agreement Scheme 1.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
 aliases: []
-related_terms:
-- agreement
-- scheme
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
 > "The basic form of Key-Agreement Scheme 1."
 > Link: https://csrc.nist.gov/glossary/term/kas1_basic
-
-## Related Terms
-- [agreement](agreement.md)
-- [scheme](scheme.md)

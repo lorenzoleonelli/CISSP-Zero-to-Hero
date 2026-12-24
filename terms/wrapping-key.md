@@ -2,13 +2,14 @@
 term: wrapping key
 slug: wrapping-key
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), synonym for "KEK". (See: encrypt.
-  Compare: seal, shroud.).'
+summary: 'Synonym for "KEK". (See: encrypt. Compare: seal, shroud.)'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - encrypt
 - seal
 - shroud
+- kek
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,3 +26,4 @@ sources:
 - [encrypt](encrypt.md)
 - [seal](seal.md)
 - [shroud](shroud.md)
+- [kek](kek.md)

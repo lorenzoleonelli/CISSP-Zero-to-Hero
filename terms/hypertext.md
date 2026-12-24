@@ -2,16 +2,15 @@
 term: hypertext
 slug: hypertext
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a computer document,
-  or part of a document, that contains hyperlinks to other documents; i.e., text that
-  contains active pointers to other text. Usually written in HTML and accessed using
-  a web browser. (See: hypermedia.).'
+summary: 'A computer document, or part of a document, that contains hyperlinks to
+  other documents; i.e., text that contains active pointers to other text. Usually
+  written in HTML and accessed using a web browser. (See: hypermedia.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - hypermedia
-- reference
-- computer
 - web-browser
+- hypertext-markup-language-html
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,6 +25,5 @@ sources:
 
 ## Related Terms
 - [hypermedia](hypermedia.md)
-- [reference](reference.md)
-- [computer](computer.md)
 - [web-browser](web-browser.md)
+- [hypertext-markup-language-html](hypertext-markup-language-html.md)

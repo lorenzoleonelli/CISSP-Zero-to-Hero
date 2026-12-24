@@ -2,14 +2,13 @@
 term: Commit-Chain
 slug: commit-chain
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8301), a scheme that enables the off-chain processing
-  of transactions by one or more operators with on-chain state update commitments
-  that do not contain per-transaction data.
+summary: A scheme that enables the off-chain processing of transactions by one or
+  more operators with on-chain state update commitments that do not contain per-transaction
+  data.
+summary_source: NIST CSRC (NISTIR 8301)
 aliases: []
 related_terms:
-- scheme
 - off-chain
-- processing
 - on-chain
 - state-update
 - transaction
@@ -26,9 +25,7 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/commit_chain
 
 ## Related Terms
-- [scheme](scheme.md)
 - [off-chain](off-chain.md)
-- [processing](processing.md)
 - [on-chain](on-chain.md)
 - [state-update](state-update.md)
 - [transaction](transaction.md)

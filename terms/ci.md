@@ -2,28 +2,23 @@
 term: CI
 slug: ci
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-128, NIST SP 800-53 Rev. 4), an aggregation of
-  information system components that is designated for configuration management and
-  treated as a single entity in the configuration management process.
-aliases: []
+summary: An aggregation of information system components that is designated for configuration
+  management and treated as a single entity in the configuration management process.
+summary_source: NIST CSRC (NIST SP 800-128, NIST SP 800-53 Rev. 4)
+aliases:
+- Ciphertext Integrity
+- Configuration Item
+- Critical Infrastructure
 related_terms:
 - aggregation
 - information-system
-- configuration-management
-- entity
-- process
-- parameter
-- backup
-- impact
+- cm
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-128, NIST SP 800-53 Rev. 4)
-  url: https://csrc.nist.gov/glossary/term/ci
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-90B)
   url: https://csrc.nist.gov/glossary/term/ci
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-30 Rev. 1)
@@ -42,10 +37,6 @@ sources:
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-128, NIST SP 800-53 Rev. 4)
 > "An aggregation of information system components that is designated for configuration management and treated as a single entity in the configuration management process."
-> Link: https://csrc.nist.gov/glossary/term/ci
-
-### NIST CSRC — NIST CSRC (NIST SP 800-90B)
-> "An interval estimate [low, high] of a population parameter. If the population is repeatedly sampled, and confidence intervals are computed for each sample with significance level α, approximately 100(1− α) % of the intervals are expected to contain the true population parameter."
 > Link: https://csrc.nist.gov/glossary/term/ci
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-30 Rev. 1)
@@ -67,9 +58,4 @@ sources:
 ## Related Terms
 - [aggregation](aggregation.md)
 - [information-system](information-system.md)
-- [configuration-management](configuration-management.md)
-- [entity](entity.md)
-- [process](process.md)
-- [parameter](parameter.md)
-- [backup](backup.md)
-- [impact](impact.md)
+- [cm](cm.md)

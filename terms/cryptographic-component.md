@@ -2,13 +2,13 @@
 term: cryptographic component
 slug: cryptographic-component
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a generic term for
-  any system component that involves cryptography. (See: cryptographic module.).'
+summary: 'A generic term for any system component that involves cryptography. (See:
+  cryptographic module.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - cryptographic-module
-- reference
-- system-component
+- sc
 - cryptography
 review_status: sourced_draft
 review_reasons: []
@@ -24,6 +24,5 @@ sources:
 
 ## Related Terms
 - [cryptographic-module](cryptographic-module.md)
-- [reference](reference.md)
-- [system-component](system-component.md)
+- [sc](sc.md)
 - [cryptography](cryptography.md)

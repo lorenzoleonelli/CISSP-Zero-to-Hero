@@ -2,12 +2,13 @@
 term: Actor
 slug: actor
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-221), the source of risk that can result in harmful
-  impact.
-aliases: []
+summary: The source of risk that can result in harmful impact.
+summary_source: NIST CSRC (NIST SP 800-221)
+aliases:
+- threat actor
 related_terms:
-- impact
 - threat-actor
+- impact
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -29,5 +30,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/actor
 
 ## Related Terms
-- [impact](impact.md)
 - [threat-actor](threat-actor.md)
+- [impact](impact.md)

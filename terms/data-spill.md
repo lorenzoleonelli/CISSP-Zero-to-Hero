@@ -2,19 +2,18 @@
 term: Data Spill
 slug: data-spill
 manual_locked: false
-summary: Per CISA, a security incident where classified, sensitive, or Controlled
-  Unclassified Information (CUI) moves to an information system, storage medium, or
-  network that is not authorized to handle it.
+summary: A security incident where classified, sensitive, or Controlled Unclassified
+  Information (CUI) moves to an information system, storage medium, or network that
+  is not authorized to handle it.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - security-incident
 - classified
 - sensitive
-- unclassified
-- information
+- cui
 - information-system
-- network
-- authorized
+- handle
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -31,8 +30,6 @@ sources:
 - [security-incident](security-incident.md)
 - [classified](classified.md)
 - [sensitive](sensitive.md)
-- [unclassified](unclassified.md)
-- [information](information.md)
+- [cui](cui.md)
 - [information-system](information-system.md)
-- [network](network.md)
-- [authorized](authorized.md)
+- [handle](handle.md)

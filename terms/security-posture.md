@@ -2,15 +2,15 @@
 term: Security Posture
 slug: security-posture
 manual_locked: false
-summary: Per Huntress, security Posture is the overall strength and readiness of an
-  organization's collective cybersecurity defenses, including its technical controls,
-  policies, and incident response capabilities.
+summary: Security Posture is the overall strength and readiness of an organization's
+  collective cybersecurity defenses, including its technical controls, policies, and
+  incident response capabilities.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - strength
 - cybersecurity
-- controls
-- incident-response
+- incident-handling
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,5 +26,4 @@ sources:
 ## Related Terms
 - [strength](strength.md)
 - [cybersecurity](cybersecurity.md)
-- [controls](controls.md)
-- [incident-response](incident-response.md)
+- [incident-handling](incident-handling.md)

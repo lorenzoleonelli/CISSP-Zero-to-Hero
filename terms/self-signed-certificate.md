@@ -2,20 +2,14 @@
 term: Self-signed certificate
 slug: self-signed-certificate
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4), a public-key certificate whose
-  digital signature may be verified by the public key contained within the certificate.
-  The signature on a self-signed certificate protects the integrity of the data, but
-  does not guarantee the authenticity of the information. The trust of self-signed
-  certificates is based on the secure procedures used to distribute them. Per IETF
-  RFC 4949 (Informational / Cross-reference), a public-key certificate for which the
-  public key bound by the certificate and the private key used to sign the certificate
-  are components of the same key pair, which belongs to the signer. (Compare: root
-  certificate.) Tutorial: In a self-signed X.509 public-key certificate, the issuer''s
-  DN is the same as the subject''s DN.'
+summary: A public-key certificate whose digital signature may be verified by the public
+  key contained within the certificate. The signature on a self-signed certificate
+  protects the integrity of the data, but does not guarantee the authenticity of the
+  information.
+summary_source: NIST CSRC (NIST SP 800-57 Part 1 Rev. 4)
 aliases: []
 related_terms:
 - root-certificate
-- public
 - certificate
 - digital-signature
 - public-key
@@ -53,12 +47,13 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/self_signed_certificate
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "A public-key certificate for which the public key bound by the certificate and the private key used to sign the certificate are components of the same key pair, which belongs to the signer. (Compare: root certificate.) Tutorial: In a self-signed X.509 public-key certificate, the issuer's DN is the same as the subject's DN."
+> A public-key certificate for which the public key bound by the certificate and the private key used to sign the certificate are components of the same key pair, which belongs to the signer. (Compare: root certificate.)
+>
+> Tutorial: In a self-signed X.509 public-key certificate, the issuer's DN is the same as the subject's DN.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [root-certificate](root-certificate.md)
-- [public](public.md)
 - [certificate](certificate.md)
 - [digital-signature](digital-signature.md)
 - [public-key](public-key.md)

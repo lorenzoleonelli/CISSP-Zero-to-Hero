@@ -2,19 +2,14 @@
 term: Integrity protection
 slug: integrity-protection
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), a physical or cryptographic means of providing
-  assurance that information has not been altered in an unauthorized manner since
-  it was created, transmitted, or stored.
-aliases: []
+summary: A physical or cryptographic means of providing assurance that information
+  has not been altered in an unauthorized manner since it was created, transmitted,
+  or stored.
+summary_source: NIST CSRC (NIST SP 800-152)
+aliases:
+- Integrity authentication
 related_terms:
-- cryptographic
-- assurance
-- information
-- process
-- authentication-code
 - integrity-authentication
-- mandatory-access-control-mac
-- digital-signature
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -64,11 +59,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/integrity_protection
 
 ## Related Terms
-- [cryptographic](cryptographic.md)
-- [assurance](assurance.md)
-- [information](information.md)
-- [process](process.md)
-- [authentication-code](authentication-code.md)
 - [integrity-authentication](integrity-authentication.md)
-- [mandatory-access-control-mac](mandatory-access-control-mac.md)
-- [digital-signature](digital-signature.md)

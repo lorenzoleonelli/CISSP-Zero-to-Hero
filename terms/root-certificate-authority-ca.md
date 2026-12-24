@@ -2,19 +2,19 @@
 term: Root Certificate Authority (CA)
 slug: root-certificate-authority-ca
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, NIST SP 1800-21C), in a hierarchical public
-  key infrastructure (PKI), the certification authority (CA) whose public key serves
-  as the most trusted datum (i.e., the beginning of trust paths) for a security domain.
+summary: In a hierarchical public key infrastructure (PKI), the certification authority
+  (CA) whose public key serves as the most trusted datum (i.e., the beginning of trust
+  paths) for a security domain.
+summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 1800-21C)
 aliases:
 - Root Certificate Authority
 - CA
 related_terms:
 - public-key-infrastructure-pki
-- certification-authority-ca
+- ca
 - public-key
 - trusted
-- trust
-- security-domain
+- domain
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -37,8 +37,7 @@ sources:
 
 ## Related Terms
 - [public-key-infrastructure-pki](public-key-infrastructure-pki.md)
-- [certification-authority-ca](certification-authority-ca.md)
+- [ca](ca.md)
 - [public-key](public-key.md)
 - [trusted](trusted.md)
-- [trust](trust.md)
-- [security-domain](security-domain.md)
+- [domain](domain.md)

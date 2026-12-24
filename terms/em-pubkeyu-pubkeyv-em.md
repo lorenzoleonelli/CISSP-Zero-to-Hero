@@ -2,12 +2,11 @@
 term: <em>PubKeyU, PubKeyV</em>
 slug: em-pubkeyu-pubkeyv-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1), public key
-  of party U or V, respectively.
+summary: Public key of party U or V, respectively.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
 aliases: []
 related_terms:
 - public-key
-- party
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +21,3 @@ sources:
 
 ## Related Terms
 - [public-key](public-key.md)
-- [party](party.md)

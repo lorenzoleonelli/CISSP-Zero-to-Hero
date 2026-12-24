@@ -2,15 +2,13 @@
 term: Hashed
 slug: hashed
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-106), the process whereby data (e.g., a message)
-  was input to a cryptographic hash function (see Cryptographic hash function) to
-  produce a hash value (see Hash value).
+summary: The process whereby data (e.g., a message) was input to a cryptographic hash
+  function (see Cryptographic hash function) to produce a hash value (see Hash value).
+summary_source: NIST CSRC (NIST SP 800-106)
 aliases: []
 related_terms:
-- process
-- message
 - cryptographic-hash-function
-- hash-value
+- hash-digest
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/hashed
 
 ## Related Terms
-- [process](process.md)
-- [message](message.md)
 - [cryptographic-hash-function](cryptographic-hash-function.md)
-- [hash-value](hash-value.md)
+- [hash-digest](hash-digest.md)

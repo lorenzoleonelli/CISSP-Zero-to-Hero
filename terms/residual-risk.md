@@ -2,15 +2,13 @@
 term: residual risk
 slug: residual-risk
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), the portion of an original
-  risk or set of risks that remains after countermeasures have been applied. (Compare:
-  acceptable risk, risk analysis.).'
+summary: 'The portion of an original risk or set of risks that remains after countermeasures
+  have been applied. (Compare: acceptable risk, risk analysis.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - acceptable-risk
 - risk-analysis
-- reference
-- countermeasures
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,5 +24,3 @@ sources:
 ## Related Terms
 - [acceptable-risk](acceptable-risk.md)
 - [risk-analysis](risk-analysis.md)
-- [reference](reference.md)
-- [countermeasures](countermeasures.md)

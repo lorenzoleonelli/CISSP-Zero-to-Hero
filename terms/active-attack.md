@@ -2,16 +2,12 @@
 term: Active Attack
 slug: active-attack
 manual_locked: false
-summary: 'Per CISA, an actual assault perpetrated by an intentional threat source
-  that attempts to alter a system, its resources, its data, or its operations. Per
-  IETF RFC 4949 (Informational / Cross-reference), see: secondary definition under
-  "attack".'
+summary: An actual assault perpetrated by an intentional threat source that attempts
+  to alter a system, its resources, its data, or its operations.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - threat
-- backup
-- reference
-- attack
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,6 +30,3 @@ sources:
 
 ## Related Terms
 - [threat](threat.md)
-- [backup](backup.md)
-- [reference](reference.md)
-- [attack](attack.md)

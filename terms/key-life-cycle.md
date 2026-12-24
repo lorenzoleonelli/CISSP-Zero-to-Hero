@@ -2,8 +2,8 @@
 term: Key life cycle
 slug: key-life-cycle
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), the period of time between the creation
-  of the key and its destruction.
+summary: The period of time between the creation of the key and its destruction.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms: []
 review_status: sourced_draft

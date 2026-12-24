@@ -2,11 +2,9 @@
 term: Distributed Denial of Service (DDoS)
 slug: distributed-denial-of-service-ddos
 manual_locked: false
-summary: Per CISA, a denial of service technique that uses numerous systems to perform
-  the attack simultaneously. Per NIST CSRC (NISTIR 7711), a denial of service technique
-  that uses numerous hosts to perform the attack. Per Huntress, distributed Denial
-  of Service (DDos) is when multiple systems coordinate an attack to overwhelm a system
-  or network making it unavailable to users.
+summary: A denial of service technique that uses numerous systems to perform the attack
+  simultaneously.
+summary_source: CISA Glossary
 aliases:
 - Distributed Denial of Service
 - DDoS
@@ -14,13 +12,6 @@ aliases:
 - Distributed Denial-of-Service
 related_terms:
 - denial-of-service
-- technique
-- attack
-- backup
-- network
-- attacker
-- target
-- internet
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -57,10 +48,3 @@ sources:
 
 ## Related Terms
 - [denial-of-service](denial-of-service.md)
-- [technique](technique.md)
-- [attack](attack.md)
-- [backup](backup.md)
-- [network](network.md)
-- [attacker](attacker.md)
-- [target](target.md)
-- [internet](internet.md)

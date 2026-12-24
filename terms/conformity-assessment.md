@@ -2,19 +2,11 @@
 term: Conformity Assessment
 slug: conformity-assessment
 manual_locked: false
-summary: Per NIST CSRC (Cybersecurity Labeling for Consumer IoT Products, Software
-  Supply Chain Security Guidance EO 14028), demonstration that specified requirements
-  are fulfilled.
+summary: Demonstration that specified requirements are fulfilled.
+summary_source: NIST CSRC (Cybersecurity Labeling for Consumer IoT Products, Software
+  Supply Chain Security Guidance EO 14028)
 aliases: []
-related_terms:
-- cybersecurity
-- software
-- supply-chain
-- negative-control-security
-- activity
-- product
-- process
-- backup
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -35,13 +27,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8074 Vol. 2)
 > "activity that provides demonstration that specified requirements relating to a product, process, system, person or body are fulfilled."
 > Link: https://csrc.nist.gov/glossary/term/conformity_assessment
-
-## Related Terms
-- [cybersecurity](cybersecurity.md)
-- [software](software.md)
-- [supply-chain](supply-chain.md)
-- [negative-control-security](negative-control-security.md)
-- [activity](activity.md)
-- [product](product.md)
-- [process](process.md)
-- [backup](backup.md)

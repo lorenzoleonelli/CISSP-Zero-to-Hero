@@ -2,12 +2,12 @@
 term: SSH(trademark)
 slug: ssh-trademark
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), see: Secure Shell(trademark).'
+summary: Reference entry for SSH(trademark).
+summary_source: ''
 aliases:
 - SSH
 - trademark
 related_terms:
-- secure-shell-ssh
 - fortezza-trademark
 review_status: sourced_draft
 review_reasons: []
@@ -22,5 +22,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [secure-shell-ssh](secure-shell-ssh.md)
 - [fortezza-trademark](fortezza-trademark.md)

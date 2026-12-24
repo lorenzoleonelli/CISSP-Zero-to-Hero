@@ -2,10 +2,10 @@
 term: Stateless Inspection
 slug: stateless-inspection
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-41 Rev. 1), see “Packet Filtering”.
+summary: Reference entry for Stateless Inspection.
+summary_source: ''
 aliases: []
-related_terms:
-- packet
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -17,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-41 Rev. 1)
 > "See “Packet Filtering”."
 > Link: https://csrc.nist.gov/glossary/term/stateless_inspection
-
-## Related Terms
-- [packet](packet.md)

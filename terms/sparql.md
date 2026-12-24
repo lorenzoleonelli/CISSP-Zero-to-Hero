@@ -2,10 +2,10 @@
 term: SPARQL
 slug: sparql
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7815), sPARQL Protocol and RDF Query Language.
+summary: SPARQL Protocol and RDF Query Language
+summary_source: NIST CSRC (NISTIR 7815)
 aliases: []
-related_terms:
-- protocol
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -17,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 7815)
 > "SPARQL Protocol and RDF Query Language"
 > Link: https://csrc.nist.gov/glossary/term/sparql
-
-## Related Terms
-- [protocol](protocol.md)

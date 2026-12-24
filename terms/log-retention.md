@@ -2,17 +2,10 @@
 term: Log Retention
 slug: log-retention
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-92), archiving logs on a regular basis as part
-  of standard operational activities. Per Huntress, log retention is the practice
-  of storing and managing log files for a specified period to meet security, compliance,
-  and operational requirements. It involves determining what logs to keep, how long
-  to store them, and where to house this critical data.
+summary: Archiving logs on a regular basis as part of standard operational activities.
+summary_source: NIST CSRC (NIST SP 800-92)
 aliases: []
-related_terms:
-- activities
-- log-files
-- negative-control-security
-- critical
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -32,9 +25,3 @@ sources:
 ### Huntress — Huntress Cybersecurity 101
 > "Log retention is the practice of storing and managing log files for a specified period to meet security, compliance, and operational requirements. It involves determining what logs to keep, how long to store them, and where to house this critical data."
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
-
-## Related Terms
-- [activities](activities.md)
-- [log-files](log-files.md)
-- [negative-control-security](negative-control-security.md)
-- [critical](critical.md)

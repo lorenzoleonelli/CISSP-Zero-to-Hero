@@ -2,13 +2,12 @@
 term: <em>u</em>
 slug: em-u-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38A), the number of bits in the last plaintext
-  or ciphertext block.
+summary: The number of bits in the last plaintext or ciphertext block.
+summary_source: NIST CSRC (NIST SP 800-38A)
 aliases: []
 related_terms:
 - plaintext
 - ciphertext
-- block
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,4 +23,3 @@ sources:
 ## Related Terms
 - [plaintext](plaintext.md)
 - [ciphertext](ciphertext.md)
-- [block](block.md)

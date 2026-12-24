@@ -2,13 +2,12 @@
 term: Architecture Design Principles
 slug: architecture-design-principles
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7497), best practices derived from large-scale information-sharing
-  implementations that serve as the overall guidance for building security and privacy
-  services for HIEs.
+summary: Best practices derived from large-scale information-sharing implementations
+  that serve as the overall guidance for building security and privacy services for
+  HIEs.
+summary_source: NIST CSRC (NISTIR 7497)
 aliases: []
 related_terms:
-- information
-- negative-control-security
 - privacy
 review_status: sourced_draft
 review_reasons: []
@@ -23,6 +22,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/architecture_design_principles
 
 ## Related Terms
-- [information](information.md)
-- [negative-control-security](negative-control-security.md)
 - [privacy](privacy.md)

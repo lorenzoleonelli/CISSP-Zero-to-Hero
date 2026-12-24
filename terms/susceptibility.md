@@ -2,10 +2,10 @@
 term: susceptibility
 slug: susceptibility
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160v1r1), the inability to avoid adversity.
+summary: The inability to avoid adversity.
+summary_source: NIST CSRC (NIST SP 800-160v1r1)
 aliases: []
-related_terms:
-- adversity
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -17,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "The inability to avoid adversity."
 > Link: https://csrc.nist.gov/glossary/term/susceptibility
-
-## Related Terms
-- [adversity](adversity.md)

@@ -2,15 +2,11 @@
 term: Consensus model
 slug: consensus-model
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8202), a process to achieve agreement within a distributed
-  system on the valid state. Also known as a consensus algorithm, consensus mechanish,
-  consesus method.
+summary: A process to achieve agreement within a distributed system on the valid state.
+  Also known as a consensus algorithm, consensus mechanish, consesus method.
+summary_source: NIST CSRC (NISTIR 8202)
 aliases: []
 related_terms:
-- process
-- agreement
-- backup
-- state
 - algorithm
 review_status: needs_review
 review_reasons:
@@ -33,8 +29,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/consensus_model
 
 ## Related Terms
-- [process](process.md)
-- [agreement](agreement.md)
-- [backup](backup.md)
-- [state](state.md)
 - [algorithm](algorithm.md)

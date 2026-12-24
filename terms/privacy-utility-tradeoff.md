@@ -2,12 +2,12 @@
 term: privacy‐utility tradeoff
 slug: privacy-utility-tradeoff
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-226), the fundamental tension between privacy
-  and accuracy. Adding more noise increases privacy but reduces accuracy, and vice‐versa.
+summary: The fundamental tension between privacy and accuracy. Adding more noise increases
+  privacy but reduces accuracy, and vice‐versa.
+summary_source: NIST CSRC (NIST SP 800-226)
 aliases: []
 related_terms:
 - privacy
-- accuracy
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,3 @@ sources:
 
 ## Related Terms
 - [privacy](privacy.md)
-- [accuracy](accuracy.md)

@@ -2,8 +2,9 @@
 term: Decryptor
 slug: decryptor
 manual_locked: false
-summary: Per CISA, a tool, or set of tools, used to decrypt encrypted files. Either
-  for recovery or anti-ransomware purposes.
+summary: A tool, or set of tools, used to decrypt encrypted files. Either for recovery
+  or anti-ransomware purposes.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - decrypt

@@ -2,8 +2,8 @@
 term: secure association key (SAK)
 slug: secure-association-key-sak
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2022), the secret key used by a MACsec Secure Association
-  (SA).
+summary: The secret key used by a MACsec Secure Association (SA).
+summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases:
 - secure association key
 - SAK

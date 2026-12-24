@@ -2,23 +2,23 @@
 term: MIME Object Security Services (MOSS)
 slug: mime-object-security-services-moss
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), an Internet protocol
-  [R1848] that applies end-to-end encryption and digital signature to MIME message
-  content, using symmetric cryptography for encryption and asymmetric cryptography
-  for key distribution and signature. MOSS is based on features and specifications
-  of PEM. (See: S/MIME.).'
+summary: 'An Internet protocol [R1848] that applies end-to-end encryption and digital
+  signature to MIME message content, using symmetric cryptography for encryption and
+  asymmetric cryptography for key distribution and signature. MOSS is based on features
+  and specifications of PEM. (See: S/MIME.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases:
 - MIME Object Security Services
 - MOSS
 related_terms:
 - secure-multipurpose-internet-mail-extensions-s-mime
-- reference
 - internet-protocol-ip
 - end-to-end-encryption
 - digital-signature
-- message
 - symmetric-cryptography
 - encryption
+- asymmetric-cryptography
+- distribution
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -41,10 +41,10 @@ sources:
 
 ## Related Terms
 - [secure-multipurpose-internet-mail-extensions-s-mime](secure-multipurpose-internet-mail-extensions-s-mime.md)
-- [reference](reference.md)
 - [internet-protocol-ip](internet-protocol-ip.md)
 - [end-to-end-encryption](end-to-end-encryption.md)
 - [digital-signature](digital-signature.md)
-- [message](message.md)
 - [symmetric-cryptography](symmetric-cryptography.md)
 - [encryption](encryption.md)
+- [asymmetric-cryptography](asymmetric-cryptography.md)
+- [distribution](distribution.md)

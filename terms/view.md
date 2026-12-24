@@ -2,13 +2,11 @@
 term: view
 slug: view
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160v1r1), representation of a whole system from
-  the perspective of a related set of concerns.
+summary: Representation of a whole system from the perspective of a related set of
+  concerns.
+summary_source: NIST CSRC (NIST SP 800-160v1r1)
 aliases: []
-related_terms:
-- backup
-- classification
-- element
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -28,8 +26,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8212)
 > "A classification of elements in which each element is associated with exactly one item of the classification."
 > Link: https://csrc.nist.gov/glossary/term/view
-
-## Related Terms
-- [backup](backup.md)
-- [classification](classification.md)
-- [element](element.md)

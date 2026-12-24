@@ -2,16 +2,11 @@
 term: Problematic Data Action
 slug: problematic-data-action
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-50r1, NIST SP 800-63-4), a data action that could
-  cause an adverse effect for individuals.
+summary: A data action that could cause an adverse effect for individuals.
+summary_source: NIST CSRC (NIST SP 800-50r1, NIST SP 800-63-4)
 aliases: []
 related_terms:
 - data-action
-- individuals
-- double-spend-attack
-- backup
-- operation
-- information
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -48,8 +43,3 @@ sources:
 
 ## Related Terms
 - [data-action](data-action.md)
-- [individuals](individuals.md)
-- [double-spend-attack](double-spend-attack.md)
-- [backup](backup.md)
-- [operation](operation.md)
-- [information](information.md)

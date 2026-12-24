@@ -2,22 +2,19 @@
 term: Data Protection Impact Assessment (DPIA)
 slug: data-protection-impact-assessment-dpia
 manual_locked: false
-summary: 'Per CISA, is a structured risk-management process used to identify, evaluate,
-  and minimize privacy and data protection risks before launching projects that handle
-  personal information.
-
-  DPIAs are important tools for negating risk, and for demonstrating compliance with
-  the GDPR.'
+summary: Is a structured risk-management process used to identify, evaluate, and minimize
+  privacy and data protection risks before launching projects that handle personal
+  information. DPIAs are important tools for negating risk, and for demonstrating
+  compliance with the GDPR.
+summary_source: CISA Glossary
 aliases:
 - Data Protection Impact Assessment
 - DPIA
 related_terms:
-- process
-- identify
 - privacy
-- protection
 - handle
 - personal-information
+- general-data-protection-regulation-gdpr
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,14 +24,12 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "Is a structured risk-management process used to identify, evaluate, and minimize privacy and data protection risks before launching projects that handle personal information.
-DPIAs are important tools for negating risk, and for demonstrating compliance with the GDPR."
+> Is a structured risk-management process used to identify, evaluate, and minimize privacy and data protection risks before launching projects that handle personal information.
+> DPIAs are important tools for negating risk, and for demonstrating compliance with the GDPR.
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [process](process.md)
-- [identify](identify.md)
 - [privacy](privacy.md)
-- [protection](protection.md)
 - [handle](handle.md)
 - [personal-information](personal-information.md)
+- [general-data-protection-regulation-gdpr](general-data-protection-regulation-gdpr.md)

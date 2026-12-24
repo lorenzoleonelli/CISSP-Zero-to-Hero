@@ -2,27 +2,13 @@
 term: Cryptology
 slug: cryptology
 manual_locked: false
-summary: 'Per CISA, the mathematical science that deals with cryptanalysis and cryptography.
-  Per NIST CSRC (NIST SP 800-59), originally the field encompassing both cryptography
-  and cryptanalysis. Today, cryptology in the U.S. Government is the collection and/or
-  exploitation of foreign communications and non- communications emitters, known as
-  SIGINT; and solutions, products, and services, to ensure the availability, integrity,
-  authentication, confidentiality, and non-repudiation of national security telecommunications
-  and information systems, known as IA. Per IETF RFC 4949 (Informational / Cross-reference),
-  the science of secret communication, which includes both cryptography and cryptanalysis.
-  Tutorial: Sometimes the term is used more broadly to denote activity that includes
-  both rendering signals secure (see: signal security) and extracting information
-  from signals (see: signal intelligence) [Kahn].'
+summary: The mathematical science that deals with cryptanalysis and cryptography.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - signal-security
 - cryptanalysis
 - cryptography
-- collection
-- communications
-- availability
-- integrity
-- authentication
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -61,15 +47,12 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/cryptology
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "The science of secret communication, which includes both cryptography and cryptanalysis. Tutorial: Sometimes the term is used more broadly to denote activity that includes both rendering signals secure (see: signal security) and extracting information from signals (see: signal intelligence) [Kahn]."
+> The science of secret communication, which includes both cryptography and cryptanalysis.
+>
+> Tutorial: Sometimes the term is used more broadly to denote activity that includes both rendering signals secure (see: signal security) and extracting information from signals (see: signal intelligence) [Kahn].
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [signal-security](signal-security.md)
 - [cryptanalysis](cryptanalysis.md)
 - [cryptography](cryptography.md)
-- [collection](collection.md)
-- [communications](communications.md)
-- [availability](availability.md)
-- [integrity](integrity.md)
-- [authentication](authentication.md)

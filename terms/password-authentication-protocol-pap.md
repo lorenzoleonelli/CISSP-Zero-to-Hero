@@ -2,24 +2,19 @@
 term: Password Authentication Protocol (PAP)
 slug: password-authentication-protocol-pap
 manual_locked: false
-summary: 'Per SANS, password Authentication Protocol is a simple, weak authentication
-  mechanism where a user enters the password and it is then sent across the network,
-  usually in the clear. Per NIST CSRC (NIST SP 800-162), provides a user interface
-  for creating, managing, testing, and debugging digital policies and metapolicies,
-  and storing these policies in the appropriate repository. Per IETF RFC 4949 (Informational
-  / Cross-reference), see: Password Authentication Protocol.'
+summary: Password Authentication Protocol is a simple, weak authentication mechanism
+  where a user enters the password and it is then sent across the network, usually
+  in the clear.
+summary_source: SANS Glossary
 aliases:
 - Password Authentication Protocol
 - PAP
+- policy administration point
 related_terms:
 - challenge-handshake-authentication-protocol-chap
 - authentication
-- mechanism
 - password
-- network
 - in-the-clear
-- user-interface
-- testing
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -57,9 +52,5 @@ sources:
 ## Related Terms
 - [challenge-handshake-authentication-protocol-chap](challenge-handshake-authentication-protocol-chap.md)
 - [authentication](authentication.md)
-- [mechanism](mechanism.md)
 - [password](password.md)
-- [network](network.md)
 - [in-the-clear](in-the-clear.md)
-- [user-interface](user-interface.md)
-- [testing](testing.md)

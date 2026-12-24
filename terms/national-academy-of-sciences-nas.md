@@ -2,8 +2,9 @@
 term: National Academy of Sciences (NAS)
 slug: national-academy-of-sciences-nas
 manual_locked: false
-summary: Per CISA, a private, non-profit society of distinguished scholars charged
-  with providing independent, objective scientific advice to the United States government.
+summary: A private, non-profit society of distinguished scholars charged with providing
+  independent, objective scientific advice to the United States government.
+summary_source: CISA Glossary
 aliases:
 - National Academy of Sciences
 - NAS

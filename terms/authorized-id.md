@@ -2,13 +2,12 @@
 term: authorized ID
 slug: authorized-id
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), the key management entity
-  (KME) authorized to order against a traditional short title.
+summary: The key management entity (KME) authorized to order against a traditional
+  short title.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
 - key-management
-- entity
-- authorized
 - short-title
 review_status: sourced_draft
 review_reasons: []
@@ -24,6 +23,4 @@ sources:
 
 ## Related Terms
 - [key-management](key-management.md)
-- [entity](entity.md)
-- [authorized](authorized.md)
 - [short-title](short-title.md)

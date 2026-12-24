@@ -2,13 +2,12 @@
 term: Access and Identity Management
 slug: access-and-identity-management
 manual_locked: false
-summary: Per CISA, the methods and processes used to manage subjects and their authentication
+summary: The methods and processes used to manage subjects and their authentication
   and authorizations to access specific objects.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - authentication
-- access
-- specific
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,5 +22,3 @@ sources:
 
 ## Related Terms
 - [authentication](authentication.md)
-- [access](access.md)
-- [specific](specific.md)

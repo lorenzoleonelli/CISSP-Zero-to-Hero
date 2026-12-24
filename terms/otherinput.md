@@ -2,11 +2,10 @@
 term: OtherInput
 slug: otherinput
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2), other information for key derivation;
-  a bit string.
+summary: Other information for key derivation; a bit string.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2)
 aliases: []
 related_terms:
-- information
 - key-derivation
 - bit-string
 review_status: sourced_draft
@@ -22,6 +21,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/otherinput
 
 ## Related Terms
-- [information](information.md)
 - [key-derivation](key-derivation.md)
 - [bit-string](bit-string.md)

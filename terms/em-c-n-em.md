@@ -2,11 +2,10 @@
 term: <em>C*n</em>
 slug: em-c-n-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38A), the last block of the ciphertext, which
-  may be a partial block.
+summary: The last block of the ciphertext, which may be a partial block.
+summary_source: NIST CSRC (NIST SP 800-38A)
 aliases: []
 related_terms:
-- block
 - ciphertext
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/cstarn
 
 ## Related Terms
-- [block](block.md)
 - [ciphertext](ciphertext.md)

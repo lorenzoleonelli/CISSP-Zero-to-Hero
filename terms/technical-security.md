@@ -2,20 +2,17 @@
 term: technical security
 slug: technical-security
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), security mechanisms
-  and procedures that are implemented in and executed by computer hardware, firmware,
-  or software to provide automated protection for a system. (See: security architecture.
-  Compare: administrative security.).'
+summary: 'Security mechanisms and procedures that are implemented in and executed
+  by computer hardware, firmware, or software to provide automated protection for
+  a system. (See: security architecture. Compare: administrative security.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - security-architecture
 - administrative-security
-- reference
-- negative-control-security
-- mechanisms
-- computer
 - hardware
 - firmware
+- architecture
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -31,9 +28,6 @@ sources:
 ## Related Terms
 - [security-architecture](security-architecture.md)
 - [administrative-security](administrative-security.md)
-- [reference](reference.md)
-- [negative-control-security](negative-control-security.md)
-- [mechanisms](mechanisms.md)
-- [computer](computer.md)
 - [hardware](hardware.md)
 - [firmware](firmware.md)
+- [architecture](architecture.md)

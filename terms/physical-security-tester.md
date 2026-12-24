@@ -2,19 +2,13 @@
 term: Physical Security Tester
 slug: physical-security-tester
 manual_locked: false
-summary: Per Huntress, a physical security tester evaluates an organization's physical
-  defenses by attempting to gain unauthorized access to buildings, facilities, and
-  restricted areas. They identify vulnerabilities in locks, access controls, surveillance
-  systems, and security procedures to help organizations strengthen their overall
-  security posture.
+summary: A physical security tester evaluates an organization's physical defenses
+  by attempting to gain unauthorized access to buildings, facilities, and restricted
+  areas.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - unauthorized-access
-- identify
-- access
-- controls
-- negative-control-security
-- security-posture
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -29,8 +23,3 @@ sources:
 
 ## Related Terms
 - [unauthorized-access](unauthorized-access.md)
-- [identify](identify.md)
-- [access](access.md)
-- [controls](controls.md)
-- [negative-control-security](negative-control-security.md)
-- [security-posture](security-posture.md)

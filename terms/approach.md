@@ -2,12 +2,10 @@
 term: approach
 slug: approach
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160 Vol. 2, NIST SP 800-160 Vol. 2 Rev. 1), see
-  cyber resiliency implementation approach.
+summary: Reference entry for approach.
+summary_source: ''
 aliases: []
-related_terms:
-- cyber-resiliency
-- implementation
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 2, NIST SP 800-160 Vol. 2 Rev. 1)
 > "See cyber resiliency implementation approach."
 > Link: https://csrc.nist.gov/glossary/term/approach
-
-## Related Terms
-- [cyber-resiliency](cyber-resiliency.md)
-- [implementation](implementation.md)

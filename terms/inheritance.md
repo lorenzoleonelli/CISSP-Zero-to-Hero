@@ -2,22 +2,18 @@
 term: inheritance
 slug: inheritance
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015), a situation in which an information system
-  or application receives protection from security controls (or portions of security
-  controls) that are developed, implemented, and assessed, authorized, and monitored
-  by entities other than those responsible for the system or application; entities
-  either internal or external to the organization where the system or application
-  resides. See common control.
-aliases: []
+summary: A situation in which an information system or application receives protection
+  from security controls (or portions of security controls) that are developed, implemented,
+  and assessed, authorized, and monitored by entities other than those responsible
+  for the system or application; entities either internal or external…
+summary_source: NIST CSRC (CNSSI 4009-2015)
+aliases:
+- security control inheritance
 related_terms:
+- security-control-inheritance
 - situation
 - information-system
-- application
-- protection
 - security-controls
-- authorized
-- backup
-- common-control
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -39,11 +35,7 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/inheritance
 
 ## Related Terms
+- [security-control-inheritance](security-control-inheritance.md)
 - [situation](situation.md)
 - [information-system](information-system.md)
-- [application](application.md)
-- [protection](protection.md)
 - [security-controls](security-controls.md)
-- [authorized](authorized.md)
-- [backup](backup.md)
-- [common-control](common-control.md)

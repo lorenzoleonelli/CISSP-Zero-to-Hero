@@ -2,16 +2,14 @@
 term: awareness content
 slug: awareness-content
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-50r1), content that is designed and implemented
-  to help employees understand how their actions may impact or influence vulnerabilities
-  and threats. Organizations provide various types of awareness materials (e.g., posters,
-  newsletters, websites) so that employees can realize their roles in protecting cyber
-  assets.
+summary: Content that is designed and implemented to help employees understand how
+  their actions may impact or influence vulnerabilities and threats. Organizations
+  provide various types of awareness materials (e.g., posters, newsletters, websites)
+  so that employees can realize their roles in protecting cyber assets.
+summary_source: NIST CSRC (NIST SP 800-50r1)
 aliases: []
 related_terms:
 - impact
-- awareness
-- cyber
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,5 +24,3 @@ sources:
 
 ## Related Terms
 - [impact](impact.md)
-- [awareness](awareness.md)
-- [cyber](cyber.md)

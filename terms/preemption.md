@@ -2,12 +2,12 @@
 term: preemption
 slug: preemption
 manual_locked: false
-summary: Per IETF RFC 4949 (Normative / Defined term), the seizure, usually automatic,
-  of system resources that are being used to serve a lower-precedence communication,
-  in order to serve immediately a higher-precedence communication. [F1037].
+summary: The seizure, usually automatic, of system resources that are being used to
+  serve a lower-precedence communication, in order to serve immediately a higher-precedence
+  communication. [F1037]
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
-- backup
 - precedence
 review_status: sourced_draft
 review_reasons: []
@@ -22,5 +22,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [backup](backup.md)
 - [precedence](precedence.md)

@@ -2,7 +2,8 @@
 term: <em>Plen</em>
 slug: em-plen-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38C), the bit length of the payload.
+summary: The bit length of the payload.
+summary_source: NIST CSRC (NIST SP 800-38C)
 aliases: []
 related_terms:
 - bit-length

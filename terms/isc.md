@@ -2,20 +2,19 @@
 term: ISC
 slug: isc
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-53 Rev. 4), a discrete, identifiable information
-  technology asset (e.g., hardware, software, firmware) that represents a building
-  block of an information system. Information system components include commercial
-  information technology products.
-aliases: []
+summary: A discrete, identifiable information technology asset (e.g., hardware, software,
+  firmware) that represents a building block of an information system. Information
+  system components include commercial information technology products.
+summary_source: NIST CSRC (NIST SP 800-53 Rev. 4)
+aliases:
+- Information System Component
+- Internet Systems Consortium
 related_terms:
+- information-system-boundary
 - information-technology
-- asset
 - hardware
-- software
 - firmware
-- block
 - information-system
-- it-asset
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -44,11 +43,8 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/isc
 
 ## Related Terms
+- [information-system-boundary](information-system-boundary.md)
 - [information-technology](information-technology.md)
-- [asset](asset.md)
 - [hardware](hardware.md)
-- [software](software.md)
 - [firmware](firmware.md)
-- [block](block.md)
 - [information-system](information-system.md)
-- [it-asset](it-asset.md)

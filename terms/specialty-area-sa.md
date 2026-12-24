@@ -2,26 +2,20 @@
 term: Specialty Area (SA)
 slug: specialty-area-sa
 manual_locked: false
-summary: Per CISA, a foundational taxonomy for organizing security teams and careers,
-  or a specific control family within government risk management frameworks. Per NIST
-  CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D), individual responsible
-  for the installation and maintenance of an information system, providing effective
-  information system utilization, adequate security parameters, and sound implementation
-  of established CS policy and procedures.
+summary: A foundational taxonomy for organizing security teams and careers, or a specific
+  control family within government risk management frameworks.
+summary_source: CISA Glossary
 aliases:
 - Specialty Area
 - SA
-- Security Association (SA)
 - Security Association
+- Service Agent
+- Situational Awareness
+- Source Address
+- System Administrator
+- Security Association (SA)
 related_terms:
-- taxonomy
-- negative-control-security
-- specific
-- risk-management
-- individual
-- information-system
-- adequate-security
-- implementation
+- capability-manage-and-assess-risk
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -44,9 +38,6 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 4734, NISTIR 7316)
   url: https://csrc.nist.gov/glossary/term/sa
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-  url: https://csrc.nist.gov/glossary/term/security_association
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-127)
   url: https://csrc.nist.gov/glossary/term/security_association
@@ -79,10 +70,6 @@ sources:
 > "Individual or group responsible for overseeing the day-to-day operability of a computer system or network. This position normally carries special privileges including access to the protection state and software of a system."
 > Link: https://csrc.nist.gov/glossary/term/sa
 
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "A relationship established between two or more entities to enable them to protect data they exchange."
-> Link: https://csrc.nist.gov/glossary/term/security_association
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-127)
 > "The logical set of security parameters containing elements required for authentication, key establishment, and data encryption."
 > Link: https://csrc.nist.gov/glossary/term/security_association
@@ -92,11 +79,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/security_association
 
 ## Related Terms
-- [taxonomy](taxonomy.md)
-- [negative-control-security](negative-control-security.md)
-- [specific](specific.md)
-- [risk-management](risk-management.md)
-- [individual](individual.md)
-- [information-system](information-system.md)
-- [adequate-security](adequate-security.md)
-- [implementation](implementation.md)
+- [capability-manage-and-assess-risk](capability-manage-and-assess-risk.md)

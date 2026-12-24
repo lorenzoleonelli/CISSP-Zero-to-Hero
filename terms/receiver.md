@@ -2,15 +2,14 @@
 term: Receiver
 slug: receiver
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56A Rev. 2, NIST SP 800-56B Rev. 2, NIST SP 800-56B
-  Rev. 1), the party that receives secret keying material via a key-transport transaction.
+summary: The party that receives secret keying material via a key-transport transaction.
   Contrast with sender.
+summary_source: NIST CSRC (NIST SP 800-56A Rev. 2, NIST SP 800-56B Rev. 2, NIST SP
+  800-56B Rev. 1)
 aliases: []
 related_terms:
-- party
 - secret-keying-material
 - key-transport-transaction
-- sender
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,7 +24,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/receiver
 
 ## Related Terms
-- [party](party.md)
 - [secret-keying-material](secret-keying-material.md)
 - [key-transport-transaction](key-transport-transaction.md)
-- [sender](sender.md)

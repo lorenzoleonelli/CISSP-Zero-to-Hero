@@ -2,12 +2,11 @@
 term: Data Historian
 slug: data-historian
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3), a centralized database
-  supporting data analysis using statistical process control techniques.
+summary: A centralized database supporting data analysis using statistical process
+  control techniques.
+summary_source: NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3)
 aliases: []
-related_terms:
-- analysis
-- process
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3)
 > "A centralized database supporting data analysis using statistical process control techniques."
 > Link: https://csrc.nist.gov/glossary/term/data_historian
-
-## Related Terms
-- [analysis](analysis.md)
-- [process](process.md)

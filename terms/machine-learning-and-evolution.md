@@ -2,15 +2,12 @@
 term: Machine Learning and Evolution
 slug: machine-learning-and-evolution
 manual_locked: false
-summary: Per CISA, a field concerned with designing and developing artificial intelligence
-  algorithms for automated knowledge discovery and innovation by information systems.
+summary: A field concerned with designing and developing artificial intelligence algorithms
+  for automated knowledge discovery and innovation by information systems.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- artificial-intelligence
-- key-transport-automated
-- knowledge
-- discovery
-- information
+- ai
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,8 +21,4 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [artificial-intelligence](artificial-intelligence.md)
-- [key-transport-automated](key-transport-automated.md)
-- [knowledge](knowledge.md)
-- [discovery](discovery.md)
-- [information](information.md)
+- [ai](ai.md)

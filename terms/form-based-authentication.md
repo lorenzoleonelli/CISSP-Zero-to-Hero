@@ -2,12 +2,12 @@
 term: Form-Based Authentication
 slug: form-based-authentication
 manual_locked: false
-summary: Per SANS, form-Based Authentication uses forms on a webpage to ask a user
-  to input username and password information.
+summary: Form-Based Authentication uses forms on a webpage to ask a user to input
+  username and password information.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - password
-- information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,3 @@ sources:
 
 ## Related Terms
 - [password](password.md)
-- [information](information.md)

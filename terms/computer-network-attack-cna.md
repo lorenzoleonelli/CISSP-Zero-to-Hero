@@ -2,23 +2,19 @@
 term: computer network attack (CNA)
 slug: computer-network-attack-cna
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-30 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev.
-  4, NIST SP 1800-10B), an attack, via cyberspace, targeting an enterprise’s use of
-  cyberspace for the purpose of disrupting, disabling, destroying, or maliciously
-  controlling a computing environment/infrastructure; or destroying the integrity
-  of the data or stealing controlled information.
+summary: An attack, via cyberspace, targeting an enterprise’s use of cyberspace for
+  the purpose of disrupting, disabling, destroying, or maliciously controlling a computing
+  environment/infrastructure; or destroying the integrity of the data or stealing
+  controlled information.
+summary_source: NIST CSRC (NIST SP 800-30 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev.
+  4, NIST SP 1800-10B)
 aliases:
 - computer network attack
 - CNA
+- Cyber Attack
 related_terms:
-- attack
 - computing-environment
 - integrity
-- information
-- computer
-- destroy
-- approved
-- computer-network-defense-cnd
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -41,11 +37,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/computer_network_attack
 
 ## Related Terms
-- [attack](attack.md)
 - [computing-environment](computing-environment.md)
 - [integrity](integrity.md)
-- [information](information.md)
-- [computer](computer.md)
-- [destroy](destroy.md)
-- [approved](approved.md)
-- [computer-network-defense-cnd](computer-network-defense-cnd.md)

@@ -2,11 +2,11 @@
 term: Spanning Port
 slug: spanning-port
 manual_locked: false
-summary: Per SANS, configures the switch to behave like a hub for a specific port.
+summary: Configures the switch to behave like a hub for a specific port.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - switch
-- specific
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,4 +21,3 @@ sources:
 
 ## Related Terms
 - [switch](switch.md)
-- [specific](specific.md)

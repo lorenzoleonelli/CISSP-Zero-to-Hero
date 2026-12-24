@@ -2,13 +2,13 @@
 term: Data Sovereignty
 slug: data-sovereignty
 manual_locked: false
-summary: Per Huntress, data Sovereignty is the legal principle that digital data is
-  subject to the laws and governance of the specific country or jurisdiction in which
-  it is physically located.
+summary: Data Sovereignty is the legal principle that digital data is subject to the
+  laws and governance of the specific country or jurisdiction in which it is physically
+  located.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - subject
-- specific
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,4 +23,3 @@ sources:
 
 ## Related Terms
 - [subject](subject.md)
-- [specific](specific.md)

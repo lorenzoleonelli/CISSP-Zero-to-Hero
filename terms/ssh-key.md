@@ -2,13 +2,12 @@
 term: SSH Key
 slug: ssh-key
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7966), a term that is generally used to refer to an
-  identity and authorized keys. The term may also be occasionally used to refer to
-  host or server private keys.
+summary: A term that is generally used to refer to an identity and authorized keys.
+  The term may also be occasionally used to refer to host or server private keys.
+summary_source: NIST CSRC (NISTIR 7966)
 aliases: []
 related_terms:
 - identity
-- authorized
 - server
 review_status: sourced_draft
 review_reasons: []
@@ -24,5 +23,4 @@ sources:
 
 ## Related Terms
 - [identity](identity.md)
-- [authorized](authorized.md)
 - [server](server.md)

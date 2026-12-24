@@ -2,12 +2,12 @@
 term: Cloud Security Architecture
 slug: cloud-security-architecture
 manual_locked: false
-summary: Per Huntress, the comprehensive framework of hardware, software, and infrastructure
-  protecting cloud environments and their components.
+summary: The comprehensive framework of hardware, software, and infrastructure protecting
+  cloud environments and their components.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - hardware
-- software
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,3 @@ sources:
 
 ## Related Terms
 - [hardware](hardware.md)
-- [software](software.md)

@@ -2,18 +2,17 @@
 term: accuracy (absolute)
 slug: accuracy-absolute
 manual_locked: false
-summary: 'Per NIST CSRC (NIST IR 8323r1), the degree of conformity of a measured or
-  calculated value to the true value, typically based on a global reference system.
-  For time, the global reference can be based on the following time scales: UTC, International
-  Atomic Time (TAI), or GPS. For position, the global reference can be WGS 84.'
+summary: 'The degree of conformity of a measured or calculated value to the true value,
+  typically based on a global reference system. For time, the global reference can
+  be based on the following time scales: UTC, International Atomic Time (TAI), or
+  GPS. For position, the global reference can be WGS 84.'
+summary_source: NIST CSRC (NIST IR 8323r1)
 aliases:
 - accuracy
 - absolute
 related_terms:
-- value
-- reference
-- backup
-- wgs-84
+- coordinated-universal-time-utc
+- global-positioning-system
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -35,7 +34,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/accuracy_absolute
 
 ## Related Terms
-- [value](value.md)
-- [reference](reference.md)
-- [backup](backup.md)
-- [wgs-84](wgs-84.md)
+- [coordinated-universal-time-utc](coordinated-universal-time-utc.md)
+- [global-positioning-system](global-positioning-system.md)

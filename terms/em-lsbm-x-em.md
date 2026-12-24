@@ -2,8 +2,9 @@
 term: <em>LSBm(X)</em>
 slug: em-lsbm-x-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38A), the bit string consisting of the m least
-  significant bits of the bit string X.
+summary: The bit string consisting of the m least significant bits of the bit string
+  X.
+summary_source: NIST CSRC (NIST SP 800-38A)
 aliases: []
 related_terms:
 - bit-string

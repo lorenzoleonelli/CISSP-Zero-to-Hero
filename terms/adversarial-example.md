@@ -2,13 +2,12 @@
 term: adversarial example
 slug: adversarial-example
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), a modified testing sample that induces
-  misclassification or misbehav­ior of a machine learning model at deployment time.
+summary: A modified testing sample that induces misclassification or misbehav­ior
+  of a machine learning model at deployment time.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
-- testing
 - machine-learning
-- model
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/adversarial_example
 
 ## Related Terms
-- [testing](testing.md)
 - [machine-learning](machine-learning.md)
-- [model](model.md)

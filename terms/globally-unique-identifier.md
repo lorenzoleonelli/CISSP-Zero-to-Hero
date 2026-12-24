@@ -2,13 +2,13 @@
 term: Globally Unique Identifier
 slug: globally-unique-identifier
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2), an identifier
-  formatted following special conventions to support uniqueness within an organization
-  and across all organizations creating identifiers. See Section 3.1.3 for the conventions.
+summary: An identifier formatted following special conventions to support uniqueness
+  within an organization and across all organizations creating identifiers. See Section
+  3.1.3 for the conventions.
+summary_source: NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2)
 aliases: []
 related_terms:
 - identifier
-- support
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,4 +23,3 @@ sources:
 
 ## Related Terms
 - [identifier](identifier.md)
-- [support](support.md)

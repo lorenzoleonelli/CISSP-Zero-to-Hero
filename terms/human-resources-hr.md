@@ -2,14 +2,13 @@
 term: Human Resources (HR)
 slug: human-resources-hr
 manual_locked: false
-summary: Per CISA, the division within an organization that manages the employee lifecycle,
+summary: The division within an organization that manages the employee lifecycle,
   from recruitment and onboarding to compensation, training, and offboarding.
+summary_source: CISA Glossary
 aliases:
 - Human Resources
 - HR
-related_terms:
-- onboarding
-- training
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,7 +20,3 @@ sources:
 ### CISA — CISA Glossary
 > "The division within an organization that manages the employee lifecycle, from recruitment and onboarding to compensation, training, and offboarding."
 > Link: https://www.cisa.gov/
-
-## Related Terms
-- [onboarding](onboarding.md)
-- [training](training.md)

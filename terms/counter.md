@@ -2,11 +2,12 @@
 term: counter
 slug: counter
 manual_locked: false
-summary: 'Per IETF RFC 4949, 1. (N) /noun/ See: counter mode. 2. (I) /verb/ See: countermeasure.'
+summary: '/noun/ See: counter mode. 2. (I) /verb/ See: countermeasure.'
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- counter-mode-ctr
 - countermeasure
+- counter-mode-ctr
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -16,9 +17,11 @@ sources:
 ---
 
 ### IETF RFC 4949 — IETF RFC 4949
-> "1. (N) /noun/ See: counter mode. 2. (I) /verb/ See: countermeasure."
+> 1. (N) /noun/ See: counter mode.
+>
+> 2. (I) /verb/ See: countermeasure.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [counter-mode-ctr](counter-mode-ctr.md)
 - [countermeasure](countermeasure.md)
+- [counter-mode-ctr](counter-mode-ctr.md)

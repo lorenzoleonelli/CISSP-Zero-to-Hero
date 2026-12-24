@@ -2,16 +2,13 @@
 term: non-volatile media
 slug: non-volatile-media
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), storage media that,
-  once written into, provide stable storage of information without an external power
-  supply. (Compare: permanent storage, volatile media.).'
+summary: 'Storage media that, once written into, provide stable storage of information
+  without an external power supply. (Compare: permanent storage, volatile media.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - permanent-storage
 - volatile-media
-- reference
-- media
-- information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,6 +24,3 @@ sources:
 ## Related Terms
 - [permanent-storage](permanent-storage.md)
 - [volatile-media](volatile-media.md)
-- [reference](reference.md)
-- [media](media.md)
-- [information](information.md)

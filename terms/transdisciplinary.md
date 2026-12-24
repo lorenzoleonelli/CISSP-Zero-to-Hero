@@ -2,8 +2,8 @@
 term: transdisciplinary
 slug: transdisciplinary
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160v1r1), creating a unity of intellectual frameworks
-  beyond the disciplinary perspectives.
+summary: Creating a unity of intellectual frameworks beyond the disciplinary perspectives.
+summary_source: NIST CSRC (NIST SP 800-160v1r1)
 aliases: []
 related_terms: []
 review_status: sourced_draft

@@ -2,23 +2,15 @@
 term: System privacy requirement
 slug: system-privacy-requirement
 manual_locked: false
-summary: 'Per NIST CSRC (NISTIR 8062), system requirements that have privacy relevance.
-  System privacy requirements define the protection capabilities provided by the system,
-  the performance and behavioral characteristics exhibited by the system, and the
-  evidence used to determine that the system privacy requirements have been satisfied.
-  Note: Each system privacy requirement is expressed in a manner that makes verification
-  possible via analysis, observation, test, inspection, measurement, or other defined
-  and achievable means.'
+summary: System requirements that have privacy relevance. System privacy requirements
+  define the protection capabilities provided by the system, the performance and behavioral
+  characteristics exhibited by the system, and the evidence used to determine that
+  the system privacy requirements have been satisfied.
+summary_source: NIST CSRC (NISTIR 8062)
 aliases: []
 related_terms:
-- backup
 - privacy
 - privacy-requirements
-- protection
-- verification
-- analysis
-- inspection
-- measurement
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -32,11 +24,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/system_privacy_requirement
 
 ## Related Terms
-- [backup](backup.md)
 - [privacy](privacy.md)
 - [privacy-requirements](privacy-requirements.md)
-- [protection](protection.md)
-- [verification](verification.md)
-- [analysis](analysis.md)
-- [inspection](inspection.md)
-- [measurement](measurement.md)

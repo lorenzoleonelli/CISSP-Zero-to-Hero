@@ -2,13 +2,13 @@
 term: data consumer
 slug: data-consumer
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-226), in a trust model for differential privacy,
-  the data consumers are those who receive differentially private results.
+summary: In a trust model for differential privacy, the data consumers are those who
+  receive differentially private results.
+summary_source: NIST CSRC (NIST SP 800-226)
 aliases: []
 related_terms:
 - trust-model
 - differential-privacy
-- results
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,4 +24,3 @@ sources:
 ## Related Terms
 - [trust-model](trust-model.md)
 - [differential-privacy](differential-privacy.md)
-- [results](results.md)

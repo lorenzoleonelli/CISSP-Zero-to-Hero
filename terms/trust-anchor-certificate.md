@@ -2,19 +2,18 @@
 term: trust anchor certificate
 slug: trust-anchor-certificate
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a public-key certificate
-  that is used to provide the first public key in a certification path. (See: root
-  certificate, trust anchor, trusted certificate.).'
+summary: 'A public-key certificate that is used to provide the first public key in
+  a certification path. (See: root certificate, trust anchor, trusted certificate.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - root-certificate
 - trust-anchor
 - trusted-certificate
-- reference
-- public
 - certificate
-- first
 - public-key
+- certification-path
+- ta
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -31,8 +30,7 @@ sources:
 - [root-certificate](root-certificate.md)
 - [trust-anchor](trust-anchor.md)
 - [trusted-certificate](trusted-certificate.md)
-- [reference](reference.md)
-- [public](public.md)
 - [certificate](certificate.md)
-- [first](first.md)
 - [public-key](public-key.md)
+- [certification-path](certification-path.md)
+- [ta](ta.md)

@@ -2,22 +2,20 @@
 term: endorsed-for-unclassified cryptographic item (EUCI)
 slug: endorsed-for-unclassified-cryptographic-item-euci
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Other / Non-security term), /U.S. Government/ "Unclassified
-  cryptographic equipment that embodies a U.S. Government classified cryptographic
-  logic and is endorsed by NSA for the protection of national security information."
-  [C4009] (Compare: CCI, type 2 product.).'
+summary: '/U.S. Government/ "Unclassified cryptographic equipment that embodies a
+  U.S. Government classified cryptographic logic and is endorsed by NSA for the protection
+  of national security information." [C4009] (Compare: CCI, type 2 product.)'
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases:
 - endorsed-for-unclassified cryptographic item
 - EUCI
 related_terms:
 - cci
 - type-2-product
-- negative-control-security
 - unclassified
-- cryptographic
 - classified
-- protection
 - national-security-information
+- national-security-agency-nsa
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -41,9 +39,7 @@ sources:
 ## Related Terms
 - [cci](cci.md)
 - [type-2-product](type-2-product.md)
-- [negative-control-security](negative-control-security.md)
 - [unclassified](unclassified.md)
-- [cryptographic](cryptographic.md)
 - [classified](classified.md)
-- [protection](protection.md)
 - [national-security-information](national-security-information.md)
+- [national-security-agency-nsa](national-security-agency-nsa.md)

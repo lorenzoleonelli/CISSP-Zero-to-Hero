@@ -2,25 +2,14 @@
 term: Windowing
 slug: windowing
 manual_locked: false
-summary: Per SANS, a windowing system is a system for sharing a computer's graphical
-  display presentation resources among multiple applications at the same time. In
-  a computer that has a graphical user interface (GUI), you may want to use a number
-  of applications at the same time (this is called task). Using a separate window
-  for each application, you can interact with each application and go from one application
-  to another without having to reinitiate it. Having different information or activities
-  in multiple windows may also make it easier for you to do your work. A windowing
-  system uses a window manager to keep track of where each window is located on the
-  display screen and its size and status. A windowing system doesn't just manage the
-  windows but also other forms of graphical user interface entities.
+summary: A windowing system is a system for sharing a computer's graphical display
+  presentation resources among multiple applications at the same time. In a computer
+  that has a graphical user interface (GUI), you may want to use a number of applications
+  at the same time (this is called task).
+summary_source: SANS Glossary
 aliases: []
 related_terms:
-- backup
-- computer
-- user-interface
-- application
-- information
-- activities
-- manager
+- ui
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -34,10 +23,4 @@ sources:
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms
-- [backup](backup.md)
-- [computer](computer.md)
-- [user-interface](user-interface.md)
-- [application](application.md)
-- [information](information.md)
-- [activities](activities.md)
-- [manager](manager.md)
+- [ui](ui.md)

@@ -2,12 +2,12 @@
 term: semi-supervised learning
 slug: semi-supervised-learning
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), a type of machine learning in which a
-  small number of training samples are labeled, while the majority are unlabeled.
+summary: A type of machine learning in which a small number of training samples are
+  labeled, while the majority are unlabeled.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
 - machine-learning
-- training
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,3 @@ sources:
 
 ## Related Terms
 - [machine-learning](machine-learning.md)
-- [training](training.md)

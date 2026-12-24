@@ -2,20 +2,16 @@
 term: <em>SEED</em>
 slug: em-seed-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56A Rev. 2), an optional ECC domain parameter;
-  an initialization value that is used during domain parameter generation that can
-  also be used to provide assurance at a later time that the resulting domain parameters
-  were generated using a canonical process.
+summary: An optional ECC domain parameter; an initialization value that is used during
+  domain parameter generation that can also be used to provide assurance at a later
+  time that the resulting domain parameters were generated using a canonical process.
+summary_source: NIST CSRC (NIST SP 800-56A Rev. 2)
 aliases: []
 related_terms:
 - domain-parameter
 - initialization-value-iv
-- assurance
 - domain
-- process
-- public
-- random
-- unique-identifier-uid
+- ecc
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -53,9 +49,5 @@ sources:
 ## Related Terms
 - [domain-parameter](domain-parameter.md)
 - [initialization-value-iv](initialization-value-iv.md)
-- [assurance](assurance.md)
 - [domain](domain.md)
-- [process](process.md)
-- [public](public.md)
-- [random](random.md)
-- [unique-identifier-uid](unique-identifier-uid.md)
+- [ecc](ecc.md)

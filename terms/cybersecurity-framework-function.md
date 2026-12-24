@@ -2,15 +2,14 @@
 term: cybersecurity framework function
 slug: cybersecurity-framework-function
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-37 Rev. 2), one of the main components of the
-  Framework. Functions provide the highest level of structure for organizing basic
-  cybersecurity activities into Categories and Subcategories. The five functions are
-  Identify, Protect, Detect, Respond, and Recover.
+summary: One of the main components of the Framework. Functions provide the highest
+  level of structure for organizing basic cybersecurity activities into Categories
+  and Subcategories. The five functions are Identify, Protect, Detect, Respond, and
+  Recover.
+summary_source: NIST CSRC (NIST SP 800-37 Rev. 2)
 aliases: []
 related_terms:
 - cybersecurity
-- activities
-- identify
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,5 +24,3 @@ sources:
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [activities](activities.md)
-- [identify](identify.md)

@@ -2,18 +2,15 @@
 term: add-on security
 slug: add-on-security
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), the retrofitting of protection
-  mechanisms, implemented by hardware or software, in an information system after
-  the system has become operational. [FP039] (Compare: baked-in security.).'
+summary: 'The retrofitting of protection mechanisms, implemented by hardware or software,
+  in an information system after the system has become operational. [FP039] (Compare:
+  baked-in security.)'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - baked-in-security
-- protection
-- mechanisms
 - hardware
-- software
 - information-system
-- backup
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,9 +25,5 @@ sources:
 
 ## Related Terms
 - [baked-in-security](baked-in-security.md)
-- [protection](protection.md)
-- [mechanisms](mechanisms.md)
 - [hardware](hardware.md)
-- [software](software.md)
 - [information-system](information-system.md)
-- [backup](backup.md)

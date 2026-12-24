@@ -2,8 +2,8 @@
 term: <em>Global performance metric</em>
 slug: em-global-performance-metric-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-90B), for a predictor, the number of accurate
-  predictions over a long period.
+summary: For a predictor, the number of accurate predictions over a long period.
+summary_source: NIST CSRC (NIST SP 800-90B)
 aliases: []
 related_terms: []
 review_status: sourced_draft

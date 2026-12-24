@@ -2,19 +2,13 @@
 term: Personal Firewall
 slug: personal-firewall
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-127), a software application residing on a client
-  device that increases device security by offering some protection against unwanted
-  network connections initiated by other hosts. Personal firewalls may be client managed
-  or centrally managed.
+summary: A software application residing on a client device that increases device
+  security by offering some protection against unwanted network connections initiated
+  by other hosts. Personal firewalls may be client managed or centrally managed.
+summary_source: NIST CSRC (NIST SP 800-127)
 aliases: []
 related_terms:
-- software
-- application
 - client
-- device
-- negative-control-security
-- protection
-- network
 - personal-firewalls
 review_status: needs_review
 review_reasons:
@@ -51,11 +45,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/personal_firewall
 
 ## Related Terms
-- [software](software.md)
-- [application](application.md)
 - [client](client.md)
-- [device](device.md)
-- [negative-control-security](negative-control-security.md)
-- [protection](protection.md)
-- [network](network.md)
 - [personal-firewalls](personal-firewalls.md)

@@ -2,12 +2,12 @@
 term: network interconnection
 slug: network-interconnection
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-47 Rev. 1), a physical or virtual communications
-  link between two or more networks operated by different organizations or operated
-  within the same organization but within different authorization boundaries.
+summary: A physical or virtual communications link between two or more networks operated
+  by different organizations or operated within the same organization but within different
+  authorization boundaries.
+summary_source: NIST CSRC (NIST SP 800-47 Rev. 1)
 aliases: []
 related_terms:
-- communications
 - authorization
 review_status: sourced_draft
 review_reasons: []
@@ -22,5 +22,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/network_interconnection
 
 ## Related Terms
-- [communications](communications.md)
 - [authorization](authorization.md)

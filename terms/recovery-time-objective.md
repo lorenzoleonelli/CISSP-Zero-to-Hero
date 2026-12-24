@@ -2,23 +2,16 @@
 term: Recovery Time Objective
 slug: recovery-time-objective
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-34 Rev. 1), the overall length of time an information
-  system’s components can be in the recovery phase before negatively impacting the
-  organization’s mission or mission/business processes. Per Huntress, recovery Time
-  Objective (RTO) refers to the maximum acceptable amount of time that a digital system,
-  application, or service can remain unavailable following a disruption. Measured
-  in seconds, minutes, hours, or days, RTO represents the critical window in which
-  operations must be restored to minimize losses and maintain business continuity.
-aliases: []
+summary: The overall length of time an information system’s components can be in the
+  recovery phase before negatively impacting the organization’s mission or mission/business
+  processes.
+summary_source: NIST CSRC (NIST SP 800-34 Rev. 1)
+aliases:
+- RTO
 related_terms:
 - information-system
 - recovery
-- phase
 - mission
-- acceptable
-- backup
-- application
-- service
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -42,9 +35,4 @@ sources:
 ## Related Terms
 - [information-system](information-system.md)
 - [recovery](recovery.md)
-- [phase](phase.md)
 - [mission](mission.md)
-- [acceptable](acceptable.md)
-- [backup](backup.md)
-- [application](application.md)
-- [service](service.md)

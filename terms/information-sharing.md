@@ -2,12 +2,11 @@
 term: Information Sharing
 slug: information-sharing
 manual_locked: false
-summary: Per CISA, an exchange of data, information, and/or knowledge to manage risks
-  or respond to incidents.
+summary: An exchange of data, information, and/or knowledge to manage risks or respond
+  to incidents.
+summary_source: CISA Glossary
 aliases: []
-related_terms:
-- information
-- knowledge
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +18,3 @@ sources:
 ### CISA — CISA Glossary
 > "An exchange of data, information, and/or knowledge to manage risks or respond to incidents."
 > Link: https://www.cisa.gov/
-
-## Related Terms
-- [information](information.md)
-- [knowledge](knowledge.md)

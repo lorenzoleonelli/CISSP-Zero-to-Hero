@@ -2,12 +2,11 @@
 term: <em>X2</em>
 slug: em-x2-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-22 Rev. 1a), the [theoretical] chi-square distribution;
-  used as a test statistic; also, a test statistic that follows the X2 distribution.
+summary: The [theoretical] chi-square distribution; used as a test statistic; also,
+  a test statistic that follows the X2 distribution.
+summary_source: NIST CSRC (NIST SP 800-22 Rev. 1a)
 aliases: []
-related_terms:
-- square
-- distribution
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "The [theoretical] chi-square distribution; used as a test statistic; also, a test statistic that follows the X2 distribution."
 > Link: https://csrc.nist.gov/glossary/term/x2
-
-## Related Terms
-- [square](square.md)
-- [distribution](distribution.md)

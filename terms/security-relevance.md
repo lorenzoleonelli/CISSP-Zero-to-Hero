@@ -2,18 +2,12 @@
 term: security relevance
 slug: security-relevance
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160v1r1), the functions or constraints that are
-  relied upon to directly or indirectly meet protection needs.
+summary: The functions or constraints that are relied upon to directly or indirectly
+  meet protection needs.
+summary_source: NIST CSRC (NIST SP 800-160v1r1)
 aliases: []
 related_terms:
-- constraints
 - protection-needs
-- mechanisms
-- security-policy
-- confidentiality
-- integrity
-- availability
-- fckms-services-protections
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -43,11 +37,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/security_relevance
 
 ## Related Terms
-- [constraints](constraints.md)
 - [protection-needs](protection-needs.md)
-- [mechanisms](mechanisms.md)
-- [security-policy](security-policy.md)
-- [confidentiality](confidentiality.md)
-- [integrity](integrity.md)
-- [availability](availability.md)
-- [fckms-services-protections](fckms-services-protections.md)

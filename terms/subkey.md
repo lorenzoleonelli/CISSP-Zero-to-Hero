@@ -2,12 +2,11 @@
 term: Subkey
 slug: subkey
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38B), a secret string that is derived from the
-  key.
+summary: A secret string that is derived from the key.
+summary_source: NIST CSRC (NIST SP 800-38B)
 aliases: []
 related_terms:
 - secret
-- string
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +21,3 @@ sources:
 
 ## Related Terms
 - [secret](secret.md)
-- [string](string.md)

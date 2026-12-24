@@ -2,15 +2,14 @@
 term: Keyed Hash Algorithm
 slug: keyed-hash-algorithm
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-77), algorithm that creates a hash based on both
-  a message and a secret key; also known as a hash message authentication code algorithm.
+summary: Algorithm that creates a hash based on both a message and a secret key; also
+  known as a hash message authentication code algorithm.
+summary_source: NIST CSRC (NIST SP 800-77)
 aliases: []
 related_terms:
 - algorithm
-- message
 - secret-key
 - hash-message-authentication-code
-- mandatory-access-control-mac
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -33,7 +32,5 @@ sources:
 
 ## Related Terms
 - [algorithm](algorithm.md)
-- [message](message.md)
 - [secret-key](secret-key.md)
 - [hash-message-authentication-code](hash-message-authentication-code.md)
-- [mandatory-access-control-mac](mandatory-access-control-mac.md)

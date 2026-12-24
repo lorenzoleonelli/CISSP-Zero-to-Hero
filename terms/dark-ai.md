@@ -2,19 +2,18 @@
 term: Dark AI
 slug: dark-ai
 manual_locked: false
-summary: Per Huntress, dark AI refers to the misuse of artificial intelligence technologies
-  for unethical or malicious purposes, particularly in the realm of cybersecurity.
-  Think of it as the "evil twin" of ethical AI, one that undermines privacy, safety,
-  security, and digital ethics.
+summary: Dark AI refers to the misuse of artificial intelligence technologies for
+  unethical or malicious purposes, particularly in the realm of cybersecurity. Think
+  of it as the "evil twin" of ethical AI, one that undermines privacy, safety, security,
+  and digital ethics.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - misuse
-- artificial-intelligence
-- realm
+- ai
 - cybersecurity
 - privacy
 - safety
-- negative-control-security
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -29,9 +28,7 @@ sources:
 
 ## Related Terms
 - [misuse](misuse.md)
-- [artificial-intelligence](artificial-intelligence.md)
-- [realm](realm.md)
+- [ai](ai.md)
 - [cybersecurity](cybersecurity.md)
 - [privacy](privacy.md)
 - [safety](safety.md)
-- [negative-control-security](negative-control-security.md)

@@ -2,23 +2,16 @@
 term: attribute validation
 slug: attribute-validation
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8401, NIST IR 8323r1), confirmation (through the provision
-  of strong, sound, and objective evidence and demonstration) that requirements for
-  a specific intended use or application have been fulfilled and that the system,
-  while in use, fulfills its mission or business objectives while being able to provide
-  adequate protection for stakeholder and mission or business assets, minimize or
-  contain asset loss and associated consequences, and achieve its intended use in
-  its intended operational environment with the desired level of trustworthiness.
-aliases: []
+summary: Confirmation (through the provision of strong, sound, and objective evidence
+  and demonstration) that requirements for a specific intended use or application
+  have been fulfilled and that the system, while in use, fulfills its mission or business
+  objectives while being able to provide adequate protection for stakeholder…
+summary_source: NIST CSRC (NIST IR 8401, NIST IR 8323r1)
+aliases:
+- validation
 related_terms:
 - strong
-- specific
-- application
-- backup
 - mission
-- protection
-- stakeholder
-- asset
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -76,10 +69,4 @@ sources:
 
 ## Related Terms
 - [strong](strong.md)
-- [specific](specific.md)
-- [application](application.md)
-- [backup](backup.md)
 - [mission](mission.md)
-- [protection](protection.md)
-- [stakeholder](stakeholder.md)
-- [asset](asset.md)

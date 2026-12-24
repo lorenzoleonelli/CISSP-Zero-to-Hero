@@ -2,21 +2,16 @@
 term: communications cover
 slug: communications-cover
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), result of measures used
-  to obfuscate message externals to resist traffic analysis. Per IETF RFC 4949 (Normative
-  / Defined term), "Concealing or altering of characteristic communications patterns
-  to hide information that could be of value to an adversary." [C4009] (See: operations
-  security, traffic-flow confidentiality, TRANSEC.).'
-aliases: []
+summary: Result of measures used to obfuscate message externals to resist traffic
+  analysis.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
+aliases:
+- cover (TRANSEC)
 related_terms:
+- cover-transec
 - operations-security-opsec
 - traffic-flow-confidentiality-tfc
-- cover-transec
-- measures
-- message
-- traffic-analysis
-- communications
-- information
+- ta
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -45,11 +40,7 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
+- [cover-transec](cover-transec.md)
 - [operations-security-opsec](operations-security-opsec.md)
 - [traffic-flow-confidentiality-tfc](traffic-flow-confidentiality-tfc.md)
-- [cover-transec](cover-transec.md)
-- [measures](measures.md)
-- [message](message.md)
-- [traffic-analysis](traffic-analysis.md)
-- [communications](communications.md)
-- [information](information.md)
+- [ta](ta.md)

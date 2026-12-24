@@ -2,14 +2,16 @@
 term: ES(nBits)
 slug: es-nbits
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2), the estimated maximum security strength
-  for an RSA modulus of length nBits (see Table 2).
+summary: The estimated maximum security strength for an RSA modulus of length nBits
+  (see Table 2).
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2)
 aliases:
 - ES
 - nBits
 related_terms:
 - estimated-maximum-security-strength
 - modulus
+- rivest-shamir-adleman-rsa
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,3 +27,4 @@ sources:
 ## Related Terms
 - [estimated-maximum-security-strength](estimated-maximum-security-strength.md)
 - [modulus](modulus.md)
+- [rivest-shamir-adleman-rsa](rivest-shamir-adleman-rsa.md)

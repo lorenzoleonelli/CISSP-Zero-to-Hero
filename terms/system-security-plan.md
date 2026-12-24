@@ -2,21 +2,15 @@
 term: system security plan
 slug: system-security-plan
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-172A), a document that describes how an organization
-  meets or plans to meet the security requirements for a system. In particular, the
-  system security plan describes the system boundary, the environment in which the
-  system operates, how security requirements are implemented, and the relationships
-  with or connections to other systems.
-aliases: []
+summary: A document that describes how an organization meets or plans to meet the
+  security requirements for a system.
+summary_source: NIST CSRC (NIST SP 800-172A)
+aliases:
+- information system security plan
+- Security Plan
+- SSP
 related_terms:
-- negative-control-security
-- backup
-- system-boundary
-- environment
-- formal
-- information-system
-- security-controls
-- controls
+- information-system-security-plan
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -46,9 +40,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/system_security_plan
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-128, NIST SP 800-37 Rev. 2)
-  url: https://csrc.nist.gov/glossary/term/system_security_plan
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-127)
   url: https://csrc.nist.gov/glossary/term/system_security_plan
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-128, NIST SP 800-37 Rev. 2)
@@ -109,10 +100,6 @@ sources:
 > "A formal document that provides an overview of the security requirements for an information system and describes the security controls in place or planned for meeting those requirements."
 > Link: https://csrc.nist.gov/glossary/term/system_security_plan
 
-### NIST CSRC — NIST CSRC (NIST SP 800-127)
-> "A system document that provides an overview of the security requirements of a system and describes the controls in place to meet those requirements."
-> Link: https://csrc.nist.gov/glossary/term/system_security_plan
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-128, NIST SP 800-37 Rev. 2)
 > "See information system security plan."
 > Link: https://csrc.nist.gov/glossary/term/system_security_plan
@@ -122,8 +109,8 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/system_security_plan
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-39, NIST SP 800-53 Rev. 4)
-> "Formal document that provides an overview of the security requirements for an information system or an information security program and describes the security controls in place or planned for meeting those requirements.
-See System Security Plan or Information Security Program Plan."
+> Formal document that provides an overview of the security requirements for an information system or an information security program and describes the security controls in place or planned for meeting those requirements.
+> See System Security Plan or Information Security Program Plan.
 > Link: https://csrc.nist.gov/glossary/term/system_security_plan
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-137)
@@ -147,11 +134,4 @@ See System Security Plan or Information Security Program Plan."
 > Link: https://csrc.nist.gov/glossary/term/system_security_plan
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
-- [backup](backup.md)
-- [system-boundary](system-boundary.md)
-- [environment](environment.md)
-- [formal](formal.md)
-- [information-system](information-system.md)
-- [security-controls](security-controls.md)
-- [controls](controls.md)
+- [information-system-security-plan](information-system-security-plan.md)

@@ -2,19 +2,18 @@
 term: Identity Service Provider (ISP)
 slug: identity-service-provider-isp
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-17c), a trusted entity that issues or registers
-  subscriber authenticators and issues electronic credentials to subscribers. A CSP
-  may be an independent third party or issue credentials for its own use.
+summary: A trusted entity that issues or registers subscriber authenticators and issues
+  electronic credentials to subscribers. A CSP may be an independent third party or
+  issue credentials for its own use.
+summary_source: NIST CSRC (NIST SP 1800-17c)
 aliases:
 - Identity Service Provider
 - ISP
+- Credential Service Provider
 related_terms:
-- trusted
-- entity
-- subscriber
-- party
-- issue
 - credential-service-provider-csp
+- trusted
+- subscriber
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -36,9 +35,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/identity_service_provider
 
 ## Related Terms
-- [trusted](trusted.md)
-- [entity](entity.md)
-- [subscriber](subscriber.md)
-- [party](party.md)
-- [issue](issue.md)
 - [credential-service-provider-csp](credential-service-provider-csp.md)
+- [trusted](trusted.md)
+- [subscriber](subscriber.md)

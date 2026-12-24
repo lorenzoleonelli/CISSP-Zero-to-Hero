@@ -2,9 +2,9 @@
 term: Multimedia Messaging Service (MMS)
 slug: multimedia-messaging-service-mms
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-101 Rev. 1, NISTIR 7250, NISTIR 7387), an accepted
-  standard for messaging that lets users send and receive messages formatted with
-  text, graphics, photographs, audio, and video clips.
+summary: An accepted standard for messaging that lets users send and receive messages
+  formatted with text, graphics, photographs, audio, and video clips.
+summary_source: NIST CSRC (NIST SP 800-101 Rev. 1, NISTIR 7250, NISTIR 7387)
 aliases:
 - Multimedia Messaging Service
 - MMS

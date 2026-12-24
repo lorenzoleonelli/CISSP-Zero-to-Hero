@@ -2,8 +2,9 @@
 term: logistic regression
 slug: logistic-regression
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), a type of linear classifier that predicts
-  the probability of an observation being part of a class.
+summary: A type of linear classifier that predicts the probability of an observation
+  being part of a class.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms: []
 review_status: sourced_draft

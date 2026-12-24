@@ -2,7 +2,8 @@
 term: data universe
 slug: data-universe
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-188), all possible data within a specified domain.
+summary: All possible data within a specified domain.
+summary_source: NIST CSRC (NIST SP 800-188)
 aliases: []
 related_terms:
 - domain

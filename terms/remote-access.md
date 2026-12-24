@@ -2,11 +2,11 @@
 term: Remote Access
 slug: remote-access
 manual_locked: false
-summary: Per Huntress, as the name implies, remote access refers to accessing network
-  resources from a geographical distance through a network connection.
+summary: As the name implies, remote access refers to accessing network resources
+  from a geographical distance through a network connection.
+summary_source: Huntress Cybersecurity 101
 aliases: []
-related_terms:
-- network
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +18,3 @@ sources:
 ### Huntress — Huntress Cybersecurity 101
 > "As the name implies, remote access refers to accessing network resources from a geographical distance through a network connection."
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
-
-## Related Terms
-- [network](network.md)

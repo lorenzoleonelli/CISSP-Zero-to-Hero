@@ -2,9 +2,10 @@
 term: restricted authenticator
 slug: restricted-authenticator
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4), an authenticator type, class, or instantiation
-  that has additional risk of false acceptance associated with its use and is therefore
-  subject to additional requirements.
+summary: An authenticator type, class, or instantiation that has additional risk of
+  false acceptance associated with its use and is therefore subject to additional
+  requirements.
+summary_source: NIST CSRC (NIST SP 800-63-4)
 aliases: []
 related_terms:
 - subject

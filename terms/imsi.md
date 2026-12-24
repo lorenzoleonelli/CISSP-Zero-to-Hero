@@ -2,13 +2,13 @@
 term: IMSI
 slug: imsi
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7250, NISTIR 7387), a unique number associated with
-  every GSM mobile phone user.
+summary: a unique number associated with every GSM mobile phone user.
+summary_source: NIST CSRC (NISTIR 7250, NISTIR 7387)
 aliases:
-- International Mobile Subscriber Identity (IMSI)
 - International Mobile Subscriber Identity
+- International Mobile Subscriber Identity (IMSI)
 related_terms:
-- subscriber
+- global-system-for-mobile-communications-gsm
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -30,4 +30,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/international_mobile_subscriber_identity
 
 ## Related Terms
-- [subscriber](subscriber.md)
+- [global-system-for-mobile-communications-gsm](global-system-for-mobile-communications-gsm.md)

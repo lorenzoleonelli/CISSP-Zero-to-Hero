@@ -2,16 +2,14 @@
 term: apex trust anchor
 slug: apex-trust-anchor
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), the trust anchor that is superior
-  to all other trust anchors in a particular system or context. (See: trust anchor,
-  top CA.).'
+summary: 'The trust anchor that is superior to all other trust anchors in a particular
+  system or context. (See: trust anchor, top CA.)'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - trust-anchor
 - top-ca
-- trust
-- backup
-- context
+- ta
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,6 +25,4 @@ sources:
 ## Related Terms
 - [trust-anchor](trust-anchor.md)
 - [top-ca](top-ca.md)
-- [trust](trust.md)
-- [backup](backup.md)
-- [context](context.md)
+- [ta](ta.md)

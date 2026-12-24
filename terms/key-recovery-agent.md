@@ -2,18 +2,12 @@
 term: Key-recovery agent
 slug: key-recovery-agent
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), an FCKMS role that assists in the key-recovery/metadata-recovery
-  process.
+summary: An FCKMS role that assists in the key-recovery/metadata-recovery process.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
-- fckms
 - recovery
-- metadata
-- process
-- entity
-- authorized
-- access
-- key-information
+- fckms
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -35,11 +29,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/key_recovery_agent
 
 ## Related Terms
-- [fckms](fckms.md)
 - [recovery](recovery.md)
-- [metadata](metadata.md)
-- [process](process.md)
-- [entity](entity.md)
-- [authorized](authorized.md)
-- [access](access.md)
-- [key-information](key-information.md)
+- [fckms](fckms.md)

@@ -2,16 +2,15 @@
 term: Zip Bomb
 slug: zip-bomb
 manual_locked: false
-summary: Per Huntress, a zip bomb, also known as a “decompression bomb” or “zip of
-  death,” is a type of malicious archive file designed to overwhelm a system’s resources
-  when decompressed. Unlike most malware, which corrupts or steals data, zip bombs
-  create chaos by exhausting a system’s CPU, RAM, and storage capacity.
+summary: A zip bomb, also known as a “decompression bomb” or “zip of death,” is a
+  type of malicious archive file designed to overwhelm a system’s resources when decompressed.
+  Unlike most malware, which corrupts or steals data, zip bombs create chaos by exhausting
+  a system’s CPU, RAM, and storage capacity.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - archive
-- backup
 - malware
-- capacity
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,6 +25,4 @@ sources:
 
 ## Related Terms
 - [archive](archive.md)
-- [backup](backup.md)
 - [malware](malware.md)
-- [capacity](capacity.md)

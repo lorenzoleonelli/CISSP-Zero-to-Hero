@@ -2,12 +2,11 @@
 term: Network Discovery
 slug: network-discovery
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-115), the process of discovering active and responding
-  hosts on a network, identifying weaknesses, and learning how the network operates.
+summary: The process of discovering active and responding hosts on a network, identifying
+  weaknesses, and learning how the network operates.
+summary_source: NIST CSRC (NIST SP 800-115)
 aliases: []
-related_terms:
-- process
-- network
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-115)
 > "The process of discovering active and responding hosts on a network, identifying weaknesses, and learning how the network operates."
 > Link: https://csrc.nist.gov/glossary/term/network_discovery
-
-## Related Terms
-- [process](process.md)
-- [network](network.md)

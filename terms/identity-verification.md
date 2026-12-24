@@ -2,20 +2,18 @@
 term: identity verification
 slug: identity-verification
 manual_locked: false
-summary: Per NIST CSRC (FIPS 201-3), the process of confirming or denying that a claimed
-  identity is correct by comparing the credentials of a person requesting access with
-  those previously proven and associated with the PIV Card or a derived PIV credential
-  associated with the identity being claimed.
-aliases: []
+summary: The process of confirming or denying that a claimed identity is correct by
+  comparing the credentials of a person requesting access with those previously proven
+  and associated with the PIV Card or a derived PIV credential associated with the
+  identity being claimed.
+summary_source: NIST CSRC (FIPS 201-3)
+aliases:
+- verification
 related_terms:
-- process
 - identity
-- person
-- access
 - piv-card
 - derived-piv-credential
-- backup
-- negative-control-security
+- derived-personal-identity-verification-piv
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -135,11 +133,7 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/identity_verification
 
 ## Related Terms
-- [process](process.md)
 - [identity](identity.md)
-- [person](person.md)
-- [access](access.md)
 - [piv-card](piv-card.md)
 - [derived-piv-credential](derived-piv-credential.md)
-- [backup](backup.md)
-- [negative-control-security](negative-control-security.md)
+- [derived-personal-identity-verification-piv](derived-personal-identity-verification-piv.md)

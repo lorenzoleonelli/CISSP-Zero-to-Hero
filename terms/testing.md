@@ -2,13 +2,11 @@
 term: Testing
 slug: testing
 manual_locked: false
-summary: Per NIST CSRC (Cybersecurity Labeling for Consumer IoT Products), determination
-  of one or more characteristics of an object of conformity assessment, according
-  to a procedure.
+summary: Determination of one or more characteristics of an object of conformity assessment,
+  according to a procedure.
+summary_source: NIST CSRC (Cybersecurity Labeling for Consumer IoT Products)
 aliases: []
 related_terms:
-- cybersecurity
-- object
 - conformity-assessment
 review_status: sourced_draft
 review_reasons: []
@@ -23,6 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/testing
 
 ## Related Terms
-- [cybersecurity](cybersecurity.md)
-- [object](object.md)
 - [conformity-assessment](conformity-assessment.md)

@@ -2,11 +2,13 @@
 term: Random Field
 slug: random-field
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38D), in the RBG-based construction of IVs, either
-  a direct random string or one of its successors.
+summary: In the RBG-based construction of IVs, either a direct random string or one
+  of its successors.
+summary_source: NIST CSRC (NIST SP 800-38D)
 aliases: []
 related_terms:
 - direct-random-string
+- random-bit-generator-rbg
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,3 +23,4 @@ sources:
 
 ## Related Terms
 - [direct-random-string](direct-random-string.md)
+- [random-bit-generator-rbg](random-bit-generator-rbg.md)

@@ -2,8 +2,9 @@
 term: patch set
 slug: patch-set
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8011 Vol. 4), when patches do not need to be applied
-  in any particular order, the patch set includes all (and only) the applied patches.
+summary: When patches do not need to be applied in any particular order, the patch
+  set includes all (and only) the applied patches.
+summary_source: NIST CSRC (NISTIR 8011 Vol. 4)
 aliases: []
 related_terms: []
 review_status: sourced_draft

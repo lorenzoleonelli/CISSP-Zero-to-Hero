@@ -2,11 +2,11 @@
 term: Partition
 slug: partition
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-86), a logical portion of a media that functions
-  as though it were physically separate from other logical portions of the media.
+summary: A logical portion of a media that functions as though it were physically
+  separate from other logical portions of the media.
+summary_source: NIST CSRC (NIST SP 800-86)
 aliases: []
-related_terms:
-- media
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
 > "A logical portion of a media that functions as though it were physically separate from other logical portions of the media."
 > Link: https://csrc.nist.gov/glossary/term/partition
-
-## Related Terms
-- [media](media.md)

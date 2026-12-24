@@ -2,25 +2,13 @@
 term: information
 slug: information
 manual_locked: false
-summary: 'Per IETF RFC 4949, 1. (I) Facts and ideas, which can be represented (encoded)
-  as various forms of data. 2. (I) Knowledge -- e.g., data, instructions -- in any
-  medium or form that can be communicated between system entities. Tutorial: Internet
-  security could be defined simply as protecting information in the Internet. However,
-  the perceived need to use different protective measures for different types of information
-  (e.g., authentication information, classified information, collateral information,
-  national security information, personal information, protocol control information,
-  sensitive compartmented information, sensitive information) has led to the diversity
-  of terminology listed in this Glossary.'
+summary: 'Facts and ideas, which can be represented (encoded) as various forms of
+  data. 2. (I) Knowledge -- e.g., data, instructions -- in any medium or form that
+  can be communicated between system entities. Tutorial: Internet security could be
+  defined simply as protecting information in the Internet.'
+summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- knowledge
-- backup
-- internet
-- negative-control-security
-- measures
-- authentication-information
-- classified
-- collateral-information
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,15 +18,9 @@ sources:
 ---
 
 ### IETF RFC 4949 — IETF RFC 4949
-> "1. (I) Facts and ideas, which can be represented (encoded) as various forms of data. 2. (I) Knowledge -- e.g., data, instructions -- in any medium or form that can be communicated between system entities. Tutorial: Internet security could be defined simply as protecting information in the Internet. However, the perceived need to use different protective measures for different types of information (e.g., authentication information, classified information, collateral information, national security information, personal information, protocol control information, sensitive compartmented information, sensitive information) has led to the diversity of terminology listed in this Glossary."
+> 1. (I) Facts and ideas, which can be represented (encoded) as various forms of data.
+>
+> 2. (I) Knowledge -- e.g., data, instructions -- in any medium or form that can be communicated between system entities.
+>
+> Tutorial: Internet security could be defined simply as protecting information in the Internet. However, the perceived need to use different protective measures for different types of information (e.g., authentication information, classified information, collateral information, national security information, personal information, protocol control information, sensitive compartmented information, sensitive information) has led to the diversity of terminology listed in this Glossary.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [knowledge](knowledge.md)
-- [backup](backup.md)
-- [internet](internet.md)
-- [negative-control-security](negative-control-security.md)
-- [measures](measures.md)
-- [authentication-information](authentication-information.md)
-- [classified](classified.md)
-- [collateral-information](collateral-information.md)

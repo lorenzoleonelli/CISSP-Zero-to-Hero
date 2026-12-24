@@ -2,8 +2,9 @@
 term: Metaverse
 slug: metaverse
 manual_locked: false
-summary: Per CISA, a shared, immersive, persistent, 3D virtual space where humans
-  experience life in ways they could not in the physical world.
+summary: A shared, immersive, persistent, 3D virtual space where humans experience
+  life in ways they could not in the physical world
+summary_source: CISA Glossary
 aliases: []
 related_terms: []
 review_status: sourced_draft

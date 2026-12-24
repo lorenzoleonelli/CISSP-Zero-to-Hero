@@ -2,8 +2,8 @@
 term: <em>[a, b]</em>
 slug: em-a-b-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56A Rev. 2), the set of integers x, such that
-  a ≤ x ≤ b.
+summary: The set of integers x, such that a ≤ x ≤ b.
+summary_source: NIST CSRC (NIST SP 800-56A Rev. 2)
 aliases: []
 related_terms: []
 review_status: needs_review

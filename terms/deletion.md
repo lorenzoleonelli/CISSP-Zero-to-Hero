@@ -2,11 +2,10 @@
 term: deletion
 slug: deletion
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), /packet/ See: secondary
-  definition under "stream integrity service".'
+summary: '/packet/ See: secondary definition under "stream integrity service".'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
-- reference
 - packet
 - stream-integrity-service
 review_status: sourced_draft
@@ -22,6 +21,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [reference](reference.md)
 - [packet](packet.md)
 - [stream-integrity-service](stream-integrity-service.md)

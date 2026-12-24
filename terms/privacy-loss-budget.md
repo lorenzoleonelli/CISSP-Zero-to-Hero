@@ -2,13 +2,11 @@
 term: privacy loss budget
 slug: privacy-loss-budget
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-188), an upper bound on the cumulative total privacy
-  loss for individuals.
+summary: An upper bound on the cumulative total privacy loss for individuals.
+summary_source: NIST CSRC (NIST SP 800-188)
 aliases: []
 related_terms:
-- metadata-bound
 - privacy-loss
-- individuals
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/privacy_loss_budget
 
 ## Related Terms
-- [metadata-bound](metadata-bound.md)
 - [privacy-loss](privacy-loss.md)
-- [individuals](individuals.md)

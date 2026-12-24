@@ -2,8 +2,8 @@
 term: Logical Backup
 slug: logical-backup
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-86), a copy of the directories and files of a
-  logical volume.
+summary: A copy of the directories and files of a logical volume.
+summary_source: NIST CSRC (NIST SP 800-86)
 aliases: []
 related_terms:
 - logical-volume

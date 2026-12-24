@@ -2,10 +2,12 @@
 term: Data Portability
 slug: data-portability
 manual_locked: false
-summary: Per Huntress, data portability is the ability to transfer personal data easily
-  from one service provider to another.
+summary: Data portability is the ability to transfer personal data easily from one
+  service provider to another.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
+- personal-information
 - service-provider
 review_status: sourced_draft
 review_reasons: []
@@ -20,4 +22,5 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
+- [personal-information](personal-information.md)
 - [service-provider](service-provider.md)

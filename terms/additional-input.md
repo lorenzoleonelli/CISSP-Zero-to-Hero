@@ -2,17 +2,13 @@
 term: Additional input
 slug: additional-input
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2), information known by two parties
-  that is cryptographically bound to the secret keying material being protected using
-  the encryption operation.
+summary: Information known by two parties that is cryptographically bound to the secret
+  keying material being protected using the encryption operation.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2)
 aliases: []
 related_terms:
-- information
-- metadata-bound
 - secret-keying-material
 - encryption
-- operation
-- keying-material
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,9 +30,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/additional_input
 
 ## Related Terms
-- [information](information.md)
-- [metadata-bound](metadata-bound.md)
 - [secret-keying-material](secret-keying-material.md)
 - [encryption](encryption.md)
-- [operation](operation.md)
-- [keying-material](keying-material.md)

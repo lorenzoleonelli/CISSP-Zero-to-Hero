@@ -2,11 +2,10 @@
 term: model poisoning
 slug: model-poisoning
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), a poisoning attack which operates through
-  model control.
+summary: A poisoning attack which operates through model control.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
-- attack
 - model-control
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/model_poisoning
 
 ## Related Terms
-- [attack](attack.md)
 - [model-control](model-control.md)

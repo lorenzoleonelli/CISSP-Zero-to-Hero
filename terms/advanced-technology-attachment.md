@@ -2,13 +2,12 @@
 term: Advanced Technology Attachment
 slug: advanced-technology-attachment
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-88 Rev. 1), magnetic media interface specification.
-  Also known as “IDE” –IntegratedDrive Electronics.
-aliases: []
-related_terms:
-- media
-- interface
-- specification
+summary: Magnetic media interface specification. Also known as “IDE” –IntegratedDrive
+  Electronics.
+summary_source: NIST CSRC (NIST SP 800-88 Rev. 1)
+aliases:
+- ATA
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,8 +19,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-88 Rev. 1)
 > "Magnetic media interface specification. Also known as “IDE” –IntegratedDrive Electronics."
 > Link: https://csrc.nist.gov/glossary/term/advanced_technology_attachment
-
-## Related Terms
-- [media](media.md)
-- [interface](interface.md)
-- [specification](specification.md)

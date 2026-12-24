@@ -2,12 +2,12 @@
 term: Supporting Capabilities
 slug: supporting-capabilities
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8228), capabilities that provide functionality that
-  supports the other IoT capabilities. Examples of supporting capabilities are device
-  management, cybersecurity, and privacy capabilities.
+summary: Capabilities that provide functionality that supports the other IoT capabilities.
+  Examples of supporting capabilities are device management, cybersecurity, and privacy
+  capabilities.
+summary_source: NIST CSRC (NISTIR 8228)
 aliases: []
 related_terms:
-- device
 - cybersecurity
 - privacy
 review_status: sourced_draft
@@ -23,6 +23,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/supporting_capabilities
 
 ## Related Terms
-- [device](device.md)
 - [cybersecurity](cybersecurity.md)
 - [privacy](privacy.md)

@@ -2,21 +2,15 @@
 term: key agreement
 slug: key-agreement
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-227), a (pair-wise) key-establishment procedure
-  in which the resultant secret keying material is a function of information contributed
-  by both participants so that neither party can predetermine the value of the secret
-  keying material independent of the contributions of the other party. Contrast with
-  key transport.
+summary: A (pair-wise) key-establishment procedure in which the resultant secret keying
+  material is a function of information contributed by both participants so that neither
+  party can predetermine the value of the secret keying material independent of the
+  contributions of the other party. Contrast with key transport.
+summary_source: NIST CSRC (NIST SP 800-227)
 aliases: []
 related_terms:
 - secret-keying-material
-- communicate-p-function
-- information
-- party
-- value
-- key-transport
-- keying-material
-- entity
+- key-transport-automated
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -123,10 +117,4 @@ sources:
 
 ## Related Terms
 - [secret-keying-material](secret-keying-material.md)
-- [communicate-p-function](communicate-p-function.md)
-- [information](information.md)
-- [party](party.md)
-- [value](value.md)
-- [key-transport](key-transport.md)
-- [keying-material](keying-material.md)
-- [entity](entity.md)
+- [key-transport-automated](key-transport-automated.md)

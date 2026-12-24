@@ -2,14 +2,12 @@
 term: Event Filtering
 slug: event-filtering
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-92), the suppression of log entries from analysis,
-  reporting, or long-term storage because their characteristics indicate that they
-  are unlikely to contain information of interest.
+summary: The suppression of log entries from analysis, reporting, or long-term storage
+  because their characteristics indicate that they are unlikely to contain information
+  of interest.
+summary_source: NIST CSRC (NIST SP 800-92)
 aliases: []
-related_terms:
-- analysis
-- reporting
-- information
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,8 +19,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-92)
 > "The suppression of log entries from analysis, reporting, or long-term storage because their characteristics indicate that they are unlikely to contain information of interest."
 > Link: https://csrc.nist.gov/glossary/term/event_filtering
-
-## Related Terms
-- [analysis](analysis.md)
-- [reporting](reporting.md)
-- [information](information.md)

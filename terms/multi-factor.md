@@ -2,21 +2,17 @@
 term: Multi-Factor
 slug: multi-factor
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-63-3), a characteristic of an authentication
-  system or an authenticator that requires more than one distinct authentication factor
-  for successful authentication. MFA can be performed using a single authenticator
-  that provides more than one factor or by a combination of authenticators that provide
-  different factors.
-
-  The three authentication factors are something you know, something you have, and
-  something you are.'
-aliases: []
+summary: A characteristic of an authentication system or an authenticator that requires
+  more than one distinct authentication factor for successful authentication. MFA
+  can be performed using a single authenticator that provides more than one factor
+  or by a combination of authenticators that provide different factors.
+summary_source: NIST CSRC (NIST SP 800-63-3)
+aliases:
+- MF
 related_terms:
 - authentication
-- backup
 - authentication-factor
-- factor
-- token
+- mfa
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -30,8 +26,8 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-3)
-> "A characteristic of an authentication system or an authenticator that requires more than one distinct authentication factor for successful authentication. MFA can be performed using a single authenticator that provides more than one factor or by a combination of authenticators that provide different factors.
-The three authentication factors are something you know, something you have, and something you are."
+> A characteristic of an authentication system or an authenticator that requires more than one distinct authentication factor for successful authentication. MFA can be performed using a single authenticator that provides more than one factor or by a combination of authenticators that provide different factors.
+> The three authentication factors are something you know, something you have, and something you are.
 > Link: https://csrc.nist.gov/glossary/term/multi_factor
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-2)
@@ -40,7 +36,5 @@ The three authentication factors are something you know, something you have, and
 
 ## Related Terms
 - [authentication](authentication.md)
-- [backup](backup.md)
 - [authentication-factor](authentication-factor.md)
-- [factor](factor.md)
-- [token](token.md)
+- [mfa](mfa.md)

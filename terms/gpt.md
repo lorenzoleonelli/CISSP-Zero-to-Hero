@@ -2,11 +2,12 @@
 term: GPT
 slug: gpt
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), a family of machine learning models based
-  on the transformer architecture that are pre-trained through self-supervised learning
-  on large data sets of unlabelled text. This is the current predominant architecture
-  for large language models.
-aliases: []
+summary: A family of machine learning models based on the transformer architecture
+  that are pre-trained through self-supervised learning on large data sets of unlabelled
+  text. This is the current predominant architecture for large language models.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
+aliases:
+- GUID Partition Table
 related_terms:
 - machine-learning
 - architecture

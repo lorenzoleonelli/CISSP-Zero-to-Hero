@@ -2,9 +2,9 @@
 term: Periodic Template Test
 slug: periodic-template-test
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 6390, NISTIR 6483), the purpose of this test is to
-  reject sequences that show deviations from the expected number of runs of ones of
-  a given length.
+summary: The purpose of this test is to reject sequences that show deviations from
+  the expected number of runs of ones of a given length.
+summary_source: NIST CSRC (NISTIR 6390, NISTIR 6483)
 aliases: []
 related_terms: []
 review_status: sourced_draft

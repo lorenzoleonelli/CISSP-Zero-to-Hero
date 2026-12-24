@@ -2,17 +2,16 @@
 term: mission-specific enterprise cross domain service provider (MS-ECDSP)
 slug: mission-specific-enterprise-cross-domain-service-provider-ms-ecdsp
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2022), an ECDSP providing an enterprise cross domain
-  service that is available to a select community [e.g., signals intelligence (SIGINT),
-  geospatial intelligence (GEOINT), Special Operations, Maritime] with a limited set
-  of data types and security domains.
+summary: An ECDSP providing an enterprise cross domain service that is available to
+  a select community [e.g., signals intelligence (SIGINT), geospatial intelligence
+  (GEOINT), Special Operations, Maritime] with a limited set of data types and security
+  domains.
+summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases:
 - mission-specific enterprise cross domain service provider
 - MS-ECDSP
 related_terms:
-- domain
-- service
-- negative-control-security
+- cd
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,6 +25,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/mission_specific_ecdsp
 
 ## Related Terms
-- [domain](domain.md)
-- [service](service.md)
-- [negative-control-security](negative-control-security.md)
+- [cd](cd.md)

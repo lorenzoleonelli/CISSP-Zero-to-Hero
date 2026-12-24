@@ -2,34 +2,11 @@
 term: role-based access control (RBAC)
 slug: role-based-access-control-rbac
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4), access control based
-  on user roles (i.e., a collection of access authorizations a user receives based
-  on an explicit or implicit assumption of a given role). Role permissions may be
-  inherited through a role hierarchy and typically reflect the permissions needed
-  to perform defined functions within an organization. A given role may apply to a
-  single individual or to several individuals. Per IETF RFC 4949 (Informational /
-  Cross-reference), a form of identity-based access control wherein the system entities
-  that are identified and controlled are functional positions in an organization or
-  process. [Sand] (See: authorization, constraint, identity, principal, role.) Tutorial:
-  Administrators assign permissions to roles as needed to perform functions in the
-  system. Administrators separately assign user identities to roles. When a user accesses
-  the system in an identity (for which the user has been registered) and initiates
-  a session using a role (to which the user has been assigned), then the permissions
-  that have been assigned to the role are available to be exercised by the user. The
-  following diagram shows that role-based access control involves five different relationships:
-  (a) administrators assign identities to roles, (b) administrators assign permissions
-  to roles, (c) administrators assign roles to roles, (d) users select identities
-  in sessions, and (e) users select roles in sessions. Security policies may define
-  constraints on these assignments and selections. (c) Permission Inheritance Assignments
-  (i.e., Role Hierarchy) [Constraints] +=====+ | | (a) Identity v v (b) Permission
-  +----------+ Assignments +-------+ Assignments +----------+ |Identities|<=============>|
-  Roles |<=============>|Permissions| +----------+ [Constraints] +-------+ [Constraints]
-  +----------+ | | ^ ^ | | +-----------+ | | +---------------------+ | | | +-------+
-  | | | | Legend | | +====>|Session|=====+ | | | | | +-------+ | | | One-to-One |
-  | |... | | | =================== | | | +-------+ | | | | +========>|Session|=========+
-  | One-to-Many | (d) Identity | +-------+ | (e) Role | ==================> | Selections
-  | | Selections | | [Constraints]| Access |[Constraints] | Many-to-Many | | Sessions
-  | | <=================> | +-----------+ +---------------------+.'
+summary: Access control based on user roles (i.e., a collection of access authorizations
+  a user receives based on an explicit or implicit assumption of a given role). Role
+  permissions may be inherited through a role hierarchy and typically reflect the
+  permissions needed to perform defined functions within an organization.
+summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4)
 aliases:
 - role-based access control
 - RBAC
@@ -39,9 +16,7 @@ related_terms:
 - identity
 - principal
 - role
-- access-control
-- collection
-- access
+- ac
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -80,7 +55,35 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/role_based_access_control
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "A form of identity-based access control wherein the system entities that are identified and controlled are functional positions in an organization or process. [Sand] (See: authorization, constraint, identity, principal, role.) Tutorial: Administrators assign permissions to roles as needed to perform functions in the system. Administrators separately assign user identities to roles. When a user accesses the system in an identity (for which the user has been registered) and initiates a session using a role (to which the user has been assigned), then the permissions that have been assigned to the role are available to be exercised by the user. The following diagram shows that role-based access control involves five different relationships: (a) administrators assign identities to roles, (b) administrators assign permissions to roles, (c) administrators assign roles to roles, (d) users select identities in sessions, and (e) users select roles in sessions. Security policies may define constraints on these assignments and selections. (c) Permission Inheritance Assignments (i.e., Role Hierarchy) [Constraints] +=====+ | | (a) Identity v v (b) Permission +----------+ Assignments +-------+ Assignments +----------+ |Identities|<=============>| Roles |<=============>|Permissions| +----------+ [Constraints] +-------+ [Constraints] +----------+ | | ^ ^ | | +-----------+ | | +---------------------+ | | | +-------+ | | | | Legend | | +====>|Session|=====+ | | | | | +-------+ | | | One-to-One | | |... | | | =================== | | | +-------+ | | | | +========>|Session|=========+ | One-to-Many | (d) Identity | +-------+ | (e) Role | ==================> | Selections | | Selections | | [Constraints]| Access |[Constraints] | Many-to-Many | | Sessions | | <=================> | +-----------+ +---------------------+"
+> A form of identity-based access control wherein the system entities that are identified and controlled are functional positions in an organization or process. [Sand] (See: authorization, constraint, identity, principal, role.)
+>
+> Tutorial: Administrators assign permissions to roles as needed to perform functions in the system. Administrators separately assign user identities to roles. When a user accesses the system in an identity (for which the user has been registered) and initiates a session using a role (to which the user has been assigned), then the permissions that have been assigned to the role are available to be exercised by the user.
+>
+> The following diagram shows that role-based access control involves five different relationships: (a) administrators assign identities to roles, (b) administrators assign permissions to roles, (c) administrators assign roles to roles, (d) users select identities in sessions, and (e) users select roles in sessions. Security policies may define constraints on these assignments and selections.
+>
+> ```text
+>    (c) Permission Inheritance Assignments (i.e., Role Hierarchy)
+>                          [Constraints]
+>                             +=====+
+>                             |     |
+>              (a) Identity   v     v  (b) Permission
+> +----------+  Assignments  +-------+  Assignments  +----------+
+> |Identities|<=============>| Roles |<=============>|Permissions|
+> +----------+ [Constraints] +-------+ [Constraints] +----------+
+>      |   |                   ^   ^
+>      |   |   +-----------+   |   |       +---------------------+
+>      |   |   | +-------+ |   |   |       |       Legend        |
+>      |   +====>|Session|=====+   |       |                     |
+>      |       | +-------+ |       |       |     One-to-One      |
+>      |       |    ...   |       |       | =================== |
+>      |       | +-------+ |       |       |                     |
+>      +========>|Session|=========+       |     One-to-Many     |
+> (d) Identity | +-------+ |  (e) Role     | ==================> |
+>  Selections  |           | Selections    |                     |
+> [Constraints]|  Access   |[Constraints]  |    Many-to-Many     |
+>              | Sessions  |               | <=================> |
+>              +-----------+               +---------------------+
+> ```
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
@@ -89,6 +92,4 @@ sources:
 - [identity](identity.md)
 - [principal](principal.md)
 - [role](role.md)
-- [access-control](access-control.md)
-- [collection](collection.md)
-- [access](access.md)
+- [ac](ac.md)

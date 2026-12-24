@@ -2,8 +2,8 @@
 term: Log Viewing
 slug: log-viewing
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-92), displaying log entries in a human-readable
-  format.
+summary: Displaying log entries in a human-readable format.
+summary_source: NIST CSRC (NIST SP 800-92)
 aliases: []
 related_terms: []
 review_status: sourced_draft

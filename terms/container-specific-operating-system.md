@@ -2,8 +2,8 @@
 term: Container-specific operating system
 slug: container-specific-operating-system
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-190), a minimalistic host operating system explicitly
-  designed to only run containers.
+summary: A minimalistic host operating system explicitly designed to only run containers.
+summary_source: NIST CSRC (NIST SP 800-190)
 aliases: []
 related_terms:
 - host-operating-system

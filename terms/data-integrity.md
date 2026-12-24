@@ -2,28 +2,17 @@
 term: Data Integrity
 slug: data-integrity
 manual_locked: false
-summary: 'Per CISA, the property that data is complete, intact, and trusted and has
-  not been modified or destroyed in an unauthorized or accidental manner. Per NIST
-  CSRC (CNSSI 4009-2015, NIST SP 800-33, NIST SP 800-27 Rev. A), the property that
-  data has not been altered in an unauthorized manner. Data integrity covers data
-  in storage, during processing, and while in transit. Per IETF RFC 4949, 1. (I) The
-  property that data has not been changed, destroyed, or lost in an unauthorized or
-  accidental manner. (See: data integrity service. Compare: correctness integrity,
-  source integrity.) 2. (O) "The property that information has not been modified or
-  destroyed in an unauthorized manner." [I7498-2] Usage: Deals with (a) constancy
-  of and confidence in data values, and not with either (b) information that the values
-  represent (see: correctness integrity) or (c) the trustworthiness of the source
-  of the values (see: source integrity).'
-aliases: []
+summary: The property that data is complete, intact, and trusted and has not been
+  modified or destroyed in an unauthorized or accidental manner.
+summary_source: CISA Glossary
+aliases:
+- DI
+- Integrity (also, Assurance of integrity)
 related_terms:
 - data-integrity-service
 - correctness-integrity
 - source-integrity
 - trusted
-- processing
-- information
-- trustworthiness
-- assurance
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -119,7 +108,11 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/data_integrity
 
 ### IETF RFC 4949 — IETF RFC 4949
-> "1. (I) The property that data has not been changed, destroyed, or lost in an unauthorized or accidental manner. (See: data integrity service. Compare: correctness integrity, source integrity.) 2. (O) "The property that information has not been modified or destroyed in an unauthorized manner." [I7498-2] Usage: Deals with (a) constancy of and confidence in data values, and not with either (b) information that the values represent (see: correctness integrity) or (c) the trustworthiness of the source of the values (see: source integrity)."
+> 1. (I) The property that data has not been changed, destroyed, or lost in an unauthorized or accidental manner. (See: data integrity service. Compare: correctness integrity, source integrity.)
+>
+> 2. (O) "The property that information has not been modified or destroyed in an unauthorized manner." [I7498-2]
+>
+> Usage: Deals with (a) constancy of and confidence in data values, and not with either (b) information that the values represent (see: correctness integrity) or (c) the trustworthiness of the source of the values (see: source integrity).
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
@@ -127,7 +120,3 @@ sources:
 - [correctness-integrity](correctness-integrity.md)
 - [source-integrity](source-integrity.md)
 - [trusted](trusted.md)
-- [processing](processing.md)
-- [information](information.md)
-- [trustworthiness](trustworthiness.md)
-- [assurance](assurance.md)

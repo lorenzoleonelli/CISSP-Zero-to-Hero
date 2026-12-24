@@ -2,16 +2,14 @@
 term: Central Verification System
 slug: central-verification-system
 manual_locked: false
-summary: Per NIST CSRC (FIPS 201-3), a system operated by the Office of Personnel
-  Management that contains information on security clearances, investigations, suitability,
-  fitness determinations, [HSPD-12] decisions, PIV credentials, and polygraph data.
+summary: A system operated by the Office of Personnel Management that contains information
+  on security clearances, investigations, suitability, fitness determinations, [HSPD-12]
+  decisions, PIV credentials, and polygraph data.
+summary_source: NIST CSRC (FIPS 201-3)
 aliases: []
 related_terms:
-- backup
 - office-of-personnel-management-opm
-- information
-- negative-control-security
-- hspd-12
+- derived-personal-identity-verification-piv
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,8 +23,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/card_verification_system
 
 ## Related Terms
-- [backup](backup.md)
 - [office-of-personnel-management-opm](office-of-personnel-management-opm.md)
-- [information](information.md)
-- [negative-control-security](negative-control-security.md)
-- [hspd-12](hspd-12.md)
+- [derived-personal-identity-verification-piv](derived-personal-identity-verification-piv.md)

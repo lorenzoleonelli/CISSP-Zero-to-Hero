@@ -2,12 +2,12 @@
 term: Physical Identifier
 slug: physical-identifier
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8259A), a device identifier that is expressed physically
-  by the device (e.g., printed onto a device’s housing, displayed on a device’s screen).
+summary: A device identifier that is expressed physically by the device (e.g., printed
+  onto a device’s housing, displayed on a device’s screen).
+summary_source: NIST CSRC (NISTIR 8259A)
 aliases: []
 related_terms:
 - device-identifier
-- device
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,3 @@ sources:
 
 ## Related Terms
 - [device-identifier](device-identifier.md)
-- [device](device.md)

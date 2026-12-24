@@ -2,9 +2,10 @@
 term: IGA vs IAM
 slug: iga-vs-iam
 manual_locked: false
-summary: Per Huntress, iAM and IGA work as a team. IAM handles real-time verification
-  at the door, and IGA provides long-term supervision. Together, they form identity
-  and access management governance.
+summary: IAM and IGA work as a team. IAM handles real-time verification at the door,
+  and IGA provides long-term supervision. Together, they form identity and access
+  management governance
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - verification

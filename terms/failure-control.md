@@ -2,15 +2,13 @@
 term: failure control
 slug: failure-control
 manual_locked: false
-summary: Per IETF RFC 4949 (Informational / Cross-reference), a methodology used to
-  provide fail-safe, fail-secure or fail- soft termination and recovery of system
-  functions. [FP039].
+summary: A methodology used to provide fail-safe, fail-secure or fail- soft termination
+  and recovery of system functions. [FP039]
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
-- reference
 - fail-secure
 - recovery
-- backup
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +22,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [reference](reference.md)
 - [fail-secure](fail-secure.md)
 - [recovery](recovery.md)
-- [backup](backup.md)

@@ -2,21 +2,19 @@
 term: Directory Access Protocol (DAP)
 slug: directory-access-protocol-dap
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), an OSI protocol [X519] for
-  communication between a Directory User Agent (a type of X.500 client) and a Directory
-  System Agent (a type of X.500 server). (See: LDAP.).'
+summary: 'An OSI protocol [X519] for communication between a Directory User Agent
+  (a type of X.500 client) and a Directory System Agent (a type of X.500 server).
+  (See: LDAP.)'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases:
 - Directory Access Protocol
 - DAP
 related_terms:
 - lightweight-directory-access-protocol-ldap
-- protocol
-- directory
 - user-agent
-- x-500
 - client
-- backup
-- agent
+- server
+- osi
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -31,10 +29,7 @@ sources:
 
 ## Related Terms
 - [lightweight-directory-access-protocol-ldap](lightweight-directory-access-protocol-ldap.md)
-- [protocol](protocol.md)
-- [directory](directory.md)
 - [user-agent](user-agent.md)
-- [x-500](x-500.md)
 - [client](client.md)
-- [backup](backup.md)
-- [agent](agent.md)
+- [server](server.md)
+- [osi](osi.md)

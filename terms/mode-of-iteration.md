@@ -2,9 +2,9 @@
 term: mode of iteration
 slug: mode-of-iteration
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-108r1), a method for iterating the multiple invocations
-  of a pseudorandom function in order to derive the keying material with a required
-  length.
+summary: A method for iterating the multiple invocations of a pseudorandom function
+  in order to derive the keying material with a required length.
+summary_source: NIST CSRC (NIST SP 800-108r1)
 aliases: []
 related_terms:
 - prf

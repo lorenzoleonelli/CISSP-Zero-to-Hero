@@ -2,12 +2,10 @@
 term: Asset Report
 slug: asset-report
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7694), a collection of content (or link to content)
-  about an asset.
+summary: A collection of content (or link to content) about an asset.
+summary_source: NIST CSRC (NISTIR 7694)
 aliases: []
-related_terms:
-- collection
-- asset
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 7694)
 > "A collection of content (or link to content) about an asset."
 > Link: https://csrc.nist.gov/glossary/term/asset_report
-
-## Related Terms
-- [collection](collection.md)
-- [asset](asset.md)

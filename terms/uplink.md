@@ -2,11 +2,10 @@
 term: uplink
 slug: uplink
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8270), communication that originates from the ground
-  to the satellite.
+summary: Communication that originates from the ground to the satellite.
+summary_source: NIST CSRC (NIST IR 8270)
 aliases: []
-related_terms:
-- satellite
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST IR 8270)
 > "Communication that originates from the ground to the satellite."
 > Link: https://csrc.nist.gov/glossary/term/uplink
-
-## Related Terms
-- [satellite](satellite.md)

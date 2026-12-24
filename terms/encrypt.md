@@ -2,10 +2,9 @@
 term: Encrypt
 slug: encrypt
 manual_locked: false
-summary: 'Per CISA, to transform readable data (plaintext) into an unreadable format
-  (ciphertext) using a cryptographic algorithm and key, in order to protect confidentiality.
-  Per IETF RFC 4949 (Informational / Cross-reference), cryptographically transform
-  data to produce cipher text. (See: encryption. Compare: seal.).'
+summary: To transform readable data (plaintext) into an unreadable format (ciphertext)
+  using a cryptographic algorithm and key, in order to protect confidentiality.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - encryption
@@ -14,8 +13,6 @@ related_terms:
 - ciphertext
 - cryptographic-algorithm
 - confidentiality
-- reference
-- cipher-text
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -43,5 +40,3 @@ sources:
 - [ciphertext](ciphertext.md)
 - [cryptographic-algorithm](cryptographic-algorithm.md)
 - [confidentiality](confidentiality.md)
-- [reference](reference.md)
-- [cipher-text](cipher-text.md)

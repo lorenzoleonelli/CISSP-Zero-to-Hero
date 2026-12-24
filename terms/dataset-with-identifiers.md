@@ -2,12 +2,10 @@
 term: dataset with identifiers
 slug: dataset-with-identifiers
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-188), a dataset that contains information that
-  directly identifies individuals.
+summary: A dataset that contains information that directly identifies individuals.
+summary_source: NIST CSRC (NIST SP 800-188)
 aliases: []
-related_terms:
-- information
-- individuals
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-188)
 > "A dataset that contains information that directly identifies individuals."
 > Link: https://csrc.nist.gov/glossary/term/dataset_with_identifiers
-
-## Related Terms
-- [information](information.md)
-- [individuals](individuals.md)

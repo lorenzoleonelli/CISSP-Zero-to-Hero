@@ -2,19 +2,13 @@
 term: comprehensive testing
 slug: comprehensive-testing
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-53A Rev. 5), a test methodology that assumes explicit
-  and substantial knowledge of the internal structure and implementation detail of
-  the assessment object.
-aliases: []
+summary: A test methodology that assumes explicit and substantial knowledge of the
+  internal structure and implementation detail of the assessment object.
+summary_source: NIST CSRC (NIST SP 800-53A Rev. 5)
+aliases:
+- White Box Testing
 related_terms:
-- metadata-explicit
-- knowledge
-- implementation
 - assessment-object
-- white-box-testing
-- clear
-- testing
-- software
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -50,11 +44,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/comprehensive_testing
 
 ## Related Terms
-- [metadata-explicit](metadata-explicit.md)
-- [knowledge](knowledge.md)
-- [implementation](implementation.md)
 - [assessment-object](assessment-object.md)
-- [white-box-testing](white-box-testing.md)
-- [clear](clear.md)
-- [testing](testing.md)
-- [software](software.md)

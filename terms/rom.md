@@ -2,11 +2,17 @@
 term: ROM
 slug: rom
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-88 Rev. 1, NIST SP 1800-21B), rOM is a pre-recorded
-  storage medium that can only be read from and not written to.
-aliases: []
+summary: ROM is a pre-recorded storage medium that can only be read from and not written
+  to.
+summary_source: NIST CSRC (NIST SP 800-88 Rev. 1, NIST SP 1800-21B)
+aliases:
+- random oracle model
+- Read Only Memory
+- Read-only Memory
+- Rough Order of Magnitude
 related_terms:
 - read-only-memory
+- random-oracle-model
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -29,3 +35,4 @@ sources:
 
 ## Related Terms
 - [read-only-memory](read-only-memory.md)
+- [random-oracle-model](random-oracle-model.md)

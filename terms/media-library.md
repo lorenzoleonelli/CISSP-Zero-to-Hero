@@ -2,13 +2,10 @@
 term: media library
 slug: media-library
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-128), stores, protects, and controls all authorized
-  versions of media CIs.
+summary: Stores, protects, and controls all authorized versions of media CIs.
+summary_source: NIST CSRC (NIST SP 800-128)
 aliases: []
-related_terms:
-- controls
-- authorized
-- media
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,8 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-128)
 > "Stores, protects, and controls all authorized versions of media CIs."
 > Link: https://csrc.nist.gov/glossary/term/media_library
-
-## Related Terms
-- [controls](controls.md)
-- [authorized](authorized.md)
-- [media](media.md)

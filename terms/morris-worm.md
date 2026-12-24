@@ -2,17 +2,14 @@
 term: Morris Worm
 slug: morris-worm
 manual_locked: false
-summary: 'Per SANS, a worm program written by Robert T. Morris, Jr. that flooded the
-  ARPANET in November, 1988, causing problems for thousands of hosts. Per IETF RFC
-  4949 (Informational / Cross-reference), a worm program that flooded the ARPANET
-  in November 1988, causing problems for thousands of hosts. [R1135] (See: community
-  risk, worm).'
+summary: A worm program written by Robert T. Morris, Jr. that flooded the ARPANET
+  in November, 1988, causing problems for thousands of hosts.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - community-risk
 - worm
 - arpanet
-- reference
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -37,4 +34,3 @@ sources:
 - [community-risk](community-risk.md)
 - [worm](worm.md)
 - [arpanet](arpanet.md)
-- [reference](reference.md)

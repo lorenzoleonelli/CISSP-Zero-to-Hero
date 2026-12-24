@@ -2,12 +2,12 @@
 term: BAD
 slug: bad
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-10B), a mechanism providing a multifaceted approach
-  to detecting cybersecurity attacks.
-aliases: []
+summary: A mechanism providing a multifaceted approach to detecting cybersecurity
+  attacks.
+summary_source: NIST CSRC (NIST SP 1800-10B)
+aliases:
+- Behavioral Anomaly Detection
 related_terms:
-- mechanism
-- approach
 - cybersecurity
 review_status: sourced_draft
 review_reasons: []
@@ -22,6 +22,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/bad
 
 ## Related Terms
-- [mechanism](mechanism.md)
-- [approach](approach.md)
 - [cybersecurity](cybersecurity.md)

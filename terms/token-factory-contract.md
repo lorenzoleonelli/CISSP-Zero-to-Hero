@@ -2,11 +2,10 @@
 term: Token Factory Contract
 slug: token-factory-contract
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8301), a smart contract that defines and issues a token.
+summary: A smart contract that defines and issues a token.
+summary_source: NIST CSRC (NISTIR 8301)
 aliases: []
-related_terms:
-- contract
-- token
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,7 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8301)
 > "A smart contract that defines and issues a token."
 > Link: https://csrc.nist.gov/glossary/term/token_factory_contract
-
-## Related Terms
-- [contract](contract.md)
-- [token](token.md)

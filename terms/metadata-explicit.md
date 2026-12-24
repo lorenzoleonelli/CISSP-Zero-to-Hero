@@ -2,14 +2,15 @@
 term: Metadata (explicit)
 slug: metadata-explicit
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), parameters used to describe the properties
-  associated with a cryptographic key that are explicitly recorded, managed, and protected
-  by the CKMS.
+summary: Parameters used to describe the properties associated with a cryptographic
+  key that are explicitly recorded, managed, and protected by the CKMS.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases:
 - Metadata
 - explicit
 related_terms:
 - cryptographic-key
+- ckms
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,3 +25,4 @@ sources:
 
 ## Related Terms
 - [cryptographic-key](cryptographic-key.md)
+- [ckms](ckms.md)

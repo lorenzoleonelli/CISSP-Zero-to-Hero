@@ -2,19 +2,15 @@
 term: federated identifier
 slug: federated-identifier
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4), the combination of a subject identifier
-  within an assertion and an identifier for the IdP that issued that assertion. When
-  combined, these pieces of information uniquely identify the subscriber in the context
-  of a federation transaction.
+summary: The combination of a subject identifier within an assertion and an identifier
+  for the IdP that issued that assertion. When combined, these pieces of information
+  uniquely identify the subscriber in the context of a federation transaction.
+summary_source: NIST CSRC (NIST SP 800-63-4)
 aliases: []
 related_terms:
 - subject
 - identifier
-- assertion
-- information
-- identify
 - subscriber
-- context
 - federation-transaction
 review_status: sourced_draft
 review_reasons: []
@@ -31,9 +27,5 @@ sources:
 ## Related Terms
 - [subject](subject.md)
 - [identifier](identifier.md)
-- [assertion](assertion.md)
-- [information](information.md)
-- [identify](identify.md)
 - [subscriber](subscriber.md)
-- [context](context.md)
 - [federation-transaction](federation-transaction.md)

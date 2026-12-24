@@ -2,13 +2,11 @@
 term: Multi-level security domain
 slug: multi-level-security-domain
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), a security domain that supports information
-  protection at more than one impact-level.
+summary: A security domain that supports information protection at more than one impact-level.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
-- security-domain
-- information
-- protection
+- domain
 - impact
 review_status: sourced_draft
 review_reasons: []
@@ -23,7 +21,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/multi_level_security_domain
 
 ## Related Terms
-- [security-domain](security-domain.md)
-- [information](information.md)
-- [protection](protection.md)
+- [domain](domain.md)
 - [impact](impact.md)

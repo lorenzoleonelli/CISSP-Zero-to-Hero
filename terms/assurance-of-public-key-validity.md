@@ -2,12 +2,11 @@
 term: Assurance of public key validity
 slug: assurance-of-public-key-validity
 manual_locked: false
-summary: Per NIST CSRC (FIPS 186-5), confidence that the public key is arithmetically
-  correct.
+summary: Confidence that the public key is arithmetically correct.
+summary_source: NIST CSRC (FIPS 186-5)
 aliases: []
 related_terms:
 - public-key
-- assurance
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -30,4 +29,3 @@ sources:
 
 ## Related Terms
 - [public-key](public-key.md)
-- [assurance](assurance.md)

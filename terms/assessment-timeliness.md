@@ -2,15 +2,12 @@
 term: Assessment Timeliness
 slug: assessment-timeliness
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8011 Vol. 1), the degree to which the continuous monitoring-generated,
-  security-related information is collected within the specified period of time (or
-  frequency).
+summary: The degree to which the continuous monitoring-generated, security-related
+  information is collected within the specified period of time (or frequency).
+summary_source: NIST CSRC (NISTIR 8011 Vol. 1)
 aliases: []
 related_terms:
 - continuous-monitoring
-- negative-control-security
-- information
-- frequency
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,6 +22,3 @@ sources:
 
 ## Related Terms
 - [continuous-monitoring](continuous-monitoring.md)
-- [negative-control-security](negative-control-security.md)
-- [information](information.md)
-- [frequency](frequency.md)

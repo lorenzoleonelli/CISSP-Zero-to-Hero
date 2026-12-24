@@ -2,15 +2,13 @@
 term: sanitization technique
 slug: sanitization-technique
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-88r2), a technology-specific approach associated
-  with a sanitization method that can be used to sanitize a specific type of media.
+summary: A technology-specific approach associated with a sanitization method that
+  can be used to sanitize a specific type of media.
+summary_source: NIST CSRC (NIST SP 800-88r2)
 aliases: []
 related_terms:
-- specific
-- approach
 - sanitization-method
 - sanitize
-- media
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,8 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/sanitization_technique
 
 ## Related Terms
-- [specific](specific.md)
-- [approach](approach.md)
 - [sanitization-method](sanitization-method.md)
 - [sanitize](sanitize.md)
-- [media](media.md)

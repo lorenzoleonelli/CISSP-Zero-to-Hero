@@ -2,8 +2,9 @@
 term: Hybrid Attack
 slug: hybrid-attack
 manual_locked: false
-summary: Per SANS, a Hybrid Attack builds on the dictionary attack method by adding
-  numerals and symbols to dictionary words.
+summary: A Hybrid Attack builds on the dictionary attack method by adding numerals
+  and symbols to dictionary words.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - dictionary-attack

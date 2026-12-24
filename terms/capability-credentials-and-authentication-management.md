@@ -2,14 +2,16 @@
 term: Capability, Credentials and Authentication Management
 slug: capability-credentials-and-authentication-management
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8011 Vol. 1), an ISCM capability that ensures that
-  people have the credentials and authentication methods necessary (and only those
-  necessary) to perform their duties, while limiting access to that which is necessary.
-aliases: []
+summary: An ISCM capability that ensures that people have the credentials and authentication
+  methods necessary (and only those necessary) to perform their duties, while limiting
+  access to that which is necessary.
+summary_source: NIST CSRC (NISTIR 8011 Vol. 1)
+aliases:
+- Manage Credentials and Authentication
 related_terms:
-- iscm-capability
+- capability-iscm
 - authentication
-- access
+- information-security-continuous-monitoring-iscm
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -31,6 +33,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/capability_credentials_and_authentication_management
 
 ## Related Terms
-- [iscm-capability](iscm-capability.md)
+- [capability-iscm](capability-iscm.md)
 - [authentication](authentication.md)
-- [access](access.md)
+- [information-security-continuous-monitoring-iscm](information-security-continuous-monitoring-iscm.md)

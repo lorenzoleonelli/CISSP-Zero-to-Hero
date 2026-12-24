@@ -2,8 +2,8 @@
 term: Signature-in-question
 slug: signature-in-question
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-89), the digital signature to be verified and
-  validated.
+summary: The digital signature to be verified and validated.
+summary_source: NIST CSRC (NIST SP 800-89)
 aliases: []
 related_terms:
 - digital-signature

@@ -2,14 +2,12 @@
 term: Operating system virtualization
 slug: operating-system-virtualization
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-190), a virtual implementation of the operating
-  system interface that can be used to run applications written for the same operating
-  system.
+summary: A virtual implementation of the operating system interface that can be used
+  to run applications written for the same operating system.
+summary_source: NIST CSRC (NIST SP 800-190)
 aliases: []
 related_terms:
-- implementation
-- backup
-- interface
+- os
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -31,6 +29,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/operating_system_virtualization
 
 ## Related Terms
-- [implementation](implementation.md)
-- [backup](backup.md)
-- [interface](interface.md)
+- [os](os.md)

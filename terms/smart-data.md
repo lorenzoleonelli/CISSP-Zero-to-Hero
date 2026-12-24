@@ -2,16 +2,13 @@
 term: smart data
 slug: smart-data
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), association of authority,
-  access requirements, retention provenance and any additional information with a
-  data object; smart data includes data provenance and data tagging.
+summary: Association of authority, access requirements, retention provenance and any
+  additional information with a data object; smart data includes data provenance and
+  data tagging.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
 - association
-- authority
-- access
-- information
-- object
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,7 +23,3 @@ sources:
 
 ## Related Terms
 - [association](association.md)
-- [authority](authority.md)
-- [access](access.md)
-- [information](information.md)
-- [object](object.md)

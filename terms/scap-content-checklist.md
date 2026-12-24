@@ -2,15 +2,15 @@
 term: SCAP Content Checklist
 slug: scap-content-checklist
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-70 Rev. 4), an automated checklist that adheres
-  to the SCAP specification in NIST SP 800-126 for documenting security settings in
-  machine-readable standardized SCAP formats.
+summary: An automated checklist that adheres to the SCAP specification in NIST SP
+  800-126 for documenting security settings in machine-readable standardized SCAP
+  formats.
+summary_source: NIST CSRC (NIST SP 800-70 Rev. 4)
 aliases: []
 related_terms:
 - automated-checklist
-- specification
-- negative-control-security
 - machine-readable
+- national-institute-of-standards-and-technology-nist
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,6 +25,5 @@ sources:
 
 ## Related Terms
 - [automated-checklist](automated-checklist.md)
-- [specification](specification.md)
-- [negative-control-security](negative-control-security.md)
 - [machine-readable](machine-readable.md)
+- [national-institute-of-standards-and-technology-nist](national-institute-of-standards-and-technology-nist.md)

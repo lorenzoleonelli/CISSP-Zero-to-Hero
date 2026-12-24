@@ -2,17 +2,12 @@
 term: Overload
 slug: overload
 manual_locked: false
-summary: 'Per SANS, hindrance of system operation by placing excess burden on the
-  performance capabilities of a system component. Per IETF RFC 4949 (Informational
-  / Cross-reference), /threat action/ See: secondary definition under "obstruction".'
+summary: Hindrance of system operation by placing excess burden on the performance
+  capabilities of a system component.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
-- backup
-- operation
-- system-component
-- reference
-- threat-action
-- obstruction
+- sc
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,9 +29,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [backup](backup.md)
-- [operation](operation.md)
-- [system-component](system-component.md)
-- [reference](reference.md)
-- [threat-action](threat-action.md)
-- [obstruction](obstruction.md)
+- [sc](sc.md)

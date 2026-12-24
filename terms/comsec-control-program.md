@@ -2,20 +2,19 @@
 term: COMSEC control program
 slug: comsec-control-program
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2015), computer instructions or routines controlling
-  or affecting the externally performed functions of key generation, key distribution,
-  message encryption/decryption, or authentication. Rationale: The term falls under
-  the broader term “COMSEC material”.'
+summary: 'Computer instructions or routines controlling or affecting the externally
+  performed functions of key generation, key distribution, message encryption/decryption,
+  or authentication. Rationale: The term falls under the broader term “COMSEC material”.'
+summary_source: NIST CSRC (CNSSI 4009-2015)
 aliases: []
 related_terms:
-- computer
 - key-generation
-- key-distribution
-- message
+- distribution
 - encryption
 - decryption
 - authentication
-- rationale
+- comsec-material
+- administrative-incident-comsec
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -29,11 +28,10 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/comsec_control_program
 
 ## Related Terms
-- [computer](computer.md)
 - [key-generation](key-generation.md)
-- [key-distribution](key-distribution.md)
-- [message](message.md)
+- [distribution](distribution.md)
 - [encryption](encryption.md)
 - [decryption](decryption.md)
 - [authentication](authentication.md)
-- [rationale](rationale.md)
+- [comsec-material](comsec-material.md)
+- [administrative-incident-comsec](administrative-incident-comsec.md)

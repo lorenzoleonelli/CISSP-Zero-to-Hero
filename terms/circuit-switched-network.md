@@ -2,12 +2,11 @@
 term: Circuit Switched Network
 slug: circuit-switched-network
 manual_locked: false
-summary: Per SANS, a circuit switched network is where a single continuous physical
-  circuit connected two endpoints where the route was immutable once set up.
+summary: A circuit switched network is where a single continuous physical circuit
+  connected two endpoints where the route was immutable once set up.
+summary_source: SANS Glossary
 aliases: []
-related_terms:
-- circuit
-- immutable
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +18,3 @@ sources:
 ### SANS — SANS Glossary
 > "A circuit switched network is where a single continuous physical circuit connected two endpoints where the route was immutable once set up."
 > Link: https://www.sans.org/security-resources/glossary-of-terms
-
-## Related Terms
-- [circuit](circuit.md)
-- [immutable](immutable.md)

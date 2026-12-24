@@ -2,16 +2,14 @@
 term: Sharding
 slug: sharding
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8301), a blockchain configuration and architecture
-  that enables the processing of transactions in parallel. The blockchain’s global
-  state is split among multiple blockchain subnetworks coordinated by a separate hub
-  blockchain.
+summary: A blockchain configuration and architecture that enables the processing of
+  transactions in parallel. The blockchain’s global state is split among multiple
+  blockchain subnetworks coordinated by a separate hub blockchain.
+summary_source: NIST CSRC (NISTIR 8301)
 aliases: []
 related_terms:
 - blockchain
 - architecture
-- processing
-- state
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,5 +25,3 @@ sources:
 ## Related Terms
 - [blockchain](blockchain.md)
 - [architecture](architecture.md)
-- [processing](processing.md)
-- [state](state.md)

@@ -2,14 +2,13 @@
 term: Supply Chain Risk Management
 slug: supply-chain-risk-management
 manual_locked: false
-summary: Per CISA, the process of identifying, analyzing, and assessing supply chain
-  risk and accepting, avoiding, transferring or controlling it to an acceptable level
-  considering associated costs and benefits of any actions taken.
+summary: The process of identifying, analyzing, and assessing supply chain risk and
+  accepting, avoiding, transferring or controlling it to an acceptable level considering
+  associated costs and benefits of any actions taken.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- process
 - supply-chain
-- acceptable
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,6 +22,4 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [process](process.md)
 - [supply-chain](supply-chain.md)
-- [acceptable](acceptable.md)

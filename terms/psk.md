@@ -2,12 +2,13 @@
 term: PSK
 slug: psk
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-77 Rev. 1), a single secret key used by IPsec
-  endpoints to authenticate endpoints to each other.
-aliases: []
+summary: A single secret key used by IPsec endpoints to authenticate endpoints to
+  each other.
+summary_source: NIST CSRC (NIST SP 800-77 Rev. 1)
+aliases:
+- Pre-shared Key
 related_terms:
 - secret-key
-- internet-protocol-security-ipsec
 - authenticate
 review_status: needs_review
 review_reasons:
@@ -31,5 +32,4 @@ sources:
 
 ## Related Terms
 - [secret-key](secret-key.md)
-- [internet-protocol-security-ipsec](internet-protocol-security-ipsec.md)
 - [authenticate](authenticate.md)

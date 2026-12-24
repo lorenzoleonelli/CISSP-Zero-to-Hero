@@ -2,10 +2,16 @@
 term: IT security objective
 slug: it-security-objective
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-33), see “Security objective”.
-aliases: []
+summary: Confidentiality, integrity, or availability.
+summary_source: 'via security objective: NIST CSRC (NIST SP 800-37 Rev. 2, NIST SP
+  800-53 Rev. 5, NIST SP 800-53B, NIST SP 800-53A Rev. 5)'
+aliases:
+- Security objective
 related_terms:
 - security-objective
+- confidentiality
+- integrity
+- availability
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,3 +26,6 @@ sources:
 
 ## Related Terms
 - [security-objective](security-objective.md)
+- [confidentiality](confidentiality.md)
+- [integrity](integrity.md)
+- [availability](availability.md)

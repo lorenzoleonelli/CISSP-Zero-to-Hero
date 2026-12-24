@@ -2,19 +2,15 @@
 term: Liberty Alliance
 slug: liberty-alliance
 manual_locked: false
-summary: Per IETF RFC 4949 (Other / Non-security term), an international consortium
-  of more than 150 commercial, nonprofit, and governmental organizations that was
-  created in 2001 to address technical, business, and policy problems of identity
-  and identity-based Web services and develop a standard for federated network identity
-  that supports current and emerging network devices.
+summary: An international consortium of more than 150 commercial, nonprofit, and governmental
+  organizations that was created in 2001 to address technical, business, and policy
+  problems of identity and identity-based Web services and develop a standard for
+  federated network identity that supports current and emerging network…
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases: []
 related_terms:
-- negative-control-security
-- consortium
-- address
-- policy
 - identity
-- network
+- ws
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,9 +24,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
-- [consortium](consortium.md)
-- [address](address.md)
-- [policy](policy.md)
 - [identity](identity.md)
-- [network](network.md)
+- [ws](ws.md)

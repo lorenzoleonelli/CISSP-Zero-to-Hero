@@ -2,14 +2,13 @@
 term: syncable authenticators
 slug: syncable-authenticators
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63Bsup1), software or hardware cryptographic authenticators
-  that allow authentication keys to be cloned and exported to other storage in order
-  to sync those keys to other authenticators (i.e., devices).
+summary: Software or hardware cryptographic authenticators that allow authentication
+  keys to be cloned and exported to other storage in order to sync those keys to other
+  authenticators (i.e., devices).
+summary_source: NIST CSRC (NIST SP 800-63Bsup1)
 aliases: []
 related_terms:
-- software
 - hardware
-- cryptographic
 - authentication
 review_status: needs_review
 review_reasons:
@@ -32,7 +31,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/syncable_authenticators
 
 ## Related Terms
-- [software](software.md)
 - [hardware](hardware.md)
-- [cryptographic](cryptographic.md)
 - [authentication](authentication.md)

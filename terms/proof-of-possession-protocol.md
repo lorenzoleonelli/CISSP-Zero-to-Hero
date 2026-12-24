@@ -2,19 +2,15 @@
 term: proof-of-possession protocol
 slug: proof-of-possession-protocol
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a protocol whereby
-  a system entity proves to another that it possesses and controls a cryptographic
-  key or other secret information. (See: zero-knowledge proof.).'
+summary: 'A protocol whereby a system entity proves to another that it possesses and
+  controls a cryptographic key or other secret information. (See: zero-knowledge proof.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - zero-knowledge-proof
-- reference
-- protocol
 - system-entity
-- controls
 - cryptographic-key
 - secret
-- information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -29,10 +25,6 @@ sources:
 
 ## Related Terms
 - [zero-knowledge-proof](zero-knowledge-proof.md)
-- [reference](reference.md)
-- [protocol](protocol.md)
 - [system-entity](system-entity.md)
-- [controls](controls.md)
 - [cryptographic-key](cryptographic-key.md)
 - [secret](secret.md)
-- [information](information.md)

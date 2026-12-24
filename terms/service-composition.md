@@ -2,8 +2,8 @@
 term: Service Composition
 slug: service-composition
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-95), aggregation of multiple small services into
-  larger services.
+summary: Aggregation of multiple small services into larger services.
+summary_source: NIST CSRC (NIST SP 800-95)
 aliases: []
 related_terms:
 - aggregation

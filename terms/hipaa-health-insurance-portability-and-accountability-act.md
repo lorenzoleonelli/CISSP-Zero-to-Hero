@@ -2,15 +2,14 @@
 term: HIPAA - Health Insurance Portability and Accountability Act
 slug: hipaa-health-insurance-portability-and-accountability-act
 manual_locked: false
-summary: Per Huntress, hIPAA is a US federal law that establishes national standards
-  for protecting sensitive patient health information from being disclosed without
-  the patient's consent or knowledge.
+summary: HIPAA is a US federal law that establishes national standards for protecting
+  sensitive patient health information from being disclosed without the patient's
+  consent or knowledge.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
-- hipaa
 - sensitive
-- information
-- knowledge
+- health-insurance-portability-and-accountability-act
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +23,5 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [hipaa](hipaa.md)
 - [sensitive](sensitive.md)
-- [information](information.md)
-- [knowledge](knowledge.md)
+- [health-insurance-portability-and-accountability-act](health-insurance-portability-and-accountability-act.md)

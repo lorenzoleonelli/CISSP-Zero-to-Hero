@@ -2,12 +2,12 @@
 term: Bitstring
 slug: bitstring
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8427), an ordered sequence (string) of 0s and 1s.
-  The leftmost bit is the most significant bit.
-aliases: []
+summary: An ordered sequence (string) of 0s and 1s. The leftmost bit is the most significant
+  bit.
+summary_source: NIST CSRC (NIST IR 8427)
+aliases:
+- String
 related_terms:
-- sequence
-- string
 - least-significant-bit-s
 review_status: needs_review
 review_reasons:
@@ -58,6 +58,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/bitstring
 
 ## Related Terms
-- [sequence](sequence.md)
-- [string](string.md)
 - [least-significant-bit-s](least-significant-bit-s.md)

@@ -2,14 +2,12 @@
 term: Federal Dashboard
 slug: federal-dashboard
 manual_locked: false
-summary: 'Per NIST CSRC (NISTIR 8011 Vol. 1), a dashboard instance that: • Collects
-  summary data from the base-level dashboards across multiple organizations; and •
-  Does not collect defects at the assessment object-level data or defects. It summarizes
-  federal level defects and assessment object categories, but not local (base) level
-  defects or local (base) categories.'
+summary: 'A dashboard instance that: • Collects summary data from the base-level dashboards
+  across multiple organizations; and • Does not collect defects at the assessment
+  object-level data or defects.'
+summary_source: NIST CSRC (NISTIR 8011 Vol. 1)
 aliases: []
 related_terms:
-- dashboard
 - assessment-object
 review_status: sourced_draft
 review_reasons: []
@@ -24,5 +22,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/federal_dashboard
 
 ## Related Terms
-- [dashboard](dashboard.md)
 - [assessment-object](assessment-object.md)

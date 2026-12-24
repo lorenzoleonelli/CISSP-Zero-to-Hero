@@ -2,14 +2,12 @@
 term: contested cyber environment
 slug: contested-cyber-environment
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1), an environment in which APT
-  actors, competing entities, and entities with similar resource needs contend for
-  control or use of cyber resources.
+summary: An environment in which APT actors, competing entities, and entities with
+  similar resource needs contend for control or use of cyber resources.
+summary_source: NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1)
 aliases: []
 related_terms:
-- environment
-- resource
-- cyber
+- advanced-persistent-threat
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,6 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/contested_cyber_environment
 
 ## Related Terms
-- [environment](environment.md)
-- [resource](resource.md)
-- [cyber](cyber.md)
+- [advanced-persistent-threat](advanced-persistent-threat.md)

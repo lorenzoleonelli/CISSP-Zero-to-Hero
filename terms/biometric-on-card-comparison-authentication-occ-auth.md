@@ -2,16 +2,18 @@
 term: Biometric On-Card Comparison Authentication (OCC-AUTH)
 slug: biometric-on-card-comparison-authentication-occ-auth
 manual_locked: false
-summary: Per NIST CSRC (FIPS 201-3), an authentication mechanism where biometric on-card
-  comparison (OCC) is used instead of a PIN to activate a PIV Card for authentication.
+summary: An authentication mechanism where biometric on-card comparison (OCC) is used
+  instead of a PIN to activate a PIV Card for authentication.
+summary_source: NIST CSRC (FIPS 201-3)
 aliases:
 - Biometric On-Card Comparison Authentication
 - OCC-AUTH
 related_terms:
 - authentication
-- mechanism
 - biometric-on-card-comparison-occ
 - piv-card
+- personal-identification-number-pin
+- derived-personal-identity-verification-piv
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,6 +28,7 @@ sources:
 
 ## Related Terms
 - [authentication](authentication.md)
-- [mechanism](mechanism.md)
 - [biometric-on-card-comparison-occ](biometric-on-card-comparison-occ.md)
 - [piv-card](piv-card.md)
+- [personal-identification-number-pin](personal-identification-number-pin.md)
+- [derived-personal-identity-verification-piv](derived-personal-identity-verification-piv.md)

@@ -2,8 +2,8 @@
 term: Control Algorithm
 slug: control-algorithm
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3), a mathematical representation
-  of the control action to be performed.
+summary: A mathematical representation of the control action to be performed.
+summary_source: NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3)
 aliases: []
 related_terms: []
 review_status: sourced_draft

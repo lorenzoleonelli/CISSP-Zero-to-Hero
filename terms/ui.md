@@ -2,13 +2,12 @@
 term: UI
 slug: ui
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), the physical or logical means by which users
-  interact with a system, device or process.
-aliases: []
-related_terms:
-- backup
-- device
-- process
+summary: The physical or logical means by which users interact with a system, device
+  or process.
+summary_source: NIST CSRC (NIST SP 800-152)
+aliases:
+- User interface
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,8 +19,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "The physical or logical means by which users interact with a system, device or process."
 > Link: https://csrc.nist.gov/glossary/term/ui
-
-## Related Terms
-- [backup](backup.md)
-- [device](device.md)
-- [process](process.md)

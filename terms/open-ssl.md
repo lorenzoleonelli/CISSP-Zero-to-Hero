@@ -2,13 +2,12 @@
 term: Open SSL
 slug: open-ssl
 manual_locked: false
-summary: Per Huntress, openSSL is a free, open-source toolkit that provides encryption
-  for securing communications across computer networks.
+summary: OpenSSL is a free, open-source toolkit that provides encryption for securing
+  communications across computer networks.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - encryption
-- communications
-- computer
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,5 +22,3 @@ sources:
 
 ## Related Terms
 - [encryption](encryption.md)
-- [communications](communications.md)
-- [computer](computer.md)

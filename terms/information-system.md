@@ -2,21 +2,16 @@
 term: information system
 slug: information-system
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), an organized assembly
-  of computing and communication resources and procedures -- i.e., equipment and services,
-  together with their supporting infrastructure, facilities, and personnel -- that
-  create, collect, record, process, store, transport, retrieve, display, disseminate,
-  control, or dispose of information to accomplish a specified set of functions. (See:
-  system entity, system resource. Compare: computer platform.).'
+summary: An organized assembly of computing and communication resources and procedures
+  -- i.e., equipment and services, together with their supporting infrastructure,
+  facilities, and personnel -- that create, collect, record, process, store, transport,
+  retrieve, display, disseminate, control, or dispose of information to…
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - system-entity
 - system-resource
 - computer-platform
-- reference
-- assembly
-- process
-- information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -33,7 +28,3 @@ sources:
 - [system-entity](system-entity.md)
 - [system-resource](system-resource.md)
 - [computer-platform](computer-platform.md)
-- [reference](reference.md)
-- [assembly](assembly.md)
-- [process](process.md)
-- [information](information.md)

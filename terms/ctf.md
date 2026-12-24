@@ -2,15 +2,14 @@
 term: CTF
 slug: ctf
 manual_locked: false
-summary: Per Huntress, capture The Flag (CTF), a cybersecurity exercise where participants
-  find hidden text strings, called "flags", in vulnerable programs or websites. The
-  Huntress CTF, is our our yearly month-long competition of daily challenges designed
-  for experts and enthusiasts alike.
+summary: Capture The Flag (CTF), a cybersecurity exercise where participants find
+  hidden text strings, called "flags", in vulnerable programs or websites. The Huntress
+  CTF, is our our yearly month-long competition of daily challenges designed for experts
+  and enthusiasts alike.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
-- capture
 - cybersecurity
-- exercise
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,6 +23,4 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [capture](capture.md)
 - [cybersecurity](cybersecurity.md)
-- [exercise](exercise.md)

@@ -2,8 +2,8 @@
 term: COMSEC training
 slug: comsec-training
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), teaching of skills relating
-  to COMSEC accounting and the use of COMSEC aids.
+summary: Teaching of skills relating to COMSEC accounting and the use of COMSEC aids.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
 - comsec-accounting

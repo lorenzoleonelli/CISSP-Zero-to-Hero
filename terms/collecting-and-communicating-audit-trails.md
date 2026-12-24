@@ -2,17 +2,13 @@
 term: Collecting and Communicating Audit Trails
 slug: collecting-and-communicating-audit-trails
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7497), to define and identify security-relevant events
-  and the data to be collected and communicated as determined by policy, regulation,
-  or risk analysis to support identification of those security-relevant events.
+summary: To define and identify security-relevant events and the data to be collected
+  and communicated as determined by policy, regulation, or risk analysis to support
+  identification of those security-relevant events.
+summary_source: NIST CSRC (NISTIR 7497)
 aliases: []
 related_terms:
-- identify
-- negative-control-security
-- policy
 - risk-analysis
-- support
-- identification
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,9 +22,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/collecting_and_communicating_audit_trails
 
 ## Related Terms
-- [identify](identify.md)
-- [negative-control-security](negative-control-security.md)
-- [policy](policy.md)
 - [risk-analysis](risk-analysis.md)
-- [support](support.md)
-- [identification](identification.md)

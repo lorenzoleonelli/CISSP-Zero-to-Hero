@@ -2,7 +2,8 @@
 term: SHA-256(M)
 slug: sha-256-m
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-208), sHA-256 hash function as specified in [3].
+summary: SHA-256 hash function as specified in [3].
+summary_source: NIST CSRC (NIST SP 800-208)
 aliases:
 - SHA-256
 - M
@@ -13,8 +14,8 @@ aliases:
 - SHAKE256/256(M)
 - SHAKE256/256
 related_terms:
-- sha-256
-- hash-function
+- cryptographic-hash-function
+- secure-hash-algorithm
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -50,5 +51,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/shake256_256_m
 
 ## Related Terms
-- [sha-256](sha-256.md)
-- [hash-function](hash-function.md)
+- [cryptographic-hash-function](cryptographic-hash-function.md)
+- [secure-hash-algorithm](secure-hash-algorithm.md)

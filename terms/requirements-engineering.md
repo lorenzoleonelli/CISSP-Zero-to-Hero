@@ -2,19 +2,13 @@
 term: requirements engineering
 slug: requirements-engineering
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160v1r1), an interdisciplinary function that mediates
-  between the domains of the acquirer and supplier to establish and maintain the requirements
-  to be met by the system, software, or service of interest.
+summary: An interdisciplinary function that mediates between the domains of the acquirer
+  and supplier to establish and maintain the requirements to be met by the system,
+  software, or service of interest.
+summary_source: NIST CSRC (NIST SP 800-160v1r1)
 aliases: []
 related_terms:
-- communicate-p-function
 - acquirer
-- supplier
-- backup
-- software
-- service
-- stakeholder
-- design
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -36,11 +30,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/requirements_engineering
 
 ## Related Terms
-- [communicate-p-function](communicate-p-function.md)
 - [acquirer](acquirer.md)
-- [supplier](supplier.md)
-- [backup](backup.md)
-- [software](software.md)
-- [service](service.md)
-- [stakeholder](stakeholder.md)
-- [design](design.md)

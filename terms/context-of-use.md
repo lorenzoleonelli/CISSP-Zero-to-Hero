@@ -2,13 +2,12 @@
 term: Context of Use
 slug: context-of-use
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-122), the purpose for which PII is collected,
-  stored, used, processed, disclosed, or disseminated.
+summary: The purpose for which PII is collected, stored, used, processed, disclosed,
+  or disseminated.
+summary_source: NIST CSRC (NIST SP 800-122)
 aliases: []
 related_terms:
-- hardware
-- software
-- product
+- personal-identifying-information-personally-identifiable-information-pii
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -30,6 +29,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/context_of_use
 
 ## Related Terms
-- [hardware](hardware.md)
-- [software](software.md)
-- [product](product.md)
+- [personal-identifying-information-personally-identifiable-information-pii](personal-identifying-information-personally-identifiable-information-pii.md)

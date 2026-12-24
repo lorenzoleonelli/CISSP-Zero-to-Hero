@@ -2,8 +2,9 @@
 term: subsampling
 slug: subsampling
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-226), an algorithmic strategy where the query
-  output is computed using only a fraction of the original data, selected at random.
+summary: An algorithmic strategy where the query output is computed using only a fraction
+  of the original data, selected at random.
+summary_source: NIST CSRC (NIST SP 800-226)
 aliases: []
 related_terms:
 - random

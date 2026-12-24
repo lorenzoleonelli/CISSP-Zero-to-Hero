@@ -2,14 +2,14 @@
 term: system architecture
 slug: system-architecture
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), the structure of system components,
-  their relationships, and the principles and guidelines governing their design and
-  evolution over time. [DoD10] (Compare: security architecture.).'
+summary: 'The structure of system components, their relationships, and the principles
+  and guidelines governing their design and evolution over time. [DoD10] (Compare:
+  security architecture.)'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - security-architecture
-- backup
-- design
+- architecture
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,5 +24,4 @@ sources:
 
 ## Related Terms
 - [security-architecture](security-architecture.md)
-- [backup](backup.md)
-- [design](design.md)
+- [architecture](architecture.md)

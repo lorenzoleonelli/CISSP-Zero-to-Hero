@@ -2,16 +2,13 @@
 term: Authentication Tag
 slug: authentication-tag
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8459), a cryptographic checksum on data that is designed
-  to reveal both accidental errors and the intentional modification of the data.
-aliases: []
+summary: A cryptographic checksum on data that is designed to reveal both accidental
+  errors and the intentional modification of the data.
+summary_source: NIST CSRC (NIST IR 8459)
+aliases:
+- Tag
 related_terms:
 - cryptographic-checksum
-- device
-- communicate-p-function
-- beacon
-- information
-- identifier
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -41,8 +38,3 @@ sources:
 
 ## Related Terms
 - [cryptographic-checksum](cryptographic-checksum.md)
-- [device](device.md)
-- [communicate-p-function](communicate-p-function.md)
-- [beacon](beacon.md)
-- [information](information.md)
-- [identifier](identifier.md)

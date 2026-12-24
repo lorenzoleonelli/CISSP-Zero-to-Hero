@@ -2,13 +2,12 @@
 term: gap analysis
 slug: gap-analysis
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-50r1), the process of comparing current learning
-  program or activity performance with the desired, expected performance.
+summary: The process of comparing current learning program or activity performance
+  with the desired, expected performance.
+summary_source: NIST CSRC (NIST SP 800-50r1)
 aliases: []
 related_terms:
-- process
 - learning-program
-- activity
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/gap_analysis
 
 ## Related Terms
-- [process](process.md)
 - [learning-program](learning-program.md)
-- [activity](activity.md)

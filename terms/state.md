@@ -2,13 +2,13 @@
 term: State
 slug: state
 manual_locked: false
-summary: Per NIST CSRC (FIPS 197), intermediate result of the AES block cipher that
-  is represented as a two-dimensional array of bytes with four rows and&nbsp;<span
-  class="math-tex">\(Nb\)</span>&nbsp;columns.
+summary: Intermediate result of the AES block cipher that is represented as a two-dimensional
+  array of bytes with four rows and&nbsp;<span class="math-tex">\(Nb\)</span>&nbsp;columns.
+summary_source: NIST CSRC (FIPS 197)
 aliases: []
 related_terms:
 - block-cipher
-- array
+- advanced-encryption-standard-aes
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,4 +23,4 @@ sources:
 
 ## Related Terms
 - [block-cipher](block-cipher.md)
-- [array](array.md)
+- [advanced-encryption-standard-aes](advanced-encryption-standard-aes.md)

@@ -2,8 +2,9 @@
 term: prerequisite
 slug: prerequisite
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38F), a required input to an algorithm that has
-  been established prior to the invocation of the algorithm.
+summary: A required input to an algorithm that has been established prior to the invocation
+  of the algorithm.
+summary_source: NIST CSRC (NIST SP 800-38F)
 aliases: []
 related_terms:
 - algorithm

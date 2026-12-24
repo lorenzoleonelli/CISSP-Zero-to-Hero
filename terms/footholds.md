@@ -2,15 +2,13 @@
 term: Footholds
 slug: footholds
 manual_locked: false
-summary: Per Huntress, footholds are methods used by threat actors to reinstall malware
-  on a device after it has been cleaned. Also known as “Persistence Mechanisms.”.
+summary: Footholds are methods used by threat actors to reinstall malware on a device
+  after it has been cleaned. Also known as “Persistence Mechanisms.”
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - threat
 - malware
-- device
-- persistence
-- mechanisms
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,6 +24,3 @@ sources:
 ## Related Terms
 - [threat](threat.md)
 - [malware](malware.md)
-- [device](device.md)
-- [persistence](persistence.md)
-- [mechanisms](mechanisms.md)

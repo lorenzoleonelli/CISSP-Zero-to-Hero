@@ -2,17 +2,16 @@
 term: Security Director
 slug: security-director
 manual_locked: false
-summary: Per Huntress, a security director oversees all security operations within
-  an organization, managing both physical and cybersecurity measures to protect people,
-  assets, and data. They develop security policies, lead security teams, and serve
-  as strategic advisors to executive leadership on risk management and threat mitigation.
+summary: A security director oversees all security operations within an organization,
+  managing both physical and cybersecurity measures to protect people, assets, and
+  data. They develop security policies, lead security teams, and serve as strategic
+  advisors to executive leadership on risk management and threat mitigation.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - security-operations-secops
 - cybersecurity
-- measures
-- negative-control-security
-- risk-management
+- capability-manage-and-assess-risk
 - threat
 - mitigation
 review_status: sourced_draft
@@ -30,8 +29,6 @@ sources:
 ## Related Terms
 - [security-operations-secops](security-operations-secops.md)
 - [cybersecurity](cybersecurity.md)
-- [measures](measures.md)
-- [negative-control-security](negative-control-security.md)
-- [risk-management](risk-management.md)
+- [capability-manage-and-assess-risk](capability-manage-and-assess-risk.md)
 - [threat](threat.md)
 - [mitigation](mitigation.md)

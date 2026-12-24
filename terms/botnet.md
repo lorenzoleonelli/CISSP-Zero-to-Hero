@@ -2,30 +2,13 @@
 term: Botnet
 slug: botnet
 manual_locked: false
-summary: Per SANS, a botnet is a large number of compromised computers that are used
-  to create and send spam or viruses or flood a network with messages as a denial
-  of service attack. Per CISA, a botnet is a network of hijacked, internet-connected
-  devices (computers, smartphones, IoT) infected with malware and controlled by a
-  "bot-herder" to perform malicious tasks remotely. Used for DDoS attacks, spam, and
-  data theft, they operate silently, often causing slow performance. Per NIST CSRC
-  (NIST SP 1800-15B, NIST SP 1800-15C), the word “botnet” is formed from the words
-  “robot” and ”network.” Cyber criminals use special Trojan viruses to breach the security of
-  several users’ computers, take control of each computer, and organize all the infected
-  machines into a network of “bots” that the criminal can remotely manage. Per Huntress,
-  a botnet is a collection of computers compromised by malicious code used to run
-  a remote control agent, granting an attacker the ability to take advantage of system
-  resources. Typically used for DDOS attacks, hosting false web services, or transmitting
-  spam.
+summary: A botnet is a large number of compromised computers that are used to create
+  and send spam or viruses or flood a network with messages as a denial of service
+  attack.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
-- metadata-compromised
-- network
 - denial-of-service
-- attack
-- internet
-- malware
-- data-theft
-- cyber-criminals
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -61,11 +44,4 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [metadata-compromised](metadata-compromised.md)
-- [network](network.md)
 - [denial-of-service](denial-of-service.md)
-- [attack](attack.md)
-- [internet](internet.md)
-- [malware](malware.md)
-- [data-theft](data-theft.md)
-- [cyber-criminals](cyber-criminals.md)

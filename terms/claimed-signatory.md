@@ -2,12 +2,11 @@
 term: Claimed signatory
 slug: claimed-signatory
 manual_locked: false
-summary: Per NIST CSRC (FIPS 204, FIPS 205), from the verifier’s perspective, the
-  claimed signatory is the entity that purportedly generated a digital signature.
+summary: From the verifier’s perspective, the claimed signatory is the entity that
+  purportedly generated a digital signature.
+summary_source: NIST CSRC (FIPS 204, FIPS 205)
 aliases: []
 related_terms:
-- verifier
-- entity
 - digital-signature
 review_status: needs_review
 review_reasons:
@@ -30,6 +29,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/claimed_signatory
 
 ## Related Terms
-- [verifier](verifier.md)
-- [entity](entity.md)
 - [digital-signature](digital-signature.md)

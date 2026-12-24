@@ -2,12 +2,12 @@
 term: Loopback Address
 slug: loopback-address
 manual_locked: false
-summary: Per SANS, the loopback address (127.0.0.1) is a pseudo IP address that always
-  refer back to the local host and are never sent out onto a network.
+summary: The loopback address (127.0.0.1) is a pseudo IP address that always refer
+  back to the local host and are never sent out onto a network.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - ip-address
-- network
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,3 @@ sources:
 
 ## Related Terms
 - [ip-address](ip-address.md)
-- [network](network.md)

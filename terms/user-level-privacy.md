@@ -2,8 +2,9 @@
 term: user‐level privacy
 slug: user-level-privacy
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-226), a unit of privacy that defines neighboring
-  databases as those that differ in one user’s data.
+summary: A unit of privacy that defines neighboring databases as those that differ
+  in one user’s data.
+summary_source: NIST CSRC (NIST SP 800-226)
 aliases: []
 related_terms:
 - unit-of-privacy

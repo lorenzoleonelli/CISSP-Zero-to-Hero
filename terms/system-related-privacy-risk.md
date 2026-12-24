@@ -2,19 +2,14 @@
 term: system-related privacy risk
 slug: system-related-privacy-risk
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-53A Rev. 5), those risks that arise from the likelihood
-  that a given operation the system is taking when processing PII could create an
-  adverse effect on individuals—and the potential impact on individuals.
+summary: Those risks that arise from the likelihood that a given operation the system
+  is taking when processing PII could create an adverse effect on individuals—and
+  the potential impact on individuals.
+summary_source: NIST CSRC (NIST SP 800-53A Rev. 5)
 aliases: []
 related_terms:
-- likelihood
-- operation
-- backup
-- processing
-- individuals
 - impact
-- individual
-- collection
+- personal-identifying-information-personally-identifiable-information-pii
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -43,11 +38,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/system_related_privacy_risk
 
 ## Related Terms
-- [likelihood](likelihood.md)
-- [operation](operation.md)
-- [backup](backup.md)
-- [processing](processing.md)
-- [individuals](individuals.md)
 - [impact](impact.md)
-- [individual](individual.md)
-- [collection](collection.md)
+- [personal-identifying-information-personally-identifiable-information-pii](personal-identifying-information-personally-identifiable-information-pii.md)

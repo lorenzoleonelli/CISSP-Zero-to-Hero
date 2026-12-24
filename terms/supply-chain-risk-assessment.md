@@ -2,12 +2,11 @@
 term: supply chain risk assessment
 slug: supply-chain-risk-assessment
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5), a systematic
-  examination of supply chain risks, likelihoods of their occurrence, and potential
-  impacts.
+summary: A systematic examination of supply chain risks, likelihoods of their occurrence,
+  and potential impacts.
+summary_source: NIST CSRC (NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5)
 aliases: []
 related_terms:
-- examination
 - supply-chain
 review_status: sourced_draft
 review_reasons: []
@@ -22,5 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/supply_chain_risk_assessment
 
 ## Related Terms
-- [examination](examination.md)
 - [supply-chain](supply-chain.md)

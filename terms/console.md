@@ -2,12 +2,11 @@
 term: Console
 slug: console
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-27B), a visually oriented input and output device
-  used to interact with a computational resource.
+summary: A visually oriented input and output device used to interact with a computational
+  resource.
+summary_source: NIST CSRC (NIST SP 1800-27B)
 aliases: []
-related_terms:
-- device
-- resource
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -27,7 +26,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 1800-27C)
 > "A visually oriented input and output device used to interact with a computational resource"
 > Link: https://csrc.nist.gov/glossary/term/console
-
-## Related Terms
-- [device](device.md)
-- [resource](resource.md)

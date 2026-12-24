@@ -2,14 +2,13 @@
 term: control effectiveness
 slug: control-effectiveness
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-37 Rev. 2), a measure of whether a given control
-  is contributing to the reduction of information security or privacy risk.
+summary: A measure of whether a given control is contributing to the reduction of
+  information security or privacy risk.
+summary_source: NIST CSRC (NIST SP 800-37 Rev. 2)
 aliases: []
 related_terms:
 - information-security
 - privacy
-- negative-control-security
-- privacy-control
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -33,5 +32,3 @@ sources:
 ## Related Terms
 - [information-security](information-security.md)
 - [privacy](privacy.md)
-- [negative-control-security](negative-control-security.md)
-- [privacy-control](privacy-control.md)

@@ -2,12 +2,11 @@
 term: Key/metadata recovery
 slug: key-metadata-recovery
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), the process of retrieving or reconstructing
-  a key or metadata from backup or archive storage.
+summary: The process of retrieving or reconstructing a key or metadata from backup
+  or archive storage.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
-- process
-- metadata
 - backup
 - archive
 review_status: sourced_draft
@@ -23,7 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/key_metadata_recovery
 
 ## Related Terms
-- [process](process.md)
-- [metadata](metadata.md)
 - [backup](backup.md)
 - [archive](archive.md)

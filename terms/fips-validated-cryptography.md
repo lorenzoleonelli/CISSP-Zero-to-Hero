@@ -2,21 +2,15 @@
 term: FIPS-validated cryptography
 slug: fips-validated-cryptography
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-53 Rev. 4, NIST SP 800-171 Rev. 1), a cryptographic
-  module validated by the Cryptographic Module Validation Program (CMVP) to meet requirements
-  specified in FIPS Publication 140-2 (as amended). As a prerequisite to CMVP validation,
-  the cryptographic module is required to employ a cryptographic algorithm implementation
-  that has successfully passed validation testing by the Cryptographic Algorithm Validation
-  Program (CAVP). See NSA-Approved Cryptography.
+summary: A cryptographic module validated by the Cryptographic Module Validation Program
+  (CMVP) to meet requirements specified in FIPS Publication 140-2 (as amended).
+summary_source: NIST CSRC (NIST SP 800-53 Rev. 4, NIST SP 800-171 Rev. 1)
 aliases: []
 related_terms:
 - cryptographic-module
 - validation
-- prerequisite
-- cryptographic-algorithm
-- implementation
-- testing
-- nsa-approved-cryptography
+- fips-pub
+- federal-information-processing-standards-fips
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -40,8 +34,5 @@ sources:
 ## Related Terms
 - [cryptographic-module](cryptographic-module.md)
 - [validation](validation.md)
-- [prerequisite](prerequisite.md)
-- [cryptographic-algorithm](cryptographic-algorithm.md)
-- [implementation](implementation.md)
-- [testing](testing.md)
-- [nsa-approved-cryptography](nsa-approved-cryptography.md)
+- [fips-pub](fips-pub.md)
+- [federal-information-processing-standards-fips](federal-information-processing-standards-fips.md)

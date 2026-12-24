@@ -2,14 +2,13 @@
 term: special category
 slug: special-category
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), sensitive compartmented
-  information (SCI), special access program (SAP) information, or other compartment
-  information.
+summary: Sensitive compartmented information (SCI), special access program (SAP) information,
+  or other compartment information.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
-- sensitive-compartmented-information-sci
-- special-access-program-sap
-- information
+- sci
+- sap
 - compartment
 review_status: sourced_draft
 review_reasons: []
@@ -24,7 +23,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/special_category
 
 ## Related Terms
-- [sensitive-compartmented-information-sci](sensitive-compartmented-information-sci.md)
-- [special-access-program-sap](special-access-program-sap.md)
-- [information](information.md)
+- [sci](sci.md)
+- [sap](sap.md)
 - [compartment](compartment.md)

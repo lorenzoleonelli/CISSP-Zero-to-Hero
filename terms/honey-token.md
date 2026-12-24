@@ -2,18 +2,14 @@
 term: Honey Token
 slug: honey-token
 manual_locked: false
-summary: Per Huntress, a honey token is bait for cybercriminals. Unlike honeypots
-  (which simulate entire environments to attract attackers), honey tokens are single
-  fake artifacts embedded within a system. These can be fake credentials, files, API
-  keys, or even email addresses. Their purpose? If accessed or used, the honey token
-  triggers an alert, instantly telling defenders there’s an intrusion.
+summary: A honey token is bait for cybercriminals. Unlike honeypots (which simulate
+  entire environments to attract attackers), honey tokens are single fake artifacts
+  embedded within a system. These can be fake credentials, files, API keys, or even
+  email addresses. Their purpose?
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
-- cybercriminals
-- honeypots
-- backup
-- alert
-- intrusion
+- api
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,8 +23,4 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [cybercriminals](cybercriminals.md)
-- [honeypots](honeypots.md)
-- [backup](backup.md)
-- [alert](alert.md)
-- [intrusion](intrusion.md)
+- [api](api.md)

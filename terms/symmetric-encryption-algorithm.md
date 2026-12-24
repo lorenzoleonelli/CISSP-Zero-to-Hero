@@ -2,8 +2,9 @@
 term: Symmetric Encryption Algorithm
 slug: symmetric-encryption-algorithm
 manual_locked: false
-summary: Per CISA, the use of a single, shared secret key to both encrypt plaintext
-  and decrypt ciphertext.
+summary: The use of a single, shared secret key to both encrypt plaintext and decrypt
+  ciphertext.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - shared-secret-key

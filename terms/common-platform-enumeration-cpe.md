@@ -2,16 +2,13 @@
 term: common platform enumeration (CPE)
 slug: common-platform-enumeration-cpe
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015), a nomenclature and dictionary of hardware,
-  operating systems, and applications.
+summary: A nomenclature and dictionary of hardware, operating systems, and applications.
+summary_source: NIST CSRC (CNSSI 4009-2015)
 aliases:
 - common platform enumeration
 - CPE
 related_terms:
 - hardware
-- specification
-- specific
-- platform
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,6 +31,3 @@ sources:
 
 ## Related Terms
 - [hardware](hardware.md)
-- [specification](specification.md)
-- [specific](specific.md)
-- [platform](platform.md)

@@ -2,22 +2,22 @@
 term: Private Line Interface (PLI)
 slug: private-line-interface-pli
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), the first end-to-end
-  packet encryption system for a computer network, developed by BBN starting in 1975
-  for the U.S. DoD, incorporating U.S. Government-furnished, military-grade COMSEC
-  equipment (TSEC/KG-34). [B1822] (Compare: IPLI.).'
+summary: 'The first end-to-end packet encryption system for a computer network, developed
+  by BBN starting in 1975 for the U.S. DoD, incorporating U.S. Government-furnished,
+  military-grade COMSEC equipment (TSEC/KG-34). [B1822] (Compare: IPLI.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases:
 - Private Line Interface
 - PLI
 related_terms:
 - internet-private-line-interface-ipli
-- reference
-- first
 - packet
 - encryption
-- backup
 - computer-network
 - comsec-equipment
+- bbn-technologies-corp-bbn
+- administrative-incident-comsec
+- telecommunications-security-word-system-tsec
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -32,10 +32,10 @@ sources:
 
 ## Related Terms
 - [internet-private-line-interface-ipli](internet-private-line-interface-ipli.md)
-- [reference](reference.md)
-- [first](first.md)
 - [packet](packet.md)
 - [encryption](encryption.md)
-- [backup](backup.md)
 - [computer-network](computer-network.md)
 - [comsec-equipment](comsec-equipment.md)
+- [bbn-technologies-corp-bbn](bbn-technologies-corp-bbn.md)
+- [administrative-incident-comsec](administrative-incident-comsec.md)
+- [telecommunications-security-word-system-tsec](telecommunications-security-word-system-tsec.md)

@@ -2,15 +2,13 @@
 term: FIPPs
 slug: fipps
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-53 Rev. 4), principles that are widely accepted
-  in the United States and internationally as a general framework for privacy and
-  that are reflected in various federal and international laws and policies. In a
-  number of organizations, the principles serve as the basis for analyzing privacy
-  risks and determining appropriate mitigation strategies.
+summary: Principles that are widely accepted in the United States and internationally
+  as a general framework for privacy and that are reflected in various federal and
+  international laws and policies.
+summary_source: NIST CSRC (NIST SP 800-53 Rev. 4)
 aliases: []
 related_terms:
 - privacy
-- mitigation
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -33,4 +31,3 @@ sources:
 
 ## Related Terms
 - [privacy](privacy.md)
-- [mitigation](mitigation.md)

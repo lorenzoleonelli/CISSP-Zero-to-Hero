@@ -2,15 +2,16 @@
 term: AD
 slug: ad
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38C), input data to the CCM generation-encryption
-  process that is authenticated but not encrypted.
-aliases: []
+summary: Input data to the CCM generation-encryption process that is authenticated
+  but not encrypted.
+summary_source: NIST CSRC (NIST SP 800-38C)
+aliases:
+- Active Directory
+- Associated Data
+- Authenticated Data
 related_terms:
 - generation-encryption
-- process
-- directory
-- service
-- domain
+- ccm
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -33,7 +34,4 @@ sources:
 
 ## Related Terms
 - [generation-encryption](generation-encryption.md)
-- [process](process.md)
-- [directory](directory.md)
-- [service](service.md)
-- [domain](domain.md)
+- [ccm](ccm.md)

@@ -2,20 +2,14 @@
 term: Object
 slug: object
 manual_locked: false
-summary: 'Per CISA, a passive information system-related entity containing or receiving
-  information. Per IETF RFC 4949 (Informational / Cross-reference), /formal model/
-  Trusted-system modeling usage: A system component that contains or receives information.
-  (See: Bell- LaPadula model, object reuse, trusted system.).'
+summary: A passive information system-related entity containing or receiving information.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - bell-lapadula-model
 - object-reuse
 - trusted-system
 - information-system
-- entity
-- information
-- reference
-- formal-model
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -41,7 +35,3 @@ sources:
 - [object-reuse](object-reuse.md)
 - [trusted-system](trusted-system.md)
 - [information-system](information-system.md)
-- [entity](entity.md)
-- [information](information.md)
-- [reference](reference.md)
-- [formal-model](formal-model.md)

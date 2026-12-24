@@ -2,12 +2,13 @@
 term: OVAL ID
 slug: oval-id
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7511 Rev. 4), an identifier for a specific OVAL definition
-  that conforms to the format for OVAL IDs.
+summary: An identifier for a specific OVAL definition that conforms to the format
+  for OVAL IDs.
+summary_source: NIST CSRC (NISTIR 7511 Rev. 4)
 aliases: []
 related_terms:
 - identifier
-- specific
+- open-vulnerability-and-assessment-language-oval
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +23,4 @@ sources:
 
 ## Related Terms
 - [identifier](identifier.md)
-- [specific](specific.md)
+- [open-vulnerability-and-assessment-language-oval](open-vulnerability-and-assessment-language-oval.md)

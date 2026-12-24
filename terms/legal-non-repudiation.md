@@ -2,12 +2,10 @@
 term: legal non-repudiation
 slug: legal-non-repudiation
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), see: secondary definition
-  under "non-repudiation".'
+summary: Reference entry for legal non-repudiation.
+summary_source: ''
 aliases: []
-related_terms:
-- reference
-- non-repudiation
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +17,3 @@ sources:
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "See: secondary definition under "non-repudiation"."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [reference](reference.md)
-- [non-repudiation](non-repudiation.md)

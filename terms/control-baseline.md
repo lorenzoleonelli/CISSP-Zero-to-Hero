@@ -2,18 +2,14 @@
 term: control baseline
 slug: control-baseline
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-161r1-upd1), hardware, software, databases, and
-  relevant documentation for an information system at a given point in time.
-aliases: []
+summary: Hardware, software, databases, and relevant documentation for an information
+  system at a given point in time.
+summary_source: NIST CSRC (NIST SP 800-161r1-upd1)
+aliases:
+- baseline
 related_terms:
 - hardware
-- software
 - information-system
-- approved
-- media
-- specific
-- life-cycle
-- controls
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -79,10 +75,4 @@ sources:
 
 ## Related Terms
 - [hardware](hardware.md)
-- [software](software.md)
 - [information-system](information-system.md)
-- [approved](approved.md)
-- [media](media.md)
-- [specific](specific.md)
-- [life-cycle](life-cycle.md)
-- [controls](controls.md)

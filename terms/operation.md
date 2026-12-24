@@ -2,14 +2,10 @@
 term: Operation
 slug: operation
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 6192), the set of access modes or types permitted on
-  objects of the system.
+summary: the set of access modes or types permitted on objects of the system.
+summary_source: NIST CSRC (NISTIR 6192)
 aliases: []
-related_terms:
-- access
-- backup
-- process
-- subject
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -29,9 +25,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 7316)
 > "An active process invoked by a subject."
 > Link: https://csrc.nist.gov/glossary/term/operation
-
-## Related Terms
-- [access](access.md)
-- [backup](backup.md)
-- [process](process.md)
-- [subject](subject.md)

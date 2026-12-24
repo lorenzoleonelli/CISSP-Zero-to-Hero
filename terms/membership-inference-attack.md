@@ -2,15 +2,13 @@
 term: membership-inference attack
 slug: membership-inference-attack
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), a data privacy attack to determine whether
-  a data sample was part of the training set of a machine learning model.
+summary: A data privacy attack to determine whether a data sample was part of the
+  training set of a machine learning model.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
 - data-privacy
-- attack
-- training
 - machine-learning
-- model
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,7 +23,4 @@ sources:
 
 ## Related Terms
 - [data-privacy](data-privacy.md)
-- [attack](attack.md)
-- [training](training.md)
 - [machine-learning](machine-learning.md)
-- [model](model.md)

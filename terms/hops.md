@@ -2,8 +2,8 @@
 term: Hops
 slug: hops
 manual_locked: false
-summary: Per SANS, a hop is each exchange with a gateway a packet takes on its way
-  to the destination.
+summary: A hop is each exchange with a gateway a packet takes on its way to the destination.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - gateway

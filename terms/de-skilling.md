@@ -2,16 +2,13 @@
 term: De-Skilling
 slug: de-skilling
 manual_locked: false
-summary: Per CISA, deskilling is the process wherein technology, automation, or AI
-  reduces the need for human expertise in the workplace, replacing skilled workers
-  with less skilled, lower-paid labor. This shift, driven by efficiency and cost-cutting,
-  reduces worker autonomy and makes roles more routine. It can cause safety risks
-  due to dependency on technology and potential loss of human proficiency.
+summary: Deskilling is the process wherein technology, automation, or AI reduces the
+  need for human expertise in the workplace, replacing skilled workers with less skilled,
+  lower-paid labor. This shift, driven by efficiency and cost-cutting, reduces worker
+  autonomy and makes roles more routine.
+summary_source: CISA Glossary
 aliases: []
-related_terms:
-- process
-- cutting
-- safety
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,8 +20,3 @@ sources:
 ### CISA — CISA Glossary
 > "Deskilling is the process wherein technology, automation, or AI reduces the need for human expertise in the workplace, replacing skilled workers with less skilled, lower-paid labor. This shift, driven by efficiency and cost-cutting, reduces worker autonomy and makes roles more routine. It can cause safety risks due to dependency on technology and potential loss of human proficiency."
 > Link: https://www.cisa.gov/
-
-## Related Terms
-- [process](process.md)
-- [cutting](cutting.md)
-- [safety](safety.md)

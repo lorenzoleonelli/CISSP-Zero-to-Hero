@@ -2,12 +2,12 @@
 term: CKMS module
 slug: ckms-module
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), a device that performs a set of key and
-  metadata-management functions for at least one CKMS.
+summary: A device that performs a set of key and metadata-management functions for
+  at least one CKMS.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
-- device
-- metadata
+- ckms
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,5 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/ckms_module
 
 ## Related Terms
-- [device](device.md)
-- [metadata](metadata.md)
+- [ckms](ckms.md)

@@ -2,20 +2,17 @@
 term: Security Authorization
 slug: security-authorization
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-79-2), the official management decision of the
-  Designated Authorizing Official to permit operation of an issuer after determining
-  that the issuer’s reliability has satisfactorily been established through appropriate
-  assessment processes.
-aliases: []
+summary: The official management decision of the Designated Authorizing Official to
+  permit operation of an issuer after determining that the issuer’s reliability has
+  satisfactorily been established through appropriate assessment processes.
+summary_source: NIST CSRC (NIST SP 800-79-2)
+aliases:
+- Authorization
 related_terms:
-- operation
+- authorization
+- ao
 - issuer
 - reliability
-- permission
-- system-entity
-- access
-- system-resource
-- authorize
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -108,11 +105,7 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/security_authorization
 
 ## Related Terms
-- [operation](operation.md)
+- [authorization](authorization.md)
+- [ao](ao.md)
 - [issuer](issuer.md)
 - [reliability](reliability.md)
-- [permission](permission.md)
-- [system-entity](system-entity.md)
-- [access](access.md)
-- [system-resource](system-resource.md)
-- [authorize](authorize.md)

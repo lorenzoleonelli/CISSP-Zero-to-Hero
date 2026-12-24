@@ -2,16 +2,13 @@
 term: volatile media
 slug: volatile-media
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), storage media that
-  require an external power supply to maintain stored information. (Compare: non-volatile
-  media, permanent storage.).'
+summary: 'Storage media that require an external power supply to maintain stored information.
+  (Compare: non-volatile media, permanent storage.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - non-volatile-media
 - permanent-storage
-- reference
-- media
-- information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,6 +24,3 @@ sources:
 ## Related Terms
 - [non-volatile-media](non-volatile-media.md)
 - [permanent-storage](permanent-storage.md)
-- [reference](reference.md)
-- [media](media.md)
-- [information](information.md)

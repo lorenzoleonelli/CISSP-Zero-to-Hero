@@ -2,8 +2,8 @@
 term: Bit Error
 slug: bit-error
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8459), the substitution of a ‘0’ bit for a ‘1’ bit,
-  or vice versa.
+summary: The substitution of a ‘0’ bit for a ‘1’ bit, or vice versa.
+summary_source: NIST CSRC (NIST IR 8459)
 aliases: []
 related_terms:
 - substitution

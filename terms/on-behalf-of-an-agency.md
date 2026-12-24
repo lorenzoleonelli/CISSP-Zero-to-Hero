@@ -2,21 +2,15 @@
 term: on behalf of (an agency)
 slug: on-behalf-of-an-agency
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-172r3), a situation that occurs when (i) a non-executive
-  branch entity uses or operates an information system or maintains or collects information
-  for the purpose of processing, storing, or transmitting federal information; and
-  (ii) those activities are not incidental to providing a service or product to the
-  Government.
+summary: A situation that occurs when (i) a non-executive branch entity uses or operates
+  an information system or maintains or collects information for the purpose of processing,
+  storing, or transmitting federal information; and (ii) those activities are not
+  incidental to providing a service or product to the Government.
+summary_source: NIST CSRC (NIST SP 800-172r3)
 aliases: []
 related_terms:
 - situation
-- entity
 - information-system
-- information
-- processing
-- activities
-- service
-- product
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -46,10 +40,4 @@ sources:
 
 ## Related Terms
 - [situation](situation.md)
-- [entity](entity.md)
 - [information-system](information-system.md)
-- [information](information.md)
-- [processing](processing.md)
-- [activities](activities.md)
-- [service](service.md)
-- [product](product.md)

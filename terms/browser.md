@@ -2,17 +2,12 @@
 term: Browser
 slug: browser
 manual_locked: false
-summary: 'Per SANS, a client computer program that can retrieve and display information
-  from servers on the World Wide Web. Per IETF RFC 4949 (Informational / Cross-reference),
-  a client computer program that can retrieve and display information from servers
-  on the World Wide Web. Examples: Netscape Navigator and Microsoft Internet Explorer.'
+summary: A client computer program that can retrieve and display information from
+  servers on the World Wide Web.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - client
-- computer
-- information
-- reference
-- internet
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -35,7 +30,3 @@ sources:
 
 ## Related Terms
 - [client](client.md)
-- [computer](computer.md)
-- [information](information.md)
-- [reference](reference.md)
-- [internet](internet.md)

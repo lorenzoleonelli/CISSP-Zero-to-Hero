@@ -2,19 +2,14 @@
 term: insider threat program
 slug: insider-threat-program
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015), a coordinated collection of capabilities
-  authorized by the Department/Agency (D/A) that is organized to deter, detect, and
-  mitigate the unauthorized disclosure of sensitive information.
+summary: A coordinated collection of capabilities authorized by the Department/Agency
+  (D/A) that is organized to deter, detect, and mitigate the unauthorized disclosure
+  of sensitive information.
+summary_source: NIST CSRC (CNSSI 4009-2015)
 aliases: []
 related_terms:
-- collection
-- authorized
-- mitigate
 - unauthorized-disclosure
 - sensitive-information
-- group
-- handle
-- classified
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -43,11 +38,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/insider_threat_program
 
 ## Related Terms
-- [collection](collection.md)
-- [authorized](authorized.md)
-- [mitigate](mitigate.md)
 - [unauthorized-disclosure](unauthorized-disclosure.md)
 - [sensitive-information](sensitive-information.md)
-- [group](group.md)
-- [handle](handle.md)
-- [classified](classified.md)

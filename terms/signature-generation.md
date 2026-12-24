@@ -2,11 +2,11 @@
 term: Signature generation
 slug: signature-generation
 manual_locked: false
-summary: Per NIST CSRC (FIPS 204, FIPS 205), the process of using a digital signature
-  algorithm and a private key to generate a digital signature on data.
+summary: The process of using a digital signature algorithm and a private key to generate
+  a digital signature on data.
+summary_source: NIST CSRC (FIPS 204, FIPS 205)
 aliases: []
 related_terms:
-- process
 - digital-signature-algorithm-dsa
 - private-key
 - digital-signature
@@ -39,7 +39,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/signature_generation
 
 ## Related Terms
-- [process](process.md)
 - [digital-signature-algorithm-dsa](digital-signature-algorithm-dsa.md)
 - [private-key](private-key.md)
 - [digital-signature](digital-signature.md)

@@ -2,13 +2,11 @@
 term: Candidate Checklist
 slug: candidate-checklist
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-70 Rev. 4), checklist that has been screened and
-  approved by NIST for public review.
+summary: Checklist that has been screened and approved by NIST for public review.
+summary_source: NIST CSRC (NIST SP 800-70 Rev. 4)
 aliases: []
 related_terms:
-- checklist
-- approved
-- public
+- national-institute-of-standards-and-technology-nist
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -30,6 +28,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/candidate_checklist
 
 ## Related Terms
-- [checklist](checklist.md)
-- [approved](approved.md)
-- [public](public.md)
+- [national-institute-of-standards-and-technology-nist](national-institute-of-standards-and-technology-nist.md)

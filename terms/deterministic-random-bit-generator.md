@@ -2,21 +2,25 @@
 term: Deterministic Random Bit Generator
 slug: deterministic-random-bit-generator
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-90A Rev. 1), an RBG that includes a DRBG mechanism
-  and (at least initially) has access to a randomness source. The DRBG produces a
-  sequence of bits from a secret initial value called a seed, along with other possible
-  inputs. A DRBG is often called a Pseudorandom Number (or Bit) Generator. Contrast
-  with NRBG.
-aliases: []
+summary: An RBG that includes a DRBG mechanism and (at least initially) has access
+  to a randomness source. The DRBG produces a sequence of bits from a secret initial
+  value called a seed, along with other possible inputs. A DRBG is often called a
+  Pseudorandom Number (or Bit) Generator. Contrast with NRBG.
+summary_source: NIST CSRC (NIST SP 800-90A Rev. 1)
+aliases:
+- Deterministic random bit generator (DRBG)
+- deterministic random number generator
+- DRBG
+- Pseudorandom Number Generator
+- Pseudorandom number generator (PRNG)
+- Pseudo-random Number Generator (PRNG)
 related_terms:
 - drbg-mechanism
-- access
 - randomness-source
-- sequence
 - secret
-- value
 - pseudorandom
-- entropy-input
+- random-bit-generator-rbg
+- em-non-deterministic-random-bit-generator-nrbg-em
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -75,10 +79,8 @@ sources:
 
 ## Related Terms
 - [drbg-mechanism](drbg-mechanism.md)
-- [access](access.md)
 - [randomness-source](randomness-source.md)
-- [sequence](sequence.md)
 - [secret](secret.md)
-- [value](value.md)
 - [pseudorandom](pseudorandom.md)
-- [entropy-input](entropy-input.md)
+- [random-bit-generator-rbg](random-bit-generator-rbg.md)
+- [em-non-deterministic-random-bit-generator-nrbg-em](em-non-deterministic-random-bit-generator-nrbg-em.md)

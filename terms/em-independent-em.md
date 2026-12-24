@@ -2,14 +2,13 @@
 term: <em>Independent</em>
 slug: em-independent-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-90B), two random variables X and Y are independent
-  if they do not convey information about each other. Receiving information about
-  X does not change the assessment of the probability distribution of Y (and vice
-  versa).
+summary: Two random variables X and Y are independent if they do not convey information
+  about each other. Receiving information about X does not change the assessment of
+  the probability distribution of Y (and vice versa).
+summary_source: NIST CSRC (NIST SP 800-90B)
 aliases: []
 related_terms:
 - random
-- information
 - probability-distribution
 review_status: sourced_draft
 review_reasons: []
@@ -25,5 +24,4 @@ sources:
 
 ## Related Terms
 - [random](random.md)
-- [information](information.md)
 - [probability-distribution](probability-distribution.md)

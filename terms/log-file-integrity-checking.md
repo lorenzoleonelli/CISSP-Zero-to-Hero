@@ -2,12 +2,12 @@
 term: Log File Integrity Checking
 slug: log-file-integrity-checking
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-92), comparing the current message digest for
-  a log file to the original message digest to determine if the log file has been
-  modified.
+summary: Comparing the current message digest for a log file to the original message
+  digest to determine if the log file has been modified.
+summary_source: NIST CSRC (NIST SP 800-92)
 aliases: []
 related_terms:
-- message-digest
+- md
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,4 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/log_file_integrity_checking
 
 ## Related Terms
-- [message-digest](message-digest.md)
+- [md](md.md)

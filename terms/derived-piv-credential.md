@@ -2,19 +2,17 @@
 term: Derived PIV Credential
 slug: derived-piv-credential
 manual_locked: false
-summary: Per NIST CSRC (FIPS 201-3), a credential&nbsp;issued based on proof of possession
-  and control of a PIV Card. Derived&nbsp;PIV credentials are typically used in situations
-  that do not easily accommodate a PIV&nbsp;Card, such&nbsp;as&nbsp;in&nbsp;conjunction&nbsp;with&nbsp;mobile&nbsp;devices.
-aliases: []
+summary: A credential&nbsp;issued based on proof of possession and control of a PIV
+  Card. Derived&nbsp;PIV credentials are typically used in situations that do not
+  easily accommodate a PIV&nbsp;Card, such&nbsp;as&nbsp;in&nbsp;conjunction&nbsp;with&nbsp;mobile&nbsp;devices.
+summary_source: NIST CSRC (FIPS 201-3)
+aliases:
+- DPC
 related_terms:
 - credential
 - pop
 - piv-card
-- x-509
-- authentication
-- certificate
-- applicant
-- identity
+- derived-personal-identity-verification-piv
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -53,8 +51,4 @@ sources:
 - [credential](credential.md)
 - [pop](pop.md)
 - [piv-card](piv-card.md)
-- [x-509](x-509.md)
-- [authentication](authentication.md)
-- [certificate](certificate.md)
-- [applicant](applicant.md)
-- [identity](identity.md)
+- [derived-personal-identity-verification-piv](derived-personal-identity-verification-piv.md)

@@ -2,24 +2,10 @@
 term: Checksum
 slug: checksum
 manual_locked: false
-summary: 'Per SANS, a value that is computed by a function that is dependent on the
-  contents of a data object and is stored or transmitted together with the object,
-  for the purpose of detecting changes in the data. Per NIST CSRC (NIST SP 800-128,
-  NIST SP 800-128), a value computed on data to detect error or manipulation. Per
-  IETF RFC 4949 (Informational / Cross-reference), a value that (a) is computed by
-  a function that is dependent on the contents of a data object and (b) is stored
-  or transmitted together with the object, for detecting changes in the data. (See:
-  cyclic redundancy check, data integrity service, error detection code, hash, keyed
-  hash, parity bit, protected checksum.) Tutorial: To gain confidence that a data
-  object has not been changed, an entity that later uses the data can independently
-  recompute the checksum value and compare the result with the value that was stored
-  or transmitted with the object. Computer systems and networks use checksums (and
-  other mechanisms) to detect accidental changes in data. However, active wiretapping
-  that changes data could also change an accompanying checksum to match the changed
-  data. Thus, some checksum functions by themselves are not good countermeasures for
-  active attacks. To protect against active attacks, the checksum function needs to
-  be well-chosen (see: cryptographic hash), and the checksum result needs to be cryptographically
-  protected (see: digital signature, keyed hash).'
+summary: A value that is computed by a function that is dependent on the contents
+  of a data object and is stored or transmitted together with the object, for the
+  purpose of detecting changes in the data.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - cyclic-redundancy-check-crc
@@ -29,7 +15,6 @@ related_terms:
 - parity-bit
 - protected-checksum
 - cryptographic-hash
-- value
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -75,7 +60,11 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/checksum
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "A value that (a) is computed by a function that is dependent on the contents of a data object and (b) is stored or transmitted together with the object, for detecting changes in the data. (See: cyclic redundancy check, data integrity service, error detection code, hash, keyed hash, parity bit, protected checksum.) Tutorial: To gain confidence that a data object has not been changed, an entity that later uses the data can independently recompute the checksum value and compare the result with the value that was stored or transmitted with the object. Computer systems and networks use checksums (and other mechanisms) to detect accidental changes in data. However, active wiretapping that changes data could also change an accompanying checksum to match the changed data. Thus, some checksum functions by themselves are not good countermeasures for active attacks. To protect against active attacks, the checksum function needs to be well-chosen (see: cryptographic hash), and the checksum result needs to be cryptographically protected (see: digital signature, keyed hash)."
+> A value that (a) is computed by a function that is dependent on the contents of a data object and (b) is stored or transmitted together with the object, for detecting changes in the data. (See: cyclic redundancy check, data integrity service, error detection code, hash, keyed hash, parity bit, protected checksum.)
+>
+> Tutorial: To gain confidence that a data object has not been changed, an entity that later uses the data can independently recompute the checksum value and compare the result with the value that was stored or transmitted with the object.
+>
+> Computer systems and networks use checksums (and other mechanisms) to detect accidental changes in data. However, active wiretapping that changes data could also change an accompanying checksum to match the changed data. Thus, some checksum functions by themselves are not good countermeasures for active attacks. To protect against active attacks, the checksum function needs to be well-chosen (see: cryptographic hash), and the checksum result needs to be cryptographically protected (see: digital signature, keyed hash).
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
@@ -86,4 +75,3 @@ sources:
 - [parity-bit](parity-bit.md)
 - [protected-checksum](protected-checksum.md)
 - [cryptographic-hash](cryptographic-hash.md)
-- [value](value.md)

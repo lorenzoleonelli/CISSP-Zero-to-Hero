@@ -2,8 +2,8 @@
 term: one-way transfer
 slug: one-way-transfer
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2022), permitting the flow of data to move in one
-  direction only.
+summary: Permitting the flow of data to move in one direction only.
+summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases: []
 related_terms: []
 review_status: sourced_draft

@@ -2,22 +2,16 @@
 term: Internet Control Message Protocol (ICMP)
 slug: internet-control-message-protocol-icmp
 manual_locked: false
-summary: 'Per SANS, an Internet Standard protocol that is used to report error conditions
-  during IP datagram processing and to exchange other information concerning the state
-  of the IP network. Per IETF RFC 4949 (Informational / Cross-reference), see: Internet
-  Control Message Protocol.'
+summary: An Internet Standard protocol that is used to report error conditions during
+  IP datagram processing and to exchange other information concerning the state of
+  the IP network.
+summary_source: SANS Glossary
 aliases:
 - Internet Control Message Protocol
 - ICMP
 related_terms:
 - internet-standard
-- protocol
-- error
 - datagram
-- processing
-- information
-- state
-- network
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -47,10 +41,4 @@ sources:
 
 ## Related Terms
 - [internet-standard](internet-standard.md)
-- [protocol](protocol.md)
-- [error](error.md)
 - [datagram](datagram.md)
-- [processing](processing.md)
-- [information](information.md)
-- [state](state.md)
-- [network](network.md)

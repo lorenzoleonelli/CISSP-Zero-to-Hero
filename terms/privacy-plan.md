@@ -2,21 +2,18 @@
 term: privacy plan
 slug: privacy-plan
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-53A Rev. 4), formal document that provides an
-  overview of the privacy requirements for an information system or program and describes
-  the privacy controls in place or planned for meeting those requirements. The privacy
-  plan may be integrated into the organizational security plan or developed as a separate
-  plan.
+summary: Formal document that provides an overview of the privacy requirements for
+  an information system or program and describes the privacy controls in place or
+  planned for meeting those requirements. The privacy plan may be integrated into
+  the organizational security plan or developed as a separate plan.
+summary_source: NIST CSRC (NIST SP 800-53A Rev. 4)
 aliases: []
 related_terms:
 - formal
 - privacy-requirements
 - information-system
 - privacy
-- controls
-- negative-control-security
-- environment
-- operation
+- information-system-security-plan
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -43,7 +40,4 @@ sources:
 - [privacy-requirements](privacy-requirements.md)
 - [information-system](information-system.md)
 - [privacy](privacy.md)
-- [controls](controls.md)
-- [negative-control-security](negative-control-security.md)
-- [environment](environment.md)
-- [operation](operation.md)
+- [information-system-security-plan](information-system-security-plan.md)

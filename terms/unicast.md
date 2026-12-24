@@ -2,7 +2,8 @@
 term: Unicast
 slug: unicast
 manual_locked: false
-summary: Per SANS, broadcasting from host to host.
+summary: Broadcasting from host to host.
+summary_source: SANS Glossary
 aliases: []
 related_terms: []
 review_status: sourced_draft

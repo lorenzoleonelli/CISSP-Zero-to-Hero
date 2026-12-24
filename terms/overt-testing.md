@@ -2,12 +2,12 @@
 term: Overt Testing
 slug: overt-testing
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-115), security testing performed with the knowledge
-  and consent of the organization’s IT staff.
+summary: Security testing performed with the knowledge and consent of the organization’s
+  IT staff.
+summary_source: NIST CSRC (NIST SP 800-115)
 aliases: []
 related_terms:
 - security-testing
-- knowledge
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,3 @@ sources:
 
 ## Related Terms
 - [security-testing](security-testing.md)
-- [knowledge](knowledge.md)

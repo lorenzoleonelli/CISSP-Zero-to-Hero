@@ -2,12 +2,11 @@
 term: efficient (cryptographic) algorithm
 slug: efficient-cryptographic-algorithm
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-227), an algorithm whose running time is practical
-  for the relevant security strength.
+summary: An algorithm whose running time is practical for the relevant security strength.
+summary_source: NIST CSRC (NIST SP 800-227)
 aliases: []
 related_terms:
 - algorithm
-- negative-control-security
 - strength
 review_status: sourced_draft
 review_reasons: []
@@ -23,5 +22,4 @@ sources:
 
 ## Related Terms
 - [algorithm](algorithm.md)
-- [negative-control-security](negative-control-security.md)
 - [strength](strength.md)

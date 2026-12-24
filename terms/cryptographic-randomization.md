@@ -2,13 +2,10 @@
 term: cryptographic randomization
 slug: cryptographic-randomization
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), function that randomly
-  determines the transmit state of a cryptographic logic.
+summary: Function that randomly determines the transmit state of a cryptographic logic.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
-related_terms:
-- communicate-p-function
-- state
-- cryptographic
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,8 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > "Function that randomly determines the transmit state of a cryptographic logic."
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_randomization
-
-## Related Terms
-- [communicate-p-function](communicate-p-function.md)
-- [state](state.md)
-- [cryptographic](cryptographic.md)

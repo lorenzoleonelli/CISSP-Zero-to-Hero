@@ -2,12 +2,12 @@
 term: negligible
 slug: negligible
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-227), extremely small. Typically quantifies the
-  probability of an undesirable event that might occur during the lifetime of a cryptosystem
-  (including during attacks by computationally bounded adversaries).
+summary: Extremely small. Typically quantifies the probability of an undesirable event
+  that might occur during the lifetime of a cryptosystem (including during attacks
+  by computationally bounded adversaries).
+summary_source: NIST CSRC (NIST SP 800-227)
 aliases: []
 related_terms:
-- event
 - cryptosystem
 review_status: sourced_draft
 review_reasons: []
@@ -22,5 +22,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/negligible
 
 ## Related Terms
-- [event](event.md)
 - [cryptosystem](cryptosystem.md)

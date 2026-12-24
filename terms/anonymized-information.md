@@ -2,14 +2,12 @@
 term: Anonymized Information
 slug: anonymized-information
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-122), previously identifiable information that
-  has been de-identified and for which a code or other association for re-identification
-  no longer exists.
+summary: Previously identifiable information that has been de-identified and for which
+  a code or other association for re-identification no longer exists.
+summary_source: NIST CSRC (NIST SP 800-122)
 aliases: []
 related_terms:
-- information
 - association
-- identification
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,6 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/anonymized_information
 
 ## Related Terms
-- [information](information.md)
 - [association](association.md)
-- [identification](identification.md)

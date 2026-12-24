@@ -2,14 +2,12 @@
 term: application allowlisting
 slug: application-allowlisting
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-10B), a list of applications and application
-  components (libraries, configuration files, etc.) that are authorized to be present
-  or active on a host according to a well-defined baseline.
+summary: A list of applications and application components (libraries, configuration
+  files, etc.) that are authorized to be present or active on a host according to
+  a well-defined baseline.
+summary_source: NIST CSRC (NIST SP 1800-10B)
 aliases: []
-related_terms:
-- application
-- authorized
-- baseline
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,8 +19,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 1800-10B)
 > "A list of applications and application components (libraries, configuration files, etc.) that are authorized to be present or active on a host according to a well-defined baseline."
 > Link: https://csrc.nist.gov/glossary/term/application_allowlisting
-
-## Related Terms
-- [application](application.md)
-- [authorized](authorized.md)
-- [baseline](baseline.md)

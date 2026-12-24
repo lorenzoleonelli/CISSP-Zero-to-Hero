@@ -2,12 +2,11 @@
 term: <em>0s</em>
 slug: em-0s-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-185), for a positive integer s, 0s is the string
-  that consists of s consecutive 0 bits.
+summary: For a positive integer s, 0s is the string that consists of s consecutive
+  0 bits.
+summary_source: NIST CSRC (NIST SP 800-185)
 aliases: []
-related_terms:
-- string
-- bit-string
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,7 +33,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-38F)
 > "The bit string that consists of s consecutive ‘0’ bits."
 > Link: https://csrc.nist.gov/glossary/term/0_power_s
-
-## Related Terms
-- [string](string.md)
-- [bit-string](bit-string.md)

@@ -2,10 +2,10 @@
 term: Binary Sequence
 slug: binary-sequence
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-22 Rev. 1a), a sequence of zeroes and ones.
+summary: A sequence of zeroes and ones.
+summary_source: NIST CSRC (NIST SP 800-22 Rev. 1a)
 aliases: []
-related_terms:
-- sequence
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -17,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "A sequence of zeroes and ones."
 > Link: https://csrc.nist.gov/glossary/term/binary_sequence
-
-## Related Terms
-- [sequence](sequence.md)

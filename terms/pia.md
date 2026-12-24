@@ -2,25 +2,17 @@
 term: PIA
 slug: pia
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5, NIST SP 800-53B,
-  NIST SP 800-53A Rev. 5), an analysis of how information is handled to ensure handling
-  conforms to applicable legal, regulatory, and policy requirements regarding privacy;
-  to determine the risks and effects of creating, collecting, using, processing, storing,
-  maintaining, disseminating, disclosing, and disposing of information in identifiable
-  form in an electronic information system; and to examine and evaluate protections
-  and alternate processes for handling information to mitigate potential privacy concerns.
-  A privacy impact assessment is both an analysis and a formal document detailing
-  the process and the outcome of the analysis.
-aliases: []
+summary: An analysis of how information is handled to ensure handling conforms to
+  applicable legal, regulatory, and policy requirements regarding privacy; to determine
+  the risks and effects of creating, collecting, using, processing, storing, maintaining,
+  disseminating, disclosing, and disposing of information in identifiable…
+summary_source: NIST CSRC (NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5, NIST SP 800-53B,
+  NIST SP 800-53A Rev. 5)
+aliases:
+- privacy impact assessment
+- Privacy Impact Assessments
 related_terms:
-- analysis
-- information
-- policy
 - privacy
-- processing
-- information-system
-- fckms-services-protections
-- mitigate
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -43,11 +35,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/pia
 
 ## Related Terms
-- [analysis](analysis.md)
-- [information](information.md)
-- [policy](policy.md)
 - [privacy](privacy.md)
-- [processing](processing.md)
-- [information-system](information-system.md)
-- [fckms-services-protections](fckms-services-protections.md)
-- [mitigate](mitigate.md)

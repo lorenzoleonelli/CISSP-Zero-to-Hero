@@ -2,16 +2,16 @@
 term: Focal Document
 slug: focal-document
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8278r1, NIST IR 8278Ar1), a NIST document that is
-  used as the basis for comparing its elements with elements from another document.
-  Examples of Focal Documents include the Cybersecurity Framework version 2.0, the
-  Privacy Framework version 1.0, and SP 800-53 Revision 5.
+summary: A NIST document that is used as the basis for comparing its elements with
+  elements from another document. Examples of Focal Documents include the Cybersecurity
+  Framework version 2.0, the Privacy Framework version 1.0, and SP 800-53 Revision
+  5.
+summary_source: NIST CSRC (NIST IR 8278r1, NIST IR 8278Ar1)
 aliases: []
 related_terms:
 - cybersecurity
 - privacy
-- element
-- olir-program
+- national-institute-of-standards-and-technology-nist
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -42,5 +42,4 @@ sources:
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
 - [privacy](privacy.md)
-- [element](element.md)
-- [olir-program](olir-program.md)
+- [national-institute-of-standards-and-technology-nist](national-institute-of-standards-and-technology-nist.md)

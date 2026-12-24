@@ -2,12 +2,12 @@
 term: A1 computer system
 slug: a1-computer-system
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Other / Non-security term), /TCSEC/ See: Tutorial under
-  "Trusted Computer System Evaluation Criteria". (Compare: beyond A1.).'
+summary: '/TCSEC/ See: Tutorial under "Trusted Computer System Evaluation Criteria".
+  (Compare: beyond A1.)'
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases: []
 related_terms:
 - beyond-a1
-- negative-control-security
 - tcsec
 review_status: sourced_draft
 review_reasons: []
@@ -23,5 +23,4 @@ sources:
 
 ## Related Terms
 - [beyond-a1](beyond-a1.md)
-- [negative-control-security](negative-control-security.md)
 - [tcsec](tcsec.md)

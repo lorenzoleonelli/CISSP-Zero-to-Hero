@@ -2,7 +2,8 @@
 term: <em>Raw data</em>
 slug: em-raw-data-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-90B), digitized output of the noise source.
+summary: Digitized output of the noise source.
+summary_source: NIST CSRC (NIST SP 800-90B)
 aliases: []
 related_terms: []
 review_status: sourced_draft

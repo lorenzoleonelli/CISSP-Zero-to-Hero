@@ -2,14 +2,13 @@
 term: Match
 slug: match
 manual_locked: false
-summary: Per NIST CSRC (FIPS 201-3), comparison decision stating that the biometric
-  probe(s) and the biometric reference are from the same source. Match is a possible
-  result of a Comparison. The opposite of a match is a non-match.
+summary: Comparison decision stating that the biometric probe(s) and the biometric
+  reference are from the same source. Match is a possible result of a Comparison.
+  The opposite of a match is a non-match.
+summary_source: NIST CSRC (FIPS 201-3)
 aliases: []
 related_terms:
-- comparison
 - biometric
-- probe
 - biometric-reference
 review_status: sourced_draft
 review_reasons: []
@@ -24,7 +23,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/match
 
 ## Related Terms
-- [comparison](comparison.md)
 - [biometric](biometric.md)
-- [probe](probe.md)
 - [biometric-reference](biometric-reference.md)

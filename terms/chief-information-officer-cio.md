@@ -2,23 +2,16 @@
 term: Chief Information Officer (CIO)
 slug: chief-information-officer-cio
 manual_locked: false
-summary: Per CISA, the Chief Information Officer (CIO) drives cybersecurity strategy,
-  governance, and risk management, embedding security into IT infrastructure while
-  aligning it with business goals. While often partnering with a Chief Information
-  Security Officer (CISO) for operational security, the CIO manages vendor security,
-  compliance, and technological resilience.
+summary: The Chief Information Officer (CIO) drives cybersecurity strategy, governance,
+  and risk management, embedding security into IT infrastructure while aligning it
+  with business goals.
+summary_source: CISA Glossary
 aliases:
 - Chief Information Officer
 - CIO
 related_terms:
 - cybersecurity
-- risk-management
-- negative-control-security
-- chief-information-security-officer
-- operational-security
-- vendor
-- resilience
-- information-technology
+- capability-manage-and-assess-risk
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -72,10 +65,10 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/cio
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-128)
-> "Agency official responsible for:
-(i) Providing advice and other assistance to the head of the executive agency and other senior management personnel of the agency to ensure that information technology is acquired and information resources are managed in a manner that is consistent with laws, Executive Orders, directives, policies, regulations, and priorities established by the head of the agency;
-(ii) Developing, maintaining, and facilitating the implementation of a sound and integrated information technology architecture for the agency; and
-(iii) Promoting the effective and efficient design and operation of all major information resources management processes for the agency, including improvements to work processes of the agency."
+> Agency official responsible for:
+> (i) Providing advice and other assistance to the head of the executive agency and other senior management personnel of the agency to ensure that information technology is acquired and information resources are managed in a manner that is consistent with laws, Executive Orders, directives, policies, regulations, and priorities established by the head of the agency;
+> (ii) Developing, maintaining, and facilitating the implementation of a sound and integrated information technology architecture for the agency; and
+> (iii) Promoting the effective and efficient design and operation of all major information resources management processes for the agency, including improvements to work processes of the agency.
 > Link: https://csrc.nist.gov/glossary/term/cio
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-30 Rev. 1, NIST SP 800-53A Rev. 4, NISTIR 8170)
@@ -87,31 +80,31 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/cio
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-39)
-> "Agency official responsible for:
-(i) Providing advice and other assistance to the head of the executive agency and other senior management personnel of the agency to ensure that information technology is acquired and information resources are managed in a manner that is consistent with laws, Executive Orders, directives, policies, regulations, and priorities established by the head of the agency;
-(ii) Developing, maintaining, and facilitating the implementation of a sound and integrated information technology architecture for the agency; and (iii) Promoting the effective and efficient design and operation of all major information resources management processes for the agency, including improvements to work processes of the agency."
+> Agency official responsible for:
+> (i) Providing advice and other assistance to the head of the executive agency and other senior management personnel of the agency to ensure that information technology is acquired and information resources are managed in a manner that is consistent with laws, Executive Orders, directives, policies, regulations, and priorities established by the head of the agency;
+> (ii) Developing, maintaining, and facilitating the implementation of a sound and integrated information technology architecture for the agency; and (iii) Promoting the effective and efficient design and operation of all major information resources management processes for the agency, including improvements to work processes of the agency.
 > Link: https://csrc.nist.gov/glossary/term/cio
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
-> "Agency official responsible for:
-(i) Providing advice and other assistance to the head of the executive agency and other senior management personnel of the agency to ensure that information technology is acquired and information resources are managed in a manner that is consistent with laws, Executive Orders, directives, policies, regulations, and priorities established by the head of the agency;
-(ii) Developing, maintaining, and facilitating the implementation of a sound and integrated information technology architecture for the agency; and
-(iii) Promoting the effective and efficient design and operation of all major information resources management processes for the agency, including improvements to work processes of the agency.
-Note: Organizations subordinate to federal agencies may use the term Chief Information Officer to denote individuals filling positions with similar security responsibilities to agency-level Chief Information Officers."
+> Agency official responsible for:
+> (i) Providing advice and other assistance to the head of the executive agency and other senior management personnel of the agency to ensure that information technology is acquired and information resources are managed in a manner that is consistent with laws, Executive Orders, directives, policies, regulations, and priorities established by the head of the agency;
+> (ii) Developing, maintaining, and facilitating the implementation of a sound and integrated information technology architecture for the agency; and
+> (iii) Promoting the effective and efficient design and operation of all major information resources management processes for the agency, including improvements to work processes of the agency.
+> Note: Organizations subordinate to federal agencies may use the term Chief Information Officer to denote individuals filling positions with similar security responsibilities to agency-level Chief Information Officers.
 > Link: https://csrc.nist.gov/glossary/term/cio
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-60 Vol. 1 Rev. 1, NIST SP 800-60 Vol. 2 Rev. 1)
-> "Agency official responsible for: (i) Providing advice and other assistance to the head of the executive
-agency and other senior management personnel of the agency to ensure
-that information technology is acquired and information resources are
-managed in a manner that is consistent with laws, Executive Orders,
-directives, policies, regulations, and priorities established by the head of
-the agency;
-(ii) Developing, maintaining, and facilitating the implementation of a
-sound and integrated information technology architecture for the agency; and
-(iii) Promoting the effective and efficient design and operation of all
-major information resources management processes for the agency,
-including improvements to work processes of the agency."
+> Agency official responsible for: (i) Providing advice and other assistance to the head of the executive
+> agency and other senior management personnel of the agency to ensure
+> that information technology is acquired and information resources are
+> managed in a manner that is consistent with laws, Executive Orders,
+> directives, policies, regulations, and priorities established by the head of
+> the agency;
+> (ii) Developing, maintaining, and facilitating the implementation of a
+> sound and integrated information technology architecture for the agency; and
+> (iii) Promoting the effective and efficient design and operation of all
+> major information resources management processes for the agency,
+> including improvements to work processes of the agency.
 > Link: https://csrc.nist.gov/glossary/term/cio
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-18 Rev. 1)
@@ -124,10 +117,4 @@ including improvements to work processes of the agency."
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [risk-management](risk-management.md)
-- [negative-control-security](negative-control-security.md)
-- [chief-information-security-officer](chief-information-security-officer.md)
-- [operational-security](operational-security.md)
-- [vendor](vendor.md)
-- [resilience](resilience.md)
-- [information-technology](information-technology.md)
+- [capability-manage-and-assess-risk](capability-manage-and-assess-risk.md)

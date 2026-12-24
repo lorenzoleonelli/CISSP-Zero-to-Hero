@@ -2,25 +2,11 @@
 term: Access Control
 slug: access-control
 manual_locked: false
-summary: 'Per SANS, access Control ensures that resources are only granted to those
-  users who are entitled to them. Per CISA, the process of granting or denying specific
-  requests for or attempts to: 1) obtain and use information and related information
-  processing services; and 2) enter specific physical facilities. Per NIST CSRC (FIPS
-  201-3), the process of granting or denying specific requests to 1) obtain and use
-  information and related information processing services and 2) enter specific physical
-  facilities (e.g., federal buildings, military establishments, border crossing entrances).
-  Per IETF RFC 4949, 1. (I) Protection of system resources against unauthorized access.
-  2. (I) A process by which use of system resources is regulated according to a security
-  policy and is permitted only by authorized entities (users, programs, processes,
-  or other systems) according to that policy. (See: access, access control service,
-  computer security, discretionary access control, mandatory access control, role-based
-  access control.) 3. (I) /formal model/ Limitations on interactions between subjects
-  and objects in an information system. 4. (O) "The prevention of unauthorized use
-  of a resource, including the prevention of use of a resource in an unauthorized
-  manner." [I7498-2] 5. (O) /U.S. Government/ A system using physical, electronic,
-  or human controls to identify or admit personnel with properly authorized access
-  to a SCIF.'
-aliases: []
+summary: Access Control ensures that resources are only granted to those users who
+  are entitled to them.
+summary_source: SANS Glossary
+aliases:
+- AC
 related_terms:
 - access
 - access-control-service
@@ -28,8 +14,7 @@ related_terms:
 - discretionary-access-control-dac
 - mandatory-access-control-mac
 - rbac
-- process
-- specific
+- ac
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -50,15 +35,6 @@ sources:
   ref: NIST CSRC (NISTIR 7497)
   url: https://csrc.nist.gov/glossary/term/access_control
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-82r3)
-  url: https://csrc.nist.gov/glossary/term/access_control
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-175A)
-  url: https://csrc.nist.gov/glossary/term/access_control
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2022)
-  url: https://csrc.nist.gov/glossary/term/access_control
-- name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2022)
   url: https://csrc.nist.gov/glossary/term/access_control
 - name: NIST CSRC
@@ -66,17 +42,10 @@ sources:
     SP 1800-10B)
   url: https://csrc.nist.gov/glossary/term/access_control
 - name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 5, NIST SP 800-160 Vol. 2 Rev.
-    1, NIST SP 800-53A Rev. 5)
-  url: https://csrc.nist.gov/glossary/term/access_control
-- name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-113)
   url: https://csrc.nist.gov/glossary/term/access_control
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-192, NISTIR 7316)
-  url: https://csrc.nist.gov/glossary/term/access_control
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-33, NIST SP 800-27 Rev. A)
   url: https://csrc.nist.gov/glossary/term/access_control
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-33, NIST SP 800-27 Rev. A)
@@ -142,18 +111,6 @@ sources:
 > "To ensure that an entity can only access protected resources if they have the appropriate permissions based on the predefined access control policies."
 > Link: https://csrc.nist.gov/glossary/term/access_control
 
-### NIST CSRC — NIST CSRC (NIST SP 800-82r3)
-> "The right or a permission that is granted to a system entity to access a system resource."
-> Link: https://csrc.nist.gov/glossary/term/access_control
-
-### NIST CSRC — NIST CSRC (NIST SP 800-175A)
-> "The official management decision given by a senior organizational official to authorize the operation of an information system and to explicitly accept the risk to organizational operations and assets, individuals, other organizations, and the Nation, based on the implementation of an agreed-upon set of security controls."
-> Link: https://csrc.nist.gov/glossary/term/access_control
-
-### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
-> "Access privileges granted to a user, program, or process or the act of granting those privileges. Formerly known as "accreditation.""
-> Link: https://csrc.nist.gov/glossary/term/access_control
-
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "The decision to permit or deny a subject access to system objects (network, data, application, service, etc.)."
 > Link: https://csrc.nist.gov/glossary/term/access_control
@@ -162,20 +119,12 @@ sources:
 > "The process of granting or denying specific requests to: 1) obtain and use information and related information processing services; and 2) enter specific physical facilities (e.g., federal buildings, military establishments, border crossing entrances)."
 > Link: https://csrc.nist.gov/glossary/term/access_control
 
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 5, NIST SP 800-160 Vol. 2 Rev. 1, NIST SP 800-53A Rev. 5)
-> "Access privileges granted to a user, program, or process or the act of granting those privileges."
-> Link: https://csrc.nist.gov/glossary/term/access_control
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-113)
 > "The process of permitting or restricting access to applications at a granular level, such as per-user, per-group, and per-resources."
 > Link: https://csrc.nist.gov/glossary/term/access_control
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-192, NISTIR 7316)
 > "Procedures and controls that limit or detect access to critical information resources. This can be accomplished through software, biometrics devices, or physical access to a controlled space."
-> Link: https://csrc.nist.gov/glossary/term/access_control
-
-### NIST CSRC — NIST CSRC (NIST SP 800-33, NIST SP 800-27 Rev. A)
-> "The granting or denying of access rights to a user, program, or process."
 > Link: https://csrc.nist.gov/glossary/term/access_control
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-33, NIST SP 800-27 Rev. A)
@@ -231,7 +180,15 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/access_control
 
 ### IETF RFC 4949 — IETF RFC 4949
-> "1. (I) Protection of system resources against unauthorized access. 2. (I) A process by which use of system resources is regulated according to a security policy and is permitted only by authorized entities (users, programs, processes, or other systems) according to that policy. (See: access, access control service, computer security, discretionary access control, mandatory access control, role-based access control.) 3. (I) /formal model/ Limitations on interactions between subjects and objects in an information system. 4. (O) "The prevention of unauthorized use of a resource, including the prevention of use of a resource in an unauthorized manner." [I7498-2] 5. (O) /U.S. Government/ A system using physical, electronic, or human controls to identify or admit personnel with properly authorized access to a SCIF."
+> 1. (I) Protection of system resources against unauthorized access.
+>
+> 2. (I) A process by which use of system resources is regulated according to a security policy and is permitted only by authorized entities (users, programs, processes, or other systems) according to that policy. (See: access, access control service, computer security, discretionary access control, mandatory access control, role-based access control.)
+>
+> 3. (I) /formal model/ Limitations on interactions between subjects and objects in an information system.
+>
+> 4. (O) "The prevention of unauthorized use of a resource, including the prevention of use of a resource in an unauthorized manner." [I7498-2]
+>
+> 5. (O) /U.S. Government/ A system using physical, electronic, or human controls to identify or admit personnel with properly authorized access to a SCIF.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
@@ -241,5 +198,4 @@ sources:
 - [discretionary-access-control-dac](discretionary-access-control-dac.md)
 - [mandatory-access-control-mac](mandatory-access-control-mac.md)
 - [rbac](rbac.md)
-- [process](process.md)
-- [specific](specific.md)
+- [ac](ac.md)

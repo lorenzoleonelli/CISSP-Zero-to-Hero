@@ -2,13 +2,11 @@
 term: external assessment engagement
 slug: external-assessment-engagement
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-137A), formal engagement led by a third-party
-  assessment organization.
+summary: Formal engagement led by a third-party assessment organization.
+summary_source: NIST CSRC (NIST SP 800-137A)
 aliases: []
 related_terms:
 - formal
-- party
-- element
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -31,5 +29,3 @@ sources:
 
 ## Related Terms
 - [formal](formal.md)
-- [party](party.md)
-- [element](element.md)

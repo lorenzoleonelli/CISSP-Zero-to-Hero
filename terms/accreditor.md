@@ -2,21 +2,19 @@
 term: accreditor
 slug: accreditor
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), a management official who
-  has been designated to have the formal authority to "accredit" an information system,
-  i.e., to authorize the operation of, and the processing of sensitive data in, the
-  system and to accept the residual risk associated with the system. (See: accreditation,
-  residual risk.).'
+summary: 'A management official who has been designated to have the formal authority
+  to "accredit" an information system, i.e., to authorize the operation of, and the
+  processing of sensitive data in, the system and to accept the residual risk associated
+  with the system. (See: accreditation, residual risk.)'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - accreditation
 - residual-risk
 - formal
-- authority
 - information-system
 - authorize
-- operation
-- processing
+- sensitive
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -33,8 +31,6 @@ sources:
 - [accreditation](accreditation.md)
 - [residual-risk](residual-risk.md)
 - [formal](formal.md)
-- [authority](authority.md)
 - [information-system](information-system.md)
 - [authorize](authorize.md)
-- [operation](operation.md)
-- [processing](processing.md)
+- [sensitive](sensitive.md)

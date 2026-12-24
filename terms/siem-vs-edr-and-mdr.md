@@ -2,13 +2,17 @@
 term: SIEM vs EDR and MDR
 slug: siem-vs-edr-and-mdr
 manual_locked: false
-summary: Per Huntress, in today’s landscape, cyberattacks are relentless, threats
-  like ransomware and malware are basically like weeds at this point—they keep popping
-  up no matter how often you pull them out. SIEM vs. EDR vs. MDR.
+summary: In today’s landscape, cyberattacks are relentless, threats like ransomware
+  and malware are basically like weeds at this point—they keep popping up no matter
+  how often you pull them out. SIEM vs. EDR vs. MDR
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - ransomware
 - malware
+- security-information-and-event-management-siem
+- endpoint-detection-and-response-edr
+- managed-detection-and-response
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,3 +28,6 @@ sources:
 ## Related Terms
 - [ransomware](ransomware.md)
 - [malware](malware.md)
+- [security-information-and-event-management-siem](security-information-and-event-management-siem.md)
+- [endpoint-detection-and-response-edr](endpoint-detection-and-response-edr.md)
+- [managed-detection-and-response](managed-detection-and-response.md)

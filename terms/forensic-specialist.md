@@ -2,14 +2,13 @@
 term: Forensic Specialist
 slug: forensic-specialist
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-101 Rev. 1), locates, identifies, collects, analyzes,
-  and examines data, while preserving the integrity and maintaining a strict chain
-  of custody of information discovered.
+summary: Locates, identifies, collects, analyzes, and examines data, while preserving
+  the integrity and maintaining a strict chain of custody of information discovered.
+summary_source: NIST CSRC (NIST SP 800-101 Rev. 1)
 aliases: []
 related_terms:
 - integrity
 - chain-of-custody
-- information
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -33,4 +32,3 @@ sources:
 ## Related Terms
 - [integrity](integrity.md)
 - [chain-of-custody](chain-of-custody.md)
-- [information](information.md)

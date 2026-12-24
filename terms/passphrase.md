@@ -2,19 +2,15 @@
 term: Passphrase
 slug: passphrase
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4), a password that consists of a sequence
-  of words or other text that a claimant uses to authenticate their identity. A passphrase
-  is similar to a password in usage but is generally longer for added security.
+summary: A password that consists of a sequence of words or other text that a claimant
+  uses to authenticate their identity. A passphrase is similar to a password in usage
+  but is generally longer for added security.
+summary_source: NIST CSRC (NIST SP 800-63-4)
 aliases: []
 related_terms:
 - password
-- sequence
-- claimant
 - authenticate
 - identity
-- negative-control-security
-- memorized-secret
-- identity-key
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -44,10 +40,5 @@ sources:
 
 ## Related Terms
 - [password](password.md)
-- [sequence](sequence.md)
-- [claimant](claimant.md)
 - [authenticate](authenticate.md)
 - [identity](identity.md)
-- [negative-control-security](negative-control-security.md)
-- [memorized-secret](memorized-secret.md)
-- [identity-key](identity-key.md)

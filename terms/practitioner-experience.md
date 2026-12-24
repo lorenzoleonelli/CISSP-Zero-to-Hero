@@ -2,13 +2,13 @@
 term: practitioner experience
 slug: practitioner-experience
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-137A), a source of ISCM assessment elements based
-  on the experience of individuals (practitioners) with experience in designing, implementing,
-  and operating ISCM capabilities, as well as security engineering experience.
+summary: A source of ISCM assessment elements based on the experience of individuals
+  (practitioners) with experience in designing, implementing, and operating ISCM capabilities,
+  as well as security engineering experience.
+summary_source: NIST CSRC (NIST SP 800-137A)
 aliases: []
 related_terms:
-- individuals
-- negative-control-security
+- information-security-continuous-monitoring-iscm
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,5 +22,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/practitioner_experience
 
 ## Related Terms
-- [individuals](individuals.md)
-- [negative-control-security](negative-control-security.md)
+- [information-security-continuous-monitoring-iscm](information-security-continuous-monitoring-iscm.md)

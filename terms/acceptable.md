@@ -2,16 +2,15 @@
 term: acceptable
 slug: acceptable
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8547), approved for use. An allowed algorithm and
-  key length/strength in a FIPS or SP is approved for use in accordance with any associated
-  guidance.
+summary: Approved for use. An allowed algorithm and key length/strength in a FIPS
+  or SP is approved for use in accordance with any associated guidance.
+summary_source: NIST CSRC (NIST IR 8547)
 aliases: []
 related_terms:
-- approved
-- allowed
 - algorithm
 - key-length
 - strength
+- federal-information-processing-standards-fips
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,8 +24,7 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/acceptable
 
 ## Related Terms
-- [approved](approved.md)
-- [allowed](allowed.md)
 - [algorithm](algorithm.md)
 - [key-length](key-length.md)
 - [strength](strength.md)
+- [federal-information-processing-standards-fips](federal-information-processing-standards-fips.md)

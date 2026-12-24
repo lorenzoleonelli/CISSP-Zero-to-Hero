@@ -2,17 +2,12 @@
 term: discussion
 slug: discussion
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-172r3), statements used to provide additional
-  explanatory information for controls, control enhancements, security requirements,
-  or enhanced security requirements.
+summary: Statements used to provide additional explanatory information for controls,
+  control enhancements, security requirements, or enhanced security requirements.
+summary_source: NIST CSRC (NIST SP 800-172r3)
 aliases: []
 related_terms:
-- information
-- controls
-- negative-control-security
 - enhanced-security-requirements
-- security-controls
-- security-control
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,9 +29,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/discussion
 
 ## Related Terms
-- [information](information.md)
-- [controls](controls.md)
-- [negative-control-security](negative-control-security.md)
 - [enhanced-security-requirements](enhanced-security-requirements.md)
-- [security-controls](security-controls.md)
-- [security-control](security-control.md)

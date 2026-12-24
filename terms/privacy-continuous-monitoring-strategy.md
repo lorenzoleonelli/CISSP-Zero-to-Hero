@@ -2,19 +2,16 @@
 term: privacy continuous monitoring strategy
 slug: privacy-continuous-monitoring-strategy
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2022), formal document that catalogs the available
-  privacy controls implemented at an agency across the agency risk management tiers
-  and ensures that the controls are effectively monitored on an ongoing basis by assigning
-  an agency- defined assessment frequency to each control that is sufficient to ensure
-  compliance with applicable privacy requirements and to manage privacy risks.
+summary: Formal document that catalogs the available privacy controls implemented
+  at an agency across the agency risk management tiers and ensures that the controls
+  are effectively monitored on an ongoing basis by assigning an agency- defined assessment
+  frequency to each control that is sufficient to ensure compliance with…
+summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases: []
 related_terms:
 - formal
 - privacy
-- controls
-- risk-management
-- frequency
-- privacy-requirements
+- capability-manage-and-assess-risk
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,7 +27,4 @@ sources:
 ## Related Terms
 - [formal](formal.md)
 - [privacy](privacy.md)
-- [controls](controls.md)
-- [risk-management](risk-management.md)
-- [frequency](frequency.md)
-- [privacy-requirements](privacy-requirements.md)
+- [capability-manage-and-assess-risk](capability-manage-and-assess-risk.md)

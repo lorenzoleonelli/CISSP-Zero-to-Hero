@@ -2,15 +2,15 @@
 term: Government Accountability Office (GAO)
 slug: government-accountability-office-gao
 manual_locked: false
-summary: Per CISA, an independent U.S. government agency that audits, evaluates, and
-  provides oversight of federal programs. They assess federal agencies' security posture,
-  identifies weaknesses, and reports on risks to information systems.
+summary: An independent U.S. government agency that audits, evaluates, and provides
+  oversight of federal programs. They assess federal agencies' security posture, identifies
+  weaknesses, and reports on risks to information systems.
+summary_source: CISA Glossary
 aliases:
 - Government Accountability Office
 - GAO
 related_terms:
 - security-posture
-- information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,4 +25,3 @@ sources:
 
 ## Related Terms
 - [security-posture](security-posture.md)
-- [information](information.md)

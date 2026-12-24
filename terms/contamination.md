@@ -2,26 +2,23 @@
 term: contamination
 slug: contamination
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015), see spillage.
+summary: A security incident where sensitive, proprietary, or classified information
+  is transferred onto an information system, network, or environment that is not authorized
+  to store or process it.
+summary_source: 'via Spillage: CISA Glossary'
 aliases: []
 related_terms:
 - spillage
 - security-incident
-- results
+- sensitive
+- proprietary
 - classified
-- information
-- unclassified
 - information-system
-- authorized
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced_draft
+review_reasons: []
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015)
-  url: https://csrc.nist.gov/glossary/term/contamination
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
   url: https://csrc.nist.gov/glossary/term/contamination
 ---
 
@@ -29,16 +26,10 @@ sources:
 > "See spillage."
 > Link: https://csrc.nist.gov/glossary/term/contamination
 
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "Security incident that results in the transfer of classified information or Controlled Unclassified Information onto an information system not authorized to store or process that information."
-> Link: https://csrc.nist.gov/glossary/term/contamination
-
 ## Related Terms
 - [spillage](spillage.md)
 - [security-incident](security-incident.md)
-- [results](results.md)
+- [sensitive](sensitive.md)
+- [proprietary](proprietary.md)
 - [classified](classified.md)
-- [information](information.md)
-- [unclassified](unclassified.md)
 - [information-system](information-system.md)
-- [authorized](authorized.md)

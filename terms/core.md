@@ -2,14 +2,12 @@
 term: Core
 slug: core
 manual_locked: false
-summary: 'Per NIST CSRC (NIST Privacy Framework Version 1.0), a set of privacy protection
-  activities and outcomes. The Framework Core comprises three elements: Functions,
-  Categories, and Subcategories.'
+summary: 'A set of privacy protection activities and outcomes. The Framework Core
+  comprises three elements: Functions, Categories, and Subcategories.'
+summary_source: NIST CSRC (NIST Privacy Framework Version 1.0)
 aliases: []
 related_terms:
 - privacy
-- protection
-- activities
 - framework-core
 review_status: sourced_draft
 review_reasons: []
@@ -25,6 +23,4 @@ sources:
 
 ## Related Terms
 - [privacy](privacy.md)
-- [protection](protection.md)
-- [activities](activities.md)
 - [framework-core](framework-core.md)

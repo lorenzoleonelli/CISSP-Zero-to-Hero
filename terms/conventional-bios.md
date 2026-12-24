@@ -2,12 +2,13 @@
 term: Conventional BIOS
 slug: conventional-bios
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-147, NIST SP 800-147B), legacy boot firmware used
-  in many x86-compatible computer systems. Also known as the legacy BIOS.
+summary: Legacy boot firmware used in many x86-compatible computer systems. Also known
+  as the legacy BIOS.
+summary_source: NIST CSRC (NIST SP 800-147, NIST SP 800-147B)
 aliases: []
 related_terms:
 - firmware
-- computer
+- basic-input-output-system-bios
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +23,4 @@ sources:
 
 ## Related Terms
 - [firmware](firmware.md)
-- [computer](computer.md)
+- [basic-input-output-system-bios](basic-input-output-system-bios.md)

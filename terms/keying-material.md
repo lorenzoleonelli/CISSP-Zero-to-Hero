@@ -2,22 +2,15 @@
 term: keying material
 slug: keying-material
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-108r1), a bit string such that non-overlapping
-  segments of the string (with the required lengths) can be used as cryptographic
-  keys or other secret (pseudorandom) parameters. Per IETF RFC 4949, 1. (I) Data that
-  is needed to establish and maintain a cryptographic security association, such as
-  keys, key pairs, and IVs. 2. (O) "Key, code, or authentication information in physical
-  or magnetic form." [C4009] (Compare: COMSEC material.).'
+summary: A bit string such that non-overlapping segments of the string (with the required
+  lengths) can be used as cryptographic keys or other secret (pseudorandom) parameters.
+summary_source: NIST CSRC (NIST SP 800-108r1)
 aliases: []
 related_terms:
 - comsec-material
 - bit-string
-- string
-- cryptographic
 - secret
 - pseudorandom
-- specialty-area-sa
-- authentication-information
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -127,15 +120,13 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/keying_material
 
 ### IETF RFC 4949 — IETF RFC 4949
-> "1. (I) Data that is needed to establish and maintain a cryptographic security association, such as keys, key pairs, and IVs. 2. (O) "Key, code, or authentication information in physical or magnetic form." [C4009] (Compare: COMSEC material.)"
+> 1. (I) Data that is needed to establish and maintain a cryptographic security association, such as keys, key pairs, and IVs.
+>
+> 2. (O) "Key, code, or authentication information in physical or magnetic form." [C4009] (Compare: COMSEC material.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [comsec-material](comsec-material.md)
 - [bit-string](bit-string.md)
-- [string](string.md)
-- [cryptographic](cryptographic.md)
 - [secret](secret.md)
 - [pseudorandom](pseudorandom.md)
-- [specialty-area-sa](specialty-area-sa.md)
-- [authentication-information](authentication-information.md)

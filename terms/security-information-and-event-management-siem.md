@@ -2,23 +2,17 @@
 term: Security Information and Event Management (SIEM)
 slug: security-information-and-event-management-siem
 manual_locked: false
-summary: Per CISA, a cybersecurity solution that combines Security Information Management
-  (SIM) and Security Event Management (SEM) to provide real-time analysis of security
-  alerts, logs, and events generated across an organization's IT infrastructure. Per
-  NIST CSRC (NIST SP 800-92), a program that provides centralized logging capabilities
-  for a variety of log types.
+summary: A cybersecurity solution that combines Security Information Management (SIM)
+  and Security Event Management (SEM) to provide real-time analysis of security alerts,
+  logs, and events generated across an organization's IT infrastructure.
+summary_source: CISA Glossary
 aliases:
 - Security Information and Event Management
 - SIEM
 related_terms:
 - cybersecurity
-- security-information
+- sim
 - security-event
-- analysis
-- negative-control-security
-- centralized-logging
-- information
-- event
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -48,10 +42,5 @@ sources:
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [security-information](security-information.md)
+- [sim](sim.md)
 - [security-event](security-event.md)
-- [analysis](analysis.md)
-- [negative-control-security](negative-control-security.md)
-- [centralized-logging](centralized-logging.md)
-- [information](information.md)
-- [event](event.md)

@@ -2,20 +2,13 @@
 term: baggage
 slug: baggage
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Other / Non-security term), /SET/ An "opaque encrypted
-  tuple, which is included in a SET message but appended as external data to the PKCS
-  encapsulated data. This avoids superencryption of the previously encrypted tuple,
-  but guarantees linkage with the PKCS portion of the message." [SET2] Deprecated
-  Usage: IDOCs SHOULD NOT use this term to describe a data element, except in the
-  form "SET(trademark) baggage" with the meaning given above.'
+summary: /SET/ An "opaque encrypted tuple, which is included in a SET message but
+  appended as external data to the PKCS encapsulated data.
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases: []
 related_terms:
-- negative-control-security
-- message
-- superencryption
-- deprecated
-- element
-- set-trademark
+- fortezza-trademark
+- pkcs
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,13 +18,11 @@ sources:
 ---
 
 ### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> "/SET/ An "opaque encrypted tuple, which is included in a SET message but appended as external data to the PKCS encapsulated data. This avoids superencryption of the previously encrypted tuple, but guarantees linkage with the PKCS portion of the message." [SET2] Deprecated Usage: IDOCs SHOULD NOT use this term to describe a data element, except in the form "SET(trademark) baggage" with the meaning given above."
+> /SET/ An "opaque encrypted tuple, which is included in a SET message but appended as external data to the PKCS encapsulated data. This avoids superencryption of the previously encrypted tuple, but guarantees linkage with the PKCS portion of the message." [SET2]
+>
+> Deprecated Usage: IDOCs SHOULD NOT use this term to describe a data element, except in the form "SET(trademark) baggage" with the meaning given above.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
-- [message](message.md)
-- [superencryption](superencryption.md)
-- [deprecated](deprecated.md)
-- [element](element.md)
-- [set-trademark](set-trademark.md)
+- [fortezza-trademark](fortezza-trademark.md)
+- [pkcs](pkcs.md)

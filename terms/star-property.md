@@ -2,13 +2,12 @@
 term: Star Property
 slug: star-property
 manual_locked: false
-summary: 'Per SANS, in Star Property, a user cannot write data to a lower classification
-  level without logging in at that lower classification level. Per IETF RFC 4949 (Normative
-  / Defined term), see: *-property.'
+summary: In Star Property, a user cannot write data to a lower classification level
+  without logging in at that lower classification level.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - property
-- write
 - classification-level
 review_status: needs_review
 review_reasons:
@@ -32,5 +31,4 @@ sources:
 
 ## Related Terms
 - [property](property.md)
-- [write](write.md)
 - [classification-level](classification-level.md)

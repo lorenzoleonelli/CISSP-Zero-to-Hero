@@ -2,14 +2,12 @@
 term: cybersecurity framework category
 slug: cybersecurity-framework-category
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-37 Rev. 2), the subdivision of a Function into
-  groups of cybersecurity outcomes, closely tied to programmatic needs and particular
-  activities.
+summary: The subdivision of a Function into groups of cybersecurity outcomes, closely
+  tied to programmatic needs and particular activities.
+summary_source: NIST CSRC (NIST SP 800-37 Rev. 2)
 aliases: []
 related_terms:
-- communicate-p-function
 - cybersecurity
-- activities
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,6 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/cybersecurity_framework_category
 
 ## Related Terms
-- [communicate-p-function](communicate-p-function.md)
 - [cybersecurity](cybersecurity.md)
-- [activities](activities.md)

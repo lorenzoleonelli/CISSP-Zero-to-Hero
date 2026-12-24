@@ -2,20 +2,16 @@
 term: SIA
 slug: sia
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-137, NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev.
-  1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4), the analysis
-  conducted by an organizational official to determine the extent to which a change
-  to an information system has affected the security state of that system.
-aliases: []
+summary: The analysis conducted by an organizational official to determine the extent
+  to which a change to an information system has affected the security state of that
+  system.
+summary_source: NIST CSRC (NIST SP 800-137, NIST SP 800-30 Rev. 1, NIST SP 800-37
+  Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4)
+aliases:
+- Security Impact Analysis
+- Security Industry Association
 related_terms:
-- analysis
 - information-system
-- negative-control-security
-- state
-- backup
-- security-posture
-- continuous-monitoring
-- phase
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -45,11 +41,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/sia
 
 ## Related Terms
-- [analysis](analysis.md)
 - [information-system](information-system.md)
-- [negative-control-security](negative-control-security.md)
-- [state](state.md)
-- [backup](backup.md)
-- [security-posture](security-posture.md)
-- [continuous-monitoring](continuous-monitoring.md)
-- [phase](phase.md)

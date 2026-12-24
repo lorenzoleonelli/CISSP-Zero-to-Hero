@@ -2,13 +2,12 @@
 term: Non-Owner
 slug: non-owner
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8278r1), an OLIR produced by anyone other than the
-  owner of the Reference Document.
+summary: An OLIR produced by anyone other than the owner of the Reference Document.
+summary_source: NIST CSRC (NIST IR 8278r1)
 aliases: []
 related_terms:
-- owner
 - reference-document
-- reference
+- olir
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -30,6 +29,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/non_owner
 
 ## Related Terms
-- [owner](owner.md)
 - [reference-document](reference-document.md)
-- [reference](reference.md)
+- [olir](olir.md)

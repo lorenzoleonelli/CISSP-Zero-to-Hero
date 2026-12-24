@@ -2,10 +2,16 @@
 term: doctrine
 slug: doctrine
 manual_locked: false
-summary: 'Per IETF RFC 4949, see: security doctrine.'
+summary: 'A specified set of procedures or practices that direct or provide guidance
+  for how to comply with security policy. (Compare: security mechanism, security policy.)
+  Tutorial: Security policy and security doctrine are closely related. However, policy
+  deals mainly with strategy, and doctrine deals with tactics.'
+summary_source: 'via security doctrine: IETF RFC 4949 (Informational / Cross-reference)'
 aliases: []
 related_terms:
 - security-doctrine
+- security-policy
+- mechanism
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,3 +26,5 @@ sources:
 
 ## Related Terms
 - [security-doctrine](security-doctrine.md)
+- [security-policy](security-policy.md)
+- [mechanism](mechanism.md)

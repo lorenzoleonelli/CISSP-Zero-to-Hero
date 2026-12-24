@@ -2,16 +2,14 @@
 term: certificate reactivation
 slug: certificate-reactivation
 manual_locked: false
-summary: Per IETF RFC 4949 (Informational / Cross-reference), the act or process by
-  which a digital certificate, that a CA has designated for revocation but not yet
-  listed on a CRL, is returned to the valid state.
+summary: The act or process by which a digital certificate, that a CA has designated
+  for revocation but not yet listed on a CRL, is returned to the valid state.
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
-- reference
-- process
 - digital-certificate
 - revocation
-- state
+- certificate-revocation-list-crl
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,8 +23,6 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [reference](reference.md)
-- [process](process.md)
 - [digital-certificate](digital-certificate.md)
 - [revocation](revocation.md)
-- [state](state.md)
+- [certificate-revocation-list-crl](certificate-revocation-list-crl.md)

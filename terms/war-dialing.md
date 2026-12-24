@@ -2,15 +2,14 @@
 term: War Dialing
 slug: war-dialing
 manual_locked: false
-summary: Per SANS, war dialing is a simple means of trying to identify modems in a
-  telephone exchange that may be susceptible to compromise in an attempt to circumvent
-  perimeter security.
+summary: War dialing is a simple means of trying to identify modems in a telephone
+  exchange that may be susceptible to compromise in an attempt to circumvent perimeter
+  security.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
-- identify
 - compromise
 - perimeter
-- negative-control-security
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +23,5 @@ sources:
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms
-- [identify](identify.md)
 - [compromise](compromise.md)
 - [perimeter](perimeter.md)
-- [negative-control-security](negative-control-security.md)

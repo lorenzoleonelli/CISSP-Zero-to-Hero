@@ -2,13 +2,12 @@
 term: Threat Intelligence Analyst
 slug: threat-intelligence-analyst
 manual_locked: false
-summary: Per Huntress, a threat intelligence analyst is a cybersecurity professional
-  who collects, analyzes, and interprets raw data about current and emerging cyber
-  threats.
+summary: A threat intelligence analyst is a cybersecurity professional who collects,
+  analyzes, and interprets raw data about current and emerging cyber threats.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - cybersecurity
-- cyber
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,4 +22,3 @@ sources:
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [cyber](cyber.md)

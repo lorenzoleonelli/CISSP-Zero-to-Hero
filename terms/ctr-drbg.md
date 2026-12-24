@@ -2,11 +2,12 @@
 term: CTR_DRBG
 slug: ctr-drbg
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-131A Rev.2), a DRBG specified in SP 800-90A based
-  on a block cipher algorithm.
+summary: A DRBG specified in SP 800-90A based on a block cipher algorithm.
+summary_source: NIST CSRC (NIST SP 800-131A Rev.2)
 aliases: []
 related_terms:
 - block-cipher-algorithm
+- deterministic-random-bit-generator
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,3 +22,4 @@ sources:
 
 ## Related Terms
 - [block-cipher-algorithm](block-cipher-algorithm.md)
+- [deterministic-random-bit-generator](deterministic-random-bit-generator.md)

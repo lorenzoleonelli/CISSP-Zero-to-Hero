@@ -2,22 +2,14 @@
 term: subsystem
 slug: subsystem
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-30 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev.
-  4, NIST SP 800-53A Rev. 4, NIST SP 800-53 Rev. 5), a major subdivision or component
-  of an information system consisting of information, information technology, and
-  personnel that performs one or more specific functions. Per IETF RFC 4949 (Informational
-  / Cross-reference), a collection of related system components that together perform
-  a system function or deliver a system service.
+summary: A major subdivision or component of an information system consisting of information,
+  information technology, and personnel that performs one or more specific functions.
+summary_source: NIST CSRC (NIST SP 800-30 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev.
+  4, NIST SP 800-53A Rev. 4, NIST SP 800-53 Rev. 5)
 aliases: []
 related_terms:
-- fckms-component-component
 - information-system
-- information
 - information-technology
-- specific
-- reference
-- collection
-- backup
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -61,11 +53,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [fckms-component-component](fckms-component-component.md)
 - [information-system](information-system.md)
-- [information](information.md)
 - [information-technology](information-technology.md)
-- [specific](specific.md)
-- [reference](reference.md)
-- [collection](collection.md)
-- [backup](backup.md)

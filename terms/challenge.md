@@ -2,8 +2,9 @@
 term: Challenge
 slug: challenge
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8006), for this paper, a currently difficult or impossible
-  task that is either unique to cloud computing or exacerbated by it.
+summary: For this paper, a currently difficult or impossible task that is either unique
+  to cloud computing or exacerbated by it
+summary_source: NIST CSRC (NISTIR 8006)
 aliases: []
 related_terms:
 - impossible

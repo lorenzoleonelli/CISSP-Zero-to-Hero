@@ -2,18 +2,17 @@
 term: System Management Mode (SMM)
 slug: system-management-mode-smm
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-147, NIST SP 800-147B), a high-privilege operating
-  mode found in x86-compatible processors used for low-level system management functions.
-  System Management Mode is only entered after the system generates a System Management
-  Interrupt and only executes code from a segregated block of memory.
+summary: A high-privilege operating mode found in x86-compatible processors used for
+  low-level system management functions. System Management Mode is only entered after
+  the system generates a System Management Interrupt and only executes code from a
+  segregated block of memory.
+summary_source: NIST CSRC (NIST SP 800-147, NIST SP 800-147B)
 aliases:
 - System Management Mode
 - SMM
 related_terms:
 - privilege
-- backup
 - interrupt
-- block
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,6 +27,4 @@ sources:
 
 ## Related Terms
 - [privilege](privilege.md)
-- [backup](backup.md)
 - [interrupt](interrupt.md)
-- [block](block.md)

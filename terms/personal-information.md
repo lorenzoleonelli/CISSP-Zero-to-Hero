@@ -2,23 +2,17 @@
 term: Personal Information
 slug: personal-information
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-188), any information relating to an identified
-  or identifiable natural person (data subject). Per IETF RFC 4949 (Informational
-  / Cross-reference), information about a particular person, especially information
-  of an intimate or critical nature, that could cause harm or pain to that person
-  if disclosed to unauthorized parties. Examples: medical record, arrest record, credit
-  report, academic transcript, training report, job application, credit card number,
-  Social Security number. (See: privacy.).'
-aliases: []
+summary: Any information relating to an identified or identifiable natural person
+  (data subject).
+summary_source: NIST CSRC (NIST SP 800-188)
+aliases:
+- personal data
+- Personally Identifiable Information
 related_terms:
+- personal-identifying-information-personally-identifiable-information-pii
 - privacy
-- information
 - natural-person
 - subject
-- reference
-- person
-- critical
-- training
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -82,11 +76,7 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
+- [personal-identifying-information-personally-identifiable-information-pii](personal-identifying-information-personally-identifiable-information-pii.md)
 - [privacy](privacy.md)
-- [information](information.md)
 - [natural-person](natural-person.md)
 - [subject](subject.md)
-- [reference](reference.md)
-- [person](person.md)
-- [critical](critical.md)
-- [training](training.md)

@@ -2,9 +2,9 @@
 term: link encryption family cryptographic interoperability specification (LEF-CIS)
 slug: link-encryption-family-cryptographic-interoperability-specification-lef-cis
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2022), a standard defining the requirements for
-  bulk data link encryption, similar to Ethernet and HAIPE encryption, but for Link
-  Encryption Family devices.
+summary: A standard defining the requirements for bulk data link encryption, similar
+  to Ethernet and HAIPE encryption, but for Link Encryption Family devices.
+summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases:
 - link encryption family cryptographic interoperability specification
 - LEF-CIS

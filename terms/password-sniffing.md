@@ -2,16 +2,13 @@
 term: Password Sniffing
 slug: password-sniffing
 manual_locked: false
-summary: 'Per SANS, passive wiretapping, usually on a local area network, to gain
-  knowledge of passwords. Per IETF RFC 4949 (Deprecated usage), /slang/ Passive wiretapping
-  to gain knowledge of passwords. (See: Deprecated Usage under "sniffing".).'
+summary: Passive wiretapping, usually on a local area network, to gain knowledge of
+  passwords.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - passive-wiretapping
 - lan
-- knowledge
-- deprecated
-- sniffing
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -35,6 +32,3 @@ sources:
 ## Related Terms
 - [passive-wiretapping](passive-wiretapping.md)
 - [lan](lan.md)
-- [knowledge](knowledge.md)
-- [deprecated](deprecated.md)
-- [sniffing](sniffing.md)

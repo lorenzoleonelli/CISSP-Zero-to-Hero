@@ -2,10 +2,16 @@
 term: violation
 slug: violation
 manual_locked: false
-summary: 'Per IETF RFC 4949, see: security violation.'
+summary: 'An act or event that disobeys or otherwise breaches security policy. (See:
+  compromise, penetration, security incident.)'
+summary_source: 'via security violation: IETF RFC 4949 (Informational / Cross-reference)'
 aliases: []
 related_terms:
 - security-violation
+- security-policy
+- compromise
+- penetration
+- security-incident
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,3 +26,7 @@ sources:
 
 ## Related Terms
 - [security-violation](security-violation.md)
+- [security-policy](security-policy.md)
+- [compromise](compromise.md)
+- [penetration](penetration.md)
+- [security-incident](security-incident.md)

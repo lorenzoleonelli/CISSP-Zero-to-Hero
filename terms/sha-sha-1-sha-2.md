@@ -2,10 +2,15 @@
 term: SHA, SHA-1, SHA-2
 slug: sha-sha-1-sha-2
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), see: Secure Hash Algorithm.'
+summary: A hash algorithm with the property that it is computationally infeasible
+  1) to find a message that corresponds to a given message digest, or 2) to find two
+  different messages that produce the same message digest.
+summary_source: 'via Secure Hash Algorithm: NIST CSRC (CNSSI 4009-2015)'
 aliases: []
 related_terms:
 - secure-hash-algorithm
+- hash-algorithm
+- md
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,3 +25,5 @@ sources:
 
 ## Related Terms
 - [secure-hash-algorithm](secure-hash-algorithm.md)
+- [hash-algorithm](hash-algorithm.md)
+- [md](md.md)

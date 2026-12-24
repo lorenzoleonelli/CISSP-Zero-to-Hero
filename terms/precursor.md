@@ -2,15 +2,13 @@
 term: Precursor
 slug: precursor
 manual_locked: false
-summary: Per CISA, an observable occurrence or sign that an attacker may be preparing
-  to cause an incident. Per NIST CSRC (CNSSI 4009-2015), a sign that an attacker may
-  be preparing to cause an incident. See indicator.
+summary: An observable occurrence or sign that an attacker may be preparing to cause
+  an incident.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- observable
 - attacker
-- incident
-- indicator
+- computer-security-incident
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -39,7 +37,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/precursor
 
 ## Related Terms
-- [observable](observable.md)
 - [attacker](attacker.md)
-- [incident](incident.md)
-- [indicator](indicator.md)
+- [computer-security-incident](computer-security-incident.md)

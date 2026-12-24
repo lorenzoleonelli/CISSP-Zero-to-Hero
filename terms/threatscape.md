@@ -2,7 +2,8 @@
 term: Threatscape
 slug: threatscape
 manual_locked: false
-summary: Per CISA, the spectrum of possible cybersecurity threats.
+summary: The spectrum of possible cybersecurity threats
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - cybersecurity

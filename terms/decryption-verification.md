@@ -2,16 +2,16 @@
 term: Decryption-Verification
 slug: decryption-verification
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38C), the process of CCM in which a purported
-  ciphertext is decrypted and the authenticity of the resulting payload and the associated
-  data is verified.
+summary: The process of CCM in which a purported ciphertext is decrypted and the authenticity
+  of the resulting payload and the associated data is verified.
+summary_source: NIST CSRC (NIST SP 800-38C)
 aliases: []
 related_terms:
-- process
 - ciphertext
 - authenticity
 - payload
-- associated-data
+- ad
+- ccm
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,8 +25,8 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/decryption_verification
 
 ## Related Terms
-- [process](process.md)
 - [ciphertext](ciphertext.md)
 - [authenticity](authenticity.md)
 - [payload](payload.md)
-- [associated-data](associated-data.md)
+- [ad](ad.md)
+- [ccm](ccm.md)

@@ -2,14 +2,14 @@
 term: Implementation
 slug: implementation
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-90A Rev. 1), an implementation of an RBG is a
-  cryptographic device or portion of a cryptographic device that is the physical embodiment
-  of the RBG design, for example, some code running on a computing platform.
+summary: An implementation of an RBG is a cryptographic device or portion of a cryptographic
+  device that is the physical embodiment of the RBG design, for example, some code
+  running on a computing platform.
+summary_source: NIST CSRC (NIST SP 800-90A Rev. 1)
 aliases: []
 related_terms:
 - cryptographic-device
-- design
-- platform
+- random-bit-generator-rbg
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,5 +24,4 @@ sources:
 
 ## Related Terms
 - [cryptographic-device](cryptographic-device.md)
-- [design](design.md)
-- [platform](platform.md)
+- [random-bit-generator-rbg](random-bit-generator-rbg.md)

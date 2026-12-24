@@ -2,24 +2,17 @@
 term: block
 slug: block
 manual_locked: false
-summary: 'Per NIST CSRC (FIPS 197), a sequence of bits of a given fixed length. In
-  this Standard, blocks consist of 128 bits, sometimes represented as arrays of bytes
-  or words. Per IETF RFC 4949 (Informational / Cross-reference), a bit string or bit
-  vector of finite length. (See: bit, block cipher. Compare: byte, word.) Usage: An
-  "N-bit block" contains N bits, which usually are numbered from left to right as
-  1, 2, 3,..., N.'
+summary: A sequence of bits of a given fixed length. In this Standard, blocks consist
+  of 128 bits, sometimes represented as arrays of bytes or words.
+summary_source: NIST CSRC (FIPS 197)
 aliases:
 - Data Block (Block)
 - Data Block
 related_terms:
 - bit
-- block-cipher
 - byte
 - word
-- sequence
-- reference
-- bit-string
-- encryption
+- block-cipher
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -86,15 +79,13 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/data_block
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "A bit string or bit vector of finite length. (See: bit, block cipher. Compare: byte, word.) Usage: An "N-bit block" contains N bits, which usually are numbered from left to right as 1, 2, 3,..., N."
+> A bit string or bit vector of finite length. (See: bit, block cipher. Compare: byte, word.)
+>
+> Usage: An "N-bit block" contains N bits, which usually are numbered from left to right as 1, 2, 3, ..., N.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [bit](bit.md)
-- [block-cipher](block-cipher.md)
 - [byte](byte.md)
 - [word](word.md)
-- [sequence](sequence.md)
-- [reference](reference.md)
-- [bit-string](bit-string.md)
-- [encryption](encryption.md)
+- [block-cipher](block-cipher.md)

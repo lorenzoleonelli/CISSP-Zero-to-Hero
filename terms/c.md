@@ -2,12 +2,11 @@
 term: C
 slug: c
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-20), ciphertext.
+summary: Ciphertext
+summary_source: NIST CSRC (NIST SP 800-20)
 aliases: []
 related_terms:
 - ciphertext
-- randomized-message
-- hashing
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -51,5 +50,3 @@ sources:
 
 ## Related Terms
 - [ciphertext](ciphertext.md)
-- [randomized-message](randomized-message.md)
-- [hashing](hashing.md)

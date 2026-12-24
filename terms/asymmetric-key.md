@@ -2,15 +2,14 @@
 term: asymmetric key
 slug: asymmetric-key
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a cryptographic key
-  that is used in an asymmetric cryptographic algorithm. (See: asymmetric cryptography,
-  private key, public key.).'
+summary: 'A cryptographic key that is used in an asymmetric cryptographic algorithm.
+  (See: asymmetric cryptography, private key, public key.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - asymmetric-cryptography
 - private-key
 - public-key
-- reference
 - cryptographic-key
 - cryptographic-algorithm
 review_status: sourced_draft
@@ -29,6 +28,5 @@ sources:
 - [asymmetric-cryptography](asymmetric-cryptography.md)
 - [private-key](private-key.md)
 - [public-key](public-key.md)
-- [reference](reference.md)
 - [cryptographic-key](cryptographic-key.md)
 - [cryptographic-algorithm](cryptographic-algorithm.md)

@@ -2,13 +2,13 @@
 term: Stream component
 slug: stream-component
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2), a major element
-  of a data stream, such as an XCCDF benchmark or a set of OVAL definitions.
+summary: A major element of a data stream, such as an XCCDF benchmark or a set of
+  OVAL definitions.
+summary_source: NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2)
 aliases: []
 related_terms:
-- element
 - extensible-configuration-checklist-description-format-xccdf
-- benchmark
+- open-vulnerability-and-assessment-language-oval
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/stream_component
 
 ## Related Terms
-- [element](element.md)
 - [extensible-configuration-checklist-description-format-xccdf](extensible-configuration-checklist-description-format-xccdf.md)
-- [benchmark](benchmark.md)
+- [open-vulnerability-and-assessment-language-oval](open-vulnerability-and-assessment-language-oval.md)

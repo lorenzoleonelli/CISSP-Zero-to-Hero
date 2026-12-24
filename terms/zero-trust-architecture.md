@@ -2,25 +2,15 @@
 term: Zero Trust Architecture
 slug: zero-trust-architecture
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1), a security model, a set of
-  system design principles, and a coordinated cybersecurity and system management
-  strategy based on an acknowledgement that threats exist both inside and outside
-  traditional network boundaries. The zero trust security model eliminates implicit
-  trust in any one element, component, node, or service and instead requires continuous
-  verification of the operational picture via real-time information from multiple
-  sources to determine access and other system responses. Per Huntress, a Zero Trust
-  Architecture refers to the way network devices and services are structured to enable
-  a Zero Trust security model.
-aliases: []
+summary: A security model, a set of system design principles, and a coordinated cybersecurity
+  and system management strategy based on an acknowledgement that threats exist both
+  inside and outside traditional network boundaries.
+summary_source: NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1)
+aliases:
+- ZTA
 related_terms:
 - security-model
-- backup
-- design
 - cybersecurity
-- network
-- zero-trust-security
-- model
-- metadata-implicit
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -50,10 +40,4 @@ sources:
 
 ## Related Terms
 - [security-model](security-model.md)
-- [backup](backup.md)
-- [design](design.md)
 - [cybersecurity](cybersecurity.md)
-- [network](network.md)
-- [zero-trust-security](zero-trust-security.md)
-- [model](model.md)
-- [metadata-implicit](metadata-implicit.md)

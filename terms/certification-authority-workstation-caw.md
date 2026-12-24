@@ -2,15 +2,14 @@
 term: certification authority workstation (CAW)
 slug: certification-authority-workstation-caw
 manual_locked: false
-summary: Per IETF RFC 4949 (Normative / Defined term), a computer system that enables
-  a CA to issue digital certificates and supports other certificate management functions
-  as required.
+summary: A computer system that enables a CA to issue digital certificates and supports
+  other certificate management functions as required.
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases:
 - certification authority workstation
 - CAW
 related_terms:
 - computer-system
-- issue
 - certificate-management
 review_status: sourced_draft
 review_reasons: []
@@ -26,5 +25,4 @@ sources:
 
 ## Related Terms
 - [computer-system](computer-system.md)
-- [issue](issue.md)
 - [certificate-management](certificate-management.md)

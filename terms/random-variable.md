@@ -2,14 +2,13 @@
 term: Random Variable
 slug: random-variable
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-22 Rev. 1a), random variables differ from the
-  usual deterministic variables (of science and engineering) in that random variables
-  allow the systematic distributional assignment of probability values to each possible
-  outcome.
+summary: Random variables differ from the usual deterministic variables (of science
+  and engineering) in that random variables allow the systematic distributional assignment
+  of probability values to each possible outcome.
+summary_source: NIST CSRC (NIST SP 800-22 Rev. 1a)
 aliases: []
 related_terms:
 - random
-- outcome
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,4 +23,3 @@ sources:
 
 ## Related Terms
 - [random](random.md)
-- [outcome](outcome.md)

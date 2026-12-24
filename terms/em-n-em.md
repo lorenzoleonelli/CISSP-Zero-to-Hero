@@ -2,17 +2,10 @@
 term: <em>N</em>
 slug: em-n-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-22 Rev. 1a), the number of M-bit blocks to be
-  tested.
+summary: The number of M-bit blocks to be tested.
+summary_source: NIST CSRC (NIST SP 800-22 Rev. 1a)
 aliases: []
-related_terms:
-- nonce
-- keying-material
-- plaintext
-- message
-- octet-length
-- modulus
-- hash-function
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -81,12 +74,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-208)
 > "The number of bytes in the output of a hash function."
 > Link: https://csrc.nist.gov/glossary/term/n_lowercase
-
-## Related Terms
-- [nonce](nonce.md)
-- [keying-material](keying-material.md)
-- [plaintext](plaintext.md)
-- [message](message.md)
-- [octet-length](octet-length.md)
-- [modulus](modulus.md)
-- [hash-function](hash-function.md)

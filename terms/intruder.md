@@ -2,19 +2,18 @@
 term: intruder
 slug: intruder
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), an entity that gains
-  or attempts to gain access to a system or system resource without having authorization
-  to do so. (See: intrusion. Compare: adversary, cracker, hacker.).'
+summary: 'An entity that gains or attempts to gain access to a system or system resource
+  without having authorization to do so. (See: intrusion. Compare: adversary, cracker,
+  hacker.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - intrusion
 - adversary
 - cracker
 - hacker
-- reference
-- entity
-- access
-- backup
+- system-resource
+- authorization
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -32,7 +31,5 @@ sources:
 - [adversary](adversary.md)
 - [cracker](cracker.md)
 - [hacker](hacker.md)
-- [reference](reference.md)
-- [entity](entity.md)
-- [access](access.md)
-- [backup](backup.md)
+- [system-resource](system-resource.md)
+- [authorization](authorization.md)

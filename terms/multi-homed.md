@@ -2,11 +2,12 @@
 term: Multi-Homed
 slug: multi-homed
 manual_locked: false
-summary: Per SANS, you are "multi-homed" if your network is directly connected to
-  two or more ISP's.
+summary: You are "multi-homed" if your network is directly connected to two or more
+  ISP's.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
-- network
+- identity-service-provider-isp
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,4 +21,4 @@ sources:
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms
-- [network](network.md)
+- [identity-service-provider-isp](identity-service-provider-isp.md)

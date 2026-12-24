@@ -2,11 +2,10 @@
 term: Surge Protector
 slug: surge-protector
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7621 Rev. 1), a device designed to protect electrical
-  devices from voltage spikes or dips.
+summary: A device designed to protect electrical devices from voltage spikes or dips.
+summary_source: NIST CSRC (NISTIR 7621 Rev. 1)
 aliases: []
-related_terms:
-- device
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 7621 Rev. 1)
 > "A device designed to protect electrical devices from voltage spikes or dips."
 > Link: https://csrc.nist.gov/glossary/term/surge_protector
-
-## Related Terms
-- [device](device.md)

@@ -2,15 +2,12 @@
 term: Glitching
 slug: glitching
 manual_locked: false
-summary: Per Huntress, glitching is disrupting a device’s hardware in carefully targeted
-  ways to force the device to behave unexpectedly, potentially bypassing its security
-  measures.
+summary: Glitching is disrupting a device’s hardware in carefully targeted ways to
+  force the device to behave unexpectedly, potentially bypassing its security measures.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
-- device
 - hardware
-- negative-control-security
-- measures
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +21,4 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [device](device.md)
 - [hardware](hardware.md)
-- [negative-control-security](negative-control-security.md)
-- [measures](measures.md)

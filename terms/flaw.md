@@ -2,23 +2,12 @@
 term: flaw
 slug: flaw
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-160v1r1), imperfection or defect. Per IETF RFC
-  4949, 1. (I) An error in the design, implementation, or operation of an information
-  system. A flaw may result in a vulnerability. (Compare: vulnerability.) 2. (D) "An
-  error of commission, omission, or oversight in a system that allows protection mechanisms
-  to be bypassed." [NCSSG] (Compare: vulnerability. See: brain-damaged.) Deprecated
-  Definition: IDOCs SHOULD NOT use this term with definition 2; not every flaw is
-  a vulnerability.'
+summary: Imperfection or defect.
+summary_source: NIST CSRC (NIST SP 800-160v1r1)
 aliases: []
 related_terms:
 - vulnerability
 - brain-damaged
-- defect
-- error
-- design
-- implementation
-- operation
-- information-system
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -36,15 +25,13 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/flaw
 
 ### IETF RFC 4949 — IETF RFC 4949
-> "1. (I) An error in the design, implementation, or operation of an information system. A flaw may result in a vulnerability. (Compare: vulnerability.) 2. (D) "An error of commission, omission, or oversight in a system that allows protection mechanisms to be bypassed." [NCSSG] (Compare: vulnerability. See: brain-damaged.) Deprecated Definition: IDOCs SHOULD NOT use this term with definition 2; not every flaw is a vulnerability."
+> 1. (I) An error in the design, implementation, or operation of an information system. A flaw may result in a vulnerability. (Compare: vulnerability.)
+>
+> 2. (D) "An error of commission, omission, or oversight in a system that allows protection mechanisms to be bypassed." [NCSSG] (Compare: vulnerability. See: brain-damaged.)
+>
+> Deprecated Definition: IDOCs SHOULD NOT use this term with definition 2; not every flaw is a vulnerability.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [vulnerability](vulnerability.md)
 - [brain-damaged](brain-damaged.md)
-- [defect](defect.md)
-- [error](error.md)
-- [design](design.md)
-- [implementation](implementation.md)
-- [operation](operation.md)
-- [information-system](information-system.md)

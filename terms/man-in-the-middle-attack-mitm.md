@@ -2,20 +2,11 @@
 term: Man-in-the-Middle Attack (MitM)
 slug: man-in-the-middle-attack-mitm
 manual_locked: false
-summary: 'Per SANS, a man-in-the-middle attack is a type of cyber attack in which
-  the attacker secretly intercepts and relays messages between two parties who believe
-  they are communicating directly with each other. The attack is a type of eavesdropping
-  in which the attacker intercepts and then controls the entire conversation. Per
-  IETF RFC 4949 (Informational / Cross-reference), a form of active wiretapping attack
-  in which the attacker intercepts and selectively modifies communicated data to masquerade
-  as one or more of the entities involved in a communication association. (See: hijack
-  attack, piggyback attack.) Tutorial: For example, suppose Alice and Bob try to establish
-  a session key by using the Diffie-Hellman-Merkle algorithm without data origin authentication
-  service. A "man in the middle" could (a) block direct communication between Alice
-  and Bob and then (b) masquerade as Alice sending data to Bob, (c) masquerade as
-  Bob sending data to Alice, (d) establish separate session keys with each of them,
-  and (e) function as a clandestine proxy server between them to capture or modify
-  sensitive information that Alice and Bob think they are sending only to each other.'
+summary: A man-in-the-middle attack is a type of cyber attack in which the attacker
+  secretly intercepts and relays messages between two parties who believe they are
+  communicating directly with each other. The attack is a type of eavesdropping in
+  which the attacker intercepts and then controls the entire conversation.
+summary_source: SANS Glossary
 aliases:
 - Man-in-the-Middle Attack
 - MitM
@@ -24,12 +15,9 @@ aliases:
 related_terms:
 - hijack-attack
 - piggyback-attack
-- cyber-attack
+- computer-network-attack-cna
 - attacker
-- attack
 - eavesdropping
-- controls
-- conversation
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -61,15 +49,14 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/mitm
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "A form of active wiretapping attack in which the attacker intercepts and selectively modifies communicated data to masquerade as one or more of the entities involved in a communication association. (See: hijack attack, piggyback attack.) Tutorial: For example, suppose Alice and Bob try to establish a session key by using the Diffie-Hellman-Merkle algorithm without data origin authentication service. A "man in the middle" could (a) block direct communication between Alice and Bob and then (b) masquerade as Alice sending data to Bob, (c) masquerade as Bob sending data to Alice, (d) establish separate session keys with each of them, and (e) function as a clandestine proxy server between them to capture or modify sensitive information that Alice and Bob think they are sending only to each other."
+> A form of active wiretapping attack in which the attacker intercepts and selectively modifies communicated data to masquerade as one or more of the entities involved in a communication association. (See: hijack attack, piggyback attack.)
+>
+> Tutorial: For example, suppose Alice and Bob try to establish a session key by using the Diffie-Hellman-Merkle algorithm without data origin authentication service. A "man in the middle" could (a) block direct communication between Alice and Bob and then (b) masquerade as Alice sending data to Bob, (c) masquerade as Bob sending data to Alice, (d) establish separate session keys with each of them, and (e) function as a clandestine proxy server between them to capture or modify sensitive information that Alice and Bob think they are sending only to each other.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [hijack-attack](hijack-attack.md)
 - [piggyback-attack](piggyback-attack.md)
-- [cyber-attack](cyber-attack.md)
+- [computer-network-attack-cna](computer-network-attack-cna.md)
 - [attacker](attacker.md)
-- [attack](attack.md)
 - [eavesdropping](eavesdropping.md)
-- [controls](controls.md)
-- [conversation](conversation.md)

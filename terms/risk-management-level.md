@@ -2,17 +2,13 @@
 term: risk management level
 slug: risk-management-level
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-137A), one of three organizational levels defined
-  in NIST SP 800-39: Level 1 (organizational level), Level 2 (mission/business process
-  level), or Level 3(system level).'
+summary: 'One of three organizational levels defined in NIST SP 800-39: Level 1 (organizational
+  level), Level 2 (mission/business process level), or Level 3(system level).'
+summary_source: NIST CSRC (NIST SP 800-137A)
 aliases: []
 related_terms:
-- level-1
-- level-2
 - mission
-- process
-- level-3
-- backup
+- national-institute-of-standards-and-technology-nist
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,9 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/risk_management_level
 
 ## Related Terms
-- [level-1](level-1.md)
-- [level-2](level-2.md)
 - [mission](mission.md)
-- [process](process.md)
-- [level-3](level-3.md)
-- [backup](backup.md)
+- [national-institute-of-standards-and-technology-nist](national-institute-of-standards-and-technology-nist.md)

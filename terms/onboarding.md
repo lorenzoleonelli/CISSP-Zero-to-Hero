@@ -2,16 +2,13 @@
 term: Onboarding
 slug: onboarding
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-15B), the process by which a device obtains the
-  credentials (e.g., network SSID and password) that it needs in order to gain access
-  to a wired or wireless network.
+summary: The process by which a device obtains the credentials (e.g., network SSID
+  and password) that it needs in order to gain access to a wired or wireless network.
+summary_source: NIST CSRC (NIST SP 1800-15B)
 aliases: []
 related_terms:
-- process
-- device
-- network
 - password
-- access
+- ssid
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,8 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/onboarding
 
 ## Related Terms
-- [process](process.md)
-- [device](device.md)
-- [network](network.md)
 - [password](password.md)
-- [access](access.md)
+- [ssid](ssid.md)

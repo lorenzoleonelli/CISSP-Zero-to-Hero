@@ -2,17 +2,14 @@
 term: security fault analysis
 slug: security-fault-analysis
 manual_locked: false
-summary: Per IETF RFC 4949 (Informational / Cross-reference), a security analysis,
-  usually performed on hardware at the level of gate logic, gate-by-gate, to determine
-  the security properties of a device when a hardware fault is encountered.
+summary: A security analysis, usually performed on hardware at the level of gate logic,
+  gate-by-gate, to determine the security properties of a device when a hardware fault
+  is encountered.
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
-- reference
-- negative-control-security
-- analysis
 - hardware
 - security-properties
-- device
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,9 +23,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [reference](reference.md)
-- [negative-control-security](negative-control-security.md)
-- [analysis](analysis.md)
 - [hardware](hardware.md)
 - [security-properties](security-properties.md)
-- [device](device.md)

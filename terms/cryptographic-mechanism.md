@@ -2,20 +2,21 @@
 term: Cryptographic mechanism
 slug: cryptographic-mechanism
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-57 Part 2 Rev.1), an element of a cryptographic
-  application, process, module or device that provides a cryptographic service, such
-  as confidentiality, integrity, source authentication, and access control (e.g.,
-  encryption and decryption, and digital signature generation and verification).
+summary: An element of a cryptographic application, process, module or device that
+  provides a cryptographic service, such as confidentiality, integrity, source authentication,
+  and access control (e.g., encryption and decryption, and digital signature generation
+  and verification).
+summary_source: NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
 aliases: []
 related_terms:
-- element
 - cryptographic-application
-- process
-- module
-- device
+- cryptographic-module
 - cryptographic-service
 - confidentiality
 - integrity
+- source-authentication
+- ac
+- encryption
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -29,11 +30,11 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_mechanism
 
 ## Related Terms
-- [element](element.md)
 - [cryptographic-application](cryptographic-application.md)
-- [process](process.md)
-- [module](module.md)
-- [device](device.md)
+- [cryptographic-module](cryptographic-module.md)
 - [cryptographic-service](cryptographic-service.md)
 - [confidentiality](confidentiality.md)
 - [integrity](integrity.md)
+- [source-authentication](source-authentication.md)
+- [ac](ac.md)
+- [encryption](encryption.md)

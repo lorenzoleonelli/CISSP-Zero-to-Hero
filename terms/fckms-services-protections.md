@@ -2,8 +2,9 @@
 term: FCKMS services (protections)
 slug: fckms-services-protections
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), protections provided to data, such as data
-  integrity authentication, confidentiality, and source authentication.
+summary: Protections provided to data, such as data integrity authentication, confidentiality,
+  and source authentication.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases:
 - FCKMS services
 - protections

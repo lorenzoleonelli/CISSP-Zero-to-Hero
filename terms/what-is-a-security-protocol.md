@@ -2,18 +2,17 @@
 term: What is a Security Protocol?
 slug: what-is-a-security-protocol
 manual_locked: false
-summary: Per Huntress, security protocols are critical for maintaining the confidentiality
-  and integrity of sensitive data. They dictate how data is transmitted over networks
-  securely, protecting it from unauthorized access and cyber threats.
+summary: Security protocols are critical for maintaining the confidentiality and integrity
+  of sensitive data. They dictate how data is transmitted over networks securely,
+  protecting it from unauthorized access and cyber threats.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
-- negative-control-security
 - critical
 - confidentiality
 - integrity
 - sensitive
 - unauthorized-access
-- cyber
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,10 +26,8 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
 - [critical](critical.md)
 - [confidentiality](confidentiality.md)
 - [integrity](integrity.md)
 - [sensitive](sensitive.md)
 - [unauthorized-access](unauthorized-access.md)
-- [cyber](cyber.md)

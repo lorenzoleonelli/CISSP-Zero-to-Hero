@@ -2,21 +2,21 @@
 term: trusted distribution
 slug: trusted-distribution
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), /COMPUSEC/ "A trusted
-  method for distributing the TCB hardware, software, and firmware components, both
-  originals and updates, that provides methods for protecting the TCB from modification
-  during distribution and for detection of any changes to the TCB that may occur."
-  [NCS04] (See: code signing, configuration control.).'
+summary: '/COMPUSEC/ "A trusted method for distributing the TCB hardware, software,
+  and firmware components, both originals and updates, that provides methods for protecting
+  the TCB from modification during distribution and for detection of any changes to
+  the TCB that may occur." [NCS04] (See: code signing, configuration…'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - code-signing
 - configuration-control
-- reference
-- compusec
 - trusted
 - hardware
-- software
 - firmware
+- detection
+- compusec
+- tcb
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -32,9 +32,9 @@ sources:
 ## Related Terms
 - [code-signing](code-signing.md)
 - [configuration-control](configuration-control.md)
-- [reference](reference.md)
-- [compusec](compusec.md)
 - [trusted](trusted.md)
 - [hardware](hardware.md)
-- [software](software.md)
 - [firmware](firmware.md)
+- [detection](detection.md)
+- [compusec](compusec.md)
+- [tcb](tcb.md)

@@ -2,15 +2,14 @@
 term: FCKMS Component (Component)
 slug: fckms-component-component
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-152), any hardware, software, or firmware that
-  is used to implement an FCKMS. Per IETF RFC 4949, see: system component.'
+summary: Any hardware, software, or firmware that is used to implement an FCKMS.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases:
 - FCKMS Component
 - Component
 related_terms:
 - system-component
 - hardware
-- software
 - firmware
 - fckms
 review_status: needs_review
@@ -36,6 +35,5 @@ sources:
 ## Related Terms
 - [system-component](system-component.md)
 - [hardware](hardware.md)
-- [software](software.md)
 - [firmware](firmware.md)
 - [fckms](fckms.md)

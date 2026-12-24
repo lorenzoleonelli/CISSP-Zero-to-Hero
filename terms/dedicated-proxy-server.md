@@ -2,8 +2,9 @@
 term: Dedicated Proxy Server
 slug: dedicated-proxy-server
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-41 Rev. 1), a form of proxy server that has much
-  more limited firewalling capabilities than an application-proxy gateway.
+summary: A form of proxy server that has much more limited firewalling capabilities
+  than an application-proxy gateway.
+summary_source: NIST CSRC (NIST SP 800-41 Rev. 1)
 aliases: []
 related_terms:
 - proxy-server

@@ -2,18 +2,15 @@
 term: National Resource Directory (NRD)
 slug: national-resource-directory-nrd
 manual_locked: false
-summary: Per CISA, a free, vetted online web portal and directory that connects service
-  members, veterans, wounded warriors, their families, and caregivers to thousands
-  of national, state, and local support programs and services.
+summary: A free, vetted online web portal and directory that connects service members,
+  veterans, wounded warriors, their families, and caregivers to thousands of national,
+  state, and local support programs and services.
+summary_source: CISA Glossary
 aliases:
 - National Resource Directory
 - NRD
 related_terms:
 - web-portal
-- directory
-- service
-- state
-- support
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,7 +25,3 @@ sources:
 
 ## Related Terms
 - [web-portal](web-portal.md)
-- [directory](directory.md)
-- [service](service.md)
-- [state](state.md)
-- [support](support.md)

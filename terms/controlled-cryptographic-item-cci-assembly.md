@@ -2,20 +2,16 @@
 term: controlled cryptographic item (CCI) assembly
 slug: controlled-cryptographic-item-cci-assembly
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015), a device approved by the National Security
-  Agency (NSA) as a controlled cryptographic item, that embodies a cryptographic logic
-  or other cryptographic design, and performs the entire COMSEC function, but is dependent
-  upon the host equipment to operate.
-aliases: []
+summary: A device approved by the National Security Agency (NSA) as a controlled cryptographic
+  item, that embodies a cryptographic logic or other cryptographic design, and performs
+  the entire COMSEC function, but is dependent upon the host equipment to operate.
+summary_source: NIST CSRC (CNSSI 4009-2015)
+aliases:
+- controlled cryptographic item (CCI) component
 related_terms:
-- device
-- approved
 - national-security-agency-nsa
 - cci
-- cryptographic
-- design
 - administrative-incident-comsec
-- communicate-p-function
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -37,11 +33,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/controlled_cryptographic_item_assembly
 
 ## Related Terms
-- [device](device.md)
-- [approved](approved.md)
 - [national-security-agency-nsa](national-security-agency-nsa.md)
 - [cci](cci.md)
-- [cryptographic](cryptographic.md)
-- [design](design.md)
 - [administrative-incident-comsec](administrative-incident-comsec.md)
-- [communicate-p-function](communicate-p-function.md)

@@ -2,8 +2,9 @@
 term: Standard ACLs (Cisco)
 slug: standard-acls-cisco
 manual_locked: false
-summary: Per SANS, standard ACLs on Cisco routers make packet filtering decisions
-  based on Source IP address only.
+summary: Standard ACLs on Cisco routers make packet filtering decisions based on Source
+  IP address only.
+summary_source: SANS Glossary
 aliases:
 - Standard ACLs
 - Cisco

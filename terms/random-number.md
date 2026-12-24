@@ -2,21 +2,17 @@
 term: Random Number
 slug: random-number
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-107 Rev. 1), a value in a set of numbers that
-  has an equal probability of being selected from the total population of possibilities
-  and, in that sense, is unpredictable. A random number is an instance of an unbiased
-  random variable, that is, the output produced by a uniformly distributed random
-  process. Random numbers may, e.g., be obtained by converting suitable stings of
-  random bits (see [NIST SP 800-90A], Appendix B.5 for details).
-aliases: []
+summary: A value in a set of numbers that has an equal probability of being selected
+  from the total population of possibilities and, in that sense, is unpredictable.
+  A random number is an instance of an unbiased random variable, that is, the output
+  produced by a uniformly distributed random process.
+summary_source: NIST CSRC (NIST SP 800-107 Rev. 1)
+aliases:
+- Rand
 related_terms:
-- value
-- unpredictable
-- unbiased
+- rand
 - random-variable
 - random
-- process
-- recommendation
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -38,10 +34,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/random_number
 
 ## Related Terms
-- [value](value.md)
-- [unpredictable](unpredictable.md)
-- [unbiased](unbiased.md)
+- [rand](rand.md)
 - [random-variable](random-variable.md)
 - [random](random.md)
-- [process](process.md)
-- [recommendation](recommendation.md)

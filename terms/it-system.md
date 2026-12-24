@@ -2,21 +2,13 @@
 term: IT System
 slug: it-system
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-12 Rev. 1), any organized assembly of resources
-  and procedures united and regulated by interaction or interdependence to accomplish
-  a set of specific functions. Note: Systems also include specialized systems such
-  as industrial/process controls systems, telephone switching and private branch exchange
-  (PBX) systems, and environmental control systems.'
-aliases: []
+summary: Any organized assembly of resources and procedures united and regulated by
+  interaction or interdependence to accomplish a set of specific functions.
+summary_source: NIST CSRC (NIST SP 800-12 Rev. 1)
+aliases:
+- System
 related_terms:
-- assembly
-- specific
-- process
-- controls
-- collection
-- communications
-- support
-- fckms-component-component
+- information-system
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -96,11 +88,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/it_system
 
 ## Related Terms
-- [assembly](assembly.md)
-- [specific](specific.md)
-- [process](process.md)
-- [controls](controls.md)
-- [collection](collection.md)
-- [communications](communications.md)
-- [support](support.md)
-- [fckms-component-component](fckms-component-component.md)
+- [information-system](information-system.md)

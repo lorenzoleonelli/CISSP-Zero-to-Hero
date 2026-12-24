@@ -2,17 +2,14 @@
 term: Mondex
 slug: mondex
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Other / Non-security term), a smartcard-based electronic
-  money system that incorporates cryptography and can be used to make payments via
-  the Internet. (See: IOTP.).'
+summary: 'A smartcard-based electronic money system that incorporates cryptography
+  and can be used to make payments via the Internet. (See: IOTP.)'
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases: []
 related_terms:
 - internet-open-trading-protocol-iotp
-- negative-control-security
 - smartcard
-- backup
 - cryptography
-- internet
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,8 +24,5 @@ sources:
 
 ## Related Terms
 - [internet-open-trading-protocol-iotp](internet-open-trading-protocol-iotp.md)
-- [negative-control-security](negative-control-security.md)
 - [smartcard](smartcard.md)
-- [backup](backup.md)
 - [cryptography](cryptography.md)
-- [internet](internet.md)

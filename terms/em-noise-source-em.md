@@ -2,15 +2,13 @@
 term: <em>Noise source</em>
 slug: em-noise-source-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-90B), the component of an entropy source that
-  contains the non-deterministic, entropy-producing activity (e.g., thermal noise
-  or hard drive seek times).
+summary: The component of an entropy source that contains the non-deterministic, entropy-producing
+  activity (e.g., thermal noise or hard drive seek times).
+summary_source: NIST CSRC (NIST SP 800-90B)
 aliases: []
 related_terms:
-- fckms-component-component
 - entropy-source
 - entropy
-- activity
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/noise_source
 
 ## Related Terms
-- [fckms-component-component](fckms-component-component.md)
 - [entropy-source](entropy-source.md)
 - [entropy](entropy.md)
-- [activity](activity.md)

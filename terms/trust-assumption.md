@@ -2,14 +2,11 @@
 term: trust assumption
 slug: trust-assumption
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-226), an assumption that characterizes how one
-  expects a specific party to behave when given access to sensitive data.
+summary: An assumption that characterizes how one expects a specific party to behave
+  when given access to sensitive data.
+summary_source: NIST CSRC (NIST SP 800-226)
 aliases: []
 related_terms:
-- assumption
-- specific
-- party
-- access
 - sensitive
 review_status: sourced_draft
 review_reasons: []
@@ -24,8 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/trust_assumption
 
 ## Related Terms
-- [assumption](assumption.md)
-- [specific](specific.md)
-- [party](party.md)
-- [access](access.md)
 - [sensitive](sensitive.md)

@@ -2,16 +2,17 @@
 term: Dangling Markup
 slug: dangling-markup
 manual_locked: false
-summary: Per Huntress, dangling markup refers to unclosed or partially completed HTML
-  tags within a web page’s code. Cyberattackers exploit this vulnerability to inject
-  malicious code into a site, often exposing sensitive data or enabling unauthorized
-  actions.
+summary: Dangling markup refers to unclosed or partially completed HTML tags within
+  a web page’s code. Cyberattackers exploit this vulnerability to inject malicious
+  code into a site, often exposing sensitive data or enabling unauthorized actions.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - exploit
 - vulnerability
 - malicious-code
 - sensitive
+- hypertext-markup-language-html
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -29,3 +30,4 @@ sources:
 - [vulnerability](vulnerability.md)
 - [malicious-code](malicious-code.md)
 - [sensitive](sensitive.md)
+- [hypertext-markup-language-html](hypertext-markup-language-html.md)

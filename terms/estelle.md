@@ -2,12 +2,13 @@
 term: Estelle
 slug: estelle
 manual_locked: false
-summary: Per IETF RFC 4949 (Normative / Defined term), a language (ISO 9074-1989)
-  for formal specification of computer network protocols.
+summary: A language (ISO 9074-1989) for formal specification of computer network protocols.
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - formal-specification
 - computer-network
+- information-security-officer
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,3 +24,4 @@ sources:
 ## Related Terms
 - [formal-specification](formal-specification.md)
 - [computer-network](computer-network.md)
+- [information-security-officer](information-security-officer.md)

@@ -2,8 +2,9 @@
 term: Copy (data)
 slug: copy-data
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), to replicate data in another location while
-  maintaining it in its original location.
+summary: To replicate data in another location while maintaining it in its original
+  location.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases:
 - Copy
 - data

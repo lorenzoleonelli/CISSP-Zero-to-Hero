@@ -2,13 +2,8 @@
 term: Authentication Information
 slug: authentication-information
 manual_locked: false
-summary: 'Per NIST CSRC (NISTIR 5153), information used to establish the validity
-  of a claimed identity. Per IETF RFC 4949 (Informational / Cross-reference), information
-  used to verify an identity claimed by or for an entity. (See: authentication, credential,
-  user. Compare: identification information.) Tutorial: Authentication information
-  may exist as, or be derived from, one of the following: (a) Something the entity
-  knows (see: password); (b) something the entity possesses (see: token); (c) something
-  the entity is (see: biometric authentication).'
+summary: Information used to establish the validity of a claimed identity.
+summary_source: NIST CSRC (NISTIR 5153)
 aliases: []
 related_terms:
 - authentication
@@ -18,7 +13,7 @@ related_terms:
 - password
 - token
 - biometric-authentication
-- information
+- identity
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -36,7 +31,9 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/authentication_information
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "Information used to verify an identity claimed by or for an entity. (See: authentication, credential, user. Compare: identification information.) Tutorial: Authentication information may exist as, or be derived from, one of the following: (a) Something the entity knows (see: password); (b) something the entity possesses (see: token); (c) something the entity is (see: biometric authentication)."
+> Information used to verify an identity claimed by or for an entity. (See: authentication, credential, user. Compare: identification information.)
+>
+> Tutorial: Authentication information may exist as, or be derived from, one of the following: (a) Something the entity knows (see: password); (b) something the entity possesses (see: token); (c) something the entity is (see: biometric authentication).
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
@@ -47,4 +44,4 @@ sources:
 - [password](password.md)
 - [token](token.md)
 - [biometric-authentication](biometric-authentication.md)
-- [information](information.md)
+- [identity](identity.md)

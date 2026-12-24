@@ -2,8 +2,9 @@
 term: Routing Loop
 slug: routing-loop
 manual_locked: false
-summary: Per SANS, a routing loop is where two or more poorly configured routers repeatedly
+summary: A routing loop is where two or more poorly configured routers repeatedly
   exchange the same packet over and over.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - packet

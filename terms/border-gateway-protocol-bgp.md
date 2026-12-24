@@ -2,21 +2,16 @@
 term: Border Gateway Protocol (BGP)
 slug: border-gateway-protocol-bgp
 manual_locked: false
-summary: Per SANS, an inter-autonomous system routing protocol. BGP is used to exchange
-  routing information for the Internet and is the protocol used between Internet service
-  providers (ISP). Per NIST CSRC (NIST TN 2060), the Border Gateway Protocol is a
-  protocol designed by the Internet Engineering Task Force (IETF) to exchange routing
-  information between autonomous systems.
+summary: An inter-autonomous system routing protocol. BGP is used to exchange routing
+  information for the Internet and is the protocol used between Internet service providers
+  (ISP).
+summary_source: SANS Glossary
 aliases:
 - Border Gateway Protocol
 - BGP
 related_terms:
-- autonomous-system
-- protocol
-- information
-- internet
-- service
-- internet-engineering-task-force-ietf
+- as
+- identity-service-provider-isp
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -38,9 +33,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/bgp
 
 ## Related Terms
-- [autonomous-system](autonomous-system.md)
-- [protocol](protocol.md)
-- [information](information.md)
-- [internet](internet.md)
-- [service](service.md)
-- [internet-engineering-task-force-ietf](internet-engineering-task-force-ietf.md)
+- [as](as.md)
+- [identity-service-provider-isp](identity-service-provider-isp.md)

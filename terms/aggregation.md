@@ -2,20 +2,14 @@
 term: Aggregation
 slug: aggregation
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-92), see “Event Aggregation”. Per IETF RFC 4949
-  (Informational / Cross-reference), a circumstance in which a collection of information
-  items is required to be classified at a higher security level than any of the items
-  is classified individually. (See: classification.).'
-aliases: []
+summary: The consolidation of similar log entries into a single entry containing a
+  count of the number of occurrences of the event.
+summary_source: NIST CSRC (NIST SP 800-92)
+aliases:
+- Event Aggregation
 related_terms:
-- classification
 - event-aggregation
-- reference
-- collection
-- information
-- classified
-- security-level
-- event
+- classification
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -51,11 +45,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [classification](classification.md)
 - [event-aggregation](event-aggregation.md)
-- [reference](reference.md)
-- [collection](collection.md)
-- [information](information.md)
-- [classified](classified.md)
-- [security-level](security-level.md)
-- [event](event.md)
+- [classification](classification.md)

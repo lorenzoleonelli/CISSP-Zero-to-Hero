@@ -2,13 +2,12 @@
 term: jailbreak
 slug: jailbreak
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), a direct prompting attack intended to
-  circumvent restrictions placed on model outputs, such as circumventing refusal behaviour
-  to enable misuse.
+summary: A direct prompting attack intended to circumvent restrictions placed on model
+  outputs, such as circumventing refusal behaviour to enable misuse.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
 - direct-prompting-attack
-- model
 - behaviour
 - misuse
 review_status: sourced_draft
@@ -25,6 +24,5 @@ sources:
 
 ## Related Terms
 - [direct-prompting-attack](direct-prompting-attack.md)
-- [model](model.md)
 - [behaviour](behaviour.md)
 - [misuse](misuse.md)

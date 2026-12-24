@@ -2,8 +2,8 @@
 term: Anything as a service (XaaS)
 slug: anything-as-a-service-xaas
 manual_locked: false
-summary: Per CISA, a general category of services related to cloud computing and remote
-  access.
+summary: A general category of services related to cloud computing and remote access.
+summary_source: CISA Glossary
 aliases:
 - Anything as a service
 - XaaS

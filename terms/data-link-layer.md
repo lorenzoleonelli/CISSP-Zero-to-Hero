@@ -2,15 +2,14 @@
 term: Data Link Layer
 slug: data-link-layer
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-113), layer of the TCP/IP protocol stack that
-  handles communications on the physical network components such as Ethernet.
+summary: Layer of the TCP/IP protocol stack that handles communications on the physical
+  network components such as Ethernet.
+summary_source: NIST CSRC (NIST SP 800-113)
 aliases: []
 related_terms:
 - tcp-ip
-- protocol
-- communications
-- network
 - ethernet
+- transmission-control-protocol-tcp
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,7 +24,5 @@ sources:
 
 ## Related Terms
 - [tcp-ip](tcp-ip.md)
-- [protocol](protocol.md)
-- [communications](communications.md)
-- [network](network.md)
 - [ethernet](ethernet.md)
+- [transmission-control-protocol-tcp](transmission-control-protocol-tcp.md)

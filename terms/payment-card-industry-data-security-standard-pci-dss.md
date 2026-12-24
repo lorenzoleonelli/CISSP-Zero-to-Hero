@@ -2,20 +2,17 @@
 term: Payment Card Industry Data Security Standard (PCI-DSS)
 slug: payment-card-industry-data-security-standard-pci-dss
 manual_locked: false
-summary: Per Huntress, the Payment Card Industry Data Security Standard (PCI DSS)
-  is a globally recognized set of security protocols that protect credit card transactions
-  from theft and fraud. It was established in 2004 and is maintained by the Payment
-  Card Industry Security Standards Council (PCI SSC), which includes major financial
-  brands like Visa, Mastercard, and American Express.
+summary: The Payment Card Industry Data Security Standard (PCI DSS) is a globally
+  recognized set of security protocols that protect credit card transactions from
+  theft and fraud.
+summary_source: Huntress Cybersecurity 101
 aliases:
 - Payment Card Industry Data Security Standard
 - PCI-DSS
 related_terms:
 - payment-card-industry-data-security-standard
-- pci-dss
-- negative-control-security
-- theft
-- payment-card
+- pci
+- digital-signature-standard-dss
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,7 +27,5 @@ sources:
 
 ## Related Terms
 - [payment-card-industry-data-security-standard](payment-card-industry-data-security-standard.md)
-- [pci-dss](pci-dss.md)
-- [negative-control-security](negative-control-security.md)
-- [theft](theft.md)
-- [payment-card](payment-card.md)
+- [pci](pci.md)
+- [digital-signature-standard-dss](digital-signature-standard-dss.md)

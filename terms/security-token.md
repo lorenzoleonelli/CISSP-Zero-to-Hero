@@ -2,11 +2,15 @@
 term: security token
 slug: security-token
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), see: token.'
+summary: Something that the claimant possesses and controls (such as a key or password)
+  that is used to authenticate a claim. See cryptographic token.
+summary_source: 'via token: NIST CSRC (CNSSI 4009-2015)'
 aliases: []
 related_terms:
 - token
-- reference
+- password
+- authenticate
+- cryptographic-token
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,4 +25,6 @@ sources:
 
 ## Related Terms
 - [token](token.md)
-- [reference](reference.md)
+- [password](password.md)
+- [authenticate](authenticate.md)
+- [cryptographic-token](cryptographic-token.md)

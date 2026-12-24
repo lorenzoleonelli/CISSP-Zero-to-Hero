@@ -2,11 +2,10 @@
 term: cryptosystem
 slug: cryptosystem
 manual_locked: false
-summary: Per IETF RFC 4949 (Informational / Cross-reference), contraction of "cryptographic
-  system".
+summary: Contraction of "cryptographic system".
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
-- reference
 - cryptographic-system
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +20,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [reference](reference.md)
 - [cryptographic-system](cryptographic-system.md)

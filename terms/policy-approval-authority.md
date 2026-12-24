@@ -2,14 +2,14 @@
 term: policy approval authority
 slug: policy-approval-authority
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Deprecated usage), /PKI/ Synonym for "policy management
-  authority". [PAG] Deprecated Term: IDOCs SHOULD NOT use this term as synonym for
-  "policy management authority". The term suggests a limited, passive role that is
-  not typical of PMAs.'
+summary: '/PKI/ Synonym for "policy management authority". [PAG] Deprecated Term:
+  IDOCs SHOULD NOT use this term as synonym for "policy management authority". The
+  term suggests a limited, passive role that is not typical of PMAs.'
+summary_source: IETF RFC 4949 (Deprecated usage)
 aliases: []
 related_terms:
-- deprecated
 - pma
+- public-key-infrastructure-pki
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,9 +19,11 @@ sources:
 ---
 
 ### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
-> "/PKI/ Synonym for "policy management authority". [PAG] Deprecated Term: IDOCs SHOULD NOT use this term as synonym for "policy management authority". The term suggests a limited, passive role that is not typical of PMAs."
+> /PKI/ Synonym for "policy management authority". [PAG]
+>
+> Deprecated Term: IDOCs SHOULD NOT use this term as synonym for "policy management authority". The term suggests a limited, passive role that is not typical of PMAs.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [deprecated](deprecated.md)
 - [pma](pma.md)
+- [public-key-infrastructure-pki](public-key-infrastructure-pki.md)

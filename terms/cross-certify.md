@@ -2,9 +2,10 @@
 term: Cross-certify
 slug: cross-certify
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-175B Rev. 1), the establishment of a trust relationship
-  between two Certification Authorities (CAs) through the signing of each other's
-  public key in certificates; referred to as a “cross-certificate.”.
+summary: The establishment of a trust relationship between two Certification Authorities
+  (CAs) through the signing of each other's public key in certificates; referred to
+  as a “cross-certificate.”
+summary_source: NIST CSRC (NIST SP 800-175B Rev. 1)
 aliases: []
 related_terms:
 - trust-relationship

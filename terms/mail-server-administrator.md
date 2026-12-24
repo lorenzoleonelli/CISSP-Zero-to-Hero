@@ -2,16 +2,14 @@
 term: Mail Server Administrator
 slug: mail-server-administrator
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-45 Version 2), the mail server equivalent of a
-  system administrator. Mail server administrators are system architects responsible
-  for the overall design and implementation of mail servers.
+summary: The mail server equivalent of a system administrator. Mail server administrators
+  are system architects responsible for the overall design and implementation of mail
+  servers.
+summary_source: NIST CSRC (NIST SP 800-45 Version 2)
 aliases: []
 related_terms:
 - mail-server
-- backup
-- administrator
-- design
-- implementation
+- specialty-area-sa
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,7 +24,4 @@ sources:
 
 ## Related Terms
 - [mail-server](mail-server.md)
-- [backup](backup.md)
-- [administrator](administrator.md)
-- [design](design.md)
-- [implementation](implementation.md)
+- [specialty-area-sa](specialty-area-sa.md)

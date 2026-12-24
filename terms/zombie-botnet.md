@@ -2,13 +2,12 @@
 term: Zombie Botnet
 slug: zombie-botnet
 manual_locked: false
-summary: Per Huntress, a zombie botnet is a network of internet-connected devices,
-  such as computers, smartphones, or IoT devices, that have been infected with malware
-  and are secretly controlled by hackers.
+summary: A zombie botnet is a network of internet-connected devices, such as computers,
+  smartphones, or IoT devices, that have been infected with malware and are secretly
+  controlled by hackers
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
-- network
-- internet
 - malware
 review_status: sourced_draft
 review_reasons: []
@@ -23,6 +22,4 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [network](network.md)
-- [internet](internet.md)
 - [malware](malware.md)

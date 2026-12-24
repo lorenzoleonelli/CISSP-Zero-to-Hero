@@ -2,19 +2,13 @@
 term: OT
 slug: ot
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-10B), programmable systems or devices that interact
-  with the physical environment (or manage devices that interact with the physical
-  environment).
-aliases: []
-related_terms:
-- environment
-- range
-- monitoring
-- access-control
-- measurement
-- mechanisms
-- hardware
-- software
+summary: Programmable systems or devices that interact with the physical environment
+  (or manage devices that interact with the physical environment).
+summary_source: NIST CSRC (NIST SP 1800-10B)
+aliases:
+- operational technology
+- Operations Technology
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -63,13 +57,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8183, NISTIR 8183A Vol. 1, NISTIR 8183A Vol. 2, NISTIR 8183A Vol. 3, NISTIR 8183 Rev. 1)
 > "Hardware and software that detects or causes a change through the direct monitoring and/or control of physical devices, processes and events in the enterprise."
 > Link: https://csrc.nist.gov/glossary/term/ot
-
-## Related Terms
-- [environment](environment.md)
-- [range](range.md)
-- [monitoring](monitoring.md)
-- [access-control](access-control.md)
-- [measurement](measurement.md)
-- [mechanisms](mechanisms.md)
-- [hardware](hardware.md)
-- [software](software.md)

@@ -2,13 +2,13 @@
 term: non-fungible token
 slug: non-fungible-token
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8472), an owned, transferable, and indivisible data
-  record that is a digital representation of a physical or virtual linked asset. The
-  data record is created and managed by a smart contract on a blockchain.
-aliases: []
+summary: An owned, transferable, and indivisible data record that is a digital representation
+  of a physical or virtual linked asset. The data record is created and managed by
+  a smart contract on a blockchain.
+summary_source: NIST CSRC (NIST IR 8472)
+aliases:
+- NFT
 related_terms:
-- asset
-- contract
 - blockchain
 review_status: sourced_draft
 review_reasons: []
@@ -23,6 +23,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/non_fungible_token
 
 ## Related Terms
-- [asset](asset.md)
-- [contract](contract.md)
 - [blockchain](blockchain.md)

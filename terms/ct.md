@@ -2,18 +2,19 @@
 term: CT
 slug: ct
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C), a framework for publicly
-  logging the existence of Transport Layer Security (TLS) certificates as they are
-  issued or observed in a manner that allows anyone to audit CA activity and notice
-  the issuance of suspect certificates as well as to audit the certificate logs themselves.
-  (Experimental RFC 6962).
-aliases: []
+summary: A framework for publicly logging the existence of Transport Layer Security
+  (TLS) certificates as they are issued or observed in a manner that allows anyone
+  to audit CA activity and notice the issuance of suspect certificates as well as
+  to audit the certificate logs themselves. (Experimental RFC 6962)
+summary_source: NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C)
+aliases:
+- Certificate Transparency
+- Computed Tomography
 related_terms:
-- transport-layer-security-tls
-- audit-data
-- activity
-- issuance
+- secure-sockets-layer-ssl
 - certificate
+- transport-layer-security-tls
+- request-for-comment-rfc
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,8 +28,7 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/ct
 
 ## Related Terms
-- [transport-layer-security-tls](transport-layer-security-tls.md)
-- [audit-data](audit-data.md)
-- [activity](activity.md)
-- [issuance](issuance.md)
+- [secure-sockets-layer-ssl](secure-sockets-layer-ssl.md)
 - [certificate](certificate.md)
+- [transport-layer-security-tls](transport-layer-security-tls.md)
+- [request-for-comment-rfc](request-for-comment-rfc.md)

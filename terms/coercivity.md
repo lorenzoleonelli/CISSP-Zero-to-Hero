@@ -2,8 +2,9 @@
 term: coercivity
 slug: coercivity
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-88r2), a measure of the ability of a ferromagnetic
-  material to withstand an external magnetic field without becoming demagnetized.
+summary: A measure of the ability of a ferromagnetic material to withstand an external
+  magnetic field without becoming demagnetized.
+summary_source: NIST CSRC (NIST SP 800-88r2)
 aliases: []
 related_terms: []
 review_status: sourced_draft

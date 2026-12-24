@@ -2,11 +2,12 @@
 term: Echo Request
 slug: echo-request
 manual_locked: false
-summary: Per SANS, an echo request is an ICMP message sent to a machine to determine
-  if it is online and how long traffic takes to get to it.
+summary: An echo request is an ICMP message sent to a machine to determine if it is
+  online and how long traffic takes to get to it.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
-- message
+- internet-control-message-protocol-icmp
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,4 +21,4 @@ sources:
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms
-- [message](message.md)
+- [internet-control-message-protocol-icmp](internet-control-message-protocol-icmp.md)

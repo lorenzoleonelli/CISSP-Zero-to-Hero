@@ -2,15 +2,13 @@
 term: Network Segmentation
 slug: network-segmentation
 manual_locked: false
-summary: Per Huntress, network segmentation is the practice of dividing a computer
-  network into separate segments or zones to limit access to sensitive data and reduce
-  attack risks.
+summary: Network segmentation is the practice of dividing a computer network into
+  separate segments or zones to limit access to sensitive data and reduce attack risks.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - computer-network
-- access
 - sensitive
-- attack
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,6 +23,4 @@ sources:
 
 ## Related Terms
 - [computer-network](computer-network.md)
-- [access](access.md)
 - [sensitive](sensitive.md)
-- [attack](attack.md)

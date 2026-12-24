@@ -2,20 +2,17 @@
 term: security intrusion
 slug: security-intrusion
 manual_locked: false
-summary: Per IETF RFC 4949 (Informational / Cross-reference), a security event, or
-  a combination of multiple security events, that constitutes a security incident
-  in which an intruder gains, or attempts to gain, access to a system or system resource
-  without having authorization to do so.
+summary: A security event, or a combination of multiple security events, that constitutes
+  a security incident in which an intruder gains, or attempts to gain, access to a
+  system or system resource without having authorization to do so.
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
-- reference
 - security-event
-- negative-control-security
 - security-incident
 - intruder
-- access
-- backup
 - system-resource
+- authorization
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -29,11 +26,8 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [reference](reference.md)
 - [security-event](security-event.md)
-- [negative-control-security](negative-control-security.md)
 - [security-incident](security-incident.md)
 - [intruder](intruder.md)
-- [access](access.md)
-- [backup](backup.md)
 - [system-resource](system-resource.md)
+- [authorization](authorization.md)

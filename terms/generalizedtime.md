@@ -2,16 +2,17 @@
 term: GeneralizedTime
 slug: generalizedtime
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), the ASN.1 data type "GeneralizedTime"
-  (ISO 8601) contains a calendar date (YYYYMMDD) and a time of day, which is either
-  (a) the local time, (b) the Coordinated Universal Time, or (c) both the local time
-  and an offset that enables Coordinated Universal Time to be calculated. (See: Coordinated
-  Universal Time. Compare: UTCTime.).'
+summary: 'The ASN.1 data type "GeneralizedTime" (ISO 8601) contains a calendar date
+  (YYYYMMDD) and a time of day, which is either (a) the local time, (b) the Coordinated
+  Universal Time, or (c) both the local time and an offset that enables Coordinated
+  Universal Time to be calculated. (See: Coordinated Universal Time.'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - coordinated-universal-time-utc
 - utctime
-- abstract-syntax-notation-one-asn-1
+- autonomous-system-number-asn
+- information-security-officer
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,4 +28,5 @@ sources:
 ## Related Terms
 - [coordinated-universal-time-utc](coordinated-universal-time-utc.md)
 - [utctime](utctime.md)
-- [abstract-syntax-notation-one-asn-1](abstract-syntax-notation-one-asn-1.md)
+- [autonomous-system-number-asn](autonomous-system-number-asn.md)
+- [information-security-officer](information-security-officer.md)

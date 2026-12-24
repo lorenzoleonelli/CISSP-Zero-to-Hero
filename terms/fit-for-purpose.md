@@ -2,16 +2,13 @@
 term: Fit for purpose
 slug: fit-for-purpose
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-161r1-upd1), used informally to describe a process,
-  configuration item, IT service, etc., that is capable of meeting its objectives
-  or service levels. Being fit for purpose requires suitable design, implementation,
-  control, and maintenance.
+summary: Used informally to describe a process, configuration item, IT service, etc.,
+  that is capable of meeting its objectives or service levels. Being fit for purpose
+  requires suitable design, implementation, control, and maintenance.
+summary_source: NIST CSRC (NIST SP 800-161r1-upd1)
 aliases: []
 related_terms:
-- process
-- service
-- design
-- implementation
+- ci
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -33,7 +30,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/fit_for_purpose
 
 ## Related Terms
-- [process](process.md)
-- [service](service.md)
-- [design](design.md)
-- [implementation](implementation.md)
+- [ci](ci.md)

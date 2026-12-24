@@ -2,13 +2,11 @@
 term: Rule
 slug: rule
 manual_locked: false
-summary: 'Per NIST CSRC (NISTIR 7275 Rev. 4), an element that holds check references
-  and may also hold remediation information. Per IETF RFC 4949, see: policy rule.'
+summary: An element that holds check references and may also hold remediation information.
+summary_source: NIST CSRC (NISTIR 7275 Rev. 4)
 aliases: []
 related_terms:
 - policy-rule
-- element
-- information
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -31,5 +29,3 @@ sources:
 
 ## Related Terms
 - [policy-rule](policy-rule.md)
-- [element](element.md)
-- [information](information.md)

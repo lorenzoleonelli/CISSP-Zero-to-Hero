@@ -2,18 +2,14 @@
 term: central management
 slug: central-management
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-53 Rev. 4), the organization-wide management and
-  implementation of selected security controls and related processes. Central management
-  includes planning, implementing, assessing, authorizing, and monitoring the organization-defined,
-  centrally managed security controls and processes.
+summary: The organization-wide management and implementation of selected security
+  controls and related processes. Central management includes planning, implementing,
+  assessing, authorizing, and monitoring the organization-defined, centrally managed
+  security controls and processes.
+summary_source: NIST CSRC (NIST SP 800-53 Rev. 4)
 aliases: []
 related_terms:
-- implementation
 - security-controls
-- monitoring
-- negative-control-security
-- privacy
-- controls
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -35,9 +31,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/central_management
 
 ## Related Terms
-- [implementation](implementation.md)
 - [security-controls](security-controls.md)
-- [monitoring](monitoring.md)
-- [negative-control-security](negative-control-security.md)
-- [privacy](privacy.md)
-- [controls](controls.md)

@@ -2,17 +2,12 @@
 term: Security properties
 slug: security-properties
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2), the security features (e.g., replay
-  protection, or key confirmation) that a cryptographic scheme may, or may not, provide.
+summary: The security features (e.g., replay protection, or key confirmation) that
+  a cryptographic scheme may, or may not, provide.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2)
 aliases: []
 related_terms:
-- negative-control-security
-- features
-- protection
-- key-confirmation
-- cryptographic
-- scheme
-- entity-authentication
+- kc
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,10 +29,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/security_properties
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
-- [features](features.md)
-- [protection](protection.md)
-- [key-confirmation](key-confirmation.md)
-- [cryptographic](cryptographic.md)
-- [scheme](scheme.md)
-- [entity-authentication](entity-authentication.md)
+- [kc](kc.md)

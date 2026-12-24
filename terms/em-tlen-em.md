@@ -2,10 +2,12 @@
 term: <em>Tlen</em>
 slug: em-tlen-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38B, NIST SP 800-38C), the bit length of the MAC.
+summary: The bit length of the MAC.
+summary_source: NIST CSRC (NIST SP 800-38B, NIST SP 800-38C)
 aliases: []
 related_terms:
 - bit-length
+- mandatory-access-control-mac
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,3 +22,4 @@ sources:
 
 ## Related Terms
 - [bit-length](bit-length.md)
+- [mandatory-access-control-mac](mandatory-access-control-mac.md)

@@ -2,25 +2,12 @@
 term: Source authentication
 slug: source-authentication
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-152), a process that provides assurance of the
-  source of information. Per IETF RFC 4949 (Deprecated usage), synonym for "data origin
-  authentication" or "peer entity authentication". (See: data origin authentication,
-  peer entity authentication). Deprecated Term: IDOCs SHOULD NOT use this term because
-  it is ambiguous and, in either meaning, duplicates the meaning of internationally
-  standardized terms. If the intent is to authenticate the original creator or packager
-  of data received, then use "data origin authentication". If the intent is to authenticate
-  the identity of the sender of data in the current instance, then use "peer entity
-  authentication".'
+summary: A process that provides assurance of the source of information.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
 - data-origin-authentication
 - peer-entity-authentication
-- process
-- assurance
-- information
-- deprecated
-- intent
-- authenticate
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -66,15 +53,11 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/source_authentication
 
 ### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
-> "Synonym for "data origin authentication" or "peer entity authentication". (See: data origin authentication, peer entity authentication). Deprecated Term: IDOCs SHOULD NOT use this term because it is ambiguous and, in either meaning, duplicates the meaning of internationally standardized terms. If the intent is to authenticate the original creator or packager of data received, then use "data origin authentication". If the intent is to authenticate the identity of the sender of data in the current instance, then use "peer entity authentication"."
+> Synonym for "data origin authentication" or "peer entity authentication". (See: data origin authentication, peer entity authentication).
+>
+> Deprecated Term: IDOCs SHOULD NOT use this term because it is ambiguous and, in either meaning, duplicates the meaning of internationally standardized terms. If the intent is to authenticate the original creator or packager of data received, then use "data origin authentication". If the intent is to authenticate the identity of the sender of data in the current instance, then use "peer entity authentication".
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [data-origin-authentication](data-origin-authentication.md)
 - [peer-entity-authentication](peer-entity-authentication.md)
-- [process](process.md)
-- [assurance](assurance.md)
-- [information](information.md)
-- [deprecated](deprecated.md)
-- [intent](intent.md)
-- [authenticate](authenticate.md)

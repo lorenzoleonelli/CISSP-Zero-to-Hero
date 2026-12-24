@@ -2,14 +2,11 @@
 term: parameter
 slug: parameter
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152, NIST SP 800-133 Rev. 2), a value that is
-  used to control the operation of a function or that is used by a function to compute
-  one or more outputs.
+summary: A value that is used to control the operation of a function or that is used
+  by a function to compute one or more outputs.
+summary_source: NIST CSRC (NIST SP 800-152, NIST SP 800-133 Rev. 2)
 aliases: []
 related_terms:
-- value
-- operation
-- communicate-p-function
 - organization-defined-control-parameter
 review_status: needs_review
 review_reasons:
@@ -32,7 +29,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/parameter
 
 ## Related Terms
-- [value](value.md)
-- [operation](operation.md)
-- [communicate-p-function](communicate-p-function.md)
 - [organization-defined-control-parameter](organization-defined-control-parameter.md)

@@ -2,8 +2,9 @@
 term: most significant bit(s)
 slug: most-significant-bit-s
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38A, NIST SP 800-38B, NIST SP 800-38C, NIST SP
-  800-38D, NIST SP 800-38F), the left-most bit(s) of a bit string.
+summary: The left-most bit(s) of a bit string.
+summary_source: NIST CSRC (NIST SP 800-38A, NIST SP 800-38B, NIST SP 800-38C, NIST
+  SP 800-38D, NIST SP 800-38F)
 aliases:
 - most significant bit
 - s

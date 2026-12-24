@@ -2,25 +2,13 @@
 term: Cipher
 slug: cipher
 manual_locked: false
-summary: Per SANS, a cryptographic algorithm for encryption and decryption. Per CISA,
-  a cipher is a cryptographic algorithm that transforms intelligible information (plaintext)
-  into an unintelligible form (ciphertext) to ensure confidentiality. Ciphers utilize
-  keys to encrypt and decrypt data, serving as foundational tools in modern security
-  to protect digital information. They differ from codes by operating on smaller units
-  like letters or bits, whereas codes replace entire words or phrases. Per NIST CSRC
-  (CNSSI 4009-2015), series of transformations that converts plaintext to ciphertext
-  using the Cipher Key. Per IETF RFC 4949 (Informational / Cross-reference), a cryptographic
-  algorithm for encryption and decryption.
+summary: A cryptographic algorithm for encryption and decryption.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - cryptographic-algorithm
 - encryption
 - decryption
-- information
-- plaintext
-- ciphertext
-- confidentiality
-- encrypt
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -66,8 +54,3 @@ sources:
 - [cryptographic-algorithm](cryptographic-algorithm.md)
 - [encryption](encryption.md)
 - [decryption](decryption.md)
-- [information](information.md)
-- [plaintext](plaintext.md)
-- [ciphertext](ciphertext.md)
-- [confidentiality](confidentiality.md)
-- [encrypt](encrypt.md)

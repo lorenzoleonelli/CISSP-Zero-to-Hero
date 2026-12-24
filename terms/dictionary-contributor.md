@@ -2,12 +2,13 @@
 term: Dictionary Contributor
 slug: dictionary-contributor
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7697), an organization or person that submits new identifier
-  CPE names to a dictionary for inclusion.
+summary: An organization or person that submits new identifier CPE names to a dictionary
+  for inclusion.
+summary_source: NIST CSRC (NISTIR 7697)
 aliases: []
 related_terms:
-- person
 - identifier
+- common-platform-enumeration-cpe
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,5 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/dictionary_contributor
 
 ## Related Terms
-- [person](person.md)
 - [identifier](identifier.md)
+- [common-platform-enumeration-cpe](common-platform-enumeration-cpe.md)

@@ -2,10 +2,10 @@
 term: Log Reporting
 slug: log-reporting
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-92), displaying the results of log analysis.
+summary: Displaying the results of log analysis.
+summary_source: NIST CSRC (NIST SP 800-92)
 aliases: []
 related_terms:
-- results
 - log-analysis
 review_status: sourced_draft
 review_reasons: []
@@ -20,5 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/log_reporting
 
 ## Related Terms
-- [results](results.md)
 - [log-analysis](log-analysis.md)

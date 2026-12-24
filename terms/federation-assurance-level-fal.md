@@ -2,22 +2,21 @@
 term: Federation Assurance Level (FAL)
 slug: federation-assurance-level-fal
 manual_locked: false
-summary: 'Per NIST CSRC (FIPS 201-3), a category that describes the federation protocol
-  used to communicate an assertion containing authentication and attribute information
-  (if applicable) to an RP, as defined in [NIST SP 800-63-3] in terms of three levels:
-  FAL 1 (Some confidence), FAL 2 (High confidence), FAL 3 (Very high confidence).'
+summary: 'A category that describes the federation protocol used to communicate an
+  assertion containing authentication and attribute information (if applicable) to
+  an RP, as defined in [NIST SP 800-63-3] in terms of three levels: FAL 1 (Some confidence),
+  FAL 2 (High confidence), FAL 3 (Very high confidence).'
+summary_source: NIST CSRC (FIPS 201-3)
 aliases:
 - Federation Assurance Level
 - FAL
 related_terms:
 - category
 - federation-protocol
-- assertion
 - authentication
 - attribute
-- information
-- process
-- federation-transaction
+- national-institute-of-standards-and-technology-nist
+- fal
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -33,9 +32,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/federation_assurance_level
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-63-3)
-  url: https://csrc.nist.gov/glossary/term/federation_assurance_level
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 1800-17b)
   url: https://csrc.nist.gov/glossary/term/federation_assurance_level
 ---
 
@@ -55,16 +51,10 @@ sources:
 > "A category describing the assertion protocol used by the federation to communicate authentication and attribute information (if applicable) to an RP."
 > Link: https://csrc.nist.gov/glossary/term/federation_assurance_level
 
-### NIST CSRC — NIST CSRC (NIST SP 1800-17b)
-> "A category describing the assertion protocol used by the federation to communicate authentication and attribute information (if applicable) to a relying party."
-> Link: https://csrc.nist.gov/glossary/term/federation_assurance_level
-
 ## Related Terms
 - [category](category.md)
 - [federation-protocol](federation-protocol.md)
-- [assertion](assertion.md)
 - [authentication](authentication.md)
 - [attribute](attribute.md)
-- [information](information.md)
-- [process](process.md)
-- [federation-transaction](federation-transaction.md)
+- [national-institute-of-standards-and-technology-nist](national-institute-of-standards-and-technology-nist.md)
+- [fal](fal.md)

@@ -2,15 +2,14 @@
 term: Fully Qualified Domain Name
 slug: fully-qualified-domain-name
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-27C), an unambiguous identifier that contains
-  every domain level, including the top-level domain.
-aliases: []
+summary: An unambiguous identifier that contains every domain level, including the
+  top-level domain.
+summary_source: NIST CSRC (NIST SP 1800-27C)
+aliases:
+- FQDN
 related_terms:
 - identifier
 - domain
-- domain-name
-- server
-- hostname
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,6 +33,3 @@ sources:
 ## Related Terms
 - [identifier](identifier.md)
 - [domain](domain.md)
-- [domain-name](domain-name.md)
-- [server](server.md)
-- [hostname](hostname.md)

@@ -2,49 +2,14 @@
 term: Firewall
 slug: firewall
 manual_locked: false
-summary: 'Per SANS, a logical or physical discontinuity in a network to prevent unauthorized
-  access to data or resources. Per CISA, a network security device or software that
-  monitors and controls incoming and outgoing traffic based on predefined security
-  rules, acting as a barrier between trusted and untrusted networks. Per NIST CSRC
-  (NIST SP 800-82 Rev. 2), an inter-network connection device that restricts data
-  communication traffic between two connected networks. A firewall may be either an
-  application installed on a general-purpose computer or a dedicated platform (appliance),
-  which forwards or rejects/drops packets on a network. Typically firewalls are used
-  to define zone borders. Firewalls generally have rules restricting which ports are
-  open. Per IETF RFC 4949, 1. (I) An internetwork gateway that restricts data communication
-  traffic to and from one of the connected networks (the one said to be "inside" the
-  firewall) and thus protects that network''s system resources against threats from
-  the other network (the one that is said to be "outside" the firewall). (See: guard,
-  security gateway.) 2. (O) A device or system that controls the flow of traffic between
-  networks using differing security postures. [SP41] Tutorial: A firewall typically
-  protects a smaller, secure network (such as a corporate LAN, or even just one host)
-  from a larger network (such as the Internet). The firewall is installed at the point
-  where the networks connect, and the firewall applies policy rules to control traffic
-  that flows in and out of the protected network. A firewall is not always a single
-  computer. For example, a firewall may consist of a pair of filtering routers and
-  one or more proxy servers running on one or more bastion hosts, all connected to
-  a small, dedicated LAN (see: buffer zone) between the two routers. The external
-  router blocks attacks that use IP to break security (IP address spoofing, source
-  routing, packet fragments), while proxy servers block attacks that would exploit
-  a vulnerability in a higher-layer protocol or service. The internal router blocks
-  traffic from leaving the protected network except through the proxy servers. The
-  difficult part is defining criteria by which packets are denied passage through
-  the firewall, because a firewall not only needs to keep unauthorized traffic (i.e.,
-  intruders) out, but usually also needs to let authorized traffic pass both in and
-  out. Per Huntress, a firewall is a security system that monitors and filters incoming
-  and outgoing network traffic to prevent unauthorized access to an organization''s
-  network. It acts as an outer barrier that either allows or blocks network traffic
-  based on a predefined set of rules.'
+summary: A logical or physical discontinuity in a network to prevent unauthorized
+  access to data or resources.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - guard
 - security-gateway
-- network
 - unauthorized-access
-- negative-control-security
-- device
-- software
-- controls
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -135,7 +100,13 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/firewall
 
 ### IETF RFC 4949 — IETF RFC 4949
-> "1. (I) An internetwork gateway that restricts data communication traffic to and from one of the connected networks (the one said to be "inside" the firewall) and thus protects that network's system resources against threats from the other network (the one that is said to be "outside" the firewall). (See: guard, security gateway.) 2. (O) A device or system that controls the flow of traffic between networks using differing security postures. [SP41] Tutorial: A firewall typically protects a smaller, secure network (such as a corporate LAN, or even just one host) from a larger network (such as the Internet). The firewall is installed at the point where the networks connect, and the firewall applies policy rules to control traffic that flows in and out of the protected network. A firewall is not always a single computer. For example, a firewall may consist of a pair of filtering routers and one or more proxy servers running on one or more bastion hosts, all connected to a small, dedicated LAN (see: buffer zone) between the two routers. The external router blocks attacks that use IP to break security (IP address spoofing, source routing, packet fragments), while proxy servers block attacks that would exploit a vulnerability in a higher-layer protocol or service. The internal router blocks traffic from leaving the protected network except through the proxy servers. The difficult part is defining criteria by which packets are denied passage through the firewall, because a firewall not only needs to keep unauthorized traffic (i.e., intruders) out, but usually also needs to let authorized traffic pass both in and out."
+> 1. (I) An internetwork gateway that restricts data communication traffic to and from one of the connected networks (the one said to be "inside" the firewall) and thus protects that network's system resources against threats from the other network (the one that is said to be "outside" the firewall). (See: guard, security gateway.)
+>
+> 2. (O) A device or system that controls the flow of traffic between networks using differing security postures. [SP41]
+>
+> Tutorial: A firewall typically protects a smaller, secure network (such as a corporate LAN, or even just one host) from a larger network (such as the Internet). The firewall is installed at the point where the networks connect, and the firewall applies policy rules to control traffic that flows in and out of the protected network.
+>
+> A firewall is not always a single computer. For example, a firewall may consist of a pair of filtering routers and one or more proxy servers running on one or more bastion hosts, all connected to a small, dedicated LAN (see: buffer zone) between the two routers. The external router blocks attacks that use IP to break security (IP address spoofing, source routing, packet fragments), while proxy servers block attacks that would exploit a vulnerability in a higher-layer protocol or service. The internal router blocks traffic from leaving the protected network except through the proxy servers. The difficult part is defining criteria by which packets are denied passage through the firewall, because a firewall not only needs to keep unauthorized traffic (i.e., intruders) out, but usually also needs to let authorized traffic pass both in and out.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ### Huntress — Huntress Cybersecurity 101
@@ -145,9 +116,4 @@ sources:
 ## Related Terms
 - [guard](guard.md)
 - [security-gateway](security-gateway.md)
-- [network](network.md)
 - [unauthorized-access](unauthorized-access.md)
-- [negative-control-security](negative-control-security.md)
-- [device](device.md)
-- [software](software.md)
-- [controls](controls.md)

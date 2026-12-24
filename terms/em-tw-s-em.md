@@ -2,12 +2,11 @@
 term: <em>TW(S)</em>
 slug: em-tw-s-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38F), the output of the wrapping function for
-  TKW applied to the string S.
+summary: The output of the wrapping function for TKW applied to the string S.
+summary_source: NIST CSRC (NIST SP 800-38F)
 aliases: []
 related_terms:
 - wrapping-function
-- string
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +21,3 @@ sources:
 
 ## Related Terms
 - [wrapping-function](wrapping-function.md)
-- [string](string.md)

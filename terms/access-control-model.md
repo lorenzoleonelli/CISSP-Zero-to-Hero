@@ -2,17 +2,13 @@
 term: Access Control Model
 slug: access-control-model
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-192), formal presentations of the security policies
-  enforced by AC systems, and are useful for proving theoretical limitations of systems.
-  AC models bridge the gap in abstraction between policy and mechanism.
+summary: Formal presentations of the security policies enforced by AC systems, and
+  are useful for proving theoretical limitations of systems. AC models bridge the
+  gap in abstraction between policy and mechanism.
+summary_source: NIST CSRC (NIST SP 800-192)
 aliases: []
 related_terms:
 - formal
-- negative-control-security
-- bridge
-- abstraction
-- policy
-- mechanism
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,8 +23,3 @@ sources:
 
 ## Related Terms
 - [formal](formal.md)
-- [negative-control-security](negative-control-security.md)
-- [bridge](bridge.md)
-- [abstraction](abstraction.md)
-- [policy](policy.md)
-- [mechanism](mechanism.md)

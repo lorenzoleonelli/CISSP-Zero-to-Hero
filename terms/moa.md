@@ -2,13 +2,11 @@
 term: MOA
 slug: moa
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-32), memorandum of Agreement (as used in the context
-  of this CP, between an Agency and the FPKIPA allowing interoperation between the
-  FBCA and Agency Principal CA).
+summary: Memorandum of Agreement (as used in the context of this CP, between an Agency
+  and the FPKIPA allowing interoperation between the FBCA and Agency Principal CA)
+summary_source: NIST CSRC (NIST SP 800-32)
 aliases: []
 related_terms:
-- agreement
-- context
 - principal
 review_status: sourced_draft
 review_reasons: []
@@ -23,6 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/moa
 
 ## Related Terms
-- [agreement](agreement.md)
-- [context](context.md)
 - [principal](principal.md)

@@ -2,22 +2,15 @@
 term: privacy requirement
 slug: privacy-requirement
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-37 Rev. 2), a requirement that applies to an
-  information system or an organization that is derived from applicable laws, executive
-  orders, directives, policies, standards, regulations, procedures, and/or mission/business
-  needs with respect to privacy. Note: The term privacy requirement can be used in
-  a variety of contexts from high-level policy activites to low-level implementation
-  activities in system development and engineering disciplines.'
+summary: A requirement that applies to an information system or an organization that
+  is derived from applicable laws, executive orders, directives, policies, standards,
+  regulations, procedures, and/or mission/business needs with respect to privacy.
+summary_source: NIST CSRC (NIST SP 800-37 Rev. 2)
 aliases: []
 related_terms:
 - information-system
 - mission
 - privacy
-- policy
-- implementation
-- activities
-- system-development
-- specification
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -42,8 +35,3 @@ sources:
 - [information-system](information-system.md)
 - [mission](mission.md)
 - [privacy](privacy.md)
-- [policy](policy.md)
-- [implementation](implementation.md)
-- [activities](activities.md)
-- [system-development](system-development.md)
-- [specification](specification.md)

@@ -2,18 +2,15 @@
 term: chain
 slug: chain
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-137A), two or more assessment elements that are
-  linked by a common aspect of ISCM. Each chain has an assessment element in Program
-  Step 1, DEFINE, called the root, which has no predecessor or parent element. Per
-  IETF RFC 4949 (Deprecated usage), see: trust chain.'
+summary: Two or more assessment elements that are linked by a common aspect of ISCM.
+  Each chain has an assessment element in Program Step 1, DEFINE, called the root,
+  which has no predecessor or parent element.
+summary_source: NIST CSRC (NIST SP 800-137A)
 aliases: []
 related_terms:
 - trust-chain
-- aspect
 - assessment-element
-- element
-- deprecated
-- attribute
+- information-security-continuous-monitoring-iscm
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -43,8 +40,5 @@ sources:
 
 ## Related Terms
 - [trust-chain](trust-chain.md)
-- [aspect](aspect.md)
 - [assessment-element](assessment-element.md)
-- [element](element.md)
-- [deprecated](deprecated.md)
-- [attribute](attribute.md)
+- [information-security-continuous-monitoring-iscm](information-security-continuous-monitoring-iscm.md)

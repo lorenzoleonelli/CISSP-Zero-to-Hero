@@ -2,11 +2,10 @@
 term: architecture description
 slug: architecture-description
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1), a work product
-  used to express an architecture.
+summary: A work product used to express an architecture.
+summary_source: NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
 aliases: []
 related_terms:
-- product
 - architecture
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/architecture_description
 
 ## Related Terms
-- [product](product.md)
 - [architecture](architecture.md)

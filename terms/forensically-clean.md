@@ -2,9 +2,9 @@
 term: Forensically Clean
 slug: forensically-clean
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-86), digital media that is completely wiped of
-  all data, including nonessential and residual data, scanned for malware, and verified
-  before use.
+summary: Digital media that is completely wiped of all data, including nonessential
+  and residual data, scanned for malware, and verified before use.
+summary_source: NIST CSRC (NIST SP 800-86)
 aliases: []
 related_terms:
 - digital-media

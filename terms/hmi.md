@@ -2,17 +2,16 @@
 term: HMI
 slug: hmi
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-82r3), the hardware or software through which
-  an operator interacts with a controller. An HMI can range from a physical control
-  panel with buttons and indicator lights to an industrial PC with a color graphics
-  display running dedicated HMI software.
-aliases: []
+summary: The hardware or software through which an operator interacts with a controller.
+  An HMI can range from a physical control panel with buttons and indicator lights
+  to an industrial PC with a color graphics display running dedicated HMI software.
+summary_source: NIST CSRC (NIST SP 800-82r3)
+aliases:
+- Human Machine Interface
+- human-machine interface
 related_terms:
 - hardware
-- software
 - operator
-- controller
-- range
 - indicator
 review_status: sourced_draft
 review_reasons: []
@@ -28,8 +27,5 @@ sources:
 
 ## Related Terms
 - [hardware](hardware.md)
-- [software](software.md)
 - [operator](operator.md)
-- [controller](controller.md)
-- [range](range.md)
 - [indicator](indicator.md)

@@ -2,20 +2,12 @@
 term: Decapsulation
 slug: decapsulation
 manual_locked: false
-summary: Per SANS, decapsulation is the process of stripping off one layer's headers
-  and passing the rest of the packet up to the next higher layer on the protocol stack.
-  Per NIST CSRC (FIPS 203, NIST SP 800-227), the process of applying the Decaps algorithm
-  of a KEM. This algorithm accepts a KEM ciphertext and the decapsulation key as input
-  and produces a shared secret key as output.
+summary: Decapsulation is the process of stripping off one layer's headers and passing
+  the rest of the packet up to the next higher layer on the protocol stack.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
-- process
 - packet
-- protocol
-- algorithm
-- ciphertext
-- decapsulation-key
-- shared-secret-key
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -37,10 +29,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/decapsulation
 
 ## Related Terms
-- [process](process.md)
 - [packet](packet.md)
-- [protocol](protocol.md)
-- [algorithm](algorithm.md)
-- [ciphertext](ciphertext.md)
-- [decapsulation-key](decapsulation-key.md)
-- [shared-secret-key](shared-secret-key.md)

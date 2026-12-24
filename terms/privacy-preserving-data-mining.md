@@ -2,8 +2,9 @@
 term: privacy preserving data mining
 slug: privacy-preserving-data-mining
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8053), an [extension] of traditional data mining techniques
-  to work with … data modified to mask sensitive information.
+summary: an [extension] of traditional data mining techniques to work with … data
+  modified to mask sensitive information
+summary_source: NIST CSRC (NISTIR 8053)
 aliases: []
 related_terms:
 - extension

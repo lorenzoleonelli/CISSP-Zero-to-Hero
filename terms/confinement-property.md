@@ -2,20 +2,18 @@
 term: confinement property
 slug: confinement-property
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), /formal model/ Property of
-  a system whereby a subject has write access to an object only if the classification
-  of the object dominates the clearance of the subject. (See: *-property, Bell- LaPadula
-  model.).'
+summary: '/formal model/ Property of a system whereby a subject has write access to
+  an object only if the classification of the object dominates the clearance of the
+  subject. (See: *-property, Bell- LaPadula model.)'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - property
 - bell-lapadula-model
 - formal-model
-- backup
 - subject
-- write
-- access
-- object
+- classification
+- clearance
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -32,8 +30,6 @@ sources:
 - [property](property.md)
 - [bell-lapadula-model](bell-lapadula-model.md)
 - [formal-model](formal-model.md)
-- [backup](backup.md)
 - [subject](subject.md)
-- [write](write.md)
-- [access](access.md)
-- [object](object.md)
+- [classification](classification.md)
+- [clearance](clearance.md)

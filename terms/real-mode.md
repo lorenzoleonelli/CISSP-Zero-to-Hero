@@ -2,8 +2,8 @@
 term: Real Mode
 slug: real-mode
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-147), a legacy high-privilege operating mode in
-  x86-compatible processors.
+summary: A legacy high-privilege operating mode in x86-compatible processors.
+summary_source: NIST CSRC (NIST SP 800-147)
 aliases: []
 related_terms:
 - privilege

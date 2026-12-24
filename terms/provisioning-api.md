@@ -2,15 +2,14 @@
 term: provisioning API
 slug: provisioning-api
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4), a protected API that allows an RP to access
-  identity attributes for multiple subscribers for the purposes of provisioning and
-  managing RP subscriber accounts.
+summary: A protected API that allows an RP to access identity attributes for multiple
+  subscribers for the purposes of provisioning and managing RP subscriber accounts.
+summary_source: NIST CSRC (NIST SP 800-63-4)
 aliases: []
 related_terms:
-- access
 - identity
-- provisioning
 - subscriber
+- api
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +23,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/provisioning_api
 
 ## Related Terms
-- [access](access.md)
 - [identity](identity.md)
-- [provisioning](provisioning.md)
 - [subscriber](subscriber.md)
+- [api](api.md)

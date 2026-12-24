@@ -2,11 +2,17 @@
 term: situation
 slug: situation
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), see: security situation.'
+summary: /ISAKMP/ The set of all security-relevant information (e.g., network addresses,
+  security classifications, manner of operation such as normal or emergency) that
+  is needed to decide the security services that are required to protect the association
+  that is being negotiated.
+summary_source: 'via security situation: IETF RFC 4949 (Informational / Cross-reference)'
 aliases: []
 related_terms:
 - security-situation
-- reference
+- security-relevant-information
+- association
+- internet-security-association-and-key-management-protocol-isakmp
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,4 +27,6 @@ sources:
 
 ## Related Terms
 - [security-situation](security-situation.md)
-- [reference](reference.md)
+- [security-relevant-information](security-relevant-information.md)
+- [association](association.md)
+- [internet-security-association-and-key-management-protocol-isakmp](internet-security-association-and-key-management-protocol-isakmp.md)

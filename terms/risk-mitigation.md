@@ -2,13 +2,11 @@
 term: Risk Mitigation
 slug: risk-mitigation
 manual_locked: false
-summary: Per CISA, the process of planning and implementing actions to reduce the
-  likelihood or severity of potential threats to a business, project, or organization.
+summary: The process of planning and implementing actions to reduce the likelihood
+  or severity of potential threats to a business, project, or organization.
+summary_source: CISA Glossary
 aliases: []
-related_terms:
-- process
-- likelihood
-- project
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,8 +18,3 @@ sources:
 ### CISA — CISA Glossary
 > "The process of planning and implementing actions to reduce the likelihood or severity of potential threats to a business, project, or organization."
 > Link: https://www.cisa.gov/
-
-## Related Terms
-- [process](process.md)
-- [likelihood](likelihood.md)
-- [project](project.md)

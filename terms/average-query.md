@@ -2,8 +2,8 @@
 term: average query
 slug: average-query
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-226), a query that determines the mean of some
-  set of values.
+summary: A query that determines the mean of some set of values.
+summary_source: NIST CSRC (NIST SP 800-226)
 aliases: []
 related_terms: []
 review_status: sourced_draft

@@ -2,13 +2,12 @@
 term: model extraction
 slug: model-extraction
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), a type of privacy attack that extracts
-  details of the model architecture and/or parameters.
+summary: A type of privacy attack that extracts details of the model architecture
+  and/or parameters.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
 - privacy
-- attack
-- model
 - architecture
 review_status: sourced_draft
 review_reasons: []
@@ -24,6 +23,4 @@ sources:
 
 ## Related Terms
 - [privacy](privacy.md)
-- [attack](attack.md)
-- [model](model.md)
 - [architecture](architecture.md)

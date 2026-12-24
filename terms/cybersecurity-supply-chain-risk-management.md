@@ -2,19 +2,16 @@
 term: Cybersecurity Supply Chain Risk Management
 slug: cybersecurity-supply-chain-risk-management
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-18r2), a systematic process for managing exposure
-  to cybersecurity risks throughout the supply chain and developing appropriate response
-  strategies, policies, processes, and procedures.
-aliases: []
+summary: A systematic process for managing exposure to cybersecurity risks throughout
+  the supply chain and developing appropriate response strategies, policies, processes,
+  and procedures.
+summary_source: NIST CSRC (NIST SP 800-18r2)
+aliases:
+- C-SCRM
+- supply chain risk management
 related_terms:
-- process
 - exposure
 - cybersecurity-risks-throughout-the-supply-chain
-- response
-- information
-- communications
-- product
-- service
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -43,11 +40,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/cybersecurity_supply_chain_risk_management
 
 ## Related Terms
-- [process](process.md)
 - [exposure](exposure.md)
 - [cybersecurity-risks-throughout-the-supply-chain](cybersecurity-risks-throughout-the-supply-chain.md)
-- [response](response.md)
-- [information](information.md)
-- [communications](communications.md)
-- [product](product.md)
-- [service](service.md)

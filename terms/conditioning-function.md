@@ -2,11 +2,11 @@
 term: conditioning function
 slug: conditioning-function
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8427), a deterministic function used to reduce bias
-  and/or improve the entropy per bit.
+summary: A deterministic function used to reduce bias and/or improve the entropy per
+  bit.
+summary_source: NIST CSRC (NIST IR 8427)
 aliases: []
 related_terms:
-- communicate-p-function
 - entropy
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/conditioning_function
 
 ## Related Terms
-- [communicate-p-function](communicate-p-function.md)
 - [entropy](entropy.md)

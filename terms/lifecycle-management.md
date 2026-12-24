@@ -2,9 +2,10 @@
 term: lifecycle management
 slug: lifecycle-management
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8350), the operations that are performed to manufacture,
-  configure, secure, use, update, and otherwise manage IoT devices and their credentials
-  through all phases of the devices’ existence.
+summary: The operations that are performed to manufacture, configure, secure, use,
+  update, and otherwise manage IoT devices and their credentials through all phases
+  of the devices’ existence.
+summary_source: NIST CSRC (NIST IR 8350)
 aliases: []
 related_terms:
 - update

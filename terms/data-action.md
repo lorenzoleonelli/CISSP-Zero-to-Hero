@@ -2,17 +2,11 @@
 term: data action
 slug: data-action
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-21B), system operations that process PII.
+summary: System operations that process PII.
+summary_source: NIST CSRC (NIST SP 1800-21B)
 aliases: []
 related_terms:
-- backup
-- process
-- operation
 - personal-identifying-information-personally-identifiable-information-pii
-- product
-- service
-- life-cycle
-- collection
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -41,11 +35,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/data_action
 
 ## Related Terms
-- [backup](backup.md)
-- [process](process.md)
-- [operation](operation.md)
 - [personal-identifying-information-personally-identifiable-information-pii](personal-identifying-information-personally-identifiable-information-pii.md)
-- [product](product.md)
-- [service](service.md)
-- [life-cycle](life-cycle.md)
-- [collection](collection.md)

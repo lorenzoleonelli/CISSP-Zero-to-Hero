@@ -2,15 +2,11 @@
 term: sanitization method
 slug: sanitization-method
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-88r2), actions that can be taken to sanitize media,
-  such as clear, purge, and destroy.
+summary: Actions that can be taken to sanitize media, such as clear, purge, and destroy.
+summary_source: NIST CSRC (NIST SP 800-88r2)
 aliases: []
 related_terms:
 - sanitize
-- media
-- clear
-- purge
-- destroy
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,7 +21,3 @@ sources:
 
 ## Related Terms
 - [sanitize](sanitize.md)
-- [media](media.md)
-- [clear](clear.md)
-- [purge](purge.md)
-- [destroy](destroy.md)

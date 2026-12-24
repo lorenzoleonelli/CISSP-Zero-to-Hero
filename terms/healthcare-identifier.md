@@ -2,13 +2,11 @@
 term: healthcare identifier
 slug: healthcare-identifier
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8053), identifier of a person for exclusive use by
-  a healthcare system.
+summary: identifier of a person for exclusive use by a healthcare system
+summary_source: NIST CSRC (NISTIR 8053)
 aliases: []
 related_terms:
 - identifier
-- person
-- backup
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,5 +21,3 @@ sources:
 
 ## Related Terms
 - [identifier](identifier.md)
-- [person](person.md)
-- [backup](backup.md)

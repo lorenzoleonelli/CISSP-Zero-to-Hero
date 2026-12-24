@@ -2,12 +2,11 @@
 term: covert action
 slug: covert-action
 manual_locked: false
-summary: Per IETF RFC 4949 (Informational / Cross-reference), an operation that is
-  planned and executed in a way that conceals the identity of the operator.
+summary: An operation that is planned and executed in a way that conceals the identity
+  of the operator.
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
-- reference
-- operation
 - identity
 - operator
 review_status: sourced_draft
@@ -23,7 +22,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [reference](reference.md)
-- [operation](operation.md)
 - [identity](identity.md)
 - [operator](operator.md)

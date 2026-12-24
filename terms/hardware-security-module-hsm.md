@@ -2,20 +2,15 @@
 term: Hardware Security Module (HSM)
 slug: hardware-security-module-hsm
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-57 Part 2 Rev.1), a physical computing device
-  that safeguards and manages cryptographic keys and provides cryptographic processing.
-  An HSM is or contains a cryptographic module.
+summary: A physical computing device that safeguards and manages cryptographic keys
+  and provides cryptographic processing. An HSM is or contains a cryptographic module.
+summary_source: NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
 aliases:
 - Hardware Security Module
 - HSM
 related_terms:
 - computing-device
-- safeguards
-- cryptographic
-- processing
 - cryptographic-module
-- tamper
-- intrusion
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -45,9 +40,4 @@ sources:
 
 ## Related Terms
 - [computing-device](computing-device.md)
-- [safeguards](safeguards.md)
-- [cryptographic](cryptographic.md)
-- [processing](processing.md)
 - [cryptographic-module](cryptographic-module.md)
-- [tamper](tamper.md)
-- [intrusion](intrusion.md)

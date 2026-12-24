@@ -2,21 +2,14 @@
 term: systems security engineering
 slug: systems-security-engineering
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160v1r1), a transdisciplinary and integrative
-  approach to enable the successful secure realization, use, and retirement of engineered
-  systems using systems, security, and other principles and concepts, as well as scientific,
-  technological, and management methods. Systems security engineering is a subdiscipline
-  of systems engineering.
-aliases: []
-related_terms:
-- transdisciplinary
-- approach
-- retirement
-- negative-control-security
-- systems-engineering
-- information-assurance
-- stakeholder
-- information-security-infosec
+summary: A transdisciplinary and integrative approach to enable the successful secure
+  realization, use, and retirement of engineered systems using systems, security,
+  and other principles and concepts, as well as scientific, technological, and management
+  methods.
+summary_source: NIST CSRC (NIST SP 800-160v1r1)
+aliases:
+- SSE
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -57,13 +50,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
 > "Systems security engineering is a specialty engineering discipline of systems engineering that applies scientific, mathematical, engineering, and measurement principles, concepts, and methods to coordinate, orchestrate, and direct the activities of various security engineering specialties and other contributing engineering specialties to provide a fully integrated, system-level perspective of system security."
 > Link: https://csrc.nist.gov/glossary/term/systems_security_engineering
-
-## Related Terms
-- [transdisciplinary](transdisciplinary.md)
-- [approach](approach.md)
-- [retirement](retirement.md)
-- [negative-control-security](negative-control-security.md)
-- [systems-engineering](systems-engineering.md)
-- [information-assurance](information-assurance.md)
-- [stakeholder](stakeholder.md)
-- [information-security-infosec](information-security-infosec.md)

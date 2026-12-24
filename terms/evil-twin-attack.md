@@ -2,16 +2,14 @@
 term: Evil Twin Attack
 slug: evil-twin-attack
 manual_locked: false
-summary: Per Huntress, an Evil Twin Attack is a sophisticated type of Man-in-the-Middle
-  (MitM) attack where a cybercriminal deploys a fraudulent Wi-Fi access point that
-  mimics a legitimate network.
+summary: An Evil Twin Attack is a sophisticated type of Man-in-the-Middle (MitM) attack
+  where a cybercriminal deploys a fraudulent Wi-Fi access point that mimics a legitimate
+  network
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - man-in-the-middle
-- attack
-- wi-fi
 - access-point-ap
-- network
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,7 +24,4 @@ sources:
 
 ## Related Terms
 - [man-in-the-middle](man-in-the-middle.md)
-- [attack](attack.md)
-- [wi-fi](wi-fi.md)
 - [access-point-ap](access-point-ap.md)
-- [network](network.md)

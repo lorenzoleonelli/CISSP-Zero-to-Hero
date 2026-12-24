@@ -2,8 +2,10 @@
 term: Implementation Under Test
 slug: implementation-under-test
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-20), implementation Under Test.
-aliases: []
+summary: Implementation Under Test
+summary_source: NIST CSRC (NIST SP 800-20)
+aliases:
+- IUT
 related_terms: []
 review_status: sourced_draft
 review_reasons: []

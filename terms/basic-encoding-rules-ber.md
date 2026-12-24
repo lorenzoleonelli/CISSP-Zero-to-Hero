@@ -2,20 +2,17 @@
 term: Basic Encoding Rules (BER)
 slug: basic-encoding-rules-ber
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a standard for representing
-  ASN.1 data types as strings of octets. [X690] (See: Distinguished Encoding Rules.)
-  Deprecated Usage: Sometimes incorrectly treated as part of ASN.1. However, ASN.1
-  properly refers only to a syntax description language, and not to the encoding rules
-  for the language.'
+summary: 'A standard for representing ASN.1 data types as strings of octets. [X690]
+  (See: Distinguished Encoding Rules.) Deprecated Usage: Sometimes incorrectly treated
+  as part of ASN.1. However, ASN.1 properly refers only to a syntax description language,
+  and not to the encoding rules for the language.'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases:
 - Basic Encoding Rules
 - BER
 related_terms:
 - distinguished-encoding-rules-der
-- reference
-- abstract-syntax-notation-one-asn-1
-- deprecated
-- syntax
+- autonomous-system-number-asn
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -29,7 +26,9 @@ sources:
 ---
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "A standard for representing ASN.1 data types as strings of octets. [X690] (See: Distinguished Encoding Rules.) Deprecated Usage: Sometimes incorrectly treated as part of ASN.1. However, ASN.1 properly refers only to a syntax description language, and not to the encoding rules for the language."
+> A standard for representing ASN.1 data types as strings of octets. [X690] (See: Distinguished Encoding Rules.)
+>
+> Deprecated Usage: Sometimes incorrectly treated as part of ASN.1. However, ASN.1 properly refers only to a syntax description language, and not to the encoding rules for the language.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
@@ -38,7 +37,4 @@ sources:
 
 ## Related Terms
 - [distinguished-encoding-rules-der](distinguished-encoding-rules-der.md)
-- [reference](reference.md)
-- [abstract-syntax-notation-one-asn-1](abstract-syntax-notation-one-asn-1.md)
-- [deprecated](deprecated.md)
-- [syntax](syntax.md)
+- [autonomous-system-number-asn](autonomous-system-number-asn.md)

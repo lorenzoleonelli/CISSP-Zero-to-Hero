@@ -2,11 +2,13 @@
 term: Cache Poisoning
 slug: cache-poisoning
 manual_locked: false
-summary: Per SANS, malicious or misleading data from a remote name server is saved
-  [cached] by another name server. Typically used with DNS cache poisoning attacks.
+summary: Malicious or misleading data from a remote name server is saved [cached]
+  by another name server. Typically used with DNS cache poisoning attacks.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - server
+- domain-name-system-dns
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,3 +23,4 @@ sources:
 
 ## Related Terms
 - [server](server.md)
+- [domain-name-system-dns](domain-name-system-dns.md)

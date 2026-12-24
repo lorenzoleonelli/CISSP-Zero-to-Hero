@@ -2,19 +2,14 @@
 term: Platform
 slug: platform
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7695), a computer or hardware device and/or associated
-  operating system, or a virtual environment, on which software can be installed or
-  run. Examples of platforms include Linux™, Microsoft Windows Vista®, and Java™.
+summary: A computer or hardware device and/or associated operating system, or a virtual
+  environment, on which software can be installed or run. Examples of platforms include
+  Linux™, Microsoft Windows Vista®, and Java™.
+summary_source: NIST CSRC (NISTIR 7695)
 aliases: []
 related_terms:
-- computer
 - hardware-device
-- backup
-- environment
-- software
-- context
-- specification
-- metadata-bound
+- os
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -36,11 +31,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/platform
 
 ## Related Terms
-- [computer](computer.md)
 - [hardware-device](hardware-device.md)
-- [backup](backup.md)
-- [environment](environment.md)
-- [software](software.md)
-- [context](context.md)
-- [specification](specification.md)
-- [metadata-bound](metadata-bound.md)
+- [os](os.md)

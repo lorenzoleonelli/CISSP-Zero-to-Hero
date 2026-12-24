@@ -2,21 +2,12 @@
 term: Safety
 slug: safety
 manual_locked: false
-summary: 'Per SANS, safety is the need to ensure that the people involved with the
-  company, including employees, customers, and visitors, are protected from harm.
-  Per NIST CSRC (NIST SP 800-160v1r1), expectation that a system does not, under defined
-  conditions, lead to a state in which human life, health, property, or the environment
-  is endangered. Per IETF RFC 4949 (Informational / Cross-reference), the property
-  of a system being free from risk of causing harm (especially physical harm) to its
-  system entities. (Compare: security.).'
+summary: Safety is the need to ensure that the people involved with the company, including
+  employees, customers, and visitors, are protected from harm.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - negative-control-security
-- backup
-- state
-- environment
-- reference
-- damage
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -53,8 +44,3 @@ sources:
 
 ## Related Terms
 - [negative-control-security](negative-control-security.md)
-- [backup](backup.md)
-- [state](state.md)
-- [environment](environment.md)
-- [reference](reference.md)
-- [damage](damage.md)

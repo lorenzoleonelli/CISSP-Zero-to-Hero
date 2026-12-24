@@ -2,15 +2,12 @@
 term: Fuzzing
 slug: fuzzing
 manual_locked: false
-summary: Per SANS, the use of special regression testing tools to generate out-of-spec
-  input for an application in order to find security vulnerabilities. Also see "regression
+summary: The use of special regression testing tools to generate out-of-spec input
+  for an application in order to find security vulnerabilities. Also see "regression
   testing".
+summary_source: SANS Glossary
 aliases: []
-related_terms:
-- regression
-- testing
-- application
-- negative-control-security
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,9 +19,3 @@ sources:
 ### SANS — SANS Glossary
 > "The use of special regression testing tools to generate out-of-spec input for an application in order to find security vulnerabilities. Also see "regression testing"."
 > Link: https://www.sans.org/security-resources/glossary-of-terms
-
-## Related Terms
-- [regression](regression.md)
-- [testing](testing.md)
-- [application](application.md)
-- [negative-control-security](negative-control-security.md)

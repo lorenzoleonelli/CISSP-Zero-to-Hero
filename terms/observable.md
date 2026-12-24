@@ -2,14 +2,11 @@
 term: Observable
 slug: observable
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-150), an event (benign or malicious) on a network
-  or system.
+summary: An event (benign or malicious) on a network or system.
+summary_source: NIST CSRC (NIST SP 800-150)
 aliases: []
 related_terms:
-- event
 - benign
-- network
-- backup
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,7 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/observable
 
 ## Related Terms
-- [event](event.md)
 - [benign](benign.md)
-- [network](network.md)
-- [backup](backup.md)

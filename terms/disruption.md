@@ -2,24 +2,15 @@
 term: Disruption
 slug: disruption
 manual_locked: false
-summary: 'Per SANS, a circumstance or event that interrupts or prevents the correct
-  operation of system services and functions. Per CISA, an event which causes unplanned
-  interruption in operations or functions for an unacceptable length of time. Per
-  IETF RFC 4949 (Informational / Cross-reference), a circumstance or event that interrupts
-  or prevents the correct operation of system services and functions. (See: availability,
-  critical, system integrity, threat consequence.) Tutorial: Disruption is a type
-  of threat consequence; it can be caused by the following types of threat actions:
-  incapacitation, corruption, and obstruction.'
+summary: A circumstance or event that interrupts or prevents the correct operation
+  of system services and functions.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - availability
 - critical
 - system-integrity
 - threat-consequence
-- event
-- operation
-- backup
-- reference
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -44,7 +35,9 @@ sources:
 > Link: https://www.cisa.gov/
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "A circumstance or event that interrupts or prevents the correct operation of system services and functions. (See: availability, critical, system integrity, threat consequence.) Tutorial: Disruption is a type of threat consequence; it can be caused by the following types of threat actions: incapacitation, corruption, and obstruction."
+> A circumstance or event that interrupts or prevents the correct operation of system services and functions. (See: availability, critical, system integrity, threat consequence.)
+>
+> Tutorial: Disruption is a type of threat consequence; it can be caused by the following types of threat actions: incapacitation, corruption, and obstruction.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
@@ -52,7 +45,3 @@ sources:
 - [critical](critical.md)
 - [system-integrity](system-integrity.md)
 - [threat-consequence](threat-consequence.md)
-- [event](event.md)
-- [operation](operation.md)
-- [backup](backup.md)
-- [reference](reference.md)

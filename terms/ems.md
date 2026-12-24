@@ -2,15 +2,19 @@
 term: EMS
 slug: ems
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7250, NISTIR 7387), an improved message system for
-  GSM mobile phones allowing picture, sound, animation and text elements to be conveyed
-  through one or more concatenated SMS messages.
+summary: an improved message system for GSM mobile phones allowing picture, sound,
+  animation and text elements to be conveyed through one or more concatenated SMS
+  messages.
+summary_source: NIST CSRC (NISTIR 7250, NISTIR 7387)
 aliases:
-- Enhanced Messaging Service (EMS)
+- Emergency Management System
+- Emergency Medical Services
+- Energy Management System
 - Enhanced Messaging Service
+- Enhanced Messaging Service (EMS)
 related_terms:
-- message
-- backup
+- global-system-for-mobile-communications-gsm
+- short-message-service-sms
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -32,5 +36,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/enhanced_messaging_service
 
 ## Related Terms
-- [message](message.md)
-- [backup](backup.md)
+- [global-system-for-mobile-communications-gsm](global-system-for-mobile-communications-gsm.md)
+- [short-message-service-sms](short-message-service-sms.md)

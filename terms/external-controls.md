@@ -2,17 +2,16 @@
 term: external controls
 slug: external-controls
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), /COMPUSEC/ Refers to
-  administrative security, personnel security, and physical security. (Compare: internal
-  controls.).'
+summary: '/COMPUSEC/ Refers to administrative security, personnel security, and physical
+  security. (Compare: internal controls.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - internal-controls
-- reference
-- compusec
 - administrative-security
 - personnel-security
 - physical-security
+- compusec
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,8 +26,7 @@ sources:
 
 ## Related Terms
 - [internal-controls](internal-controls.md)
-- [reference](reference.md)
-- [compusec](compusec.md)
 - [administrative-security](administrative-security.md)
 - [personnel-security](personnel-security.md)
 - [physical-security](physical-security.md)
+- [compusec](compusec.md)

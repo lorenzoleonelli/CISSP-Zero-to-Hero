@@ -2,14 +2,16 @@
 term: Key component
 slug: key-component
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 3),
-  see Cryptographic key component.
-aliases: []
+summary: One of at least two parameters that have the same security properties (e.g.,
+  randomness) as a cryptographic key; parameters are combined using an approved cryptographic
+  function to form a plaintext cryptographic key before use.
+summary_source: NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
+aliases:
+- Cryptographic key component
 related_terms:
 - cryptographic-key-component
 - security-properties
 - cryptographic-key
-- approved
 - cryptographic-function
 - plaintext
 review_status: needs_review
@@ -36,6 +38,5 @@ sources:
 - [cryptographic-key-component](cryptographic-key-component.md)
 - [security-properties](security-properties.md)
 - [cryptographic-key](cryptographic-key.md)
-- [approved](approved.md)
 - [cryptographic-function](cryptographic-function.md)
 - [plaintext](plaintext.md)

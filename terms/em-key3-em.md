@@ -2,10 +2,11 @@
 term: <em>Key3</em>
 slug: em-key3-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38B), the third component of a TDEA key.
+summary: The third component of a TDEA key.
+summary_source: NIST CSRC (NIST SP 800-38B)
 aliases: []
 related_terms:
-- fckms-component-component
+- tdea
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,4 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/key3
 
 ## Related Terms
-- [fckms-component-component](fckms-component-component.md)
+- [tdea](tdea.md)

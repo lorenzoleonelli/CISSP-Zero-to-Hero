@@ -2,17 +2,11 @@
 term: operational environment
 slug: operational-environment
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160v1r1), context determining the setting and
-  circumstance of all influences on a delivered system.
+summary: Context determining the setting and circumstance of all influences on a delivered
+  system.
+summary_source: NIST CSRC (NIST SP 800-160v1r1)
 aliases: []
-related_terms:
-- context
-- backup
-- environment
-- checklist
-- negative-control-security
-- sector
-- specific
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -46,12 +40,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-70 Rev. 3)
 > "Standalone, Managed, or Custom (including Specialized Security-Limited Functionality, Legacy, and Sector Specific)."
 > Link: https://csrc.nist.gov/glossary/term/operational_environment
-
-## Related Terms
-- [context](context.md)
-- [backup](backup.md)
-- [environment](environment.md)
-- [checklist](checklist.md)
-- [negative-control-security](negative-control-security.md)
-- [sector](sector.md)
-- [specific](specific.md)

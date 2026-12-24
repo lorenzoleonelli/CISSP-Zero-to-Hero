@@ -2,11 +2,11 @@
 term: Turing complete
 slug: turing-complete
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8202), a system (computer system, programming language,
-  etc.) that can be used for any algorithm, regardless of complexity, to find a solution.
+summary: A system (computer system, programming language, etc.) that can be used for
+  any algorithm, regardless of complexity, to find a solution.
+summary_source: NIST CSRC (NISTIR 8202)
 aliases: []
 related_terms:
-- backup
 - computer-system
 - algorithm
 review_status: sourced_draft
@@ -22,6 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/turing_complete
 
 ## Related Terms
-- [backup](backup.md)
 - [computer-system](computer-system.md)
 - [algorithm](algorithm.md)

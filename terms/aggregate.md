@@ -2,11 +2,10 @@
 term: Aggregate
 slug: aggregate
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-54), to combine several more-specific prefixes
-  into a less-specific prefix.
+summary: To combine several more-specific prefixes into a less-specific prefix.
+summary_source: NIST CSRC (NIST SP 800-54)
 aliases: []
-related_terms:
-- specific
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-54)
 > "To combine several more-specific prefixes into a less-specific prefix."
 > Link: https://csrc.nist.gov/glossary/term/aggregate
-
-## Related Terms
-- [specific](specific.md)

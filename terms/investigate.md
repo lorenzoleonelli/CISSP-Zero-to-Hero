@@ -2,14 +2,14 @@
 term: Investigate
 slug: investigate
 manual_locked: false
-summary: Per CISA, a NICE Framework category consisting of specialty areas responsible
-  for the investigation of cyber events and/or crimes of IT systems, networks, and
-  digital evidence.
+summary: A NICE Framework category consisting of specialty areas responsible for the
+  investigation of cyber events and/or crimes of IT systems, networks, and digital
+  evidence.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - category
 - investigation
-- cyber
 - digital-evidence
 review_status: sourced_draft
 review_reasons: []
@@ -26,5 +26,4 @@ sources:
 ## Related Terms
 - [category](category.md)
 - [investigation](investigation.md)
-- [cyber](cyber.md)
 - [digital-evidence](digital-evidence.md)

@@ -2,15 +2,14 @@
 term: Heap Spraying
 slug: heap-spraying
 manual_locked: false
-summary: Per Huntress, heap Spraying is a specialized cyberattack technique where
-  an attacker floods a system's memory "heap" with malicious code to increase the
-  chances of a successful exploit.
+summary: Heap Spraying is a specialized cyberattack technique where an attacker floods
+  a system's memory "heap" with malicious code to increase the chances of a successful
+  exploit.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - cyberattack
-- technique
 - attacker
-- backup
 - malicious-code
 - exploit
 review_status: sourced_draft
@@ -27,8 +26,6 @@ sources:
 
 ## Related Terms
 - [cyberattack](cyberattack.md)
-- [technique](technique.md)
 - [attacker](attacker.md)
-- [backup](backup.md)
 - [malicious-code](malicious-code.md)
 - [exploit](exploit.md)

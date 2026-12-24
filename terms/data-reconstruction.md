@@ -2,16 +2,13 @@
 term: data reconstruction
 slug: data-reconstruction
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), privacy attacks that reconstruct sensitive
-  data in a model’s training data from aggregate information.
+summary: Privacy attacks that reconstruct sensitive data in a model’s training data
+  from aggregate information.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
 - privacy
 - sensitive
-- model
-- training
-- aggregate
-- information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,7 +24,3 @@ sources:
 ## Related Terms
 - [privacy](privacy.md)
 - [sensitive](sensitive.md)
-- [model](model.md)
-- [training](training.md)
-- [aggregate](aggregate.md)
-- [information](information.md)

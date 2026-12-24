@@ -2,22 +2,14 @@
 term: architecture
 slug: architecture
 manual_locked: false
-summary: 'Per NIST CSRC (FIPS 201-3), a highly structured specification of an acceptable
-  approach within a framework for solving a specific problem. An architecture contains
-  descriptions of all the <i>components</i> of a selected, acceptable solution while
-  allowing certain details of specific <i>components</i> to be variable to satisfy
-  related constraints (e.g., costs, local environment, user acceptability). Per IETF
-  RFC 4949 (Informational / Cross-reference), see: security architecture, system architecture.'
-aliases: []
+summary: A highly structured specification of an acceptable approach within a framework
+  for solving a specific problem.
+summary_source: NIST CSRC (FIPS 201-3)
+aliases:
+- security architecture
 related_terms:
 - security-architecture
 - system-architecture
-- specification
-- acceptable
-- approach
-- specific
-- double-spend-attack
-- variable
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -51,9 +43,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/architecture
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-27 Rev. A)
-  url: https://csrc.nist.gov/glossary/term/architecture
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
   url: https://csrc.nist.gov/glossary/term/architecture
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160 Vol. 1)
@@ -106,10 +95,6 @@ sources:
 > "complying with the principles that drive the system design; i.e., guidelines on the placement and implementation of specific security services within various distributed computing environments."
 > Link: https://csrc.nist.gov/glossary/term/architecture
 
-### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
-> "Fundamental concepts or properties of a system in its environment embodied in its elements, relationships, and in the principles of its design and evolution."
-> Link: https://csrc.nist.gov/glossary/term/architecture
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
 > "A set of related physical and logical representations (i.e., views) of a system or a solution. The architecture conveys information about system/solution elements, interconnections, relationships, and behavior at different levels of abstractions and with different scopes. Refer to security architecture."
 > Link: https://csrc.nist.gov/glossary/term/architecture
@@ -125,9 +110,3 @@ sources:
 ## Related Terms
 - [security-architecture](security-architecture.md)
 - [system-architecture](system-architecture.md)
-- [specification](specification.md)
-- [acceptable](acceptable.md)
-- [approach](approach.md)
-- [specific](specific.md)
-- [double-spend-attack](double-spend-attack.md)
-- [variable](variable.md)

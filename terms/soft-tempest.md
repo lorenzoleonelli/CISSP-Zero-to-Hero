@@ -2,17 +2,13 @@
 term: soft TEMPEST
 slug: soft-tempest
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Other / Non-security term), the use of software techniques
-  to reduce the radio frequency information leakage from computer displays and keyboards.
-  [Kuhn] (See: TEMPEST.).'
+summary: 'The use of software techniques to reduce the radio frequency information
+  leakage from computer displays and keyboards. [Kuhn] (See: TEMPEST.)'
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases: []
 related_terms:
 - tempest
-- negative-control-security
-- software
-- frequency
 - information-leakage
-- computer
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,8 +23,4 @@ sources:
 
 ## Related Terms
 - [tempest](tempest.md)
-- [negative-control-security](negative-control-security.md)
-- [software](software.md)
-- [frequency](frequency.md)
 - [information-leakage](information-leakage.md)
-- [computer](computer.md)

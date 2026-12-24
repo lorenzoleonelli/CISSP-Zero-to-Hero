@@ -2,20 +2,18 @@
 term: CPE Attribute Comparison
 slug: cpe-attribute-comparison
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7696), the first phase of CPE name matching, where
-  a matching engine compares each of the A-V pairs of a source CPE name to the corresponding
-  A-V pair of a target name in order to specify one of four possible logical attribute
-  comparison relations for each attribute in a CPE name.
+summary: The first phase of CPE name matching, where a matching engine compares each
+  of the A-V pairs of a source CPE name to the corresponding A-V pair of a target
+  name in order to specify one of four possible logical attribute comparison relations
+  for each attribute in a CPE name.
+summary_source: NIST CSRC (NISTIR 7696)
 aliases: []
 related_terms:
-- first
-- phase
 - cpe-name-matching
-- matching
 - cpe-name
 - target-name
 - attribute
-- comparison
+- common-platform-enumeration-cpe
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -29,11 +27,8 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/cpe_attribute_comparison
 
 ## Related Terms
-- [first](first.md)
-- [phase](phase.md)
 - [cpe-name-matching](cpe-name-matching.md)
-- [matching](matching.md)
 - [cpe-name](cpe-name.md)
 - [target-name](target-name.md)
 - [attribute](attribute.md)
-- [comparison](comparison.md)
+- [common-platform-enumeration-cpe](common-platform-enumeration-cpe.md)

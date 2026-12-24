@@ -2,42 +2,18 @@
 term: Secure Sockets Layer (SSL)
 slug: secure-sockets-layer-ssl
 manual_locked: false
-summary: 'Per SANS, a protocol developed by Netscape for transmitting private documents
-  via the Internet. SSL works by using a public key to encrypt data that''s transferred
-  over the SSL connection. Per NIST CSRC (NIST SP 800-63-4), an authentication and
-  security protocol that is widely implemented in browsers and web servers. TLS provides
-  confidentiality, certificate-based authentication of the receiving (server) endpoint,
-  and certificate-based authentication of the originating (client) endpoint. TLS is
-  specified in [RFC8446] and [SP800-52]. Per IETF RFC 4949 (Normative / Defined term),
-  an Internet protocol (originally developed by Netscape Communications, Inc.) that
-  uses connection-oriented end-to-end encryption to provide data confidentiality service
-  and data integrity service for traffic between a client (often a web browser) and
-  a server, and that can optionally provide peer entity authentication between the
-  client and the server. (See: Transport Layer Security.) Tutorial: SSL has two layers;
-  SSL''s lower layer, the SSL Record Protocol, is layered on top of an IPS Transport-Layer
-  protocol and encapsulates protocols that run in the upper layer. The upper- layer
-  protocols are the three SSL management protocols -- SSL Handshake Protocol, SSL
-  Change Cipher Spec Protocol, or SSL Alert Protocol -- and some Application-Layer
-  protocol (e.g., HTTP). The SSL management protocols provide asymmetric cryptography
-  for server authentication (verifying the server''s identity to the client) and optional
-  client authentication (verifying the client''s identity to the server), and also
-  enable them, before the application protocol transmits or receives data, to negotiate
-  a symmetric encryption algorithm and secret session key (to use for data confidentiality
-  service) and a keyed hash (to use for data integrity service). SSL is independent
-  of the application it encapsulates, and any application can layer on top of SSL
-  transparently. However, many Internet applications might be better served by IPsec.'
+summary: A protocol developed by Netscape for transmitting private documents via the
+  Internet. SSL works by using a public key to encrypt data that's transferred over
+  the SSL connection.
+summary_source: SANS Glossary
 aliases:
 - Secure Sockets Layer
 - SSL
+- Transport Layer Security (TLS)
 related_terms:
 - transport-layer-security-tls
-- protocol
-- internet
 - public-key
 - encrypt
-- authentication
-- negative-control-security
-- confidentiality
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -56,9 +32,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/secure_sockets_layer
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-95)
-  url: https://csrc.nist.gov/glossary/term/secure_sockets_layer
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
   url: https://csrc.nist.gov/glossary/term/secure_sockets_layer
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-63-3)
@@ -109,10 +82,6 @@ sources:
 > "Provides privacy and reliability between two communicating applications. It is designed to encapsulate other protocols, such as HTTP. SSL v3.0 was released in 1996. It has been succeeded by IETF's TLS."
 > Link: https://csrc.nist.gov/glossary/term/secure_sockets_layer
 
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "A protocol used for protecting private information during transmission via the Internet. Note: SSL works by using the service public key to encrypt a secret key that is used to encrypt the data that is transferred over the SSL session. Most web browsers support SSL and many web sites use the protocol to obtain confidential user information, such as credit card numbers. By convention, URLs that require an SSL connection start with "https:" instead of "http:". The default port for SSL is 443."
-> Link: https://csrc.nist.gov/glossary/term/secure_sockets_layer
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-3)
 > "See Transport Layer Security (TLS)."
 > Link: https://csrc.nist.gov/glossary/term/secure_sockets_layer
@@ -138,7 +107,13 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/secure_sockets_layer
 
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "An Internet protocol (originally developed by Netscape Communications, Inc.) that uses connection-oriented end-to-end encryption to provide data confidentiality service and data integrity service for traffic between a client (often a web browser) and a server, and that can optionally provide peer entity authentication between the client and the server. (See: Transport Layer Security.) Tutorial: SSL has two layers; SSL's lower layer, the SSL Record Protocol, is layered on top of an IPS Transport-Layer protocol and encapsulates protocols that run in the upper layer. The upper- layer protocols are the three SSL management protocols -- SSL Handshake Protocol, SSL Change Cipher Spec Protocol, or SSL Alert Protocol -- and some Application-Layer protocol (e.g., HTTP). The SSL management protocols provide asymmetric cryptography for server authentication (verifying the server's identity to the client) and optional client authentication (verifying the client's identity to the server), and also enable them, before the application protocol transmits or receives data, to negotiate a symmetric encryption algorithm and secret session key (to use for data confidentiality service) and a keyed hash (to use for data integrity service). SSL is independent of the application it encapsulates, and any application can layer on top of SSL transparently. However, many Internet applications might be better served by IPsec."
+> An Internet protocol (originally developed by Netscape Communications, Inc.) that uses connection-oriented end-to-end encryption to provide data confidentiality service and data integrity service for traffic between a client (often a web browser) and a server, and that can optionally provide peer entity authentication between the client and the server. (See: Transport Layer Security.)
+>
+> Tutorial: SSL has two layers; SSL's lower layer, the SSL Record Protocol, is layered on top of an IPS Transport-Layer protocol and encapsulates protocols that run in the upper layer. The upper- layer protocols are the three SSL management protocols -- SSL Handshake Protocol, SSL Change Cipher Spec Protocol, or SSL Alert Protocol -- and some Application-Layer protocol (e.g., HTTP).
+>
+> The SSL management protocols provide asymmetric cryptography for server authentication (verifying the server's identity to the client) and optional client authentication (verifying the client's identity to the server), and also enable them, before the application protocol transmits or receives data, to negotiate a symmetric encryption algorithm and secret session key (to use for data confidentiality service) and a keyed hash (to use for data integrity service).
+>
+> SSL is independent of the application it encapsulates, and any application can layer on top of SSL transparently. However, many Internet applications might be better served by IPsec.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
@@ -151,10 +126,5 @@ sources:
 
 ## Related Terms
 - [transport-layer-security-tls](transport-layer-security-tls.md)
-- [protocol](protocol.md)
-- [internet](internet.md)
 - [public-key](public-key.md)
 - [encrypt](encrypt.md)
-- [authentication](authentication.md)
-- [negative-control-security](negative-control-security.md)
-- [confidentiality](confidentiality.md)

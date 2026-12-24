@@ -2,17 +2,14 @@
 term: Key-Encapsulation Mechanism
 slug: key-encapsulation-mechanism
 manual_locked: false
-summary: Per NIST CSRC (FIPS 203, NIST IR 8547), a set of three cryptographic algorithms
-  (KeyGen, Encaps, and Decaps) that can be used by two parties to establish a shared
-  secret key over a public channel.
-aliases: []
+summary: A set of three cryptographic algorithms (KeyGen, Encaps, and Decaps) that
+  can be used by two parties to establish a shared secret key over a public channel.
+summary_source: NIST CSRC (FIPS 203, NIST IR 8547)
+aliases:
+- KEM
 related_terms:
-- cryptographic
 - shared-secret-key
 - public-channel
-- key-generation
-- encapsulation
-- decapsulation
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,9 +31,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/key_encapsulation_mechanism
 
 ## Related Terms
-- [cryptographic](cryptographic.md)
 - [shared-secret-key](shared-secret-key.md)
 - [public-channel](public-channel.md)
-- [key-generation](key-generation.md)
-- [encapsulation](encapsulation.md)
-- [decapsulation](decapsulation.md)

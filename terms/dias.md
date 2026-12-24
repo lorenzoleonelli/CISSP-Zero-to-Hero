@@ -2,15 +2,15 @@
 term: DIAS
 slug: dias
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4), documents the results of the digital identity
-  risk management process. This includes the impact assessment, initial assurance
-  level selection, and tailoring process.
-aliases: []
+summary: Documents the results of the digital identity risk management process. This
+  includes the impact assessment, initial assurance level selection, and tailoring
+  process.
+summary_source: NIST CSRC (NIST SP 800-63-4)
+aliases:
+- Digital Identity Acceptance Statement
 related_terms:
-- results
 - digital-identity
-- risk-management
-- process
+- capability-manage-and-assess-risk
 - impact
 - assurance-level
 review_status: sourced_draft
@@ -26,9 +26,7 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/dias
 
 ## Related Terms
-- [results](results.md)
 - [digital-identity](digital-identity.md)
-- [risk-management](risk-management.md)
-- [process](process.md)
+- [capability-manage-and-assess-risk](capability-manage-and-assess-risk.md)
 - [impact](impact.md)
 - [assurance-level](assurance-level.md)

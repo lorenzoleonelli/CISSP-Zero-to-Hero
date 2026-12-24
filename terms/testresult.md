@@ -2,13 +2,12 @@
 term: TestResult
 slug: testresult
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7275 Rev. 4), the container for XCCDF results. May
-  be the root node of an XCCDF results document.
+summary: The container for XCCDF results. May be the root node of an XCCDF results
+  document.
+summary_source: NIST CSRC (NISTIR 7275 Rev. 4)
 aliases: []
 related_terms:
-- container
 - extensible-configuration-checklist-description-format-xccdf
-- results
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/testresult
 
 ## Related Terms
-- [container](container.md)
 - [extensible-configuration-checklist-description-format-xccdf](extensible-configuration-checklist-description-format-xccdf.md)
-- [results](results.md)

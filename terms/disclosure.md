@@ -2,11 +2,12 @@
 term: disclosure
 slug: disclosure
 manual_locked: false
-summary: 'Per IETF RFC 4949, see: unauthorized disclosure. Compare: exposure.'
+summary: Reference entry for disclosure.
+summary_source: ''
 aliases: []
 related_terms:
-- unauthorized-disclosure
 - exposure
+- unauthorized-disclosure
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,5 +21,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [unauthorized-disclosure](unauthorized-disclosure.md)
 - [exposure](exposure.md)
+- [unauthorized-disclosure](unauthorized-disclosure.md)

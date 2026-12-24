@@ -2,14 +2,13 @@
 term: entrapment
 slug: entrapment
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), "The deliberate planting
-  of apparent flaws in a system for the purpose of detecting attempted penetrations
-  or confusing an intruder about which flaws to exploit." [FP039] (See: honey pot.).'
+summary: '"The deliberate planting of apparent flaws in a system for the purpose of
+  detecting attempted penetrations or confusing an intruder about which flaws to exploit."
+  [FP039] (See: honey pot.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - honey-pot
-- reference
-- backup
 - intruder
 - exploit
 review_status: sourced_draft
@@ -26,7 +25,5 @@ sources:
 
 ## Related Terms
 - [honey-pot](honey-pot.md)
-- [reference](reference.md)
-- [backup](backup.md)
 - [intruder](intruder.md)
 - [exploit](exploit.md)

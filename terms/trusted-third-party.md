@@ -2,18 +2,13 @@
 term: Trusted Third Party
 slug: trusted-third-party
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-89), an entity other than the owner and verifier
-  that is trusted by the owner, the verifier or both to provide certain services.
-aliases: []
+summary: An entity other than the owner and verifier that is trusted by the owner,
+  the verifier or both to provide certain services.
+summary_source: NIST CSRC (NIST SP 800-89)
+aliases:
+- TTP
 related_terms:
-- entity
-- owner
-- verifier
 - trusted
-- key-pair
-- trusted-party
-- party
-- key-establishment
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -70,11 +65,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/trusted_third_party
 
 ## Related Terms
-- [entity](entity.md)
-- [owner](owner.md)
-- [verifier](verifier.md)
 - [trusted](trusted.md)
-- [key-pair](key-pair.md)
-- [trusted-party](trusted-party.md)
-- [party](party.md)
-- [key-establishment](key-establishment.md)

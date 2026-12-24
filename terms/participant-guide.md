@@ -2,13 +2,11 @@
 term: Participant Guide
 slug: participant-guide
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-84), an exercise document that typically contains
-  the exercise’s purpose, scope, objectives, and scenario, and a copy of the IT plan
-  being exercised.
+summary: An exercise document that typically contains the exercise’s purpose, scope,
+  objectives, and scenario, and a copy of the IT plan being exercised
+summary_source: NIST CSRC (NIST SP 800-84)
 aliases: []
-related_terms:
-- exercise
-- scenario
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,7 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-84)
 > "An exercise document that typically contains the exercise’s purpose, scope, objectives, and scenario, and a copy of the IT plan being exercised"
 > Link: https://csrc.nist.gov/glossary/term/participant_guide
-
-## Related Terms
-- [exercise](exercise.md)
-- [scenario](scenario.md)

@@ -2,15 +2,13 @@
 term: Media Access Control (MAC)
 slug: media-access-control-mac
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-108, NIST SP 800-56C), message Authentication
-  Code.
+summary: Message Authentication Code.
+summary_source: NIST CSRC (NIST SP 800-108, NIST SP 800-56C)
 aliases:
 - Media Access Control
 - MAC
 related_terms:
 - mandatory-access-control-mac
-- value
-- network-interface
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,5 +32,3 @@ sources:
 
 ## Related Terms
 - [mandatory-access-control-mac](mandatory-access-control-mac.md)
-- [value](value.md)
-- [network-interface](network-interface.md)

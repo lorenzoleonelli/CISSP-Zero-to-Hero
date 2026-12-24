@@ -2,13 +2,14 @@
 term: designated cipher function
 slug: designated-cipher-function
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38F), as part of the choice of the underlying
-  block cipher with a KEK, either the forward transformation or the inverse transformation.
+summary: As part of the choice of the underlying block cipher with a KEK, either the
+  forward transformation or the inverse transformation.
+summary_source: NIST CSRC (NIST SP 800-38F)
 aliases: []
 related_terms:
 - block-cipher
-- transformation
 - inverse-transformation
+- kek
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,5 +24,5 @@ sources:
 
 ## Related Terms
 - [block-cipher](block-cipher.md)
-- [transformation](transformation.md)
 - [inverse-transformation](inverse-transformation.md)
+- [kek](kek.md)

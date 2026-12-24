@@ -2,14 +2,14 @@
 term: Physical-security compromise
 slug: physical-security-compromise
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), the unauthorized access to sensitive data,
-  hardware, and/or software by physical means.
+summary: The unauthorized access to sensitive data, hardware, and/or software by physical
+  means.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
 - unauthorized-access
 - sensitive
 - hardware
-- software
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,4 +26,3 @@ sources:
 - [unauthorized-access](unauthorized-access.md)
 - [sensitive](sensitive.md)
 - [hardware](hardware.md)
-- [software](software.md)

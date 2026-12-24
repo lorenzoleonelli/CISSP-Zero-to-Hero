@@ -2,7 +2,8 @@
 term: Sequence
 slug: sequence
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-90A Rev. 1), an ordered set of quantities.
+summary: An ordered set of quantities.
+summary_source: NIST CSRC (NIST SP 800-90A Rev. 1)
 aliases: []
 related_terms: []
 review_status: needs_review

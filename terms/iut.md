@@ -2,8 +2,10 @@
 term: IUT
 slug: iut
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-20), implementation Under Test.
-aliases: []
+summary: Implementation Under Test
+summary_source: NIST CSRC (NIST SP 800-20)
+aliases:
+- Implementation Under Test
 related_terms:
 - implementation-under-test
 review_status: sourced_draft

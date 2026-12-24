@@ -2,14 +2,14 @@
 term: syllabary
 slug: syllabary
 manual_locked: false
-summary: Per IETF RFC 4949 (Normative / Defined term), /encryption/ A list of individual
-  letters, combinations of letters, or syllables, with their equivalent code groups,
-  used for spelling out proper names or other unusual words that are not present in
-  the basic vocabulary (i.e., are not in the codebook) of a code used for encryption.
+summary: /encryption/ A list of individual letters, combinations of letters, or syllables,
+  with their equivalent code groups, used for spelling out proper names or other unusual
+  words that are not present in the basic vocabulary (i.e., are not in the codebook)
+  of a code used for encryption.
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - encryption
-- individual
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,4 +24,3 @@ sources:
 
 ## Related Terms
 - [encryption](encryption.md)
-- [individual](individual.md)

@@ -2,12 +2,14 @@
 term: CKMS
 slug: ckms
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), a Cryptographic Key Management System that
-  conforms to the requirements of [NIST SP 800-130].
-aliases: []
+summary: A Cryptographic Key Management System that conforms to the requirements of
+  [NIST SP 800-130].
+summary_source: NIST CSRC (NIST SP 800-152)
+aliases:
+- Crypto Key Management System
+- Cryptographic Key Management System
 related_terms:
-- cryptographic-key
-- backup
+- national-institute-of-standards-and-technology-nist
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,5 +23,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/ckms
 
 ## Related Terms
-- [cryptographic-key](cryptographic-key.md)
-- [backup](backup.md)
+- [national-institute-of-standards-and-technology-nist](national-institute-of-standards-and-technology-nist.md)

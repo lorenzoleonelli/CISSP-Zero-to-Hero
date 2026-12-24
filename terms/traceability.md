@@ -2,13 +2,12 @@
 term: traceability
 slug: traceability
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160v1r1), discernible association among two or
-  more logical entities, such as requirements, system elements, verifications, or
-  tasks.
+summary: Discernible association among two or more logical entities, such as requirements,
+  system elements, verifications, or tasks.
+summary_source: NIST CSRC (NIST SP 800-160v1r1)
 aliases: []
 related_terms:
 - association
-- backup
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,4 +22,3 @@ sources:
 
 ## Related Terms
 - [association](association.md)
-- [backup](backup.md)

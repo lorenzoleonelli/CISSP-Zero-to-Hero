@@ -2,14 +2,16 @@
 term: RTO
 slug: rto
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-34 Rev. 1), the overall length of time an information
-  system’s components can be in the recovery phase before negatively impacting the
-  organization’s mission or mission/business processes.
-aliases: []
+summary: The overall length of time an information system’s components can be in the
+  recovery phase before negatively impacting the organization’s mission or mission/business
+  processes.
+summary_source: NIST CSRC (NIST SP 800-34 Rev. 1)
+aliases:
+- Recovery Time Objective
+- recovery time objectives
 related_terms:
 - information-system
 - recovery
-- phase
 - mission
 review_status: sourced_draft
 review_reasons: []
@@ -26,5 +28,4 @@ sources:
 ## Related Terms
 - [information-system](information-system.md)
 - [recovery](recovery.md)
-- [phase](phase.md)
 - [mission](mission.md)

@@ -2,9 +2,11 @@
 term: AML
 slug: aml
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), attacks that exploit the statistical,
-  data-based nature of ma­chine learning systems.
-aliases: []
+summary: Attacks that exploit the statistical, data-based nature of ma­chine learning
+  systems.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
+aliases:
+- adversarial machine learning
 related_terms:
 - exploit
 review_status: sourced_draft

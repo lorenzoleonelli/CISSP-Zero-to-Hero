@@ -2,9 +2,10 @@
 term: program manager
 slug: program-manager
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022, NISTIR 8286B-upd1, NIST
-  SP 800-216), note: Examples of systems or devices are workstations, guards, firewalls,
+summary: 'Note: Examples of systems or devices are workstations, guards, firewalls,
   routers, web server, database server, and other infrastructure components.'
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022, NISTIR 8286B-upd1, NIST
+  SP 800-216)
 aliases: []
 related_terms:
 - web-server

@@ -2,15 +2,11 @@
 term: reference monitor concept
 slug: reference-monitor-concept
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160v1r1), an abstract model of the necessary and
-  sufficient properties that must be achieved by any mechanism that performs an access
-  mediation control function.
+summary: An abstract model of the necessary and sufficient properties that must be
+  achieved by any mechanism that performs an access mediation control function.
+summary_source: NIST CSRC (NIST SP 800-160v1r1)
 aliases: []
-related_terms:
-- model
-- mechanism
-- access
-- communicate-p-function
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,9 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
 > "An abstract model of the necessary and sufficient properties that must be achieved by any mechanism that performs an access mediation control function."
 > Link: https://csrc.nist.gov/glossary/term/reference_monitor_concept
-
-## Related Terms
-- [model](model.md)
-- [mechanism](mechanism.md)
-- [access](access.md)
-- [communicate-p-function](communicate-p-function.md)

@@ -2,17 +2,15 @@
 term: cyber resiliency control
 slug: cyber-resiliency-control
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1), a control (i.e., a base control
-  or a control enhancement), as defined in [NIST SP 800-53], that applies one or more
-  cyber resiliency techniques or approaches or that is intended to achieve one or
-  more cyber resiliency objectives.
+summary: A control (i.e., a base control or a control enhancement), as defined in
+  [NIST SP 800-53], that applies one or more cyber resiliency techniques or approaches
+  or that is intended to achieve one or more cyber resiliency objectives.
+summary_source: NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1)
 aliases: []
 related_terms:
 - control-enhancement
 - cyber-resiliency
-- negative-control-security
-- privacy-control
-- implementation
+- national-institute-of-standards-and-technology-nist
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -36,6 +34,4 @@ sources:
 ## Related Terms
 - [control-enhancement](control-enhancement.md)
 - [cyber-resiliency](cyber-resiliency.md)
-- [negative-control-security](negative-control-security.md)
-- [privacy-control](privacy-control.md)
-- [implementation](implementation.md)
+- [national-institute-of-standards-and-technology-nist](national-institute-of-standards-and-technology-nist.md)

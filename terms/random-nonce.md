@@ -2,14 +2,12 @@
 term: Random nonce
 slug: random-nonce
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2), a nonce containing a random-value
-  component that is generated anew for each nonce.
+summary: A nonce containing a random-value component that is generated anew for each
+  nonce.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2)
 aliases: []
 related_terms:
-- nonce
 - random
-- value
-- fckms-component-component
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,7 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/random_nonce
 
 ## Related Terms
-- [nonce](nonce.md)
 - [random](random.md)
-- [value](value.md)
-- [fckms-component-component](fckms-component-component.md)

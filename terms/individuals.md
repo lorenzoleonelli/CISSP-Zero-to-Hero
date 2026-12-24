@@ -2,14 +2,13 @@
 term: individuals
 slug: individuals
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-137, NIST SP 800-39, NIST SP
-  800-53A Rev. 4, NIST SP 800-53A Rev. 5), an assessment object that includes people
-  applying specifications, mechanisms, or activities.
+summary: An assessment object that includes people applying specifications, mechanisms,
+  or activities.
+summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-137, NIST SP 800-39, NIST
+  SP 800-53A Rev. 4, NIST SP 800-53A Rev. 5)
 aliases: []
 related_terms:
 - assessment-object
-- mechanisms
-- activities
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,5 +24,3 @@ sources:
 
 ## Related Terms
 - [assessment-object](assessment-object.md)
-- [mechanisms](mechanisms.md)
-- [activities](activities.md)

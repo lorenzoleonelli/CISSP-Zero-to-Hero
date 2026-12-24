@@ -2,21 +2,15 @@
 term: Information and Communication Technology (ICT)
 slug: information-and-communication-technology-ict
 manual_locked: false
-summary: Per CISA, an umbrella term that covers all devices, networking components,
-  applications, and systems that allow people and organizations to access, store,
-  transmit, and manipulate information digitally. Per NIST CSRC (NIST SP 800-161r1-upd1),
-  encompasses the capture, storage, retrieval, processing, display, representation,
-  presentation, organization, management, security, transfer, and interchange of data
-  and information.
+summary: An umbrella term that covers all devices, networking components, applications,
+  and systems that allow people and organizations to access, store, transmit, and
+  manipulate information digitally.
+summary_source: CISA Glossary
 aliases:
 - Information and Communication Technology
 - ICT
-related_terms:
-- access
-- information
-- capture
-- processing
-- negative-control-security
+- Information and Communications Technology
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -36,10 +30,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-161r1-upd1)
 > "Encompasses the capture, storage, retrieval, processing, display, representation, presentation, organization, management, security, transfer, and interchange of data and information."
 > Link: https://csrc.nist.gov/glossary/term/ict
-
-## Related Terms
-- [access](access.md)
-- [information](information.md)
-- [capture](capture.md)
-- [processing](processing.md)
-- [negative-control-security](negative-control-security.md)

@@ -2,15 +2,14 @@
 term: Extension Identifier
 slug: extension-identifier
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7693), any piece of identifying information provided
-  in an asset identification element that is not explicitly defined in the Asset Identification
-  schema.
+summary: Any piece of identifying information provided in an asset identification
+  element that is not explicitly defined in the Asset Identification schema.
+summary_source: NIST CSRC (NISTIR 7693)
 aliases: []
 related_terms:
 - identifying-information
 - asset-identification-element
-- asset-identification
-- schema
+- ai
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,5 +25,4 @@ sources:
 ## Related Terms
 - [identifying-information](identifying-information.md)
 - [asset-identification-element](asset-identification-element.md)
-- [asset-identification](asset-identification.md)
-- [schema](schema.md)
+- [ai](ai.md)

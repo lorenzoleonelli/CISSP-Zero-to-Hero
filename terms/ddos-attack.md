@@ -2,17 +2,14 @@
 term: DDoS Attack
 slug: ddos-attack
 manual_locked: false
-summary: Per Huntress, dDoS attack (Distributed Denial-of-Service attack) is a cyberattack
-  that floods a system, network, or website with traffic from multiple sources to
-  overwhelm it and make it unavailable to legitimate users.
+summary: DDoS attack (Distributed Denial-of-Service attack) is a cyberattack that
+  floods a system, network, or website with traffic from multiple sources to overwhelm
+  it and make it unavailable to legitimate users.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - distributed-denial-of-service-ddos
-- attack
 - cyberattack
-- backup
-- network
-- website
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,8 +24,4 @@ sources:
 
 ## Related Terms
 - [distributed-denial-of-service-ddos](distributed-denial-of-service-ddos.md)
-- [attack](attack.md)
 - [cyberattack](cyberattack.md)
-- [backup](backup.md)
-- [network](network.md)
-- [website](website.md)

@@ -2,17 +2,11 @@
 term: Virtualization
 slug: virtualization
 manual_locked: false
-summary: Per CISA, creating virtual representations of servers, storage, networks,
-  and other physical machines. Per NIST CSRC (NIST SP 800-125, NIST SP 800-190), the
-  simulation of the software and/or hardware upon which other software runs.
+summary: Creating virtual representations of servers, storage, networks, and other
+  physical machines.
+summary_source: CISA Glossary
 aliases: []
-related_terms:
-- software
-- hardware
-- abstraction
-- computer
-- environment
-- virtual-machine-vm
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -53,11 +47,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8006)
 > "The simulation of the software and/or hardware upon which other software runs; this simulated environment is called a virtual machine"
 > Link: https://csrc.nist.gov/glossary/term/virtualization
-
-## Related Terms
-- [software](software.md)
-- [hardware](hardware.md)
-- [abstraction](abstraction.md)
-- [computer](computer.md)
-- [environment](environment.md)
-- [virtual-machine-vm](virtual-machine-vm.md)

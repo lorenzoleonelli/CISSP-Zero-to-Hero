@@ -2,13 +2,11 @@
 term: degausser
 slug: degausser
 manual_locked: false
-summary: Per IETF RFC 4949 (Normative / Defined term), an electrical device that can
-  degauss magnetic storage media.
+summary: An electrical device that can degauss magnetic storage media.
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
-- device
 - degauss
-- media
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +20,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [device](device.md)
 - [degauss](degauss.md)
-- [media](media.md)

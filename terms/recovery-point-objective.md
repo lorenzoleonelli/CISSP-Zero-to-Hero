@@ -2,14 +2,11 @@
 term: Recovery Point Objective
 slug: recovery-point-objective
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-34 Rev. 1), the point in time to which data must
-  be recovered after an outage. Per Huntress, recovery Point Objective (RPO) is the
-  maximum amount of data an organization can afford to lose during an outage, measured
-  in time. It helps determine how often backups need to be done to minimize data loss.
-aliases: []
-related_terms:
-- outage
-- data-loss
+summary: The point in time to which data must be recovered after an outage.
+summary_source: NIST CSRC (NIST SP 800-34 Rev. 1)
+aliases:
+- RPO
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -29,7 +26,3 @@ sources:
 ### Huntress — Huntress Cybersecurity 101
 > "Recovery Point Objective (RPO) is the maximum amount of data an organization can afford to lose during an outage, measured in time. It helps determine how often backups need to be done to minimize data loss."
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
-
-## Related Terms
-- [outage](outage.md)
-- [data-loss](data-loss.md)

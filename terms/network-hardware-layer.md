@@ -2,12 +2,19 @@
 term: Network Hardware Layer
 slug: network-hardware-layer
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), see: Internet Protocol
-  Suite.'
+summary: 'The set of network communication protocols that are specified by the IETF,
+  and approved as Internet Standards by the IESG, within the oversight of the IAB.
+  (See: OSIRM Security Architecture.'
+summary_source: 'via Internet Protocol Suite (IPS): IETF RFC 4949 (Informational /
+  Cross-reference)'
 aliases: []
 related_terms:
 - internet-protocol-suite-ips
-- reference
+- osirm-security-architecture
+- internet-engineering-task-force-ietf
+- iesg
+- iab
+- open-systems-interconnection-osi-reference-model-osirm
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +29,8 @@ sources:
 
 ## Related Terms
 - [internet-protocol-suite-ips](internet-protocol-suite-ips.md)
-- [reference](reference.md)
+- [osirm-security-architecture](osirm-security-architecture.md)
+- [internet-engineering-task-force-ietf](internet-engineering-task-force-ietf.md)
+- [iesg](iesg.md)
+- [iab](iab.md)
+- [open-systems-interconnection-osi-reference-model-osirm](open-systems-interconnection-osi-reference-model-osirm.md)

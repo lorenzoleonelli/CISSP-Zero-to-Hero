@@ -2,13 +2,14 @@
 term: Dictionary Creator
 slug: dictionary-creator
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7697), an organization that instantiates a CPE dictionary
-  that conforms to the guidance within this specification. A dictionary creator is
-  the organization that is ultimately responsible for the dictionary.
+summary: An organization that instantiates a CPE dictionary that conforms to the guidance
+  within this specification. A dictionary creator is the organization that is ultimately
+  responsible for the dictionary.
+summary_source: NIST CSRC (NISTIR 7697)
 aliases: []
 related_terms:
 - cpe-dictionary
-- specification
+- common-platform-enumeration-cpe
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,4 +24,4 @@ sources:
 
 ## Related Terms
 - [cpe-dictionary](cpe-dictionary.md)
-- [specification](specification.md)
+- [common-platform-enumeration-cpe](common-platform-enumeration-cpe.md)

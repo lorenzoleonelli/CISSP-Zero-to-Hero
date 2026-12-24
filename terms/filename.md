@@ -2,10 +2,10 @@
 term: Filename
 slug: filename
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-86), a unique name used to reference a file.
+summary: A unique name used to reference a file.
+summary_source: NIST CSRC (NIST SP 800-86)
 aliases: []
-related_terms:
-- reference
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -17,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
 > "A unique name used to reference a file."
 > Link: https://csrc.nist.gov/glossary/term/filename
-
-## Related Terms
-- [reference](reference.md)

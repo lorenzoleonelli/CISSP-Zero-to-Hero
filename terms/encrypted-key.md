@@ -2,18 +2,13 @@
 term: encrypted key
 slug: encrypted-key
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), key that has been encrypted
-  in a system approved by the National Security Agency (NSA) for key encryption.
+summary: Key that has been encrypted in a system approved by the National Security
+  Agency (NSA) for key encryption.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
-- backup
-- approved
 - national-security-agency-nsa
 - encryption
-- cryptographic-key
-- approved-security-function
-- value
-- plaintext
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -56,11 +51,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/encrypted_key
 
 ## Related Terms
-- [backup](backup.md)
-- [approved](approved.md)
 - [national-security-agency-nsa](national-security-agency-nsa.md)
 - [encryption](encryption.md)
-- [cryptographic-key](cryptographic-key.md)
-- [approved-security-function](approved-security-function.md)
-- [value](value.md)
-- [plaintext](plaintext.md)

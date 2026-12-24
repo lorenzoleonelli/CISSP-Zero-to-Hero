@@ -2,13 +2,15 @@
 term: IMEI
 slug: imei
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7250, NISTIR 7387), a unique number programmed into
-  GSM and UMTS mobile phones.
+summary: a unique number programmed into GSM and UMTS mobile phones.
+summary_source: NIST CSRC (NISTIR 7250, NISTIR 7387)
 aliases:
-- International Mobile Equipment Identity (IMEI)
+- International Mobile Equipment Identifier
 - International Mobile Equipment Identity
+- International Mobile Equipment Identity (IMEI)
 related_terms:
-- identification
+- global-system-for-mobile-communications-gsm
+- umts
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -30,4 +32,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/international_mobile_equipment_identity
 
 ## Related Terms
-- [identification](identification.md)
+- [global-system-for-mobile-communications-gsm](global-system-for-mobile-communications-gsm.md)
+- [umts](umts.md)

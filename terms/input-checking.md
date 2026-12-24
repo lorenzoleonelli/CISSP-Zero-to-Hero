@@ -2,11 +2,11 @@
 term: input checking
 slug: input-checking
 manual_locked: false
-summary: Per NIST CSRC (FIPS 203), examination of a potential input to an algorithm
-  for the purpose of determining whether it conforms to certain requirements.
+summary: Examination of a potential input to an algorithm for the purpose of determining
+  whether it conforms to certain requirements.
+summary_source: NIST CSRC (FIPS 203)
 aliases: []
 related_terms:
-- examination
 - algorithm
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/input_checking
 
 ## Related Terms
-- [examination](examination.md)
 - [algorithm](algorithm.md)

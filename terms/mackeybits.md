@@ -2,8 +2,8 @@
 term: MacKeyBits
 slug: mackeybits
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2), the bit length of MacKey such that
-  MacKeyBits = 8 ´ MacKeyLen.
+summary: The bit length of MacKey such that MacKeyBits = 8 ´ MacKeyLen.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2)
 aliases: []
 related_terms:
 - bit-length

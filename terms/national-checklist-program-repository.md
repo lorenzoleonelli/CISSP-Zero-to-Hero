@@ -2,16 +2,14 @@
 term: National Checklist Program Repository
 slug: national-checklist-program-repository
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7511 Rev. 4), a NIST-maintained repository, which is
-  a publicly available resource that contains information on a variety of security
-  configuration checklists for specific IT products or categories of IT products.
+summary: A NIST-maintained repository, which is a publicly available resource that
+  contains information on a variety of security configuration checklists for specific
+  IT products or categories of IT products.
+summary_source: NIST CSRC (NISTIR 7511 Rev. 4)
 aliases: []
 related_terms:
 - repository
-- resource
-- information
-- negative-control-security
-- specific
+- national-institute-of-standards-and-technology-nist
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,7 +24,4 @@ sources:
 
 ## Related Terms
 - [repository](repository.md)
-- [resource](resource.md)
-- [information](information.md)
-- [negative-control-security](negative-control-security.md)
-- [specific](specific.md)
+- [national-institute-of-standards-and-technology-nist](national-institute-of-standards-and-technology-nist.md)

@@ -2,12 +2,13 @@
 term: TCP Half Open Scan
 slug: tcp-half-open-scan
 manual_locked: false
-summary: Per SANS, tCP Half Open scans work by performing the first half of a three-way
-  handshake to determine if a port is open.
+summary: TCP Half Open scans work by performing the first half of a three-way handshake
+  to determine if a port is open.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
-- first
 - handshake
+- transmission-control-protocol-tcp
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,5 +22,5 @@ sources:
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms
-- [first](first.md)
 - [handshake](handshake.md)
+- [transmission-control-protocol-tcp](transmission-control-protocol-tcp.md)

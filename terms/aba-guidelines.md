@@ -2,14 +2,15 @@
 term: ABA Guidelines
 slug: aba-guidelines
 manual_locked: false
-summary: Per IETF RFC 4949 (Normative / Defined term), "American Bar Association (ABA)
-  Digital Signature Guidelines" [DSG], a framework of legal principles for using digital
-  signatures and digital certificates in electronic commerce.
+summary: '"American Bar Association (ABA) Digital Signature Guidelines" [DSG], a framework
+  of legal principles for using digital signatures and digital certificates in electronic
+  commerce.'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - association
 - digital-signature
-- electronic-commerce
+- e-commerce
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,4 +26,4 @@ sources:
 ## Related Terms
 - [association](association.md)
 - [digital-signature](digital-signature.md)
-- [electronic-commerce](electronic-commerce.md)
+- [e-commerce](e-commerce.md)

@@ -2,12 +2,11 @@
 term: Escape
 slug: escape
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-125), the act of breaking out of a guest OS to
-  gain access to the hypervisor, other guest OSs, or the underlying host OS.
+summary: The act of breaking out of a guest OS to gain access to the hypervisor, other
+  guest OSs, or the underlying host OS.
+summary_source: NIST CSRC (NIST SP 800-125)
 aliases: []
-related_terms:
-- access
-- hypervisor
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-125)
 > "The act of breaking out of a guest OS to gain access to the hypervisor, other guest OSs, or the underlying host OS."
 > Link: https://csrc.nist.gov/glossary/term/escape
-
-## Related Terms
-- [access](access.md)
-- [hypervisor](hypervisor.md)

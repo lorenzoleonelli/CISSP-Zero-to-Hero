@@ -2,17 +2,14 @@
 term: Cyberthreats
 slug: cyberthreats
 manual_locked: false
-summary: 'Per CISA, refers to anything that has the potential to cause serious harm
-  to a computer system.
-
-  A cyberthreat is something that may or may not happen, but has the potential to
-  cause serious damage. Cyberthreats can lead to attacks on computer systems, networks
-  and more.'
+summary: Refers to anything that has the potential to cause serious harm to a computer
+  system. A cyberthreat is something that may or may not happen, but has the potential
+  to cause serious damage. Cyberthreats can lead to attacks on computer systems, networks
+  and more.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - computer-system
-- damage
-- computer
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,11 +19,9 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "Refers to anything that has the potential to cause serious harm to a computer system.
-A cyberthreat is something that may or may not happen, but has the potential to cause serious damage. Cyberthreats can lead to attacks on computer systems, networks and more."
+> Refers to anything that has the potential to cause serious harm to a computer system.
+> A cyberthreat is something that may or may not happen, but has the potential to cause serious damage. Cyberthreats can lead to attacks on computer systems, networks and more.
 > Link: https://www.cisa.gov/
 
 ## Related Terms
 - [computer-system](computer-system.md)
-- [damage](damage.md)
-- [computer](computer.md)

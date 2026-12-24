@@ -2,10 +2,13 @@
 term: renew
 slug: renew
 manual_locked: false
-summary: 'Per IETF RFC 4949, see: certificate renewal.'
+summary: The act or process by which the validity of the binding asserted by an existing
+  public-key certificate is extended in time by issuing a new certificate.
+summary_source: 'via certificate renewal: IETF RFC 4949 (Informational / Cross-reference)'
 aliases: []
 related_terms:
 - certificate-renewal
+- certificate
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,3 +23,4 @@ sources:
 
 ## Related Terms
 - [certificate-renewal](certificate-renewal.md)
+- [certificate](certificate.md)

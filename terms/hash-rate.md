@@ -2,8 +2,9 @@
 term: Hash rate
 slug: hash-rate
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8202), the number of cryptographic hash functions a
-  processor can calculate in a given time, usually denominated as hashes per second.
+summary: The number of cryptographic hash functions a processor can calculate in a
+  given time, usually denominated as hashes per second.
+summary_source: NIST CSRC (NISTIR 8202)
 aliases: []
 related_terms:
 - cryptographic-hash

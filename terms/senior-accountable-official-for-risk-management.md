@@ -2,11 +2,13 @@
 term: senior accountable official for risk management
 slug: senior-accountable-official-for-risk-management
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-37 Rev. 2), the senior official, designated by
-  the head of each agency, who has vision into all areas of the organization and is
-  responsible for alignment of information security management processes with strategic,
-  operational, and budgetary planning processes.
-aliases: []
+summary: The senior official, designated by the head of each agency, who has vision
+  into all areas of the organization and is responsible for alignment of information
+  security management processes with strategic, operational, and budgetary planning
+  processes.
+summary_source: NIST CSRC (NIST SP 800-37 Rev. 2)
+aliases:
+- SAORM
 related_terms:
 - information-security
 review_status: sourced_draft

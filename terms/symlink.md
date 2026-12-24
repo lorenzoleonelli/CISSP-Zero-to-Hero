@@ -2,12 +2,12 @@
 term: Symlink
 slug: symlink
 manual_locked: false
-summary: Per CISA, a symbolic is a Linux/UNIX link that points to another file or
-  folder on your computer, or a connected file system. Windows has a similar functionality
-  called Shortcut.
+summary: A symbolic is a Linux/UNIX link that points to another file or folder on
+  your computer, or a connected file system. Windows has a similar functionality called
+  Shortcut
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- computer
 - file-system
 review_status: sourced_draft
 review_reasons: []
@@ -22,5 +22,4 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [computer](computer.md)
 - [file-system](file-system.md)

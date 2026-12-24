@@ -2,13 +2,13 @@
 term: Cloud Access Security Broker (CASB)
 slug: cloud-access-security-broker-casb
 manual_locked: false
-summary: Per Huntress, a security checkpoint between cloud users and applications,
-  CASB manages and enforces data security policies including authentication and encryption.
+summary: A security checkpoint between cloud users and applications, CASB manages
+  and enforces data security policies including authentication and encryption.
+summary_source: Huntress Cybersecurity 101
 aliases:
 - Cloud Access Security Broker
 - CASB
 related_terms:
-- negative-control-security
 - data-security
 - authentication
 - encryption
@@ -25,7 +25,6 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
 - [data-security](data-security.md)
 - [authentication](authentication.md)
 - [encryption](encryption.md)

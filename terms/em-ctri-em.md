@@ -2,11 +2,11 @@
 term: <em>Ctri</em>
 slug: em-ctri-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38C), the ith counter block.
+summary: The ith counter block.
+summary_source: NIST CSRC (NIST SP 800-38C)
 aliases: []
 related_terms:
 - counter
-- block
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,4 +21,3 @@ sources:
 
 ## Related Terms
 - [counter](counter.md)
-- [block](block.md)

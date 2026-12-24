@@ -2,13 +2,11 @@
 term: Electronic Evidence
 slug: electronic-evidence
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-72), information and data of investigative value
-  that is stored on or transmitted by an electronic device.
+summary: Information and data of investigative value that is stored on or transmitted
+  by an electronic device.
+summary_source: NIST CSRC (NIST SP 800-72)
 aliases: []
-related_terms:
-- information
-- value
-- device
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,8 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-72)
 > "Information and data of investigative value that is stored on or transmitted by an electronic device."
 > Link: https://csrc.nist.gov/glossary/term/electronic_evidence
-
-## Related Terms
-- [information](information.md)
-- [value](value.md)
-- [device](device.md)

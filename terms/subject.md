@@ -2,28 +2,15 @@
 term: Subject
 slug: subject
 manual_locked: false
-summary: 'Per CISA, an individual, process, or device causing information to flow
-  among objects or a change to the system state. Per NIST CSRC (NIST SP 800-162),
-  the entity requesting to perform an operation upon the object. Per IETF RFC 4949,
-  1a. (I) A process in a computer system that represents a principal and that executes
-  with the privileges that have been granted to that principal. (Compare: principal,
-  user.) 1b. (I) /formal model/ A system entity that causes information to flow among
-  objects or changes the system state; technically, a process-domain pair. A subject
-  may itself be an object relative to some other subject; thus, the set of subjects
-  in a system is a subset of the set of objects. (See: Bell-LaPadula model, object.)
-  2. (I) /digital certificate/ The name (of a system entity) that is bound to the
-  data items in a digital certificate; e.g., a DN that is bound to a key in a public-key
-  certificate. (See: X.509.).'
+summary: An individual, process, or device causing information to flow among objects
+  or a change to the system state.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - principal
 - user
-- bell-lapadula-model
 - object
-- individual
-- process
-- device
-- information
+- bell-lapadula-model
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -90,15 +77,15 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/subject
 
 ### IETF RFC 4949 — IETF RFC 4949
-> "1a. (I) A process in a computer system that represents a principal and that executes with the privileges that have been granted to that principal. (Compare: principal, user.) 1b. (I) /formal model/ A system entity that causes information to flow among objects or changes the system state; technically, a process-domain pair. A subject may itself be an object relative to some other subject; thus, the set of subjects in a system is a subset of the set of objects. (See: Bell-LaPadula model, object.) 2. (I) /digital certificate/ The name (of a system entity) that is bound to the data items in a digital certificate; e.g., a DN that is bound to a key in a public-key certificate. (See: X.509.)"
+> 1a. (I) A process in a computer system that represents a principal and that executes with the privileges that have been granted to that principal. (Compare: principal, user.)
+>
+> 1b. (I) /formal model/ A system entity that causes information to flow among objects or changes the system state; technically, a process-domain pair. A subject may itself be an object relative to some other subject; thus, the set of subjects in a system is a subset of the set of objects. (See: Bell-LaPadula model, object.)
+>
+> 2. (I) /digital certificate/ The name (of a system entity) that is bound to the data items in a digital certificate; e.g., a DN that is bound to a key in a public-key certificate. (See: X.509.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [principal](principal.md)
 - [user](user.md)
-- [bell-lapadula-model](bell-lapadula-model.md)
 - [object](object.md)
-- [individual](individual.md)
-- [process](process.md)
-- [device](device.md)
-- [information](information.md)
+- [bell-lapadula-model](bell-lapadula-model.md)

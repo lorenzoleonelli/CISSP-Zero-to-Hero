@@ -2,10 +2,10 @@
 term: State Machine
 slug: state-machine
 manual_locked: false
-summary: Per SANS, a system that moves through a series of progressive conditions.
+summary: A system that moves through a series of progressive conditions.
+summary_source: SANS Glossary
 aliases: []
-related_terms:
-- backup
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -17,6 +17,3 @@ sources:
 ### SANS — SANS Glossary
 > "A system that moves through a series of progressive conditions."
 > Link: https://www.sans.org/security-resources/glossary-of-terms
-
-## Related Terms
-- [backup](backup.md)

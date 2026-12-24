@@ -2,8 +2,8 @@
 term: Well-formed
 slug: well-formed
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2), an SCAP-conformant
-  data stream or stream component.
+summary: An SCAP-conformant data stream or stream component.
+summary_source: NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2)
 aliases: []
 related_terms:
 - stream-component

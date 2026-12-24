@@ -2,23 +2,16 @@
 term: Hypertext Transfer Protocol (HTTP)
 slug: hypertext-transfer-protocol-http
 manual_locked: false
-summary: 'Per SANS, the protocol in the Internet Protocol (IP) family used to transport
-  hypertext documents across an internet. Per NIST CSRC (NIST SP 1800-16B, NISTIR
-  7250, NISTIR 7387), a standard method for communication between clients and Web
-  servers. Per IETF RFC 4949 (Informational / Cross-reference), see: Hypertext Transfer
-  Protocol.'
+summary: The protocol in the Internet Protocol (IP) family used to transport hypertext
+  documents across an internet.
+summary_source: SANS Glossary
 aliases:
 - Hypertext Transfer Protocol
 - HTTP
+- Hyper Text Transfer Protocol
 related_terms:
 - hypertext
-- protocol
 - internet-protocol-ip
-- internet
-- reference
-- application
-- client
-- server
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -63,10 +56,4 @@ sources:
 
 ## Related Terms
 - [hypertext](hypertext.md)
-- [protocol](protocol.md)
 - [internet-protocol-ip](internet-protocol-ip.md)
-- [internet](internet.md)
-- [reference](reference.md)
-- [application](application.md)
-- [client](client.md)
-- [server](server.md)

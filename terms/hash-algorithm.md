@@ -2,14 +2,11 @@
 term: Hash algorithm
 slug: hash-algorithm
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-107 Rev. 1), see hash function. “Hash algorithm”
-  and “hash function” are used interchangeably in this Recommendation.
+summary: Algorithm that creates a hash based on a message.
+summary_source: NIST CSRC (NIST SP 800-77)
 aliases: []
 related_terms:
-- hash-function
-- recommendation
 - algorithm
-- message
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -31,7 +28,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/hash_algorithm
 
 ## Related Terms
-- [hash-function](hash-function.md)
-- [recommendation](recommendation.md)
 - [algorithm](algorithm.md)
-- [message](message.md)

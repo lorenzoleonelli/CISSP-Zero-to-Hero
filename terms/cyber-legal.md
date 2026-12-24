@@ -2,12 +2,11 @@
 term: Cyber Legal
 slug: cyber-legal
 manual_locked: false
-summary: Per CISA, cyber law is the legal framework that governs the use of computers,
-  digital networks, and the internet.
+summary: Cyber law is the legal framework that governs the use of computers, digital
+  networks, and the internet
+summary_source: CISA Glossary
 aliases: []
-related_terms:
-- cyber
-- internet
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +18,3 @@ sources:
 ### CISA — CISA Glossary
 > "Cyber law is the legal framework that governs the use of computers, digital networks, and the internet"
 > Link: https://www.cisa.gov/
-
-## Related Terms
-- [cyber](cyber.md)
-- [internet](internet.md)

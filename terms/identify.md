@@ -2,13 +2,14 @@
 term: Identify
 slug: identify
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56A Rev. 2, NIST SP 800-56B Rev. 2, NIST SP 800-56B
-  Rev. 1), the bit string denoting the identifier associated with an entity.
-aliases: []
+summary: The bit string denoting the identifier associated with an entity.
+summary_source: NIST CSRC (NIST SP 800-56A Rev. 2, NIST SP 800-56B Rev. 2, NIST SP
+  800-56B Rev. 1)
+aliases:
+- ID
 related_terms:
 - bit-string
 - identifier
-- entity
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,4 +26,3 @@ sources:
 ## Related Terms
 - [bit-string](bit-string.md)
 - [identifier](identifier.md)
-- [entity](entity.md)

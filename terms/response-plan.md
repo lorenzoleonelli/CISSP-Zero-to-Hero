@@ -2,12 +2,12 @@
 term: Response Plan
 slug: response-plan
 manual_locked: false
-summary: Per CISA, a formal, written strategy that guides an organization in detecting,
-  containing, eradicating, and recovering from security breaches or cyberattacks.
+summary: A formal, written strategy that guides an organization in detecting, containing,
+  eradicating, and recovering from security breaches or cyberattacks.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - formal
-- negative-control-security
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,3 @@ sources:
 
 ## Related Terms
 - [formal](formal.md)
-- [negative-control-security](negative-control-security.md)

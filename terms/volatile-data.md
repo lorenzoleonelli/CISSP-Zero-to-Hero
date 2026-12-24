@@ -2,12 +2,10 @@
 term: Volatile Data
 slug: volatile-data
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-86), data on a live system that is lost after
-  a computer is powered down.
+summary: Data on a live system that is lost after a computer is powered down.
+summary_source: NIST CSRC (NIST SP 800-86)
 aliases: []
-related_terms:
-- backup
-- computer
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
 > "Data on a live system that is lost after a computer is powered down."
 > Link: https://csrc.nist.gov/glossary/term/volatile_data
-
-## Related Terms
-- [backup](backup.md)
-- [computer](computer.md)

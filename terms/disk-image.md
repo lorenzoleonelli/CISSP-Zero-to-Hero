@@ -2,8 +2,8 @@
 term: Disk image
 slug: disk-image
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-125), a virtual representation of a real disk
-  drive.
+summary: A virtual representation of a real disk drive.
+summary_source: NIST CSRC (NIST SP 800-125)
 aliases: []
 related_terms: []
 review_status: sourced_draft

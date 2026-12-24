@@ -2,13 +2,13 @@
 term: Serial Test
 slug: serial-test
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 6390, NISTIR 6483), the purpose of this test is to
-  determine whether the number of occurrences of m-bit overlapping patterns is approximately
-  the same as would be expected for a random sequence.
+summary: The purpose of this test is to determine whether the number of occurrences
+  of m-bit overlapping patterns is approximately the same as would be expected for
+  a random sequence.
+summary_source: NIST CSRC (NISTIR 6390, NISTIR 6483)
 aliases: []
 related_terms:
 - random
-- sequence
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,4 +23,3 @@ sources:
 
 ## Related Terms
 - [random](random.md)
-- [sequence](sequence.md)

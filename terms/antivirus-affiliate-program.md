@@ -2,20 +2,13 @@
 term: Antivirus Affiliate Program
 slug: antivirus-affiliate-program
 manual_locked: false
-summary: Per Huntress, antivirus affiliate program is a partnership arrangement where
-  affiliates promote cybersecurity software in exchange for commission-based payouts
-  tied to user actions like purchases or sign-ups. While widely used by legitimate
-  security companies, similar models are sometimes exploited by cybercriminals to
-  distribute fake antivirus tools or malware, making careful evaluation essential.
+summary: Antivirus affiliate program is a partnership arrangement where affiliates
+  promote cybersecurity software in exchange for commission-based payouts tied to
+  user actions like purchases or sign-ups.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - cybersecurity
-- software
-- negative-control-security
-- cybercriminals
-- antivirus-av
-- malware
-- evaluation
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,9 +23,3 @@ sources:
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [software](software.md)
-- [negative-control-security](negative-control-security.md)
-- [cybercriminals](cybercriminals.md)
-- [antivirus-av](antivirus-av.md)
-- [malware](malware.md)
-- [evaluation](evaluation.md)

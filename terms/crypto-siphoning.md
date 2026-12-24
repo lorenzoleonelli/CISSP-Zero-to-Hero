@@ -2,14 +2,12 @@
 term: Crypto-Siphoning
 slug: crypto-siphoning
 manual_locked: false
-summary: Per CISA, a type of cyber attach using data from cryptocurrency wallets and
-  messaging apps such as Telegram, Steam, and Discord to gather information and steal
-  cryptocurrency.
+summary: A type of cyber attach using data from cryptocurrency wallets and messaging
+  apps such as Telegram, Steam, and Discord to gather information and steal cryptocurrency.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- cyber
 - cryptocurrency
-- information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,6 +21,4 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [cyber](cyber.md)
 - [cryptocurrency](cryptocurrency.md)
-- [information](information.md)

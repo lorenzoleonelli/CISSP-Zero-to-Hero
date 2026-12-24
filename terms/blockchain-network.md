@@ -2,10 +2,10 @@
 term: Blockchain network
 slug: blockchain-network
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8202), the network in which a blockchain is being used.
+summary: the network in which a blockchain is being used.
+summary_source: NIST CSRC (NISTIR 8202)
 aliases: []
 related_terms:
-- network
 - blockchain
 review_status: sourced_draft
 review_reasons: []
@@ -20,5 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/blockchain_network
 
 ## Related Terms
-- [network](network.md)
 - [blockchain](blockchain.md)

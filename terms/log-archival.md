@@ -2,13 +2,12 @@
 term: Log Archival
 slug: log-archival
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-92), retaining logs for an extended period of
-  time, typically on removable media, a storage area network (SAN), or a specialized
-  log archival appliance or server.
+summary: Retaining logs for an extended period of time, typically on removable media,
+  a storage area network (SAN), or a specialized log archival appliance or server.
+summary_source: NIST CSRC (NIST SP 800-92)
 aliases: []
 related_terms:
-- media
-- network
+- san
 - server
 review_status: sourced_draft
 review_reasons: []
@@ -23,6 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/log_archival
 
 ## Related Terms
-- [media](media.md)
-- [network](network.md)
+- [san](san.md)
 - [server](server.md)

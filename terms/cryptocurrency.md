@@ -2,17 +2,12 @@
 term: Cryptocurrency
 slug: cryptocurrency
 manual_locked: false
-summary: Per CISA, a digital currency in which transactions are verified and records
-  maintained by a decentralized system using cryptography, rather than by a centralized
-  authority. Per Huntress, cryptocurrency is digital or virtual currency, often demanded
-  in ransomware attacks due to its decentralized and untraceable nature.
+summary: a digital currency in which transactions are verified and records maintained
+  by a decentralized system using cryptography, rather than by a centralized authority.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- records
-- backup
 - cryptography
-- authority
-- ransomware
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,8 +29,4 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [records](records.md)
-- [backup](backup.md)
 - [cryptography](cryptography.md)
-- [authority](authority.md)
-- [ransomware](ransomware.md)

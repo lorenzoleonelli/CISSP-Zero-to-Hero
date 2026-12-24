@@ -2,24 +2,16 @@
 term: Information Assurance (IA)
 slug: information-assurance-ia
 manual_locked: false
-summary: Per CISA, the strategic and operational practice of managing risks to information
-  and information systems to ensure trustworthiness across their entire lifecycle.
-  Per NIST CSRC (NIST SP 800-59, NISTIR 7622), measures that protect and defend information
-  and information systems by ensuring their availability, integrity, authentication,
-  confidentiality, and non-repudiation. These measures include providing for restoration
-  of information systems by incorporating protection, detection, and reaction capabilities.
+summary: The strategic and operational practice of managing risks to information and
+  information systems to ensure trustworthiness across their entire lifecycle.
+summary_source: CISA Glossary
 aliases:
 - Information Assurance
 - IA
+- Identification and Authentication
+- Itanium Architecture
 related_terms:
-- information
-- trustworthiness
-- measures
-- availability
-- integrity
-- authentication
-- confidentiality
-- non-repudiation
+- backup-system
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -55,11 +47,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/ia
 
 ## Related Terms
-- [information](information.md)
-- [trustworthiness](trustworthiness.md)
-- [measures](measures.md)
-- [availability](availability.md)
-- [integrity](integrity.md)
-- [authentication](authentication.md)
-- [confidentiality](confidentiality.md)
-- [non-repudiation](non-repudiation.md)
+- [backup-system](backup-system.md)

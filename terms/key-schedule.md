@@ -2,12 +2,10 @@
 term: Key schedule
 slug: key-schedule
 manual_locked: false
-summary: Per NIST CSRC (FIPS 197), the sequence of round keys that are generated from
-  the key by KEYEXPANSION.
+summary: The sequence of round keys that are generated from the key by KEYEXPANSION.
+summary_source: NIST CSRC (FIPS 197)
 aliases: []
-related_terms:
-- sequence
-- round
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (FIPS 197)
 > "The sequence of round keys that are generated from the key by KEYEXPANSION."
 > Link: https://csrc.nist.gov/glossary/term/key_schedule
-
-## Related Terms
-- [sequence](sequence.md)
-- [round](round.md)

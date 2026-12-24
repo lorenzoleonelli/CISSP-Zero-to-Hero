@@ -2,18 +2,17 @@
 term: false accept rate (FAR)
 slug: false-accept-rate-far
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), proportion of verification
-  transactions with wrongful claims of identity that are incorrectly confirmed.
+summary: Proportion of verification transactions with wrongful claims of identity
+  that are incorrectly confirmed.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases:
 - false accept rate
 - FAR
+- Federal Acquisition Regulation
+- Federal Acquisition Regulations
 related_terms:
 - verification
 - identity
-- confirmed
-- authentication
-- transaction
-- backup
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -44,7 +43,3 @@ sources:
 ## Related Terms
 - [verification](verification.md)
 - [identity](identity.md)
-- [confirmed](confirmed.md)
-- [authentication](authentication.md)
-- [transaction](transaction.md)
-- [backup](backup.md)

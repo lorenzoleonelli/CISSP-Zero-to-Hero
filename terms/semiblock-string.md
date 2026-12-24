@@ -2,13 +2,12 @@
 term: semiblock string
 slug: semiblock-string
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38F), for a given block size, a string that can
-  be represented as the concatenation of semiblocks.
+summary: For a given block size, a string that can be represented as the concatenation
+  of semiblocks.
+summary_source: NIST CSRC (NIST SP 800-38F)
 aliases: []
 related_terms:
 - block-size
-- string
-- concatenation
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,5 +22,3 @@ sources:
 
 ## Related Terms
 - [block-size](block-size.md)
-- [string](string.md)
-- [concatenation](concatenation.md)

@@ -2,13 +2,14 @@
 term: PACS
 slug: pacs
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-53 Rev. 4), an automated system that manages the
-  passage of people or assets through an opening(s) in a secure perimeter(s) based
-  on a set of authorization rules.
-aliases: []
+summary: An automated system that manages the passage of people or assets through
+  an opening(s) in a secure perimeter(s) based on a set of authorization rules.
+summary_source: NIST CSRC (NIST SP 800-53 Rev. 4)
+aliases:
+- Physical Access Control System
+- Physical Access Control Systems
+- Picture Archiving and Communication System
 related_terms:
-- key-transport-automated
-- backup
 - perimeter
 - authorization
 review_status: sourced_draft
@@ -24,7 +25,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/pacs
 
 ## Related Terms
-- [key-transport-automated](key-transport-automated.md)
-- [backup](backup.md)
 - [perimeter](perimeter.md)
 - [authorization](authorization.md)

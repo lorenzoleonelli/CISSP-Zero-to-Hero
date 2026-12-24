@@ -2,17 +2,13 @@
 term: Website defacement
 slug: website-defacement
 manual_locked: false
-summary: Per Huntress, website defacement is when someone gains unauthorized access
-  to your website and swaps your pages or messages with their own. It’s digital graffiti,
-  but the stakes are much higher for your business, reputation, and trust.
+summary: Website defacement is when someone gains unauthorized access to your website
+  and swaps your pages or messages with their own. It’s digital graffiti, but the
+  stakes are much higher for your business, reputation, and trust.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - unauthorized-access
-- website
-- trust
-- cyberattack
-- party
-- access
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -35,8 +31,3 @@ sources:
 
 ## Related Terms
 - [unauthorized-access](unauthorized-access.md)
-- [website](website.md)
-- [trust](trust.md)
-- [cyberattack](cyberattack.md)
-- [party](party.md)
-- [access](access.md)

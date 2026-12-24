@@ -2,16 +2,14 @@
 term: SHA-2
 slug: sha-2
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015), a hash algorithm with the property that
-  it is computationally infeasible 1) to find a message that corresponds to a given
-  message digest, or 2) to find two different messages that produce the same message
-  digest.
+summary: A hash algorithm with the property that it is computationally infeasible
+  1) to find a message that corresponds to a given message digest, or 2) to find two
+  different messages that produce the same message digest.
+summary_source: NIST CSRC (CNSSI 4009-2015)
 aliases: []
 related_terms:
 - hash-algorithm
-- infeasible
-- message
-- message-digest
+- md
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,6 +24,4 @@ sources:
 
 ## Related Terms
 - [hash-algorithm](hash-algorithm.md)
-- [infeasible](infeasible.md)
-- [message](message.md)
-- [message-digest](message-digest.md)
+- [md](md.md)

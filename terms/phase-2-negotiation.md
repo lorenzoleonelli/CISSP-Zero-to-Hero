@@ -2,12 +2,12 @@
 term: phase 2 negotiation
 slug: phase-2-negotiation
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), /ISAKMP/ See: secondary
-  definition under "Internet Security Association and Key Management Protocol".'
+summary: '/ISAKMP/ See: secondary definition under "Internet Security Association
+  and Key Management Protocol".'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - key-management-protocol
-- reference
 - internet-security-association-and-key-management-protocol-isakmp
 review_status: sourced_draft
 review_reasons: []
@@ -23,5 +23,4 @@ sources:
 
 ## Related Terms
 - [key-management-protocol](key-management-protocol.md)
-- [reference](reference.md)
 - [internet-security-association-and-key-management-protocol-isakmp](internet-security-association-and-key-management-protocol-isakmp.md)

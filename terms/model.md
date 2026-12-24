@@ -2,16 +2,14 @@
 term: Model
 slug: model
 manual_locked: false
-summary: 'Per NIST CSRC (FIPS 201-3), a detailed description or scaled representation
-  of one component of a larger system that can be created, operated, and analyzed
-  to predict actual operational characteristics of the final produced component. Per
-  IETF RFC 4949, see: formal model, security model.'
+summary: A detailed description or scaled representation of one component of a larger
+  system that can be created, operated, and analyzed to predict actual operational
+  characteristics of the final produced component.
+summary_source: NIST CSRC (FIPS 201-3)
 aliases: []
 related_terms:
 - formal-model
 - security-model
-- fckms-component-component
-- backup
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -42,5 +40,3 @@ sources:
 ## Related Terms
 - [formal-model](formal-model.md)
 - [security-model](security-model.md)
-- [fckms-component-component](fckms-component-component.md)
-- [backup](backup.md)

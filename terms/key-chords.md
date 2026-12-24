@@ -2,14 +2,11 @@
 term: Key Chords
 slug: key-chords
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-101 Rev. 1), specific hardware keys pressed in
-  a particular sequence on a mobile device.
+summary: Specific hardware keys pressed in a particular sequence on a mobile device.
+summary_source: NIST CSRC (NIST SP 800-101 Rev. 1)
 aliases: []
 related_terms:
-- specific
 - hardware
-- sequence
-- device
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,7 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/key_chords
 
 ## Related Terms
-- [specific](specific.md)
 - [hardware](hardware.md)
-- [sequence](sequence.md)
-- [device](device.md)

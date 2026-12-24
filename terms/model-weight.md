@@ -2,13 +2,11 @@
 term: model weight
 slug: model-weight
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-218A), a numerical parameter within an AI model
-  that helps determine the model’s outputs in response to inputs.
+summary: A numerical parameter within an AI model that helps determine the model’s
+  outputs in response to inputs.
+summary_source: NIST CSRC (NIST SP 800-218A)
 aliases: []
-related_terms:
-- parameter
-- model
-- response
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,8 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-218A)
 > "A numerical parameter within an AI model that helps determine the model’s outputs in response to inputs."
 > Link: https://csrc.nist.gov/glossary/term/model_weight
-
-## Related Terms
-- [parameter](parameter.md)
-- [model](model.md)
-- [response](response.md)

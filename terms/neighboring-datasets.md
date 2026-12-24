@@ -2,14 +2,13 @@
 term: neighboring datasets
 slug: neighboring-datasets
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-226), the definition of neighboring datasets is
-  a parameter to the differential privacy framework. In many contexts, two databases
-  are considered neighbors if they differ in the data of one individual.
+summary: The definition of neighboring datasets is a parameter to the differential
+  privacy framework. In many contexts, two databases are considered neighbors if they
+  differ in the data of one individual.
+summary_source: NIST CSRC (NIST SP 800-226)
 aliases: []
 related_terms:
-- parameter
 - differential-privacy
-- individual
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,6 +22,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/neighboring_datasets
 
 ## Related Terms
-- [parameter](parameter.md)
 - [differential-privacy](differential-privacy.md)
-- [individual](individual.md)

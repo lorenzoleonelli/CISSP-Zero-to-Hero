@@ -2,14 +2,12 @@
 term: Assurance of validity
 slug: assurance-of-validity
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56A Rev. 2), confidence that either a key or a
-  set of domain parameters is arithmetically correct.
+summary: Confidence that either a key or a set of domain parameters is arithmetically
+  correct.
+summary_source: NIST CSRC (NIST SP 800-56A Rev. 2)
 aliases: []
 related_terms:
 - domain
-- public-key
-- domain-parameter
-- key-pair
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -47,6 +45,3 @@ sources:
 
 ## Related Terms
 - [domain](domain.md)
-- [public-key](public-key.md)
-- [domain-parameter](domain-parameter.md)
-- [key-pair](key-pair.md)

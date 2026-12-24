@@ -2,12 +2,12 @@
 term: Cradle
 slug: cradle
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-101 Rev. 1), a docking station, which creates
-  an interface between a user’s PC and PDA and enables communication and battery recharging.
+summary: A docking station, which creates an interface between a user’s PC and PDA
+  and enables communication and battery recharging.
+summary_source: NIST CSRC (NIST SP 800-101 Rev. 1)
 aliases: []
 related_terms:
-- station
-- interface
+- personal-digital-assistant-pda
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -29,5 +29,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/cradle
 
 ## Related Terms
-- [station](station.md)
-- [interface](interface.md)
+- [personal-digital-assistant-pda](personal-digital-assistant-pda.md)

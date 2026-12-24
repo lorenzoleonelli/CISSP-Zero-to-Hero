@@ -2,8 +2,9 @@
 term: Log Format
 slug: log-format
 manual_locked: false
-summary: Per Huntress, a log format is a structured way to organize log data so it’s
-  both human-readable and machine-friendly.
+summary: A log format is a structured way to organize log data so it’s both human-readable
+  and machine-friendly.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms: []
 review_status: sourced_draft

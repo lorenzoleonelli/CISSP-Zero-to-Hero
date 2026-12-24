@@ -2,17 +2,17 @@
 term: Software Asset Management
 slug: software-asset-management
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8011 Vol. 1), an ISCM capability that identifies unauthorized
-  software on devices that is likely to be used by attackers as a platform from which
-  to extend compromise of the network to be mitigated.
-aliases: []
+summary: An ISCM capability that identifies unauthorized software on devices that
+  is likely to be used by attackers as a platform from which to extend compromise
+  of the network to be mitigated.
+summary_source: NIST CSRC (NISTIR 8011 Vol. 1)
+aliases:
+- Capability, Software Asset Management
 related_terms:
-- iscm-capability
-- software
-- platform
-- compromise
-- network
 - capability-software-asset-management
+- capability-iscm
+- compromise
+- information-security-continuous-monitoring-iscm
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,9 +34,7 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/software_asset_management
 
 ## Related Terms
-- [iscm-capability](iscm-capability.md)
-- [software](software.md)
-- [platform](platform.md)
-- [compromise](compromise.md)
-- [network](network.md)
 - [capability-software-asset-management](capability-software-asset-management.md)
+- [capability-iscm](capability-iscm.md)
+- [compromise](compromise.md)
+- [information-security-continuous-monitoring-iscm](information-security-continuous-monitoring-iscm.md)

@@ -2,16 +2,12 @@
 term: Packet Filter
 slug: packet-filter
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-41 Rev. 1), a routing device that provides access
-  control functionality for host addresses and communication sessions. Per IETF RFC
-  4949 (Informational / Cross-reference), see: secondary definition under "filtering
-  router".'
+summary: A routing device that provides access control functionality for host addresses
+  and communication sessions.
+summary_source: NIST CSRC (NIST SP 800-41 Rev. 1)
 aliases: []
 related_terms:
-- device
-- access-control
-- reference
-- filtering-router
+- ac
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -40,7 +36,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [device](device.md)
-- [access-control](access-control.md)
-- [reference](reference.md)
-- [filtering-router](filtering-router.md)
+- [ac](ac.md)

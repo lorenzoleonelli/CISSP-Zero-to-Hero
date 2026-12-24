@@ -2,8 +2,9 @@
 term: low‐dimensional
 slug: low-dimensional
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-226), a statistic composed of few numbers—e.g.
-  a single count, or a histogram with 5 bins.
+summary: A statistic composed of few numbers—e.g. a single count, or a histogram with
+  5 bins.
+summary_source: NIST CSRC (NIST SP 800-226)
 aliases: []
 related_terms: []
 review_status: sourced_draft

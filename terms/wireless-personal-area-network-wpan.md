@@ -2,16 +2,14 @@
 term: Wireless Personal Area Network (WPAN)
 slug: wireless-personal-area-network-wpan
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-121 Rev. 2, NIST SP 800-121 Rev. 1), a small-scale
-  wireless network that requires little or no infrastructure and operates within a
-  short range. A WPAN is typically used by a few devices in a single room instead
-  of connecting the devices with cables.
+summary: A small-scale wireless network that requires little or no infrastructure
+  and operates within a short range. A WPAN is typically used by a few devices in
+  a single room instead of connecting the devices with cables.
+summary_source: NIST CSRC (NIST SP 800-121 Rev. 2, NIST SP 800-121 Rev. 1)
 aliases:
 - Wireless Personal Area Network
 - WPAN
-related_terms:
-- network
-- range
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,7 +21,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-121 Rev. 2, NIST SP 800-121 Rev. 1)
 > "A small-scale wireless network that requires little or no infrastructure and operates within a short range. A WPAN is typically used by a few devices in a single room instead of connecting the devices with cables."
 > Link: https://csrc.nist.gov/glossary/term/wireless_personal_area_network
-
-## Related Terms
-- [network](network.md)
-- [range](range.md)

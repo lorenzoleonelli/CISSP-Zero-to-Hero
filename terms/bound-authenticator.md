@@ -2,13 +2,11 @@
 term: bound authenticator
 slug: bound-authenticator
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4), an authenticator verified by the RP in
-  addition to an assertion at FAL3. The bound authenticator is bound to the RP subscriber
-  account.
+summary: An authenticator verified by the RP in addition to an assertion at FAL3.
+  The bound authenticator is bound to the RP subscriber account.
+summary_source: NIST CSRC (NIST SP 800-63-4)
 aliases: []
 related_terms:
-- assertion
-- metadata-bound
 - rp-subscriber-account
 review_status: sourced_draft
 review_reasons: []
@@ -23,6 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/bound_authenticator
 
 ## Related Terms
-- [assertion](assertion.md)
-- [metadata-bound](metadata-bound.md)
 - [rp-subscriber-account](rp-subscriber-account.md)

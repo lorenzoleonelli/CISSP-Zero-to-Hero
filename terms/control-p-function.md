@@ -2,17 +2,15 @@
 term: Control-P (Function)
 slug: control-p-function
 manual_locked: false
-summary: Per NIST CSRC (NIST Privacy Framework Version 1.0), develop and implement
-  appropriate activities to enable organizations or individuals to manage data with
-  sufficient granularity to manage privacy risks.
+summary: Develop and implement appropriate activities to enable organizations or individuals
+  to manage data with sufficient granularity to manage privacy risks.
+summary_source: NIST CSRC (NIST Privacy Framework Version 1.0)
 aliases:
 - Control-P
 - Function
 related_terms:
-- privacy
-- activities
-- individuals
 - granularity
+- privacy
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,7 +24,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/control_pf
 
 ## Related Terms
-- [privacy](privacy.md)
-- [activities](activities.md)
-- [individuals](individuals.md)
 - [granularity](granularity.md)
+- [privacy](privacy.md)

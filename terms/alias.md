@@ -2,12 +2,11 @@
 term: alias
 slug: alias
 manual_locked: false
-summary: Per IETF RFC 4949 (Informational / Cross-reference), a name that an entity
-  uses in place of its real name, usually for the purpose of either anonymity or masquerade.
+summary: A name that an entity uses in place of its real name, usually for the purpose
+  of either anonymity or masquerade.
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
-- reference
-- entity
 - anonymity
 - masquerade
 review_status: sourced_draft
@@ -23,7 +22,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [reference](reference.md)
-- [entity](entity.md)
 - [anonymity](anonymity.md)
 - [masquerade](masquerade.md)

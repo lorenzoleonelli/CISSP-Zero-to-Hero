@@ -2,8 +2,8 @@
 term: Privacy Event
 slug: privacy-event
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-50r1), the occurrence or potential occurrence
-  of problematic data actions.
+summary: The occurrence or potential occurrence of problematic data actions.
+summary_source: NIST CSRC (NIST SP 800-50r1)
 aliases: []
 related_terms:
 - data-actions

@@ -2,15 +2,14 @@
 term: Target Operational Environment
 slug: target-operational-environment
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-70 Rev. 4), the IT product’s operational environment,
-  such as Standalone, Managed, or Custom (with description, such as Specialized Security-Limited
-  Functionality, Legacy, or United States Government). Generally only applicable for
-  security compliance/vulnerability checklists.
+summary: The IT product’s operational environment, such as Standalone, Managed, or
+  Custom (with description, such as Specialized Security-Limited Functionality, Legacy,
+  or United States Government). Generally only applicable for security compliance/vulnerability
+  checklists.
+summary_source: NIST CSRC (NIST SP 800-70 Rev. 4)
 aliases: []
 related_terms:
-- product
 - operational-environment
-- negative-control-security
 - vulnerability
 review_status: sourced_draft
 review_reasons: []
@@ -25,7 +24,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/target_operational_environment
 
 ## Related Terms
-- [product](product.md)
 - [operational-environment](operational-environment.md)
-- [negative-control-security](negative-control-security.md)
 - [vulnerability](vulnerability.md)

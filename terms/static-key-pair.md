@@ -2,11 +2,11 @@
 term: Static key pair
 slug: static-key-pair
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56A Rev. 2), a key pair, consisting of a private
-  key (i.e., a static private key) and a public key (i.e., a static public key) that
-  is intended for use for a relatively long period of time and is typically intended
-  for use in multiple key establishment transactions. Contrast with an ephemeral key
-  pair.
+summary: A key pair, consisting of a private key (i.e., a static private key) and
+  a public key (i.e., a static public key) that is intended for use for a relatively
+  long period of time and is typically intended for use in multiple key establishment
+  transactions. Contrast with an ephemeral key pair.
+summary_source: NIST CSRC (NIST SP 800-56A Rev. 2)
 aliases: []
 related_terms:
 - key-pair
@@ -15,8 +15,6 @@ related_terms:
 - public-key
 - key-establishment
 - ephemeral-key-pair
-- public
-- certificate
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -44,5 +42,3 @@ sources:
 - [public-key](public-key.md)
 - [key-establishment](key-establishment.md)
 - [ephemeral-key-pair](ephemeral-key-pair.md)
-- [public](public.md)
-- [certificate](certificate.md)

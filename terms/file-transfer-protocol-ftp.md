@@ -2,22 +2,15 @@
 term: File Transfer Protocol (FTP)
 slug: file-transfer-protocol-ftp
 manual_locked: false
-summary: Per SANS, a TCP/IP protocol specifying the transfer of text or binary files
-  across the network. Per IETF RFC 4949 (Informational / Cross-reference), a TCP-based,
-  Application-Layer, Internet Standard protocol (RFC 959) for moving data files from
-  one computer to another.
+summary: A TCP/IP protocol specifying the transfer of text or binary files across
+  the network.
+summary_source: SANS Glossary
 aliases:
 - File Transfer Protocol
 - FTP
 related_terms:
 - tcp-ip
-- protocol
-- network
-- reference
-- application
-- internet-standard
-- computer
-- internet
+- transmission-control-protocol-tcp
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -54,10 +47,4 @@ sources:
 
 ## Related Terms
 - [tcp-ip](tcp-ip.md)
-- [protocol](protocol.md)
-- [network](network.md)
-- [reference](reference.md)
-- [application](application.md)
-- [internet-standard](internet-standard.md)
-- [computer](computer.md)
-- [internet](internet.md)
+- [transmission-control-protocol-tcp](transmission-control-protocol-tcp.md)

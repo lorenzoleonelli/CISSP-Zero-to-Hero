@@ -2,18 +2,15 @@
 term: Information Systems Security Operations
 slug: information-systems-security-operations
 manual_locked: false
-summary: 'Per CISA, in the NICE Framework, cybersecurity work where a person: Oversees
-  the information assurance program of an information system in or outside the network
-  environment; may include procurement duties (e.g., Information Systems Security
-  Office.'
+summary: 'In the NICE Framework, cybersecurity work where a person: Oversees the information
+  assurance program of an information system in or outside the network environment;
+  may include procurement duties (e.g., Information Systems Security Office'
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - cybersecurity
-- person
-- information-assurance
+- information-assurance-ia
 - information-system
-- network
-- environment
 - information-security-infosec
 review_status: sourced_draft
 review_reasons: []
@@ -29,9 +26,6 @@ sources:
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [person](person.md)
-- [information-assurance](information-assurance.md)
+- [information-assurance-ia](information-assurance-ia.md)
 - [information-system](information-system.md)
-- [network](network.md)
-- [environment](environment.md)
 - [information-security-infosec](information-security-infosec.md)

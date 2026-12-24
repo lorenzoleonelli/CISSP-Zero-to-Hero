@@ -2,14 +2,12 @@
 term: key space
 slug: key-space
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), the range of possible
-  values of a cryptographic key; or the number of distinct transformations supported
-  by a particular cryptographic algorithm. (See: key length.).'
+summary: 'The range of possible values of a cryptographic key; or the number of distinct
+  transformations supported by a particular cryptographic algorithm. (See: key length.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - key-length
-- reference
-- range
 - cryptographic-key
 - cryptographic-algorithm
 review_status: sourced_draft
@@ -26,7 +24,5 @@ sources:
 
 ## Related Terms
 - [key-length](key-length.md)
-- [reference](reference.md)
-- [range](range.md)
 - [cryptographic-key](cryptographic-key.md)
 - [cryptographic-algorithm](cryptographic-algorithm.md)

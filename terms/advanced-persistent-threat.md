@@ -2,35 +2,16 @@
 term: Advanced Persistent Threat
 slug: advanced-persistent-threat
 manual_locked: false
-summary: Per CISA, an adversary that possesses sophisticated levels of expertise and
-  significant resources which allow it to create opportunities to achieve its objectives
-  by using multiple attack vectors (e.g., cyber, physical, and deception). Per NIST
-  CSRC (NIST SP 800-160 Vol. 2 Rev. 1), an adversary that possesses sophisticated
-  levels of expertise and significant resources that allow it to create opportunities
-  to achieve its objectives by using multiple attack vectors including, for example,
-  cyber, physical, and deception. These objectives typically include establishing
-  and extending footholds within the IT infrastructure of the targeted organizations
-  for purposes of exfiltrating information, undermining or impeding critical aspects
-  of a mission, program, or organization, or positioning itself to carry out these
-  objectives in the future. The advanced persistent threat pursues its objectives
-  repeatedly over an extended period; adapts to defenders’ efforts to resist it; and
-  is determined to maintain the level of interaction needed to execute its objectives.
-  Per Huntress, an APT is a sophisticated and long-term cyberattack where threat actors
-  secretly gain access to a network to steal sensitive data. These attacks are often
-  highly targeted and difficult to detect, as attackers aim to remain hidden for extended
-  periods.
+summary: An adversary that possesses sophisticated levels of expertise and significant
+  resources which allow it to create opportunities to achieve its objectives by using
+  multiple attack vectors (e.g., cyber, physical, and deception).
+summary_source: CISA Glossary
 aliases:
-- Advanced Persistent Threat (APT)
 - APT
+- Advanced Persistent Threat (APT)
 related_terms:
 - adversary
-- attack
-- cyber
 - deception
-- footholds
-- information
-- critical
-- mission
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -110,10 +91,4 @@ sources:
 
 ## Related Terms
 - [adversary](adversary.md)
-- [attack](attack.md)
-- [cyber](cyber.md)
 - [deception](deception.md)
-- [footholds](footholds.md)
-- [information](information.md)
-- [critical](critical.md)
-- [mission](mission.md)

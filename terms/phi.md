@@ -2,24 +2,15 @@
 term: PHI
 slug: phi
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-188), individually identifiable health information:
-  (1) Except as provided in paragraph (2) of this definition, that is: (i) Transmitted
-  by electronic media; (ii) Maintained in electronic media; or (iii) Transmitted or
-  maintained in any other form or medium. (2) Protected health information excludes
-  individually identifiable health information in: (i) Education records covered by
-  the Family Educational Rights and Privacy Act, as amended, 20 USC. 1232g; (ii) Records
-  described at 20 USC. 1232g(a)(4)(B)(iv); and (iii) Employment records held by a
-  covered entity in its role as employer.'
-aliases: []
-related_terms:
-- information
-- media
-- education
-- records
-- privacy
-- entity
-- margin
-- person
+summary: 'Individually identifiable health information: (1) Except as provided in
+  paragraph (2) of this definition, that is: (i) Transmitted by electronic media;
+  (ii) Maintained in electronic media; or (iii) Transmitted or maintained in any other
+  form or medium.'
+summary_source: NIST CSRC (NIST SP 800-188)
+aliases:
+- Personal Health Information
+- protected health information
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -46,13 +37,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8053)
 > "individually identifiable health information (1) Except as provided in paragraph (2) of this definition, that is (i) Transmitted by electronic media; Maintained in electronic media; or (iii) Transmitted or maintained in any other form or medium. (2) Protected health information excludes individually identifiable health information in (i) Education records covered by the Family Educational Rights and Privacy Act, as amended, 20 U.S.C. 1232g; (ii) Records described at 20 U.S.C. 1232g(a)(4)(B)(iv); and Employment records held by a covered entity in its role as employer."
 > Link: https://csrc.nist.gov/glossary/term/phi
-
-## Related Terms
-- [information](information.md)
-- [media](media.md)
-- [education](education.md)
-- [records](records.md)
-- [privacy](privacy.md)
-- [entity](entity.md)
-- [margin](margin.md)
-- [person](person.md)

@@ -2,19 +2,15 @@
 term: information exchange agreement
 slug: information-exchange-agreement
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-47 Rev. 1), a document specifying protection requirements
-  and responsibilities for information being exchanged outside of system authorization
-  boundaries. Similar to the interconnection security agreement but does not include
-  technical details associated with an interconnection.
-aliases: []
+summary: A document specifying protection requirements and responsibilities for information
+  being exchanged outside of system authorization boundaries. Similar to the interconnection
+  security agreement but does not include technical details associated with an interconnection.
+summary_source: NIST CSRC (NIST SP 800-47 Rev. 1)
+aliases:
+- IEA
 related_terms:
-- protection
-- information
-- backup
 - authorization
-- interconnection
-- negative-control-security
-- agreement
+- isa
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,10 +24,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/information_exchange_agreement
 
 ## Related Terms
-- [protection](protection.md)
-- [information](information.md)
-- [backup](backup.md)
 - [authorization](authorization.md)
-- [interconnection](interconnection.md)
-- [negative-control-security](negative-control-security.md)
-- [agreement](agreement.md)
+- [isa](isa.md)

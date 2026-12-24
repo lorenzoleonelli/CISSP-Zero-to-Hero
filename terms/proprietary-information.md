@@ -2,14 +2,11 @@
 term: Proprietary Information
 slug: proprietary-information
 manual_locked: false
-summary: Per SANS, proprietary information is that information unique to a company
-  and its ability to compete, such as customer lists, technical data, product costs,
-  and trade secrets.
+summary: Proprietary information is that information unique to a company and its ability
+  to compete, such as customer lists, technical data, product costs, and trade secrets.
+summary_source: SANS Glossary
 aliases: []
-related_terms:
-- information
-- customer
-- product
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,8 +18,3 @@ sources:
 ### SANS — SANS Glossary
 > "Proprietary information is that information unique to a company and its ability to compete, such as customer lists, technical data, product costs, and trade secrets."
 > Link: https://www.sans.org/security-resources/glossary-of-terms
-
-## Related Terms
-- [information](information.md)
-- [customer](customer.md)
-- [product](product.md)

@@ -2,15 +2,13 @@
 term: national security information
 slug: national-security-information
 manual_locked: false
-summary: Per IETF RFC 4949 (Other / Non-security term), /U.S. Government/ Information
-  that has been determined, pursuant to Executive Order 12958 or any predecessor order,
-  to require protection against unauthorized disclosure. [C4009].
+summary: /U.S. Government/ Information that has been determined, pursuant to Executive
+  Order 12958 or any predecessor order, to require protection against unauthorized
+  disclosure. [C4009]
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases: []
 related_terms:
-- negative-control-security
-- information
 - executive-order
-- protection
 - unauthorized-disclosure
 review_status: sourced_draft
 review_reasons: []
@@ -25,8 +23,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
-- [information](information.md)
 - [executive-order](executive-order.md)
-- [protection](protection.md)
 - [unauthorized-disclosure](unauthorized-disclosure.md)

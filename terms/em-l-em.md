@@ -2,17 +2,15 @@
 term: <em>L</em>
 slug: em-l-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-108r1), an integer specifying the length of the
-  derived keying material <i>K<sub>OUT&nbsp;</sub></i>in bits, which is represented
-  as a bit string when it is an input to a key-derivation function.
+summary: An integer specifying the length of the derived keying material <i>K<sub>OUT&nbsp;</sub></i>in
+  bits, which is represented as a bit string when it is an input to a key-derivation
+  function.
+summary_source: NIST CSRC (NIST SP 800-108r1)
 aliases: []
 related_terms:
 - keying-material
 - bit-string
-- key-derivation-function
-- string
-- key-derivation
-- communicate-p-function
+- kdf
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -50,7 +48,4 @@ sources:
 ## Related Terms
 - [keying-material](keying-material.md)
 - [bit-string](bit-string.md)
-- [key-derivation-function](key-derivation-function.md)
-- [string](string.md)
-- [key-derivation](key-derivation.md)
-- [communicate-p-function](communicate-p-function.md)
+- [kdf](kdf.md)

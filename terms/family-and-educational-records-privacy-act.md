@@ -2,12 +2,12 @@
 term: Family and Educational Records Privacy Act
 slug: family-and-educational-records-privacy-act
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8053), the primary law in the United States that governs
-  the privacy of student educational records.
+summary: the primary law in the United States that governs the privacy of student
+  educational records
+summary_source: NIST CSRC (NISTIR 8053)
 aliases: []
 related_terms:
 - privacy
-- records
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,3 @@ sources:
 
 ## Related Terms
 - [privacy](privacy.md)
-- [records](records.md)

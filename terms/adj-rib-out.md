@@ -2,13 +2,13 @@
 term: adj-RIB-Out
 slug: adj-rib-out
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-54), routes that the BGP router will advertise,
-  based on its local policy, to its peers.
+summary: Routes that the BGP router will advertise, based on its local policy, to
+  its peers.
+summary_source: NIST CSRC (NIST SP 800-54)
 aliases: []
 related_terms:
 - router
-- policy
-- peers
+- border-gateway-protocol-bgp
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,5 +23,4 @@ sources:
 
 ## Related Terms
 - [router](router.md)
-- [policy](policy.md)
-- [peers](peers.md)
+- [border-gateway-protocol-bgp](border-gateway-protocol-bgp.md)

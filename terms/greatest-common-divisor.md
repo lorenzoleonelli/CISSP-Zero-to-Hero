@@ -2,8 +2,9 @@
 term: Greatest common divisor
 slug: greatest-common-divisor
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2), the largest positive integer that
-  divides each of two or more positive integers without a remainder.
+summary: The largest positive integer that divides each of two or more positive integers
+  without a remainder.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2)
 aliases: []
 related_terms: []
 review_status: needs_review

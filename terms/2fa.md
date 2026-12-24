@@ -2,20 +2,17 @@
 term: 2FA
 slug: 2fa
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 1800-27B, NIST SP 1800-27C), authentication using
-  two or more factors to achieve authentication. Factors include: (i) something you
-  know (e.g., password/personal identification number [PIN]); (ii) something you have
-  (e.g., cryptographic identification device, token); or (iii) something you are (e.g.,
-  biometric).'
-aliases: []
+summary: 'Authentication using two or more factors to achieve authentication. Factors
+  include: (i) something you know (e.g., password/personal identification number [PIN]);
+  (ii) something you have (e.g., cryptographic identification device, token); or (iii)
+  something you are (e.g., biometric).'
+summary_source: NIST CSRC (NIST SP 1800-27B, NIST SP 1800-27C)
+aliases:
+- Two-Factor Authentication
 related_terms:
 - authentication
 - password
 - personal-identification-number-pin
-- cryptographic
-- identification
-- device
-- token
 - biometric
 review_status: needs_review
 review_reasons:
@@ -55,8 +52,4 @@ sources:
 - [authentication](authentication.md)
 - [password](password.md)
 - [personal-identification-number-pin](personal-identification-number-pin.md)
-- [cryptographic](cryptographic.md)
-- [identification](identification.md)
-- [device](device.md)
-- [token](token.md)
 - [biometric](biometric.md)

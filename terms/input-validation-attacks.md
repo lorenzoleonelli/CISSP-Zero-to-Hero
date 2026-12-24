@@ -2,12 +2,12 @@
 term: Input Validation Attacks
 slug: input-validation-attacks
 manual_locked: false
-summary: Per SANS, input Validations Attacks are where an attacker intentionally sends
-  unusual input in the hopes of confusing an application.
+summary: Input Validations Attacks are where an attacker intentionally sends unusual
+  input in the hopes of confusing an application.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - attacker
-- application
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,3 @@ sources:
 
 ## Related Terms
 - [attacker](attacker.md)
-- [application](application.md)

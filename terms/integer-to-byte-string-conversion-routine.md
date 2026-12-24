@@ -2,8 +2,8 @@
 term: Integer to Byte String conversion routine
 slug: integer-to-byte-string-conversion-routine
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 1), integer to Byte String conversion
-  routine.
+summary: Integer to Byte String conversion routine.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 1)
 aliases: []
 related_terms: []
 review_status: sourced_draft

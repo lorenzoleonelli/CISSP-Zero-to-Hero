@@ -2,23 +2,19 @@
 term: Trusted Platform Module (TPM)
 slug: trusted-platform-module-tpm
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-147, NIST SP 800-147B), a tamper-resistant integrated
-  circuit built into some computer motherboards that can perform cryptographic operations
-  (including key generation) and protect small amounts of sensitive information, such
-  as passwords and cryptographic keys. Per IETF RFC 4949 (Normative / Defined term),
-  see: Trusted Platform Module.'
+summary: A tamper-resistant integrated circuit built into some computer motherboards
+  that can perform cryptographic operations (including key generation) and protect
+  small amounts of sensitive information, such as passwords and cryptographic keys.
+summary_source: NIST CSRC (NIST SP 800-147, NIST SP 800-147B)
 aliases:
 - Trusted Platform Module
 - TPM
 related_terms:
 - tcb
 - tamper
-- circuit
-- computer
-- cryptographic
+- intelligence-community-ic
 - key-generation
 - sensitive-information
-- specification
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -49,9 +45,6 @@ sources:
 ## Related Terms
 - [tcb](tcb.md)
 - [tamper](tamper.md)
-- [circuit](circuit.md)
-- [computer](computer.md)
-- [cryptographic](cryptographic.md)
+- [intelligence-community-ic](intelligence-community-ic.md)
 - [key-generation](key-generation.md)
 - [sensitive-information](sensitive-information.md)
-- [specification](specification.md)

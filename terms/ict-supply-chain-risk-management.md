@@ -2,14 +2,12 @@
 term: ICT Supply Chain Risk Management
 slug: ict-supply-chain-risk-management
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-161, NISTIR 7622), the process of identifying,
-  assessing, and mitigating the risks associated with the global and distributed nature
-  of ICT product and service supply chains.
+summary: The process of identifying, assessing, and mitigating the risks associated
+  with the global and distributed nature of ICT product and service supply chains.
+summary_source: NIST CSRC (NIST SP 800-161, NISTIR 7622)
 aliases: []
 related_terms:
-- process
-- product
-- service
+- information-and-communication-technology-ict
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,6 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/ict_supply_chain_risk_management
 
 ## Related Terms
-- [process](process.md)
-- [product](product.md)
-- [service](service.md)
+- [information-and-communication-technology-ict](information-and-communication-technology-ict.md)

@@ -2,11 +2,10 @@
 term: Group
 slug: group
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 5153), a named collection of userIDs.
+summary: A named collection of userIDs.
+summary_source: NIST CSRC (NISTIR 5153)
 aliases: []
-related_terms:
-- collection
-- author
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -26,7 +25,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 7275 Rev. 4)
 > "An item that can hold other items; allows an author to collect related items into a common structure and provide descriptive text and references about them."
 > Link: https://csrc.nist.gov/glossary/term/group
-
-## Related Terms
-- [collection](collection.md)
-- [author](author.md)

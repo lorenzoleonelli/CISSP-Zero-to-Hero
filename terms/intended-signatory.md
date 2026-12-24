@@ -2,11 +2,10 @@
 term: Intended signatory
 slug: intended-signatory
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-89, FIPS 186-5), an entity that intends to generate
-  digital signatures in the future.
+summary: An entity that intends to generate digital signatures in the future.
+summary_source: NIST CSRC (NIST SP 800-89, FIPS 186-5)
 aliases: []
-related_terms:
-- entity
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-89, FIPS 186-5)
 > "An entity that intends to generate digital signatures in the future."
 > Link: https://csrc.nist.gov/glossary/term/intended_signatory
-
-## Related Terms
-- [entity](entity.md)

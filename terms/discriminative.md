@@ -2,8 +2,8 @@
 term: discriminative
 slug: discriminative
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), a type of machine learning method that
-  learns to discriminate between classes.
+summary: A type of machine learning method that learns to discriminate between classes.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
 - machine-learning

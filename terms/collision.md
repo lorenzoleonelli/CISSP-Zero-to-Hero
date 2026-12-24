@@ -2,17 +2,11 @@
 term: Collision
 slug: collision
 manual_locked: false
-summary: Per SANS, a collision occurs when multiple systems transmit simultaneously
-  on the same wire. Per NIST CSRC (NIST IR 8459), for a given function, a pair of
-  distinct input values that yield the same output value.
+summary: A collision occurs when multiple systems transmit simultaneously on the same
+  wire.
+summary_source: SANS Glossary
 aliases: []
-related_terms:
-- communicate-p-function
-- value
-- event
-- message-digest
-- context
-- hash-function
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -68,11 +62,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 5, NIST SP 800-57 Part 1 Rev. 3)
 > "Two or more distinct inputs produce the same output. Also see hash function."
 > Link: https://csrc.nist.gov/glossary/term/collision
-
-## Related Terms
-- [communicate-p-function](communicate-p-function.md)
-- [value](value.md)
-- [event](event.md)
-- [message-digest](message-digest.md)
-- [context](context.md)
-- [hash-function](hash-function.md)

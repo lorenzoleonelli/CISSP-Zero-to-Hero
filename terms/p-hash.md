@@ -2,13 +2,12 @@
 term: P_HASH
 slug: p-hash
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-135 Rev. 1), a function that uses the HMAC-HASH
-  as the core function in its construction. The specification of this function is
-  in RFCs 2246 and 5246.
+summary: A function that uses the HMAC-HASH as the core function in its construction.
+  The specification of this function is in RFCs 2246 and 5246.
+summary_source: NIST CSRC (NIST SP 800-135 Rev. 1)
 aliases: []
 related_terms:
-- communicate-p-function
-- specification
+- hash-message-authentication-code
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,5 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/p_hash
 
 ## Related Terms
-- [communicate-p-function](communicate-p-function.md)
-- [specification](specification.md)
+- [hash-message-authentication-code](hash-message-authentication-code.md)

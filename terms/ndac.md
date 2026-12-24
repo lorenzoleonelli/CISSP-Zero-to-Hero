@@ -2,10 +2,15 @@
 term: NDAC
 slug: ndac
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015), see mandatory access control (MAC).
-aliases: []
+summary: Mandatory Access Control controls is where the system controls access to
+  resources based on classification levels assigned to both the objects and the users.
+  These controls cannot be changed by anyone.
+summary_source: 'via Mandatory Access Control (MAC): SANS Glossary'
+aliases:
+- non-discretionary access control
 related_terms:
 - mandatory-access-control-mac
+- classification
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,3 +25,4 @@ sources:
 
 ## Related Terms
 - [mandatory-access-control-mac](mandatory-access-control-mac.md)
+- [classification](classification.md)

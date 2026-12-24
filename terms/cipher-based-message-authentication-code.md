@@ -2,10 +2,11 @@
 term: Cipher-based Message Authentication Code
 slug: cipher-based-message-authentication-code
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-108, NIST SP 800-56C), cipher-based Message Authentication
-  Code (as specified in NIST SP 800-38B).
+summary: Cipher-based Message Authentication Code (as specified in NIST SP 800-38B).
+summary_source: NIST CSRC (NIST SP 800-108, NIST SP 800-56C)
 aliases: []
-related_terms: []
+related_terms:
+- national-institute-of-standards-and-technology-nist
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -17,3 +18,6 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-108, NIST SP 800-56C)
 > "Cipher-based Message Authentication Code (as specified in NIST SP 800-38B)."
 > Link: https://csrc.nist.gov/glossary/term/cipher_based_message_authentication_code
+
+## Related Terms
+- [national-institute-of-standards-and-technology-nist](national-institute-of-standards-and-technology-nist.md)

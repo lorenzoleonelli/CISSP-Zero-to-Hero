@@ -2,7 +2,8 @@
 term: <em>Oj</em>
 slug: em-oj-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38A), the jth output block.
+summary: The jth output block.
+summary_source: NIST CSRC (NIST SP 800-38A)
 aliases: []
 related_terms:
 - output-block

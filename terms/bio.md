@@ -2,13 +2,13 @@
 term: BIO
 slug: bio
 manual_locked: false
-summary: Per NIST CSRC (NIST TN 2060), bGPsec Input-Output (BIO) enables the generation
-  and storage of precomputed reproducible BGPsec traffic for testing purposes.
-aliases: []
+summary: BGPsec Input-Output (BIO) enables the generation and storage of precomputed
+  reproducible BGPsec traffic for testing purposes.
+summary_source: NIST CSRC (NIST TN 2060)
+aliases:
+- BGPsec Input-Output
 related_terms:
 - bgpsec-input-output
-- bgpsec
-- testing
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,5 +23,3 @@ sources:
 
 ## Related Terms
 - [bgpsec-input-output](bgpsec-input-output.md)
-- [bgpsec](bgpsec.md)
-- [testing](testing.md)

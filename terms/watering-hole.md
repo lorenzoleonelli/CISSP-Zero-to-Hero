@@ -2,13 +2,12 @@
 term: Watering Hole
 slug: watering-hole
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-21B), watering hole attacks involve attackers
-  compromising one or more legitimate Web sites with malware in an attempt to target
-  and infect visitors to those sites.
+summary: Watering hole attacks involve attackers compromising one or more legitimate
+  Web sites with malware in an attempt to target and infect visitors to those sites.
+summary_source: NIST CSRC (NIST SP 1800-21B)
 aliases: []
 related_terms:
 - malware
-- target
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,4 +22,3 @@ sources:
 
 ## Related Terms
 - [malware](malware.md)
-- [target](target.md)

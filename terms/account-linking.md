@@ -2,8 +2,9 @@
 term: account linking
 slug: account-linking
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4), the association of multiple federated identifiers
-  with a single RP subscriber account or the management of those associations.
+summary: The association of multiple federated identifiers with a single RP subscriber
+  account or the management of those associations.
+summary_source: NIST CSRC (NIST SP 800-63-4)
 aliases: []
 related_terms:
 - association

@@ -2,11 +2,10 @@
 term: Identity Federation
 slug: identity-federation
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8149), a group of organizations that agree to follow
-  the rules of a trust framework.
+summary: A group of organizations that agree to follow the rules of a trust framework.
+summary_source: NIST CSRC (NISTIR 8149)
 aliases: []
 related_terms:
-- group
 - trust-framework
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/identity_federation
 
 ## Related Terms
-- [group](group.md)
 - [trust-framework](trust-framework.md)

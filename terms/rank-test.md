@@ -2,12 +2,12 @@
 term: Rank Test
 slug: rank-test
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 6390, NISTIR 6483), the purpose of this test is to
-  check for linear dependence among fixed length substrings of the original sequence.
+summary: The purpose of this test is to check for linear dependence among fixed length
+  substrings of the original sequence.
+summary_source: NIST CSRC (NISTIR 6390, NISTIR 6483)
 aliases: []
 related_terms:
 - linear-dependence
-- sequence
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,3 @@ sources:
 
 ## Related Terms
 - [linear-dependence](linear-dependence.md)
-- [sequence](sequence.md)

@@ -2,10 +2,10 @@
 term: Ivn
 slug: ivn
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-20), block of data representing IV n.
+summary: Block of data representing IV n
+summary_source: NIST CSRC (NIST SP 800-20)
 aliases: []
-related_terms:
-- block
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -17,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-20)
 > "Block of data representing IV n"
 > Link: https://csrc.nist.gov/glossary/term/ivn
-
-## Related Terms
-- [block](block.md)

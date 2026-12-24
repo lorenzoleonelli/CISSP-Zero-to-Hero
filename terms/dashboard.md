@@ -2,11 +2,11 @@
 term: Dashboard
 slug: dashboard
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8011 Vol. 1), see Agency Dashboard and Federal Dashboard.
-aliases: []
-related_terms:
-- agency-dashboard
-- federal-dashboard
+summary: Reference entry for Dashboard.
+summary_source: ''
+aliases:
+- Agency Dashboard and Federal Dashboard
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,7 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
 > "See Agency Dashboard and Federal Dashboard."
 > Link: https://csrc.nist.gov/glossary/term/dashboard
-
-## Related Terms
-- [agency-dashboard](agency-dashboard.md)
-- [federal-dashboard](federal-dashboard.md)

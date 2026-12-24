@@ -2,15 +2,13 @@
 term: DI
 slug: di
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-33, NIST SP 800-27 Rev. A), the
-  property that data has not been altered in an unauthorized manner. Data integrity
-  covers data in storage, during processing, and while in transit.
-aliases: []
+summary: The property that data has not been altered in an unauthorized manner. Data
+  integrity covers data in storage, during processing, and while in transit.
+summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-33, NIST SP 800-27 Rev. A)
+aliases:
+- data integrity
 related_terms:
 - data-integrity
-- processing
-- assurance
-- entity
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -47,6 +45,3 @@ sources:
 
 ## Related Terms
 - [data-integrity](data-integrity.md)
-- [processing](processing.md)
-- [assurance](assurance.md)
-- [entity](entity.md)

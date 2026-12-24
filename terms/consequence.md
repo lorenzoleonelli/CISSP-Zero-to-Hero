@@ -2,22 +2,18 @@
 term: Consequence
 slug: consequence
 manual_locked: false
-summary: Per CISA, the effect of an event, incident, or occurrence. In cybersecurity,
-  the effect of a loss of confidentiality, integrity or availability of information
-  or an information system on an organization's operations, its assets, on individuals,
-  other organizations, or on national interests. Per NIST CSRC (NIST SP 800-160 Vol.
-  1, NIST SP 800-160v1r1), effect (change or non-change), usually associated with
-  an event or condition or with the system and usually allowed, facilitated, caused,
-  prevented, changed, or contributed to by the event, condition, or system.
+summary: The effect of an event, incident, or occurrence. In cybersecurity, the effect
+  of a loss of confidentiality, integrity or availability of information or an information
+  system on an organization's operations, its assets, on individuals, other organizations,
+  or on national interests.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- event
-- incident
+- computer-security-incident
 - cybersecurity
 - confidentiality
 - integrity
 - availability
-- information
 - information-system
 review_status: needs_review
 review_reasons:
@@ -40,11 +36,9 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/consequence
 
 ## Related Terms
-- [event](event.md)
-- [incident](incident.md)
+- [computer-security-incident](computer-security-incident.md)
 - [cybersecurity](cybersecurity.md)
 - [confidentiality](confidentiality.md)
 - [integrity](integrity.md)
 - [availability](availability.md)
-- [information](information.md)
 - [information-system](information-system.md)

@@ -2,15 +2,16 @@
 term: DATO
 slug: dato
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-79-2), denial of Authorization to Operate; issued
-  by a DAO to an issuer that is not authorized as being reliable for the issuance
-  of PIV Cards or Derived PIV Credentials.
+summary: Denial of Authorization to Operate; issued by a DAO to an issuer that is
+  not authorized as being reliable for the issuance of PIV Cards or Derived PIV Credentials.
+summary_source: NIST CSRC (NIST SP 800-79-2)
 aliases: []
 related_terms:
-- authorization
+- approval-to-operate
 - issuer
-- authorized
-- issuance
+- dpc
+- dao
+- derived-personal-identity-verification-piv
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +25,8 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/dato
 
 ## Related Terms
-- [authorization](authorization.md)
+- [approval-to-operate](approval-to-operate.md)
 - [issuer](issuer.md)
-- [authorized](authorized.md)
-- [issuance](issuance.md)
+- [dpc](dpc.md)
+- [dao](dao.md)
+- [derived-personal-identity-verification-piv](derived-personal-identity-verification-piv.md)

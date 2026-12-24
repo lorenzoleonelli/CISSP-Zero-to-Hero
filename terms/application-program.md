@@ -2,19 +2,13 @@
 term: application program
 slug: application-program
 manual_locked: false
-summary: Per IETF RFC 4949 (Informational / Cross-reference), a computer program that
-  performs a specific function directly for a user (as opposed to a program that is
-  part of a computer operating system and exists to perform functions in support of
-  application programs).
+summary: A computer program that performs a specific function directly for a user
+  (as opposed to a program that is part of a computer operating system and exists
+  to perform functions in support of application programs).
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
-- reference
-- computer
-- specific
-- communicate-p-function
-- backup
-- support
-- application
+- os
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,10 +22,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [reference](reference.md)
-- [computer](computer.md)
-- [specific](specific.md)
-- [communicate-p-function](communicate-p-function.md)
-- [backup](backup.md)
-- [support](support.md)
-- [application](application.md)
+- [os](os.md)

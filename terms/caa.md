@@ -2,15 +2,15 @@
 term: CAA
 slug: caa
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C), a record associated with
-  a Domain Name Server (DNS) entry that specifies the CAs that are authorized to issue
-  certificates for that domain.
-aliases: []
+summary: A record associated with a Domain Name Server (DNS) entry that specifies
+  the CAs that are authorized to issue certificates for that domain.
+summary_source: NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C)
+aliases:
+- Certificate Authority Authorization
 related_terms:
 - domain-name-server
-- authorized
-- issue
 - domain
+- domain-name-system-dns
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,6 +25,5 @@ sources:
 
 ## Related Terms
 - [domain-name-server](domain-name-server.md)
-- [authorized](authorized.md)
-- [issue](issue.md)
 - [domain](domain.md)
+- [domain-name-system-dns](domain-name-system-dns.md)

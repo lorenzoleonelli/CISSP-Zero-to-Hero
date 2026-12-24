@@ -2,11 +2,11 @@
 term: Standalone Environment
 slug: standalone-environment
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-70 Rev. 4, NIST SP 800-70 Rev. 3), environment
-  containing individually managed devices (e.g., desktops, laptops, smartphones, tablets).
+summary: Environment containing individually managed devices (e.g., desktops, laptops,
+  smartphones, tablets).
+summary_source: NIST CSRC (NIST SP 800-70 Rev. 4, NIST SP 800-70 Rev. 3)
 aliases: []
 related_terms:
-- environment
 - managed-devices
 review_status: needs_review
 review_reasons:
@@ -29,5 +29,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/standalone_environment
 
 ## Related Terms
-- [environment](environment.md)
 - [managed-devices](managed-devices.md)

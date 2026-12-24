@@ -2,23 +2,22 @@
 term: Cyclic Redundancy Check (CRC)
 slug: cyclic-redundancy-check-crc
 manual_locked: false
-summary: 'Per SANS, sometimes called "cyclic redundancy code." A type of checksum
-  algorithm that is not a cryptographic hash but is used to implement data integrity
-  service where accidental changes to data are expected. Per NIST CSRC (NIST SP 800-72),
-  a method to ensure data has not been altered after being sent through a communication
-  channel. Per IETF RFC 4949 (Informational / Cross-reference), see: cyclic redundancy
-  check.'
+summary: Sometimes called "cyclic redundancy code." A type of checksum algorithm that
+  is not a cryptographic hash but is used to implement data integrity service where
+  accidental changes to data are expected.
+summary_source: SANS Glossary
 aliases:
 - Cyclic Redundancy Check
 - CRC
+- Collaborative Research Cycle
+- Contagion Research Center
+- Cyclical Redundancy Check
 related_terms:
 - redundancy
 - checksum
 - algorithm
 - cryptographic-hash
 - data-integrity-service
-- channel
-- reference
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -66,5 +65,3 @@ sources:
 - [algorithm](algorithm.md)
 - [cryptographic-hash](cryptographic-hash.md)
 - [data-integrity-service](data-integrity-service.md)
-- [channel](channel.md)
-- [reference](reference.md)

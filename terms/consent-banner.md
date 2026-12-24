@@ -2,15 +2,13 @@
 term: consent banner
 slug: consent-banner
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015), see security banner (also known as notice
-  and consent banners).
-aliases: []
+summary: A persistent visible window on a computer monitor that displays the highest
+  level of data accessible during the current session.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
+aliases:
+- security banner
 related_terms:
-- negative-control-security
-- banner
-- computer
 - session
-- resource
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -39,8 +37,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/consent_banner
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
-- [banner](banner.md)
-- [computer](computer.md)
 - [session](session.md)
-- [resource](resource.md)

@@ -2,13 +2,12 @@
 term: Risk Management Framework (RMF) step
 slug: risk-management-framework-rmf-step
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-137A), a reference to one of the 6 steps in the
-  Risk Management Framework process defined in SP 800-37.
+summary: A reference to one of the 6 steps in the Risk Management Framework process
+  defined in SP 800-37.
+summary_source: NIST CSRC (NIST SP 800-137A)
 aliases: []
 related_terms:
-- reference
-- risk-management
-- process
+- rmf
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/risk_management_framework_step
 
 ## Related Terms
-- [reference](reference.md)
-- [risk-management](risk-management.md)
-- [process](process.md)
+- [rmf](rmf.md)

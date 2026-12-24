@@ -2,17 +2,14 @@
 term: Key registration
 slug: key-registration
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 3),
-  a function in the lifecycle of keying material; the process of officially recording
-  the keying material by a registration authority.
+summary: A function in the lifecycle of keying material; the process of officially
+  recording the keying material by a registration authority.
+summary_source: NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev.
+  3)
 aliases: []
 related_terms:
-- communicate-p-function
 - keying-material
-- process
 - ra
-- stage
-- cryptographic-key
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -41,9 +38,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/key_registration
 
 ## Related Terms
-- [communicate-p-function](communicate-p-function.md)
 - [keying-material](keying-material.md)
-- [process](process.md)
 - [ra](ra.md)
-- [stage](stage.md)
-- [cryptographic-key](cryptographic-key.md)

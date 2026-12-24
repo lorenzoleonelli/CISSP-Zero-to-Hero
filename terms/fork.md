@@ -2,13 +2,13 @@
 term: Fork
 slug: fork
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8202), a change to blockchain network’s software (usually
-  the consensus algorithm). The changes may be backwards compatible - see Soft Fork,
-  or the changes may not be backwards compatible - see Hard Fork.
+summary: A change to blockchain network’s software (usually the consensus algorithm).
+  The changes may be backwards compatible - see Soft Fork, or the changes may not
+  be backwards compatible - see Hard Fork.
+summary_source: NIST CSRC (NISTIR 8202)
 aliases: []
 related_terms:
 - blockchain-network
-- software
 - algorithm
 - soft-fork
 - hard-fork
@@ -26,7 +26,6 @@ sources:
 
 ## Related Terms
 - [blockchain-network](blockchain-network.md)
-- [software](software.md)
 - [algorithm](algorithm.md)
 - [soft-fork](soft-fork.md)
 - [hard-fork](hard-fork.md)

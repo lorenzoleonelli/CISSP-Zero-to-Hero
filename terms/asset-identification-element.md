@@ -2,13 +2,12 @@
 term: Asset Identification Element
 slug: asset-identification-element
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7693), a complete, bound expression of an asset identification
-  using the constructs defined in this specification.
+summary: A complete, bound expression of an asset identification using the constructs
+  defined in this specification.
+summary_source: NIST CSRC (NISTIR 7693)
 aliases: []
 related_terms:
-- metadata-bound
-- asset-identification
-- specification
+- ai
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/asset_identification_element
 
 ## Related Terms
-- [metadata-bound](metadata-bound.md)
-- [asset-identification](asset-identification.md)
-- [specification](specification.md)
+- [ai](ai.md)

@@ -2,13 +2,10 @@
 term: Buyer
 slug: buyer
 manual_locked: false
-summary: Per NIST CSRC (NIST Cybersecurity Framework Version 1.1), the people or organizations
-  that consume a given product or service.
+summary: The people or organizations that consume a given product or service.
+summary_source: NIST CSRC (NIST Cybersecurity Framework Version 1.1)
 aliases: []
-related_terms:
-- cybersecurity
-- product
-- service
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,8 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST Cybersecurity Framework Version 1.1)
 > "The people or organizations that consume a given product or service."
 > Link: https://csrc.nist.gov/glossary/term/buyer
-
-## Related Terms
-- [cybersecurity](cybersecurity.md)
-- [product](product.md)
-- [service](service.md)

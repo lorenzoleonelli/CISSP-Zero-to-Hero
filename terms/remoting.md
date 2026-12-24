@@ -2,8 +2,9 @@
 term: Remoting
 slug: remoting
 manual_locked: false
-summary: Per CISA, a technology that allows a program to interact with the internals
-  of another program running on a different machine.
+summary: A technology that allows a program to interact with the internals of another
+  program running on a different machine.
+summary_source: CISA Glossary
 aliases: []
 related_terms: []
 review_status: sourced_draft

@@ -2,16 +2,12 @@
 term: IT Asset
 slug: it-asset
 manual_locked: false
-summary: Per CISA, any hardware, software, cloud resource, data set, or digital component
-  that provides business value and requires tracking and management throughout its
-  lifecycle.
+summary: Any hardware, software, cloud resource, data set, or digital component that
+  provides business value and requires tracking and management throughout its lifecycle.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - hardware
-- software
-- resource
-- fckms-component-component
-- value
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,7 +22,3 @@ sources:
 
 ## Related Terms
 - [hardware](hardware.md)
-- [software](software.md)
-- [resource](resource.md)
-- [fckms-component-component](fckms-component-component.md)
-- [value](value.md)

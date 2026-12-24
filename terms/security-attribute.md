@@ -2,21 +2,15 @@
 term: security attribute
 slug: security-attribute
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015), an abstraction representing the basic properties
-  or characteristics of an entity with respect to safeguarding information; typically
-  associated with internal data structures (e.g., records, buffers, files) within
-  the information system which are used to enable the implementation of access control
-  and flow control policies; reflect special dissemination, handling, or distribution
-  instructions; or support other aspects of the information security policy.
+summary: An abstraction representing the basic properties or characteristics of an
+  entity with respect to safeguarding information; typically associated with internal
+  data structures (e.g., records, buffers, files) within the information system which
+  are used to enable the implementation of access control and flow control…
+summary_source: NIST CSRC (CNSSI 4009-2015)
 aliases: []
 related_terms:
-- abstraction
-- entity
-- information
-- records
 - information-system
-- implementation
-- access-control
+- ac
 - flow-control
 review_status: needs_review
 review_reasons:
@@ -46,11 +40,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/security_attribute
 
 ## Related Terms
-- [abstraction](abstraction.md)
-- [entity](entity.md)
-- [information](information.md)
-- [records](records.md)
 - [information-system](information-system.md)
-- [implementation](implementation.md)
-- [access-control](access-control.md)
+- [ac](ac.md)
 - [flow-control](flow-control.md)

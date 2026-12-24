@@ -2,13 +2,12 @@
 term: label limit
 slug: label-limit
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), a capability with which an attacker does
-  not control the labels of training sam­ples in supervised learning.
+summary: A capability with which an attacker does not control the labels of training
+  sam­ples in supervised learning.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
-- capability
 - attacker
-- training
 - supervised-learning
 review_status: sourced_draft
 review_reasons: []
@@ -23,7 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/label_limit
 
 ## Related Terms
-- [capability](capability.md)
 - [attacker](attacker.md)
-- [training](training.md)
 - [supervised-learning](supervised-learning.md)

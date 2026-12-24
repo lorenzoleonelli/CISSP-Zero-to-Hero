@@ -2,16 +2,14 @@
 term: Cyberwarfare
 slug: cyberwarfare
 manual_locked: false
-summary: Per CISA, typically defined as a set of actions by a nation or organization
-  to attack countries or institutions' computer network systems with the intention
-  of disrupting, damaging, or destroying infrastructure by computer viruses or denial-of-service
-  attacks.
+summary: Typically defined as a set of actions by a nation or organization to attack
+  countries or institutions' computer network systems with the intention of disrupting,
+  damaging, or destroying infrastructure by computer viruses or denial-of-service
+  attacks
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- attack
 - computer-network
-- computer
-- service
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,7 +23,4 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [attack](attack.md)
 - [computer-network](computer-network.md)
-- [computer](computer.md)
-- [service](service.md)

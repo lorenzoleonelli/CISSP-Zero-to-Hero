@@ -2,14 +2,12 @@
 term: Threat Shifting
 slug: threat-shifting
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-150), the response of actors to perceived safeguards
-  and/or countermeasures (i.e., security controls), in which actors change some characteristic
-  of their intent/targeting in order to avoid and/or overcome those safeguards/countermeasures.
+summary: The response of actors to perceived safeguards and/or countermeasures (i.e.,
+  security controls), in which actors change some characteristic of their intent/targeting
+  in order to avoid and/or overcome those safeguards/countermeasures.
+summary_source: NIST CSRC (NIST SP 800-150)
 aliases: []
 related_terms:
-- response
-- safeguards
-- countermeasures
 - security-controls
 - intent
 review_status: needs_review
@@ -33,8 +31,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/threat_shifting
 
 ## Related Terms
-- [response](response.md)
-- [safeguards](safeguards.md)
-- [countermeasures](countermeasures.md)
 - [security-controls](security-controls.md)
 - [intent](intent.md)

@@ -2,16 +2,16 @@
 term: NIST Special Publication
 slug: nist-special-publication
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-19), include proceedings of conferences sponsored
-  by NIST, NIST annual reports, and other special publications appropriate to this
-  grouping such as wall charts, pocket cards, and bibliographies.
-aliases: []
+summary: Include proceedings of conferences sponsored by NIST, NIST annual reports,
+  and other special publications appropriate to this grouping such as wall charts,
+  pocket cards, and bibliographies.
+summary_source: NIST CSRC (NIST SP 800-19)
+aliases:
+- NIST SP
+- SP
 related_terms:
-- information-technology
-- compusec
-- activities
-- results
-- national-cybersecurity-center-of-excellence-nccoe
+- sp
+- national-institute-of-standards-and-technology-nist
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -54,8 +54,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/nist_special_publication
 
 ## Related Terms
-- [information-technology](information-technology.md)
-- [compusec](compusec.md)
-- [activities](activities.md)
-- [results](results.md)
-- [national-cybersecurity-center-of-excellence-nccoe](national-cybersecurity-center-of-excellence-nccoe.md)
+- [sp](sp.md)
+- [national-institute-of-standards-and-technology-nist](national-institute-of-standards-and-technology-nist.md)

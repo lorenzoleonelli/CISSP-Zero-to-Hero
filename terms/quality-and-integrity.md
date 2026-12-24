@@ -2,18 +2,16 @@
 term: quality and integrity
 slug: quality-and-integrity
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2022), a privacy principle (FIPP) that limits an
-  organization's data processing activities to those that meet standards of accuracy,
-  relevance, timeliness, and completeness that are reasonably necessary to ensure
-  fairness to the individual.
+summary: A privacy principle (FIPP) that limits an organization's data processing
+  activities to those that meet standards of accuracy, relevance, timeliness, and
+  completeness that are reasonably necessary to ensure fairness to the individual.
+summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases: []
 related_terms:
 - privacy
 - data-processing
-- activities
-- accuracy
 - fairness
-- individual
+- fair-information-practice-principles
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -29,7 +27,5 @@ sources:
 ## Related Terms
 - [privacy](privacy.md)
 - [data-processing](data-processing.md)
-- [activities](activities.md)
-- [accuracy](accuracy.md)
 - [fairness](fairness.md)
-- [individual](individual.md)
+- [fair-information-practice-principles](fair-information-practice-principles.md)

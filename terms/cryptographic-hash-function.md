@@ -2,29 +2,17 @@
 term: Cryptographic hash function
 slug: cryptographic-hash-function
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56C Rev. 2), <p>A function that maps a bit string
-  of arbitrary length to a fixed-length bit string. Depending upon the relying application,
-  the security strength that can be supported by a hash function is typically measured
-  by the extent to which it possesses one or more of the following properties</p><p>1.
-  (Collision resistance) It is computationally infeasible to find any two distinct
-  inputs that map to the same output.</p><p>2. (Preimage resistance) Given a randomly
-  chosen target output, it is computationally infeasible to find any input that maps
-  to that output. (This property is called the one-way property.)</p><p>3. (Second
-  preimage resistance) Given one input value, it is computationally infeasible to
-  find a second (distinct) input value that maps to the same output as the first value.</p><p>This
-  Recommendation uses the strength of the preimage resistance of a hash function as
-  a contributing factor when determining the security strength provided by a key-derivation
-  method.</p><p>Approved hash functions are specified in [FIPS 180] and [FIPS 202].</p>.
-aliases: []
+summary: <p>A function that maps a bit string of arbitrary length to a fixed-length
+  bit string. Depending upon the relying application, the security strength that can
+  be supported by a hash function is typically measured by the extent to which it
+  possesses one or more of the following properties</p><p>1.
+summary_source: NIST CSRC (NIST SP 800-56C Rev. 2)
+aliases:
+- Hash function
 related_terms:
-- communicate-p-function
-- bit-string
-- application
-- negative-control-security
-- strength
 - hash-function
-- collision-resistance
-- infeasible
+- bit-string
+- strength
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -93,18 +81,18 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_hash_function
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-107 Rev. 1)
-> "A function that maps a bit string of arbitrary length to a fixed-length bit string. The function is expected to have the following three properties:
-1. Collision resistance (see Collision resistance),
-2. Preimage resistance (see Preimage resistance) and
-3. Second preimage resistance (see Second preimage resistance).
-Approved hash functions are specified in [FIPS 180-4]."
+> A function that maps a bit string of arbitrary length to a fixed-length bit string. The function is expected to have the following three properties:
+> 1. Collision resistance (see Collision resistance),
+> 2. Preimage resistance (see Preimage resistance) and
+> 3. Second preimage resistance (see Second preimage resistance).
+> Approved hash functions are specified in [FIPS 180-4].
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_hash_function
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-108)
-> "A function that maps a bit string of arbitrary length to a fixed length bit string. Approved hash functions are designed to satisfy the following properties:
-1. (One-way) It is computationally infeasible to find any input that maps to any pre-specified output, and
-2. (Collision resistant) It is computationally infeasible to find any two distinct inputs that map to the same output.
-Approved hash functions are specified in FIPS 180-3."
+> A function that maps a bit string of arbitrary length to a fixed length bit string. Approved hash functions are designed to satisfy the following properties:
+> 1. (One-way) It is computationally infeasible to find any input that maps to any pre-specified output, and
+> 2. (Collision resistant) It is computationally infeasible to find any two distinct inputs that map to the same output.
+> Approved hash functions are specified in FIPS 180-3.
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_hash_function
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
@@ -124,10 +112,10 @@ Approved hash functions are specified in FIPS 180-3."
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_hash_function
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-56C)
-> "A function that maps a bit string of arbitrary length to a fixed-length bit string. Approved hash functions are designed to satisfy the following properties:
-1. (One-way) It is computationally infeasible to find any input that maps to any pre-specified output, and
-2. (Collision resistant) It is computationally infeasible to find any two distinct inputs that map to the same output.
-Approved hash functions are specified in FIPS 180."
+> A function that maps a bit string of arbitrary length to a fixed-length bit string. Approved hash functions are designed to satisfy the following properties:
+> 1. (One-way) It is computationally infeasible to find any input that maps to any pre-specified output, and
+> 2. (Collision resistant) It is computationally infeasible to find any two distinct inputs that map to the same output.
+> Approved hash functions are specified in FIPS 180.
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_hash_function
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 4)
@@ -155,11 +143,6 @@ Approved hash functions are specified in FIPS 180."
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_hash_function
 
 ## Related Terms
-- [communicate-p-function](communicate-p-function.md)
-- [bit-string](bit-string.md)
-- [application](application.md)
-- [negative-control-security](negative-control-security.md)
-- [strength](strength.md)
 - [hash-function](hash-function.md)
-- [collision-resistance](collision-resistance.md)
-- [infeasible](infeasible.md)
+- [bit-string](bit-string.md)
+- [strength](strength.md)

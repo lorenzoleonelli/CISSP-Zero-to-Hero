@@ -2,14 +2,12 @@
 term: File Header
 slug: file-header
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-86), data within a file that contains identifying
-  information about the file and possibly metadata with information about the file
-  contents.
+summary: Data within a file that contains identifying information about the file and
+  possibly metadata with information about the file contents.
+summary_source: NIST CSRC (NIST SP 800-86)
 aliases: []
 related_terms:
 - identifying-information
-- metadata
-- information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,5 +22,3 @@ sources:
 
 ## Related Terms
 - [identifying-information](identifying-information.md)
-- [metadata](metadata.md)
-- [information](information.md)

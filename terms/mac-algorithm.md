@@ -2,12 +2,12 @@
 term: MAC algorithm
 slug: mac-algorithm
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-107 Rev. 1), an algorithm that computes a MAC
-  from a message and a key.
+summary: An algorithm that computes a MAC from a message and a key.
+summary_source: NIST CSRC (NIST SP 800-107 Rev. 1)
 aliases: []
 related_terms:
 - algorithm
-- message
+- mandatory-access-control-mac
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,4 @@ sources:
 
 ## Related Terms
 - [algorithm](algorithm.md)
-- [message](message.md)
+- [mandatory-access-control-mac](mandatory-access-control-mac.md)

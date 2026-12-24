@@ -2,16 +2,14 @@
 term: XML Encryption
 slug: xml-encryption
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-95), a process/mechanism for encrypting and decrypting
-  XML documents or parts of documents. World Wide Web Consortium (W3C) XML Encryption
-  Syntax and Processing, http://www.w3.org/TR/xmlenc-core.
+summary: A process/mechanism for encrypting and decrypting XML documents or parts
+  of documents. World Wide Web Consortium (W3C) XML Encryption Syntax and Processing,
+  http://www.w3.org/TR/xmlenc-core
+summary_source: NIST CSRC (NIST SP 800-95)
 aliases: []
 related_terms:
-- process
-- mechanism
-- world-wide-web-consortium-w3c
-- syntax
-- processing
+- w3c
+- extensible-markup-language-xml
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,8 +23,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/xml_encryption
 
 ## Related Terms
-- [process](process.md)
-- [mechanism](mechanism.md)
-- [world-wide-web-consortium-w3c](world-wide-web-consortium-w3c.md)
-- [syntax](syntax.md)
-- [processing](processing.md)
+- [w3c](w3c.md)
+- [extensible-markup-language-xml](extensible-markup-language-xml.md)

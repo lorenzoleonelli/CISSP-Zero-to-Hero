@@ -2,20 +2,15 @@
 term: Remote Shell
 slug: remote-shell
 manual_locked: false
-summary: Per Huntress, remote shells operate through a client-server model. When you
-  initiate a remote shell session, your local machine (the client) establishes a connection
-  to a target system (the server) using any number of network protocols. Once connected,
-  you can execute commands that run on the remote system, with the output sent back
-  to your local terminal.
+summary: Remote shells operate through a client-server model. When you initiate a
+  remote shell session, your local machine (the client) establishes a connection to
+  a target system (the server) using any number of network protocols.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - client
 - server
-- model
 - session
-- target
-- backup
-- network
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -31,8 +26,4 @@ sources:
 ## Related Terms
 - [client](client.md)
 - [server](server.md)
-- [model](model.md)
 - [session](session.md)
-- [target](target.md)
-- [backup](backup.md)
-- [network](network.md)

@@ -2,18 +2,15 @@
 term: l
 slug: l
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-107 Rev. 1), the length in bits of a MacTag, or
-  the length in bits of a truncated message digest (used, for example, by a digital
-  signature algorithm).
+summary: The length in bits of a MacTag, or the length in bits of a truncated message
+  digest (used, for example, by a digital signature algorithm).
+summary_source: NIST CSRC (NIST SP 800-107 Rev. 1)
 aliases:
 - l(n)
 - n
 related_terms:
-- message-digest
+- md
 - digital-signature-algorithm-dsa
-- communicate-p-function
-- modulus
-- relatively-prime
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -35,8 +32,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/l_n
 
 ## Related Terms
-- [message-digest](message-digest.md)
+- [md](md.md)
 - [digital-signature-algorithm-dsa](digital-signature-algorithm-dsa.md)
-- [communicate-p-function](communicate-p-function.md)
-- [modulus](modulus.md)
-- [relatively-prime](relatively-prime.md)

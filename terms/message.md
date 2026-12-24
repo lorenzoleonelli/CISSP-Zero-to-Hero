@@ -2,17 +2,14 @@
 term: Message
 slug: message
 manual_locked: false
-summary: Per NIST CSRC (FIPS 204, FIPS 205), the data that is signed. Also known as
-  signed data during the signature verification and validation process.
+summary: The data that is signed. Also known as signed data during the signature verification
+  and validation process.
+summary_source: NIST CSRC (FIPS 204, FIPS 205)
 aliases: []
 related_terms:
 - signed-data
 - signature-verification
 - validation
-- process
-- hash-function
-- agent
-- context
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -58,7 +55,3 @@ sources:
 - [signed-data](signed-data.md)
 - [signature-verification](signature-verification.md)
 - [validation](validation.md)
-- [process](process.md)
-- [hash-function](hash-function.md)
-- [agent](agent.md)
-- [context](context.md)

@@ -2,13 +2,13 @@
 term: intelligent threat
 slug: intelligent-threat
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a circumstance in which
-  an adversary has the technical and operational ability to detect and exploit a vulnerability
-  and also has the demonstrated, presumed, or inferred intent to do so. (See: threat.).'
+summary: 'A circumstance in which an adversary has the technical and operational ability
+  to detect and exploit a vulnerability and also has the demonstrated, presumed, or
+  inferred intent to do so. (See: threat.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - threat
-- reference
 - adversary
 - exploit
 - vulnerability
@@ -27,7 +27,6 @@ sources:
 
 ## Related Terms
 - [threat](threat.md)
-- [reference](reference.md)
 - [adversary](adversary.md)
 - [exploit](exploit.md)
 - [vulnerability](vulnerability.md)

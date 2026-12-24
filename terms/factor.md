@@ -2,10 +2,12 @@
 term: factor
 slug: factor
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4), the three types of authentication factors
-  are something you know, something you have, and something you are. Every authenticator
-  has one or more authentication factors.
-aliases: []
+summary: The three types of authentication factors are something you know, something
+  you have, and something you are. Every authenticator has one or more authentication
+  factors.
+summary_source: NIST CSRC (NIST SP 800-63-4)
+aliases:
+- authentication factor
 related_terms:
 - authentication
 review_status: sourced_draft

@@ -2,16 +2,15 @@
 term: Comprehensive National Cybersecurity Initiative (CNCI)
 slug: comprehensive-national-cybersecurity-initiative-cnci
 manual_locked: false
-summary: Per CISA, established in January 2008 by President George W. Bush through
-  NSPD-54/HSPD-23 to protect U.S. digital infrastructure, identify cyber threats,
-  and secure federal networks.
+summary: established in January 2008 by President George W. Bush through NSPD-54/HSPD-23
+  to protect U.S. digital infrastructure, identify cyber threats, and secure federal
+  networks.
+summary_source: CISA Glossary
 aliases:
 - Comprehensive National Cybersecurity Initiative
 - CNCI
 related_terms:
 - digital-infrastructure
-- identify
-- cyber
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,5 +25,3 @@ sources:
 
 ## Related Terms
 - [digital-infrastructure](digital-infrastructure.md)
-- [identify](identify.md)
-- [cyber](cyber.md)

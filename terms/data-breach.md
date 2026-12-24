@@ -2,24 +2,14 @@
 term: Data Breach
 slug: data-breach
 manual_locked: false
-summary: Per SANS, a data breach is a security incident in which sensitive, protected,
-  or confidential information is accessed, stolen, or disclosed without authorization.
-  Learn more. Per CISA, the unauthorized movement or disclosure of sensitive information
-  to a party, usually outside the organization, that is not authorized to have or
-  see the information. Per Huntress, a data breach describes a security incident where
-  data is illegally accessed, stolen, or released by an unauthorized individual or
-  group. This can include personal data like Social Security numbers and financial
-  information, as well as corporate data like customer records and intellectual property.
+summary: A data breach is a security incident in which sensitive, protected, or confidential
+  information is accessed, stolen, or disclosed without authorization. Learn more.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - security-incident
 - sensitive
-- information
 - authorization
-- disclosure
-- sensitive-information
-- party
-- authorized
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -50,9 +40,4 @@ sources:
 ## Related Terms
 - [security-incident](security-incident.md)
 - [sensitive](sensitive.md)
-- [information](information.md)
 - [authorization](authorization.md)
-- [disclosure](disclosure.md)
-- [sensitive-information](sensitive-information.md)
-- [party](party.md)
-- [authorized](authorized.md)

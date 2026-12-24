@@ -2,10 +2,10 @@
 term: signing key
 slug: signing-key
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4), the cryptographic key used to create a
-  signature. In asymmetric cryptography, the signing key refers to the private key
-  of the cryptographic key pair. In symmetric cryptography, the signing key is the
-  symmetric key.
+summary: The cryptographic key used to create a signature. In asymmetric cryptography,
+  the signing key refers to the private key of the cryptographic key pair. In symmetric
+  cryptography, the signing key is the symmetric key.
+summary_source: NIST CSRC (NIST SP 800-63-4)
 aliases: []
 related_terms:
 - cryptographic-key

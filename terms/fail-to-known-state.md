@@ -2,22 +2,14 @@
 term: Fail to Known State
 slug: fail-to-known-state
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8183, NISTIR 8183 Rev. 1), upon a disruption event
-  that causes the system to fail, it fails to a pre-determined state. Failure in a
-  known safe state helps to prevent systems from failing to a state that may cause
-  injury to individuals or destruction to property. Preserving manufacturing system
-  state information facilitates system restart and return to the operational mode
-  of organizations with less disruption of mission/business processes.
+summary: Upon a disruption event that causes the system to fail, it fails to a pre-determined
+  state. Failure in a known safe state helps to prevent systems from failing to a
+  state that may cause injury to individuals or destruction to property.
+summary_source: NIST CSRC (NISTIR 8183, NISTIR 8183 Rev. 1)
 aliases: []
 related_terms:
 - disruption
-- event
-- backup
-- state
 - failure
-- individuals
-- information
-- mission
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -32,10 +24,4 @@ sources:
 
 ## Related Terms
 - [disruption](disruption.md)
-- [event](event.md)
-- [backup](backup.md)
-- [state](state.md)
 - [failure](failure.md)
-- [individuals](individuals.md)
-- [information](information.md)
-- [mission](mission.md)

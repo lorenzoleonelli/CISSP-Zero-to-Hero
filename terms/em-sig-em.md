@@ -2,7 +2,8 @@
 term: <em>sig</em>
 slug: em-sig-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-106), a digital signature of a randomized message.
+summary: A digital signature of a randomized message.
+summary_source: NIST CSRC (NIST SP 800-106)
 aliases: []
 related_terms:
 - digital-signature

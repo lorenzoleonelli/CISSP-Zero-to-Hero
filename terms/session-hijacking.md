@@ -2,17 +2,11 @@
 term: Session Hijacking
 slug: session-hijacking
 manual_locked: false
-summary: Per SANS, take over a session that someone else has established. Per Huntress,
-  session hijacking is an attack where a threat actor manipulates a session token
-  to gain unauthorized access to information.
+summary: Take over a session that someone else has established.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - session
-- attack
-- threat-actor
-- token
-- unauthorized-access
-- information
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -35,8 +29,3 @@ sources:
 
 ## Related Terms
 - [session](session.md)
-- [attack](attack.md)
-- [threat-actor](threat-actor.md)
-- [token](token.md)
-- [unauthorized-access](unauthorized-access.md)
-- [information](information.md)

@@ -2,8 +2,9 @@
 term: Domain Admin Groups
 slug: domain-admin-groups
 manual_locked: false
-summary: Per Huntress, domain admin groups are groups with administrative rights across
-  all domains within an organization, typically found in Windows Active Directory.
+summary: Domain admin groups are groups with administrative rights across all domains
+  within an organization, typically found in Windows Active Directory.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - active-directory

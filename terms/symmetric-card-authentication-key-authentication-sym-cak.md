@@ -2,22 +2,18 @@
 term: Symmetric Card Authentication Key Authentication (SYM-CAK)
 slug: symmetric-card-authentication-key-authentication-sym-cak
 manual_locked: false
-summary: Per NIST CSRC (FIPS 201-3), an authentication mechanism where the PIV Card
-  is identified using the CHUID or another data element, and then the card responds
-  to a challenge by signing the challenge value with the symmetric card authentication
-  key. This mechanism is deprecated.
+summary: An authentication mechanism where the PIV Card is identified using the CHUID
+  or another data element, and then the card responds to a challenge by signing the
+  challenge value with the symmetric card authentication key. This mechanism is deprecated.
+summary_source: NIST CSRC (FIPS 201-3)
 aliases:
 - Symmetric Card Authentication Key Authentication
 - SYM-CAK
 related_terms:
 - authentication
-- mechanism
 - piv-card
-- element
-- challenge
-- value
 - authentication-key
-- deprecated
+- derived-personal-identity-verification-piv
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -32,10 +28,6 @@ sources:
 
 ## Related Terms
 - [authentication](authentication.md)
-- [mechanism](mechanism.md)
 - [piv-card](piv-card.md)
-- [element](element.md)
-- [challenge](challenge.md)
-- [value](value.md)
 - [authentication-key](authentication-key.md)
-- [deprecated](deprecated.md)
+- [derived-personal-identity-verification-piv](derived-personal-identity-verification-piv.md)

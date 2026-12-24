@@ -2,21 +2,15 @@
 term: EA
 slug: ea
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-128, NIST SP 800-30 Rev. 1, NIST SP 800-39),
-  the description of an enterprise’s entire set of information systems: how they are
-  configured, how they are integrated, how they interface to the external environment
-  at the enterprise’s boundary, how they are operated to support the enterprise mission,
-  and how they contribute to the enterprise’s overall security posture.'
-aliases: []
+summary: 'The description of an enterprise’s entire set of information systems: how
+  they are configured, how they are integrated, how they interface to the external
+  environment at the enterprise’s boundary, how they are operated to support the enterprise
+  mission, and how they contribute to the enterprise’s overall security…'
+summary_source: NIST CSRC (NIST SP 800-128, NIST SP 800-30 Rev. 1, NIST SP 800-39)
+aliases:
+- Enterprise Architecture
 related_terms:
-- information
-- interface
-- environment
-- boundary
-- support
 - mission
-- security-posture
-- asset
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -38,11 +32,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/ea
 
 ## Related Terms
-- [information](information.md)
-- [interface](interface.md)
-- [environment](environment.md)
-- [boundary](boundary.md)
-- [support](support.md)
 - [mission](mission.md)
-- [security-posture](security-posture.md)
-- [asset](asset.md)

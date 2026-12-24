@@ -2,24 +2,17 @@
 term: cryptographic module
 slug: cryptographic-module
 manual_locked: false
-summary: Per NIST CSRC (FIPS 203, NIST IR 8547), the set of hardware, software, and/or
-  firmware that implements approved cryptographic functions (including key generation)
-  that are contained within the cryptographic boundary of the module. Per IETF RFC
-  4949 (Informational / Cross-reference), a set of hardware, software, firmware, or
-  some combination thereof that implements cryptographic logic or processes, including
-  cryptographic algorithms, and is contained within the module's "cryptographic boundary",
-  which is an explicitly defined contiguous perimeter that establishes the physical
-  bounds of the module. [FP140].
-aliases: []
+summary: The set of hardware, software, and/or firmware that implements approved cryptographic
+  functions (including key generation) that are contained within the cryptographic
+  boundary of the module.
+summary_source: NIST CSRC (FIPS 203, NIST IR 8547)
+aliases:
+- Module
 related_terms:
 - hardware
-- software
 - firmware
-- approved
-- cryptographic
 - key-generation
 - cryptographic-boundary
-- module
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -32,9 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/cryptographic_module
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-32)
-  url: https://csrc.nist.gov/glossary/term/cryptographic_module
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-152)
   url: https://csrc.nist.gov/glossary/term/cryptographic_module
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-63-3)
@@ -90,10 +80,6 @@ sources:
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-32)
 > "The set of hardware, software, firmware, or some combination thereof that implements cryptographic logic or processes, including cryptographic algorithms, and is contained within the cryptographic boundary of the module."
-> Link: https://csrc.nist.gov/glossary/term/cryptographic_module
-
-### NIST CSRC — NIST CSRC (NIST SP 800-152)
-> "A cryptographic module whose keys and/or metadata have been subjected to unauthorized access, modification, or disclosure while contained within the cryptographic module."
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_module
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-3)
@@ -154,10 +140,6 @@ sources:
 
 ## Related Terms
 - [hardware](hardware.md)
-- [software](software.md)
 - [firmware](firmware.md)
-- [approved](approved.md)
-- [cryptographic](cryptographic.md)
 - [key-generation](key-generation.md)
 - [cryptographic-boundary](cryptographic-boundary.md)
-- [module](module.md)

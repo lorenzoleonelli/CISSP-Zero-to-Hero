@@ -2,16 +2,13 @@
 term: Natural Disaster
 slug: natural-disaster
 manual_locked: false
-summary: 'Per SANS, any "act of God" (e.g., fire, flood, earthquake, lightning, or
-  wind) that disables a system component. Per IETF RFC 4949 (Informational / Cross-reference),
-  /threat action/ See: secondary definitions under "corruption" and "incapacitation".'
+summary: Any "act of God" (e.g., fire, flood, earthquake, lightning, or wind) that
+  disables a system component.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - incapacitation
-- system-component
-- reference
-- threat-action
-- corruption
+- sc
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,7 +31,4 @@ sources:
 
 ## Related Terms
 - [incapacitation](incapacitation.md)
-- [system-component](system-component.md)
-- [reference](reference.md)
-- [threat-action](threat-action.md)
-- [corruption](corruption.md)
+- [sc](sc.md)

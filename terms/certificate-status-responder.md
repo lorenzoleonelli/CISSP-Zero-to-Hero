@@ -2,10 +2,10 @@
 term: certificate status responder
 slug: certificate-status-responder
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), /FPKI/ A trusted online server
-  that acts for a CA to provide authenticated certificate status information to certificate
-  users [FPKI]. Offers an alternative to issuing a CR. (See: certificate revocation
-  tree, OCSP.).'
+summary: '/FPKI/ A trusted online server that acts for a CA to provide authenticated
+  certificate status information to certificate users [FPKI]. Offers an alternative
+  to issuing a CR. (See: certificate revocation tree, OCSP.)'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - certificate-revocation-tree
@@ -13,8 +13,7 @@ related_terms:
 - trusted
 - server
 - certificate
-- information
-- hypothesis-alternative
+- federal-public-key-infrastructure-fpki
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -33,5 +32,4 @@ sources:
 - [trusted](trusted.md)
 - [server](server.md)
 - [certificate](certificate.md)
-- [information](information.md)
-- [hypothesis-alternative](hypothesis-alternative.md)
+- [federal-public-key-infrastructure-fpki](federal-public-key-infrastructure-fpki.md)

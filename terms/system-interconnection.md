@@ -2,18 +2,12 @@
 term: system interconnection
 slug: system-interconnection
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015), the direct connection of two or more information
-  systems for the purpose of sharing data and other information resources.
+summary: The direct connection of two or more information systems for the purpose
+  of sharing data and other information resources.
+summary_source: NIST CSRC (CNSSI 4009-2015)
 aliases: []
 related_terms:
-- information
 - information-resources
-- interconnection
-- share
-- processing
-- capability
-- support
-- public
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -49,11 +43,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/system_interconnection
 
 ## Related Terms
-- [information](information.md)
 - [information-resources](information-resources.md)
-- [interconnection](interconnection.md)
-- [share](share.md)
-- [processing](processing.md)
-- [capability](capability.md)
-- [support](support.md)
-- [public](public.md)

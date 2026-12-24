@@ -2,20 +2,17 @@
 term: Hypothesis (Alternative)
 slug: hypothesis-alternative
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-22 Rev. 1a), a statement Ha that an analyst will
-  consider as true (e.g., Ha: the sequence is non-random) if and when the null hypothesis
-  is determined to be false.'
+summary: 'A statement Ha that an analyst will consider as true (e.g., Ha: the sequence
+  is non-random) if and when the null hypothesis is determined to be false.'
+summary_source: NIST CSRC (NIST SP 800-22 Rev. 1a)
 aliases:
 - Hypothesis
 - Alternative
 - Hypothesis (Null)
 - 'Null'
 related_terms:
-- sequence
 - random
-- reference
-- distribution
-- critical
+- hypothesis-null
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -37,8 +34,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/hypothesis_null
 
 ## Related Terms
-- [sequence](sequence.md)
 - [random](random.md)
-- [reference](reference.md)
-- [distribution](distribution.md)
-- [critical](critical.md)
+- [hypothesis-null](hypothesis-null.md)

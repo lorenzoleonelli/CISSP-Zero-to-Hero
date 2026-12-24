@@ -2,11 +2,12 @@
 term: Operationalization
 slug: operationalization
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-15B), putting MUD implementations into operational
-  service in a manner that is both practical and effective.
+summary: Putting MUD implementations into operational service in a manner that is
+  both practical and effective.
+summary_source: NIST CSRC (NIST SP 1800-15B)
 aliases: []
 related_terms:
-- service
+- manufacturer-usage-description-mud
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,4 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/operationalization
 
 ## Related Terms
-- [service](service.md)
+- [manufacturer-usage-description-mud](manufacturer-usage-description-mud.md)

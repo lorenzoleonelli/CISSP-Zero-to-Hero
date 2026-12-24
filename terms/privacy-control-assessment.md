@@ -2,21 +2,16 @@
 term: privacy control assessment
 slug: privacy-control-assessment
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2022), the assessment of privacy controls to determine
-  whether the controls are implemented correctly, operating as intended, and sufficient
-  to ensure compliance with applicable privacy requirements and manage privacy risks.
-  Note: A privacy control assessment is both an assessment and a formal document detailing
-  the process and the outcome of the assessment.'
-aliases: []
+summary: The assessment of privacy controls to determine whether the controls are
+  implemented correctly, operating as intended, and sufficient to ensure compliance
+  with applicable privacy requirements and manage privacy risks.
+summary_source: NIST CSRC (CNSSI 4009-2022)
+aliases:
+- Assessment
 related_terms:
-- privacy
-- controls
-- privacy-requirements
-- formal
-- process
-- outcome
 - security-control-assessment
-- risk-assessment
+- privacy
+- privacy-requirements
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -67,11 +62,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/privacy_control_assessment
 
 ## Related Terms
-- [privacy](privacy.md)
-- [controls](controls.md)
-- [privacy-requirements](privacy-requirements.md)
-- [formal](formal.md)
-- [process](process.md)
-- [outcome](outcome.md)
 - [security-control-assessment](security-control-assessment.md)
-- [risk-assessment](risk-assessment.md)
+- [privacy](privacy.md)
+- [privacy-requirements](privacy-requirements.md)

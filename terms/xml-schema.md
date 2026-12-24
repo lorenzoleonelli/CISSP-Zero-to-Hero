@@ -2,11 +2,12 @@
 term: XML Schema
 slug: xml-schema
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-95), a language for describing the defining the
-  structure, content and semantics of XML documents.
+summary: A language for describing the defining the structure, content and semantics
+  of XML documents.
+summary_source: NIST CSRC (NIST SP 800-95)
 aliases: []
 related_terms:
-- semantics
+- extensible-markup-language-xml
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,4 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/xml_schema
 
 ## Related Terms
-- [semantics](semantics.md)
+- [extensible-markup-language-xml](extensible-markup-language-xml.md)

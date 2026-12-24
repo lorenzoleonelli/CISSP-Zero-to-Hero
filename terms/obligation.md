@@ -2,14 +2,13 @@
 term: Obligation
 slug: obligation
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-95), an operation specified in a policy or policy
-  set that should be performed by the PEP in conjunction with the enforcement of an
-  authorization decision.
+summary: An operation specified in a policy or policy set that should be performed
+  by the PEP in conjunction with the enforcement of an authorization decision.
+summary_source: NIST CSRC (NIST SP 800-95)
 aliases: []
 related_terms:
-- operation
-- policy
 - authorization
+- pep
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,6 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/obligation
 
 ## Related Terms
-- [operation](operation.md)
-- [policy](policy.md)
 - [authorization](authorization.md)
+- [pep](pep.md)

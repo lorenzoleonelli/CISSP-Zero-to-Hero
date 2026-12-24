@@ -2,20 +2,18 @@
 term: inspectable space
 slug: inspectable-space
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Other / Non-security term), /EMSEC/ "Three-dimensional
-  space surrounding equipment that process classified and/or sensitive information
-  within which TEMPEST exploitation is not considered practical or where legal authority
-  to identify and/or remove a potential TEMPEST exploitation exists." [C4009] (Compare:
-  control zone, TEMPEST zone.).'
+summary: '/EMSEC/ "Three-dimensional space surrounding equipment that process classified
+  and/or sensitive information within which TEMPEST exploitation is not considered
+  practical or where legal authority to identify and/or remove a potential TEMPEST
+  exploitation exists." [C4009] (Compare: control zone, TEMPEST zone.)'
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases: []
 related_terms:
 - control-zone
 - tempest-zone
-- negative-control-security
-- emanations-security-emsec
-- process
 - classified
 - sensitive-information
+- emanations-security-emsec
 - tempest
 review_status: sourced_draft
 review_reasons: []
@@ -32,9 +30,7 @@ sources:
 ## Related Terms
 - [control-zone](control-zone.md)
 - [tempest-zone](tempest-zone.md)
-- [negative-control-security](negative-control-security.md)
-- [emanations-security-emsec](emanations-security-emsec.md)
-- [process](process.md)
 - [classified](classified.md)
 - [sensitive-information](sensitive-information.md)
+- [emanations-security-emsec](emanations-security-emsec.md)
 - [tempest](tempest.md)

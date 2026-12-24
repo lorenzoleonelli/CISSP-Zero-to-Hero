@@ -2,13 +2,12 @@
 term: Primary facility
 slug: primary-facility
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), an FCKMS facility that houses a primary
-  system.
+summary: An FCKMS facility that houses a primary system.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
-- fckms
-- facility
 - primary-system
+- fckms
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +21,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/primary_facility
 
 ## Related Terms
-- [fckms](fckms.md)
-- [facility](facility.md)
 - [primary-system](primary-system.md)
+- [fckms](fckms.md)

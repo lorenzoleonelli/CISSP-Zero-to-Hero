@@ -2,15 +2,14 @@
 term: Two-Factor Authentication
 slug: two-factor-authentication
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-175A), proof of the possession of a physical or
-  software token in combination with some memorized secret knowledge.
-aliases: []
+summary: Proof of the possession of a physical or software token in combination with
+  some memorized secret knowledge.
+summary_source: NIST CSRC (NIST SP 800-175A)
+aliases:
+- 2FA
 related_terms:
 - possession
-- software
-- token
 - memorized-secret
-- knowledge
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,7 +24,4 @@ sources:
 
 ## Related Terms
 - [possession](possession.md)
-- [software](software.md)
-- [token](token.md)
 - [memorized-secret](memorized-secret.md)
-- [knowledge](knowledge.md)

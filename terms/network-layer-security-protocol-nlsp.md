@@ -2,15 +2,17 @@
 term: Network Layer Security Protocol (NLSP).
 slug: network-layer-security-protocol-nlsp
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), an OSI protocol (IS0 11577)
-  for end-to-end encryption services at the top of OSIRM Layer 3. NLSP is derived
-  from SP3 but is more complex. (Compare: IPsec.).'
+summary: 'An OSI protocol (IS0 11577) for end-to-end encryption services at the top
+  of OSIRM Layer 3. NLSP is derived from SP3 but is more complex. (Compare: IPsec.)'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - internet-protocol-security-ipsec
-- protocol
 - end-to-end-encryption
+- osi
 - open-systems-interconnection-osi-reference-model-osirm
+- nlsp
+- security-protocol-3-sp3
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,6 +27,8 @@ sources:
 
 ## Related Terms
 - [internet-protocol-security-ipsec](internet-protocol-security-ipsec.md)
-- [protocol](protocol.md)
 - [end-to-end-encryption](end-to-end-encryption.md)
+- [osi](osi.md)
 - [open-systems-interconnection-osi-reference-model-osirm](open-systems-interconnection-osi-reference-model-osirm.md)
+- [nlsp](nlsp.md)
+- [security-protocol-3-sp3](security-protocol-3-sp3.md)

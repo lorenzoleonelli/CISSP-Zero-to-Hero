@@ -2,21 +2,20 @@
 term: mission critical
 slug: mission-critical
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a condition of a system
-  service or other system resource such that denial of access to, or lack of availability
-  of, the resource would jeopardize a system user''s ability to perform a primary
-  mission function or would result in other serious consequences. (See: Critical.
-  Compare: mission essential.).'
+summary: 'A condition of a system service or other system resource such that denial
+  of access to, or lack of availability of, the resource would jeopardize a system
+  user''s ability to perform a primary mission function or would result in other serious
+  consequences. (See: Critical. Compare: mission essential.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - critical
 - mission-essential
-- reference
 - system-service
 - other-system
-- resource
-- access
 - availability
+- system-user
+- mission
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -32,9 +31,8 @@ sources:
 ## Related Terms
 - [critical](critical.md)
 - [mission-essential](mission-essential.md)
-- [reference](reference.md)
 - [system-service](system-service.md)
 - [other-system](other-system.md)
-- [resource](resource.md)
-- [access](access.md)
 - [availability](availability.md)
+- [system-user](system-user.md)
+- [mission](mission.md)

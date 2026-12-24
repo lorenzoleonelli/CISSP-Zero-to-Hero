@@ -2,12 +2,11 @@
 term: Array
 slug: array
 manual_locked: false
-summary: Per NIST CSRC (FIPS 197), a fixed-size data structure that stores a collection
-  of elements, where each element is identified by its integer index or indices.
+summary: A fixed-size data structure that stores a collection of elements, where each
+  element is identified by its integer index or indices.
+summary_source: NIST CSRC (FIPS 197)
 aliases: []
-related_terms:
-- collection
-- element
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -27,7 +26,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-90B)
 > "A fixed-length data structure that stores a collection of elements, where each element is identified by its integer index."
 > Link: https://csrc.nist.gov/glossary/term/array
-
-## Related Terms
-- [collection](collection.md)
-- [element](element.md)

@@ -2,9 +2,9 @@
 term: Digital Signature Standard (DSS)
 slug: digital-signature-standard-dss
 manual_locked: false
-summary: Per SANS, the US Government standard that specifies the Digital Signature
-  Algorithm (DSA), which involves asymmetric cryptography. Per IETF RFC 4949 (Normative
-  / Defined term), the U.S. Government standard [FP186] that specifies the DSA.
+summary: The US Government standard that specifies the Digital Signature Algorithm
+  (DSA), which involves asymmetric cryptography.
+summary_source: SANS Glossary
 aliases:
 - Digital Signature Standard
 - DSS

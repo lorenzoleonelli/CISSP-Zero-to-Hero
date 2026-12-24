@@ -2,8 +2,8 @@
 term: <em>IDP, IDR, IDU, IDV</em>
 slug: em-idp-idr-idu-idv-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1), identifier
-  bit strings for parties P, R, U, and V, respectively.
+summary: Identifier bit strings for parties P, R, U, and V, respectively.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
 aliases: []
 related_terms:
 - identifier

@@ -2,14 +2,12 @@
 term: telecommunications
 slug: telecommunications
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-59), the term 'telecommunications' means the transmission,
-  between or among points specified by the user, of information of the user's choosing,
-  without change in the form or content of the information as sent and received.
+summary: The term 'telecommunications' means the transmission, between or among points
+  specified by the user, of information of the user's choosing, without change in
+  the form or content of the information as sent and received.
+summary_source: NIST CSRC (NIST SP 800-59)
 aliases: []
-related_terms:
-- transmission
-- information
-- processing
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -36,8 +34,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-60 Vol. 1 Rev. 1, NIST SP 800-60 Vol. 2 Rev. 1)
 > "The transmission, between or among points specified by the user, of information of the user's choosing, without change in the form or content of the information as sent and received."
 > Link: https://csrc.nist.gov/glossary/term/telecommunications
-
-## Related Terms
-- [transmission](transmission.md)
-- [information](information.md)
-- [processing](processing.md)

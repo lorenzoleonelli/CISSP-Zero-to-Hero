@@ -2,16 +2,18 @@
 term: Trust Management
 slug: trust-management
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8011 Vol. 1), an ISCM capability that ensures that
-  untrustworthy persons are prevented from being trusted with network access (to prevent
-  insider attacks).
-aliases: []
+summary: An ISCM capability that ensures that untrustworthy persons are prevented
+  from being trusted with network access (to prevent insider attacks).
+summary_source: NIST CSRC (NISTIR 8011 Vol. 1)
+aliases:
+- Capability, Trust Management
 related_terms:
-- iscm-capability
+- capability-trust-management
+- capability-iscm
 - trusted
 - network-access
 - insider
-- capability-trust-management
+- information-security-continuous-monitoring-iscm
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -33,8 +35,9 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/trust_management
 
 ## Related Terms
-- [iscm-capability](iscm-capability.md)
+- [capability-trust-management](capability-trust-management.md)
+- [capability-iscm](capability-iscm.md)
 - [trusted](trusted.md)
 - [network-access](network-access.md)
 - [insider](insider.md)
-- [capability-trust-management](capability-trust-management.md)
+- [information-security-continuous-monitoring-iscm](information-security-continuous-monitoring-iscm.md)

@@ -2,14 +2,12 @@
 term: Random bit
 slug: random-bit
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-106), a bit for which an attacker has exactly
-  a 50% probability of success of guessing the value of the bit as either zero or
-  one.
+summary: A bit for which an attacker has exactly a 50% probability of success of guessing
+  the value of the bit as either zero or one.
+summary_source: NIST CSRC (NIST SP 800-106)
 aliases: []
 related_terms:
 - attacker
-- value
-- unbiased
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -32,5 +30,3 @@ sources:
 
 ## Related Terms
 - [attacker](attacker.md)
-- [value](value.md)
-- [unbiased](unbiased.md)

@@ -2,14 +2,11 @@
 term: cyber resiliency engineering practice
 slug: cyber-resiliency-engineering-practice
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1), a method, process, modeling
-  technique, or analytical technique used to identify and analyze cyber resiliency
-  solutions.
+summary: A method, process, modeling technique, or analytical technique used to identify
+  and analyze cyber resiliency solutions.
+summary_source: NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1)
 aliases: []
 related_terms:
-- process
-- technique
-- identify
 - cyber-resiliency
 review_status: needs_review
 review_reasons:
@@ -32,7 +29,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/cyber_resiliency_engineering_practice
 
 ## Related Terms
-- [process](process.md)
-- [technique](technique.md)
-- [identify](identify.md)
 - [cyber-resiliency](cyber-resiliency.md)

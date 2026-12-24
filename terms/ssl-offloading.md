@@ -2,15 +2,15 @@
 term: SSL Offloading
 slug: ssl-offloading
 manual_locked: false
-summary: Per Huntress, sSL offloading takes the heavy lifting of encryption away from
-  your web servers. Think of it like having a security guard at the front door who
-  checks everyone's ID before they enter the building—your staff inside can focus
-  on their actual jobs instead of constantly verifying visitors.
+summary: SSL offloading takes the heavy lifting of encryption away from your web servers.
+  Think of it like having a security guard at the front door who checks everyone's
+  ID before they enter the building—your staff inside can focus on their actual jobs
+  instead of constantly verifying visitors.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - encryption
-- negative-control-security
-- guard
+- secure-sockets-layer-ssl
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,5 +25,4 @@ sources:
 
 ## Related Terms
 - [encryption](encryption.md)
-- [negative-control-security](negative-control-security.md)
-- [guard](guard.md)
+- [secure-sockets-layer-ssl](secure-sockets-layer-ssl.md)

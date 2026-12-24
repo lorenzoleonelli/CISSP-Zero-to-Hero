@@ -2,7 +2,8 @@
 term: <strong>cloud provider or provider</strong>
 slug: strong-cloud-provider-or-provider-strong
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-146), an organization that provides cloud services.
+summary: an organization that provides cloud services.
+summary_source: NIST CSRC (NIST SP 800-146)
 aliases: []
 related_terms: []
 review_status: sourced_draft

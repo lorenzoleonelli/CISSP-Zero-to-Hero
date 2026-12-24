@@ -2,13 +2,11 @@
 term: Aggregated Information
 slug: aggregated-information
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-122), information elements collated on a number
-  of individuals, typically used for the purposes of making comparisons or identifying
-  patterns.
+summary: Information elements collated on a number of individuals, typically used
+  for the purposes of making comparisons or identifying patterns.
+summary_source: NIST CSRC (NIST SP 800-122)
 aliases: []
-related_terms:
-- information
-- individuals
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,7 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-122)
 > "Information elements collated on a number of individuals, typically used for the purposes of making comparisons or identifying patterns."
 > Link: https://csrc.nist.gov/glossary/term/aggregated_information
-
-## Related Terms
-- [information](information.md)
-- [individuals](individuals.md)

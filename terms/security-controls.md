@@ -2,21 +2,16 @@
 term: security controls
 slug: security-controls
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), the management, operational,
-  and technical controls (safeguards or countermeasures) prescribed for an information
-  system which, taken together, satisfy the specified security requirements and adequately
-  protect the confidentiality, integrity, and availability of the system and its information.
-  [FP199] (See: security architecture.).'
+summary: 'The management, operational, and technical controls (safeguards or countermeasures)
+  prescribed for an information system which, taken together, satisfy the specified
+  security requirements and adequately protect the confidentiality, integrity, and
+  availability of the system and its information. [FP199] (See: security…'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - security-architecture
-- controls
-- safeguards
-- countermeasures
 - information-system
-- negative-control-security
-- confidentiality
-- integrity
+- central-intelligence-agency-cia
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -31,10 +26,5 @@ sources:
 
 ## Related Terms
 - [security-architecture](security-architecture.md)
-- [controls](controls.md)
-- [safeguards](safeguards.md)
-- [countermeasures](countermeasures.md)
 - [information-system](information-system.md)
-- [negative-control-security](negative-control-security.md)
-- [confidentiality](confidentiality.md)
-- [integrity](integrity.md)
+- [central-intelligence-agency-cia](central-intelligence-agency-cia.md)

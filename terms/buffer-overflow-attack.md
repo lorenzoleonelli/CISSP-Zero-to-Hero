@@ -2,12 +2,11 @@
 term: Buffer Overflow Attack
 slug: buffer-overflow-attack
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-101 Rev. 1), a method of overloading a predefined
-  amount of memory storage in a buffer, which can potentially overwrite and corrupt
-  memory beyond the buffer’s boundaries.
+summary: A method of overloading a predefined amount of memory storage in a buffer,
+  which can potentially overwrite and corrupt memory beyond the buffer’s boundaries.
+summary_source: NIST CSRC (NIST SP 800-101 Rev. 1)
 aliases: []
-related_terms:
-- overwrite
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -27,6 +26,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-72)
 > "A method of overloading a predefined amount of space in a buffer, which can potentially overwrite and corrupt memory in data."
 > Link: https://csrc.nist.gov/glossary/term/buffer_overflow_attack
-
-## Related Terms
-- [overwrite](overwrite.md)

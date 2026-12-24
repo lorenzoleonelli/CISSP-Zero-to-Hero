@@ -2,11 +2,11 @@
 term: privacy information
 slug: privacy-information
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-37 Rev. 2), information that describes the privacy
-  posture of an information system or organization.
+summary: Information that describes the privacy posture of an information system or
+  organization.
+summary_source: NIST CSRC (NIST SP 800-37 Rev. 2)
 aliases: []
 related_terms:
-- information
 - privacy-posture
 - information-system
 review_status: sourced_draft
@@ -22,6 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/privacy_information
 
 ## Related Terms
-- [information](information.md)
 - [privacy-posture](privacy-posture.md)
 - [information-system](information-system.md)

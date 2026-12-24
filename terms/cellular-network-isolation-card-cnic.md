@@ -2,13 +2,13 @@
 term: Cellular Network Isolation Card (CNIC)
 slug: cellular-network-isolation-card-cnic
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-101 Rev. 1), a SIM card that isolates the device
-  from cell tower connectivity.
+summary: A SIM card that isolates the device from cell tower connectivity.
+summary_source: NIST CSRC (NIST SP 800-101 Rev. 1)
 aliases:
 - Cellular Network Isolation Card
 - CNIC
 related_terms:
-- device
+- sim
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/cellular_network_isolation_card
 
 ## Related Terms
-- [device](device.md)
+- [sim](sim.md)

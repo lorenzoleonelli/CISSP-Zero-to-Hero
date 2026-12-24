@@ -2,14 +2,12 @@
 term: certificate creation
 slug: certificate-creation
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), the act or process
-  by which a CA sets the values of a digital certificate''s data fields and signs
-  it. (See: issue.).'
+summary: 'The act or process by which a CA sets the values of a digital certificate''s
+  data fields and signs it. (See: issue.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - issue
-- reference
-- process
 - digital-certificate
 review_status: sourced_draft
 review_reasons: []
@@ -25,6 +23,4 @@ sources:
 
 ## Related Terms
 - [issue](issue.md)
-- [reference](reference.md)
-- [process](process.md)
 - [digital-certificate](digital-certificate.md)

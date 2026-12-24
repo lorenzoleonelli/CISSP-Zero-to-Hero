@@ -2,19 +2,12 @@
 term: Bias
 slug: bias
 manual_locked: false
-summary: Per NIST CSRC (FIPS 186-5), with respect to the uniform distribution on&nbsp;<span
-  class="math-tex">\([0,n-1]\)</span>, the bias is defined to be the maximum value
-  of&nbsp;<span class="math-tex">\(\{probability(S) - (\frac{|S|}{n})\}\)</span>&nbsp;taken
-  over all subsets&nbsp;<span class="math-tex">\(S\)</span><em>&nbsp;</em>of&nbsp;<span
-  class="math-tex">\([0,n-1]\)</span>. This measures the maximum advantage that an
-  adversary has in predicting any event.
+summary: With respect to the uniform distribution on&nbsp;<span class="math-tex">\([0,n-1]\)</span>,
+  the bias is defined to be the maximum value of&nbsp;<span class="math-tex">\(\{probability(S)
+  - (\frac{|S|}{n})\}\)</span>&nbsp;taken over all subsets&nbsp;<span class="math-tex">\(S\)</span><em>&nbsp;</em>of&nbsp;<span…
+summary_source: NIST CSRC (FIPS 186-5)
 aliases: []
-related_terms:
-- distribution
-- value
-- measures
-- adversary
-- event
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,10 +19,3 @@ sources:
 ### NIST CSRC — NIST CSRC (FIPS 186-5)
 > "With respect to the uniform distribution on&nbsp;<span class="math-tex">\([0,n-1]\)</span>, the bias is defined to be the maximum value of&nbsp;<span class="math-tex">\(\{probability(S) - (\frac{|S|}{n})\}\)</span>&nbsp;taken over all subsets&nbsp;<span class="math-tex">\(S\)</span><em>&nbsp;</em>of&nbsp;<span class="math-tex">\([0,n-1]\)</span>. This measures the maximum advantage that an adversary has in predicting any event."
 > Link: https://csrc.nist.gov/glossary/term/bias
-
-## Related Terms
-- [distribution](distribution.md)
-- [value](value.md)
-- [measures](measures.md)
-- [adversary](adversary.md)
-- [event](event.md)

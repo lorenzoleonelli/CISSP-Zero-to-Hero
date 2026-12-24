@@ -2,16 +2,14 @@
 term: Key-confirmation provider
 slug: key-confirmation-provider
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-227), the party that provides assurance to the
-  other party (i.e., the recipient) that the two parties have indeed established a
-  shared secret key or other keying material.
+summary: The party that provides assurance to the other party (i.e., the recipient)
+  that the two parties have indeed established a shared secret key or other keying
+  material.
+summary_source: NIST CSRC (NIST SP 800-227)
 aliases: []
 related_terms:
-- party
-- assurance
 - shared-secret-key
 - keying-material
-- shared-secret
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,8 +32,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/key_confirmation_provider
 
 ## Related Terms
-- [party](party.md)
-- [assurance](assurance.md)
 - [shared-secret-key](shared-secret-key.md)
 - [keying-material](keying-material.md)
-- [shared-secret](shared-secret.md)

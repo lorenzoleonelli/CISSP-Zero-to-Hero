@@ -2,17 +2,15 @@
 term: PCMCIA
 slug: pcmcia
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), personal Computer Memory Card
-  International Association, a group of manufacturers, developers, and vendors, founded
-  in 1989 to standardize plug-in peripheral memory cards for personal computers and
-  now extended to deal with any technology that works in the PC Card form factor.
-  (See: PC card.).'
+summary: 'Personal Computer Memory Card International Association, a group of manufacturers,
+  developers, and vendors, founded in 1989 to standardize plug-in peripheral memory
+  cards for personal computers and now extended to deal with any technology that works
+  in the PC Card form factor. (See: PC card.)'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - pc-card
-- computer
 - association
-- group
 - form-factor
 review_status: sourced_draft
 review_reasons: []
@@ -28,7 +26,5 @@ sources:
 
 ## Related Terms
 - [pc-card](pc-card.md)
-- [computer](computer.md)
 - [association](association.md)
-- [group](group.md)
 - [form-factor](form-factor.md)

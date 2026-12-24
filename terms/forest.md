@@ -2,8 +2,9 @@
 term: Forest
 slug: forest
 manual_locked: false
-summary: Per SANS, a forest is a set of Active Directory domains that replicate their
-  databases with each other.
+summary: A forest is a set of Active Directory domains that replicate their databases
+  with each other.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - active-directory

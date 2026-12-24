@@ -2,11 +2,13 @@
 term: Web Service Interoperability (WS-I) Basic Profile
 slug: web-service-interoperability-ws-i-basic-profile
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-95), a set of standards and clarifications to
-  standards that vendors must follow for basic interoperability with SOAP products.
+summary: A set of standards and clarifications to standards that vendors must follow
+  for basic interoperability with SOAP products.
+summary_source: NIST CSRC (NIST SP 800-95)
 aliases: []
 related_terms:
 - interoperability
+- simple-object-access-protocol
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,3 +23,4 @@ sources:
 
 ## Related Terms
 - [interoperability](interoperability.md)
+- [simple-object-access-protocol](simple-object-access-protocol.md)

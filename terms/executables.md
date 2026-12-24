@@ -2,13 +2,12 @@
 term: Executables
 slug: executables
 manual_locked: false
-summary: Per Huntress, executables is a computer files containing machine code that
-  perform specific tasks or run applications when executed by a processor, but which
-  can also harbor malicious risks like malware.
+summary: Executables is a computer files containing machine code that perform specific
+  tasks or run applications when executed by a processor, but which can also harbor
+  malicious risks like malware.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
-- computer
-- specific
 - malware
 review_status: needs_review
 review_reasons:
@@ -31,6 +30,4 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [computer](computer.md)
-- [specific](specific.md)
 - [malware](malware.md)

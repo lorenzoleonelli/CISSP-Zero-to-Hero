@@ -2,13 +2,12 @@
 term: counterfeit
 slug: counterfeit
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-161, NIST SP 800-53 Rev. 5), an unauthorized copy
-  or substitute that has been identified, marked, and/or altered by a source other
-  than the item's legally authorized source and has been misrepresented to be an authorized
-  item of the legally authorized source.
+summary: An unauthorized copy or substitute that has been identified, marked, and/or
+  altered by a source other than the item's legally authorized source and has been
+  misrepresented to be an authorized item of the legally authorized source.
+summary_source: NIST CSRC (NIST SP 800-161, NIST SP 800-53 Rev. 5)
 aliases: []
-related_terms:
-- authorized
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,6 +19,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-161, NIST SP 800-53 Rev. 5)
 > "An unauthorized copy or substitute that has been identified, marked, and/or altered by a source other than the item's legally authorized source and has been misrepresented to be an authorized item of the legally authorized source."
 > Link: https://csrc.nist.gov/glossary/term/counterfeit
-
-## Related Terms
-- [authorized](authorized.md)

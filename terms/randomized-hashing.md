@@ -2,14 +2,11 @@
 term: Randomized hashing
 slug: randomized-hashing
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-106), a technique for randomizing the input to
-  a cryptographic hash function.
+summary: A technique for randomizing the input to a cryptographic hash function.
+summary_source: NIST CSRC (NIST SP 800-106)
 aliases: []
 related_terms:
-- technique
 - cryptographic-hash-function
-- process
-- hash-function
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -31,7 +28,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/randomized_hashing
 
 ## Related Terms
-- [technique](technique.md)
 - [cryptographic-hash-function](cryptographic-hash-function.md)
-- [process](process.md)
-- [hash-function](hash-function.md)

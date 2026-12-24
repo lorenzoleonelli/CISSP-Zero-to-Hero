@@ -2,23 +2,18 @@
 term: security control assessment
 slug: security-control-assessment
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2022), an evidence-based evaluation and judgement
-  on the nature, characteristics, quality, effectiveness, intent, impact, or capabilities
-  of an item, organization, group, policy, activity, or person. Note: Assessments
-  are generally informational in nature and used to support decision making and to
-  inform formal inspections or audits. Assessments may consider information garnered
-  from past audits, inspections, risk analyses, incident reports, intelligence collection,
-  and other related activities, but are considered separate from these activities.'
-aliases: []
+summary: An evidence-based evaluation and judgement on the nature, characteristics,
+  quality, effectiveness, intent, impact, or capabilities of an item, organization,
+  group, policy, activity, or person.
+summary_source: NIST CSRC (CNSSI 4009-2022)
+aliases:
+- assessment
+- security assessment
 related_terms:
 - evaluation
 - effectiveness
 - intent
 - impact
-- group
-- policy
-- activity
-- person
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -127,7 +122,3 @@ sources:
 - [effectiveness](effectiveness.md)
 - [intent](intent.md)
 - [impact](impact.md)
-- [group](group.md)
-- [policy](policy.md)
-- [activity](activity.md)
-- [person](person.md)

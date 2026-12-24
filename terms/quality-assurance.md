@@ -2,9 +2,11 @@
 term: quality assurance
 slug: quality-assurance
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1), part of quality
-  management focused on providing confidence that quality requirements will be fulfilled.
-aliases: []
+summary: Part of quality management focused on providing confidence that quality requirements
+  will be fulfilled.
+summary_source: NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
+aliases:
+- QA
 related_terms:
 - quality-management
 review_status: sourced_draft

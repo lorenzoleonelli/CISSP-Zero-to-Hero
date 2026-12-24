@@ -2,11 +2,11 @@
 term: Prime number generation seed
 slug: prime-number-generation-seed
 manual_locked: false
-summary: Per NIST CSRC (FIPS 186-5), a string of random bits that is used to begin
-  a search for a prime number with the required characteristics.
+summary: A string of random bits that is used to begin a search for a prime number
+  with the required characteristics.
+summary_source: NIST CSRC (FIPS 186-5)
 aliases: []
 related_terms:
-- string
 - random
 - prime-number
 review_status: sourced_draft
@@ -22,6 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/prime_number_generation_seed
 
 ## Related Terms
-- [string](string.md)
 - [random](random.md)
 - [prime-number](prime-number.md)

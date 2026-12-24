@@ -2,7 +2,8 @@
 term: Partitions
 slug: partitions
 manual_locked: false
-summary: Per SANS, major divisions of the total physical hard disk space.
+summary: Major divisions of the total physical hard disk space.
+summary_source: SANS Glossary
 aliases: []
 related_terms: []
 review_status: sourced_draft

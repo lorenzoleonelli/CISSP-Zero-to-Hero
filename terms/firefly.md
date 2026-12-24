@@ -2,16 +2,12 @@
 term: FIREFLY
 slug: firefly
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), key management protocol
-  based on public key cryptography. Per IETF RFC 4949 (Other / Non-security term),
-  /U.S. Government/ "Key management protocol based on public-key cryptography." [C4009].
+summary: Key management protocol based on public key cryptography.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
 - key-management-protocol
-- public-key-cryptography
-- negative-control-security
-- public
-- cryptography
+- asymmetric-key-cryptography
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,7 +30,4 @@ sources:
 
 ## Related Terms
 - [key-management-protocol](key-management-protocol.md)
-- [public-key-cryptography](public-key-cryptography.md)
-- [negative-control-security](negative-control-security.md)
-- [public](public.md)
-- [cryptography](cryptography.md)
+- [asymmetric-key-cryptography](asymmetric-key-cryptography.md)

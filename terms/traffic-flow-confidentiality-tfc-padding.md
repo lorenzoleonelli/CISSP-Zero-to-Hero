@@ -2,13 +2,11 @@
 term: Traffic Flow Confidentiality (TFC) Padding
 slug: traffic-flow-confidentiality-tfc-padding
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-77 Rev. 1), dummy data added to real data in order
-  to obfuscate the length and frequency of information sent over IPsec.
+summary: Dummy data added to real data in order to obfuscate the length and frequency
+  of information sent over IPsec.
+summary_source: NIST CSRC (NIST SP 800-77 Rev. 1)
 aliases: []
-related_terms:
-- frequency
-- information
-- internet-protocol-security-ipsec
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,8 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-77 Rev. 1)
 > "Dummy data added to real data in order to obfuscate the length and frequency of information sent over IPsec."
 > Link: https://csrc.nist.gov/glossary/term/traffic_flow_confidentiality_tfc_padding
-
-## Related Terms
-- [frequency](frequency.md)
-- [information](information.md)
-- [internet-protocol-security-ipsec](internet-protocol-security-ipsec.md)

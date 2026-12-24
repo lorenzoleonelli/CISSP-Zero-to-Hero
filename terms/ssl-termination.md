@@ -2,15 +2,13 @@
 term: SSL Termination
 slug: ssl-termination
 manual_locked: false
-summary: Per Huntress, sSL termination is the process of decrypting encrypted traffic
-  at a network endpoint—like a load balancer or reverse proxy—before passing it to
-  web servers.
+summary: SSL termination is the process of decrypting encrypted traffic at a network
+  endpoint—like a load balancer or reverse proxy—before passing it to web servers.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
-- process
-- network
-- endpoint
 - reverse-proxy
+- secure-sockets-layer-ssl
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +22,5 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [process](process.md)
-- [network](network.md)
-- [endpoint](endpoint.md)
 - [reverse-proxy](reverse-proxy.md)
+- [secure-sockets-layer-ssl](secure-sockets-layer-ssl.md)

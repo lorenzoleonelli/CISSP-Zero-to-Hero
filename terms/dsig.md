@@ -2,19 +2,16 @@
 term: DSIG
 slug: dsig
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-12 Rev. 1), the result of a cryptographic transformation
-  of data which, when properly implemented, provides the services of: 1. origin authentication,
-  2. data integrity, and 3. signer non-repudiation.'
+summary: 'The result of a cryptographic transformation of data which, when properly
+  implemented, provides the services of: 1. origin authentication, 2. data integrity,
+  and 3. signer non-repudiation.'
+summary_source: NIST CSRC (NIST SP 800-12 Rev. 1)
 aliases: []
 related_terms:
-- cryptographic
-- transformation
 - origin-authentication
 - data-integrity
 - signer
 - non-repudiation
-- asymmetric-key
-- operation
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -64,11 +61,7 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/dsig
 
 ## Related Terms
-- [cryptographic](cryptographic.md)
-- [transformation](transformation.md)
 - [origin-authentication](origin-authentication.md)
 - [data-integrity](data-integrity.md)
 - [signer](signer.md)
 - [non-repudiation](non-repudiation.md)
-- [asymmetric-key](asymmetric-key.md)
-- [operation](operation.md)

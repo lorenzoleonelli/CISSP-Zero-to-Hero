@@ -2,19 +2,14 @@
 term: Information System Security Engineering
 slug: information-system-security-engineering
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-137), process that captures and refines information
-  security requirements and ensures that their integration into information technology
-  component products and information systems through purposeful security design or
-  configuration.
+summary: Process that captures and refines information security requirements and ensures
+  that their integration into information technology component products and information
+  systems through purposeful security design or configuration.
+summary_source: NIST CSRC (NIST SP 800-137)
 aliases: []
 related_terms:
-- process
 - information-security
 - information-technology
-- fckms-component-component
-- information
-- negative-control-security
-- design
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -36,10 +31,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/information_system_security_engineering
 
 ## Related Terms
-- [process](process.md)
 - [information-security](information-security.md)
 - [information-technology](information-technology.md)
-- [fckms-component-component](fckms-component-component.md)
-- [information](information.md)
-- [negative-control-security](negative-control-security.md)
-- [design](design.md)

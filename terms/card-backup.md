@@ -2,10 +2,18 @@
 term: card backup
 slug: card-backup
 manual_locked: false
-summary: 'Per IETF RFC 4949, see: token backup.'
+summary: A token management operation that stores sufficient information in a database
+  (e.g., in a CAW) to recreate or restore a security token (e.g., a smart card) if
+  it is lost or damaged.
+summary_source: 'via token backup: IETF RFC 4949 (Informational / Cross-reference)'
 aliases: []
 related_terms:
 - token-backup
+- token-management
+- restore
+- security-token
+- smart-card
+- caw
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,3 +28,8 @@ sources:
 
 ## Related Terms
 - [token-backup](token-backup.md)
+- [token-management](token-management.md)
+- [restore](restore.md)
+- [security-token](security-token.md)
+- [smart-card](smart-card.md)
+- [caw](caw.md)

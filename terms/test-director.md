@@ -2,11 +2,11 @@
 term: Test Director
 slug: test-director
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-84), a person responsible for all aspects of a
-  test, including staffing, development, conduct, and logistics.
+summary: A person responsible for all aspects of a test, including staffing, development,
+  conduct, and logistics.
+summary_source: NIST CSRC (NIST SP 800-84)
 aliases: []
-related_terms:
-- person
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-84)
 > "A person responsible for all aspects of a test, including staffing, development, conduct, and logistics."
 > Link: https://csrc.nist.gov/glossary/term/test_director
-
-## Related Terms
-- [person](person.md)

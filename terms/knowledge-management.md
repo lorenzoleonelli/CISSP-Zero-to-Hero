@@ -2,16 +2,13 @@
 term: Knowledge Management
 slug: knowledge-management
 manual_locked: false
-summary: 'Per CISA, in the NICE Framework, cybersecurity work where a person: Manages
-  and administers processes and tools that enable the organization to identify, document,
-  and access intellectual capital and information content.'
+summary: 'In the NICE Framework, cybersecurity work where a person: Manages and administers
+  processes and tools that enable the organization to identify, document, and access
+  intellectual capital and information content.'
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - cybersecurity
-- person
-- identify
-- access
-- information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,7 +23,3 @@ sources:
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [person](person.md)
-- [identify](identify.md)
-- [access](access.md)
-- [information](information.md)

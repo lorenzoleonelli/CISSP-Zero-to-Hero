@@ -2,15 +2,12 @@
 term: Failure
 slug: failure
 manual_locked: false
-summary: Per CISA, the inability of a system or component to perform its required
-  functions within specified performance requirements, that can lead to vulnerabilities,
-  system outages, or security breaches if protections do not work as designed.
+summary: The inability of a system or component to perform its required functions
+  within specified performance requirements, that can lead to vulnerabilities, system
+  outages, or security breaches if protections do not work as designed.
+summary_source: CISA Glossary
 aliases: []
-related_terms:
-- backup
-- fckms-component-component
-- negative-control-security
-- fckms-services-protections
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,9 +19,3 @@ sources:
 ### CISA — CISA Glossary
 > "The inability of a system or component to perform its required functions within specified performance requirements, that can lead to vulnerabilities, system outages, or security breaches if protections do not work as designed."
 > Link: https://www.cisa.gov/
-
-## Related Terms
-- [backup](backup.md)
-- [fckms-component-component](fckms-component-component.md)
-- [negative-control-security](negative-control-security.md)
-- [fckms-services-protections](fckms-services-protections.md)

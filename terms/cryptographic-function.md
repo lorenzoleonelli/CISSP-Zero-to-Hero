@@ -2,18 +2,15 @@
 term: Cryptographic function
 slug: cryptographic-function
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-57 Part 2 Rev.1), cryptographic algorithms, together
-  with modes of operation (if appropriate); for example, block ciphers, digital signature
-  algorithms, asymmetric key-establishment algorithms, message authentication codes,
-  hash functions, or random bit generators.
+summary: Cryptographic algorithms, together with modes of operation (if appropriate);
+  for example, block ciphers, digital signature algorithms, asymmetric key-establishment
+  algorithms, message authentication codes, hash functions, or random bit generators.
+summary_source: NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
 aliases: []
 related_terms:
-- cryptographic
-- operation
-- block
 - digital-signature
 - asymmetric-key
-- message-authentication
+- mandatory-access-control-mac
 - hash-functions
 - random-bit
 review_status: sourced_draft
@@ -29,11 +26,8 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_function
 
 ## Related Terms
-- [cryptographic](cryptographic.md)
-- [operation](operation.md)
-- [block](block.md)
 - [digital-signature](digital-signature.md)
 - [asymmetric-key](asymmetric-key.md)
-- [message-authentication](message-authentication.md)
+- [mandatory-access-control-mac](mandatory-access-control-mac.md)
 - [hash-functions](hash-functions.md)
 - [random-bit](random-bit.md)

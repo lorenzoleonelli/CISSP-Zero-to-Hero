@@ -2,13 +2,12 @@
 term: Sandboxing
 slug: sandboxing
 manual_locked: false
-summary: Per Huntress, sandboxing is a cybersecurity technique used to test, observe,
-  and analyze potentially harmful files or programs in a safe, isolated environment.
+summary: Sandboxing is a cybersecurity technique used to test, observe, and analyze
+  potentially harmful files or programs in a safe, isolated environment.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - cybersecurity
-- technique
-- environment
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,5 +22,3 @@ sources:
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [technique](technique.md)
-- [environment](environment.md)

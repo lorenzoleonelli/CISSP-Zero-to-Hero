@@ -2,9 +2,11 @@
 term: relationship style
 slug: relationship-style
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8477), an explicitly defined convention for characterizing
-  relationships for a use case.
-aliases: []
+summary: An explicitly defined convention for characterizing relationships for a use
+  case.
+summary_source: NIST CSRC (NIST IR 8477)
+aliases:
+- concept relationship style
 related_terms: []
 review_status: sourced_draft
 review_reasons: []

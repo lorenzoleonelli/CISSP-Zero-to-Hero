@@ -2,10 +2,10 @@
 term: Root Access
 slug: root-access
 manual_locked: false
-summary: Per Huntress, root access represents both the ultimate, administrative privilege
-  and one of cybersecurity's biggest concerns. When a user gains root privileges,
-  they essentially become the digital equivalent of having master keys to every door
-  in a building.
+summary: Root access represents both the ultimate, administrative privilege and one
+  of cybersecurity's biggest concerns. When a user gains root privileges, they essentially
+  become the digital equivalent of having master keys to every door in a building.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - privilege

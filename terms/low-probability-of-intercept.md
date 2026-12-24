@@ -2,14 +2,12 @@
 term: low probability of intercept
 slug: low-probability-of-intercept
 manual_locked: false
-summary: Per IETF RFC 4949 (Informational / Cross-reference), result of TRANSEC measures
-  used to prevent interception of a communication.
+summary: Result of TRANSEC measures used to prevent interception of a communication.
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
-- reference
-- cover-transec
-- measures
 - interception
+- cover-transec
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,7 +21,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [reference](reference.md)
-- [cover-transec](cover-transec.md)
-- [measures](measures.md)
 - [interception](interception.md)
+- [cover-transec](cover-transec.md)

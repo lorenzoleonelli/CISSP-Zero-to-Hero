@@ -2,19 +2,12 @@
 term: access list
 slug: access-list
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2022), a list of users, programs, and/or processes
-  and the specifications of access categories to which each is assigned. Per IETF
-  RFC 4949 (Informational / Cross-reference), /physical security/ Roster of persons
-  who are authorized to enter a controlled area. (Compare: access control list.).'
+summary: A list of users, programs, and/or processes and the specifications of access
+  categories to which each is assigned.
+summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases: []
 related_terms:
 - access-control-list-acl
-- access
-- reference
-- physical-security
-- authorized
-- controlled-area
-- individuals
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -44,9 +37,3 @@ sources:
 
 ## Related Terms
 - [access-control-list-acl](access-control-list-acl.md)
-- [access](access.md)
-- [reference](reference.md)
-- [physical-security](physical-security.md)
-- [authorized](authorized.md)
-- [controlled-area](controlled-area.md)
-- [individuals](individuals.md)

@@ -2,12 +2,9 @@
 term: Capability List
 slug: capability-list
 manual_locked: false
-summary: 'Per NIST CSRC (NISTIR 7316), a list attached to a subject ID specifying
-  what accesses are allowed to the subject. Per IETF RFC 4949 (Informational / Cross-reference),
-  /information system/ A mechanism that implements access control for a system entity
-  by enumerating the system resources that the entity is permitted to access and,
-  either implicitly or explicitly, the access modes granted for each resource. (Compare:
-  access control list, access control matrix, access profile, capability token.).'
+summary: A list attached to a subject ID specifying what accesses are allowed to the
+  subject.
+summary_source: NIST CSRC (NISTIR 7316)
 aliases: []
 related_terms:
 - access-control-list-acl
@@ -15,9 +12,6 @@ related_terms:
 - access-profile
 - capability-token
 - subject
-- allowed
-- reference
-- information-system
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -35,7 +29,9 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/capability_list
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "/information system/ A mechanism that implements access control for a system entity by enumerating the system resources that the entity is permitted to access and, either implicitly or explicitly, the access modes granted for each resource. (Compare: access control list, access control matrix, access profile, capability token.)"
+> /information system/ A mechanism that implements access control for a system entity by enumerating the system resources that the entity is permitted to access and, either implicitly or explicitly, the access modes granted for each resource. (Compare:
+>
+> access control list, access control matrix, access profile, capability token.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
@@ -44,6 +40,3 @@ sources:
 - [access-profile](access-profile.md)
 - [capability-token](capability-token.md)
 - [subject](subject.md)
-- [allowed](allowed.md)
-- [reference](reference.md)
-- [information-system](information-system.md)

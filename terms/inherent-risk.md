@@ -2,11 +2,11 @@
 term: Inherent Risk
 slug: inherent-risk
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8286), the risk to an entity in the absence of any
-  direct or focused actions by management to alter its severity.
+summary: The risk to an entity in the absence of any direct or focused actions by
+  management to alter its severity.
+summary_source: NIST CSRC (NISTIR 8286)
 aliases: []
-related_terms:
-- entity
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8286)
 > "The risk to an entity in the absence of any direct or focused actions by management to alter its severity."
 > Link: https://csrc.nist.gov/glossary/term/inherent_risk
-
-## Related Terms
-- [entity](entity.md)

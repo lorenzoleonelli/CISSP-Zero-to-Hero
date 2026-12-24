@@ -2,11 +2,13 @@
 term: KDF
 slug: kdf
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-108), key Derivation Function.
-aliases: []
-related_terms:
-- key-derivation
-- communicate-p-function
+summary: Key Derivation Function.
+summary_source: NIST CSRC (NIST SP 800-108)
+aliases:
+- Key Derivation Function
+- Key Derivation Functions
+- Key-Derivation Function
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,7 +20,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-108)
 > "Key Derivation Function."
 > Link: https://csrc.nist.gov/glossary/term/kdf
-
-## Related Terms
-- [key-derivation](key-derivation.md)
-- [communicate-p-function](communicate-p-function.md)

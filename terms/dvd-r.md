@@ -2,11 +2,14 @@
 term: DVD-R
 slug: dvd-r
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-88 Rev. 1), a write-once (read only) DVD for both
-  movies and data endorsed by the DVD Forum.
-aliases: []
+summary: A write-once (read only) DVD for both movies and data endorsed by the DVD
+  Forum.
+summary_source: NIST CSRC (NIST SP 800-88 Rev. 1)
+aliases:
+- Digital Versatile Disc-Recordable
+- DVD-Recordable
 related_terms:
-- write
+- digital-video-disc
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,4 +23,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/dvd_r
 
 ## Related Terms
-- [write](write.md)
+- [digital-video-disc](digital-video-disc.md)

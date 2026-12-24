@@ -2,11 +2,10 @@
 term: Digital Evidence
 slug: digital-evidence
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72), electronic information
-  stored or transmitted in binary form.
+summary: Electronic information stored or transmitted in binary form.
+summary_source: NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72)
 aliases: []
-related_terms:
-- information
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72)
 > "Electronic information stored or transmitted in binary form."
 > Link: https://csrc.nist.gov/glossary/term/digital_evidence
-
-## Related Terms
-- [information](information.md)

@@ -2,13 +2,14 @@
 term: UMTS
 slug: umts
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7250, NISTIR 7387), a third-generation (3G) mobile
-  phone technologies standardized by the 3GPP as the successor to GSM.
+summary: a third-generation (3G) mobile phone technologies standardized by the 3GPP
+  as the successor to GSM.
+summary_source: NIST CSRC (NISTIR 7250, NISTIR 7387)
 aliases:
-- Universal Mobile Telecommunications System (UMTS)
 - Universal Mobile Telecommunications System
+- Universal Mobile Telecommunications System (UMTS)
 related_terms:
-- successor
+- global-system-for-mobile-communications-gsm
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -30,4 +31,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/universal_mobile_telecommunications_system
 
 ## Related Terms
-- [successor](successor.md)
+- [global-system-for-mobile-communications-gsm](global-system-for-mobile-communications-gsm.md)

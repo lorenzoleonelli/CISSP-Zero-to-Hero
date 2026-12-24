@@ -2,11 +2,11 @@
 term: Disassembly
 slug: disassembly
 manual_locked: false
-summary: Per SANS, the process of taking a binary program and deriving the source
-  code from it.
+summary: The process of taking a binary program and deriving the source code from
+  it.
+summary_source: SANS Glossary
 aliases: []
-related_terms:
-- process
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +18,3 @@ sources:
 ### SANS — SANS Glossary
 > "The process of taking a binary program and deriving the source code from it."
 > Link: https://www.sans.org/security-resources/glossary-of-terms
-
-## Related Terms
-- [process](process.md)

@@ -2,15 +2,16 @@
 term: short title
 slug: short-title
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Other / Non-security term), "Identifying combination
-  of letters and numbers assigned to certain items of COMSEC material to facilitate
-  handling, accounting, and controlling." [C4009] (Compare: KMID, long title.).'
+summary: '"Identifying combination of letters and numbers assigned to certain items
+  of COMSEC material to facilitate handling, accounting, and controlling." [C4009]
+  (Compare: KMID, long title.)'
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases: []
 related_terms:
 - keying-material-identifier-kmid
 - long-title
-- negative-control-security
 - comsec-material
+- administrative-incident-comsec
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,5 +27,5 @@ sources:
 ## Related Terms
 - [keying-material-identifier-kmid](keying-material-identifier-kmid.md)
 - [long-title](long-title.md)
-- [negative-control-security](negative-control-security.md)
 - [comsec-material](comsec-material.md)
+- [administrative-incident-comsec](administrative-incident-comsec.md)

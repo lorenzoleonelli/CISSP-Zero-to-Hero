@@ -2,13 +2,12 @@
 term: Separation of Concerns
 slug: separation-of-concerns
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8301), a design principle for breaking down an application
-  into modules, layers, and encapsulations, the roles of which are independent of
-  one another.
+summary: A design principle for breaking down an application into modules, layers,
+  and encapsulations, the roles of which are independent of one another.
+summary_source: NIST CSRC (NISTIR 8301)
 aliases: []
 related_terms:
 - design-principle
-- application
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,4 +22,3 @@ sources:
 
 ## Related Terms
 - [design-principle](design-principle.md)
-- [application](application.md)

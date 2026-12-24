@@ -2,8 +2,9 @@
 term: Resilience
 slug: resilience
 manual_locked: false
-summary: Per CISA, the ability to adapt to changing conditions and prepare for, withstand,
-  and rapidly recover from disruption.
+summary: The ability to adapt to changing conditions and prepare for, withstand, and
+  rapidly recover from disruption.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - disruption

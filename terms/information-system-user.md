@@ -2,18 +2,14 @@
 term: Information System User
 slug: information-system-user
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8278r1, NIST IR 8278Ar1), a person, team, or organization
-  that accesses or otherwise uses an OLIR.
-aliases: []
+summary: A person, team, or organization that accesses or otherwise uses an OLIR.
+summary_source: NIST CSRC (NIST IR 8278r1, NIST IR 8278Ar1)
+aliases:
+- ISU
+- User
 related_terms:
-- person
 - entity
-- authorized
-- access
-- individual
-- backup
-- process
-- information-system
+- olir
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -84,8 +80,8 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/information_system_user
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
-> "Individual, or (system) process acting on behalf of an individual, authorized to access an information system.
-See Organizational User and Non-Organizational User."
+> Individual, or (system) process acting on behalf of an individual, authorized to access an information system.
+> See Organizational User and Non-Organizational User.
 > Link: https://csrc.nist.gov/glossary/term/information_system_user
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-128)
@@ -93,8 +89,8 @@ See Organizational User and Non-Organizational User."
 > Link: https://csrc.nist.gov/glossary/term/information_system_user
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-13)
-> "The term user refers to an individual, group, host, domain, trusted communication channel, network address/port, another netwoik, a remote system (e.g., operations system), or a process (e.g., service or program) that accesses the network, or is accessed by it, including any entity that accesses a network support entity to perform OAM&Prelated tasks. Regardless of their role, users must be required to successfully pass an identification and authentication (I&A) mechanism. For example, I&A would be required for a security or system administrator. For customers, I&A could be required for billing purposes.
-For some services (e.g.. Emergency Services) a customer may not need to be authenticated by the system."
+> The term user refers to an individual, group, host, domain, trusted communication channel, network address/port, another netwoik, a remote system (e.g., operations system), or a process (e.g., service or program) that accesses the network, or is accessed by it, including any entity that accesses a network support entity to perform OAM&Prelated tasks. Regardless of their role, users must be required to successfully pass an identification and authentication (I&A) mechanism. For example, I&A would be required for a security or system administrator. For customers, I&A could be required for billing purposes.
+> For some services (e.g.. Emergency Services) a customer may not need to be authenticated by the system.
 > Link: https://csrc.nist.gov/glossary/term/information_system_user
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
@@ -110,8 +106,8 @@ For some services (e.g.. Emergency Services) a customer may not need to be authe
 > Link: https://csrc.nist.gov/glossary/term/information_system_user
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-128)
-> "Individual, or (system) process acting on behalf of an individual, authorized to access an information system.
-[Note: With respect to SecCM, an information system user is an individual who uses the information system functions, initiates change requests, and assists with functional testing.]"
+> Individual, or (system) process acting on behalf of an individual, authorized to access an information system.
+> [Note: With respect to SecCM, an information system user is an individual who uses the information system functions, initiates change requests, and assists with functional testing.]
 > Link: https://csrc.nist.gov/glossary/term/information_system_user
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 5)
@@ -143,11 +139,5 @@ For some services (e.g.. Emergency Services) a customer may not need to be authe
 > Link: https://csrc.nist.gov/glossary/term/information_system_user
 
 ## Related Terms
-- [person](person.md)
 - [entity](entity.md)
-- [authorized](authorized.md)
-- [access](access.md)
-- [individual](individual.md)
-- [backup](backup.md)
-- [process](process.md)
-- [information-system](information-system.md)
+- [olir](olir.md)

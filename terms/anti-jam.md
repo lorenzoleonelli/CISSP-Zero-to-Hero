@@ -2,20 +2,13 @@
 term: anti-jam
 slug: anti-jam
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), the result of measures
-  to resist attempts to interfere with communications reception. Per IETF RFC 4949
-  (Normative / Defined term), "Measures ensuring that transmitted information can
-  be received despite deliberate jamming attempts." [C4009] (See: electronic security,
-  frequency hopping, jam, spread spectrum.).'
+summary: The result of measures to resist attempts to interfere with communications
+  reception.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
 - frequency-hopping
 - spread-spectrum
-- measures
-- communications
-- information
-- jamming
-- negative-control-security
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -39,8 +32,3 @@ sources:
 ## Related Terms
 - [frequency-hopping](frequency-hopping.md)
 - [spread-spectrum](spread-spectrum.md)
-- [measures](measures.md)
-- [communications](communications.md)
-- [information](information.md)
-- [jamming](jamming.md)
-- [negative-control-security](negative-control-security.md)

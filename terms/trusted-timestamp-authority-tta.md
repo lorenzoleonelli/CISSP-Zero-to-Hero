@@ -2,15 +2,13 @@
 term: Trusted Timestamp Authority (TTA)
 slug: trusted-timestamp-authority-tta
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-102, NIST SP 800-89), an entity that is trusted
-  to provide accurate time information.
+summary: An entity that is trusted to provide accurate time information.
+summary_source: NIST CSRC (NIST SP 800-102, NIST SP 800-89)
 aliases:
 - Trusted Timestamp Authority
 - TTA
 related_terms:
-- entity
 - trusted
-- information
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -32,6 +30,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/tta
 
 ## Related Terms
-- [entity](entity.md)
 - [trusted](trusted.md)
-- [information](information.md)

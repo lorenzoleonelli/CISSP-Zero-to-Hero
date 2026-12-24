@@ -2,12 +2,14 @@
 term: BGP Session
 slug: bgp-session
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-54), a TCP session in which both ends are operating
-  BGP and have successfully processed an OPEN message from the other end.
+summary: A TCP session in which both ends are operating BGP and have successfully
+  processed an OPEN message from the other end.
+summary_source: NIST CSRC (NIST SP 800-54)
 aliases: []
 related_terms:
 - session
-- message
+- transmission-control-protocol-tcp
+- border-gateway-protocol-bgp
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +24,5 @@ sources:
 
 ## Related Terms
 - [session](session.md)
-- [message](message.md)
+- [transmission-control-protocol-tcp](transmission-control-protocol-tcp.md)
+- [border-gateway-protocol-bgp](border-gateway-protocol-bgp.md)

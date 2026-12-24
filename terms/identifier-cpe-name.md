@@ -2,13 +2,13 @@
 term: Identifier CPE Name
 slug: identifier-cpe-name
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7697), a bound representation of a CPE WFN that uniquely
-  identifies a single product class. Also referred to as an “identifier name”.
+summary: A bound representation of a CPE WFN that uniquely identifies a single product
+  class. Also referred to as an “identifier name”.
+summary_source: NIST CSRC (NISTIR 7697)
 aliases: []
 related_terms:
-- metadata-bound
-- product
 - identifier
+- common-platform-enumeration-cpe
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/identifier_cpe_name
 
 ## Related Terms
-- [metadata-bound](metadata-bound.md)
-- [product](product.md)
 - [identifier](identifier.md)
+- [common-platform-enumeration-cpe](common-platform-enumeration-cpe.md)

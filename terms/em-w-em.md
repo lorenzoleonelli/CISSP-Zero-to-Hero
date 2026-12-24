@@ -2,15 +2,11 @@
 term: <em>w</em>
 slug: em-w-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-108r1), the length of a key-derivation key in
-  bits.
+summary: The length of a key-derivation key in bits.
+summary_source: NIST CSRC (NIST SP 800-108r1)
 aliases: []
 related_terms:
-- key-derivation-key
-- key-derivation
-- chain
-- checksum
-- parameter
+- kdk
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -46,8 +42,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/w
 
 ## Related Terms
-- [key-derivation-key](key-derivation-key.md)
-- [key-derivation](key-derivation.md)
-- [chain](chain.md)
-- [checksum](checksum.md)
-- [parameter](parameter.md)
+- [kdk](kdk.md)

@@ -2,17 +2,14 @@
 term: Key transport (automated)
 slug: key-transport-automated
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-57 Part 2 Rev.1), a key-establishment procedure
-  whereby one entity (the sender) selects a value for secret keying material and then
-  securely distributes that value to one or more other entities (the receivers). Contrast
-  with Key agreement.
+summary: A key-establishment procedure whereby one entity (the sender) selects a value
+  for secret keying material and then securely distributes that value to one or more
+  other entities (the receivers). Contrast with Key agreement.
+summary_source: NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
 aliases:
 - Key transport
 - automated
 related_terms:
-- entity
-- sender
-- value
 - secret-keying-material
 - key-agreement
 review_status: sourced_draft
@@ -28,8 +25,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/key_transport_automated
 
 ## Related Terms
-- [entity](entity.md)
-- [sender](sender.md)
-- [value](value.md)
 - [secret-keying-material](secret-keying-material.md)
 - [key-agreement](key-agreement.md)

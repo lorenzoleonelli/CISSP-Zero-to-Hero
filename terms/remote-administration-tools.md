@@ -2,11 +2,11 @@
 term: Remote Administration Tools
 slug: remote-administration-tools
 manual_locked: false
-summary: Per Huntress, remote administration tools (RATs) are software solutions that
-  allow users to connect to and control computers or networks remotely.
+summary: Remote administration tools (RATs) are software solutions that allow users
+  to connect to and control computers or networks remotely.
+summary_source: Huntress Cybersecurity 101
 aliases: []
-related_terms:
-- software
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +18,3 @@ sources:
 ### Huntress — Huntress Cybersecurity 101
 > "Remote administration tools (RATs) are software solutions that allow users to connect to and control computers or networks remotely."
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
-
-## Related Terms
-- [software](software.md)

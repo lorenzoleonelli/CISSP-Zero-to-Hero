@@ -2,15 +2,14 @@
 term: BGP security extension
 slug: bgp-security-extension
 manual_locked: false
-summary: Per NIST CSRC (NIST TN 2060), security extension to the BGP protocol. It
-  allows to digitally sign path information that can be independently verified and
-  therefore eliminate the possibility to alter path information without notice.
+summary: Security extension to the BGP protocol. It allows to digitally sign path
+  information that can be independently verified and therefore eliminate the possibility
+  to alter path information without notice.
+summary_source: NIST CSRC (NIST TN 2060)
 aliases: []
 related_terms:
-- negative-control-security
 - extension
-- protocol
-- information
+- border-gateway-protocol-bgp
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +23,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/bgp_security_extension
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
 - [extension](extension.md)
-- [protocol](protocol.md)
-- [information](information.md)
+- [border-gateway-protocol-bgp](border-gateway-protocol-bgp.md)

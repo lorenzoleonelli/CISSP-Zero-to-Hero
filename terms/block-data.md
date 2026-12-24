@@ -2,12 +2,11 @@
 term: Block data
 slug: block-data
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8202), the portion of a block that contains a set of
-  validated transactions and ledger events.
+summary: The portion of a block that contains a set of validated transactions and
+  ledger events.
+summary_source: NIST CSRC (NISTIR 8202)
 aliases: []
-related_terms:
-- block
-- ledger
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
 > "The portion of a block that contains a set of validated transactions and ledger events."
 > Link: https://csrc.nist.gov/glossary/term/block_data
-
-## Related Terms
-- [block](block.md)
-- [ledger](ledger.md)

@@ -2,24 +2,16 @@
 term: computer security object
 slug: computer-security-object
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2015), a resource, tool, or mechanism used to
-  maintain a condition of security in a computerized environment. These objects are
-  defined in terms of attributes they possess, operations they perform or are performed
-  on them, and their relationship with other objects. Per IETF RFC 4949 (Informational
-  / Cross-reference), the definition or representation of a resource, tool, or mechanism
-  used to maintain a condition of security in computerized environments. Includes
-  many items referred to in standards that are either selected or defined by separate
-  user communities. [CSOR] (See: object identifier, Computer Security Objects Register.).'
-aliases: []
+summary: A resource, tool, or mechanism used to maintain a condition of security in
+  a computerized environment. These objects are defined in terms of attributes they
+  possess, operations they perform or are performed on them, and their relationship
+  with other objects.
+summary_source: NIST CSRC (CNSSI 4009-2015)
+aliases:
+- CSO
 related_terms:
 - object-identifier-oid
 - computer-security-objects-register-csor
-- resource
-- mechanism
-- negative-control-security
-- environment
-- relationship
-- reference
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -50,9 +42,3 @@ sources:
 ## Related Terms
 - [object-identifier-oid](object-identifier-oid.md)
 - [computer-security-objects-register-csor](computer-security-objects-register-csor.md)
-- [resource](resource.md)
-- [mechanism](mechanism.md)
-- [negative-control-security](negative-control-security.md)
-- [environment](environment.md)
-- [relationship](relationship.md)
-- [reference](reference.md)

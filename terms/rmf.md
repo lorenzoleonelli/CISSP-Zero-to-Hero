@@ -2,18 +2,15 @@
 term: RMF
 slug: rmf
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8401), a disciplined and structured process that integrates
-  information security and risk management activities into the system development
-  life cycle.
-aliases: []
+summary: A disciplined and structured process that integrates information security
+  and risk management activities into the system development life cycle.
+summary_source: NIST CSRC (NIST IR 8401)
+aliases:
+- Risk Management Framework
 related_terms:
-- process
 - information-security
-- risk-management
-- activities
+- capability-manage-and-assess-risk
 - sdlc
-- approach
-- mission
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -44,10 +41,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/rmf
 
 ## Related Terms
-- [process](process.md)
 - [information-security](information-security.md)
-- [risk-management](risk-management.md)
-- [activities](activities.md)
+- [capability-manage-and-assess-risk](capability-manage-and-assess-risk.md)
 - [sdlc](sdlc.md)
-- [approach](approach.md)
-- [mission](mission.md)

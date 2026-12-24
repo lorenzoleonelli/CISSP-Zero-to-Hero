@@ -2,15 +2,16 @@
 term: CKMS designer
 slug: ckms-designer
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), the entity that selects the capabilities
-  to be included in a CKMS, documents the design in accordance with the requirements
-  specified in [NIST SP 800-130], and specifies a CKMS Security Policy that defines
-  the rules that are to be enforced in the CKMS.
+summary: The entity that selects the capabilities to be included in a CKMS, documents
+  the design in accordance with the requirements specified in [NIST SP 800-130], and
+  specifies a CKMS Security Policy that defines the rules that are to be enforced
+  in the CKMS.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
-- entity
-- design
 - ckms-security-policy
+- ckms
+- national-institute-of-standards-and-technology-nist
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,6 +25,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/ckms_designer
 
 ## Related Terms
-- [entity](entity.md)
-- [design](design.md)
 - [ckms-security-policy](ckms-security-policy.md)
+- [ckms](ckms.md)
+- [national-institute-of-standards-and-technology-nist](national-institute-of-standards-and-technology-nist.md)

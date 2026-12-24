@@ -2,9 +2,9 @@
 term: Deprecated Identifier Name
 slug: deprecated-identifier-name
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7697), an identifier name that is no longer valid because
-  it has either been replaced by a new identifier name or set of identifier names
-  or was created erroneously.
+summary: An identifier name that is no longer valid because it has either been replaced
+  by a new identifier name or set of identifier names or was created erroneously.
+summary_source: NIST CSRC (NISTIR 7697)
 aliases: []
 related_terms:
 - identifier

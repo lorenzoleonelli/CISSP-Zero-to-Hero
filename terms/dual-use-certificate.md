@@ -2,23 +2,18 @@
 term: dual-use certificate
 slug: dual-use-certificate
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Other / Non-security term), a certificate that is intended
-  for use with both digital signature and data encryption services. [SP32] Usage:
-  IDOCs that use this term SHOULD state a definition for it by identifying the intended
-  uses of the certificate, because there are more than just these two uses mentioned
-  in the NIST publication. A v3 X.509 public-key certificate may have a "key Usage"
-  extension, which indicates the purposes for which the public key may be used. (See:
-  certificate profile.).'
+summary: 'A certificate that is intended for use with both digital signature and data
+  encryption services. [SP32] Usage: IDOCs that use this term SHOULD state a definition
+  for it by identifying the intended uses of the certificate, because there are more
+  than just these two uses mentioned in the NIST publication.'
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases: []
 related_terms:
 - certificate-profile
-- negative-control-security
 - certificate
 - digital-signature
 - data-encryption
-- state
-- x-509-public-key-certificate
-- extension
+- national-institute-of-standards-and-technology-nist
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,15 +23,16 @@ sources:
 ---
 
 ### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> "A certificate that is intended for use with both digital signature and data encryption services. [SP32] Usage: IDOCs that use this term SHOULD state a definition for it by identifying the intended uses of the certificate, because there are more than just these two uses mentioned in the NIST publication. A v3 X.509 public-key certificate may have a "key Usage" extension, which indicates the purposes for which the public key may be used. (See: certificate profile.)"
+> A certificate that is intended for use with both digital signature and data encryption services. [SP32]
+>
+> Usage: IDOCs that use this term SHOULD state a definition for it by identifying the intended uses of the certificate, because there are more than just these two uses mentioned in the NIST publication. A v3 X.509 public-key certificate may have a "key
+>
+> Usage" extension, which indicates the purposes for which the public key may be used. (See: certificate profile.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [certificate-profile](certificate-profile.md)
-- [negative-control-security](negative-control-security.md)
 - [certificate](certificate.md)
 - [digital-signature](digital-signature.md)
 - [data-encryption](data-encryption.md)
-- [state](state.md)
-- [x-509-public-key-certificate](x-509-public-key-certificate.md)
-- [extension](extension.md)
+- [national-institute-of-standards-and-technology-nist](national-institute-of-standards-and-technology-nist.md)

@@ -2,15 +2,13 @@
 term: Cache Cramming
 slug: cache-cramming
 manual_locked: false
-summary: Per SANS, cache Cramming is the technique of tricking a browser to run cached
-  Java code from the local disk, instead of the internet zone, so it runs with less
-  restrictive permissions.
+summary: Cache Cramming is the technique of tricking a browser to run cached Java
+  code from the local disk, instead of the internet zone, so it runs with less restrictive
+  permissions.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
-- technique
 - browser
-- internet
-- permissions
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +22,4 @@ sources:
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms
-- [technique](technique.md)
 - [browser](browser.md)
-- [internet](internet.md)
-- [permissions](permissions.md)

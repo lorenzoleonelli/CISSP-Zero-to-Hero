@@ -2,16 +2,11 @@
 term: non-ignorable bias
 slug: non-ignorable-bias
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-188), in the context of de-identification, a bias
-  that results from the suppression or redaction of data based on the value of the
-  suppressed data.
+summary: In the context of de-identification, a bias that results from the suppression
+  or redaction of data based on the value of the suppressed data.
+summary_source: NIST CSRC (NIST SP 800-188)
 aliases: []
-related_terms:
-- context
-- identification
-- results
-- redaction
-- value
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,10 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-188)
 > "In the context of de-identification, a bias that results from the suppression or redaction of data based on the value of the suppressed data."
 > Link: https://csrc.nist.gov/glossary/term/non_ignorable_bias
-
-## Related Terms
-- [context](context.md)
-- [identification](identification.md)
-- [results](results.md)
-- [redaction](redaction.md)
-- [value](value.md)

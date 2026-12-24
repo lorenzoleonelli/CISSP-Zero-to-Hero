@@ -2,11 +2,11 @@
 term: Threat Intelligence Report
 slug: threat-intelligence-report
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-150), a prose document that describes TTPs, actors,
-  types of systems and information being targeted, and other threat-related information.
+summary: A prose document that describes TTPs, actors, types of systems and information
+  being targeted, and other threat-related information.
+summary_source: NIST CSRC (NIST SP 800-150)
 aliases: []
 related_terms:
-- information
 - threat
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/threat_intelligence_report
 
 ## Related Terms
-- [information](information.md)
 - [threat](threat.md)

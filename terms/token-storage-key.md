@@ -2,11 +2,10 @@
 term: token storage key
 slug: token-storage-key
 manual_locked: false
-summary: Per IETF RFC 4949 (Informational / Cross-reference), a cryptographic key
-  used to protect data that is stored on a security token.
+summary: A cryptographic key used to protect data that is stored on a security token.
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
-- reference
 - cryptographic-key
 - security-token
 review_status: sourced_draft
@@ -22,6 +21,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [reference](reference.md)
 - [cryptographic-key](cryptographic-key.md)
 - [security-token](security-token.md)

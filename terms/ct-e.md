@@ -2,14 +2,14 @@
 term: CT&E
 slug: ct-e
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), software, hardware, and
-  firmware security tests conducted during development of an information system component.
-aliases: []
+summary: Software, hardware, and firmware security tests conducted during development
+  of an information system component.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
+aliases:
+- certification test and evaluation
 related_terms:
-- software
 - hardware
 - firmware
-- negative-control-security
 - information-system-component
 review_status: sourced_draft
 review_reasons: []
@@ -24,8 +24,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/ctande
 
 ## Related Terms
-- [software](software.md)
 - [hardware](hardware.md)
 - [firmware](firmware.md)
-- [negative-control-security](negative-control-security.md)
 - [information-system-component](information-system-component.md)

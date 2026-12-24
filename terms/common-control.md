@@ -2,17 +2,13 @@
 term: common control
 slug: common-control
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-137, NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev.
-  1, NIST SP 800-39, NISTIR 8170), a security control that is inherited by one or
-  more organizational information systems.
+summary: A security control that is inherited by one or more organizational information
+  systems.
+summary_source: NIST CSRC (NIST SP 800-137, NIST SP 800-30 Rev. 1, NIST SP 800-37
+  Rev. 1, NIST SP 800-39, NISTIR 8170)
 aliases: []
 related_terms:
 - security-control
-- information
-- security-control-inheritance
-- privacy-control
-- inheritance
-- negative-control-security
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -58,8 +54,3 @@ sources:
 
 ## Related Terms
 - [security-control](security-control.md)
-- [information](information.md)
-- [security-control-inheritance](security-control-inheritance.md)
-- [privacy-control](privacy-control.md)
-- [inheritance](inheritance.md)
-- [negative-control-security](negative-control-security.md)

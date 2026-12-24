@@ -2,8 +2,8 @@
 term: Log Reduction
 slug: log-reduction
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-92), removing unneeded entries from a log to create
-  a new log that is smaller.
+summary: Removing unneeded entries from a log to create a new log that is smaller.
+summary_source: NIST CSRC (NIST SP 800-92)
 aliases: []
 related_terms: []
 review_status: sourced_draft

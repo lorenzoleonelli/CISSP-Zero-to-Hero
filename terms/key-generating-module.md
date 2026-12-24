@@ -2,8 +2,9 @@
 term: Key-generating module
 slug: key-generating-module
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-133, NIST SP 800-133 Rev.1, NIST SP 800-133 Rev.
-  2), a cryptographic module in which a given key is generated.
+summary: A cryptographic module in which a given key is generated.
+summary_source: NIST CSRC (NIST SP 800-133, NIST SP 800-133 Rev.1, NIST SP 800-133
+  Rev. 2)
 aliases: []
 related_terms:
 - cryptographic-module

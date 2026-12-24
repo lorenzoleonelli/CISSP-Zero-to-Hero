@@ -2,11 +2,11 @@
 term: quality management
 slug: quality-management
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1), coordinated
-  activities to direct and control an organization with regard to quality.
+summary: Coordinated activities to direct and control an organization with regard
+  to quality.
+summary_source: NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
 aliases: []
-related_terms:
-- activities
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
 > "Coordinated activities to direct and control an organization with regard to quality."
 > Link: https://csrc.nist.gov/glossary/term/quality_management
-
-## Related Terms
-- [activities](activities.md)

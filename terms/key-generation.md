@@ -2,20 +2,13 @@
 term: Key generation
 slug: key-generation
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-133, NIST SP 800-133 Rev.1, NIST SP 800-133 Rev.
-  2), the process of generating keys for cryptography. Per IETF RFC 4949 (Informational
-  / Cross-reference), a process that creates the sequence of symbols that comprise
-  a cryptographic key. (See: key management.).'
+summary: The process of generating keys for cryptography.
+summary_source: NIST CSRC (NIST SP 800-133, NIST SP 800-133 Rev.1, NIST SP 800-133
+  Rev. 2)
 aliases: []
 related_terms:
 - key-management
-- process
 - cryptography
-- reference
-- sequence
-- cryptographic-key
-- random-bit-generator-rbg
-- approved
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -45,10 +38,4 @@ sources:
 
 ## Related Terms
 - [key-management](key-management.md)
-- [process](process.md)
 - [cryptography](cryptography.md)
-- [reference](reference.md)
-- [sequence](sequence.md)
-- [cryptographic-key](cryptographic-key.md)
-- [random-bit-generator-rbg](random-bit-generator-rbg.md)
-- [approved](approved.md)

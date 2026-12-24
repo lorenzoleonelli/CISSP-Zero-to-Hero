@@ -2,16 +2,14 @@
 term: Short Message Service (SMS)
 slug: short-message-service-sms
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-101 Rev. 1), a cellular network facility that
-  allows users to send and receive text messages of up to 160 alphanumeric characters
-  on their handset.
+summary: A cellular network facility that allows users to send and receive text messages
+  of up to 160 alphanumeric characters on their handset.
+summary_source: NIST CSRC (NIST SP 800-101 Rev. 1)
 aliases:
 - Short Message Service
 - SMS
-related_terms:
-- network
-- facility
-- device
+- Systems Management Server
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -21,7 +19,7 @@ sources:
   url: https://csrc.nist.gov/glossary/term/short_message_service
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 7250, NISTIR 7387)
-  url: https://csrc.nist.gov/glossary/term/short_message_service
+  url: https://csrc.nist.gov/glossary/term/sms
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1)
@@ -30,9 +28,4 @@ sources:
 
 ### NIST CSRC — NIST CSRC (NISTIR 7250, NISTIR 7387)
 > "a mobile phone network facility that allows users to send and receive alphanumeric text messages of up to 160 characters on their cell phone or other handheld device"
-> Link: https://csrc.nist.gov/glossary/term/short_message_service
-
-## Related Terms
-- [network](network.md)
-- [facility](facility.md)
-- [device](device.md)
+> Link: https://csrc.nist.gov/glossary/term/sms

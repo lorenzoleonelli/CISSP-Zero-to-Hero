@@ -2,11 +2,12 @@
 term: gethostbyaddr
 slug: gethostbyaddr
 manual_locked: false
-summary: Per SANS, the gethostbyaddr DNS query is when the address of a machine is
-  known and the name is needed.
+summary: The gethostbyaddr DNS query is when the address of a machine is known and
+  the name is needed.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
-- address
+- domain-name-system-dns
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,4 +21,4 @@ sources:
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms
-- [address](address.md)
+- [domain-name-system-dns](domain-name-system-dns.md)

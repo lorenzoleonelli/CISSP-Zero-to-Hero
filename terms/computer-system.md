@@ -2,14 +2,13 @@
 term: computer system
 slug: computer-system
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), synonym for "information
-  system", or a component thereof. (Compare: computer platform.).'
+summary: 'Synonym for "information system", or a component thereof. (Compare: computer
+  platform.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - computer-platform
-- reference
 - information-system
-- fckms-component-component
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,6 +23,4 @@ sources:
 
 ## Related Terms
 - [computer-platform](computer-platform.md)
-- [reference](reference.md)
 - [information-system](information-system.md)
-- [fckms-component-component](fckms-component-component.md)

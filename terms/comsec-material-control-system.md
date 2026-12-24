@@ -2,27 +2,21 @@
 term: COMSEC material control system
 slug: comsec-material-control-system
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), the logistics and accounting
-  system through which COMSEC material marked CRYPTO is distributed, controlled, and
-  safeguarded. Included are the COMSEC central offices of record (COR), cryptologistic
-  depots, and COMSEC accounts. COMSEC material other than key may be handled through
-  the CMCS. Electronic Key Management System (EKMS) and Key Management Infrastructure
-  (KMI) are examples of tools used by the CMCS to accomplish its functions. Per IETF
-  RFC 4949 (Other / Non-security term), /U.S. Government/ "Logistics and accounting
-  system through which COMSEC material marked ''CRYPTO'' is distributed, controlled,
-  and safeguarded." [C4009] (See: COMSEC account, COMSEC custodian.).'
+summary: The logistics and accounting system through which COMSEC material marked
+  CRYPTO is distributed, controlled, and safeguarded. Included are the COMSEC central
+  offices of record (COR), cryptologistic depots, and COMSEC accounts. COMSEC material
+  other than key may be handled through the CMCS.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases:
-- COMSEC Material Control System (CMCS)
 - CMCS
+- COMSEC Material Control System (CMCS)
 related_terms:
 - comsec-account
 - comsec-custodian
-- backup
 - comsec-material
 - administrative-incident-comsec
-- electronic-key-management-system-ekms
-- key-management
-- negative-control-security
+- central-office-of-record
+- cmcs
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -46,9 +40,7 @@ sources:
 ## Related Terms
 - [comsec-account](comsec-account.md)
 - [comsec-custodian](comsec-custodian.md)
-- [backup](backup.md)
 - [comsec-material](comsec-material.md)
 - [administrative-incident-comsec](administrative-incident-comsec.md)
-- [electronic-key-management-system-ekms](electronic-key-management-system-ekms.md)
-- [key-management](key-management.md)
-- [negative-control-security](negative-control-security.md)
+- [central-office-of-record](central-office-of-record.md)
+- [cmcs](cmcs.md)

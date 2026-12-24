@@ -2,19 +2,17 @@
 term: information type
 slug: information-type
 manual_locked: false
-summary: Per NIST CSRC (FIPS 200), a specific category of information (e.g., privacy,
-  medical, proprietary, financial, investigative, contractor sensitive, security management),
-  defined by an organization or, in some instances, by a specific law, Executive Order,
-  directive, policy, or regulation.
+summary: A specific category of information (e.g., privacy, medical, proprietary,
+  financial, investigative, contractor sensitive, security management), defined by
+  an organization or, in some instances, by a specific law, Executive Order, directive,
+  policy, or regulation.
+summary_source: NIST CSRC (FIPS 200)
 aliases: []
 related_terms:
-- specific
 - category
-- information
 - privacy
 - proprietary
 - sensitive
-- negative-control-security
 - executive-order
 review_status: needs_review
 review_reasons:
@@ -68,11 +66,8 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/information_type
 
 ## Related Terms
-- [specific](specific.md)
 - [category](category.md)
-- [information](information.md)
 - [privacy](privacy.md)
 - [proprietary](proprietary.md)
 - [sensitive](sensitive.md)
-- [negative-control-security](negative-control-security.md)
 - [executive-order](executive-order.md)

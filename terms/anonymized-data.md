@@ -2,11 +2,11 @@
 term: anonymized data
 slug: anonymized-data
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8053), data from which the patient cannot be identified
-  by the recipient of the information.
+summary: data from which the patient cannot be identified by the recipient of the
+  information
+summary_source: NIST CSRC (NISTIR 8053)
 aliases: []
-related_terms:
-- information
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8053)
 > "data from which the patient cannot be identified by the recipient of the information"
 > Link: https://csrc.nist.gov/glossary/term/anonymized_data
-
-## Related Terms
-- [information](information.md)

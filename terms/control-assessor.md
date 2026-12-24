@@ -2,12 +2,11 @@
 term: control assessor
 slug: control-assessor
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-37 Rev. 2), the individual, group, or organization
-  responsible for conducting a control assessment. See assessor.
+summary: The individual, group, or organization responsible for conducting a control
+  assessment. See assessor.
+summary_source: NIST CSRC (NIST SP 800-37 Rev. 2)
 aliases: []
 related_terms:
-- individual
-- group
 - assessor
 review_status: needs_review
 review_reasons:
@@ -30,6 +29,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/control_assessor
 
 ## Related Terms
-- [individual](individual.md)
-- [group](group.md)
 - [assessor](assessor.md)

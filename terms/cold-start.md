@@ -2,12 +2,12 @@
 term: cold start
 slug: cold-start
 manual_locked: false
-summary: Per IETF RFC 4949 (Normative / Defined term), /cryptographic module/ A procedure
-  for initially keying cryptographic equipment. [C4009].
+summary: /cryptographic module/ A procedure for initially keying cryptographic equipment.
+  [C4009]
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - cryptographic-module
-- cryptographic
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,3 @@ sources:
 
 ## Related Terms
 - [cryptographic-module](cryptographic-module.md)
-- [cryptographic](cryptographic.md)

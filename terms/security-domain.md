@@ -2,11 +2,13 @@
 term: security domain
 slug: security-domain
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), see: domain.'
+summary: A sphere of knowledge, or a collection of facts about some program entities
+  or a number of network points or addresses, identified by a name. On the Internet,
+  a domain consists of a set of network addresses.
+summary_source: 'via Domain: SANS Glossary'
 aliases: []
 related_terms:
 - domain
-- reference
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,4 +23,3 @@ sources:
 
 ## Related Terms
 - [domain](domain.md)
-- [reference](reference.md)

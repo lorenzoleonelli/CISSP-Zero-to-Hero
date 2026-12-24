@@ -2,16 +2,14 @@
 term: Preimage resistance
 slug: preimage-resistance
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-106), an expected property of a cryptographic
-  hash function such that, given a randomly chosen message digest, message_digest,
-  it is computationally infeasible to find a preimage of the message_digest, See “Preimage”.
+summary: An expected property of a cryptographic hash function such that, given a
+  randomly chosen message digest, message_digest, it is computationally infeasible
+  to find a preimage of the message_digest, See “Preimage”.
+summary_source: NIST CSRC (NIST SP 800-106)
 aliases: []
 related_terms:
 - cryptographic-hash-function
-- message-digest
-- infeasible
-- preimage
-- hash-function
+- md
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,7 +32,4 @@ sources:
 
 ## Related Terms
 - [cryptographic-hash-function](cryptographic-hash-function.md)
-- [message-digest](message-digest.md)
-- [infeasible](infeasible.md)
-- [preimage](preimage.md)
-- [hash-function](hash-function.md)
+- [md](md.md)

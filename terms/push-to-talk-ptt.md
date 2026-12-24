@@ -2,9 +2,10 @@
 term: Push-To-Talk (PTT)
 slug: push-to-talk-ptt
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-101 Rev. 1), a method of communicating on half-duplex
-  communication lines, including two-way radio, using a “walkie-talkie” button to
-  switch from voice reception to transmit mode.
+summary: A method of communicating on half-duplex communication lines, including two-way
+  radio, using a “walkie-talkie” button to switch from voice reception to transmit
+  mode.
+summary_source: NIST CSRC (NIST SP 800-101 Rev. 1)
 aliases:
 - Push-To-Talk
 - PTT

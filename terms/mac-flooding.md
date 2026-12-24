@@ -2,12 +2,11 @@
 term: Mac Flooding
 slug: mac-flooding
 manual_locked: false
-summary: Per Huntress, mAC flooding is a network attack in which a switch is intentionally
-  overwhelmed with fake MAC (Media Access Control) addresses.
+summary: MAC flooding is a network attack in which a switch is intentionally overwhelmed
+  with fake MAC (Media Access Control) addresses.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
-- network
-- attack
 - switch
 - mandatory-access-control-mac
 review_status: sourced_draft
@@ -23,7 +22,5 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [network](network.md)
-- [attack](attack.md)
 - [switch](switch.md)
 - [mandatory-access-control-mac](mandatory-access-control-mac.md)

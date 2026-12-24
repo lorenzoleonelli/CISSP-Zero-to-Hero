@@ -2,14 +2,16 @@
 term: Blowfish
 slug: blowfish
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), a symmetric block cipher with
-  variable-length key (32 to 448 bits) designed in 1993 by Bruce Schneier as an unpatented,
-  license-free, royalty-free replacement for DES or IDEA. [Schn] (See: Twofish.).'
+summary: 'A symmetric block cipher with variable-length key (32 to 448 bits) designed
+  in 1993 by Bruce Schneier as an unpatented, license-free, royalty-free replacement
+  for DES or IDEA. [Schn] (See: Twofish.)'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - twofish
 - block-cipher
-- variable
+- data-encryption-standard-des
+- idea
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,4 +27,5 @@ sources:
 ## Related Terms
 - [twofish](twofish.md)
 - [block-cipher](block-cipher.md)
-- [variable](variable.md)
+- [data-encryption-standard-des](data-encryption-standard-des.md)
+- [idea](idea.md)

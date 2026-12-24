@@ -2,13 +2,12 @@
 term: Quarantining
 slug: quarantining
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-83 Rev. 1), storing files containing malware in
-  isolation for future disinfection or examination.
+summary: Storing files containing malware in isolation for future disinfection or
+  examination.
+summary_source: NIST CSRC (NIST SP 800-83 Rev. 1)
 aliases: []
 related_terms:
 - malware
-- isolation
-- examination
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,5 +22,3 @@ sources:
 
 ## Related Terms
 - [malware](malware.md)
-- [isolation](isolation.md)
-- [examination](examination.md)

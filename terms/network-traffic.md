@@ -2,12 +2,12 @@
 term: Network Traffic
 slug: network-traffic
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-86, NIST SP 1800-10B), computer network communications
-  that are carried over wired or wireless networks between hosts.
+summary: Computer network communications that are carried over wired or wireless networks
+  between hosts.
+summary_source: NIST CSRC (NIST SP 800-86, NIST SP 1800-10B)
 aliases: []
 related_terms:
 - computer-network
-- communications
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,3 @@ sources:
 
 ## Related Terms
 - [computer-network](computer-network.md)
-- [communications](communications.md)

@@ -2,12 +2,10 @@
 term: sampling
 slug: sampling
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-55v1), the process of taking samples of something
-  for the purpose of analysis.
+summary: The process of taking samples of something for the purpose of analysis.
+summary_source: NIST CSRC (NIST SP 800-55v1)
 aliases: []
-related_terms:
-- process
-- analysis
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-55v1)
 > "The process of taking samples of something for the purpose of analysis."
 > Link: https://csrc.nist.gov/glossary/term/sampling
-
-## Related Terms
-- [process](process.md)
-- [analysis](analysis.md)

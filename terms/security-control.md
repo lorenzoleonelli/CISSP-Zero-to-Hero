@@ -2,20 +2,15 @@
 term: security control
 slug: security-control
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-175A), a safeguard or countermeasure prescribed
-  for an information system or an organization designed to protect the confidentiality,
-  integrity, and availability of its information and to meet a set of defined security
-  requirements.
+summary: A safeguard or countermeasure prescribed for an information system or an
+  organization designed to protect the confidentiality, integrity, and availability
+  of its information and to meet a set of defined security requirements.
+summary_source: NIST CSRC (NIST SP 800-175A)
 aliases: []
 related_terms:
 - countermeasure
 - information-system
-- confidentiality
-- integrity
-- availability
-- information
-- negative-control-security
-- safeguards
+- central-intelligence-agency-cia
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -101,9 +96,4 @@ sources:
 ## Related Terms
 - [countermeasure](countermeasure.md)
 - [information-system](information-system.md)
-- [confidentiality](confidentiality.md)
-- [integrity](integrity.md)
-- [availability](availability.md)
-- [information](information.md)
-- [negative-control-security](negative-control-security.md)
-- [safeguards](safeguards.md)
+- [central-intelligence-agency-cia](central-intelligence-agency-cia.md)

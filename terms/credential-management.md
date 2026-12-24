@@ -2,12 +2,11 @@
 term: Credential Management
 slug: credential-management
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7497), to manage the life cycle of entity credentials
-  used for authentication.
+summary: To manage the life cycle of entity credentials used for authentication.
+summary_source: NIST CSRC (NISTIR 7497)
 aliases: []
 related_terms:
 - life-cycle
-- entity
 - authentication
 review_status: sourced_draft
 review_reasons: []
@@ -23,5 +22,4 @@ sources:
 
 ## Related Terms
 - [life-cycle](life-cycle.md)
-- [entity](entity.md)
 - [authentication](authentication.md)

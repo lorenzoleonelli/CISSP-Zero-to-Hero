@@ -2,19 +2,15 @@
 term: Software
 slug: software
 manual_locked: false
-summary: 'Per SANS, computer programs (which are stored in and executed by computer
-  hardware) and associated data (which also is stored in the hardware) that may be
-  dynamically written or modified during execution. Per IETF RFC 4949 (Informational
-  / Cross-reference), computer programs (which are stored in and executed by computer
-  hardware) and associated data (which also is stored in the hardware) that may be
-  dynamically written or modified during execution. (Compare: firmware.).'
+summary: Computer programs (which are stored in and executed by computer hardware)
+  and associated data (which also is stored in the hardware) that may be dynamically
+  written or modified during execution.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - firmware
-- computer
 - hardware
-- associated-data
-- reference
+- ad
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -37,7 +33,5 @@ sources:
 
 ## Related Terms
 - [firmware](firmware.md)
-- [computer](computer.md)
 - [hardware](hardware.md)
-- [associated-data](associated-data.md)
-- [reference](reference.md)
+- [ad](ad.md)

@@ -2,17 +2,14 @@
 term: Security Assessment and Authorization (SA&A)
 slug: security-assessment-and-authorization-sa-a
 manual_locked: false
-summary: Per CISA, the formal, evidence-based process used to evaluate an information
-  system's security and privacy controls, determine residual risk, and grant operational
-  approval.
+summary: The formal, evidence-based process used to evaluate an information system's
+  security and privacy controls, determine residual risk, and grant operational approval.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - formal
-- process
 - information-system
-- negative-control-security
 - privacy
-- controls
 - residual-risk
 review_status: sourced_draft
 review_reasons: []
@@ -28,9 +25,6 @@ sources:
 
 ## Related Terms
 - [formal](formal.md)
-- [process](process.md)
 - [information-system](information-system.md)
-- [negative-control-security](negative-control-security.md)
 - [privacy](privacy.md)
-- [controls](controls.md)
 - [residual-risk](residual-risk.md)

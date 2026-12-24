@@ -2,16 +2,13 @@
 term: Affirm
 slug: affirm
 manual_locked: false
-summary: Per IETF RFC 4949 (Other / Non-security term), a formal methodology, language,
-  and integrated set of software tools developed at the University of Southern California's
-  Information Sciences Institute for specifying, coding, and verifying software to
-  produce correct and reliable programs. [Cheh].
+summary: A formal methodology, language, and integrated set of software tools developed
+  at the University of Southern California's Information Sciences Institute for specifying,
+  coding, and verifying software to produce correct and reliable programs. [Cheh]
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases: []
 related_terms:
-- negative-control-security
 - formal
-- software
-- information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,7 +22,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
 - [formal](formal.md)
-- [software](software.md)
-- [information](information.md)

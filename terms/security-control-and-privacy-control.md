@@ -2,19 +2,13 @@
 term: security control and privacy control
 slug: security-control-and-privacy-control
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1), the means of managing risk,
-  including policies, procedures, guidelines, practices, or organizational structures,
-  which can be of an administrative, technical, management, or legal nature.
-aliases: []
-related_terms:
-- process
-- mechanism
-- attribute
-- asset
-- accuracy
-- security-control
-- privacy-control
-- controls
+summary: The means of managing risk, including policies, procedures, guidelines, practices,
+  or organizational structures, which can be of an administrative, technical, management,
+  or legal nature.
+summary_source: NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1)
+aliases:
+- control
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -76,13 +70,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8053)
 > "measure that is modifying risk. (Note: controls include any process, policy, device, practice, or other actions which modify risk.)"
 > Link: https://csrc.nist.gov/glossary/term/security_control_and_privacy_control
-
-## Related Terms
-- [process](process.md)
-- [mechanism](mechanism.md)
-- [attribute](attribute.md)
-- [asset](asset.md)
-- [accuracy](accuracy.md)
-- [security-control](security-control.md)
-- [privacy-control](privacy-control.md)
-- [controls](controls.md)

@@ -2,12 +2,10 @@
 term: File Allocation Unit
 slug: file-allocation-unit
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-86), a group of contiguous sectors, also known
-  as a cluster.
+summary: A group of contiguous sectors, also known as a cluster.
+summary_source: NIST CSRC (NIST SP 800-86)
 aliases: []
-related_terms:
-- group
-- cluster
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
 > "A group of contiguous sectors, also known as a cluster."
 > Link: https://csrc.nist.gov/glossary/term/file_allocation_unit
-
-## Related Terms
-- [group](group.md)
-- [cluster](cluster.md)

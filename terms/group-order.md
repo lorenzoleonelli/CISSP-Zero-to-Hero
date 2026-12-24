@@ -2,10 +2,10 @@
 term: group order
 slug: group-order
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-186), cardinality of the group.
+summary: Cardinality of the group.
+summary_source: NIST CSRC (NIST SP 800-186)
 aliases: []
-related_terms:
-- group
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -17,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-186)
 > "Cardinality of the group."
 > Link: https://csrc.nist.gov/glossary/term/group_order
-
-## Related Terms
-- [group](group.md)

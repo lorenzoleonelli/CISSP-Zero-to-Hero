@@ -2,22 +2,17 @@
 term: Cyber Threat Intelligence (CTI)
 slug: cyber-threat-intelligence-cti
 manual_locked: false
-summary: Per CISA, the collecting, processing, organizing, and analyzing data into
-  actionable information that relates to capabilities, opportunities, actions, and
-  intent of adversaries in the cyber domain to meet a specific requirement determined
-  by and informing decision-makers.
+summary: The collecting, processing, organizing, and analyzing data into actionable
+  information that relates to capabilities, opportunities, actions, and intent of
+  adversaries in the cyber domain to meet a specific requirement determined by and
+  informing decision-makers.
+summary_source: CISA Glossary
 aliases:
 - Cyber Threat Intelligence
 - CTI
 related_terms:
-- processing
-- information
 - intent
-- cyber
 - domain
-- specific
-- cyber-threat
-- context
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -39,11 +34,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/cyber_threat_intelligence
 
 ## Related Terms
-- [processing](processing.md)
-- [information](information.md)
 - [intent](intent.md)
-- [cyber](cyber.md)
 - [domain](domain.md)
-- [specific](specific.md)
-- [cyber-threat](cyber-threat.md)
-- [context](context.md)

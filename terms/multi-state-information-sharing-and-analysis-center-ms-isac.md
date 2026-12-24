@@ -2,18 +2,15 @@
 term: Multi-State Information Sharing and Analysis Center (MS-ISAC)
 slug: multi-state-information-sharing-and-analysis-center-ms-isac
 manual_locked: false
-summary: Per CISA, a CISA-supported collaboration with the Center for Internet Security
-  designed to serve as the central cybersecurity resource for the nation's State,
-  Local, Territorial, Tribal (SLTT) governments.
+summary: A CISA-supported collaboration with the Center for Internet Security designed
+  to serve as the central cybersecurity resource for the nation's State, Local, Territorial,
+  Tribal (SLTT) governments.
+summary_source: CISA Glossary
 aliases:
 - Multi-State Information Sharing and Analysis Center
 - MS-ISAC
 related_terms:
-- internet
-- negative-control-security
 - cybersecurity
-- resource
-- state
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,8 +24,4 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [internet](internet.md)
-- [negative-control-security](negative-control-security.md)
 - [cybersecurity](cybersecurity.md)
-- [resource](resource.md)
-- [state](state.md)

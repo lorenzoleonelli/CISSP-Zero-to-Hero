@@ -2,26 +2,13 @@
 term: Security Policy Database (SPD)
 slug: security-policy-database-spd
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-77 Rev. 1), a prioritized list of all IPsec policies.
-  Per IETF RFC 4949 (Informational / Cross-reference), /IPsec/ In an IPsec implementation
-  operating in a network node, a database that contains parameters that specify policies
-  set by a user or administrator to determine what IPsec services, if any, are to
-  be provided to IP datagrams sent or received by the node, and in what fashion they
-  are provided. For each datagram, the SPD specifies one of three choices: discard
-  the datagram, apply IPsec services (e.g., AH or ESP), or bypass IPsec. Separate
-  inbound and outbound SPDs are needed because of the directionality of IPsec security
-  associations. [R4301] (Compare: SAD.).'
+summary: A prioritized list of all IPsec policies.
+summary_source: NIST CSRC (NIST SP 800-77 Rev. 1)
 aliases:
 - Security Policy Database
 - SPD
 related_terms:
-- internet-protocol-security-ipsec
-- reference
-- implementation
-- network
-- administrator
-- datagram
-- negative-control-security
+- security-association-database-sad
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -50,10 +37,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [internet-protocol-security-ipsec](internet-protocol-security-ipsec.md)
-- [reference](reference.md)
-- [implementation](implementation.md)
-- [network](network.md)
-- [administrator](administrator.md)
-- [datagram](datagram.md)
-- [negative-control-security](negative-control-security.md)
+- [security-association-database-sad](security-association-database-sad.md)

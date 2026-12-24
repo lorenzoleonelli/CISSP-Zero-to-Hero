@@ -2,13 +2,13 @@
 term: Key destruction
 slug: key-destruction
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 3),
-  to remove all traces of keying material so that it cannot be recovered by either
-  physical or electronic means.
+summary: To remove all traces of keying material so that it cannot be recovered by
+  either physical or electronic means.
+summary_source: NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev.
+  3)
 aliases: []
 related_terms:
 - keying-material
-- cryptographic-key
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -31,4 +31,3 @@ sources:
 
 ## Related Terms
 - [keying-material](keying-material.md)
-- [cryptographic-key](cryptographic-key.md)

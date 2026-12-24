@@ -2,22 +2,18 @@
 term: cover (TRANSEC)
 slug: cover-transec
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), result of measures used
-  to obfuscate message externals to resist traffic analysis.
+summary: Result of measures used to obfuscate message externals to resist traffic
+  analysis.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases:
 - cover
 - TRANSEC
+- communications cover
 - transmission security (TRANSEC)
 - transmission security
 related_terms:
 - anti-jam
-- measures
-- message
-- traffic-analysis
-- administrative-incident-comsec
-- communications
-- interception
-- cryptanalysis
+- ta
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -54,10 +50,4 @@ sources:
 
 ## Related Terms
 - [anti-jam](anti-jam.md)
-- [measures](measures.md)
-- [message](message.md)
-- [traffic-analysis](traffic-analysis.md)
-- [administrative-incident-comsec](administrative-incident-comsec.md)
-- [communications](communications.md)
-- [interception](interception.md)
-- [cryptanalysis](cryptanalysis.md)
+- [ta](ta.md)

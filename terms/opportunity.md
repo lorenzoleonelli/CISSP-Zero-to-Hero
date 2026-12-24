@@ -2,11 +2,10 @@
 term: Opportunity
 slug: opportunity
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8286), a condition that may result in a beneficial
-  outcome.
+summary: A condition that may result in a beneficial outcome.
+summary_source: NIST CSRC (NISTIR 8286)
 aliases: []
-related_terms:
-- outcome
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8286)
 > "A condition that may result in a beneficial outcome."
 > Link: https://csrc.nist.gov/glossary/term/opportunity
-
-## Related Terms
-- [outcome](outcome.md)

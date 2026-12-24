@@ -2,14 +2,13 @@
 term: I&A
 slug: i-a
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7711), the process of establishing the identity of
-  an entity interacting with a system.
-aliases: []
+summary: The process of establishing the identity of an entity interacting with a
+  system.
+summary_source: NIST CSRC (NISTIR 7711)
+aliases:
+- Identification and Authentication
 related_terms:
-- process
 - identity
-- entity
-- backup
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,7 +22,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/ianda
 
 ## Related Terms
-- [process](process.md)
 - [identity](identity.md)
-- [entity](entity.md)
-- [backup](backup.md)

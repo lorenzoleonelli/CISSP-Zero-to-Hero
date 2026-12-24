@@ -2,13 +2,12 @@
 term: system privacy officer
 slug: system-privacy-officer
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-37 Rev. 2), individual with assigned responsibility
-  for maintaining the appropriate operational privacy posture for a system or program.
+summary: Individual with assigned responsibility for maintaining the appropriate operational
+  privacy posture for a system or program.
+summary_source: NIST CSRC (NIST SP 800-37 Rev. 2)
 aliases: []
 related_terms:
-- individual
 - privacy-posture
-- backup
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/system_privacy_officer
 
 ## Related Terms
-- [individual](individual.md)
 - [privacy-posture](privacy-posture.md)
-- [backup](backup.md)

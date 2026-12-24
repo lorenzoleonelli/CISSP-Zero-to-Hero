@@ -2,20 +2,14 @@
 term: Memorandum of Understanding or Agreement
 slug: memorandum-of-understanding-or-agreement
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), used to document agreements
-  and execute or deliver support with or without reimbursement between any two or
-  more parties. When a support agreement involves reimbursement, an MOA can be used
-  to further detail terms and conditions in addition to the FS Form 7600A.
+summary: Used to document agreements and execute or deliver support with or without
+  reimbursement between any two or more parties. When a support agreement involves
+  reimbursement, an MOA can be used to further detail terms and conditions in addition
+  to the FS Form 7600A.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
-- support
-- agreement
-- policy-authority
-- interoperability
-- principal
-- context
-- mission
-- system-interconnection
+- moa
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -65,11 +59,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/memorandum_of_understanding_or_agreement
 
 ## Related Terms
-- [support](support.md)
-- [agreement](agreement.md)
-- [policy-authority](policy-authority.md)
-- [interoperability](interoperability.md)
-- [principal](principal.md)
-- [context](context.md)
-- [mission](mission.md)
-- [system-interconnection](system-interconnection.md)
+- [moa](moa.md)

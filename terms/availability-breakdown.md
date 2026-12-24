@@ -2,15 +2,13 @@
 term: availability breakdown
 slug: availability-breakdown
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), in the AML context, a disruption of the
-  ability of other users or processes to obtain timely and reliable access to an AI
-  system’s outputs or func­tionality.
+summary: In the AML context, a disruption of the ability of other users or processes
+  to obtain timely and reliable access to an AI system’s outputs or func­tionality.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
-- context
 - disruption
-- access
-- backup
+- adversarial-machine-learning
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/availability_breakdown
 
 ## Related Terms
-- [context](context.md)
 - [disruption](disruption.md)
-- [access](access.md)
-- [backup](backup.md)
+- [adversarial-machine-learning](adversarial-machine-learning.md)

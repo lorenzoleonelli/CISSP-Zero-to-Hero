@@ -2,9 +2,9 @@
 term: structural relationship mapping
 slug: structural-relationship-mapping
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8477), a concept relationship style that captures
-  an inherent hierarchical structure of concepts, usually defined within a single
-  concept source.
+summary: A concept relationship style that captures an inherent hierarchical structure
+  of concepts, usually defined within a single concept source.
+summary_source: NIST CSRC (NIST IR 8477)
 aliases: []
 related_terms:
 - concept-relationship-style

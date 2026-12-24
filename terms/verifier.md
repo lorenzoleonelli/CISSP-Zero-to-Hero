@@ -2,18 +2,14 @@
 term: verifier
 slug: verifier
 manual_locked: false
-summary: Per NIST CSRC (FIPS 204), the entity that verifies the authenticity of a
-  digital signature using the public key of the signatory.
+summary: The entity that verifies the authenticity of a digital signature using the
+  public key of the signatory.
+summary_source: NIST CSRC (FIPS 204)
 aliases: []
 related_terms:
-- entity
 - authenticity
 - digital-signature
 - public-key
-- signatory
-- claimant
-- identity
-- possession
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -84,11 +80,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/verifier
 
 ## Related Terms
-- [entity](entity.md)
 - [authenticity](authenticity.md)
 - [digital-signature](digital-signature.md)
 - [public-key](public-key.md)
-- [signatory](signatory.md)
-- [claimant](claimant.md)
-- [identity](identity.md)
-- [possession](possession.md)

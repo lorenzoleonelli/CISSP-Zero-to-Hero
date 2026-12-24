@@ -2,16 +2,14 @@
 term: CDMA Subscriber Identity Module (CSIM)
 slug: cdma-subscriber-identity-module-csim
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-101 Rev. 1), cSIM is an application to support
-  CDMA2000 phones that runs on a UICC, with a file structure derived from the R-UIM
-  card.
+summary: CSIM is an application to support CDMA2000 phones that runs on a UICC, with
+  a file structure derived from the R-UIM card.
+summary_source: NIST CSRC (NIST SP 800-101 Rev. 1)
 aliases:
 - CDMA Subscriber Identity Module
 - CSIM
 related_terms:
-- application
-- support
-- removable-user-identity-module-r-uim
+- uicc
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,6 +23,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/cdma_subscriber_identity_module
 
 ## Related Terms
-- [application](application.md)
-- [support](support.md)
-- [removable-user-identity-module-r-uim](removable-user-identity-module-r-uim.md)
+- [uicc](uicc.md)

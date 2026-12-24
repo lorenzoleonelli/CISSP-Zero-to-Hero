@@ -2,19 +2,19 @@
 term: Evaluated Products List
 slug: evaluated-products-list
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2015), list of validated products that have been
-  successfully evaluated under the National Information Assurance Partnership (NIAP)
-  Common Criteria Evaluation and Validation Scheme (CCEVS). Rationale: EPL is no longer
-  used. Product compliant list (PCL) is the replacement term.'
-aliases: []
+summary: 'List of validated products that have been successfully evaluated under the
+  National Information Assurance Partnership (NIAP) Common Criteria Evaluation and
+  Validation Scheme (CCEVS). Rationale: EPL is no longer used. Product compliant list
+  (PCL) is the replacement term.'
+summary_source: NIST CSRC (CNSSI 4009-2015)
+aliases:
+- EPL
 related_terms:
 - national-information-assurance-partnership-niap
-- common-criteria
+- cc
 - evaluation
 - validation
-- scheme
-- rationale
-- product
+- niap-product-compliant-list-pcl
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -29,9 +29,7 @@ sources:
 
 ## Related Terms
 - [national-information-assurance-partnership-niap](national-information-assurance-partnership-niap.md)
-- [common-criteria](common-criteria.md)
+- [cc](cc.md)
 - [evaluation](evaluation.md)
 - [validation](validation.md)
-- [scheme](scheme.md)
-- [rationale](rationale.md)
-- [product](product.md)
+- [niap-product-compliant-list-pcl](niap-product-compliant-list-pcl.md)

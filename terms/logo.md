@@ -2,11 +2,11 @@
 term: Logo
 slug: logo
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-70 Rev. 4), the NIST National Checklist Program
-  logo.
+summary: The NIST National Checklist Program logo.
+summary_source: NIST CSRC (NIST SP 800-70 Rev. 4)
 aliases: []
 related_terms:
-- checklist
+- national-institute-of-standards-and-technology-nist
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -28,4 +28,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/logo
 
 ## Related Terms
-- [checklist](checklist.md)
+- [national-institute-of-standards-and-technology-nist](national-institute-of-standards-and-technology-nist.md)

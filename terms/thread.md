@@ -2,13 +2,11 @@
 term: Thread
 slug: thread
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-72), a defined group of instructions executing
-  apart from other similarly defined groups, but sharing memory and resources of the
-  process to which they belong.
+summary: A defined group of instructions executing apart from other similarly defined
+  groups, but sharing memory and resources of the process to which they belong.
+summary_source: NIST CSRC (NIST SP 800-72)
 aliases: []
-related_terms:
-- group
-- process
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,7 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-72)
 > "A defined group of instructions executing apart from other similarly defined groups, but sharing memory and resources of the process to which they belong."
 > Link: https://csrc.nist.gov/glossary/term/thread
-
-## Related Terms
-- [group](group.md)
-- [process](process.md)

@@ -2,8 +2,9 @@
 term: Profile features
 slug: profile-features
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), the properties or characteristics that could
-  be used by FCKMSs, but are not required or recommended by this Profile.
+summary: The properties or characteristics that could be used by FCKMSs, but are not
+  required or recommended by this Profile.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
 - profile

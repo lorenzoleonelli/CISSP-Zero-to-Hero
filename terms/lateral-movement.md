@@ -2,20 +2,17 @@
 term: Lateral Movement
 slug: lateral-movement
 manual_locked: false
-summary: Per Huntress, lateral movement in cybersecurity refers to an attacker’s ability
-  to move across a network after gaining initial access. Attackers use lateral movement
-  to gain deeper access, steal valuable data, escalate privileges, or even set the
-  stage for a massive ransomware attack.
+summary: Lateral movement in cybersecurity refers to an attacker’s ability to move
+  across a network after gaining initial access. Attackers use lateral movement to
+  gain deeper access, steal valuable data, escalate privileges, or even set the stage
+  for a massive ransomware attack.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - cybersecurity
 - attacker
-- network
 - initial-access
-- access
-- stage
 - ransomware
-- attack
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -31,9 +28,5 @@ sources:
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
 - [attacker](attacker.md)
-- [network](network.md)
 - [initial-access](initial-access.md)
-- [access](access.md)
-- [stage](stage.md)
 - [ransomware](ransomware.md)
-- [attack](attack.md)

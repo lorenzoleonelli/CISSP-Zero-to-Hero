@@ -2,12 +2,12 @@
 term: sensitivity label
 slug: sensitivity-label
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Deprecated usage), synonym for "classification label".
-  Deprecated term: IDOCs SHOULD NOT use this term because the definition of "sensitive"
-  involves not only data confidentiality, but also data integrity.'
+summary: 'Synonym for "classification label". Deprecated term: IDOCs SHOULD NOT use
+  this term because the definition of "sensitive" involves not only data confidentiality,
+  but also data integrity.'
+summary_source: IETF RFC 4949 (Deprecated usage)
 aliases: []
 related_terms:
-- deprecated
 - classification-label
 - sensitive
 - data-confidentiality
@@ -21,11 +21,12 @@ sources:
 ---
 
 ### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
-> "Synonym for "classification label". Deprecated term: IDOCs SHOULD NOT use this term because the definition of "sensitive" involves not only data confidentiality, but also data integrity."
+> Synonym for "classification label".
+>
+> Deprecated term: IDOCs SHOULD NOT use this term because the definition of "sensitive" involves not only data confidentiality, but also data integrity.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [deprecated](deprecated.md)
 - [classification-label](classification-label.md)
 - [sensitive](sensitive.md)
 - [data-confidentiality](data-confidentiality.md)

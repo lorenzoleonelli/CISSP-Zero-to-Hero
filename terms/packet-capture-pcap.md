@@ -2,14 +2,13 @@
 term: Packet Capture (PCAP)
 slug: packet-capture-pcap
 manual_locked: false
-summary: Per Huntress, pCAP is a network practice of intercepting data packets traveling
-  over a network which a security team stores and analyzes.
+summary: PCAP is a network practice of intercepting data packets traveling over a
+  network which a security team stores and analyzes.
+summary_source: Huntress Cybersecurity 101
 aliases:
 - Packet Capture
 - PCAP
-related_terms:
-- network
-- negative-control-security
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,7 +20,3 @@ sources:
 ### Huntress — Huntress Cybersecurity 101
 > "PCAP is a network practice of intercepting data packets traveling over a network which a security team stores and analyzes."
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
-
-## Related Terms
-- [network](network.md)
-- [negative-control-security](negative-control-security.md)

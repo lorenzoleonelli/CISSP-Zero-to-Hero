@@ -2,13 +2,11 @@
 term: public-key Kerberos
 slug: public-key-kerberos
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), see: Tutorial under
-  "Kerberos", PKINIT.'
+summary: Reference entry for public-key Kerberos.
+summary_source: ''
 aliases: []
 related_terms:
 - pkinit
-- reference
-- kerberos
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,5 +21,3 @@ sources:
 
 ## Related Terms
 - [pkinit](pkinit.md)
-- [reference](reference.md)
-- [kerberos](kerberos.md)

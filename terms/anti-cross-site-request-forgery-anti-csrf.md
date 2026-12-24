@@ -2,14 +2,14 @@
 term: Anti - Cross-Site Request Forgery (anti-CSRF)
 slug: anti-cross-site-request-forgery-anti-csrf
 manual_locked: false
-summary: Per CISA, anti-CSRF (Cross-Site Request Forgery) measures prevent unauthorized
-  commands from being submitted by authenticated users.
+summary: Anti-CSRF (Cross-Site Request Forgery) measures prevent unauthorized commands
+  from being submitted by authenticated users.
+summary_source: CISA Glossary
 aliases:
 - Anti - Cross-Site Request Forgery
 - anti-CSRF
 related_terms:
 - cross-site-request-forgery-csrf
-- measures
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,4 +24,3 @@ sources:
 
 ## Related Terms
 - [cross-site-request-forgery-csrf](cross-site-request-forgery-csrf.md)
-- [measures](measures.md)

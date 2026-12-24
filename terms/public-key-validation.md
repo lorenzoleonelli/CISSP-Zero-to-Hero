@@ -2,9 +2,10 @@
 term: Public-key validation
 slug: public-key-validation
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1), the procedure
-  whereby the recipient of a public key checks that the key conforms to the arithmetic
-  requirements for such a key in order to thwart certain types of attacks.
+summary: The procedure whereby the recipient of a public key checks that the key conforms
+  to the arithmetic requirements for such a key in order to thwart certain types of
+  attacks.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
 aliases: []
 related_terms:
 - public-key

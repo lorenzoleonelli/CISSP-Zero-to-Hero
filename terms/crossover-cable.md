@@ -2,8 +2,9 @@
 term: Crossover Cable
 slug: crossover-cable
 manual_locked: false
-summary: Per SANS, a crossover cable reverses the pairs of cables at the other end
-  and can be used to connect devices directly together.
+summary: A crossover cable reverses the pairs of cables at the other end and can be
+  used to connect devices directly together.
+summary_source: SANS Glossary
 aliases: []
 related_terms: []
 review_status: sourced_draft

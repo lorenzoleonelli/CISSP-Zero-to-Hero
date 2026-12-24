@@ -2,17 +2,15 @@
 term: evaluated system
 slug: evaluated-system
 manual_locked: false
-summary: Per IETF RFC 4949 (Informational / Cross-reference), a system that has been
-  evaluated against security criteria (for example, against the TCSEC or against a
-  profile based on the Common Criteria).
+summary: A system that has been evaluated against security criteria (for example,
+  against the TCSEC or against a profile based on the Common Criteria).
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
-- reference
-- backup
 - security-criteria
-- tcsec
 - profile
-- common-criteria
+- cc
+- tcsec
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,9 +24,7 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [reference](reference.md)
-- [backup](backup.md)
 - [security-criteria](security-criteria.md)
-- [tcsec](tcsec.md)
 - [profile](profile.md)
-- [common-criteria](common-criteria.md)
+- [cc](cc.md)
+- [tcsec](tcsec.md)

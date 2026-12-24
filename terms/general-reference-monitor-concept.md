@@ -2,12 +2,11 @@
 term: general reference monitor concept
 slug: general-reference-monitor-concept
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160v1r1), an abstract model of the necessary and
-  sufficient properties that must be achieved by any mechanism that enforces a constraint.
+summary: An abstract model of the necessary and sufficient properties that must be
+  achieved by any mechanism that enforces a constraint.
+summary_source: NIST CSRC (NIST SP 800-160v1r1)
 aliases: []
 related_terms:
-- model
-- mechanism
 - constraint
 review_status: sourced_draft
 review_reasons: []
@@ -22,6 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/general_reference_monitor_concept
 
 ## Related Terms
-- [model](model.md)
-- [mechanism](mechanism.md)
 - [constraint](constraint.md)

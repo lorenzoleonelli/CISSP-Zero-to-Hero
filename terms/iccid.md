@@ -2,15 +2,14 @@
 term: ICCID
 slug: iccid
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7250, NISTIR 7387), a unique and immutable identifier
-  maintained within the SIM.
+summary: a unique and immutable identifier maintained within the SIM.
+summary_source: NIST CSRC (NISTIR 7250, NISTIR 7387)
 aliases:
 - Integrated Circuit Card ID (ICCID)
 - Integrated Circuit Card ID
 related_terms:
-- immutable
 - identifier
-- serial-number
+- sim
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -32,6 +31,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/integrated_circuit_card_id
 
 ## Related Terms
-- [immutable](immutable.md)
 - [identifier](identifier.md)
-- [serial-number](serial-number.md)
+- [sim](sim.md)

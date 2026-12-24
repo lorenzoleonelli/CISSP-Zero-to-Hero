@@ -2,22 +2,12 @@
 term: records
 slug: records
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-171r3), the recordings (automated and/or manual)
-  of evidence of activities performed or results achieved (e.g., forms, reports, test
-  results) that serve as a basis for verifying that the organization and the system
-  are performing as intended. Also used to refer to units of related data fields (i.e.,
-  groups of data fields that can be accessed by a program and that contain a complete
-  set of information on particular items).
+summary: The recordings (automated and/or manual) of evidence of activities performed
+  or results achieved (e.g., forms, reports, test results) that serve as a basis for
+  verifying that the organization and the system are performing as intended.
+summary_source: NIST CSRC (NIST SP 800-171r3)
 aliases: []
-related_terms:
-- key-transport-automated
-- activities
-- results
-- backup
-- information
-- machine-readable
-- transaction
-- public
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -81,13 +71,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-172, NIST SP 800-172A)
 > "The recordings (automated and manual) of evidence of activities performed or results achieved (e.g., forms, reports, test results), which serve as a basis for verifying that the organization and the system are performing as intended. Also used to refer to units of related data fields (i.e., groups of data fields that can be accessed by a program and that contain the complete set of information on particular items)."
 > Link: https://csrc.nist.gov/glossary/term/records
-
-## Related Terms
-- [key-transport-automated](key-transport-automated.md)
-- [activities](activities.md)
-- [results](results.md)
-- [backup](backup.md)
-- [information](information.md)
-- [machine-readable](machine-readable.md)
-- [transaction](transaction.md)
-- [public](public.md)

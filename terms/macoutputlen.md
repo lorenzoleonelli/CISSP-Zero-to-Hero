@@ -2,12 +2,13 @@
 term: MacOutputLen
 slug: macoutputlen
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2), the byte length of the MAC output
-  block.
+summary: The byte length of the MAC output block.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2)
 aliases: []
 related_terms:
 - byte-length
 - output-block
+- mandatory-access-control-mac
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,3 +24,4 @@ sources:
 ## Related Terms
 - [byte-length](byte-length.md)
 - [output-block](output-block.md)
+- [mandatory-access-control-mac](mandatory-access-control-mac.md)

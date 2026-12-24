@@ -2,16 +2,14 @@
 term: certificate-related information
 slug: certificate-related-information
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2022), information, such as subscriber's postal
-  address, that is not included in a certificate. May be used by a certification authority
-  (CA) managing certificates.
+summary: Information, such as subscriber's postal address, that is not included in
+  a certificate. May be used by a certification authority (CA) managing certificates.
+summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases: []
 related_terms:
-- information
 - subscriber
-- address
 - certificate
-- certification-authority-ca
+- ca
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -33,8 +31,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/certificate_related_information
 
 ## Related Terms
-- [information](information.md)
 - [subscriber](subscriber.md)
-- [address](address.md)
 - [certificate](certificate.md)
-- [certification-authority-ca](certification-authority-ca.md)
+- [ca](ca.md)

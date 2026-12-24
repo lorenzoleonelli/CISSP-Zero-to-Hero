@@ -2,25 +2,20 @@
 term: HTTPS
 slug: https
 manual_locked: false
-summary: 'Per SANS, when used in the first part of a URL (the part that precedes the
-  colon and specifies an access scheme or protocol), this term specifies the use of
-  HTTP enhanced by a security mechanism, which is usually SSL. Per NIST CSRC (NIST
-  SP 1800-16B), a standard method for communication between clients and Web servers.
-  Per IETF RFC 4949 (Informational / Cross-reference), when used in the first part
-  of a URL (the part that precedes the colon and specifies an access scheme or protocol),
-  this term specifies the use of HTTP enhanced by a security mechanism, which is usually
-  SSL. (Compare: S-HTTP.).'
+summary: When used in the first part of a URL (the part that precedes the colon and
+  specifies an access scheme or protocol), this term specifies the use of HTTP enhanced
+  by a security mechanism, which is usually SSL.
+summary_source: SANS Glossary
 aliases:
+- Hyper Text Transfer Protocol Secure
 - Hypertext Transfer Protocol Secure (HTTPS)
 - Hypertext Transfer Protocol Secure
 related_terms:
 - s-http
-- first
-- access
-- scheme
-- protocol
-- security-mechanism
-- reference
+- mechanism
+- uniform-resource-locator-url
+- hypertext-transfer-protocol-http
+- secure-sockets-layer-ssl
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -57,9 +52,7 @@ sources:
 
 ## Related Terms
 - [s-http](s-http.md)
-- [first](first.md)
-- [access](access.md)
-- [scheme](scheme.md)
-- [protocol](protocol.md)
-- [security-mechanism](security-mechanism.md)
-- [reference](reference.md)
+- [mechanism](mechanism.md)
+- [uniform-resource-locator-url](uniform-resource-locator-url.md)
+- [hypertext-transfer-protocol-http](hypertext-transfer-protocol-http.md)
+- [secure-sockets-layer-ssl](secure-sockets-layer-ssl.md)

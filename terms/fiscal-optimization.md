@@ -2,13 +2,12 @@
 term: fiscal optimization
 slug: fiscal-optimization
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8286B-upd1), a straightforward ranking of risks in
-  descending order from most impactful to least. Risk managers tally the total risk
-  response costs until funding is exhausted.
+summary: A straightforward ranking of risks in descending order from most impactful
+  to least. Risk managers tally the total risk response costs until funding is exhausted.
+summary_source: NIST CSRC (NISTIR 8286B-upd1)
 aliases: []
 related_terms:
 - total-risk
-- response
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,4 +22,3 @@ sources:
 
 ## Related Terms
 - [total-risk](total-risk.md)
-- [response](response.md)

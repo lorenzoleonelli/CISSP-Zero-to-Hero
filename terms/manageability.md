@@ -2,15 +2,13 @@
 term: Manageability
 slug: manageability
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-50r1), providing the capability for the granular
-  administration of data, including alteration, deletion, and selective disclosure.
+summary: Providing the capability for the granular administration of data, including
+  alteration, deletion, and selective disclosure.
+summary_source: NIST CSRC (NIST SP 800-50r1)
 aliases: []
 related_terms:
-- capability
 - deletion
 - disclosure
-- personal-information
-- personal-identifying-information-personally-identifiable-information-pii
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -67,8 +65,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/manageability
 
 ## Related Terms
-- [capability](capability.md)
 - [deletion](deletion.md)
 - [disclosure](disclosure.md)
-- [personal-information](personal-information.md)
-- [personal-identifying-information-personally-identifiable-information-pii](personal-identifying-information-personally-identifiable-information-pii.md)

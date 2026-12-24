@@ -2,10 +2,10 @@
 term: <em>Ms</em>
 slug: em-ms-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-106), the (original) message prior to randomization.
+summary: The (original) message prior to randomization.
+summary_source: NIST CSRC (NIST SP 800-106)
 aliases: []
-related_terms:
-- message
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -17,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-106)
 > "The (original) message prior to randomization."
 > Link: https://csrc.nist.gov/glossary/term/ms
-
-## Related Terms
-- [message](message.md)

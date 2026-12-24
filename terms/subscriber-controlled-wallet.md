@@ -2,17 +2,15 @@
 term: subscriber-controlled wallet
 slug: subscriber-controlled-wallet
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4), a type of IdP that is issued attribute
-  bundles by the CSP. The subscriber-controlled wallet that is either housed on a
-  subscriber-controlled device (sometimes known as a digital wallet) or as a remote
-  service (sometimes known as a cloud wallet).
+summary: A type of IdP that is issued attribute bundles by the CSP. The subscriber-controlled
+  wallet that is either housed on a subscriber-controlled device (sometimes known
+  as a digital wallet) or as a remote service (sometimes known as a cloud wallet).
+summary_source: NIST CSRC (NIST SP 800-63-4)
 aliases: []
 related_terms:
 - attribute
 - subscriber
-- device
-- wallet
-- service
+- credential-service-provider-csp
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,6 +26,4 @@ sources:
 ## Related Terms
 - [attribute](attribute.md)
 - [subscriber](subscriber.md)
-- [device](device.md)
-- [wallet](wallet.md)
-- [service](service.md)
+- [credential-service-provider-csp](credential-service-provider-csp.md)

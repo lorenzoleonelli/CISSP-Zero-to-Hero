@@ -2,21 +2,16 @@
 term: PIV Credential
 slug: piv-credential
 manual_locked: false
-summary: Per NIST CSRC (FIPS 201-3), a credential that authoritatively binds an identity
-  (and, optionally, additional attributes) to the authenticated cardholder that is
-  issued, managed, and used in accordance with the PIV standards. These credentials
-  include public key certificates stored on a PIV Card as well as other authenticators
-  bound to a PIV identity account as derived PIV credentials.
+summary: A credential that authoritatively binds an identity (and, optionally, additional
+  attributes) to the authenticated cardholder that is issued, managed, and used in
+  accordance with the PIV standards.
+summary_source: NIST CSRC (FIPS 201-3)
 aliases: []
 related_terms:
 - credential
 - identity
 - cardholder
-- public-key
-- piv-card
-- metadata-bound
-- account
-- authority
+- derived-personal-identity-verification-piv
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -41,8 +36,4 @@ sources:
 - [credential](credential.md)
 - [identity](identity.md)
 - [cardholder](cardholder.md)
-- [public-key](public-key.md)
-- [piv-card](piv-card.md)
-- [metadata-bound](metadata-bound.md)
-- [account](account.md)
-- [authority](authority.md)
+- [derived-personal-identity-verification-piv](derived-personal-identity-verification-piv.md)

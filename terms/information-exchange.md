@@ -2,16 +2,13 @@
 term: information exchange
 slug: information-exchange
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-47 Rev. 1), access to or the transfer of data
-  outside of system authorization boundaries in order to accomplish a mission or business
-  function.
+summary: Access to or the transfer of data outside of system authorization boundaries
+  in order to accomplish a mission or business function.
+summary_source: NIST CSRC (NIST SP 800-47 Rev. 1)
 aliases: []
 related_terms:
-- access
-- backup
 - authorization
 - mission
-- communicate-p-function
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,8 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/information_exchange
 
 ## Related Terms
-- [access](access.md)
-- [backup](backup.md)
 - [authorization](authorization.md)
 - [mission](mission.md)
-- [communicate-p-function](communicate-p-function.md)

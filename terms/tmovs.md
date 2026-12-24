@@ -2,12 +2,12 @@
 term: TMOVS
 slug: tmovs
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-20), tDEA Modes of Operation Validation System.
+summary: TDEA Modes of Operation Validation System
+summary_source: NIST CSRC (NIST SP 800-20)
 aliases: []
 related_terms:
-- operation
 - validation
-- backup
+- tdea
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,6 +21,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/tmovs
 
 ## Related Terms
-- [operation](operation.md)
 - [validation](validation.md)
-- [backup](backup.md)
+- [tdea](tdea.md)

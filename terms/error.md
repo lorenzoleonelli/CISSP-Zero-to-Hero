@@ -2,12 +2,11 @@
 term: error
 slug: error
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160v1r1), the difference between desired and actual
-  performance or behavior of a system or system element.
+summary: The difference between desired and actual performance or behavior of a system
+  or system element.
+summary_source: NIST CSRC (NIST SP 800-160v1r1)
 aliases: []
 related_terms:
-- behavior
-- backup
 - system-element
 review_status: sourced_draft
 review_reasons: []
@@ -22,6 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/error
 
 ## Related Terms
-- [behavior](behavior.md)
-- [backup](backup.md)
 - [system-element](system-element.md)

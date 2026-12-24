@@ -2,19 +2,16 @@
 term: Electronic Product Code Information Services (EPCIS)
 slug: electronic-product-code-information-services-epcis
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-98), an inter-enterprise subsystem that facilitates
-  information sharing using the EPCglobal network. EPCISs provide information services
-  necessary for the storage, communication and dissemination of EPC data in a secure
-  environment.
+summary: An inter-enterprise subsystem that facilitates information sharing using
+  the EPCglobal network. EPCISs provide information services necessary for the storage,
+  communication and dissemination of EPC data in a secure environment.
+summary_source: NIST CSRC (NIST SP 800-98)
 aliases:
 - Electronic Product Code Information Services
 - EPCIS
 related_terms:
 - inter-enterprise-subsystem
 - information-sharing
-- network
-- information
-- environment
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,6 +27,3 @@ sources:
 ## Related Terms
 - [inter-enterprise-subsystem](inter-enterprise-subsystem.md)
 - [information-sharing](information-sharing.md)
-- [network](network.md)
-- [information](information.md)
-- [environment](environment.md)

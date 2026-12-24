@@ -2,19 +2,13 @@
 term: Security Association Database (SAD)
 slug: security-association-database-sad
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-77 Rev. 1), a list or table of all IPsec SAs,
-  including those that are still being negotiated. Per IETF RFC 4949 (Informational
-  / Cross-reference), see: Security Association Database.'
+summary: A list or table of all IPsec SAs, including those that are still being negotiated.
+summary_source: NIST CSRC (NIST SP 800-77 Rev. 1)
 aliases:
 - Security Association Database
 - SAD
 related_terms:
-- internet-protocol-security-ipsec
-- reference
-- implementation
-- network
-- operation
-- negative-control-security
+- security-policy-database-spd
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -43,9 +37,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [internet-protocol-security-ipsec](internet-protocol-security-ipsec.md)
-- [reference](reference.md)
-- [implementation](implementation.md)
-- [network](network.md)
-- [operation](operation.md)
-- [negative-control-security](negative-control-security.md)
+- [security-policy-database-spd](security-policy-database-spd.md)

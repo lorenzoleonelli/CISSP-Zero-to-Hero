@@ -2,19 +2,17 @@
 term: negative risk
 slug: negative-risk
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-30B), any circumstance or event with the potential
-  to adversely impact organizational operations and assets, individuals, other organizations,
-  or the Nation through an information system via unauthorized access, destruction,
-  disclosure, or modification of information, and/or denial of service.
+summary: Any circumstance or event with the potential to adversely impact organizational
+  operations and assets, individuals, other organizations, or the Nation through an
+  information system via unauthorized access, destruction, disclosure, or modification
+  of information, and/or denial of service.
+summary_source: NIST CSRC (NIST SP 1800-30B)
 aliases: []
 related_terms:
-- event
 - impact
-- individuals
 - information-system
 - unauthorized-access
 - disclosure
-- information
 - denial-of-service
 review_status: needs_review
 review_reasons:
@@ -123,11 +121,8 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/negative_risk
 
 ## Related Terms
-- [event](event.md)
 - [impact](impact.md)
-- [individuals](individuals.md)
 - [information-system](information-system.md)
 - [unauthorized-access](unauthorized-access.md)
 - [disclosure](disclosure.md)
-- [information](information.md)
 - [denial-of-service](denial-of-service.md)

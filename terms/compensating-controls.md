@@ -2,21 +2,16 @@
 term: compensating controls
 slug: compensating-controls
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4), alternative controls to the normative controls
-  for the assessed and selected xALs of an organization based on that organization’s
-  mission, risk tolerance, business processes, risk assessments, and considerations
-  for the privacy, usability, and customer experience of the populations served by
-  the online service.
+summary: Alternative controls to the normative controls for the assessed and selected
+  xALs of an organization based on that organization’s mission, risk tolerance, business
+  processes, risk assessments, and considerations for the privacy, usability, and
+  customer experience of the populations served by the online service.
+summary_source: NIST CSRC (NIST SP 800-63-4)
 aliases: []
 related_terms:
-- hypothesis-alternative
-- controls
 - mission
 - privacy
-- usability
-- customer
 - online-service
-- negative-control-security
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -45,11 +40,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/compensating_controls
 
 ## Related Terms
-- [hypothesis-alternative](hypothesis-alternative.md)
-- [controls](controls.md)
 - [mission](mission.md)
 - [privacy](privacy.md)
-- [usability](usability.md)
-- [customer](customer.md)
 - [online-service](online-service.md)
-- [negative-control-security](negative-control-security.md)

@@ -2,19 +2,17 @@
 term: Key-derivation procedure
 slug: key-derivation-procedure
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56A Rev. 2), a procedure consisting of multiple
-  steps and using an approved algorithm (e.g., a MAC algorithm) by which keying material
-  is derived from a shared secret and other information.
+summary: A procedure consisting of multiple steps and using an approved algorithm
+  (e.g., a MAC algorithm) by which keying material is derived from a shared secret
+  and other information.
+summary_source: NIST CSRC (NIST SP 800-56A Rev. 2)
 aliases: []
 related_terms:
-- approved
 - algorithm
 - mac-algorithm
 - keying-material
 - shared-secret
-- information
-- recommendation
-- process
+- mandatory-access-control-mac
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -50,11 +48,8 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/key_derivation_procedure
 
 ## Related Terms
-- [approved](approved.md)
 - [algorithm](algorithm.md)
 - [mac-algorithm](mac-algorithm.md)
 - [keying-material](keying-material.md)
 - [shared-secret](shared-secret.md)
-- [information](information.md)
-- [recommendation](recommendation.md)
-- [process](process.md)
+- [mandatory-access-control-mac](mandatory-access-control-mac.md)

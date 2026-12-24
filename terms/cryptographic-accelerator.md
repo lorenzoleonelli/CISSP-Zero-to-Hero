@@ -2,13 +2,11 @@
 term: Cryptographic Accelerator
 slug: cryptographic-accelerator
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8320), a specialized separate coprocessor chip from
-  the main processing unit where cryptographic tasks are offloaded to for performance
-  benefits.
+summary: A specialized separate coprocessor chip from the main processing unit where
+  cryptographic tasks are offloaded to for performance benefits.
+summary_source: NIST CSRC (NISTIR 8320)
 aliases: []
-related_terms:
-- processing
-- cryptographic
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,7 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8320)
 > "A specialized separate coprocessor chip from the main processing unit where cryptographic tasks are offloaded to for performance benefits."
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_accelerator
-
-## Related Terms
-- [processing](processing.md)
-- [cryptographic](cryptographic.md)

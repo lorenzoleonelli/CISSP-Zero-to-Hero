@@ -2,8 +2,8 @@
 term: base assessment
 slug: base-assessment
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8212), the ISCMAx assessment file from which a merge
-  is initiated.
+summary: The ISCMAx assessment file from which a merge is initiated.
+summary_source: NIST CSRC (NISTIR 8212)
 aliases: []
 related_terms: []
 review_status: sourced_draft

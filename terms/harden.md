@@ -2,14 +2,12 @@
 term: harden
 slug: harden
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), to protect a system
-  by configuring it to operate in a way that eliminates or mitigates known vulnerabilities.
-  Example: [RSCG]. (See: default account.).'
+summary: 'To protect a system by configuring it to operate in a way that eliminates
+  or mitigates known vulnerabilities. Example: [RSCG]. (See: default account.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - default-account
-- reference
-- backup
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,5 +22,3 @@ sources:
 
 ## Related Terms
 - [default-account](default-account.md)
-- [reference](reference.md)
-- [backup](backup.md)

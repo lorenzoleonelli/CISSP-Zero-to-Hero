@@ -2,11 +2,11 @@
 term: Honeynetting
 slug: honeynetting
 manual_locked: false
-summary: Per CISA, a network set up with intentional vulnerabilities hosted on a decoy
-  server to attract hackers.
+summary: a network set up with intentional vulnerabilities hosted on a decoy server
+  to attract hackers
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- network
 - server
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +21,4 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [network](network.md)
 - [server](server.md)

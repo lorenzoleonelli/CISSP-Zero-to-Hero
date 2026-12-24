@@ -2,8 +2,9 @@
 term: Relatively prime
 slug: relatively-prime
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1), two positive
-  integers are relatively prime if their greatest common divisor is 1.
+summary: Two positive integers are relatively prime if their greatest common divisor
+  is 1.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
 aliases: []
 related_terms:
 - greatest-common-divisor

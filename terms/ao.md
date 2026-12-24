@@ -2,21 +2,17 @@
 term: AO
 slug: ao
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-128, NIST SP 800-37 Rev. 1, NIST SP 800-53 Rev.
-  4, NIST SP 800-53A Rev. 4), a senior (federal) official or executive with the authority
-  to formally assume responsibility for operating an information system at an acceptable
-  level of risk to organizational operations (including mission, functions, image,
-  or reputation), organizational assets, individuals, other organizations, and the
-  Nation.
-aliases: []
+summary: A senior (federal) official or executive with the authority to formally assume
+  responsibility for operating an information system at an acceptable level of risk
+  to organizational operations (including mission, functions, image, or reputation),
+  organizational assets, individuals, other organizations, and the Nation.
+summary_source: NIST CSRC (NIST SP 800-128, NIST SP 800-37 Rev. 1, NIST SP 800-53
+  Rev. 4, NIST SP 800-53A Rev. 4)
+aliases:
+- Authorizing Official
 related_terms:
-- authority
 - information-system
-- acceptable
 - mission
-- image
-- individuals
-- accreditation
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -60,10 +56,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/ao
 
 ## Related Terms
-- [authority](authority.md)
 - [information-system](information-system.md)
-- [acceptable](acceptable.md)
 - [mission](mission.md)
-- [image](image.md)
-- [individuals](individuals.md)
-- [accreditation](accreditation.md)

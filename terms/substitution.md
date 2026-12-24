@@ -2,10 +2,10 @@
 term: substitution
 slug: substitution
 manual_locked: false
-summary: 'Per IETF RFC 4949, 1. (I) /cryptography/ A method of encryption in which
-  elements of the plain text retain their sequential position but are replaced by
-  elements of cipher text. (Compare: transposition.) 2. (I) /threat action/ See: secondary
-  definition under "falsification".'
+summary: '/cryptography/ A method of encryption in which elements of the plain text
+  retain their sequential position but are replaced by elements of cipher text. (Compare:
+  transposition.) 2. (I) /threat action/ See: secondary definition under "falsification".'
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
 - transposition
@@ -24,7 +24,9 @@ sources:
 ---
 
 ### IETF RFC 4949 — IETF RFC 4949
-> "1. (I) /cryptography/ A method of encryption in which elements of the plain text retain their sequential position but are replaced by elements of cipher text. (Compare: transposition.) 2. (I) /threat action/ See: secondary definition under "falsification"."
+> 1. (I) /cryptography/ A method of encryption in which elements of the plain text retain their sequential position but are replaced by elements of cipher text. (Compare: transposition.)
+>
+> 2. (I) /threat action/ See: secondary definition under "falsification".
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms

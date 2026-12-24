@@ -2,10 +2,11 @@
 term: <em>Type I error</em>
 slug: em-type-i-error-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-90B), incorrectly rejection of a true null hypothesis.
+summary: Incorrectly rejection of a true null hypothesis.
+summary_source: NIST CSRC (NIST SP 800-90B)
 aliases: []
 related_terms:
-- hypothesis-alternative
+- hypothesis-null
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,4 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/type_i_error
 
 ## Related Terms
-- [hypothesis-alternative](hypothesis-alternative.md)
+- [hypothesis-null](hypothesis-null.md)

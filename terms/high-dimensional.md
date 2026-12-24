@@ -2,8 +2,9 @@
 term: high‐dimensional
 slug: high-dimensional
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-226), a statistic composed of many numbers—e.g.
-  a histogram with 50,000 bins, or a vector with 1 million elements.
+summary: A statistic composed of many numbers—e.g. a histogram with 50,000 bins, or
+  a vector with 1 million elements.
+summary_source: NIST CSRC (NIST SP 800-226)
 aliases: []
 related_terms: []
 review_status: sourced_draft

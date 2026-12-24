@@ -2,12 +2,11 @@
 term: Backup facility
 slug: backup-facility
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), a redundant system or service that is kept
-  available for use in case of a failure of a primary facility.
+summary: A redundant system or service that is kept available for use in case of a
+  failure of a primary facility.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
-- backup
-- service
 - failure
 - primary-facility
 review_status: sourced_draft
@@ -23,7 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/backup_facility
 
 ## Related Terms
-- [backup](backup.md)
-- [service](service.md)
 - [failure](failure.md)
 - [primary-facility](primary-facility.md)

@@ -2,12 +2,13 @@
 term: identity API
 slug: identity-api
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4), a protected API that is accessed by an
-  RP to retrieve the attributes of a specific subscriber.
+summary: A protected API that is accessed by an RP to retrieve the attributes of a
+  specific subscriber.
+summary_source: NIST CSRC (NIST SP 800-63-4)
 aliases: []
 related_terms:
-- specific
 - subscriber
+- api
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,5 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/identity_api
 
 ## Related Terms
-- [specific](specific.md)
 - [subscriber](subscriber.md)
+- [api](api.md)

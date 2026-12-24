@@ -2,13 +2,11 @@
 term: CSF Quick Start Guide
 slug: csf-quick-start-guide
 manual_locked: false
-summary: Per NIST CSRC (NIST Cybersecurity Framework 2.0), a supplementary resource
-  that gives brief, actionable guidance on specific CSF-related topics.
+summary: A supplementary resource that gives brief, actionable guidance on specific
+  CSF-related topics.
+summary_source: NIST CSRC (NIST Cybersecurity Framework 2.0)
 aliases: []
-related_terms:
-- cybersecurity
-- resource
-- specific
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,8 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST Cybersecurity Framework 2.0)
 > "A supplementary resource that gives brief, actionable guidance on specific CSF-related topics."
 > Link: https://csrc.nist.gov/glossary/term/csf_quick_start_guide
-
-## Related Terms
-- [cybersecurity](cybersecurity.md)
-- [resource](resource.md)
-- [specific](specific.md)

@@ -2,17 +2,11 @@
 term: assurance of integrity
 slug: assurance-of-integrity
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160v1r1), quality of being complete and unaltered.
-aliases: []
-related_terms:
-- trust
-- correctness
-- information
-- service-provider
+summary: Quality of being complete and unaltered.
+summary_source: NIST CSRC (NIST SP 800-160v1r1)
+aliases:
 - integrity
-- backup
-- pnt-data
-- non-repudiation
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -104,13 +98,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-27 Rev. A)
 > "The security goal that generates the requirement for protection against either intentional or accidental attempts to violate data integrity (the property that data has not been altered in an unauthorized manner) or system integrity (the quality that a system has when it performs its intended function in an unimpaired manner, free from unauthorized manipulation)."
 > Link: https://csrc.nist.gov/glossary/term/assurance_of_integrity
-
-## Related Terms
-- [trust](trust.md)
-- [correctness](correctness.md)
-- [information](information.md)
-- [service-provider](service-provider.md)
-- [integrity](integrity.md)
-- [backup](backup.md)
-- [pnt-data](pnt-data.md)
-- [non-repudiation](non-repudiation.md)

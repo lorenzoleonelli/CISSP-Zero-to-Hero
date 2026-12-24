@@ -2,19 +2,18 @@
 term: ECDSA
 slug: ecdsa
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-15), a digital signature algorithm that is an
-  analog of DSA using elliptic curve mathematics and specified in ANSI draft standard
-  X9.62. Per IETF RFC 4949 (Normative / Defined term), see: Elliptic Curve Digital
-  Signature Algorithm.'
+summary: a digital signature algorithm that is an analog of DSA using elliptic curve
+  mathematics and specified in ANSI draft standard X9.62.
+summary_source: NIST CSRC (NIST SP 800-15)
 aliases:
-- Elliptic Curve Digital Signature Algorithm (ECDSA)
 - Elliptic Curve Digital Signature Algorithm
+- Elliptic Curve Digital Signature Algorithm (ECDSA)
 related_terms:
 - elliptic-curve-digital-signature-algorithm
 - digital-signature-algorithm-dsa
+- ec
 - draft-standard
-- approved
-- elliptic-curve-cryptography
+- american-national-standards-institute-ansi
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -66,6 +65,6 @@ sources:
 ## Related Terms
 - [elliptic-curve-digital-signature-algorithm](elliptic-curve-digital-signature-algorithm.md)
 - [digital-signature-algorithm-dsa](digital-signature-algorithm-dsa.md)
+- [ec](ec.md)
 - [draft-standard](draft-standard.md)
-- [approved](approved.md)
-- [elliptic-curve-cryptography](elliptic-curve-cryptography.md)
+- [american-national-standards-institute-ansi](american-national-standards-institute-ansi.md)

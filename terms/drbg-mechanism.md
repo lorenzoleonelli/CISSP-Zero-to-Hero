@@ -2,15 +2,15 @@
 term: DRBG mechanism
 slug: drbg-mechanism
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-90A Rev. 1), the portion of an RBG that includes
-  the functions necessary to instantiate and uninstantiate the RBG, generate pseudorandom
-  bits, (optionally) reseed the RBG and test the health of the the DRBG mechanism.
+summary: The portion of an RBG that includes the functions necessary to instantiate
+  and uninstantiate the RBG, generate pseudorandom bits, (optionally) reseed the RBG
+  and test the health of the the DRBG mechanism.
+summary_source: NIST CSRC (NIST SP 800-90A Rev. 1)
 aliases: []
 related_terms:
-- uninstantiate
 - pseudorandom
-- approved
-- mechanisms
+- random-bit-generator-rbg
+- deterministic-random-bit-generator
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -32,7 +32,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/drbg_mechanism
 
 ## Related Terms
-- [uninstantiate](uninstantiate.md)
 - [pseudorandom](pseudorandom.md)
-- [approved](approved.md)
-- [mechanisms](mechanisms.md)
+- [random-bit-generator-rbg](random-bit-generator-rbg.md)
+- [deterministic-random-bit-generator](deterministic-random-bit-generator.md)

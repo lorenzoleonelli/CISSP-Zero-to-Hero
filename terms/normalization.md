@@ -2,12 +2,11 @@
 term: Normalization
 slug: normalization
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-55v1), the conversion of information into consistent
-  representations and categorization.
-aliases: []
+summary: The conversion of information into consistent representations and categorization.
+summary_source: NIST CSRC (NIST SP 800-55v1)
+aliases:
+- Log Normalization
 related_terms:
-- information
-- categorization
 - log-normalization
 review_status: needs_review
 review_reasons:
@@ -44,6 +43,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/normalization
 
 ## Related Terms
-- [information](information.md)
-- [categorization](categorization.md)
 - [log-normalization](log-normalization.md)

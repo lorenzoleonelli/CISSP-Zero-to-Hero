@@ -2,14 +2,13 @@
 term: Simulators
 slug: simulators
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-84), a functional exercise staff member who simulates
-  or represents non-participating individuals or organizations whose input or participation
-  is necessary to the flow of the exercise.
+summary: A functional exercise staff member who simulates or represents non-participating
+  individuals or organizations whose input or participation is necessary to the flow
+  of the exercise.
+summary_source: NIST CSRC (NIST SP 800-84)
 aliases: []
 related_terms:
 - functional-exercise
-- individuals
-- exercise
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,5 +23,3 @@ sources:
 
 ## Related Terms
 - [functional-exercise](functional-exercise.md)
-- [individuals](individuals.md)
-- [exercise](exercise.md)

@@ -2,21 +2,14 @@
 term: coverage
 slug: coverage
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8323r1), the surface area or space volume in which
-  the signals are adequate to permit the user to determine a position to a specified
-  level of accuracy. Coverage is influenced by system geometry, signal power levels,
-  receiver sensitivity, atmospheric noise conditions, and other factors that affect
-  signal availability.
+summary: The surface area or space volume in which the signals are adequate to permit
+  the user to determine a position to a specified level of accuracy. Coverage is influenced
+  by system geometry, signal power levels, receiver sensitivity, atmospheric noise
+  conditions, and other factors that affect signal availability.
+summary_source: NIST CSRC (NIST IR 8323r1)
 aliases: []
 related_terms:
-- accuracy
-- backup
-- receiver
-- sensitivity
 - availability
-- attribute
-- assessment-method
-- breadth
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -46,11 +39,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/coverage
 
 ## Related Terms
-- [accuracy](accuracy.md)
-- [backup](backup.md)
-- [receiver](receiver.md)
-- [sensitivity](sensitivity.md)
 - [availability](availability.md)
-- [attribute](attribute.md)
-- [assessment-method](assessment-method.md)
-- [breadth](breadth.md)

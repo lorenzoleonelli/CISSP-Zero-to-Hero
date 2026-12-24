@@ -2,13 +2,12 @@
 term: judgment value
 slug: judgment-value
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-137A), predefined values that represent the possible
-  choices that an assessor makes in judging whether or how well the gathered information
-  satisfies an assessment element.
+summary: Predefined values that represent the possible choices that an assessor makes
+  in judging whether or how well the gathered information satisfies an assessment
+  element.
+summary_source: NIST CSRC (NIST SP 800-137A)
 aliases: []
 related_terms:
-- assessor
-- information
 - assessment-element
 review_status: sourced_draft
 review_reasons: []
@@ -23,6 +22,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/judgment_value
 
 ## Related Terms
-- [assessor](assessor.md)
-- [information](information.md)
 - [assessment-element](assessment-element.md)

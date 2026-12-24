@@ -2,12 +2,10 @@
 term: packet sniffer
 slug: packet-sniffer
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), software that observes
-  and records network traffic.
+summary: Software that observes and records network traffic.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
-- software
-- records
 - network-traffic
 review_status: needs_review
 review_reasons:
@@ -30,6 +28,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/packet_sniffer
 
 ## Related Terms
-- [software](software.md)
-- [records](records.md)
 - [network-traffic](network-traffic.md)

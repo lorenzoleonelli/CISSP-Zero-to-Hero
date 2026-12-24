@@ -2,15 +2,14 @@
 term: RD
 slug: rd
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-53 Rev. 4), all data concerning (i) design, manufacture,
-  or utilization of atomic weapons; (ii) the production of special nuclear material;
-  or (iii) the use of special nuclear material in the production of energy, but shall
-  not include data declassified or removed from the Restricted Data category pursuant
-  to Section 142 [of the Atomic Energy Act of 1954].
-aliases: []
+summary: All data concerning (i) design, manufacture, or utilization of atomic weapons;
+  (ii) the production of special nuclear material; or (iii) the use of special nuclear
+  material in the production of energy, but shall not include data declassified or
+  removed from the Restricted Data category pursuant to Section 142 [of the…
+summary_source: NIST CSRC (NIST SP 800-53 Rev. 4)
+aliases:
+- Restricted Data
 related_terms:
-- design
-- restricted-data
 - category
 review_status: sourced_draft
 review_reasons: []
@@ -25,6 +24,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/rd
 
 ## Related Terms
-- [design](design.md)
-- [restricted-data](restricted-data.md)
 - [category](category.md)

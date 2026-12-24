@@ -2,11 +2,12 @@
 term: Fact Reference
 slug: fact-reference
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7698), an expression that refers to a bound CPE name.
+summary: An expression that refers to a bound CPE name.
+summary_source: NIST CSRC (NISTIR 7698)
 aliases: []
 related_terms:
-- metadata-bound
 - cpe-name
+- common-platform-enumeration-cpe
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,5 +21,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/fact_reference
 
 ## Related Terms
-- [metadata-bound](metadata-bound.md)
 - [cpe-name](cpe-name.md)
+- [common-platform-enumeration-cpe](common-platform-enumeration-cpe.md)

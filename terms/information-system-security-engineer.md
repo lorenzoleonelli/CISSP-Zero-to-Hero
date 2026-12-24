@@ -2,13 +2,12 @@
 term: Information System Security Engineer
 slug: information-system-security-engineer
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-137, NIST SP 800-37 Rev. 1), individual assigned
-  responsibility for conducting information system security engineering activities.
+summary: Individual assigned responsibility for conducting information system security
+  engineering activities.
+summary_source: NIST CSRC (NIST SP 800-137, NIST SP 800-37 Rev. 1)
 aliases: []
 related_terms:
-- individual
 - information-system-security-engineering
-- activities
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/information_system_security_engineer
 
 ## Related Terms
-- [individual](individual.md)
 - [information-system-security-engineering](information-system-security-engineering.md)
-- [activities](activities.md)

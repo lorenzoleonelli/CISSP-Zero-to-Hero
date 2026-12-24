@@ -2,13 +2,14 @@
 term: Informative Reference Developer
 slug: informative-reference-developer
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8278r1, NIST IR 8278Ar1), a person, team, or organization
-  that creates an OLIR and submits it to the National OLIR Program.
-aliases: []
+summary: A person, team, or organization that creates an OLIR and submits it to the
+  National OLIR Program.
+summary_source: NIST CSRC (NIST IR 8278r1, NIST IR 8278Ar1)
+aliases:
+- OLIR Developer
 related_terms:
-- person
 - olir-program
-- reference
+- olir
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -37,6 +38,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/informative_reference_developer
 
 ## Related Terms
-- [person](person.md)
 - [olir-program](olir-program.md)
-- [reference](reference.md)
+- [olir](olir.md)

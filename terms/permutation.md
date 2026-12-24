@@ -2,17 +2,11 @@
 term: Permutation
 slug: permutation
 manual_locked: false
-summary: Per SANS, permutation keeps the same letters but changes the position within
-  a text to scramble the message. Per NIST CSRC (NIST SP 800-133, NIST SP 800-133
-  Rev.1, NIST SP 800-133 Rev. 2), an ordered (re)arrangement of the elements of a
-  (finite) set; a function that is both a one-to-one and onto mapping of a set to
-  itself.
+summary: Permutation keeps the same letters but changes the position within a text
+  to scramble the message.
+summary_source: SANS Glossary
 aliases: []
-related_terms:
-- message
-- communicate-p-function
-- one-to-one
-- mapping
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -39,9 +33,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-38B, NIST SP 800-38D)
 > "An invertible function."
 > Link: https://csrc.nist.gov/glossary/term/permutation
-
-## Related Terms
-- [message](message.md)
-- [communicate-p-function](communicate-p-function.md)
-- [one-to-one](one-to-one.md)
-- [mapping](mapping.md)

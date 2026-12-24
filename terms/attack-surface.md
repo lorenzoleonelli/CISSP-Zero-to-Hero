@@ -2,23 +2,14 @@
 term: Attack Surface
 slug: attack-surface
 manual_locked: false
-summary: Per CISA, attack Surface is the total sum of all vulnerabilities, entry points,
-  and pathways - digital, physical, and human - that an unauthorized user can exploit
-  to enter, steal data from, or disrupt an organization's systems. It includes everything
-  from websites, servers, and APIs to employee devices, shadow IT, and social engineering
-  risks. Per NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1), the set of points on the boundary
-  of a system, a system element, or an environment where an attacker can try to enter,
-  cause an effect on, or extract data from.
+summary: Attack Surface is the total sum of all vulnerabilities, entry points, and
+  pathways - digital, physical, and human - that an unauthorized user can exploit
+  to enter, steal data from, or disrupt an organization's systems.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - unauthorized-user
 - exploit
-- social-engineering
-- boundary
-- backup
-- system-element
-- environment
-- attacker
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -63,9 +54,3 @@ sources:
 ## Related Terms
 - [unauthorized-user](unauthorized-user.md)
 - [exploit](exploit.md)
-- [social-engineering](social-engineering.md)
-- [boundary](boundary.md)
-- [backup](backup.md)
-- [system-element](system-element.md)
-- [environment](environment.md)
-- [attacker](attacker.md)

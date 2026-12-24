@@ -2,9 +2,10 @@
 term: bulk keying material
 slug: bulk-keying-material
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), refers to handling keying
-  material in large quantities, e.g., as a dataset that contains many items of keying
-  material. (See: type 0. Compare: bulk key, bulk encryption.).'
+summary: 'Refers to handling keying material in large quantities, e.g., as a dataset
+  that contains many items of keying material. (See: type 0. Compare: bulk key, bulk
+  encryption.)'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - bulk-key

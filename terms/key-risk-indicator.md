@@ -2,9 +2,10 @@
 term: Key Risk Indicator
 slug: key-risk-indicator
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-55v1, NIST SP 800-55v2), a metric used to measure
-  risk.
-aliases: []
+summary: A metric used to measure risk.
+summary_source: NIST CSRC (NIST SP 800-55v1, NIST SP 800-55v2)
+aliases:
+- KRI
 related_terms: []
 review_status: sourced_draft
 review_reasons: []

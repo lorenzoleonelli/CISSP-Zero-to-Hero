@@ -2,11 +2,12 @@
 term: Conversation
 slug: conversation
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-95), where Web services maintain some state during
-  an interaction that involves multiple messages or participants.
+summary: Where Web services maintain some state during an interaction that involves
+  multiple messages or participants.
+summary_source: NIST CSRC (NIST SP 800-95)
 aliases: []
 related_terms:
-- state
+- ws
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,4 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/conversation
 
 ## Related Terms
-- [state](state.md)
+- [ws](ws.md)

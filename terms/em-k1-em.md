@@ -2,11 +2,10 @@
 term: <em>K1</em>
 slug: em-k1-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38B), the first subkey.
+summary: The first subkey.
+summary_source: NIST CSRC (NIST SP 800-38B)
 aliases: []
-related_terms:
-- first
-- subkey
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,7 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-38B)
 > "The first subkey."
 > Link: https://csrc.nist.gov/glossary/term/k1
-
-## Related Terms
-- [first](first.md)
-- [subkey](subkey.md)

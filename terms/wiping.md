@@ -2,13 +2,12 @@
 term: Wiping
 slug: wiping
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-86), overwriting media or portions of media with
-  random or constant values to hinder the collection of data.
+summary: Overwriting media or portions of media with random or constant values to
+  hinder the collection of data.
+summary_source: NIST CSRC (NIST SP 800-86)
 aliases: []
 related_terms:
-- media
 - random
-- collection
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/wiping
 
 ## Related Terms
-- [media](media.md)
 - [random](random.md)
-- [collection](collection.md)

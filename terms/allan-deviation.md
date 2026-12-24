@@ -2,8 +2,8 @@
 term: Allan deviation
 slug: allan-deviation
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8323, NIST IR 8323r1), [See source document for the
-  complete definition.].
+summary: '[See source document for the complete definition.]'
+summary_source: NIST CSRC (NISTIR 8323, NIST IR 8323r1)
 aliases: []
 related_terms: []
 review_status: sourced_draft

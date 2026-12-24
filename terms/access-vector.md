@@ -2,16 +2,12 @@
 term: Access Vector
 slug: access-vector
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7864), reflects the access required to exploit the
-  vulnerability.
+summary: reflects the access required to exploit the vulnerability.
+summary_source: NIST CSRC (NISTIR 7864)
 aliases: []
 related_terms:
-- access
 - exploit
 - vulnerability
-- measures
-- attacker
-- information-system
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -33,9 +29,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/access_vector
 
 ## Related Terms
-- [access](access.md)
 - [exploit](exploit.md)
 - [vulnerability](vulnerability.md)
-- [measures](measures.md)
-- [attacker](attacker.md)
-- [information-system](information-system.md)

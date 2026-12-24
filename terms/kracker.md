@@ -2,10 +2,10 @@
 term: kracker
 slug: kracker
 manual_locked: false
-summary: Per IETF RFC 4949 (Other / Non-security term), old spelling for "cracker".
+summary: Old spelling for "cracker".
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases: []
 related_terms:
-- negative-control-security
 - cracker
 review_status: sourced_draft
 review_reasons: []
@@ -20,5 +20,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
 - [cracker](cracker.md)

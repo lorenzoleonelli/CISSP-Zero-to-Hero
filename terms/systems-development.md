@@ -2,12 +2,12 @@
 term: Systems Development
 slug: systems-development
 manual_locked: false
-summary: 'Per CISA, in the NICE Framework, cybersecurity work where a person: Works
-  on the development phases of the systems development lifecycle.'
+summary: 'In the NICE Framework, cybersecurity work where a person: Works on the development
+  phases of the systems development lifecycle.'
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - cybersecurity
-- person
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,3 @@ sources:
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [person](person.md)

@@ -2,14 +2,15 @@
 term: brand CRL identifier (BCI)
 slug: brand-crl-identifier-bci
 manual_locked: false
-summary: Per IETF RFC 4949 (Other / Non-security term), /SET/ A digitally signed list,
-  issued by a BCA, of the names of CAs for which CRLs need to be processed when verifying
-  signatures in SET messages. [SET2].
+summary: /SET/ A digitally signed list, issued by a BCA, of the names of CAs for which
+  CRLs need to be processed when verifying signatures in SET messages. [SET2]
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases:
 - brand CRL identifier
 - BCI
 related_terms:
-- negative-control-security
+- fortezza-trademark
+- bca
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,4 +24,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
+- [fortezza-trademark](fortezza-trademark.md)
+- [bca](bca.md)

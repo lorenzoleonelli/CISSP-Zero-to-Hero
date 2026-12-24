@@ -2,8 +2,9 @@
 term: decertification
 slug: decertification
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), revocation of the certification
-  of an information system item or equipment for cause.
+summary: Revocation of the certification of an information system item or equipment
+  for cause.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
 - revocation

@@ -2,21 +2,14 @@
 term: bit string
 slug: bit-string
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56C Rev. 2), an ordered sequence of bits (represented
-  as 0s and 1s). Unless otherwise stated in this document, bit strings are depicted
-  as beginning with their most significant bit (shown in the leftmost position) and
-  ending with their least significant bit (shown in the rightmost position). For example,
-  the most significant (leftmost) bit of 0101 is 0, and its least significant (rightmost)
-  bit is 1. If interpreted as the 4-bit binary representation of an unsigned integer,
-  0101 corresponds to the number five. Per IETF RFC 4949 (Informational / Cross-reference),
-  a sequence of bits, each of which is either "0" or "1".
+summary: An ordered sequence of bits (represented as 0s and 1s). Unless otherwise
+  stated in this document, bit strings are depicted as beginning with their most significant
+  bit (shown in the leftmost position) and ending with their least significant bit
+  (shown in the rightmost position).
+summary_source: NIST CSRC (NIST SP 800-56C Rev. 2)
 aliases: []
 related_terms:
-- sequence
 - least-significant-bit-s
-- reference
-- string
-- recommendation
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -109,8 +102,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [sequence](sequence.md)
 - [least-significant-bit-s](least-significant-bit-s.md)
-- [reference](reference.md)
-- [string](string.md)
-- [recommendation](recommendation.md)

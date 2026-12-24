@@ -2,12 +2,10 @@
 term: untrusted
 slug: untrusted
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), see: secondary definition
-  under "trust".'
+summary: Reference entry for untrusted.
+summary_source: ''
 aliases: []
-related_terms:
-- reference
-- trust
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +17,3 @@ sources:
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "See: secondary definition under "trust"."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [reference](reference.md)
-- [trust](trust.md)

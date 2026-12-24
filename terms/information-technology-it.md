@@ -2,20 +2,13 @@
 term: Information Technology (IT)
 slug: information-technology-it
 manual_locked: false
-summary: Per CISA, the use of computers, software, networks, and electronic devices
-  to create, process, store, retrieve, and transmit information.
+summary: The use of computers, software, networks, and electronic devices to create,
+  process, store, retrieve, and transmit information.
+summary_source: CISA Glossary
 aliases:
 - Information Technology
 - IT
-related_terms:
-- software
-- process
-- information
-- backup
-- subsystem
-- transmission
-- analysis
-- evaluation
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -83,13 +76,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8074 Vol. 2)
 > "The art and applied sciences that deal with data and information. Examples are capture, representation, processing, security, transfer, interchange, presentation, management, organization, storage, and retrieval of data and information."
 > Link: https://csrc.nist.gov/glossary/term/it
-
-## Related Terms
-- [software](software.md)
-- [process](process.md)
-- [information](information.md)
-- [backup](backup.md)
-- [subsystem](subsystem.md)
-- [transmission](transmission.md)
-- [analysis](analysis.md)
-- [evaluation](evaluation.md)

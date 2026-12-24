@@ -2,19 +2,17 @@
 term: PEP
 slug: pep
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-162), enforces policy decisions in response to
-  a request from a subject requesting access to a protected object; the access control
-  decisions are made by the policy decision point.
-aliases: []
+summary: Enforces policy decisions in response to a request from a subject requesting
+  access to a protected object; the access control decisions are made by the policy
+  decision point.
+summary_source: NIST CSRC (NIST SP 800-162)
+aliases:
+- policy enforcement point
+- Privacy Engineering Program
 related_terms:
-- policy
-- response
 - subject
-- access
-- object
-- access-control
-- network
-- device
+- ac
+- pdp
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -36,11 +34,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/pep
 
 ## Related Terms
-- [policy](policy.md)
-- [response](response.md)
 - [subject](subject.md)
-- [access](access.md)
-- [object](object.md)
-- [access-control](access-control.md)
-- [network](network.md)
-- [device](device.md)
+- [ac](ac.md)
+- [pdp](pdp.md)

@@ -2,17 +2,14 @@
 term: Penetration Test (Pen Test)
 slug: penetration-test-pen-test
 manual_locked: false
-summary: Per CISA, an authorized, simulated cyberattack on a computer system, network,
-  or application designed to evaluate security defenses and find exploitable weaknesses
-  before malicious hackers can use them.
+summary: An authorized, simulated cyberattack on a computer system, network, or application
+  designed to evaluate security defenses and find exploitable weaknesses before malicious
+  hackers can use them.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- authorized
 - cyberattack
 - computer-system
-- network
-- application
-- negative-control-security
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,9 +23,5 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [authorized](authorized.md)
 - [cyberattack](cyberattack.md)
 - [computer-system](computer-system.md)
-- [network](network.md)
-- [application](application.md)
-- [negative-control-security](negative-control-security.md)

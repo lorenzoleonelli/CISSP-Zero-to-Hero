@@ -2,22 +2,16 @@
 term: Critical Infrastructure
 slug: critical-infrastructure
 manual_locked: false
-summary: Per CISA, the systems and assets, whether physical or virtual, so vital to
-  society that the incapacity or destruction of such may have a debilitating impact
-  on the security, economy, public health or safety, environment, or any combination
-  of these matters. Per NIST CSRC (NIST SP 800-175A), the essential services that
-  support a society and serve as the backbone for the society's economy, security
-  and health.
-aliases: []
+summary: The systems and assets, whether physical or virtual, so vital to society
+  that the incapacity or destruction of such may have a debilitating impact on the
+  security, economy, public health or safety, environment, or any combination of these
+  matters.
+summary_source: CISA Glossary
+aliases:
+- CI
 related_terms:
 - impact
-- negative-control-security
-- public
 - safety
-- environment
-- support
-- backup
-- cybersecurity
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -76,10 +70,4 @@ sources:
 
 ## Related Terms
 - [impact](impact.md)
-- [negative-control-security](negative-control-security.md)
-- [public](public.md)
 - [safety](safety.md)
-- [environment](environment.md)
-- [support](support.md)
-- [backup](backup.md)
-- [cybersecurity](cybersecurity.md)

@@ -2,14 +2,14 @@
 term: Text Bomb
 slug: text-bomb
 manual_locked: false
-summary: Per Huntress, a text bomb, also called SMS bomb, is a malicious tactic where
-  an attacker or automated system sends massive number of unsolicited texts to a phone
-  in rapid succession.
+summary: A text bomb, also called SMS bomb, is a malicious tactic where an attacker
+  or automated system sends massive number of unsolicited texts to a phone in rapid
+  succession.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - attacker
-- key-transport-automated
-- backup
+- short-message-service-sms
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,5 +24,4 @@ sources:
 
 ## Related Terms
 - [attacker](attacker.md)
-- [key-transport-automated](key-transport-automated.md)
-- [backup](backup.md)
+- [short-message-service-sms](short-message-service-sms.md)

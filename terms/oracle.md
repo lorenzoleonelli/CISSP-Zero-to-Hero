@@ -2,12 +2,12 @@
 term: Oracle
 slug: oracle
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8301), a source of data from outside a blockchain that
-  serves as input for a smart contract.
+summary: A source of data from outside a blockchain that serves as input for a smart
+  contract.
+summary_source: NIST CSRC (NISTIR 8301)
 aliases: []
 related_terms:
 - blockchain
-- contract
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,3 @@ sources:
 
 ## Related Terms
 - [blockchain](blockchain.md)
-- [contract](contract.md)

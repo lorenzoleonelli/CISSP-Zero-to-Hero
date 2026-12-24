@@ -2,18 +2,16 @@
 term: hybrid security control
 slug: hybrid-security-control
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-137, NIST SP 800-37 Rev. 1), a security control
-  that is implemented in an information system in part as a common control and in
-  part as a system-specific control. See Common Control and System-Specific Security
-  Control.
+summary: A security control that is implemented in an information system in part as
+  a common control and in part as a system-specific control. See Common Control and
+  System-Specific Security Control.
+summary_source: NIST CSRC (NIST SP 800-137, NIST SP 800-37 Rev. 1)
 aliases: []
 related_terms:
 - security-control
 - information-system
 - common-control
 - system-specific-control
-- backup
-- specific
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -47,5 +45,3 @@ sources:
 - [information-system](information-system.md)
 - [common-control](common-control.md)
 - [system-specific-control](system-specific-control.md)
-- [backup](backup.md)
-- [specific](specific.md)

@@ -2,15 +2,14 @@
 term: Outbound Phishing Attacks
 slug: outbound-phishing-attacks
 manual_locked: false
-summary: 'Per Huntress, outbound Phishing Attacks: When a hacker hijacks a legitimate
-  internal account to send malicious emails to the organization''s trusted contacts,
-  damaging its reputation and often signaling a deeper, existing breach.'
+summary: 'Outbound Phishing Attacks: When a hacker hijacks a legitimate internal account
+  to send malicious emails to the organization''s trusted contacts, damaging its reputation
+  and often signaling a deeper, existing breach.'
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - hacker
-- account
 - trusted
-- breach
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,6 +24,4 @@ sources:
 
 ## Related Terms
 - [hacker](hacker.md)
-- [account](account.md)
 - [trusted](trusted.md)
-- [breach](breach.md)

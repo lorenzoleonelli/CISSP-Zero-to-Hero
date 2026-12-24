@@ -2,21 +2,14 @@
 term: information system security plan
 slug: information-system-security-plan
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-172A), a document that describes how an organization
-  meets or plans to meet the security requirements for a system. In particular, the
-  system security plan describes the system boundary, the environment in which the
-  system operates, how security requirements are implemented, and the relationships
-  with or connections to other systems.
-aliases: []
+summary: A document that describes how an organization meets or plans to meet the
+  security requirements for a system.
+summary_source: NIST CSRC (NIST SP 800-172A)
+aliases:
+- security plan
+- system security plan
 related_terms:
-- negative-control-security
-- backup
 - system-security-plan
-- system-boundary
-- environment
-- formal
-- information-system
-- security-controls
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -108,11 +101,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/information_system_security_plan
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
-- [backup](backup.md)
 - [system-security-plan](system-security-plan.md)
-- [system-boundary](system-boundary.md)
-- [environment](environment.md)
-- [formal](formal.md)
-- [information-system](information-system.md)
-- [security-controls](security-controls.md)

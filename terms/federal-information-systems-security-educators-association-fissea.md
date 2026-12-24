@@ -2,24 +2,14 @@
 term: Federal Information Systems Security Educators’ Association (FISSEA)
 slug: federal-information-systems-security-educators-association-fissea
 manual_locked: false
-summary: Per CISA, an organization that promotes cybersecurity awareness, training,
-  and education across U.S. federal agencies. Per NIST CSRC (NIST SP 800-16), theFederal
-  Information Systems Security Educator’s Association, an organization whose members
-  come from federal agencies, industry, and academic institutions devoted to improving
-  the IT security awareness and knowledge within the federal government and its related
-  external workforce.
+summary: An organization that promotes cybersecurity awareness, training, and education
+  across U.S. federal agencies.
+summary_source: CISA Glossary
 aliases:
 - Federal Information Systems Security Educators’ Association
 - FISSEA
 related_terms:
 - cybersecurity
-- awareness
-- training
-- education
-- information-security-infosec
-- association
-- negative-control-security
-- knowledge
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -42,10 +32,3 @@ sources:
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [awareness](awareness.md)
-- [training](training.md)
-- [education](education.md)
-- [information-security-infosec](information-security-infosec.md)
-- [association](association.md)
-- [negative-control-security](negative-control-security.md)
-- [knowledge](knowledge.md)

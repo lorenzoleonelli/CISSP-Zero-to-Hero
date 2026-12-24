@@ -2,11 +2,11 @@
 term: Isolation
 slug: isolation
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-190), the ability to keep multiple instances of
-  software separated so that each instance only sees and can affect itself.
+summary: The ability to keep multiple instances of software separated so that each
+  instance only sees and can affect itself.
+summary_source: NIST CSRC (NIST SP 800-190)
 aliases: []
-related_terms:
-- software
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-190)
 > "The ability to keep multiple instances of software separated so that each instance only sees and can affect itself."
 > Link: https://csrc.nist.gov/glossary/term/isolation
-
-## Related Terms
-- [software](software.md)

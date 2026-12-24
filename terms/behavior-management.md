@@ -2,14 +2,16 @@
 term: Behavior Management
 slug: behavior-management
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8011 Vol. 1), see Capability, Behavior Management.
-aliases: []
+summary: An ISCM capability that ensures that people are aware of expected security-related
+  behavior and are able to perform their duties to prevent advertent and inadvertent
+  behavior that compromises information.
+summary_source: NIST CSRC (NISTIR 8011 Vol. 1)
+aliases:
+- Capability, Behavior Management
 related_terms:
 - capability-behavior-management
-- iscm-capability
-- negative-control-security
-- behavior
-- information
+- capability-iscm
+- information-security-continuous-monitoring-iscm
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -32,7 +34,5 @@ sources:
 
 ## Related Terms
 - [capability-behavior-management](capability-behavior-management.md)
-- [iscm-capability](iscm-capability.md)
-- [negative-control-security](negative-control-security.md)
-- [behavior](behavior.md)
-- [information](information.md)
+- [capability-iscm](capability-iscm.md)
+- [information-security-continuous-monitoring-iscm](information-security-continuous-monitoring-iscm.md)

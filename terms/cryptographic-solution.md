@@ -2,9 +2,10 @@
 term: cryptographic solution
 slug: cryptographic-solution
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), the generic term for a
-  cryptographic device, COMSEC equipment, or combination of such devices/equipment
-  containing either a classified algorithm or an unclassified algorithm.
+summary: The generic term for a cryptographic device, COMSEC equipment, or combination
+  of such devices/equipment containing either a classified algorithm or an unclassified
+  algorithm.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
 - cryptographic-device
@@ -12,6 +13,7 @@ related_terms:
 - classified
 - algorithm
 - unclassified
+- administrative-incident-comsec
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,3 +32,4 @@ sources:
 - [classified](classified.md)
 - [algorithm](algorithm.md)
 - [unclassified](unclassified.md)
+- [administrative-incident-comsec](administrative-incident-comsec.md)

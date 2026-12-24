@@ -2,14 +2,11 @@
 term: Custom Environment
 slug: custom-environment
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-70 Rev. 4), an environment containing systems
-  in which the functionality and degree of security do not fit the other types of
-  environments.
+summary: An environment containing systems in which the functionality and degree of
+  security do not fit the other types of environments.
+summary_source: NIST CSRC (NIST SP 800-70 Rev. 4)
 aliases: []
-related_terms:
-- environment
-- negative-control-security
-- operational-environment
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -29,8 +26,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-70 Rev. 2, NIST SP 800-70 Rev. 3)
 > "Specialized operational environment."
 > Link: https://csrc.nist.gov/glossary/term/custom_environment
-
-## Related Terms
-- [environment](environment.md)
-- [negative-control-security](negative-control-security.md)
-- [operational-environment](operational-environment.md)

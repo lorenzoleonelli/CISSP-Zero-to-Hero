@@ -2,12 +2,11 @@
 term: point at infinity
 slug: point-at-infinity
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-186), identity element of a Montgomery curve or
-  a curve in short-Weierstrass form.
+summary: Identity element of a Montgomery curve or a curve in short-Weierstrass form.
+summary_source: NIST CSRC (NIST SP 800-186)
 aliases: []
 related_terms:
 - identity
-- element
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +21,3 @@ sources:
 
 ## Related Terms
 - [identity](identity.md)
-- [element](element.md)

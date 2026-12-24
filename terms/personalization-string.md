@@ -2,14 +2,13 @@
 term: Personalization String
 slug: personalization-string
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-90A Rev. 1), an optional string of bits that is
-  combined with a secret entropy input and (possibly) a nonce to produce a seed.
+summary: An optional string of bits that is combined with a secret entropy input and
+  (possibly) a nonce to produce a seed.
+summary_source: NIST CSRC (NIST SP 800-90A Rev. 1)
 aliases: []
 related_terms:
-- string
 - secret
 - entropy-input
-- nonce
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,7 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/personalization_string
 
 ## Related Terms
-- [string](string.md)
 - [secret](secret.md)
 - [entropy-input](entropy-input.md)
-- [nonce](nonce.md)

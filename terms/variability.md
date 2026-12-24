@@ -2,13 +2,12 @@
 term: variability
 slug: variability
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2022), changes in dataset, whether data flow rate,
-  format/structure, semantics, and/or quality that impact the analytics application.
+summary: Changes in dataset, whether data flow rate, format/structure, semantics,
+  and/or quality that impact the analytics application.
+summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases: []
 related_terms:
-- semantics
 - impact
-- application
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/variability
 
 ## Related Terms
-- [semantics](semantics.md)
 - [impact](impact.md)
-- [application](application.md)

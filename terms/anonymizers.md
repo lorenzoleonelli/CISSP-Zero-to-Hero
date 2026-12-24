@@ -2,16 +2,14 @@
 term: Anonymizers
 slug: anonymizers
 manual_locked: false
-summary: Per CISA, anonymizers are tools, such as VPNs, proxies, or the Tor network,
-  that mask a user's IP address and scramble internet traffic to hide digital identity
-  and enable private browsing.
+summary: Anonymizers are tools, such as VPNs, proxies, or the Tor network, that mask
+  a user's IP address and scramble internet traffic to hide digital identity and enable
+  private browsing.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- network
 - ip-address
-- internet
 - digital-identity
-- browsing
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,8 +23,5 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [network](network.md)
 - [ip-address](ip-address.md)
-- [internet](internet.md)
 - [digital-identity](digital-identity.md)
-- [browsing](browsing.md)

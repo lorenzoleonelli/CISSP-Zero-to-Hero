@@ -2,15 +2,13 @@
 term: Originator-usage period
 slug: originator-usage-period
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 5),
-  the period of time in the cryptoperiod of a key during which cryptographic protection
-  may be applied to data using that key.
+summary: The period of time in the cryptoperiod of a key during which cryptographic
+  protection may be applied to data using that key.
+summary_source: NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev.
+  5)
 aliases: []
 related_terms:
 - cryptoperiod
-- cryptographic
-- protection
-- symmetric-key
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -33,6 +31,3 @@ sources:
 
 ## Related Terms
 - [cryptoperiod](cryptoperiod.md)
-- [cryptographic](cryptographic.md)
-- [protection](protection.md)
-- [symmetric-key](symmetric-key.md)

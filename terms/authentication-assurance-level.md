@@ -2,14 +2,14 @@
 term: authentication assurance level
 slug: authentication-assurance-level
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), a category that describes
-  the strength of the authentication process.
-aliases: []
+summary: A category that describes the strength of the authentication process.
+summary_source: NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
+aliases:
+- AAL
 related_terms:
 - category
 - strength
 - authentication
-- process
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,4 +26,3 @@ sources:
 - [category](category.md)
 - [strength](strength.md)
 - [authentication](authentication.md)
-- [process](process.md)

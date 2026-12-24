@@ -2,17 +2,13 @@
 term: TELNET
 slug: telnet
 manual_locked: false
-summary: Per SANS, a TCP-based, application-layer, Internet Standard protocol for
-  remote login from one host to another. Per IETF RFC 4949 (Informational / Cross-reference),
-  a TCP-based, Application-Layer, Internet Standard protocol (RFC 854) for remote
-  login from one host to another.
+summary: A TCP-based, application-layer, Internet Standard protocol for remote login
+  from one host to another.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
-- application
 - internet-standard
-- protocol
-- login
-- reference
+- transmission-control-protocol-tcp
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,8 +30,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [application](application.md)
 - [internet-standard](internet-standard.md)
-- [protocol](protocol.md)
-- [login](login.md)
-- [reference](reference.md)
+- [transmission-control-protocol-tcp](transmission-control-protocol-tcp.md)

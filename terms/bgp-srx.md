@@ -2,16 +2,15 @@
 term: BGP-SRx
 slug: bgp-srx
 manual_locked: false
-summary: Per NIST CSRC (NIST TN 2060), bGP Secure Routing Extension consisting of
-  multiple software modules that implement Route Origin Validation as well as BGPsec
-  Path Validation.
+summary: BGP Secure Routing Extension consisting of multiple software modules that
+  implement Route Origin Validation as well as BGPsec Path Validation.
+summary_source: NIST CSRC (NIST TN 2060)
 aliases: []
 related_terms:
 - bgp-secure-routing-extension
-- software
 - validation
-- bgpsec
 - path-validation
+- border-gateway-protocol-bgp
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,7 +25,6 @@ sources:
 
 ## Related Terms
 - [bgp-secure-routing-extension](bgp-secure-routing-extension.md)
-- [software](software.md)
 - [validation](validation.md)
-- [bgpsec](bgpsec.md)
 - [path-validation](path-validation.md)
+- [border-gateway-protocol-bgp](border-gateway-protocol-bgp.md)

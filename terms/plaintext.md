@@ -2,26 +2,14 @@
 term: Plaintext
 slug: plaintext
 manual_locked: false
-summary: 'Per SANS, ordinary readable text before being encrypted into ciphertext
-  or after being decrypted. Per CISA, unencrypted information. Per NIST CSRC (NIST
-  SP 800-175A), intelligible data that has meaning and can be understood without the
-  application of cryptography. Per IETF RFC 4949, 1. (O) /noun/ Synonym for "plain
-  text". 2. (I) /adjective/ Referring to plain text. Usage: Commonly used instead
-  of "plain-text". (Compare: ciphertext, cleartext.) 3. (D) /noun/ Synonym for "cleartext".
-  Deprecated Definition: IDOCs SHOULD NOT use this term as a synonym for "cleartext".
-  Cleartext data is, by definition, not encrypted; but plaintext data that is input
-  to an encryption operation may be cleartext data or may be ciphertext data that
-  was output from a previous encryption operation. (See: superencryption.).'
+summary: Ordinary readable text before being encrypted into ciphertext or after being
+  decrypted.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - ciphertext
 - cleartext
 - superencryption
-- unencrypted
-- information
-- application
-- cryptography
-- plain-text
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -37,15 +25,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/plaintext
 - name: NIST CSRC
   ref: NIST CSRC (NIST IR 8459)
-  url: https://csrc.nist.gov/glossary/term/plaintext
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2022)
-  url: https://csrc.nist.gov/glossary/term/plaintext
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-  url: https://csrc.nist.gov/glossary/term/plaintext
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015)
   url: https://csrc.nist.gov/glossary/term/plaintext
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-20, NIST SP 800-67 Rev. 2, NIST SP 800-67 Rev. 1)
@@ -87,18 +66,6 @@ sources:
 > "Intelligible data that has meaning and can be understood without the application of decryption."
 > Link: https://csrc.nist.gov/glossary/term/plaintext
 
-### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
-> "Intelligible data, the semantic content of which is available without using cryptographic techniques."
-> Link: https://csrc.nist.gov/glossary/term/plaintext
-
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "Data that is input to an encryption process."
-> Link: https://csrc.nist.gov/glossary/term/plaintext
-
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
-> "Information that is not encrypted."
-> Link: https://csrc.nist.gov/glossary/term/plaintext
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-20, NIST SP 800-67 Rev. 2, NIST SP 800-67 Rev. 1)
 > "Intelligible data that has meaning and can be read or acted upon without the application of decryption. Also known as cleartext."
 > Link: https://csrc.nist.gov/glossary/term/plaintext
@@ -124,15 +91,18 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/plaintext
 
 ### IETF RFC 4949 — IETF RFC 4949
-> "1. (O) /noun/ Synonym for "plain text". 2. (I) /adjective/ Referring to plain text. Usage: Commonly used instead of "plain-text". (Compare: ciphertext, cleartext.) 3. (D) /noun/ Synonym for "cleartext". Deprecated Definition: IDOCs SHOULD NOT use this term as a synonym for "cleartext". Cleartext data is, by definition, not encrypted; but plaintext data that is input to an encryption operation may be cleartext data or may be ciphertext data that was output from a previous encryption operation. (See: superencryption.)"
+> 1. (O) /noun/ Synonym for "plain text".
+>
+> 2. (I) /adjective/ Referring to plain text. Usage: Commonly used instead of "plain-text". (Compare: ciphertext, cleartext.)
+>
+> 3. (D) /noun/ Synonym for "cleartext".
+>
+> Deprecated Definition: IDOCs SHOULD NOT use this term as a synonym for "cleartext". Cleartext data is, by definition, not encrypted; but plaintext data that is input to an encryption operation may be
+>
+> cleartext data or may be ciphertext data that was output from a previous encryption operation. (See: superencryption.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [ciphertext](ciphertext.md)
 - [cleartext](cleartext.md)
 - [superencryption](superencryption.md)
-- [unencrypted](unencrypted.md)
-- [information](information.md)
-- [application](application.md)
-- [cryptography](cryptography.md)
-- [plain-text](plain-text.md)

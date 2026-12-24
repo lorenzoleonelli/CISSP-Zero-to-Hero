@@ -2,13 +2,12 @@
 term: Domain Name Server
 slug: domain-name-server
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C), the internet's equivalent
-  of a phone book. It maintains a directory of domain names, as defined by the Domain
-  Name System, and translates them to Internet Protocol addresses.
+summary: The internet's equivalent of a phone book. It maintains a directory of domain
+  names, as defined by the Domain Name System, and translates them to Internet Protocol
+  addresses.
+summary_source: NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C)
 aliases: []
 related_terms:
-- internet
-- directory
 - domain
 - domain-name-system-dns
 - internet-protocol-ip
@@ -25,8 +24,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/domain_name_server
 
 ## Related Terms
-- [internet](internet.md)
-- [directory](directory.md)
 - [domain](domain.md)
 - [domain-name-system-dns](domain-name-system-dns.md)
 - [internet-protocol-ip](internet-protocol-ip.md)

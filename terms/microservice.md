@@ -2,11 +2,11 @@
 term: Microservice
 slug: microservice
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-190, NIST SP 1800-16B, NIST SP 1800-16C, NIST
-  SP 1800-16D), a set of containers that work together to compose an application.
+summary: A set of containers that work together to compose an application.
+summary_source: NIST CSRC (NIST SP 800-190, NIST SP 1800-16B, NIST SP 1800-16C, NIST
+  SP 1800-16D)
 aliases: []
-related_terms:
-- application
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-190, NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D)
 > "A set of containers that work together to compose an application."
 > Link: https://csrc.nist.gov/glossary/term/microservice
-
-## Related Terms
-- [application](application.md)

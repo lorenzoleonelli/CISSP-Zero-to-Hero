@@ -2,14 +2,13 @@
 term: traceback
 slug: traceback
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), identification of the
-  source of a data packet. (See: masquerade, network weaving.).'
+summary: 'Identification of the source of a data packet. (See: masquerade, network
+  weaving.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - masquerade
 - network-weaving
-- reference
-- identification
 - packet
 review_status: sourced_draft
 review_reasons: []
@@ -26,6 +25,4 @@ sources:
 ## Related Terms
 - [masquerade](masquerade.md)
 - [network-weaving](network-weaving.md)
-- [reference](reference.md)
-- [identification](identification.md)
 - [packet](packet.md)

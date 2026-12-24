@@ -2,8 +2,8 @@
 term: Actual Residual Risk
 slug: actual-residual-risk
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8286), the risk remaining after management has taken
-  action to alter its severity.
+summary: The risk remaining after management has taken action to alter its severity.
+summary_source: NIST CSRC (NISTIR 8286)
 aliases: []
 related_terms: []
 review_status: sourced_draft

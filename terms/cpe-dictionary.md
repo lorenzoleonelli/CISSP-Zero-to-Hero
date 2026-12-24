@@ -2,14 +2,14 @@
 term: CPE Dictionary
 slug: cpe-dictionary
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7697), a repository of identifier CPE names (WFNs in
-  bound form) and associated metadata.
+summary: A repository of identifier CPE names (WFNs in bound form) and associated
+  metadata.
+summary_source: NIST CSRC (NISTIR 7697)
 aliases: []
 related_terms:
 - repository
 - identifier
-- metadata-bound
-- metadata
+- common-platform-enumeration-cpe
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,5 +25,4 @@ sources:
 ## Related Terms
 - [repository](repository.md)
 - [identifier](identifier.md)
-- [metadata-bound](metadata-bound.md)
-- [metadata](metadata.md)
+- [common-platform-enumeration-cpe](common-platform-enumeration-cpe.md)

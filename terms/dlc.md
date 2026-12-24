@@ -2,14 +2,15 @@
 term: DLC
 slug: dlc
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56A Rev. 2), discrete Logarithm Cryptography,
-  which is comprised of both Finite Field Cryptography (FFC) and Elliptic Curve Cryptography
-  (ECC).
-aliases: []
+summary: Discrete Logarithm Cryptography, which is comprised of both Finite Field
+  Cryptography (FFC) and Elliptic Curve Cryptography (ECC).
+summary_source: NIST CSRC (NIST SP 800-56A Rev. 2)
+aliases:
+- Discrete Logarithm Cryptography
 related_terms:
 - discrete-logarithm-cryptography
-- finite-field-cryptography
-- elliptic-curve-cryptography-ecc
+- ffc
+- ecc
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,5 +25,5 @@ sources:
 
 ## Related Terms
 - [discrete-logarithm-cryptography](discrete-logarithm-cryptography.md)
-- [finite-field-cryptography](finite-field-cryptography.md)
-- [elliptic-curve-cryptography-ecc](elliptic-curve-cryptography-ecc.md)
+- [ffc](ffc.md)
+- [ecc](ecc.md)

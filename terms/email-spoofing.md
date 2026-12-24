@@ -2,15 +2,15 @@
 term: Email Spoofing
 slug: email-spoofing
 manual_locked: false
-summary: Per Huntress, email spoofing is a type of cyberattack that targets businesses
-  by using emails with forged sender addresses. Because the recipient trusts the alleged
-  sender, they’re more likely to open the email and click on things like malicious
-  links or attachments.
+summary: Email spoofing is a type of cyberattack that targets businesses by using
+  emails with forged sender addresses. Because the recipient trusts the alleged sender,
+  they’re more likely to open the email and click on things like malicious links or
+  attachments.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - cyberattack
 - targets
-- sender
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,4 +26,3 @@ sources:
 ## Related Terms
 - [cyberattack](cyberattack.md)
 - [targets](targets.md)
-- [sender](sender.md)

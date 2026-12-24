@@ -2,13 +2,12 @@
 term: Cryptojacking
 slug: cryptojacking
 manual_locked: false
-summary: Per CISA, a type of cybercrime that involves the unauthorized use of a target's
-  devices (computers, smartphones, tablets, or even servers) by cybercriminals to
-  mine for cryptocurrency.
+summary: A type of cybercrime that involves the unauthorized use of a target's devices
+  (computers, smartphones, tablets, or even servers) by cybercriminals to mine for
+  cryptocurrency.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- target
-- cybercriminals
 - cryptocurrency
 review_status: sourced_draft
 review_reasons: []
@@ -23,6 +22,4 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [target](target.md)
-- [cybercriminals](cybercriminals.md)
 - [cryptocurrency](cryptocurrency.md)

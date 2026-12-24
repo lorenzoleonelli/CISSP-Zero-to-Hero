@@ -2,12 +2,14 @@
 term: Non-MUD-Capable
 slug: non-mud-capable
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-15B, NIST SP 1800-15C), an IoT device that is
-  not capable of emitting a MUD URL in compliance with the MUD specification.
+summary: An IoT device that is not capable of emitting a MUD URL in compliance with
+  the MUD specification.
+summary_source: NIST CSRC (NIST SP 1800-15B, NIST SP 1800-15C)
 aliases: []
 related_terms:
 - iot-device
-- specification
+- manufacturer-usage-description-mud
+- uniform-resource-locator-url
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +24,5 @@ sources:
 
 ## Related Terms
 - [iot-device](iot-device.md)
-- [specification](specification.md)
+- [manufacturer-usage-description-mud](manufacturer-usage-description-mud.md)
+- [uniform-resource-locator-url](uniform-resource-locator-url.md)

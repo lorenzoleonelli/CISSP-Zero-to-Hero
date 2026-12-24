@@ -2,15 +2,13 @@
 term: assessment objective
 slug: assessment-objective
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-137), a set of determination
-  statements that expresses the desired outcome for the assessment of a security control
-  or control enhancement.
+summary: A set of determination statements that expresses the desired outcome for
+  the assessment of a security control or control enhancement.
+summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-137)
 aliases: []
 related_terms:
-- outcome
 - security-control
 - control-enhancement
-- privacy-control
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -32,7 +30,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/assessment_objective
 
 ## Related Terms
-- [outcome](outcome.md)
 - [security-control](security-control.md)
 - [control-enhancement](control-enhancement.md)
-- [privacy-control](privacy-control.md)

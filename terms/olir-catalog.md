@@ -2,15 +2,14 @@
 term: OLIR Catalog
 slug: olir-catalog
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8204), the Online Informative References (OLIR) Catalog,
-  which provides information about the Informative References submitted to and accepted
-  by NIST.
+summary: The Online Informative References (OLIR) Catalog, which provides information
+  about the Informative References submitted to and accepted by NIST.
+summary_source: NIST CSRC (NISTIR 8204)
 aliases: []
 related_terms:
 - informative-references
-- catalog
-- information
-- olir-program
+- olir
+- national-institute-of-standards-and-technology-nist
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -40,6 +39,5 @@ sources:
 
 ## Related Terms
 - [informative-references](informative-references.md)
-- [catalog](catalog.md)
-- [information](information.md)
-- [olir-program](olir-program.md)
+- [olir](olir.md)
+- [national-institute-of-standards-and-technology-nist](national-institute-of-standards-and-technology-nist.md)

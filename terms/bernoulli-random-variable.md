@@ -2,12 +2,12 @@
 term: Bernoulli Random Variable
 slug: bernoulli-random-variable
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-22 Rev. 1a), a random variable that takes on the
-  value of one with probability p and the value of zero with probability 1-p.
+summary: A random variable that takes on the value of one with probability p and the
+  value of zero with probability 1-p.
+summary_source: NIST CSRC (NIST SP 800-22 Rev. 1a)
 aliases: []
 related_terms:
 - random-variable
-- value
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,3 @@ sources:
 
 ## Related Terms
 - [random-variable](random-variable.md)
-- [value](value.md)

@@ -2,13 +2,12 @@
 term: crypto agility for a communication protocol
 slug: crypto-agility-for-a-communication-protocol
 manual_locked: false
-summary: Per NIST CSRC (NIST CSWP 39-upd1), the ability to maintain interoperability
-  when introducing new cryptographic algorithms and preventing the use of vulnerable
-  algorithms.
+summary: The ability to maintain interoperability when introducing new cryptographic
+  algorithms and preventing the use of vulnerable algorithms.
+summary_source: NIST CSRC (NIST CSWP 39-upd1)
 aliases: []
 related_terms:
 - interoperability
-- cryptographic
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,4 +22,3 @@ sources:
 
 ## Related Terms
 - [interoperability](interoperability.md)
-- [cryptographic](cryptographic.md)

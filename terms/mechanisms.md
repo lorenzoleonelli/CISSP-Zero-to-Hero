@@ -2,18 +2,14 @@
 term: mechanisms
 slug: mechanisms
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-53A Rev. 5), an assessment object that includes
-  specific protection-related items (e.g., hardware, software, or firmware).
+summary: An assessment object that includes specific protection-related items (e.g.,
+  hardware, software, or firmware).
+summary_source: NIST CSRC (NIST SP 800-53A Rev. 5)
 aliases: []
 related_terms:
 - assessment-object
-- specific
-- protection
 - hardware
-- software
 - firmware
-- boundary
-- information-system
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -36,10 +32,5 @@ sources:
 
 ## Related Terms
 - [assessment-object](assessment-object.md)
-- [specific](specific.md)
-- [protection](protection.md)
 - [hardware](hardware.md)
-- [software](software.md)
 - [firmware](firmware.md)
-- [boundary](boundary.md)
-- [information-system](information-system.md)

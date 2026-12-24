@@ -2,16 +2,13 @@
 term: reinforcement learning
 slug: reinforcement-learning
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), a type of machine learning in which a
-  model learns to optimize its behavior according to a reward function by interacting
-  with and receiving feedback from an environment.
+summary: A type of machine learning in which a model learns to optimize its behavior
+  according to a reward function by interacting with and receiving feedback from an
+  environment.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
 - machine-learning
-- model
-- behavior
-- communicate-p-function
-- environment
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,7 +23,3 @@ sources:
 
 ## Related Terms
 - [machine-learning](machine-learning.md)
-- [model](model.md)
-- [behavior](behavior.md)
-- [communicate-p-function](communicate-p-function.md)
-- [environment](environment.md)

@@ -2,20 +2,20 @@
 term: Cryptographic service
 slug: cryptographic-service
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-57 Part 2 Rev.1), a service that provides confidentiality,
-  integrity, source authentication, entity authentication, non-repudiation support,
-  access control and availability (e.g., encryption and decryption, and digital signature
-  generation and verification).
+summary: A service that provides confidentiality, integrity, source authentication,
+  entity authentication, non-repudiation support, access control and availability
+  (e.g., encryption and decryption, and digital signature generation and verification).
+summary_source: NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
 aliases: []
 related_terms:
-- service
 - confidentiality
 - integrity
 - source-authentication
 - entity-authentication
 - non-repudiation
-- support
-- access-control
+- ac
+- availability
+- encryption
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -29,11 +29,11 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_service
 
 ## Related Terms
-- [service](service.md)
 - [confidentiality](confidentiality.md)
 - [integrity](integrity.md)
 - [source-authentication](source-authentication.md)
 - [entity-authentication](entity-authentication.md)
 - [non-repudiation](non-repudiation.md)
-- [support](support.md)
-- [access-control](access-control.md)
+- [ac](ac.md)
+- [availability](availability.md)
+- [encryption](encryption.md)

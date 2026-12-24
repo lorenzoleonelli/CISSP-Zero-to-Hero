@@ -2,7 +2,8 @@
 term: Domain of Use
 slug: domain-of-use
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 6529-A), the intended usage of a format.
+summary: The intended usage of a format
+summary_source: NIST CSRC (NISTIR 6529-A)
 aliases: []
 related_terms: []
 review_status: sourced_draft

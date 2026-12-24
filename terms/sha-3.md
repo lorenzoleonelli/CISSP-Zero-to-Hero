@@ -2,8 +2,10 @@
 term: SHA-3
 slug: sha-3
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-185), secure Hash Algorithm-3.
-aliases: []
+summary: Secure Hash Algorithm-3.
+summary_source: NIST CSRC (NIST SP 800-185)
+aliases:
+- Secure Hash Algorithm 3
 related_terms:
 - secure-hash-algorithm
 review_status: sourced_draft

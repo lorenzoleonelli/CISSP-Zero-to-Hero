@@ -2,16 +2,12 @@
 term: laboratory attack
 slug: laboratory-attack
 manual_locked: false
-summary: Per IETF RFC 4949 (Other / Non-security term), "Use of sophisticated signal
-  recovery equipment in a laboratory environment to recover information from data
-  storage media." [C4009].
+summary: '"Use of sophisticated signal recovery equipment in a laboratory environment
+  to recover information from data storage media." [C4009]'
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases: []
 related_terms:
-- negative-control-security
 - recovery
-- environment
-- information
-- media
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,8 +21,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
 - [recovery](recovery.md)
-- [environment](environment.md)
-- [information](information.md)
-- [media](media.md)

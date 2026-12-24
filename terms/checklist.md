@@ -2,22 +2,13 @@
 term: Checklist
 slug: checklist
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-70 Rev. 4), a document that contains instructions
-  or procedures for configuring an IT product to an operational environment, for verifying
-  that the product has been configured properly, and/or for identifying unauthorized
-  configuration changes to the product. Also referred to as a security configuration
-  checklist, lockdown guide, hardening guide, security guide, security technical implementation
-  guide (STIG), or benchmark.
+summary: A document that contains instructions or procedures for configuring an IT
+  product to an operational environment, for verifying that the product has been configured
+  properly, and/or for identifying unauthorized configuration changes to the product.
+summary_source: NIST CSRC (NIST SP 800-70 Rev. 4)
 aliases: []
 related_terms:
-- product
 - operational-environment
-- negative-control-security
-- hardening
-- implementation
-- benchmark
-- collection
-- backup
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -39,11 +30,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/checklist
 
 ## Related Terms
-- [product](product.md)
 - [operational-environment](operational-environment.md)
-- [negative-control-security](negative-control-security.md)
-- [hardening](hardening.md)
-- [implementation](implementation.md)
-- [benchmark](benchmark.md)
-- [collection](collection.md)
-- [backup](backup.md)

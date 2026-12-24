@@ -2,16 +2,15 @@
 term: Final Checklist
 slug: final-checklist
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-70 Rev. 4), a checklist that has completed public
-  review, has had all issues addressed by the checklist developer and NIST, and has
-  been approved by NIST for listing on the repository.
+summary: A checklist that has completed public review, has had all issues addressed
+  by the checklist developer and NIST, and has been approved by NIST for listing on
+  the repository.
+summary_source: NIST CSRC (NIST SP 800-70 Rev. 4)
 aliases: []
 related_terms:
-- checklist
-- public
 - checklist-developer
-- approved
 - repository
+- national-institute-of-standards-and-technology-nist
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -33,8 +32,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/final_checklist
 
 ## Related Terms
-- [checklist](checklist.md)
-- [public](public.md)
 - [checklist-developer](checklist-developer.md)
-- [approved](approved.md)
 - [repository](repository.md)
+- [national-institute-of-standards-and-technology-nist](national-institute-of-standards-and-technology-nist.md)

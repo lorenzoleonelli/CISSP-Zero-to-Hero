@@ -2,21 +2,12 @@
 term: Blocklist
 slug: blocklist
 manual_locked: false
-summary: Per CISA, a list of entities that are blocked or denied privileges or access.
-  Opposite of Allowlist. Per NIST CSRC (NIST SP 800-63-4), a documented list of specific
-  elements that are blocked, per policy decision. This concept has historically been
-  known as a “blacklist.”. Per Huntress, a blocklist is a security mechanism that
-  blocks or prohibits the execution of programs on a known malicious list. It’s also
-  a firewall list created to block IPs with malicious reputations.
+summary: A list of entities that are blocked or denied privileges or access. Opposite
+  of Allowlist
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- access
 - allowlist
-- specific
-- policy
-- security-mechanism
-- firewall
-- block
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -45,10 +36,4 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [access](access.md)
 - [allowlist](allowlist.md)
-- [specific](specific.md)
-- [policy](policy.md)
-- [security-mechanism](security-mechanism.md)
-- [firewall](firewall.md)
-- [block](block.md)

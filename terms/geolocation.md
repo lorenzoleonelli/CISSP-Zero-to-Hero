@@ -2,11 +2,11 @@
 term: Geolocation
 slug: geolocation
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-19B), determining the approximate physical location
-  of an object, such as a cloud computing server.
+summary: Determining the approximate physical location of an object, such as a cloud
+  computing server.
+summary_source: NIST CSRC (NIST SP 1800-19B)
 aliases: []
 related_terms:
-- object
 - cloud-computing
 - server
 review_status: sourced_draft
@@ -22,6 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/geolocation
 
 ## Related Terms
-- [object](object.md)
 - [cloud-computing](cloud-computing.md)
 - [server](server.md)

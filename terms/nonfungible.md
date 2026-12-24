@@ -2,11 +2,11 @@
 term: Nonfungible
 slug: nonfungible
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8301), refers to something that is uniquely identifiable
-  (i.e., not replaceable or interchangeable).
+summary: Refers to something that is uniquely identifiable (i.e., not replaceable
+  or interchangeable).
+summary_source: NIST CSRC (NISTIR 8301)
 aliases: []
-related_terms:
-- interchangeable
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8301)
 > "Refers to something that is uniquely identifiable (i.e., not replaceable or interchangeable)."
 > Link: https://csrc.nist.gov/glossary/term/nonfungible
-
-## Related Terms
-- [interchangeable](interchangeable.md)

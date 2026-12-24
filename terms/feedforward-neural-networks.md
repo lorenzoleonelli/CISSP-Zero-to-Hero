@@ -2,8 +2,9 @@
 term: feedforward neural networks
 slug: feedforward-neural-networks
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), artificial neural networks in which the
-  connections between nodes is from one layer to the next and do not form a cycle.
+summary: Artificial neural networks in which the connections between nodes is from
+  one layer to the next and do not form a cycle.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms: []
 review_status: sourced_draft

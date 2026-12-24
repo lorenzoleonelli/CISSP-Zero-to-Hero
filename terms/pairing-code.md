@@ -2,15 +2,14 @@
 term: pairing code
 slug: pairing-code
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-73pt1-5), an 8-digit code used to establish a
-  relationship between the PIV Card and a device for the purpose of creating the virtual
-  contact interface after secure messaging has been established.
+summary: An 8-digit code used to establish a relationship between the PIV Card and
+  a device for the purpose of creating the virtual contact interface after secure
+  messaging has been established.
+summary_source: NIST CSRC (NIST SP 800-73pt1-5)
 aliases: []
 related_terms:
-- relationship
 - piv-card
-- device
-- interface
+- derived-personal-identity-verification-piv
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +23,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/pairing_code
 
 ## Related Terms
-- [relationship](relationship.md)
 - [piv-card](piv-card.md)
-- [device](device.md)
-- [interface](interface.md)
+- [derived-personal-identity-verification-piv](derived-personal-identity-verification-piv.md)

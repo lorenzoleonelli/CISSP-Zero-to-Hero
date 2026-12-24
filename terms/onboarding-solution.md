@@ -2,16 +2,13 @@
 term: onboarding solution
 slug: onboarding-solution
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8350), a product/technology/service combination that
-  an organization will deploy to onboard devices to its network. The solution usually
-  requires the support of people and processes throughout its lifecycle in alignment
-  with the organization's policies.
+summary: A product/technology/service combination that an organization will deploy
+  to onboard devices to its network. The solution usually requires the support of
+  people and processes throughout its lifecycle in alignment with the organization's
+  policies.
+summary_source: NIST CSRC (NIST IR 8350)
 aliases: []
-related_terms:
-- product
-- service
-- network
-- support
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,9 +20,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST IR 8350)
 > "A product/technology/service combination that an organization will deploy to onboard devices to its network. The solution usually requires the support of people and processes throughout its lifecycle in alignment with the organization's policies."
 > Link: https://csrc.nist.gov/glossary/term/onboarding_solution
-
-## Related Terms
-- [product](product.md)
-- [service](service.md)
-- [network](network.md)
-- [support](support.md)

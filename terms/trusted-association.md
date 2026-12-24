@@ -2,17 +2,14 @@
 term: Trusted association
 slug: trusted-association
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56A Rev. 2, NIST SP 800-56B Rev. 2, NIST SP 800-56B
-  Rev. 1), assurance of the integrity of an asserted relationship between items of
-  information that may be provided by cryptographic or non-cryptographic (e.g., physical)
-  means. Also see Binding.
+summary: Assurance of the integrity of an asserted relationship between items of information
+  that may be provided by cryptographic or non-cryptographic (e.g., physical) means.
+  Also see Binding.
+summary_source: NIST CSRC (NIST SP 800-56A Rev. 2, NIST SP 800-56B Rev. 2, NIST SP
+  800-56B Rev. 1)
 aliases: []
 related_terms:
-- assurance
 - integrity
-- relationship
-- information
-- cryptographic
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,8 +24,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/trusted_association
 
 ## Related Terms
-- [assurance](assurance.md)
 - [integrity](integrity.md)
-- [relationship](relationship.md)
-- [information](information.md)
-- [cryptographic](cryptographic.md)

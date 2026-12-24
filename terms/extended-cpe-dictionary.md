@@ -2,12 +2,14 @@
 term: Extended CPE Dictionary
 slug: extended-cpe-dictionary
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7697), a dictionary that an organization may create
-  to house identifier names not found in the Official CPE Dictionary.
+summary: A dictionary that an organization may create to house identifier names not
+  found in the Official CPE Dictionary.
+summary_source: NIST CSRC (NISTIR 7697)
 aliases: []
 related_terms:
 - identifier
 - official-cpe-dictionary
+- common-platform-enumeration-cpe
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,3 +25,4 @@ sources:
 ## Related Terms
 - [identifier](identifier.md)
 - [official-cpe-dictionary](official-cpe-dictionary.md)
+- [common-platform-enumeration-cpe](common-platform-enumeration-cpe.md)

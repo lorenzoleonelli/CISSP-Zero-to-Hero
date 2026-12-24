@@ -2,8 +2,8 @@
 term: <em>PRF(s, x)</em>
 slug: em-prf-s-x-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-108, NIST SP 800-108r1), a pseudorandom function
-  with seed <i>s</i> and input data <i>x</i>.
+summary: A pseudorandom function with seed <i>s</i> and input data <i>x</i>.
+summary_source: NIST CSRC (NIST SP 800-108, NIST SP 800-108r1)
 aliases: []
 related_terms:
 - prf

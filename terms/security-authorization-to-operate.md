@@ -2,21 +2,18 @@
 term: security authorization (to operate)
 slug: security-authorization-to-operate
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015), the official management decision given by
-  a senior organizational official to authorize operation of an information system
-  and to explicitly accept the risk to organizational operations (including mission,
-  functions, image, or reputation), organizational assets, individuals, other organizations,
-  and the Nation based on the implementation of an agreed-upon set of security controls.
-aliases: []
+summary: The official management decision given by a senior organizational official
+  to authorize operation of an information system and to explicitly accept the risk
+  to organizational operations (including mission, functions, image, or reputation),
+  organizational assets, individuals, other organizations, and the Nation based…
+summary_source: NIST CSRC (CNSSI 4009-2015)
+aliases:
+- Authorization (to operate)
+- authorization to operate
 related_terms:
 - authorize
-- operation
 - information-system
 - mission
-- image
-- individuals
-- implementation
-- security-controls
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -61,10 +58,5 @@ sources:
 
 ## Related Terms
 - [authorize](authorize.md)
-- [operation](operation.md)
 - [information-system](information-system.md)
 - [mission](mission.md)
-- [image](image.md)
-- [individuals](individuals.md)
-- [implementation](implementation.md)
-- [security-controls](security-controls.md)

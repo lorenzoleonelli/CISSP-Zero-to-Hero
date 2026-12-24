@@ -2,12 +2,11 @@
 term: Assurance of domain parameter validity
 slug: assurance-of-domain-parameter-validity
 manual_locked: false
-summary: Per NIST CSRC (FIPS 186-5), confidence that the domain parameters are arithmetically
-  correct.
+summary: Confidence that the domain parameters are arithmetically correct.
+summary_source: NIST CSRC (FIPS 186-5)
 aliases: []
 related_terms:
 - domain
-- assurance
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -30,4 +29,3 @@ sources:
 
 ## Related Terms
 - [domain](domain.md)
-- [assurance](assurance.md)

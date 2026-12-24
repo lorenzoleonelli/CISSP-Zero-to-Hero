@@ -2,11 +2,10 @@
 term: SCAP data stream
 slug: scap-data-stream
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2), a specific
-  instantiation of SCAP content.
+summary: A specific instantiation of SCAP content.
+summary_source: NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2)
 aliases: []
 related_terms:
-- specific
 - scap-content
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/scap_data_stream
 
 ## Related Terms
-- [specific](specific.md)
 - [scap-content](scap-content.md)

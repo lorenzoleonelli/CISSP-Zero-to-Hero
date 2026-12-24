@@ -2,11 +2,11 @@
 term: process
 slug: process
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160v1r1), set of interrelated or interacting activities
-  that use inputs to deliver an intended result.
+summary: Set of interrelated or interacting activities that use inputs to deliver
+  an intended result.
+summary_source: NIST CSRC (NIST SP 800-160v1r1)
 aliases: []
-related_terms:
-- activities
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -40,6 +40,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
 > "Set of interrelated or interacting activities which transforms inputs into outputs. A program in execution."
 > Link: https://csrc.nist.gov/glossary/term/process
-
-## Related Terms
-- [activities](activities.md)

@@ -2,8 +2,9 @@
 term: Privacy Risk Management
 slug: privacy-risk-management
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-18r2), a cross-organizational set of processes
-  for identifying, assessing, and responding to privacy risks.
+summary: A cross-organizational set of processes for identifying, assessing, and responding
+  to privacy risks.
+summary_source: NIST CSRC (NIST SP 800-18r2)
 aliases: []
 related_terms:
 - privacy

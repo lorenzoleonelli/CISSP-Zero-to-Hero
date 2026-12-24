@@ -2,15 +2,14 @@
 term: Compatible security domains
 slug: compatible-security-domains
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), two Security Domains are compatible if they
-  can exchange a key and its metadata without violating (or altering) either domain’s
-  FCKMS security policy.
+summary: Two Security Domains are compatible if they can exchange a key and its metadata
+  without violating (or altering) either domain’s FCKMS security policy.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
-- negative-control-security
-- metadata
 - domain
 - fckms-security-policy
+- fckms
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +23,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/compatible_security_domains
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
-- [metadata](metadata.md)
 - [domain](domain.md)
 - [fckms-security-policy](fckms-security-policy.md)
+- [fckms](fckms.md)

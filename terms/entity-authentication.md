@@ -2,18 +2,12 @@
 term: Entity authentication
 slug: entity-authentication
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-57 Part 2 Rev.1), the process of providing assurance
-  about the identity of an entity interacting with a system (e.g., to access a resource).
-  Also see Source authentication.
+summary: The process of providing assurance about the identity of an entity interacting
+  with a system (e.g., to access a resource). Also see Source authentication.
+summary_source: NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
 aliases: []
 related_terms:
-- process
-- assurance
 - identity
-- entity
-- backup
-- access
-- resource
 - source-authentication
 review_status: needs_review
 review_reasons:
@@ -43,11 +37,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/entity_authentication
 
 ## Related Terms
-- [process](process.md)
-- [assurance](assurance.md)
 - [identity](identity.md)
-- [entity](entity.md)
-- [backup](backup.md)
-- [access](access.md)
-- [resource](resource.md)
 - [source-authentication](source-authentication.md)

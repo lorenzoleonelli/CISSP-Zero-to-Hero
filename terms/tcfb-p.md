@@ -2,7 +2,8 @@
 term: TCFB-P
 slug: tcfb-p
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-20), tEA Cipher Feedback Mode of Operation - Pipelined.
+summary: TEA Cipher Feedback Mode of Operation - Pipelined
+summary_source: NIST CSRC (NIST SP 800-20)
 aliases: []
 related_terms:
 - cfb

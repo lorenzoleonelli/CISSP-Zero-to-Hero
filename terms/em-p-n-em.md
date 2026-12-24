@@ -2,11 +2,10 @@
 term: <em>P*n</em>
 slug: em-p-n-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38A), the last block of the plaintext, which may
-  be a partial block.
+summary: The last block of the plaintext, which may be a partial block.
+summary_source: NIST CSRC (NIST SP 800-38A)
 aliases: []
 related_terms:
-- block
 - plaintext
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/p_star_n
 
 ## Related Terms
-- [block](block.md)
 - [plaintext](plaintext.md)

@@ -2,11 +2,11 @@
 term: controls
 slug: controls
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4), policies, procedures, guidelines, practices,
-  or organizational structures that manage security, privacy, and other risks.
+summary: Policies, procedures, guidelines, practices, or organizational structures
+  that manage security, privacy, and other risks.
+summary_source: NIST CSRC (NIST SP 800-63-4)
 aliases: []
 related_terms:
-- negative-control-security
 - privacy
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/controls
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
 - [privacy](privacy.md)

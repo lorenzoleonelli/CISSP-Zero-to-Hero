@@ -2,17 +2,13 @@
 term: block cipher mode of operation
 slug: block-cipher-mode-of-operation
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-55v1), the value of the random sample that occurs
-  with the greatest frequency. This value is not necessarily unique.
-aliases: []
+summary: The value of the random sample that occurs with the greatest frequency. This
+  value is not necessarily unique.
+summary_source: NIST CSRC (NIST SP 800-55v1)
+aliases:
+- mode
 related_terms:
-- value
 - random
-- frequency
-- algorithm
-- cryptographic
-- transformation
-- block-cipher
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -41,10 +37,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/block_cipher_mode_of_operation
 
 ## Related Terms
-- [value](value.md)
 - [random](random.md)
-- [frequency](frequency.md)
-- [algorithm](algorithm.md)
-- [cryptographic](cryptographic.md)
-- [transformation](transformation.md)
-- [block-cipher](block-cipher.md)

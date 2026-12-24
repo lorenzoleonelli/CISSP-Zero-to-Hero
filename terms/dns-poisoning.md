@@ -2,16 +2,15 @@
 term: DNS Poisoning
 slug: dns-poisoning
 manual_locked: false
-summary: Per Huntress, dNS poisoning, also known as DNS spoofing or DNS cache poisoning,
-  involves injecting fake data into a DNS resolver's cache. This attack leads users
-  to malicious websites instead of their intended destination.
+summary: DNS poisoning, also known as DNS spoofing or DNS cache poisoning, involves
+  injecting fake data into a DNS resolver's cache. This attack leads users to malicious
+  websites instead of their intended destination.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - spoofing
 - cache-poisoning
-- resolver
-- cache
-- attack
+- domain-name-system-dns
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,6 +26,4 @@ sources:
 ## Related Terms
 - [spoofing](spoofing.md)
 - [cache-poisoning](cache-poisoning.md)
-- [resolver](resolver.md)
-- [cache](cache.md)
-- [attack](attack.md)
+- [domain-name-system-dns](domain-name-system-dns.md)

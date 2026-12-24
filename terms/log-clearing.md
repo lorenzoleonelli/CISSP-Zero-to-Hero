@@ -2,8 +2,8 @@
 term: Log Clearing
 slug: log-clearing
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-92), removing all entries from a log that precede
-  a certain date and time.
+summary: Removing all entries from a log that precede a certain date and time.
+summary_source: NIST CSRC (NIST SP 800-92)
 aliases: []
 related_terms: []
 review_status: sourced_draft

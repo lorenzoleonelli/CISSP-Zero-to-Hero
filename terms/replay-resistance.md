@@ -2,19 +2,12 @@
 term: replay resistance
 slug: replay-resistance
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4), the property of an authentication process
-  to resist replay attacks, typically by the use of an authenticator output that is
-  only valid for a specific authentication.
+summary: The property of an authentication process to resist replay attacks, typically
+  by the use of an authenticator output that is only valid for a specific authentication.
+summary_source: NIST CSRC (NIST SP 800-63-4)
 aliases: []
 related_terms:
 - authentication
-- process
-- specific
-- protection
-- capture
-- access-control
-- information
-- intent
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -45,10 +38,3 @@ sources:
 
 ## Related Terms
 - [authentication](authentication.md)
-- [process](process.md)
-- [specific](specific.md)
-- [protection](protection.md)
-- [capture](capture.md)
-- [access-control](access-control.md)
-- [information](information.md)
-- [intent](intent.md)

@@ -2,12 +2,10 @@
 term: NLSP
 slug: nlsp
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), see: Network Layer Security
-  Protocol.'
+summary: Reference entry for NLSP.
+summary_source: ''
 aliases: []
-related_terms:
-- network-layer-security
-- protocol
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +17,3 @@ sources:
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
 > "See: Network Layer Security Protocol"
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [network-layer-security](network-layer-security.md)
-- [protocol](protocol.md)

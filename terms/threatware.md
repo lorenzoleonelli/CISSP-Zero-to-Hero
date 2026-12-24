@@ -2,11 +2,11 @@
 term: Threatware
 slug: threatware
 manual_locked: false
-summary: Per CISA, a general term encompassing all types of malicious software on
-  computers and electronic devices.
+summary: A general term encompassing all types of malicious software on computers
+  and electronic devices.
+summary_source: CISA Glossary
 aliases: []
-related_terms:
-- software
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +18,3 @@ sources:
 ### CISA — CISA Glossary
 > "A general term encompassing all types of malicious software on computers and electronic devices."
 > Link: https://www.cisa.gov/
-
-## Related Terms
-- [software](software.md)

@@ -2,21 +2,18 @@
 term: privacy compromise
 slug: privacy-compromise
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), in the AML context, the unauthorized
-  access of restricted or pro­prietary information that is part of an AI system, including
-  information about a model’s training data, weights or architecture; or sensitive
-  information that the model accesses such as the knowledge base of a GenAI retrieval-augmented
-  generation (RAG) application.
+summary: In the AML context, the unauthorized access of restricted or pro­prietary
+  information that is part of an AI system, including information about a model’s
+  training data, weights or architecture; or sensitive information that the model
+  accesses such as the knowledge base of a GenAI retrieval-augmented generation (RAG)…
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
-- context
 - unauthorized-access
-- information
-- backup
-- model
-- training
 - architecture
 - sensitive-information
+- rag
+- adversarial-machine-learning
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,11 +27,8 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/privacy_compromise
 
 ## Related Terms
-- [context](context.md)
 - [unauthorized-access](unauthorized-access.md)
-- [information](information.md)
-- [backup](backup.md)
-- [model](model.md)
-- [training](training.md)
 - [architecture](architecture.md)
 - [sensitive-information](sensitive-information.md)
+- [rag](rag.md)
+- [adversarial-machine-learning](adversarial-machine-learning.md)

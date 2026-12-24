@@ -2,15 +2,16 @@
 term: apply cryptographic protection
 slug: apply-cryptographic-protection
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-131A Rev.2), depending on the algorithm, to encrypt
-  or sign data, generate a hash function or Message Authentication Code (MAC), or
-  establish keys (including wrapping and deriving keys).
+summary: Depending on the algorithm, to encrypt or sign data, generate a hash function
+  or Message Authentication Code (MAC), or establish keys (including wrapping and
+  deriving keys).
+summary_source: NIST CSRC (NIST SP 800-131A Rev.2)
 aliases: []
 related_terms:
 - algorithm
 - encrypt
-- hash-function
-- message-authentication-code-mac
+- cryptographic-hash-function
+- mandatory-access-control-mac
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,5 +27,5 @@ sources:
 ## Related Terms
 - [algorithm](algorithm.md)
 - [encrypt](encrypt.md)
-- [hash-function](hash-function.md)
-- [message-authentication-code-mac](message-authentication-code-mac.md)
+- [cryptographic-hash-function](cryptographic-hash-function.md)
+- [mandatory-access-control-mac](mandatory-access-control-mac.md)

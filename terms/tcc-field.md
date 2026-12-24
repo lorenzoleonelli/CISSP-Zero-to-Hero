@@ -2,12 +2,11 @@
 term: TCC field
 slug: tcc-field
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), see: Transmission Control
-  Code field.'
+summary: Reference entry for TCC field.
+summary_source: ''
 aliases: []
 related_terms:
-- reference
-- transmission
+- transparency-consent-control-tcc
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,5 +20,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [reference](reference.md)
-- [transmission](transmission.md)
+- [transparency-consent-control-tcc](transparency-consent-control-tcc.md)

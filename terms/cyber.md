@@ -2,12 +2,10 @@
 term: Cyber
 slug: cyber
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8074 Vol. 2), refers to both information and communications
-  networks.
+summary: refers to both information and communications networks.
+summary_source: NIST CSRC (NISTIR 8074 Vol. 2)
 aliases: []
-related_terms:
-- information
-- communications
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8074 Vol. 2)
 > "refers to both information and communications networks."
 > Link: https://csrc.nist.gov/glossary/term/cyber
-
-## Related Terms
-- [information](information.md)
-- [communications](communications.md)

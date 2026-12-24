@@ -2,16 +2,13 @@
 term: economy of alternatives
 slug: economy-of-alternatives
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), the principle that
-  a security mechanism should be designed to minimize the number of alternative ways
-  of achieving a service. (Compare: economy of mechanism.).'
+summary: 'The principle that a security mechanism should be designed to minimize the
+  number of alternative ways of achieving a service. (Compare: economy of mechanism.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - economy-of-mechanism
-- reference
-- security-mechanism
-- hypothesis-alternative
-- service
+- mechanism
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,7 +23,4 @@ sources:
 
 ## Related Terms
 - [economy-of-mechanism](economy-of-mechanism.md)
-- [reference](reference.md)
-- [security-mechanism](security-mechanism.md)
-- [hypothesis-alternative](hypothesis-alternative.md)
-- [service](service.md)
+- [mechanism](mechanism.md)

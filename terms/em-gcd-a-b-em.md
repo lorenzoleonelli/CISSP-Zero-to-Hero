@@ -2,8 +2,9 @@
 term: <em>GCD(a, b)</em>
 slug: em-gcd-a-b-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1), greatest
-  Common Divisor of two positive integers a and b. For example, GCD(12, 16) = 4.
+summary: Greatest Common Divisor of two positive integers a and b. For example, GCD(12,
+  16) = 4.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
 aliases: []
 related_terms:
 - greatest-common-divisor

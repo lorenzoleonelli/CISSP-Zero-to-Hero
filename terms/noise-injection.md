@@ -2,12 +2,12 @@
 term: noise injection
 slug: noise-injection
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-188), a de-identification technique that modifies
-  a dataset by adding random values to the values of a selected attribute.
-aliases: []
+summary: A de-identification technique that modifies a dataset by adding random values
+  to the values of a selected attribute.
+summary_source: NIST CSRC (NIST SP 800-188)
+aliases:
+- noise addition
 related_terms:
-- identification
-- technique
 - random
 - attribute
 review_status: sourced_draft
@@ -23,7 +23,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/noise_injection
 
 ## Related Terms
-- [identification](identification.md)
-- [technique](technique.md)
 - [random](random.md)
 - [attribute](attribute.md)

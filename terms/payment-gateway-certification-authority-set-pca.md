@@ -2,20 +2,19 @@
 term: payment gateway certification authority (SET PCA)
 slug: payment-gateway-certification-authority-set-pca
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Other / Non-security term), /SET/ A CA that issues digital
-  certificates to payment gateways and is operated on behalf of a payment card brand,
-  an acquirer, or another party according to brand rules. A SET PCA issues a CRL for
-  compromised payment gateway certificates. [SET2] (See: PCA.).'
+summary: '/SET/ A CA that issues digital certificates to payment gateways and is operated
+  on behalf of a payment card brand, an acquirer, or another party according to brand
+  rules. A SET PCA issues a CRL for compromised payment gateway certificates. [SET2]
+  (See: PCA.)'
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases: []
 related_terms:
 - pca
-- negative-control-security
 - payment-card
-- brand
 - acquirer
-- party
-- metadata-compromised
 - payment-gateway
+- fortezza-trademark
+- certificate-revocation-list-crl
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,10 +29,8 @@ sources:
 
 ## Related Terms
 - [pca](pca.md)
-- [negative-control-security](negative-control-security.md)
 - [payment-card](payment-card.md)
-- [brand](brand.md)
 - [acquirer](acquirer.md)
-- [party](party.md)
-- [metadata-compromised](metadata-compromised.md)
 - [payment-gateway](payment-gateway.md)
+- [fortezza-trademark](fortezza-trademark.md)
+- [certificate-revocation-list-crl](certificate-revocation-list-crl.md)

@@ -2,19 +2,14 @@
 term: First responder
 slug: first-responder
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8006), a person who provides a rapid initial response
-  to any IT incident or event that may require further investigation. Examples of
-  such events include security threats, cyber-attacks and other illegal activities.
+summary: A person who provides a rapid initial response to any IT incident or event
+  that may require further investigation. Examples of such events include security
+  threats, cyber-attacks and other illegal activities.
+summary_source: NIST CSRC (NISTIR 8006)
 aliases: []
 related_terms:
-- person
-- response
-- incident
-- event
+- computer-security-incident
 - investigation
-- negative-control-security
-- cyber
-- activities
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,11 +23,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/first_responder
 
 ## Related Terms
-- [person](person.md)
-- [response](response.md)
-- [incident](incident.md)
-- [event](event.md)
+- [computer-security-incident](computer-security-incident.md)
 - [investigation](investigation.md)
-- [negative-control-security](negative-control-security.md)
-- [cyber](cyber.md)
-- [activities](activities.md)

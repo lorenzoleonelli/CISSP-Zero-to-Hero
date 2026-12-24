@@ -2,16 +2,15 @@
 term: Metadata (implicit)
 slug: metadata-implicit
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), information about a cryptographic key that
-  may be inferred (i.e., by context), but is not explicitly recorded, managed, or
-  protected by the CKMS.
+summary: Information about a cryptographic key that may be inferred (i.e., by context),
+  but is not explicitly recorded, managed, or protected by the CKMS.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases:
 - Metadata
 - implicit
 related_terms:
-- information
 - cryptographic-key
-- context
+- ckms
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,6 +24,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/metadata_implicit
 
 ## Related Terms
-- [information](information.md)
 - [cryptographic-key](cryptographic-key.md)
-- [context](context.md)
+- [ckms](ckms.md)

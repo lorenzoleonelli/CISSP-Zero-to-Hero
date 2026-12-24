@@ -2,13 +2,13 @@
 term: human error
 slug: human-error
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), /threat action/ See:
-  secondary definitions under "corruption", "exposure", and "incapacitation".'
+summary: '/threat action/ See: secondary definitions under "corruption", "exposure",
+  and "incapacitation".'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - exposure
 - incapacitation
-- reference
 - threat-action
 - corruption
 review_status: sourced_draft
@@ -26,6 +26,5 @@ sources:
 ## Related Terms
 - [exposure](exposure.md)
 - [incapacitation](incapacitation.md)
-- [reference](reference.md)
 - [threat-action](threat-action.md)
 - [corruption](corruption.md)

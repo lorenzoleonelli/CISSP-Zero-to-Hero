@@ -2,13 +2,13 @@
 term: NLP
 slug: nlp
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-162), statements governing management and access
-  of enterprise objects. NLPs are human expressions that can be translated to machine-enforceable
-  access control policies.
-aliases: []
+summary: Statements governing management and access of enterprise objects. NLPs are
+  human expressions that can be translated to machine-enforceable access control policies.
+summary_source: NIST CSRC (NIST SP 800-162)
+aliases:
+- natural language policy
 related_terms:
-- access
-- access-control
+- ac
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,5 +22,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/nlp
 
 ## Related Terms
-- [access](access.md)
-- [access-control](access-control.md)
+- [ac](ac.md)

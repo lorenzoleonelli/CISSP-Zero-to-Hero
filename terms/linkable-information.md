@@ -2,13 +2,11 @@
 term: linkable information
 slug: linkable-information
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-122), information about or related to an individual
-  for which there is a possibility of logical association with other information about
-  the individual.
+summary: Information about or related to an individual for which there is a possibility
+  of logical association with other information about the individual.
+summary_source: NIST CSRC (NIST SP 800-122)
 aliases: []
 related_terms:
-- information
-- individual
 - association
 review_status: needs_review
 review_reasons:
@@ -31,6 +29,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/linkable_information
 
 ## Related Terms
-- [information](information.md)
-- [individual](individual.md)
 - [association](association.md)

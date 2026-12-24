@@ -2,22 +2,17 @@
 term: privacy posture
 slug: privacy-posture
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-37 Rev. 2), the privacy posture represents the
-  status of the information systems and information resources (e.g., personnel, equipment,
-  funds, and information technology) within an organization based on information assurance
-  resources (e.g., people, hardware, software, policies, procedures) and the capabilities
-  in place to comply with applicable privacy requirements and manage privacy risks
-  and to react as the situation changes.
+summary: The privacy posture represents the status of the information systems and
+  information resources (e.g., personnel, equipment, funds, and information technology)
+  within an organization based on information assurance resources (e.g., people, hardware,
+  software, policies, procedures) and the capabilities in place to comply…
+summary_source: NIST CSRC (NIST SP 800-37 Rev. 2)
 aliases: []
 related_terms:
-- information
 - information-resources
 - information-technology
-- information-assurance
+- information-assurance-ia
 - hardware
-- software
-- privacy-requirements
-- privacy
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -31,11 +26,7 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/privacy_posture
 
 ## Related Terms
-- [information](information.md)
 - [information-resources](information-resources.md)
 - [information-technology](information-technology.md)
-- [information-assurance](information-assurance.md)
+- [information-assurance-ia](information-assurance-ia.md)
 - [hardware](hardware.md)
-- [software](software.md)
-- [privacy-requirements](privacy-requirements.md)
-- [privacy](privacy.md)

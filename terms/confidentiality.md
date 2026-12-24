@@ -2,21 +2,12 @@
 term: Confidentiality
 slug: confidentiality
 manual_locked: false
-summary: 'Per SANS, confidentiality is the need to ensure that information is disclosed
-  only to those who are authorized to view it. Per CISA, a property that information
-  is not disclosed to users, processes, or devices unless they have been authorized
-  to access the information. Preserving authorized restrictions on information access
-  and disclosure, including means for protecting personal privacy and proprietary
-  information. Per IETF RFC 4949, see: data confidentiality.'
+summary: Confidentiality is the need to ensure that information is disclosed only
+  to those who are authorized to view it.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - data-confidentiality
-- information
-- authorized
-- access
-- disclosure
-- privacy
-- proprietary-information
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -46,9 +37,3 @@ sources:
 
 ## Related Terms
 - [data-confidentiality](data-confidentiality.md)
-- [information](information.md)
-- [authorized](authorized.md)
-- [access](access.md)
-- [disclosure](disclosure.md)
-- [privacy](privacy.md)
-- [proprietary-information](proprietary-information.md)

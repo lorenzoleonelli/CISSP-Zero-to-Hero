@@ -2,20 +2,15 @@
 term: digital identity
 slug: digital-identity
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-186), unique group element&nbsp;<span class="math-tex">\(0\)</span><em>&nbsp;</em>for
+summary: Unique group element&nbsp;<span class="math-tex">\(0\)</span><em>&nbsp;</em>for
   which&nbsp;<span class="math-tex">\(x+0=x\)</span>&nbsp;for each group element&nbsp;<span
   class="math-tex">\(x\)</span>, relative to the binary group operator&nbsp;<span
   class="math-tex">\(+\)</span>.
-aliases: []
+summary_source: NIST CSRC (NIST SP 800-186)
+aliases:
+- identity
 related_terms:
-- group
-- element
-- accuracy
 - operator
-- subject
-- transaction
-- context
-- service
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -65,11 +60,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/digital_identity
 
 ## Related Terms
-- [group](group.md)
-- [element](element.md)
-- [accuracy](accuracy.md)
 - [operator](operator.md)
-- [subject](subject.md)
-- [transaction](transaction.md)
-- [context](context.md)
-- [service](service.md)

@@ -2,15 +2,12 @@
 term: security environment
 slug: security-environment
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), the set of external
-  entities, procedures, and conditions that affect secure development, operation,
-  and maintenance of a system. (See: "first law" under "Courtney''s laws".).'
+summary: 'The set of external entities, procedures, and conditions that affect secure
+  development, operation, and maintenance of a system. (See: "first law" under "Courtney''s
+  laws".)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
-- reference
-- operation
-- backup
-- first
 - courtney-s-laws
 review_status: sourced_draft
 review_reasons: []
@@ -25,8 +22,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [reference](reference.md)
-- [operation](operation.md)
-- [backup](backup.md)
-- [first](first.md)
 - [courtney-s-laws](courtney-s-laws.md)

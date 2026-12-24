@@ -2,15 +2,14 @@
 term: activation data
 slug: activation-data
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), secret data, other than keys,
-  that is required to access a cryptographic module. (See: CIK. Compare: initialization
-  value.).'
+summary: 'Secret data, other than keys, that is required to access a cryptographic
+  module. (See: CIK. Compare: initialization value.)'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - cik
 - initialization-value-iv
 - secret
-- access
 - cryptographic-module
 review_status: sourced_draft
 review_reasons: []
@@ -28,5 +27,4 @@ sources:
 - [cik](cik.md)
 - [initialization-value-iv](initialization-value-iv.md)
 - [secret](secret.md)
-- [access](access.md)
 - [cryptographic-module](cryptographic-module.md)

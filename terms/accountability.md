@@ -2,27 +2,12 @@
 term: accountability
 slug: accountability
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2022), property that ensures that the actions
-  of an entity may be traced uniquely to the entity. Per IETF RFC 4949 (Informational
-  / Cross-reference), the property of a system or system resource that ensures that
-  the actions of a system entity may be traced uniquely to that entity, which can
-  then be held responsible for its actions. [Huff] (See: audit service.) Tutorial:
-  Accountability (a.k.a. individual accountability) typically requires a system ability
-  to positively associate the identity of a user with the time, method, and mode of
-  the user''s access to the system. This ability supports detection and subsequent
-  investigation of security breaches. Individual persons who are system users are
-  held accountable for their actions after being notified of the rules of behavior
-  for using the system and the penalties associated with violating those rules.'
+summary: Property that ensures that the actions of an entity may be traced uniquely
+  to the entity.
+summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases: []
 related_terms:
 - audit-service
-- entity
-- reference
-- backup
-- system-resource
-- system-entity
-- individual-accountability
-- identity
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -111,15 +96,10 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/accountability
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "The property of a system or system resource that ensures that the actions of a system entity may be traced uniquely to that entity, which can then be held responsible for its actions. [Huff] (See: audit service.) Tutorial: Accountability (a.k.a. individual accountability) typically requires a system ability to positively associate the identity of a user with the time, method, and mode of the user's access to the system. This ability supports detection and subsequent investigation of security breaches. Individual persons who are system users are held accountable for their actions after being notified of the rules of behavior for using the system and the penalties associated with violating those rules."
+> The property of a system or system resource that ensures that the actions of a system entity may be traced uniquely to that entity, which can then be held responsible for its actions. [Huff] (See: audit service.)
+>
+> Tutorial: Accountability (a.k.a. individual accountability) typically requires a system ability to positively associate the identity of a user with the time, method, and mode of the user's access to the system. This ability supports detection and subsequent investigation of security breaches. Individual persons who are system users are held accountable for their actions after being notified of the rules of behavior for using the system and the penalties associated with violating those rules.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [audit-service](audit-service.md)
-- [entity](entity.md)
-- [reference](reference.md)
-- [backup](backup.md)
-- [system-resource](system-resource.md)
-- [system-entity](system-entity.md)
-- [individual-accountability](individual-accountability.md)
-- [identity](identity.md)

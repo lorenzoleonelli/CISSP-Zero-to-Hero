@@ -2,15 +2,13 @@
 term: Defect
 slug: defect
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8011 Vol. 1), an occurrence of a defect check that
-  failed on an assessment object. It indicates a weakened state of security that increases
-  risk.
+summary: An occurrence of a defect check that failed on an assessment object. It indicates
+  a weakened state of security that increases risk.
+summary_source: NIST CSRC (NISTIR 8011 Vol. 1)
 aliases: []
 related_terms:
 - defect-check
 - assessment-object
-- state
-- negative-control-security
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,5 +24,3 @@ sources:
 ## Related Terms
 - [defect-check](defect-check.md)
 - [assessment-object](assessment-object.md)
-- [state](state.md)
-- [negative-control-security](negative-control-security.md)

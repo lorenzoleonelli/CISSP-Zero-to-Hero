@@ -2,21 +2,16 @@
 term: Category
 slug: category
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2015), restrictive label applied to classified
-  or unclassified information to limit access. Per IETF RFC 4949 (Informational /
-  Cross-reference), a grouping of sensitive information items to which a non- hierarchical
-  restrictive security label is applied to increase protection of the data. (See:
-  formal access approval. Compare: compartment, classification.).'
+summary: Restrictive label applied to classified or unclassified information to limit
+  access.
+summary_source: NIST CSRC (CNSSI 4009-2015)
 aliases: []
 related_terms:
-- formal-access-approval
 - compartment
 - classification
-- label
+- formal-access-approval
 - classified
 - unclassified
-- information
-- access
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -60,11 +55,8 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [formal-access-approval](formal-access-approval.md)
 - [compartment](compartment.md)
 - [classification](classification.md)
-- [label](label.md)
+- [formal-access-approval](formal-access-approval.md)
 - [classified](classified.md)
 - [unclassified](unclassified.md)
-- [information](information.md)
-- [access](access.md)

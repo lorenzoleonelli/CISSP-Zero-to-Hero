@@ -2,13 +2,12 @@
 term: Automated Process
 slug: automated-process
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7966), an application, script, or management system
-  that leverages SSH to execute commands or transfer data to/from another system.
+summary: An application, script, or management system that leverages SSH to execute
+  commands or transfer data to/from another system.
+summary_source: NIST CSRC (NISTIR 7966)
 aliases: []
 related_terms:
-- application
-- script
-- backup
+- fortezza-trademark
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/automated_process
 
 ## Related Terms
-- [application](application.md)
-- [script](script.md)
-- [backup](backup.md)
+- [fortezza-trademark](fortezza-trademark.md)

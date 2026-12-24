@@ -2,13 +2,13 @@
 term: formal model
 slug: formal-model
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a security model that
-  is formal. Example: Bell-LaPadula model. [Land] (See: formal, security model.).'
+summary: 'A security model that is formal. Example: Bell-LaPadula model. [Land] (See:
+  formal, security model.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - formal
 - security-model
-- reference
 - bell-lapadula-model
 review_status: sourced_draft
 review_reasons: []
@@ -25,5 +25,4 @@ sources:
 ## Related Terms
 - [formal](formal.md)
 - [security-model](security-model.md)
-- [reference](reference.md)
 - [bell-lapadula-model](bell-lapadula-model.md)

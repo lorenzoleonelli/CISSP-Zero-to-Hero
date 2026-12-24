@@ -2,12 +2,9 @@
 term: Infrastructure as Code (IaC)
 slug: infrastructure-as-code-iac
 manual_locked: false
-summary: Per CISA, a DevOps practice that manages and provisions IT infrastructure
-  using machine-readable configuration files instead of physical hardware setup or
-  manual console clicking. Per NIST CSRC (NIST SP 800-172), the process of managing
-  and provisioning an organization’s IT infrastructure using machine-readable configuration
-  files, rather than employing physical hardware configuration or interactive configuration
-  tools.
+summary: A DevOps practice that manages and provisions IT infrastructure using machine-readable
+  configuration files instead of physical hardware setup or manual console clicking.
+summary_source: CISA Glossary
 aliases:
 - Infrastructure as Code
 - IaC
@@ -15,9 +12,6 @@ related_terms:
 - devops
 - machine-readable
 - hardware
-- console
-- process
-- provisioning
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -42,6 +36,3 @@ sources:
 - [devops](devops.md)
 - [machine-readable](machine-readable.md)
 - [hardware](hardware.md)
-- [console](console.md)
-- [process](process.md)
-- [provisioning](provisioning.md)

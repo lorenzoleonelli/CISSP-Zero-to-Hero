@@ -2,10 +2,11 @@
 term: Reference Version
 slug: reference-version
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8278Ar1), the version of the OLIR.
+summary: The version of the OLIR.
+summary_source: NIST CSRC (NIST IR 8278Ar1)
 aliases: []
 related_terms:
-- reference
+- olir
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -27,4 +28,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/reference_version
 
 ## Related Terms
-- [reference](reference.md)
+- [olir](olir.md)

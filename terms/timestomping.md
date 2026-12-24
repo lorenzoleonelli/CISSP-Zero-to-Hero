@@ -2,14 +2,14 @@
 term: Timestomping
 slug: timestomping
 manual_locked: false
-summary: Per CISA, a technique used in cybersecurity and digital forensics, where
-  attackers modify the timestamps of files and directories on a computer system to
-  hide their actions or impede investigations.
+summary: A technique used in cybersecurity and digital forensics, where attackers
+  modify the timestamps of files and directories on a computer system to hide their
+  actions or impede investigations
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- technique
 - cybersecurity
-- digital-forensics
+- computer-forensics
 - computer-system
 review_status: sourced_draft
 review_reasons: []
@@ -24,7 +24,6 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [technique](technique.md)
 - [cybersecurity](cybersecurity.md)
-- [digital-forensics](digital-forensics.md)
+- [computer-forensics](computer-forensics.md)
 - [computer-system](computer-system.md)

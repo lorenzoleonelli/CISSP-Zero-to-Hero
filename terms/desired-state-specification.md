@@ -2,15 +2,15 @@
 term: Desired State Specification
 slug: desired-state-specification
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8011 Vol. 1), see Desired State Specification.
-aliases: []
+summary: A defined value, list, or rule (specification) that a) states or b) allows
+  the computation of the state that the organization desires in order to reduce information
+  security risk. Desired state specifications are generally statements of policy.
+summary_source: NIST CSRC (NISTIR 8011 Vol. 1)
+aliases:
+- Desired State
 related_terms:
-- value
-- specification
-- state
 - information-security-risk
 - desired-state
-- policy
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -32,9 +32,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/desired_state_specification
 
 ## Related Terms
-- [value](value.md)
-- [specification](specification.md)
-- [state](state.md)
 - [information-security-risk](information-security-risk.md)
 - [desired-state](desired-state.md)
-- [policy](policy.md)

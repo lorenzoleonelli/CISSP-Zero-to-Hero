@@ -2,19 +2,13 @@
 term: Passwordless Security
 slug: passwordless-security
 manual_locked: false
-summary: Per Huntress, passwordless security is exactly what it sounds like—a way
-  to authenticate users without requiring them to enter a traditional password. Instead
-  of typing in "Password123!" (please tell me you're not actually using that), users
-  verify their identity through something they have (like their phone), something
-  they are (like their fingerprint), or something they know that's not a static password.
+summary: Passwordless security is exactly what it sounds like—a way to authenticate
+  users without requiring them to enter a traditional password.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - authenticate
 - password
-- verify
-- identity
-- fingerprint
-- static
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,7 +24,3 @@ sources:
 ## Related Terms
 - [authenticate](authenticate.md)
 - [password](password.md)
-- [verify](verify.md)
-- [identity](identity.md)
-- [fingerprint](fingerprint.md)
-- [static](static.md)

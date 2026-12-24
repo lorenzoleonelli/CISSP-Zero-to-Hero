@@ -2,18 +2,11 @@
 term: sensitivity
 slug: sensitivity
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-226), a form of bias that results from failures
-  in the heuristics humans use to make decisions.
+summary: A form of bias that results from failures in the heuristics humans use to
+  make decisions.
+summary_source: NIST CSRC (NIST SP 800-226)
 aliases: []
-related_terms:
-- results
-- information
-- owner
-- protection
-- it-system
-- application
-- integrity
-- availability
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -47,13 +40,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-60 Vol. 1 Rev. 1, NIST SP 800-60 Vol. 2 Rev. 1)
 > "Used in this guideline to mean a measure of the importance assigned to information by its owner, for the purpose of denoting its need for protection."
 > Link: https://csrc.nist.gov/glossary/term/sensitivity
-
-## Related Terms
-- [results](results.md)
-- [information](information.md)
-- [owner](owner.md)
-- [protection](protection.md)
-- [it-system](it-system.md)
-- [application](application.md)
-- [integrity](integrity.md)
-- [availability](availability.md)

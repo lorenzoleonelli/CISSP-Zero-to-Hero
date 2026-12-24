@@ -2,8 +2,9 @@
 term: HTTP/3
 slug: http-3
 manual_locked: false
-summary: Per Huntress, hTTP/3, based on QUIC, is the third major version of the Hypertext
-  Transfer Protocol (HTTP), that offers lightning-fast connections.
+summary: HTTP/3, based on QUIC, is the third major version of the Hypertext Transfer
+  Protocol (HTTP), that offers lightning-fast connections.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - hypertext-transfer-protocol-http

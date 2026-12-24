@@ -2,13 +2,12 @@
 term: CSF Implementation Example
 slug: csf-implementation-example
 manual_locked: false
-summary: Per NIST CSRC (NIST Cybersecurity Framework 2.0), a concise, action-oriented,
-  notional illustration of a way to help achieve a CSF Core outcome.
+summary: A concise, action-oriented, notional illustration of a way to help achieve
+  a CSF Core outcome.
+summary_source: NIST CSRC (NIST Cybersecurity Framework 2.0)
 aliases: []
 related_terms:
-- cybersecurity
 - csf-core
-- outcome
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/csf_implementation_example
 
 ## Related Terms
-- [cybersecurity](cybersecurity.md)
 - [csf-core](csf-core.md)
-- [outcome](outcome.md)

@@ -2,12 +2,11 @@
 term: Stimulus
 slug: stimulus
 manual_locked: false
-summary: Per SANS, stimulus is network traffic that initiates a connection or solicits
-  a response.
+summary: Stimulus is network traffic that initiates a connection or solicits a response.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - network-traffic
-- response
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +21,3 @@ sources:
 
 ## Related Terms
 - [network-traffic](network-traffic.md)
-- [response](response.md)

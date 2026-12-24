@@ -2,13 +2,12 @@
 term: Integrations
 slug: integrations
 manual_locked: false
-summary: Per Huntress, in cybersecurity, integrations describe the capability of different
-  computers and software systems to work together and exchange data.
+summary: In cybersecurity, integrations describe the capability of different computers
+  and software systems to work together and exchange data.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - cybersecurity
-- capability
-- software
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,5 +22,3 @@ sources:
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [capability](capability.md)
-- [software](software.md)

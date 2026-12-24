@@ -2,9 +2,9 @@
 term: threat event outcome
 slug: threat-event-outcome
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-161r1-upd1), the effect a threat acting upon a
-  vulnerability has on the confidentiality, integrity, and/or availability of the
-  organization’s operations, assets, or individuals.
+summary: The effect a threat acting upon a vulnerability has on the confidentiality,
+  integrity, and/or availability of the organization’s operations, assets, or individuals.
+summary_source: NIST CSRC (NIST SP 800-161r1-upd1)
 aliases: []
 related_terms:
 - threat
@@ -12,7 +12,6 @@ related_terms:
 - confidentiality
 - integrity
 - availability
-- individuals
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -31,4 +30,3 @@ sources:
 - [confidentiality](confidentiality.md)
 - [integrity](integrity.md)
 - [availability](availability.md)
-- [individuals](individuals.md)

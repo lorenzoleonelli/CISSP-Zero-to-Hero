@@ -2,24 +2,19 @@
 term: Certification Authority Workstation
 slug: certification-authority-workstation
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2015), commercial-off-the-shelf (COTS) workstation
-  with a trusted operating system and special purpose application software that is
-  used to issue certificates. Rationale: Term has been replaced by the term “certificate
-  authority workstation (CAW)”. Per IETF RFC 4949 (Normative / Defined term), a computer
-  system that enables a CA to issue digital certificates and supports other certificate
-  management functions as required.'
+summary: 'Commercial-off-the-shelf (COTS) workstation with a trusted operating system
+  and special purpose application software that is used to issue certificates. Rationale:
+  Term has been replaced by the term “certificate authority workstation (CAW)”.'
+summary_source: NIST CSRC (CNSSI 4009-2015)
 aliases:
-- certification authority workstation (CAW)
 - CAW
+- certification authority workstation (CAW)
 related_terms:
 - trusted
-- backup
-- application
-- software
-- issue
-- rationale
+- os
 - ca
-- computer-system
+- cots
+- caw
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -42,10 +37,7 @@ sources:
 
 ## Related Terms
 - [trusted](trusted.md)
-- [backup](backup.md)
-- [application](application.md)
-- [software](software.md)
-- [issue](issue.md)
-- [rationale](rationale.md)
+- [os](os.md)
 - [ca](ca.md)
-- [computer-system](computer-system.md)
+- [cots](cots.md)
+- [caw](caw.md)

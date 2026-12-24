@@ -2,11 +2,11 @@
 term: protective packaging
 slug: protective-packaging
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), "Packaging techniques for
-  COMSEC material that discourage penetration, reveal a penetration has occurred or
-  was attempted, or inhibit viewing or copying of keying material prior to the time
-  it is exposed for use." [C4009] (See: tamper-evident, tamper- resistant. Compare:
-  QUADRANT.).'
+summary: '"Packaging techniques for COMSEC material that discourage penetration, reveal
+  a penetration has occurred or was attempted, or inhibit viewing or copying of keying
+  material prior to the time it is exposed for use." [C4009] (See: tamper-evident,
+  tamper- resistant. Compare: QUADRANT.)'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - tamper-evident
@@ -16,6 +16,7 @@ related_terms:
 - penetration
 - keying-material
 - tamper
+- administrative-incident-comsec
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -36,3 +37,4 @@ sources:
 - [penetration](penetration.md)
 - [keying-material](keying-material.md)
 - [tamper](tamper.md)
+- [administrative-incident-comsec](administrative-incident-comsec.md)

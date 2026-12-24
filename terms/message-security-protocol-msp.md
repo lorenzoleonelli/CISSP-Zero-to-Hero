@@ -2,18 +2,16 @@
 term: Message Security Protocol (MSP)
 slug: message-security-protocol-msp
 manual_locked: false
-summary: Per IETF RFC 4949 (Normative / Defined term), a secure message handling protocol
-  [SDNS7] for use with X.400 and Internet mail protocols. Developed by NSA's SDNS
-  program and used in the U.S. DoD's Defense Message System.
+summary: A secure message handling protocol [SDNS7] for use with X.400 and Internet
+  mail protocols. Developed by NSA's SDNS program and used in the U.S. DoD's Defense
+  Message System.
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases:
 - Message Security Protocol
 - MSP
 related_terms:
-- message
-- protocol
-- x-400
-- internet
-- backup
+- national-security-agency-nsa
+- sdns
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -35,8 +33,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [message](message.md)
-- [protocol](protocol.md)
-- [x-400](x-400.md)
-- [internet](internet.md)
-- [backup](backup.md)
+- [national-security-agency-nsa](national-security-agency-nsa.md)
+- [sdns](sdns.md)

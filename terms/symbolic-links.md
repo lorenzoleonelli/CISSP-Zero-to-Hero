@@ -2,7 +2,8 @@
 term: Symbolic Links
 slug: symbolic-links
 manual_locked: false
-summary: Per SANS, special files which point at another file.
+summary: Special files which point at another file.
+summary_source: SANS Glossary
 aliases: []
 related_terms: []
 review_status: sourced_draft

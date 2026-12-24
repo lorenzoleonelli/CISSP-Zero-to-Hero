@@ -2,11 +2,10 @@
 term: utility
 slug: utility
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-226), the degree to which a dataset or statistic
-  is useful for a specific purpose.
+summary: The degree to which a dataset or statistic is useful for a specific purpose.
+summary_source: NIST CSRC (NIST SP 800-226)
 aliases: []
-related_terms:
-- specific
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-226)
 > "The degree to which a dataset or statistic is useful for a specific purpose."
 > Link: https://csrc.nist.gov/glossary/term/utility
-
-## Related Terms
-- [specific](specific.md)

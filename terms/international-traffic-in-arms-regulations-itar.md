@@ -2,23 +2,19 @@
 term: International Traffic in Arms Regulations (ITAR)
 slug: international-traffic-in-arms-regulations-itar
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Other / Non-security term), rules issued by the U.S.
-  State Department, by authority of the Arms Export Control Act (22 U.S.C. 2778),
-  to control export and import of defense articles and defense services, including
-  information security systems, such as cryptographic systems, and TEMPEST suppression
-  technology. (See: type 1 product, Wassenaar Arrangement.).'
+summary: Rules issued by the U.S. State Department, by authority of the Arms Export
+  Control Act (22 U.S.C. 2778), to control export and import of defense articles and
+  defense services, including information security systems, such as cryptographic
+  systems, and TEMPEST suppression technology.
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases:
 - International Traffic in Arms Regulations
 - ITAR
 related_terms:
 - type-1-product
 - wassenaar-arrangement
-- negative-control-security
-- state
-- authority
-- import
 - information-security
-- cryptographic
+- tempest
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -42,9 +38,5 @@ sources:
 ## Related Terms
 - [type-1-product](type-1-product.md)
 - [wassenaar-arrangement](wassenaar-arrangement.md)
-- [negative-control-security](negative-control-security.md)
-- [state](state.md)
-- [authority](authority.md)
-- [import](import.md)
 - [information-security](information-security.md)
-- [cryptographic](cryptographic.md)
+- [tempest](tempest.md)

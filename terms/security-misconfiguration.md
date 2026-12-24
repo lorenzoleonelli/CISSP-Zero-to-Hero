@@ -2,9 +2,10 @@
 term: Security Misconfiguration
 slug: security-misconfiguration
 manual_locked: false
-summary: Per Huntress, a security misconfiguration is a vulnerability that happens
-  when the settings on your applications, systems, or cloud services aren’t properly
-  secured, creating gaps that attackers can exploit.
+summary: A security misconfiguration is a vulnerability that happens when the settings
+  on your applications, systems, or cloud services aren’t properly secured, creating
+  gaps that attackers can exploit.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - vulnerability

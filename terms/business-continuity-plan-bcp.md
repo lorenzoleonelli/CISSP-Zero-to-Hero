@@ -2,10 +2,10 @@
 term: Business Continuity Plan (BCP)
 slug: business-continuity-plan-bcp
 manual_locked: false
-summary: Per SANS, a Business Continuity Plan is the plan for emergency response,
-  backup operations, and post-disaster recovery steps that will ensure the availability
-  of critical resources and facilitate the continuity of operations in an emergency
-  situation.
+summary: A Business Continuity Plan is the plan for emergency response, backup operations,
+  and post-disaster recovery steps that will ensure the availability of critical resources
+  and facilitate the continuity of operations in an emergency situation.
+summary_source: SANS Glossary
 aliases:
 - Business Continuity Plan
 - BCP
@@ -15,7 +15,6 @@ related_terms:
 - disaster-recovery-plan
 - availability
 - critical
-- continuity
 - situation
 review_status: sourced_draft
 review_reasons: []
@@ -35,5 +34,4 @@ sources:
 - [disaster-recovery-plan](disaster-recovery-plan.md)
 - [availability](availability.md)
 - [critical](critical.md)
-- [continuity](continuity.md)
 - [situation](situation.md)

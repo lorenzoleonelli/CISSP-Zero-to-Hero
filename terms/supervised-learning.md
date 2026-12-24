@@ -2,14 +2,12 @@
 term: supervised learning
 slug: supervised-learning
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), a type of machine learning in which a
-  model learns to predict explicit (often human-generated) labels or output values
-  for data.
+summary: A type of machine learning in which a model learns to predict explicit (often
+  human-generated) labels or output values for data.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
 - machine-learning
-- model
-- metadata-explicit
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,5 +22,3 @@ sources:
 
 ## Related Terms
 - [machine-learning](machine-learning.md)
-- [model](model.md)
-- [metadata-explicit](metadata-explicit.md)

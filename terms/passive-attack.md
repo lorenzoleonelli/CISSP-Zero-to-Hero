@@ -2,22 +2,13 @@
 term: Passive Attack
 slug: passive-attack
 manual_locked: false
-summary: 'Per CISA, an actual assault perpetrated by an intentional threat source
-  that attempts to learn or make use of information from a system, but does not attempt
-  to alter the system, its resources, its data, or its operations. Per NIST CSRC (CNSSI
-  4009-2015, CNSSI 4009-2022), an attack that does not alter systems or data. Per
-  IETF RFC 4949 (Informational / Cross-reference), see: secondary definition under
-  "attack".'
+summary: An actual assault perpetrated by an intentional threat source that attempts
+  to learn or make use of information from a system, but does not attempt to alter
+  the system, its resources, its data, or its operations.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - threat
-- information
-- backup
-- attack
-- reference
-- authentication-protocol
-- attacker
-- network
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -54,10 +45,3 @@ sources:
 
 ## Related Terms
 - [threat](threat.md)
-- [information](information.md)
-- [backup](backup.md)
-- [attack](attack.md)
-- [reference](reference.md)
-- [authentication-protocol](authentication-protocol.md)
-- [attacker](attacker.md)
-- [network](network.md)

@@ -2,19 +2,15 @@
 term: Key expansion
 slug: key-expansion
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56C Rev. 2), the second step in the key-derivation
-  procedure specified in this Recommendation in which a key-derivation key is used
-  to derive secret keying material having the desired length.
+summary: The second step in the key-derivation procedure specified in this Recommendation
+  in which a key-derivation key is used to derive secret keying material having the
+  desired length.
+summary_source: NIST CSRC (NIST SP 800-56C Rev. 2)
 aliases: []
 related_terms:
 - key-derivation-procedure
-- recommendation
-- key-derivation-key
+- kdk
 - secret-keying-material
-- key-derivation
-- keying-material
-- first
-- randomness-extraction
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -44,10 +40,5 @@ sources:
 
 ## Related Terms
 - [key-derivation-procedure](key-derivation-procedure.md)
-- [recommendation](recommendation.md)
-- [key-derivation-key](key-derivation-key.md)
+- [kdk](kdk.md)
 - [secret-keying-material](secret-keying-material.md)
-- [key-derivation](key-derivation.md)
-- [keying-material](keying-material.md)
-- [first](first.md)
-- [randomness-extraction](randomness-extraction.md)

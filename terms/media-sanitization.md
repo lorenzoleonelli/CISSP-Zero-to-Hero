@@ -2,12 +2,11 @@
 term: media sanitization
 slug: media-sanitization
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-88r2), the actions taken to render data written
-  on media unrecoverable by both logical and state-of-the-art laboratory techniques.
+summary: The actions taken to render data written on media unrecoverable by both logical
+  and state-of-the-art laboratory techniques.
+summary_source: NIST CSRC (NIST SP 800-88r2)
 aliases: []
-related_terms:
-- media
-- state
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,7 +33,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-88 Rev. 1)
 > "A general term referring to the actions taken to render data written on media unrecoverable by both ordinary and extraordinary means."
 > Link: https://csrc.nist.gov/glossary/term/media_sanitization
-
-## Related Terms
-- [media](media.md)
-- [state](state.md)

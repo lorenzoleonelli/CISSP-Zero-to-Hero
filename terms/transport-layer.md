@@ -2,16 +2,15 @@
 term: Transport Layer
 slug: transport-layer
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-113, NIST SP 1800-21B), layer of the TCP/IP protocol
-  stack that is responsible for reliable connection-oriented or connectionless end-to-end
-  communications. Per IETF RFC 4949, see: Internet Protocol Suite, OSIRM.'
+summary: Layer of the TCP/IP protocol stack that is responsible for reliable connection-oriented
+  or connectionless end-to-end communications.
+summary_source: NIST CSRC (NIST SP 800-113, NIST SP 1800-21B)
 aliases: []
 related_terms:
 - internet-protocol-suite-ips
 - open-systems-interconnection-osi-reference-model-osirm
 - tcp-ip
-- protocol
-- communications
+- transmission-control-protocol-tcp
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -36,5 +35,4 @@ sources:
 - [internet-protocol-suite-ips](internet-protocol-suite-ips.md)
 - [open-systems-interconnection-osi-reference-model-osirm](open-systems-interconnection-osi-reference-model-osirm.md)
 - [tcp-ip](tcp-ip.md)
-- [protocol](protocol.md)
-- [communications](communications.md)
+- [transmission-control-protocol-tcp](transmission-control-protocol-tcp.md)

@@ -2,16 +2,13 @@
 term: key authentication
 slug: key-authentication
 manual_locked: false
-summary: Per IETF RFC 4949 (Normative / Defined term), "The assurance of the legitimate
-  participants in a key agreement [i.e., in a key-agreement protocol] that no non-
-  legitimate party possesses the shared symmetric key." [A9042].
+summary: '"The assurance of the legitimate participants in a key agreement [i.e.,
+  in a key-agreement protocol] that no non- legitimate party possesses the shared
+  symmetric key." [A9042]'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
-- assurance
 - key-agreement
-- agreement
-- protocol
-- party
 - symmetric-key
 review_status: sourced_draft
 review_reasons: []
@@ -26,9 +23,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [assurance](assurance.md)
 - [key-agreement](key-agreement.md)
-- [agreement](agreement.md)
-- [protocol](protocol.md)
-- [party](party.md)
 - [symmetric-key](symmetric-key.md)

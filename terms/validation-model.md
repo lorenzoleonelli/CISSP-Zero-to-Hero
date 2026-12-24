@@ -2,9 +2,10 @@
 term: validation model
 slug: validation-model
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-188), the synthetic data user is provided with
-  some statistics computed directly on the confidential data using the same statistical
-  formulas that were applied to the synthetic data.
+summary: The synthetic data user is provided with some statistics computed directly
+  on the confidential data using the same statistical formulas that were applied to
+  the synthetic data.
+summary_source: NIST CSRC (NIST SP 800-188)
 aliases: []
 related_terms: []
 review_status: sourced_draft

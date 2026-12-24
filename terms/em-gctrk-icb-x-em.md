@@ -2,16 +2,15 @@
 term: <em>GCTRK (ICB, X)</em>
 slug: em-gctrk-icb-x-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38D), the output of the GCTR function for a given
-  block cipher with key K applied to the bit string X with an initial counter block
-  ICB.
+summary: The output of the GCTR function for a given block cipher with key K applied
+  to the bit string X with an initial counter block ICB.
+summary_source: NIST CSRC (NIST SP 800-38D)
 aliases: []
 related_terms:
-- communicate-p-function
 - block-cipher
 - bit-string
 - counter
-- block
+- icb
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,8 +24,7 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/gctrk
 
 ## Related Terms
-- [communicate-p-function](communicate-p-function.md)
 - [block-cipher](block-cipher.md)
 - [bit-string](bit-string.md)
 - [counter](counter.md)
-- [block](block.md)
+- [icb](icb.md)

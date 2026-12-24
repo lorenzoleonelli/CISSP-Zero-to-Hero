@@ -2,8 +2,8 @@
 term: <em>Alphabet size</em>
 slug: em-alphabet-size-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-90B), the number of distinct symbols that the
-  noise source produces.
+summary: The number of distinct symbols that the noise source produces.
+summary_source: NIST CSRC (NIST SP 800-90B)
 aliases: []
 related_terms: []
 review_status: sourced_draft

@@ -2,8 +2,10 @@
 term: packet sniffer and passive wiretapping
 slug: packet-sniffer-and-passive-wiretapping
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015), see packet sniffer and passive wiretapping.
-aliases: []
+summary: Reference entry for packet sniffer and passive wiretapping.
+summary_source: ''
+aliases:
+- sniffer
 related_terms: []
 review_status: sourced_draft
 review_reasons: []

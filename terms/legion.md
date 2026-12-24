@@ -2,10 +2,10 @@
 term: Legion
 slug: legion
 manual_locked: false
-summary: Per SANS, software to detect unprotected shares.
+summary: Software to detect unprotected shares.
+summary_source: SANS Glossary
 aliases: []
-related_terms:
-- software
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -17,6 +17,3 @@ sources:
 ### SANS — SANS Glossary
 > "Software to detect unprotected shares."
 > Link: https://www.sans.org/security-resources/glossary-of-terms
-
-## Related Terms
-- [software](software.md)

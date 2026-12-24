@@ -2,14 +2,15 @@
 term: Applet
 slug: applet
 manual_locked: false
-summary: Per SANS, java programs; an application program that uses the client's web
-  browser to provide a user interface.
+summary: Java programs; an application program that uses the client's web browser
+  to provide a user interface.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - application-program
 - client
 - web-browser
-- user-interface
+- ui
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,4 +27,4 @@ sources:
 - [application-program](application-program.md)
 - [client](client.md)
 - [web-browser](web-browser.md)
-- [user-interface](user-interface.md)
+- [ui](ui.md)

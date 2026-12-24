@@ -2,10 +2,10 @@
 term: Communicate-P (Function)
 slug: communicate-p-function
 manual_locked: false
-summary: Per NIST CSRC (NIST Privacy Framework Version 1.0), develop and implement
-  appropriate activities to enable organizations and individuals to have a reliable
-  understanding and engage in a dialogue about how data are processed and associated
-  privacy risks.
+summary: Develop and implement appropriate activities to enable organizations and
+  individuals to have a reliable understanding and engage in a dialogue about how
+  data are processed and associated privacy risks.
+summary_source: NIST CSRC (NIST Privacy Framework Version 1.0)
 aliases:
 - Communicate-P
 - Function
@@ -19,15 +19,9 @@ aliases:
 - Protect-P
 - risk executive (function)
 - risk executive
+- RE(f)
 related_terms:
 - privacy
-- activities
-- individuals
-- granularity
-- algorithm
-- cybersecurity
-- identify
-- fckms-component-component
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -164,10 +158,3 @@ sources:
 
 ## Related Terms
 - [privacy](privacy.md)
-- [activities](activities.md)
-- [individuals](individuals.md)
-- [granularity](granularity.md)
-- [algorithm](algorithm.md)
-- [cybersecurity](cybersecurity.md)
-- [identify](identify.md)
-- [fckms-component-component](fckms-component-component.md)

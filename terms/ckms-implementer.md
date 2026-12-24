@@ -2,13 +2,13 @@
 term: CKMS implementer
 slug: ckms-implementer
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), the entity that installs the CKMS for the
-  FCKMS service provider.
+summary: The entity that installs the CKMS for the FCKMS service provider.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
-- entity
-- fckms
 - service-provider
+- ckms
+- fckms
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +22,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/ckms_implementer
 
 ## Related Terms
-- [entity](entity.md)
-- [fckms](fckms.md)
 - [service-provider](service-provider.md)
+- [ckms](ckms.md)
+- [fckms](fckms.md)

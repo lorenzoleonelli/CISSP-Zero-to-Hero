@@ -2,13 +2,12 @@
 term: System Assurance
 slug: system-assurance
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-161, NISTIR 7622, NIST SP 800-161r1-upd1), the
-  justified confidence that the system functions as intended and is free of exploitable
-  vulnerabilities, either intentionally or unintentionally designed or inserted as
-  part of the system at any time during the life cycle.
+summary: The justified confidence that the system functions as intended and is free
+  of exploitable vulnerabilities, either intentionally or unintentionally designed
+  or inserted as part of the system at any time during the life cycle.
+summary_source: NIST CSRC (NIST SP 800-161, NISTIR 7622, NIST SP 800-161r1-upd1)
 aliases: []
 related_terms:
-- backup
 - life-cycle
 review_status: sourced_draft
 review_reasons: []
@@ -23,5 +22,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/system_assurance
 
 ## Related Terms
-- [backup](backup.md)
 - [life-cycle](life-cycle.md)

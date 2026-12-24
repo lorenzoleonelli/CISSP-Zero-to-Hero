@@ -2,9 +2,10 @@
 term: Repacking
 slug: repacking
 manual_locked: false
-summary: Per Huntress, repacking in cybersecurity refers to the malicious practice
-  of modifying legitimate mobile applications by inserting harmful code, then redistributing
-  these tampered apps to unsuspecting users.
+summary: Repacking in cybersecurity refers to the malicious practice of modifying
+  legitimate mobile applications by inserting harmful code, then redistributing these
+  tampered apps to unsuspecting users.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - cybersecurity

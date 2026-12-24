@@ -2,8 +2,8 @@
 term: <em>MacData</em>
 slug: em-macdata-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1), a byte string
-  input to the MacTag computation.
+summary: A byte string input to the MacTag computation.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
 aliases: []
 related_terms:
 - byte-string

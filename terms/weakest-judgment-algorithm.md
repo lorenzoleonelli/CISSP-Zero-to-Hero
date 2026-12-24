@@ -2,11 +2,11 @@
 term: weakest judgment algorithm
 slug: weakest-judgment-algorithm
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8212), an inter-level judgment conflict resolution
-  algorithm where the weakest judgment is taken as the result.
+summary: An inter-level judgment conflict resolution algorithm where the weakest judgment
+  is taken as the result.
+summary_source: NIST CSRC (NISTIR 8212)
 aliases: []
 related_terms:
-- judgment
 - conflict-resolution
 - algorithm
 review_status: sourced_draft
@@ -22,6 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/weakest_judgment_algorithm
 
 ## Related Terms
-- [judgment](judgment.md)
 - [conflict-resolution](conflict-resolution.md)
 - [algorithm](algorithm.md)

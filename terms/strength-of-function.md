@@ -2,19 +2,13 @@
 term: strength of function
 slug: strength-of-function
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160v1r1), criterion expressing the minimum efforts
-  assumed necessary to defeat the specified security behavior of an implemented security
-  function by directly attacking its underlying security mechanisms.
+summary: Criterion expressing the minimum efforts assumed necessary to defeat the
+  specified security behavior of an implemented security function by directly attacking
+  its underlying security mechanisms.
+summary_source: NIST CSRC (NIST SP 800-160v1r1)
 aliases: []
 related_terms:
-- negative-control-security
-- behavior
 - security-function
-- mechanisms
-- prerequisite
-- strength
-- capability
-- abstraction
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -36,11 +30,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/strength_of_function
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
-- [behavior](behavior.md)
 - [security-function](security-function.md)
-- [mechanisms](mechanisms.md)
-- [prerequisite](prerequisite.md)
-- [strength](strength.md)
-- [capability](capability.md)
-- [abstraction](abstraction.md)

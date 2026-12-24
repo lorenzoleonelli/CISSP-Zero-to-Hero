@@ -2,20 +2,20 @@
 term: user PIN
 slug: user-pin
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Other / Non-security term), /MISSI/ One of two PINs that
-  control access to the functions and stored data of a FORTEZZA PC card. Knowledge
-  of the user PIN enables a card user to perform the FORTEZZA functions that are intended
-  for use by an end user. (See: PIN. Compare: SSO PIN.).'
+summary: '/MISSI/ One of two PINs that control access to the functions and stored
+  data of a FORTEZZA PC card. Knowledge of the user PIN enables a card user to perform
+  the FORTEZZA functions that are intended for use by an end user. (See: PIN. Compare:
+  SSO PIN.)'
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases: []
 related_terms:
 - pin
 - sso-pin
-- negative-control-security
+- end-user
 - missi
-- access
 - fortezza-trademark
-- pc-card
-- knowledge
+- personal-identification-number-pin
+- system-security-officer-sso
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -31,9 +31,8 @@ sources:
 ## Related Terms
 - [pin](pin.md)
 - [sso-pin](sso-pin.md)
-- [negative-control-security](negative-control-security.md)
+- [end-user](end-user.md)
 - [missi](missi.md)
-- [access](access.md)
 - [fortezza-trademark](fortezza-trademark.md)
-- [pc-card](pc-card.md)
-- [knowledge](knowledge.md)
+- [personal-identification-number-pin](personal-identification-number-pin.md)
+- [system-security-officer-sso](system-security-officer-sso.md)

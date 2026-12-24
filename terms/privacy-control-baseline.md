@@ -2,19 +2,15 @@
 term: privacy control baseline
 slug: privacy-control-baseline
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-37 Rev. 2), a collection of controls specifically
-  assembled or brought together by a group, organization, or community of interest
-  to address the privacy protection needs of individuals.
+summary: A collection of controls specifically assembled or brought together by a
+  group, organization, or community of interest to address the privacy protection
+  needs of individuals.
+summary_source: NIST CSRC (NIST SP 800-37 Rev. 2)
 aliases: []
 related_terms:
-- collection
-- controls
-- group
 - coi
-- address
 - privacy
 - protection-needs
-- individuals
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -36,11 +32,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/privacy_control_baseline
 
 ## Related Terms
-- [collection](collection.md)
-- [controls](controls.md)
-- [group](group.md)
 - [coi](coi.md)
-- [address](address.md)
 - [privacy](privacy.md)
 - [protection-needs](protection-needs.md)
-- [individuals](individuals.md)

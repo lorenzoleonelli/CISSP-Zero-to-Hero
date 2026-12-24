@@ -2,21 +2,14 @@
 term: Ransomware
 slug: ransomware
 manual_locked: false
-summary: Per SANS, a type of malware that is a form of extortion. It works by encrypting
-  a victim's hard drive denying them access to key files. The victim must then pay
-  a ransom to decrypt the files and gain access to them again. Per CISA, a malware
-  designed to deny a user or organization access to files on their computer. Per Huntress,
-  ransomware is malicious software that encrypts data and demands payment, usually
-  in the form of cryptocurrency, for its release.
+summary: A type of malware that is a form of extortion. It works by encrypting a victim's
+  hard drive denying them access to key files. The victim must then pay a ransom to
+  decrypt the files and gain access to them again.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - malware
-- access
 - decrypt
-- computer
-- software
-- cryptocurrency
-- release
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -46,9 +39,4 @@ sources:
 
 ## Related Terms
 - [malware](malware.md)
-- [access](access.md)
 - [decrypt](decrypt.md)
-- [computer](computer.md)
-- [software](software.md)
-- [cryptocurrency](cryptocurrency.md)
-- [release](release.md)

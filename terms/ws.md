@@ -2,12 +2,11 @@
 term: WS
 slug: ws
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3), a computer used
-  for tasks such as programming, engineering, and design.
-aliases: []
-related_terms:
-- computer
-- design
+summary: A computer used for tasks such as programming, engineering, and design.
+summary_source: NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3)
+aliases:
+- Web Services
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3)
 > "A computer used for tasks such as programming, engineering, and design."
 > Link: https://csrc.nist.gov/glossary/term/ws
-
-## Related Terms
-- [computer](computer.md)
-- [design](design.md)

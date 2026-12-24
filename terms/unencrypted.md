@@ -2,10 +2,10 @@
 term: unencrypted
 slug: unencrypted
 manual_locked: false
-summary: Per IETF RFC 4949 (Informational / Cross-reference), not encrypted.
+summary: Not encrypted.
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
-related_terms:
-- reference
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -17,6 +17,3 @@ sources:
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "Not encrypted."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [reference](reference.md)

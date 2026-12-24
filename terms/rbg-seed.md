@@ -2,18 +2,14 @@
 term: RBG seed
 slug: rbg-seed
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-22 Rev. 1a), the input to a pseudorandom number
-  generator. Different seeds generate different pseudorandom sequences.
-aliases: []
+summary: The input to a pseudorandom number generator. Different seeds generate different
+  pseudorandom sequences.
+summary_source: NIST CSRC (NIST SP 800-22 Rev. 1a)
+aliases:
+- Seed
 related_terms:
-- pseudorandom-number-generator-prng
+- deterministic-random-bit-generator
 - pseudorandom
-- string
-- secret
-- value
-- process
-- drbg-mechanism
-- internal-state
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -63,11 +59,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/rbg_seed
 
 ## Related Terms
-- [pseudorandom-number-generator-prng](pseudorandom-number-generator-prng.md)
+- [deterministic-random-bit-generator](deterministic-random-bit-generator.md)
 - [pseudorandom](pseudorandom.md)
-- [string](string.md)
-- [secret](secret.md)
-- [value](value.md)
-- [process](process.md)
-- [drbg-mechanism](drbg-mechanism.md)
-- [internal-state](internal-state.md)

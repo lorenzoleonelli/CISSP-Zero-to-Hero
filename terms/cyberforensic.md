@@ -2,11 +2,11 @@
 term: Cyberforensic
 slug: cyberforensic
 manual_locked: false
-summary: Per CISA, the process of collecting, analyzing, and preserving digital evidence
-  to investigate cybercrimes and other incidents.
+summary: The process of collecting, analyzing, and preserving digital evidence to
+  investigate cybercrimes and other incidents.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- process
 - digital-evidence
 - investigate
 review_status: sourced_draft
@@ -22,6 +22,5 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [process](process.md)
 - [digital-evidence](digital-evidence.md)
 - [investigate](investigate.md)

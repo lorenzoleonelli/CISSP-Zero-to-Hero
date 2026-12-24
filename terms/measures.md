@@ -2,15 +2,10 @@
 term: measures
 slug: measures
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-55v1, NIST SP 800-55v2), quantifiable and objective
-  values that result from measurement.
+summary: Quantifiable and objective values that result from measurement.
+summary_source: NIST CSRC (NIST SP 800-55v1, NIST SP 800-55v2)
 aliases: []
-related_terms:
-- measurement
-- results
-- collection
-- analysis
-- reporting
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -30,10 +25,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-55)
 > "the results of data collection, analysis, and reporting"
 > Link: https://csrc.nist.gov/glossary/term/measures
-
-## Related Terms
-- [measurement](measurement.md)
-- [results](results.md)
-- [collection](collection.md)
-- [analysis](analysis.md)
-- [reporting](reporting.md)

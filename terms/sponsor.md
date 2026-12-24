@@ -2,12 +2,12 @@
 term: sponsor
 slug: sponsor
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-12b), submits a Derived PIV Credential request
-  on behalf of the applicant.
+summary: Submits a Derived PIV Credential request on behalf of the applicant.
+summary_source: NIST CSRC (NIST SP 1800-12b)
 aliases: []
 related_terms:
 - derived-piv-credential
-- applicant
+- derived-personal-identity-verification-piv
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,4 @@ sources:
 
 ## Related Terms
 - [derived-piv-credential](derived-piv-credential.md)
-- [applicant](applicant.md)
+- [derived-personal-identity-verification-piv](derived-personal-identity-verification-piv.md)

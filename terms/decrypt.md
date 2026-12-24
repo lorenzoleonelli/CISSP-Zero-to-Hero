@@ -2,18 +2,12 @@
 term: Decrypt
 slug: decrypt
 manual_locked: false
-summary: Per CISA, a generic term encompassing decode and decipher. Per IETF RFC 4949
-  (Informational / Cross-reference), cryptographically restore cipher text to the
-  plaintext form it had before encryption.
+summary: A generic term encompassing decode and decipher.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - decode
 - decipher
-- reference
-- restore
-- cipher-text
-- plaintext
-- encryption
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -37,8 +31,3 @@ sources:
 ## Related Terms
 - [decode](decode.md)
 - [decipher](decipher.md)
-- [reference](reference.md)
-- [restore](restore.md)
-- [cipher-text](cipher-text.md)
-- [plaintext](plaintext.md)
-- [encryption](encryption.md)

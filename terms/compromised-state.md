@@ -2,13 +2,11 @@
 term: Compromised state
 slug: compromised-state
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), a lifecycle state for a key that is known
-  or suspected of being known by an unauthorized entity.
+summary: A lifecycle state for a key that is known or suspected of being known by
+  an unauthorized entity.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
-related_terms:
-- state
-- entity
-- compromise
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -28,8 +26,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 5)
 > "A key state to which a key is transitioned when there is a suspicion or confirmation of the key’s compromise."
 > Link: https://csrc.nist.gov/glossary/term/compromised_state
-
-## Related Terms
-- [state](state.md)
-- [entity](entity.md)
-- [compromise](compromise.md)

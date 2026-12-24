@@ -2,15 +2,12 @@
 term: control enhancement
 slug: control-enhancement
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-37 Rev. 2), augmentation of a control to build
-  in additional, but related, functionality to the control; increase the strength
-  of the control; or add assurance to the control.
+summary: Augmentation of a control to build in additional, but related, functionality
+  to the control; increase the strength of the control; or add assurance to the control.
+summary_source: NIST CSRC (NIST SP 800-37 Rev. 2)
 aliases: []
 related_terms:
 - strength
-- assurance
-- negative-control-security
-- privacy-control
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -33,6 +30,3 @@ sources:
 
 ## Related Terms
 - [strength](strength.md)
-- [assurance](assurance.md)
-- [negative-control-security](negative-control-security.md)
-- [privacy-control](privacy-control.md)

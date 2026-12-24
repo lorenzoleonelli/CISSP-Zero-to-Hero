@@ -2,27 +2,18 @@
 term: Block Cipher
 slug: block-cipher
 manual_locked: false
-summary: 'Per SANS, a block cipher encrypts one block of data at a time. Per NIST
-  CSRC (FIPS 197), a family of permutations of blocks that is parameterized by the
-  key. Per IETF RFC 4949 (Informational / Cross-reference), an encryption algorithm
-  that breaks plain text into fixed-size segments and uses the same key to transform
-  each plaintext segment into a fixed-size segment of cipher text. Examples: AES,
-  Blowfish, DEA, IDEA, RC2, and SKIPJACK. (See: block, mode. Compare: stream cipher.)
-  Tutorial: A block cipher can be adapted to have a different external interface,
-  such as that of a stream cipher, by using a mode of cryptographic operation to package
-  the basic algorithm. (See: CBC, CCM, CFB, CMAC, CTR, DEA, ECB, OFB.).'
+summary: A block cipher encrypts one block of data at a time.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - block
-- mode-of-operation-mode
+- block-cipher-mode-of-operation
 - stream-cipher
 - cbc
 - ccm
 - cfb
 - cmac
-- dea
-- ecb
-- ofb
+- counter-mode-ctr
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -96,17 +87,17 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/block_cipher
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "An encryption algorithm that breaks plain text into fixed-size segments and uses the same key to transform each plaintext segment into a fixed-size segment of cipher text. Examples: AES, Blowfish, DEA, IDEA, RC2, and SKIPJACK. (See: block, mode. Compare: stream cipher.) Tutorial: A block cipher can be adapted to have a different external interface, such as that of a stream cipher, by using a mode of cryptographic operation to package the basic algorithm. (See: CBC, CCM, CFB, CMAC, CTR, DEA, ECB, OFB.)"
+> An encryption algorithm that breaks plain text into fixed-size segments and uses the same key to transform each plaintext segment into a fixed-size segment of cipher text. Examples: AES, Blowfish, DEA, IDEA, RC2, and SKIPJACK. (See: block, mode. Compare: stream cipher.)
+>
+> Tutorial: A block cipher can be adapted to have a different external interface, such as that of a stream cipher, by using a mode of cryptographic operation to package the basic algorithm. (See: CBC, CCM, CFB, CMAC, CTR, DEA, ECB, OFB.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [block](block.md)
-- [mode-of-operation-mode](mode-of-operation-mode.md)
+- [block-cipher-mode-of-operation](block-cipher-mode-of-operation.md)
 - [stream-cipher](stream-cipher.md)
 - [cbc](cbc.md)
 - [ccm](ccm.md)
 - [cfb](cfb.md)
 - [cmac](cmac.md)
-- [dea](dea.md)
-- [ecb](ecb.md)
-- [ofb](ofb.md)
+- [counter-mode-ctr](counter-mode-ctr.md)

@@ -2,12 +2,12 @@
 term: SMS Chat
 slug: sms-chat
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-101 Rev. 1), a facility for exchanging messages
-  in real-time using SMS text messaging that allows previously exchanged messages
-  to be viewed.
+summary: A facility for exchanging messages in real-time using SMS text messaging
+  that allows previously exchanged messages to be viewed.
+summary_source: NIST CSRC (NIST SP 800-101 Rev. 1)
 aliases: []
 related_terms:
-- facility
+- short-message-service-sms
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,4 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/sms_chat
 
 ## Related Terms
-- [facility](facility.md)
+- [short-message-service-sms](short-message-service-sms.md)

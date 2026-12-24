@@ -2,11 +2,11 @@
 term: untrusted party
 slug: untrusted-party
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-226), a party that cannot be expected to keep
-  sensitive data safe or refrain from disclosing it to others.
+summary: A party that cannot be expected to keep sensitive data safe or refrain from
+  disclosing it to others.
+summary_source: NIST CSRC (NIST SP 800-226)
 aliases: []
 related_terms:
-- party
 - sensitive
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/untrusted_party
 
 ## Related Terms
-- [party](party.md)
 - [sensitive](sensitive.md)

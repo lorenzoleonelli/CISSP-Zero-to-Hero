@@ -2,15 +2,11 @@
 term: handshake
 slug: handshake
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), protocol dialogue between
-  two systems for identifying and authenticating themselves to each other, or for
-  synchronizing their operations with each other. Per IETF RFC 4949 (Informational
-  / Cross-reference), protocol dialogue between two systems for identifying and authenticating
+summary: Protocol dialogue between two systems for identifying and authenticating
   themselves to each other, or for synchronizing their operations with each other.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
-related_terms:
-- protocol
-- reference
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -30,7 +26,3 @@ sources:
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
 > "Protocol dialogue between two systems for identifying and authenticating themselves to each other, or for synchronizing their operations with each other."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [protocol](protocol.md)
-- [reference](reference.md)

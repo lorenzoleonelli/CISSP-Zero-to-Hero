@@ -2,13 +2,11 @@
 term: Covert Testing
 slug: covert-testing
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-115), testing performed using covert methods and
-  without the knowledge of the organization’s IT staff, but with full knowledge and
-  permission of upper management.
+summary: Testing performed using covert methods and without the knowledge of the organization’s
+  IT staff, but with full knowledge and permission of upper management.
+summary_source: NIST CSRC (NIST SP 800-115)
 aliases: []
 related_terms:
-- testing
-- knowledge
 - permission
 review_status: sourced_draft
 review_reasons: []
@@ -23,6 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/covert_testing
 
 ## Related Terms
-- [testing](testing.md)
-- [knowledge](knowledge.md)
 - [permission](permission.md)

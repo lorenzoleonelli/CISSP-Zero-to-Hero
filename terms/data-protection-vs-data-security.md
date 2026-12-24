@@ -2,17 +2,16 @@
 term: Data Protection vs. Data Security
 slug: data-protection-vs-data-security
 manual_locked: false
-summary: Per Huntress, data protection focuses on safeguarding personal data from
-  corruption, compromise, or loss, while data security encompasses all measures to
-  guard against unauthorized access to digital data.
+summary: Data protection focuses on safeguarding personal data from corruption, compromise,
+  or loss, while data security encompasses all measures to guard against unauthorized
+  access to digital data.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
-- protection
+- personal-information
 - corruption
 - compromise
 - data-security
-- measures
-- guard
 - unauthorized-access
 review_status: sourced_draft
 review_reasons: []
@@ -27,10 +26,8 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [protection](protection.md)
+- [personal-information](personal-information.md)
 - [corruption](corruption.md)
 - [compromise](compromise.md)
 - [data-security](data-security.md)
-- [measures](measures.md)
-- [guard](guard.md)
 - [unauthorized-access](unauthorized-access.md)

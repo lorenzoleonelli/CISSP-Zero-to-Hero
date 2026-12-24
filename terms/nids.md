@@ -2,18 +2,15 @@
 term: NIDS
 slug: nids
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-86), software that performs packet sniffing and
-  network traffic analysis to identify suspicious activity and record relevant information.
-aliases: []
+summary: Software that performs packet sniffing and network traffic analysis to identify
+  suspicious activity and record relevant information.
+summary_source: NIST CSRC (NIST SP 800-86)
+aliases:
+- Network Intrusion Detection System
 related_terms:
-- software
 - packet
 - sniffing
 - network-traffic
-- analysis
-- identify
-- activity
-- information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,11 +24,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/nids
 
 ## Related Terms
-- [software](software.md)
 - [packet](packet.md)
 - [sniffing](sniffing.md)
 - [network-traffic](network-traffic.md)
-- [analysis](analysis.md)
-- [identify](identify.md)
-- [activity](activity.md)
-- [information](information.md)

@@ -2,8 +2,10 @@
 term: KECCAK Message Authentication Code
 slug: keccak-message-authentication-code
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-185), kECCAK Message Authentication Code.
-aliases: []
+summary: KECCAK Message Authentication Code.
+summary_source: NIST CSRC (NIST SP 800-185)
+aliases:
+- KMAC
 related_terms: []
 review_status: sourced_draft
 review_reasons: []

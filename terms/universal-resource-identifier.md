@@ -2,14 +2,13 @@
 term: Universal Resource Identifier
 slug: universal-resource-identifier
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-15), a uniform resource identifier, or URI, is
-  a short string containing a name or address which refers to an object in the "web.".
-aliases: []
+summary: A uniform resource identifier, or URI, is a short string containing a name
+  or address which refers to an object in the "web."
+summary_source: NIST CSRC (NIST SP 800-15)
+aliases:
+- URI
 related_terms:
 - uniform-resource-identifier-uri
-- string
-- address
-- object
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,6 +23,3 @@ sources:
 
 ## Related Terms
 - [uniform-resource-identifier-uri](uniform-resource-identifier-uri.md)
-- [string](string.md)
-- [address](address.md)
-- [object](object.md)

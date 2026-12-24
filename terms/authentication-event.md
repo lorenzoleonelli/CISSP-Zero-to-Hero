@@ -2,8 +2,9 @@
 term: authentication event
 slug: authentication-event
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4), an attempt by a user to authenticate to
-  an online service that ends in overall success or failure.
+summary: An attempt by a user to authenticate to an online service that ends in overall
+  success or failure.
+summary_source: NIST CSRC (NIST SP 800-63-4)
 aliases: []
 related_terms:
 - authenticate

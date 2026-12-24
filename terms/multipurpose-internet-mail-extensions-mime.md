@@ -2,21 +2,16 @@
 term: Multipurpose Internet Mail Extensions (MIME)
 slug: multipurpose-internet-mail-extensions-mime
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-45 Version 2), a protocol that makes use of the
-  headers in an IETF RFC 2822 message to describe the structure of rich message content.
-  Per IETF RFC 4949 (Informational / Cross-reference), see: Multipurpose Internet
-  Mail Extensions.'
+summary: A protocol that makes use of the headers in an IETF RFC 2822 message to describe
+  the structure of rich message content.
+summary_source: NIST CSRC (NIST SP 800-45 Version 2)
 aliases:
 - Multipurpose Internet Mail Extensions
 - MIME
 related_terms:
 - secure-multipurpose-internet-mail-extensions-s-mime
-- protocol
-- message
-- reference
-- internet-protocol-ip
-- internet
-- american-standard-code-for-information-interchange-ascii
+- internet-engineering-task-force-ietf
+- request-for-comment-rfc
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -46,9 +41,5 @@ sources:
 
 ## Related Terms
 - [secure-multipurpose-internet-mail-extensions-s-mime](secure-multipurpose-internet-mail-extensions-s-mime.md)
-- [protocol](protocol.md)
-- [message](message.md)
-- [reference](reference.md)
-- [internet-protocol-ip](internet-protocol-ip.md)
-- [internet](internet.md)
-- [american-standard-code-for-information-interchange-ascii](american-standard-code-for-information-interchange-ascii.md)
+- [internet-engineering-task-force-ietf](internet-engineering-task-force-ietf.md)
+- [request-for-comment-rfc](request-for-comment-rfc.md)

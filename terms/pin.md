@@ -2,31 +2,18 @@
 term: PIN
 slug: pin
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 1800-17b, NIST SP 1800-17c), a memorized secret typically
-  consisting of only decimal digits. Per IETF RFC 4949, 1a. (I) A character string
-  used as a password to gain access to a system resource. (See: authentication information.)
-  Example: A cryptographic token typically requires its user to enter a PIN in order
-  to access information stored in the token and invoke the token''s cryptographic
-  functions. 1b. (O) An alphanumeric code or password used to authenticate an identity.
-  Tutorial: Despite the words "identification" and "number", a PIN seldom serves as
-  a user identifier, and a PIN''s characters are not necessarily all numeric. Retail
-  banking applications use 4-digit numeric user PINs, but the FORTEZZA PC card uses
-  12-character alphanumeric SSO PINs. (See: SSO PIN, user PIN.) A better name for
-  this concept would have been "personnel authentication system string" (PASS), in
-  which case, an alphanumeric character string for this purpose would have been called,
-  obviously, a "PASSword".'
+summary: A memorized secret typically consisting of only decimal digits.
+summary_source: NIST CSRC (NIST SP 1800-17b, NIST SP 1800-17c)
 aliases:
-- personal identification number (PIN)
 - personal identification number
+- Personnel Identification Number
+- personal identification number (PIN)
 related_terms:
+- personal-identification-number-pin
 - authentication-information
 - sso-pin
 - user-pin
-- personal-identification-number-pin
 - memorized-secret
-- string
-- password
-- access
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -54,7 +41,15 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/pin
 
 ### IETF RFC 4949 — IETF RFC 4949
-> "1a. (I) A character string used as a password to gain access to a system resource. (See: authentication information.) Example: A cryptographic token typically requires its user to enter a PIN in order to access information stored in the token and invoke the token's cryptographic functions. 1b. (O) An alphanumeric code or password used to authenticate an identity. Tutorial: Despite the words "identification" and "number", a PIN seldom serves as a user identifier, and a PIN's characters are not necessarily all numeric. Retail banking applications use 4-digit numeric user PINs, but the FORTEZZA PC card uses 12-character alphanumeric SSO PINs. (See: SSO PIN, user PIN.) A better name for this concept would have been "personnel authentication system string" (PASS), in which case, an alphanumeric character string for this purpose would have been called, obviously, a "PASSword"."
+> 1a. (I) A character string used as a password to gain access to a system resource. (See: authentication information.)
+>
+> Example: A cryptographic token typically requires its user to enter a PIN in order to access information stored in the token and invoke the token's cryptographic functions.
+>
+> 1b. (O) An alphanumeric code or password used to authenticate an identity.
+>
+> Tutorial: Despite the words "identification" and "number", a PIN seldom serves as a user identifier, and a PIN's characters are not necessarily all numeric. Retail banking applications use 4-digit numeric user PINs, but the FORTEZZA PC card uses 12-character alphanumeric SSO PINs. (See: SSO PIN, user PIN.)
+>
+> A better name for this concept would have been "personnel authentication system string" (PASS), in which case, an alphanumeric character string for this purpose would have been called, obviously, a "PASSword".
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
@@ -62,11 +57,8 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
+- [personal-identification-number-pin](personal-identification-number-pin.md)
 - [authentication-information](authentication-information.md)
 - [sso-pin](sso-pin.md)
 - [user-pin](user-pin.md)
-- [personal-identification-number-pin](personal-identification-number-pin.md)
 - [memorized-secret](memorized-secret.md)
-- [string](string.md)
-- [password](password.md)
-- [access](access.md)

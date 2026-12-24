@@ -2,14 +2,16 @@
 term: Forced Command
 slug: forced-command
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7966), a restriction configured for an authorized key
-  that prevents executing commands other than the specified command when logging in
-  using the key. In some SSH implementations, forced command can be configured by
-  using a "command=" restriction in an authorized keys file.
+summary: A restriction configured for an authorized key that prevents executing commands
+  other than the specified command when logging in using the key. In some SSH implementations,
+  forced command can be configured by using a "command=" restriction in an authorized
+  keys file.
+summary_source: NIST CSRC (NISTIR 7966)
 aliases: []
 related_terms:
 - authorized-key
 - authorized-keys-file
+- fortezza-trademark
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,3 +27,4 @@ sources:
 ## Related Terms
 - [authorized-key](authorized-key.md)
 - [authorized-keys-file](authorized-keys-file.md)
+- [fortezza-trademark](fortezza-trademark.md)

@@ -2,12 +2,13 @@
 term: AID
 slug: aid
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-73-4), a globally unique identifier of a card
-  application as defined in ISO/IEC 7816-4.
+summary: A globally unique identifier of a card application as defined in ISO/IEC
+  7816-4.
+summary_source: NIST CSRC (NIST SP 800-73-4)
 aliases: []
 related_terms:
 - globally-unique-identifier
-- application
+- information-security-officer
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +23,4 @@ sources:
 
 ## Related Terms
 - [globally-unique-identifier](globally-unique-identifier.md)
-- [application](application.md)
+- [information-security-officer](information-security-officer.md)

@@ -2,16 +2,12 @@
 term: assurance evidence
 slug: assurance-evidence
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160v1r1), the information upon which decisions
-  regarding assurance, trustworthiness, and risk of the solution are substantiated.
+summary: The information upon which decisions regarding assurance, trustworthiness,
+  and risk of the solution are substantiated.
+summary_source: NIST CSRC (NIST SP 800-160v1r1)
 aliases: []
 related_terms:
-- information
-- assurance
-- trustworthiness
-- specific
-- negative-control-security
-- safety
+- backup-system
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -33,9 +29,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/assurance_evidence
 
 ## Related Terms
-- [information](information.md)
-- [assurance](assurance.md)
-- [trustworthiness](trustworthiness.md)
-- [specific](specific.md)
-- [negative-control-security](negative-control-security.md)
-- [safety](safety.md)
+- [backup-system](backup-system.md)

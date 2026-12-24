@@ -2,12 +2,12 @@
 term: Pseudorandom key
 slug: pseudorandom-key
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-135 Rev. 1), as used in this Recommendation, a
-  binary string that is taken from the output of a PRF.
+summary: As used in this Recommendation, a binary string that is taken from the output
+  of a PRF.
+summary_source: NIST CSRC (NIST SP 800-135 Rev. 1)
 aliases: []
 related_terms:
-- recommendation
-- string
+- prf
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,5 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/pseudorandom_key
 
 ## Related Terms
-- [recommendation](recommendation.md)
-- [string](string.md)
+- [prf](prf.md)

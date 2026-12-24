@@ -2,18 +2,16 @@
 term: FCKMS module
 slug: fckms-module
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), a device that performs a set of key and
-  metadata-management functions for at least one FCKMS and is associated with a cryptographic
-  module. The device may be implemented as hardware, software, and/or firmware.
+summary: A device that performs a set of key and metadata-management functions for
+  at least one FCKMS and is associated with a cryptographic module. The device may
+  be implemented as hardware, software, and/or firmware.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
-- device
-- metadata
-- fckms
 - cryptographic-module
 - hardware
-- software
 - firmware
+- fckms
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,10 +25,7 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/fckms_module
 
 ## Related Terms
-- [device](device.md)
-- [metadata](metadata.md)
-- [fckms](fckms.md)
 - [cryptographic-module](cryptographic-module.md)
 - [hardware](hardware.md)
-- [software](software.md)
 - [firmware](firmware.md)
+- [fckms](fckms.md)

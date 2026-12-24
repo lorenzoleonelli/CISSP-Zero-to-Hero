@@ -2,10 +2,12 @@
 term: Choreography
 slug: choreography
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-95), defines the requirements and sequences through
-  which multiple Web services interact.
+summary: Defines the requirements and sequences through which multiple Web services
+  interact.
+summary_source: NIST CSRC (NIST SP 800-95)
 aliases: []
-related_terms: []
+related_terms:
+- ws
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -17,3 +19,6 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-95)
 > "Defines the requirements and sequences through which multiple Web services interact."
 > Link: https://csrc.nist.gov/glossary/term/choreography
+
+## Related Terms
+- [ws](ws.md)

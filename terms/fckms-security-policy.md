@@ -2,14 +2,12 @@
 term: FCKMS Security Policy
 slug: fckms-security-policy
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), a security policy specific to an FCKMS.
+summary: A security policy specific to an FCKMS.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
 - security-policy
-- specific
 - fckms
-- service-provider
-- fckms-service-using-organization
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -32,7 +30,4 @@ sources:
 
 ## Related Terms
 - [security-policy](security-policy.md)
-- [specific](specific.md)
 - [fckms](fckms.md)
-- [service-provider](service-provider.md)
-- [fckms-service-using-organization](fckms-service-using-organization.md)

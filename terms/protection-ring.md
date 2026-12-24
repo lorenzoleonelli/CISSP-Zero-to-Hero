@@ -2,17 +2,12 @@
 term: protection ring
 slug: protection-ring
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), one of a hierarchy
-  of privileged operation modes of a system that gives certain access rights to processes
-  authorized to operate in that mode. (See: Multics.).'
+summary: 'One of a hierarchy of privileged operation modes of a system that gives
+  certain access rights to processes authorized to operate in that mode. (See: Multics.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - multics
-- reference
-- operation
-- backup
-- access
-- authorized
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,8 +22,3 @@ sources:
 
 ## Related Terms
 - [multics](multics.md)
-- [reference](reference.md)
-- [operation](operation.md)
-- [backup](backup.md)
-- [access](access.md)
-- [authorized](authorized.md)

@@ -2,11 +2,11 @@
 term: Root
 slug: root
 manual_locked: false
-summary: Per SANS, root is the name of the administrator account in Unix systems.
+summary: Root is the name of the administrator account in Unix systems.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - administrator
-- account
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,4 +21,3 @@ sources:
 
 ## Related Terms
 - [administrator](administrator.md)
-- [account](account.md)

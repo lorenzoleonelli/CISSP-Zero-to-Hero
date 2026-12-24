@@ -2,16 +2,14 @@
 term: Backup as a Service (BaaS)
 slug: backup-as-a-service-baas
 manual_locked: false
-summary: Per CISA, backup as a Service (BaaS) is a managed cloud service where a third-party
+summary: Backup as a Service (BaaS) is a managed cloud service where a third-party
   provider handles an organization's data backup, storage, and recovery, replacing
   on-premises tape/disk backups.
+summary_source: CISA Glossary
 aliases:
 - Backup as a Service
 - BaaS
 related_terms:
-- service
-- party
-- provider
 - backup
 - recovery
 review_status: sourced_draft
@@ -27,8 +25,5 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [service](service.md)
-- [party](party.md)
-- [provider](provider.md)
 - [backup](backup.md)
 - [recovery](recovery.md)

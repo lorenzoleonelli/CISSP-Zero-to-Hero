@@ -2,8 +2,8 @@
 term: <em>SK_PRF</em>
 slug: em-sk-prf-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-208), an n-byte key used to pseudorandomly generate
-  the randomizer r.
+summary: An n-byte key used to pseudorandomly generate the randomizer r.
+summary_source: NIST CSRC (NIST SP 800-208)
 aliases: []
 related_terms: []
 review_status: sourced_draft

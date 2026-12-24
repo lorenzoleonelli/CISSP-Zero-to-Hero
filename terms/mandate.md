@@ -2,8 +2,8 @@
 term: mandate
 slug: mandate
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-175A), a mandatory order or requirement under
-  statute.
+summary: A mandatory order or requirement under statute.
+summary_source: NIST CSRC (NIST SP 800-175A)
 aliases: []
 related_terms: []
 review_status: sourced_draft

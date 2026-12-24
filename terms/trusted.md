@@ -2,15 +2,12 @@
 term: Trusted
 slug: trusted
 manual_locked: false
-summary: 'Per NIST CSRC (NISTIR 8320A, NISTIR 8320B), an element that another element
-  relies upon to fulfill critical requirements on its behalf. Per IETF RFC 4949 (Informational
-  / Cross-reference), see: secondary definition under "trust".'
+summary: An element that another element relies upon to fulfill critical requirements
+  on its behalf.
+summary_source: NIST CSRC (NISTIR 8320A, NISTIR 8320B)
 aliases: []
 related_terms:
-- element
 - critical
-- reference
-- trust
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -32,7 +29,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [element](element.md)
 - [critical](critical.md)
-- [reference](reference.md)
-- [trust](trust.md)

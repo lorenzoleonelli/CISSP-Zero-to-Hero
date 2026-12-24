@@ -2,13 +2,13 @@
 term: Tailored Security Control Baseline
 slug: tailored-security-control-baseline
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39,
-  NIST SP 800-53A Rev. 4), a set of security controls resulting from the application
-  of tailoring guidance to the security control baseline. See Tailoring.
+summary: A set of security controls resulting from the application of tailoring guidance
+  to the security control baseline. See Tailoring.
+summary_source: NIST CSRC (NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39,
+  NIST SP 800-53A Rev. 4)
 aliases: []
 related_terms:
 - security-controls
-- application
 - security-control-baseline
 review_status: needs_review
 review_reasons:
@@ -33,5 +33,4 @@ sources:
 
 ## Related Terms
 - [security-controls](security-controls.md)
-- [application](application.md)
 - [security-control-baseline](security-control-baseline.md)

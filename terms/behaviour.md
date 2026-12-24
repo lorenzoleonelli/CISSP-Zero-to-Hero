@@ -2,15 +2,13 @@
 term: Behaviour
 slug: behaviour
 manual_locked: false
-summary: Per CISA, the extent to which an individual practices several types of cybersecurity
+summary: the extent to which an individual practices several types of cybersecurity
   measures to avoid or attenuate the types of cyber threats that they are vulnerable
-  to.
+  to
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- individual
 - cybersecurity
-- measures
-- cyber
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +22,4 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [individual](individual.md)
 - [cybersecurity](cybersecurity.md)
-- [measures](measures.md)
-- [cyber](cyber.md)

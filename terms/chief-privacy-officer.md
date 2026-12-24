@@ -2,22 +2,17 @@
 term: Chief Privacy Officer
 slug: chief-privacy-officer
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-50r1), a senior official designated by the head
-  of each agency to have agency-wide responsibilities for privacy, including the implementation
-  of privacy protections; compliance with federal laws, regulations, and policies
-  related to privacy; the management of privacy risks at the agency; and a central
-  policy-making role in the agency’s development and evaluation of legislative, regulatory,
-  and other policy proposals.
-aliases: []
+summary: A senior official designated by the head of each agency to have agency-wide
+  responsibilities for privacy, including the implementation of privacy protections;
+  compliance with federal laws, regulations, and policies related to privacy; the
+  management of privacy risks at the agency; and a central policy-making role in…
+summary_source: NIST CSRC (NIST SP 800-50r1)
+aliases:
+- CPO
+- Senior Agency Official for Privacy
 related_terms:
+- senior-agency-official-for-privacy
 - privacy
-- implementation
-- fckms-services-protections
-- policy
-- evaluation
-- person
-- privacy-requirements
-- personal-information
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -68,11 +63,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/chief_privacy_officer
 
 ## Related Terms
+- [senior-agency-official-for-privacy](senior-agency-official-for-privacy.md)
 - [privacy](privacy.md)
-- [implementation](implementation.md)
-- [fckms-services-protections](fckms-services-protections.md)
-- [policy](policy.md)
-- [evaluation](evaluation.md)
-- [person](person.md)
-- [privacy-requirements](privacy-requirements.md)
-- [personal-information](personal-information.md)

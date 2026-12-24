@@ -2,8 +2,9 @@
 term: Cloud Security Best Practices
 slug: cloud-security-best-practices
 manual_locked: false
-summary: Per Huntress, cloud security best practices are recommended practices for
-  organizations to implement during cloud adoption to protect against cyberattacks.
+summary: Cloud security best practices are recommended practices for organizations
+  to implement during cloud adoption to protect against cyberattacks.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms: []
 review_status: sourced_draft

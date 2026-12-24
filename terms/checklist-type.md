@@ -2,11 +2,10 @@
 term: Checklist Type
 slug: checklist-type
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-70 Rev. 4), the type of checklist, such as Compliance,
-  Vulnerability, and Specialized.
+summary: The type of checklist, such as Compliance, Vulnerability, and Specialized.
+summary_source: NIST CSRC (NIST SP 800-70 Rev. 4)
 aliases: []
 related_terms:
-- checklist
 - vulnerability
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/checklist_type
 
 ## Related Terms
-- [checklist](checklist.md)
 - [vulnerability](vulnerability.md)

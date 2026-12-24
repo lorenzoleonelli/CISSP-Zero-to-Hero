@@ -2,11 +2,13 @@
 term: NIST standards
 slug: nist-standards
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 5),
-  federal Information Processing Standards (FIPS) and NIST Recommendations.
+summary: Federal Information Processing Standards (FIPS) and NIST Recommendations.
+summary_source: NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev.
+  5)
 aliases: []
 related_terms:
 - federal-information-processing-standards-fips
+- national-institute-of-standards-and-technology-nist
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,3 +23,4 @@ sources:
 
 ## Related Terms
 - [federal-information-processing-standards-fips](federal-information-processing-standards-fips.md)
+- [national-institute-of-standards-and-technology-nist](national-institute-of-standards-and-technology-nist.md)

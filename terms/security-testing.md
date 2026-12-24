@@ -2,13 +2,12 @@
 term: Security testing
 slug: security-testing
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), testing that attempts to verify that an
-  implementation protects data and maintains functionality as intended.
+summary: Testing that attempts to verify that an implementation protects data and
+  maintains functionality as intended.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
-- testing
 - verify
-- implementation
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/security_testing
 
 ## Related Terms
-- [testing](testing.md)
 - [verify](verify.md)
-- [implementation](implementation.md)

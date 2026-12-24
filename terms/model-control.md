@@ -2,14 +2,13 @@
 term: model control
 slug: model-control
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), a capability with which an attacker can
-  control the machine learning model parameters.
+summary: A capability with which an attacker can control the machine learning model
+  parameters.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
-- capability
 - attacker
 - machine-learning
-- model
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,7 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/model_control
 
 ## Related Terms
-- [capability](capability.md)
 - [attacker](attacker.md)
 - [machine-learning](machine-learning.md)
-- [model](model.md)

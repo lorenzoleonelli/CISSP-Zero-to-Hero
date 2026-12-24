@@ -2,8 +2,10 @@
 term: Galois/Counter Mode
 slug: galois-counter-mode
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38D), galois/Counter Mode.
-aliases: []
+summary: Galois/Counter Mode
+summary_source: NIST CSRC (NIST SP 800-38D)
+aliases:
+- GCM
 related_terms: []
 review_status: sourced_draft
 review_reasons: []

@@ -2,18 +2,14 @@
 term: European Telecommunication Standards Institute (ETSI)
 slug: european-telecommunication-standards-institute-etsi
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), an independent, non-profit
-  organization, based in France, that is officially recognized by the European Commission
-  and responsible for standardization of information and communication technologies
-  within Europe. Tutorial: ETSI maintains the standards for a number of security algorithms,
-  including encryption algorithms for mobile telephone systems in Europe.'
+summary: An independent, non-profit organization, based in France, that is officially
+  recognized by the European Commission and responsible for standardization of information
+  and communication technologies within Europe.
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases:
 - European Telecommunication Standards Institute
 - ETSI
-related_terms:
-- information
-- negative-control-security
-- encryption
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,10 +19,7 @@ sources:
 ---
 
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "An independent, non-profit organization, based in France, that is officially recognized by the European Commission and responsible for standardization of information and communication technologies within Europe. Tutorial: ETSI maintains the standards for a number of security algorithms, including encryption algorithms for mobile telephone systems in Europe."
+> An independent, non-profit organization, based in France, that is officially recognized by the European Commission and responsible for standardization of information and communication technologies within Europe.
+>
+> Tutorial: ETSI maintains the standards for a number of security algorithms, including encryption algorithms for mobile telephone systems in Europe.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [information](information.md)
-- [negative-control-security](negative-control-security.md)
-- [encryption](encryption.md)

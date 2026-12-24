@@ -2,17 +2,16 @@
 term: electronic codebook (ECB)
 slug: electronic-codebook-ecb
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), a block cipher mode in which
-  a plaintext block is used directly as input to the encryption algorithm and the
-  resultant output block is used directly as cipher text [FP081]. (See: block cipher,
-  [SP38A].).'
+summary: 'A block cipher mode in which a plaintext block is used directly as input
+  to the encryption algorithm and the resultant output block is used directly as cipher
+  text [FP081]. (See: block cipher, [SP38A].)'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases:
 - electronic codebook
 - ECB
 related_terms:
 - block-cipher
 - plaintext
-- block
 - encryption
 - algorithm
 - output-block
@@ -32,7 +31,6 @@ sources:
 ## Related Terms
 - [block-cipher](block-cipher.md)
 - [plaintext](plaintext.md)
-- [block](block.md)
 - [encryption](encryption.md)
 - [algorithm](algorithm.md)
 - [output-block](output-block.md)

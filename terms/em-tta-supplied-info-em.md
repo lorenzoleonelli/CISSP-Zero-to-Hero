@@ -2,11 +2,12 @@
 term: <em>TTA_supplied_info</em>
 slug: em-tta-supplied-info-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-102), additional information that is included
-  in the timestamped_data by a TTA during the generation of a timestamp_signature.
+summary: Additional information that is included in the timestamped_data by a TTA
+  during the generation of a timestamp_signature.
+summary_source: NIST CSRC (NIST SP 800-102)
 aliases: []
 related_terms:
-- information
+- trusted-timestamp-authority-tta
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,4 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/tta_supplied_info
 
 ## Related Terms
-- [information](information.md)
+- [trusted-timestamp-authority-tta](trusted-timestamp-authority-tta.md)

@@ -2,25 +2,13 @@
 term: Entropy
 slug: entropy
 manual_locked: false
-summary: 'Per NIST CSRC (NIST IR 8427), a measure of the randomness or uncertainty
-  of a random variable. Per IETF RFC 4949, 1. (I) An information-theoretic measure
-  (usually stated as a number of bits) of the amount of uncertainty that an attacker
-  faces to determine the value of a secret. [SP63] (See: strength.) Example: If a
-  password is said to contain at least 20 bits of entropy, that means that it must
-  be as hard to find the password as to guess a 20-bit random number. 2. (I) An information-theoretic
-  measure (usually stated as a number of bits) of the amount of information in a message;
-  i.e., the minimum number of bits needed to encode all possible meanings of that
-  message. [Schn] (See: uncertainty.).'
+summary: A measure of the randomness or uncertainty of a random variable.
+summary_source: NIST CSRC (NIST IR 8427)
 aliases: []
 related_terms:
 - strength
 - uncertainty
 - random-variable
-- information
-- attacker
-- value
-- secret
-- password
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -101,15 +89,14 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/entropy
 
 ### IETF RFC 4949 — IETF RFC 4949
-> "1. (I) An information-theoretic measure (usually stated as a number of bits) of the amount of uncertainty that an attacker faces to determine the value of a secret. [SP63] (See: strength.) Example: If a password is said to contain at least 20 bits of entropy, that means that it must be as hard to find the password as to guess a 20-bit random number. 2. (I) An information-theoretic measure (usually stated as a number of bits) of the amount of information in a message; i.e., the minimum number of bits needed to encode all possible meanings of that message. [Schn] (See: uncertainty.)"
+> 1. (I) An information-theoretic measure (usually stated as a number of bits) of the amount of uncertainty that an attacker faces to determine the value of a secret. [SP63] (See: strength.)
+>
+> Example: If a password is said to contain at least 20 bits of entropy, that means that it must be as hard to find the password as to guess a 20-bit random number.
+>
+> 2. (I) An information-theoretic measure (usually stated as a number of bits) of the amount of information in a message; i.e., the minimum number of bits needed to encode all possible meanings of that message. [Schn] (See: uncertainty.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [strength](strength.md)
 - [uncertainty](uncertainty.md)
 - [random-variable](random-variable.md)
-- [information](information.md)
-- [attacker](attacker.md)
-- [value](value.md)
-- [secret](secret.md)
-- [password](password.md)

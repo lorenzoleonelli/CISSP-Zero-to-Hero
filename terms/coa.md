@@ -2,28 +2,20 @@
 term: COA
 slug: coa
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-57 Part 2 Rev.1), the cryptographic key management
-  system (CKMS) entity that provides overall CKMS data synchronization and system
-  security oversight for an organization or set of organizations.
-aliases: []
+summary: The cryptographic key management system (CKMS) entity that provides overall
+  CKMS data synchronization and system security oversight for an organization or set
+  of organizations.
+summary_source: NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
+aliases:
+- Central Oversight Authority
 related_terms:
-- cryptographic-key
-- backup
-- entity
+- ckms
 - synchronization
-- negative-control-security
-- situation
-- response
-- measures
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced_draft
+review_reasons: []
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
-  url: https://csrc.nist.gov/glossary/term/coa
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-30 Rev. 1)
   url: https://csrc.nist.gov/glossary/term/coa
 ---
 
@@ -31,16 +23,6 @@ sources:
 > "The cryptographic key management system (CKMS) entity that provides overall CKMS data synchronization and system security oversight for an organization or set of organizations."
 > Link: https://csrc.nist.gov/glossary/term/coa
 
-### NIST CSRC — NIST CSRC (NIST SP 800-30 Rev. 1)
-> "A time-phased or situation-dependent combination of risk response measures."
-> Link: https://csrc.nist.gov/glossary/term/coa
-
 ## Related Terms
-- [cryptographic-key](cryptographic-key.md)
-- [backup](backup.md)
-- [entity](entity.md)
+- [ckms](ckms.md)
 - [synchronization](synchronization.md)
-- [negative-control-security](negative-control-security.md)
-- [situation](situation.md)
-- [response](response.md)
-- [measures](measures.md)

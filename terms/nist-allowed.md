@@ -2,12 +2,13 @@
 term: NIST-allowed
 slug: nist-allowed
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), specified in a list of allowed security
-  functions (e.g., in an annex to [FIPS 140]).
+summary: Specified in a list of allowed security functions (e.g., in an annex to [FIPS
+  140]).
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
-- allowed
 - security-functions
+- federal-information-processing-standards-fips
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,5 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/nist_allowed
 
 ## Related Terms
-- [allowed](allowed.md)
 - [security-functions](security-functions.md)
+- [federal-information-processing-standards-fips](federal-information-processing-standards-fips.md)

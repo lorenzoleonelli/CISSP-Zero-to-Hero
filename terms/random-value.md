@@ -2,7 +2,8 @@
 term: Random value
 slug: random-value
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-106), a sufficient entropy bit string.
+summary: A sufficient entropy bit string.
+summary_source: NIST CSRC (NIST SP 800-106)
 aliases: []
 related_terms:
 - entropy

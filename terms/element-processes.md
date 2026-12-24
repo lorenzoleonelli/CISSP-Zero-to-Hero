@@ -2,11 +2,11 @@
 term: Element Processes
 slug: element-processes
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-161, NISTIR 7622), a series of operations performed
-  in the making or treatment of an element; performing operations on elements/data.
+summary: A series of operations performed in the making or treatment of an element;
+  performing operations on elements/data.
+summary_source: NIST CSRC (NIST SP 800-161, NISTIR 7622)
 aliases: []
-related_terms:
-- element
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-161, NISTIR 7622)
 > "A series of operations performed in the making or treatment of an element; performing operations on elements/data."
 > Link: https://csrc.nist.gov/glossary/term/element_processes
-
-## Related Terms
-- [element](element.md)

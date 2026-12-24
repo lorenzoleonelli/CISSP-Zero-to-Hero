@@ -2,18 +2,14 @@
 term: Layered Binary Label
 slug: layered-binary-label
 manual_locked: false
-summary: Per NIST CSRC (Cybersecurity Labeling for Consumer IoT Products), label that
-  has only one design and is applied to IoT products that meet appropriate requirements
-  but allows for unique layers that provide specific information about the IoT product
-  (e.g., URL or scannable code).
+summary: Label that has only one design and is applied to IoT products that meet appropriate
+  requirements but allows for unique layers that provide specific information about
+  the IoT product (e.g., URL or scannable code).
+summary_source: NIST CSRC (Cybersecurity Labeling for Consumer IoT Products)
 aliases: []
 related_terms:
-- cybersecurity
-- label
-- design
-- specific
-- information
 - iot-product
+- uniform-resource-locator-url
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,9 +23,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/layered_binary_label
 
 ## Related Terms
-- [cybersecurity](cybersecurity.md)
-- [label](label.md)
-- [design](design.md)
-- [specific](specific.md)
-- [information](information.md)
 - [iot-product](iot-product.md)
+- [uniform-resource-locator-url](uniform-resource-locator-url.md)

@@ -2,18 +2,15 @@
 term: Randomness extraction
 slug: randomness-extraction
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56C Rev. 2), the first step in the two-step key-derivation
-  procedure specified in this Recommendation; during this step, a key-derivation key
-  is produced from a shared secret.
+summary: The first step in the two-step key-derivation procedure specified in this
+  Recommendation; during this step, a key-derivation key is produced from a shared
+  secret.
+summary_source: NIST CSRC (NIST SP 800-56C Rev. 2)
 aliases: []
 related_terms:
-- first
 - key-derivation-procedure
-- recommendation
-- key-derivation-key
+- kdk
 - shared-secret
-- key-derivation
-- key-expansion
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -42,10 +39,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/randomness_extraction
 
 ## Related Terms
-- [first](first.md)
 - [key-derivation-procedure](key-derivation-procedure.md)
-- [recommendation](recommendation.md)
-- [key-derivation-key](key-derivation-key.md)
+- [kdk](kdk.md)
 - [shared-secret](shared-secret.md)
-- [key-derivation](key-derivation.md)
-- [key-expansion](key-expansion.md)

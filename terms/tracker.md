@@ -2,13 +2,11 @@
 term: tracker
 slug: tracker
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), an attack technique for achieving
-  unauthorized disclosure from a statistical database. [Denns] (See: Tutorial under
-  "inference control".).'
+summary: 'An attack technique for achieving unauthorized disclosure from a statistical
+  database. [Denns] (See: Tutorial under "inference control".)'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
-- attack
-- technique
 - unauthorized-disclosure
 - inference-control
 review_status: sourced_draft
@@ -24,7 +22,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [attack](attack.md)
-- [technique](technique.md)
 - [unauthorized-disclosure](unauthorized-disclosure.md)
 - [inference-control](inference-control.md)

@@ -2,8 +2,8 @@
 term: SCAP source data stream
 slug: scap-source-data-stream
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2), an SCAP data
-  stream that holds input (source) content.
+summary: An SCAP data stream that holds input (source) content.
+summary_source: NIST CSRC (NIST SP 800-126 Rev. 3, NIST SP 800-126 Rev. 2)
 aliases: []
 related_terms:
 - scap-data-stream

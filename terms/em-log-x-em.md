@@ -2,8 +2,8 @@
 term: <em>log(x)</em>
 slug: em-log-x-em
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-22 Rev. 1a), the natural logarithm of x: log(x)
-  = loge(x) = ln(x).'
+summary: 'The natural logarithm of x: log(x) = loge(x) = ln(x).'
+summary_source: NIST CSRC (NIST SP 800-22 Rev. 1a)
 aliases: []
 related_terms: []
 review_status: sourced_draft

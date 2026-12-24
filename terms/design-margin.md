@@ -2,16 +2,13 @@
 term: design margin
 slug: design-margin
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160v1r1), the margin allocated during design based
-  on assessments of uncertainty and unknowns. This margin is often consumed as the
-  design matures.
-aliases: []
-related_terms:
+summary: The margin allocated during design based on assessments of uncertainty and
+  unknowns. This margin is often consumed as the design matures.
+summary_source: NIST CSRC (NIST SP 800-160v1r1)
+aliases:
 - margin
-- design
+related_terms:
 - uncertainty
-- allowed
-- account
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -33,8 +30,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/design_margin
 
 ## Related Terms
-- [margin](margin.md)
-- [design](design.md)
 - [uncertainty](uncertainty.md)
-- [allowed](allowed.md)
-- [account](account.md)

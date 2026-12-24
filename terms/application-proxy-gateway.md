@@ -2,17 +2,14 @@
 term: Application-Proxy Gateway
 slug: application-proxy-gateway
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-41 Rev. 1), a firewall capability that combines
-  lower-layer access control with upper layer-functionality, and includes a proxy
-  agent that acts as an intermediary between two hosts that wish to communicate with
-  each other.
+summary: A firewall capability that combines lower-layer access control with upper
+  layer-functionality, and includes a proxy agent that acts as an intermediary between
+  two hosts that wish to communicate with each other.
+summary_source: NIST CSRC (NIST SP 800-41 Rev. 1)
 aliases: []
 related_terms:
 - firewall
-- capability
-- access-control
-- proxy
-- agent
+- ac
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,7 +24,4 @@ sources:
 
 ## Related Terms
 - [firewall](firewall.md)
-- [capability](capability.md)
-- [access-control](access-control.md)
-- [proxy](proxy.md)
-- [agent](agent.md)
+- [ac](ac.md)

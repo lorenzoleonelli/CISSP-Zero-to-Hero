@@ -2,16 +2,13 @@
 term: identity resolution
 slug: identity-resolution
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), the process of collecting
-  information about an applicant to uniquely distinguish an individual within the
-  context of the population that the CSP serves.
-aliases: []
+summary: The process of collecting information about an applicant to uniquely distinguish
+  an individual within the context of the population that the CSP serves.
+summary_source: NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
+aliases:
+- resolution
 related_terms:
-- process
-- information
-- applicant
-- individual
-- context
+- credential-service-provider-csp
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,8 +22,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/identity_resolution
 
 ## Related Terms
-- [process](process.md)
-- [information](information.md)
-- [applicant](applicant.md)
-- [individual](individual.md)
-- [context](context.md)
+- [credential-service-provider-csp](credential-service-provider-csp.md)

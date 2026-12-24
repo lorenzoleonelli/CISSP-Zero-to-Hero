@@ -2,7 +2,8 @@
 term: <em>MacKeyLen</em>
 slug: em-mackeylen-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2), the byte length of the MacKey.
+summary: The byte length of the MacKey.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2)
 aliases: []
 related_terms:
 - byte-length

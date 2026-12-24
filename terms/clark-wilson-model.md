@@ -2,8 +2,9 @@
 term: Clark-Wilson model
 slug: clark-wilson-model
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), a security model [Clark] to
-  maintain data integrity in the commercial world. (Compare: Bell-LaPadula model.).'
+summary: 'A security model [Clark] to maintain data integrity in the commercial world.
+  (Compare: Bell-LaPadula model.)'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - bell-lapadula-model

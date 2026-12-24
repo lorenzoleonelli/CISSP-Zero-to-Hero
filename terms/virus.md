@@ -2,29 +2,14 @@
 term: Virus
 slug: virus
 manual_locked: false
-summary: Per SANS, a hidden, self-replicating section of computer software, usually
-  malicious logic, that propagates by infecting - i.e., inserting a copy of itself
-  into and becoming part of - another program. A virus cannot run by itself; it requires
-  that its host program be run to make the virus active. Per CISA, a computer program
-  that can replicate itself, infect a computer without permission or knowledge of
-  the user, and then spread or propagate to another computer. Per IETF RFC 4949 (Informational
-  / Cross-reference), a self-replicating (and usually hidden) section of computer
-  software (usually malicious logic) that propagates by infecting -- i.e., inserting
-  a copy of itself into and becoming part of -- another program. A virus cannot run
-  by itself; it requires that its host program be run to make the virus active. Per
-  Huntress, a computer virus is malicious software crafted to replicate, spread, and
-  cause harm, such as slowing down devices, corrupting files, or stealing sensitive
-  data.
+summary: A hidden, self-replicating section of computer software, usually malicious
+  logic, that propagates by infecting - i.e., inserting a copy of itself into and
+  becoming part of - another program. A virus cannot run by itself; it requires that
+  its host program be run to make the virus active.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
-- computer
-- software
 - malicious-logic
-- permission
-- knowledge
-- reference
-- computer-virus
-- sensitive
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -60,11 +45,4 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [computer](computer.md)
-- [software](software.md)
 - [malicious-logic](malicious-logic.md)
-- [permission](permission.md)
-- [knowledge](knowledge.md)
-- [reference](reference.md)
-- [computer-virus](computer-virus.md)
-- [sensitive](sensitive.md)

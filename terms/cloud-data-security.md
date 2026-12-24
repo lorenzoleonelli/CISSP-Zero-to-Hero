@@ -2,8 +2,9 @@
 term: Cloud Data Security
 slug: cloud-data-security
 manual_locked: false
-summary: Per Huntress, cloud data security is the technologies and policies that protect
-  data in the cloud from loss, leakage, misuse, breaches, and unauthorized access.
+summary: Cloud data security is the technologies and policies that protect data in
+  the cloud from loss, leakage, misuse, breaches, and unauthorized access.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - misuse

@@ -2,20 +2,16 @@
 term: Distribution
 slug: distribution
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57
-  Part 1 Rev. 3), the transport of a key and other keying material from an entity
-  that either owns or generates the key to another entity that is intended to use
-  the key.
-aliases: []
+summary: The transport of a key and other keying material from an entity that either
+  owns or generates the key to another entity that is intended to use the key.
+summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-57 Part 1 Rev. 4, NIST SP
+  800-57 Part 1 Rev. 3)
+aliases:
+- key distribution
 related_terms:
-- keying-material
-- entity
-- key-transport
 - key-distribution
-- key-information
-- sender
-- process
-- key-transport-automated
+- key-transport
+- keying-material
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -67,11 +63,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/distribution
 
 ## Related Terms
-- [keying-material](keying-material.md)
-- [entity](entity.md)
-- [key-transport](key-transport.md)
 - [key-distribution](key-distribution.md)
-- [key-information](key-information.md)
-- [sender](sender.md)
-- [process](process.md)
-- [key-transport-automated](key-transport-automated.md)
+- [key-transport](key-transport.md)
+- [keying-material](keying-material.md)

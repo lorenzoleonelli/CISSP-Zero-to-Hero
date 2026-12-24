@@ -2,15 +2,16 @@
 term: Generation-Encryption
 slug: generation-encryption
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38C), the process of CCM in which a MAC is generated
-  on the payload and the associated data, and encryption is applied to the payload
-  and the MAC.
+summary: The process of CCM in which a MAC is generated on the payload and the associated
+  data, and encryption is applied to the payload and the MAC.
+summary_source: NIST CSRC (NIST SP 800-38C)
 aliases: []
 related_terms:
-- process
 - payload
-- associated-data
+- ad
 - encryption
+- ccm
+- mandatory-access-control-mac
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +25,8 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/generation_encryption
 
 ## Related Terms
-- [process](process.md)
 - [payload](payload.md)
-- [associated-data](associated-data.md)
+- [ad](ad.md)
 - [encryption](encryption.md)
+- [ccm](ccm.md)
+- [mandatory-access-control-mac](mandatory-access-control-mac.md)

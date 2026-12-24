@@ -2,19 +2,13 @@
 term: Seed
 slug: seed
 manual_locked: false
-summary: Per NIST CSRC (FIPS 204, NIST SP 800-227), a bit string used as input to
-  a pseudorandom process. Per IETF RFC 4949 (Informational / Cross-reference), a value
-  that is an input to a pseudorandom number generator.
-aliases: []
+summary: A bit string used as input to a pseudorandom process.
+summary_source: NIST CSRC (FIPS 204, NIST SP 800-227)
+aliases:
+- RBG seed
 related_terms:
 - bit-string
 - pseudorandom
-- process
-- reference
-- value
-- pseudorandom-number-generator-prng
-- secret
-- deterministic-random-bit-generator
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -87,9 +81,3 @@ sources:
 ## Related Terms
 - [bit-string](bit-string.md)
 - [pseudorandom](pseudorandom.md)
-- [process](process.md)
-- [reference](reference.md)
-- [value](value.md)
-- [pseudorandom-number-generator-prng](pseudorandom-number-generator-prng.md)
-- [secret](secret.md)
-- [deterministic-random-bit-generator](deterministic-random-bit-generator.md)

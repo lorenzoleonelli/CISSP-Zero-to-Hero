@@ -2,11 +2,10 @@
 term: IPComp
 slug: ipcomp
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-77), protocol used to perform lossless compression
-  for packet payloads.
+summary: Protocol used to perform lossless compression for packet payloads.
+summary_source: NIST CSRC (NIST SP 800-77)
 aliases: []
 related_terms:
-- protocol
 - compression
 - packet
 review_status: needs_review
@@ -30,6 +29,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/ipcomp
 
 ## Related Terms
-- [protocol](protocol.md)
 - [compression](compression.md)
 - [packet](packet.md)

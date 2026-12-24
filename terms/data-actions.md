@@ -2,12 +2,11 @@
 term: Data Actions
 slug: data-actions
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8062, NISTIR 8228), system operations that process
-  PII.
+summary: System operations that process PII.
+summary_source: NIST CSRC (NISTIR 8062, NISTIR 8228)
 aliases: []
 related_terms:
-- backup
-- process
+- personal-identifying-information-personally-identifiable-information-pii
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,5 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/data_actions
 
 ## Related Terms
-- [backup](backup.md)
-- [process](process.md)
+- [personal-identifying-information-personally-identifiable-information-pii](personal-identifying-information-personally-identifiable-information-pii.md)

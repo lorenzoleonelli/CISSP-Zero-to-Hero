@@ -2,8 +2,9 @@
 term: Store-and-Forward
 slug: store-and-forward
 manual_locked: false
-summary: Per SANS, store-and-Forward is a method of switching where the entire packet
-  is read by a switch to determine if it is intact before forwarding it.
+summary: Store-and-Forward is a method of switching where the entire packet is read
+  by a switch to determine if it is intact before forwarding it.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - packet

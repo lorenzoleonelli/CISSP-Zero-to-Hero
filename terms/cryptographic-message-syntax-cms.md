@@ -2,24 +2,21 @@
 term: Cryptographic Message Syntax (CMS)
 slug: cryptographic-message-syntax-cms
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), an encapsulation syntax
-  (RFC 3852) for digital signatures, hashes, and encryption of arbitrary messages.
-  Tutorial: CMS derives from PKCS #7. CMS values are specified with ASN.1 and use
-  BER encoding. The syntax permits multiple encapsulation with nesting, permits arbitrary
-  attributes to be signed along with message content, and supports a variety of architectures
-  for digital certificate-based key management.'
+summary: 'An encapsulation syntax (RFC 3852) for digital signatures, hashes, and encryption
+  of arbitrary messages. Tutorial: CMS derives from PKCS #7. CMS values are specified
+  with ASN.1 and use BER encoding.'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases:
 - Cryptographic Message Syntax
 - CMS
 related_terms:
-- reference
 - encapsulation
-- syntax
 - encryption
-- pkcs-7
-- abstract-syntax-notation-one-asn-1
-- message
-- digital-certificate
+- request-for-comment-rfc
+- cms
+- pkcs
+- autonomous-system-number-asn
+- basic-encoding-rules-ber
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -29,15 +26,16 @@ sources:
 ---
 
 ### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "An encapsulation syntax (RFC 3852) for digital signatures, hashes, and encryption of arbitrary messages. Tutorial: CMS derives from PKCS #7. CMS values are specified with ASN.1 and use BER encoding. The syntax permits multiple encapsulation with nesting, permits arbitrary attributes to be signed along with message content, and supports a variety of architectures for digital certificate-based key management."
+> An encapsulation syntax (RFC 3852) for digital signatures, hashes, and encryption of arbitrary messages.
+>
+> Tutorial: CMS derives from PKCS #7. CMS values are specified with ASN.1 and use BER encoding. The syntax permits multiple encapsulation with nesting, permits arbitrary attributes to be signed along with message content, and supports a variety of architectures for digital certificate-based key management.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [reference](reference.md)
 - [encapsulation](encapsulation.md)
-- [syntax](syntax.md)
 - [encryption](encryption.md)
-- [pkcs-7](pkcs-7.md)
-- [abstract-syntax-notation-one-asn-1](abstract-syntax-notation-one-asn-1.md)
-- [message](message.md)
-- [digital-certificate](digital-certificate.md)
+- [request-for-comment-rfc](request-for-comment-rfc.md)
+- [cms](cms.md)
+- [pkcs](pkcs.md)
+- [autonomous-system-number-asn](autonomous-system-number-asn.md)
+- [basic-encoding-rules-ber](basic-encoding-rules-ber.md)

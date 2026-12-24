@@ -2,13 +2,14 @@
 term: USSD
 slug: ussd
 manual_locked: false
-summary: Per Huntress, uSSD is a direct phone call to a service, but instead of talking,
-  you're texting in real-time. The key difference between SMS and USSD is that USSD
-  keeps the connection open during your entire interaction, making it perfect for
-  things like checking your bank balance or topping up your phone credit.
+summary: USSD is a direct phone call to a service, but instead of talking, you're
+  texting in real-time. The key difference between SMS and USSD is that USSD keeps
+  the connection open during your entire interaction, making it perfect for things
+  like checking your bank balance or topping up your phone credit.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
-- service
+- short-message-service-sms
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +23,4 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [service](service.md)
+- [short-message-service-sms](short-message-service-sms.md)

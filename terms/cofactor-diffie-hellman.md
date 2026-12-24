@@ -2,13 +2,13 @@
 term: Cofactor Diffie-Hellman
 slug: cofactor-diffie-hellman
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56A Rev. 2), the cofactor ECC Diffie-Hellman key-agreement
-  primitive.
-aliases: []
+summary: The cofactor ECC Diffie-Hellman key-agreement primitive.
+summary_source: NIST CSRC (NIST SP 800-56A Rev. 2)
+aliases:
+- CDH
 related_terms:
-- diffie-hellman
-- agreement
-- primitive
+- dh
+- ecc
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/cofactor_diffie_hellman
 
 ## Related Terms
-- [diffie-hellman](diffie-hellman.md)
-- [agreement](agreement.md)
-- [primitive](primitive.md)
+- [dh](dh.md)
+- [ecc](ecc.md)

@@ -2,19 +2,16 @@
 term: access mode
 slug: access-mode
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a distinct type of
-  data processing operation (e.g., read, write, append, or execute, or a combination
-  of operations) that a subject can potentially perform on an object in an information
-  system. [Huff] (See: read, write.).'
+summary: 'A distinct type of data processing operation (e.g., read, write, append,
+  or execute, or a combination of operations) that a subject can potentially perform
+  on an object in an information system. [Huff] (See: read, write.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - read
 - write
-- reference
 - data-processing
-- operation
 - subject
-- object
 - information-system
 review_status: sourced_draft
 review_reasons: []
@@ -31,9 +28,6 @@ sources:
 ## Related Terms
 - [read](read.md)
 - [write](write.md)
-- [reference](reference.md)
 - [data-processing](data-processing.md)
-- [operation](operation.md)
 - [subject](subject.md)
-- [object](object.md)
 - [information-system](information-system.md)

@@ -2,8 +2,9 @@
 term: Basis vector
 slug: basis-vector
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-20), a vector consisting of a ―1‖ in the ithposition
-  and ―0‖ in all of the other positions.
+summary: A vector consisting of a ―1‖ in the ithposition and ―0‖ in all of the other
+  positions.
+summary_source: NIST CSRC (NIST SP 800-20)
 aliases: []
 related_terms: []
 review_status: sourced_draft

@@ -2,16 +2,17 @@
 term: validate
 slug: validate
 manual_locked: false
-summary: 'Per IETF RFC 4949, 1. (I) Establish the soundness or correctness of a construct.
-  Example: certificate validation. (See: validate vs. verify.) 2. (I) To officially
-  approve something, sometimes in relation to a standard. Example: NIST validates
-  cryptographic modules for conformance with [FP140].'
+summary: 'Establish the soundness or correctness of a construct. Example: certificate
+  validation. (See: validate vs. verify.) 2. (I) To officially approve something,
+  sometimes in relation to a standard. Example: NIST validates cryptographic modules
+  for conformance with [FP140].'
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
 - correctness
 - certificate-validation
 - validate-vs-verify
-- cryptographic
+- national-institute-of-standards-and-technology-nist
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,11 +22,13 @@ sources:
 ---
 
 ### IETF RFC 4949 — IETF RFC 4949
-> "1. (I) Establish the soundness or correctness of a construct. Example: certificate validation. (See: validate vs. verify.) 2. (I) To officially approve something, sometimes in relation to a standard. Example: NIST validates cryptographic modules for conformance with [FP140]."
+> 1. (I) Establish the soundness or correctness of a construct. Example: certificate validation. (See: validate vs. verify.)
+>
+> 2. (I) To officially approve something, sometimes in relation to a standard. Example: NIST validates cryptographic modules for conformance with [FP140].
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [correctness](correctness.md)
 - [certificate-validation](certificate-validation.md)
 - [validate-vs-verify](validate-vs-verify.md)
-- [cryptographic](cryptographic.md)
+- [national-institute-of-standards-and-technology-nist](national-institute-of-standards-and-technology-nist.md)

@@ -2,7 +2,8 @@
 term: key loader
 slug: key-loader
 manual_locked: false
-summary: Per IETF RFC 4949 (Normative / Defined term), synonym for "fill device".
+summary: Synonym for "fill device".
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - fill-device

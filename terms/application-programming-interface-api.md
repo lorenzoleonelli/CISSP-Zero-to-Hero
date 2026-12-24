@@ -2,18 +2,15 @@
 term: Application Programming Interface (API)
 slug: application-programming-interface-api
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-16C, NIST SP 1800-21C, NISTIR 5153), a system
-  access point or library function that has a well-defined syntax and is accessible
-  from application programs or user code to provide well-defined functionality.
+summary: A system access point or library function that has a well-defined syntax
+  and is accessible from application programs or user code to provide well-defined
+  functionality.
+summary_source: NIST CSRC (NIST SP 1800-16C, NIST SP 1800-21C, NISTIR 5153)
 aliases:
 - Application Programming Interface
 - API
 related_terms:
-- backup
 - access-point-ap
-- communicate-p-function
-- syntax
-- application
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,8 +24,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/application_programming_interface
 
 ## Related Terms
-- [backup](backup.md)
 - [access-point-ap](access-point-ap.md)
-- [communicate-p-function](communicate-p-function.md)
-- [syntax](syntax.md)
-- [application](application.md)

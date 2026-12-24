@@ -2,17 +2,17 @@
 term: information resources
 slug: information-resources
 manual_locked: false
-summary: Per NIST CSRC (FIPS 200, CNSSI 4009-2015, NIST SP 800-128, NIST SP 800-160
+summary: Information and related resources, such as personnel, equipment, funds, and
+  information technology.
+summary_source: NIST CSRC (FIPS 200, CNSSI 4009-2015, NIST SP 800-128, NIST SP 800-160
   Vol. 2, NIST SP 800-171 Rev. 2, NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5, NIST
   SP 800-172, CNSSI 4009-2022, NIST SP 800-128, NIST SP 800-137, NIST SP 800-18 Rev.
   1, NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39, NIST SP 800-53
   Rev. 4, NIST SP 800-53A Rev. 4, NIST SP 800-60 Vol. 1 Rev. 1, NIST SP 800-60 Vol.
   2 Rev. 1, NIST SP 800-171 Rev. 1, NIST SP 800-160 Vol. 2 Rev. 1, NIST SP 800-53A
-  Rev. 5, NIST SP 800-172A, NIST SP 800-171r3, NIST SP 800-172r3), information and
-  related resources, such as personnel, equipment, funds, and information technology.
+  Rev. 5, NIST SP 800-172A, NIST SP 800-171r3, NIST SP 800-172r3)
 aliases: []
 related_terms:
-- information
 - information-technology
 review_status: needs_review
 review_reasons:
@@ -41,5 +41,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/information_resources
 
 ## Related Terms
-- [information](information.md)
 - [information-technology](information-technology.md)

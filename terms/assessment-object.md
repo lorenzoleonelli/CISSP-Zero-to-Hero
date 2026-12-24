@@ -2,19 +2,15 @@
 term: assessment object
 slug: assessment-object
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-53A Rev. 4, NIST SP 800-53A Rev.
-  5), the item (i.e., specifications, mechanisms, activities, individuals) upon which
-  an assessment method is applied during an assessment.
-aliases: []
+summary: The item (i.e., specifications, mechanisms, activities, individuals) upon
+  which an assessment method is applied during an assessment.
+summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-53A Rev. 4, NIST SP 800-53A
+  Rev. 5)
+aliases:
+- Object, Assessment
 related_terms:
-- mechanisms
-- activities
-- individuals
-- assessment-method
 - object-assessment
-- identify
-- specific
-- negative-control-security
+- assessment-method
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -50,11 +46,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/assessment_object
 
 ## Related Terms
-- [mechanisms](mechanisms.md)
-- [activities](activities.md)
-- [individuals](individuals.md)
-- [assessment-method](assessment-method.md)
 - [object-assessment](object-assessment.md)
-- [identify](identify.md)
-- [specific](specific.md)
-- [negative-control-security](negative-control-security.md)
+- [assessment-method](assessment-method.md)

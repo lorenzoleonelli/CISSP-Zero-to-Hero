@@ -2,13 +2,14 @@
 term: harm
 slug: harm
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-188), any adverse effects that would be experienced
-  by an individual (i.e., that may be socially, physically, or financially damaging)
-  or an organization if the confidentiality of PII were breached.
+summary: Any adverse effects that would be experienced by an individual (i.e., that
+  may be socially, physically, or financially damaging) or an organization if the
+  confidentiality of PII were breached.
+summary_source: NIST CSRC (NIST SP 800-188)
 aliases: []
 related_terms:
-- individual
 - confidentiality
+- personal-identifying-information-personally-identifiable-information-pii
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -37,5 +38,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/harm
 
 ## Related Terms
-- [individual](individual.md)
 - [confidentiality](confidentiality.md)
+- [personal-identifying-information-personally-identifiable-information-pii](personal-identifying-information-personally-identifiable-information-pii.md)

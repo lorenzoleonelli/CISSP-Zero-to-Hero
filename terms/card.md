@@ -2,19 +2,18 @@
 term: card
 slug: card
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 1800-12b, NIST SP 800-73-4, NIST SP 800-73pt1-5,
-  NIST SP 800-73pt2-5, NIST SP 800-73pt3-5), an integrated circuit card. Per IETF
-  RFC 4949, see: cryptographic card, FORTEZZA, payment card, PC card, smart card,
-  token.'
+summary: An integrated circuit card.
+summary_source: NIST CSRC (NIST SP 1800-12b, NIST SP 800-73-4, NIST SP 800-73pt1-5,
+  NIST SP 800-73pt2-5, NIST SP 800-73pt3-5)
 aliases: []
 related_terms:
+- token
 - cryptographic-card
 - fortezza-trademark
 - payment-card
 - pc-card
 - smart-card
-- token
-- circuit
+- intelligence-community-ic
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -37,10 +36,10 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
+- [token](token.md)
 - [cryptographic-card](cryptographic-card.md)
 - [fortezza-trademark](fortezza-trademark.md)
 - [payment-card](payment-card.md)
 - [pc-card](pc-card.md)
 - [smart-card](smart-card.md)
-- [token](token.md)
-- [circuit](circuit.md)
+- [intelligence-community-ic](intelligence-community-ic.md)

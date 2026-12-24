@@ -2,10 +2,11 @@
 term: Write Once, Read Many
 slug: write-once-read-many
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-88 Rev. 1), write-Once Read Many. Also see CD-R.
-aliases: []
-related_terms:
-- write
+summary: Write-Once Read Many. Also see CD-R.
+summary_source: NIST CSRC (NIST SP 800-88 Rev. 1)
+aliases:
+- WORM
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -17,6 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-88 Rev. 1)
 > "Write-Once Read Many. Also see CD-R."
 > Link: https://csrc.nist.gov/glossary/term/write_once_read_many
-
-## Related Terms
-- [write](write.md)

@@ -2,22 +2,15 @@
 term: Antivirus Software
 slug: antivirus-software
 manual_locked: false
-summary: Per CISA, antivirus software is a security program designed to detect, prevent,
-  and remove malicious software (malware) - including viruses, ransomware, spyware,
-  and Trojans - from computers, laptops, and mobile devices. Per NIST CSRC (NIST SP
-  800-69), a program specifically designed to detect many forms of malware and prevent
-  them from infecting computers, as well as cleaning computers that have already been
-  infected.
+summary: Antivirus software is a security program designed to detect, prevent, and
+  remove malicious software (malware) - including viruses, ransomware, spyware, and
+  Trojans - from computers, laptops, and mobile devices.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- negative-control-security
-- software
 - malware
 - ransomware
 - spyware
-- computer
-- network
-- identify
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -46,11 +39,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/antivirus_software
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
-- [software](software.md)
 - [malware](malware.md)
 - [ransomware](ransomware.md)
 - [spyware](spyware.md)
-- [computer](computer.md)
-- [network](network.md)
-- [identify](identify.md)

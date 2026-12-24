@@ -2,19 +2,18 @@
 term: Cyber Attack
 slug: cyber-attack
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-82r3), an attempt to gain unauthorized access
-  to system services, resources, or information, or an attempt to compromise system
-  integrity, availability, or confidentiality.
-aliases: []
+summary: An attempt to gain unauthorized access to system services, resources, or
+  information, or an attempt to compromise system integrity, availability, or confidentiality.
+summary_source: NIST CSRC (NIST SP 800-82r3)
+aliases:
+- attack
+- computer network attack (CNA)
 related_terms:
 - unauthorized-access
-- backup
-- information
 - compromise
 - system-integrity
 - availability
 - confidentiality
-- cyber
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -66,10 +65,7 @@ sources:
 
 ## Related Terms
 - [unauthorized-access](unauthorized-access.md)
-- [backup](backup.md)
-- [information](information.md)
 - [compromise](compromise.md)
 - [system-integrity](system-integrity.md)
 - [availability](availability.md)
 - [confidentiality](confidentiality.md)
-- [cyber](cyber.md)

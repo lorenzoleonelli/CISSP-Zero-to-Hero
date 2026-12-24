@@ -2,8 +2,10 @@
 term: Correlation
 slug: correlation
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-92), see “Event Correlation”.
-aliases: []
+summary: Finding relationships between two or more log entries.
+summary_source: NIST CSRC (NIST SP 800-92)
+aliases:
+- Event Correlation
 related_terms:
 - event-correlation
 review_status: needs_review

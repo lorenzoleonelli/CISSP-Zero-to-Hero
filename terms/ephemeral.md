@@ -2,18 +2,15 @@
 term: ephemeral
 slug: ephemeral
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), /adjective/ Refers
-  to a cryptographic key or other cryptographic parameter or data object that is short-lived,
-  temporary, or used one time. (See: session key. Compare: static.).'
+summary: '/adjective/ Refers to a cryptographic key or other cryptographic parameter
+  or data object that is short-lived, temporary, or used one time. (See: session key.
+  Compare: static.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
-- session-key
 - static
-- reference
+- session-key
 - cryptographic-key
-- cryptographic
-- parameter
-- object
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,10 +24,6 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [session-key](session-key.md)
 - [static](static.md)
-- [reference](reference.md)
+- [session-key](session-key.md)
 - [cryptographic-key](cryptographic-key.md)
-- [cryptographic](cryptographic.md)
-- [parameter](parameter.md)
-- [object](object.md)

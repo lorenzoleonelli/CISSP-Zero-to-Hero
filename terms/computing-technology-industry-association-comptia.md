@@ -2,15 +2,15 @@
 term: Computing Technology Industry Association (CompTIA)
 slug: computing-technology-industry-association-comptia
 manual_locked: false
-summary: Per CISA, a trade association that issues vendor-neutral information technology
-  (IT) certifications globally.
+summary: A trade association that issues vendor-neutral information technology (IT)
+  certifications globally.
+summary_source: CISA Glossary
 aliases:
 - Computing Technology Industry Association
 - CompTIA
 related_terms:
 - association
-- vendor
-- information-technology-it
+- information-technology
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,5 +25,4 @@ sources:
 
 ## Related Terms
 - [association](association.md)
-- [vendor](vendor.md)
-- [information-technology-it](information-technology-it.md)
+- [information-technology](information-technology.md)

@@ -2,19 +2,15 @@
 term: concept of operations
 slug: concept-of-operations
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160v1r1), verbal and graphic statement, in broad
-  outline, of an organization’s assumptions or intent in regard to an operation or
-  series of operations of new, modified, or existing organizational systems.
-aliases: []
+summary: Verbal and graphic statement, in broad outline, of an organization’s assumptions
+  or intent in regard to an operation or series of operations of new, modified, or
+  existing organizational systems.
+summary_source: NIST CSRC (NIST SP 800-160v1r1)
+aliases:
+- operational concept
+- security concept of operations
 related_terms:
 - intent
-- operation
-- specific
-- backup
-- negative-control-security
-- mission
-- address
-- life-cycle
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -51,10 +47,3 @@ sources:
 
 ## Related Terms
 - [intent](intent.md)
-- [operation](operation.md)
-- [specific](specific.md)
-- [backup](backup.md)
-- [negative-control-security](negative-control-security.md)
-- [mission](mission.md)
-- [address](address.md)
-- [life-cycle](life-cycle.md)

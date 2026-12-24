@@ -2,12 +2,12 @@
 term: internal assessment engagement
 slug: internal-assessment-engagement
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-137A, NISTIR 8212), formal engagement led by a
-  team within the organization that determines element judgments.
+summary: Formal engagement led by a team within the organization that determines element
+  judgments.
+summary_source: NIST CSRC (NIST SP 800-137A, NISTIR 8212)
 aliases: []
 related_terms:
 - formal
-- element
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,3 @@ sources:
 
 ## Related Terms
 - [formal](formal.md)
-- [element](element.md)

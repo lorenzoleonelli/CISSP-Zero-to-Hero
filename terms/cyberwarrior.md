@@ -2,11 +2,11 @@
 term: CyberWarrior
 slug: cyberwarrior
 manual_locked: false
-summary: Per CISA, an individual who participates in cyberwarfare, motivated either
-  by personal, patriotic, or religious reasons, but not due to professional requirement.
+summary: An individual who participates in cyberwarfare, motivated either by personal,
+  patriotic, or religious reasons, but not due to professional requirement
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- individual
 - cyberwarfare
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +21,4 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [individual](individual.md)
 - [cyberwarfare](cyberwarfare.md)

@@ -2,23 +2,13 @@
 term: commodity service
 slug: commodity-service
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4), an information system
-  service (e.g., telecommunications service) provided by a commercial service provider
-  typically to a large and diverse set of consumers. The organization acquiring and/or
-  receiving the commodity service possesses limited visibility into the management
-  structure and operations of the provider, and while the organization may be able
-  to negotiate service-level agreements, the organization is typically not in a position
-  to require that the provider implement specific security controls.
+summary: An information system service (e.g., telecommunications service) provided
+  by a commercial service provider typically to a large and diverse set of consumers.
+summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4)
 aliases: []
 related_terms:
 - information-system
-- service
-- telecommunications
 - service-provider
-- visibility
-- provider
-- specific
-- security-controls
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -48,10 +38,4 @@ sources:
 
 ## Related Terms
 - [information-system](information-system.md)
-- [service](service.md)
-- [telecommunications](telecommunications.md)
 - [service-provider](service-provider.md)
-- [visibility](visibility.md)
-- [provider](provider.md)
-- [specific](specific.md)
-- [security-controls](security-controls.md)

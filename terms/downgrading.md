@@ -2,14 +2,11 @@
 term: Downgrading
 slug: downgrading
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), an authorized reduction in the level of
-  protection to be provided to specified information, e.g., from a Moderate impact-level
-  down to a Low impact-level.
+summary: An authorized reduction in the level of protection to be provided to specified
+  information, e.g., from a Moderate impact-level down to a Low impact-level.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
-- authorized
-- protection
-- information
 - moderate-impact
 - low-impact
 review_status: sourced_draft
@@ -25,8 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/downgrading
 
 ## Related Terms
-- [authorized](authorized.md)
-- [protection](protection.md)
-- [information](information.md)
 - [moderate-impact](moderate-impact.md)
 - [low-impact](low-impact.md)

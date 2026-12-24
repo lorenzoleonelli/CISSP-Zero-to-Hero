@@ -2,11 +2,10 @@
 term: <em>ss_K</em>
 slug: em-ss-k-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-133 Rev. 2), the security strength that can be
-  supported by the key K.
+summary: The security strength that can be supported by the key K
+summary_source: NIST CSRC (NIST SP 800-133 Rev. 2)
 aliases: []
 related_terms:
-- negative-control-security
 - strength
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/ss_k
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
 - [strength](strength.md)

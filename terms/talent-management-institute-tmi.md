@@ -2,9 +2,10 @@
 term: Talent Management Institute (TMI)
 slug: talent-management-institute-tmi
 manual_locked: false
-summary: Per CISA, an independent, global credentialing and certification organization
-  that establishes standards and recognizes professionals in the field of strategic
-  talent management.
+summary: An independent, global credentialing and certification organization that
+  establishes standards and recognizes professionals in the field of strategic talent
+  management.
+summary_source: CISA Glossary
 aliases:
 - Talent Management Institute
 - TMI

@@ -2,18 +2,17 @@
 term: Security Protocol 3 (SP3)
 slug: security-protocol-3-sp3
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Other / Non-security term), a protocol [SDNS3] developed
-  by SDNS to provide connectionless data security at the top of OSIRM Layer 3. (Compare:
-  IPsec, NLSP.).'
+summary: 'A protocol [SDNS3] developed by SDNS to provide connectionless data security
+  at the top of OSIRM Layer 3. (Compare: IPsec, NLSP.)'
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases:
 - Security Protocol 3
 - SP3
 related_terms:
 - internet-protocol-security-ipsec
 - nlsp
-- negative-control-security
-- protocol
 - data-security
+- sdns
 - open-systems-interconnection-osi-reference-model-osirm
 review_status: needs_review
 review_reasons:
@@ -38,7 +37,6 @@ sources:
 ## Related Terms
 - [internet-protocol-security-ipsec](internet-protocol-security-ipsec.md)
 - [nlsp](nlsp.md)
-- [negative-control-security](negative-control-security.md)
-- [protocol](protocol.md)
 - [data-security](data-security.md)
+- [sdns](sdns.md)
 - [open-systems-interconnection-osi-reference-model-osirm](open-systems-interconnection-osi-reference-model-osirm.md)

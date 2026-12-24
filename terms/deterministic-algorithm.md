@@ -2,8 +2,8 @@
 term: Deterministic Algorithm
 slug: deterministic-algorithm
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-90A Rev. 1), an algorithm that, given the same
-  inputs, always produces the same outputs.
+summary: An algorithm that, given the same inputs, always produces the same outputs.
+summary_source: NIST CSRC (NIST SP 800-90A Rev. 1)
 aliases: []
 related_terms:
 - algorithm

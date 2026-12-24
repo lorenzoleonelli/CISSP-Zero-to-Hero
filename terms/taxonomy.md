@@ -2,11 +2,10 @@
 term: Taxonomy
 slug: taxonomy
 manual_locked: false
-summary: Per NIST CSRC (NIST Cybersecurity Framework Version 1.1), a scheme of classification.
+summary: A scheme of classification.
+summary_source: NIST CSRC (NIST Cybersecurity Framework Version 1.1)
 aliases: []
 related_terms:
-- cybersecurity
-- scheme
 - classification
 review_status: sourced_draft
 review_reasons: []
@@ -21,6 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/taxonomy
 
 ## Related Terms
-- [cybersecurity](cybersecurity.md)
-- [scheme](scheme.md)
 - [classification](classification.md)

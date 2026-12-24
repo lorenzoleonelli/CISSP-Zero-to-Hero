@@ -2,15 +2,13 @@
 term: Collision resistance
 slug: collision-resistance
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-106), an expected property of a cryptographic
-  hash function whereby it is computationally infeasible to find a collision, See
-  “Collision”.
+summary: An expected property of a cryptographic hash function whereby it is computationally
+  infeasible to find a collision, See “Collision”.
+summary_source: NIST CSRC (NIST SP 800-106)
 aliases: []
 related_terms:
 - cryptographic-hash-function
-- infeasible
 - collision
-- hash-function
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -33,6 +31,4 @@ sources:
 
 ## Related Terms
 - [cryptographic-hash-function](cryptographic-hash-function.md)
-- [infeasible](infeasible.md)
 - [collision](collision.md)
-- [hash-function](hash-function.md)

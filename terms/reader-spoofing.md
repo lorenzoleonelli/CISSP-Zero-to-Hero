@@ -2,12 +2,10 @@
 term: Reader Spoofing
 slug: reader-spoofing
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-98), the act of impersonating a legitimate reader
-  of an RFID system to read tags.
+summary: The act of impersonating a legitimate reader of an RFID system to read tags.
+summary_source: NIST CSRC (NIST SP 800-98)
 aliases: []
-related_terms:
-- reader
-- backup
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-98)
 > "The act of impersonating a legitimate reader of an RFID system to read tags."
 > Link: https://csrc.nist.gov/glossary/term/reader_spoofing
-
-## Related Terms
-- [reader](reader.md)
-- [backup](backup.md)

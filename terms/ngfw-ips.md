@@ -2,23 +2,15 @@
 term: NGFW IPS
 slug: ngfw-ips
 manual_locked: false
-summary: Per Huntress, nGFW IPS combines the features of a Next-Generation Firewall
-  (NGFW) and an Intrusion Prevention System (IPS) to enhance cybersecurity. It blocks
-  unauthorized access, monitors network traffic, and actively prevents attacks in
-  real-time.This integrated approach allows organizations to protect their networks
-  more effectively by merging robust firewall capabilities with advanced threat detection.
-  NGFW IPS adapts to new and evolving cyber threats, safeguarding businesses from
-  malware, ransomware, and zero-day vulnerabilities.
+summary: NGFW IPS combines the features of a Next-Generation Firewall (NGFW) and an
+  Intrusion Prevention System (IPS) to enhance cybersecurity.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
-- features
 - firewall
-- intrusion
-- prevention
-- backup
+- voice-intrusion-prevention-system-ips
 - cybersecurity
-- unauthorized-access
-- network-traffic
+- internet-protocol-suite-ips
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -32,11 +24,7 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [features](features.md)
 - [firewall](firewall.md)
-- [intrusion](intrusion.md)
-- [prevention](prevention.md)
-- [backup](backup.md)
+- [voice-intrusion-prevention-system-ips](voice-intrusion-prevention-system-ips.md)
 - [cybersecurity](cybersecurity.md)
-- [unauthorized-access](unauthorized-access.md)
-- [network-traffic](network-traffic.md)
+- [internet-protocol-suite-ips](internet-protocol-suite-ips.md)

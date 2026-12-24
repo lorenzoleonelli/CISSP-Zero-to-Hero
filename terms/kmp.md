@@ -2,24 +2,17 @@
 term: KMP
 slug: kmp
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 4), a high-level statement of organizational
-  key management policies that identifies a high-level structure, responsibilities,
-  governing standards, organizational dependencies and other relationships, and security
-  policies. Per IETF RFC 4949 (Normative / Defined term), a protocol to establish
-  a shared symmetric key between a pair (or a group) of users. (One version of KMP
-  was developed by SDNS, and another by SILS.) Superseded by ISAKMP and IKE.
+summary: A high-level statement of organizational key management policies that identifies
+  a high-level structure, responsibilities, governing standards, organizational dependencies
+  and other relationships, and security policies.
+summary_source: NIST CSRC (NIST SP 800-57 Part 1 Rev. 4)
 aliases:
-- Key Management Protocol (KMP)
+- Key Management Plan
+- Key Management Policy
 - Key Management Protocol
+- Key Management Protocol (KMP)
 related_terms:
 - key-management
-- dependencies
-- negative-control-security
-- protocol
-- symmetric-key
-- group
-- internet-security-association-and-key-management-protocol-isakmp
-- cryptographic
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -63,10 +56,3 @@ sources:
 
 ## Related Terms
 - [key-management](key-management.md)
-- [dependencies](dependencies.md)
-- [negative-control-security](negative-control-security.md)
-- [protocol](protocol.md)
-- [symmetric-key](symmetric-key.md)
-- [group](group.md)
-- [internet-security-association-and-key-management-protocol-isakmp](internet-security-association-and-key-management-protocol-isakmp.md)
-- [cryptographic](cryptographic.md)

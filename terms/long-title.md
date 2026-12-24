@@ -2,13 +2,14 @@
 term: long title
 slug: long-title
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Other / Non-security term), /U.S. Government/ "Descriptive
-  title of [an item of COMSEC material]." [C4009] (Compare: short title.).'
+summary: '/U.S. Government/ "Descriptive title of [an item of COMSEC material]." [C4009]
+  (Compare: short title.)'
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases: []
 related_terms:
 - short-title
-- negative-control-security
 - comsec-material
+- administrative-incident-comsec
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,5 +24,5 @@ sources:
 
 ## Related Terms
 - [short-title](short-title.md)
-- [negative-control-security](negative-control-security.md)
 - [comsec-material](comsec-material.md)
+- [administrative-incident-comsec](administrative-incident-comsec.md)

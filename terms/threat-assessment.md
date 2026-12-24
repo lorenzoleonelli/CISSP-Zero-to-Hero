@@ -2,16 +2,12 @@
 term: Threat Assessment
 slug: threat-assessment
 manual_locked: false
-summary: Per SANS, a threat assessment is the identification of types of threats that
-  an organization might be exposed to. Per CISA, the product or process of identifying
-  or evaluating entities, actions, or occurrences, whether natural or man-made, that
-  have or indicate the potential to harm life, information, operations, and/or property.
+summary: A threat assessment is the identification of types of threats that an organization
+  might be exposed to.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
-- identification
-- product
-- process
-- information
+- threat-analysis
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -33,7 +29,4 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [identification](identification.md)
-- [product](product.md)
-- [process](process.md)
-- [information](information.md)
+- [threat-analysis](threat-analysis.md)

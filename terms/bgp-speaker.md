@@ -2,11 +2,12 @@
 term: BGP Speaker
 slug: bgp-speaker
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-54), any router running the BGP protocol.
+summary: Any router running the BGP protocol.
+summary_source: NIST CSRC (NIST SP 800-54)
 aliases: []
 related_terms:
 - router
-- protocol
+- border-gateway-protocol-bgp
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,4 +22,4 @@ sources:
 
 ## Related Terms
 - [router](router.md)
-- [protocol](protocol.md)
+- [border-gateway-protocol-bgp](border-gateway-protocol-bgp.md)

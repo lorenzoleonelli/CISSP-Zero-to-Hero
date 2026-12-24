@@ -2,22 +2,17 @@
 term: Access Point (AP)
 slug: access-point-ap
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-121 Rev. 2, NIST SP 800-48 Rev. 1, NIST SP 800-121
-  Rev. 1), a device that logically connects wireless client devices operating in infrastructure
+summary: A device that logically connects wireless client devices operating in infrastructure
   to one another and provides access to a distribution system, if connected, which
   is typically an organization’s enterprise wired network.
+summary_source: NIST CSRC (NIST SP 800-121 Rev. 2, NIST SP 800-48 Rev. 1, NIST SP
+  800-121 Rev. 1)
 aliases:
 - Access Point
 - AP
+- assured pipeline
 related_terms:
-- device
 - client
-- access
-- distribution
-- backup
-- network
-- filter
-- inter-process-communications-ipc
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -40,11 +35,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/ap
 
 ## Related Terms
-- [device](device.md)
 - [client](client.md)
-- [access](access.md)
-- [distribution](distribution.md)
-- [backup](backup.md)
-- [network](network.md)
-- [filter](filter.md)
-- [inter-process-communications-ipc](inter-process-communications-ipc.md)

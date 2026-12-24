@@ -2,19 +2,18 @@
 term: Security Status
 slug: security-status
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-128), the security status of an enterprise’s networks,
-  information, and systems based on information security resources (e.g., people,
-  hardware, software, policies) and capabilities in place to manage the defense of
-  the enterprise and to react as the situation changes.
-aliases: []
+summary: The security status of an enterprise’s networks, information, and systems
+  based on information security resources (e.g., people, hardware, software, policies)
+  and capabilities in place to manage the defense of the enterprise and to react as
+  the situation changes.
+summary_source: NIST CSRC (NIST SP 800-128)
+aliases:
+- Security Posture
 related_terms:
-- information
+- security-posture
 - information-security
 - hardware
-- software
 - situation
-- security-posture
-- information-assurance
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -50,10 +49,7 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/security_status
 
 ## Related Terms
-- [information](information.md)
+- [security-posture](security-posture.md)
 - [information-security](information-security.md)
 - [hardware](hardware.md)
-- [software](software.md)
 - [situation](situation.md)
-- [security-posture](security-posture.md)
-- [information-assurance](information-assurance.md)

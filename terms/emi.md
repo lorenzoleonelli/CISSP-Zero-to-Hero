@@ -2,12 +2,11 @@
 term: EMI
 slug: emi
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72), an electromagnetic
-  disturbance that interrupts, obstructs, or otherwise degrades or limits the effective
-  performance of electronics/electrical equipment.
+summary: An electromagnetic disturbance that interrupts, obstructs, or otherwise degrades
+  or limits the effective performance of electronics/electrical equipment.
+summary_source: NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72)
 aliases: []
-related_terms:
-- disturbance
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,6 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72)
 > "An electromagnetic disturbance that interrupts, obstructs, or otherwise degrades or limits the effective performance of electronics/electrical equipment."
 > Link: https://csrc.nist.gov/glossary/term/emi
-
-## Related Terms
-- [disturbance](disturbance.md)

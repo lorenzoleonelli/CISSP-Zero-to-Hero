@@ -2,14 +2,13 @@
 term: Dictionary User
 slug: dictionary-user
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7697), an organization, individual, product, or service
-  that consumes a CPE dictionary for any purpose.
+summary: An organization, individual, product, or service that consumes a CPE dictionary
+  for any purpose.
+summary_source: NIST CSRC (NISTIR 7697)
 aliases: []
 related_terms:
-- individual
-- product
-- service
 - cpe-dictionary
+- common-platform-enumeration-cpe
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,7 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/dictionary_user
 
 ## Related Terms
-- [individual](individual.md)
-- [product](product.md)
-- [service](service.md)
 - [cpe-dictionary](cpe-dictionary.md)
+- [common-platform-enumeration-cpe](common-platform-enumeration-cpe.md)

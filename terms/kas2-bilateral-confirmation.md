@@ -2,12 +2,10 @@
 term: KAS2-bilateral-confirmation
 slug: kas2-bilateral-confirmation
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1), key-Agreement
-  Scheme 2 with bilateral confirmation.
+summary: Key-Agreement Scheme 2 with bilateral confirmation.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
 aliases: []
-related_terms:
-- agreement
-- scheme
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,7 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
 > "Key-Agreement Scheme 2 with bilateral confirmation."
 > Link: https://csrc.nist.gov/glossary/term/kas2_bilateral_confirmation
-
-## Related Terms
-- [agreement](agreement.md)
-- [scheme](scheme.md)

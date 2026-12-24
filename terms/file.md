@@ -2,14 +2,11 @@
 term: File
 slug: file
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-86), a collection of information logically grouped
-  into a single entity and referenced by a unique name, such as a filename.
+summary: A collection of information logically grouped into a single entity and referenced
+  by a unique name, such as a filename.
+summary_source: NIST CSRC (NIST SP 800-86)
 aliases: []
-related_terms:
-- collection
-- information
-- entity
-- filename
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,9 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
 > "A collection of information logically grouped into a single entity and referenced by a unique name, such as a filename."
 > Link: https://csrc.nist.gov/glossary/term/file
-
-## Related Terms
-- [collection](collection.md)
-- [information](information.md)
-- [entity](entity.md)
-- [filename](filename.md)

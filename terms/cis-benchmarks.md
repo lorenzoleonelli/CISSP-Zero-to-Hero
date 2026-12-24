@@ -2,15 +2,13 @@
 term: CIS Benchmarks
 slug: cis-benchmarks
 manual_locked: false
-summary: Per Huntress, developed by the Center for Internet Security, CIS benchmarks
-  are comprehensive security configuration guidelines for specific technologies to
-  help organizations fight cyber threats.
+summary: Developed by the Center for Internet Security, CIS benchmarks are comprehensive
+  security configuration guidelines for specific technologies to help organizations
+  fight cyber threats.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
-- internet
-- negative-control-security
-- specific
-- cyber
+- u-s-citizenship-and-immigration-services-cis
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,7 +22,4 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [internet](internet.md)
-- [negative-control-security](negative-control-security.md)
-- [specific](specific.md)
-- [cyber](cyber.md)
+- [u-s-citizenship-and-immigration-services-cis](u-s-citizenship-and-immigration-services-cis.md)

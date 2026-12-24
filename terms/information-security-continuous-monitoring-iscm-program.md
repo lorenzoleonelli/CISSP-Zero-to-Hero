@@ -2,13 +2,12 @@
 term: information security continuous monitoring (ISCM) program
 slug: information-security-continuous-monitoring-iscm-program
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015), a program established to collect information
-  in accordance with pre-established metrics, utilizing information readily available
-  in part through implemented security controls.
+summary: A program established to collect information in accordance with pre-established
+  metrics, utilizing information readily available in part through implemented security
+  controls.
+summary_source: NIST CSRC (CNSSI 4009-2015)
 aliases: []
 related_terms:
-- information
-- metrics
 - security-controls
 review_status: needs_review
 review_reasons:
@@ -38,6 +37,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/information_security_continuous_monitoring_program
 
 ## Related Terms
-- [information](information.md)
-- [metrics](metrics.md)
 - [security-controls](security-controls.md)

@@ -2,15 +2,12 @@
 term: Operational storage
 slug: operational-storage
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), storage within an FCKMS where the key can
-  be accessed to perform cryptographic functions during normal operations.
+summary: Storage within an FCKMS where the key can be accessed to perform cryptographic
+  functions during normal operations.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
 - fckms
-- cryptographic
-- keying-material
-- cryptoperiod
-- communicate-p-function
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -47,7 +44,3 @@ sources:
 
 ## Related Terms
 - [fckms](fckms.md)
-- [cryptographic](cryptographic.md)
-- [keying-material](keying-material.md)
-- [cryptoperiod](cryptoperiod.md)
-- [communicate-p-function](communicate-p-function.md)

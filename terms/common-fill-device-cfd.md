@@ -2,14 +2,14 @@
 term: common fill device (CFD)
 slug: common-fill-device-cfd
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), a COMSEC item used to transfer
-  or store key in electronic form or to insert key into cryptographic equipment.
+summary: A COMSEC item used to transfer or store key in electronic form or to insert
+  key into cryptographic equipment.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases:
 - common fill device
 - CFD
 related_terms:
 - administrative-incident-comsec
-- cryptographic
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,4 +24,3 @@ sources:
 
 ## Related Terms
 - [administrative-incident-comsec](administrative-incident-comsec.md)
-- [cryptographic](cryptographic.md)

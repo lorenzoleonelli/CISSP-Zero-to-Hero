@@ -2,33 +2,20 @@
 term: key
 slug: key
 manual_locked: false
-summary: 'Per NIST CSRC (FIPS 201-3), a parameter used in conjunction with a cryptographic
-  algorithm that determines the specific operation of that algorithm. Per IETF RFC
-  4949, 1a. (I) /cryptography/ An input parameter used to vary a transformation function
-  performed by a cryptographic algorithm. (See: private key, public key, storage key,
-  symmetric key, traffic key. Compare: initialization value.) 1b. (O) /cryptography/
-  Used in singular form as a collective noun referring to keys or keying material.
-  Example: A fill device can be used transfer key between two cryptographic devices.
-  2. (I) /anti-jam/ An input parameter used to vary a process that determines patterns
-  for an anti-jam measure. (See: frequency hopping, spread spectrum.) Tutorial: A
-  key is usually specified as a sequence of bits or other symbols. If a key value
-  needs to be kept secret, the sequence of symbols that comprise it should be random,
-  or at least pseudorandom, because that makes the key harder for an adversary to
-  guess. (See: brute-force attack, cryptanalysis, strength.).'
-aliases: []
+summary: A parameter used in conjunction with a cryptographic algorithm that determines
+  the specific operation of that algorithm.
+summary_source: NIST CSRC (FIPS 201-3)
+aliases:
+- cryptographic key
 related_terms:
+- cryptographic-key
+- cryptanalysis
+- strength
 - private-key
 - public-key
 - storage-key
 - symmetric-key
 - traffic-key
-- initialization-value-iv
-- frequency-hopping
-- spread-spectrum
-- brute-force-attack
-- cryptanalysis
-- strength
-- parameter
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -77,9 +64,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/key
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-108)
-  url: https://csrc.nist.gov/glossary/term/key
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-152)
   url: https://csrc.nist.gov/glossary/term/key
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-20)
@@ -184,19 +168,15 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/key
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-107 Rev. 1)
-> "A parameter used with a cryptographic algorithm that determines its operation in such a way that an entity with knowledge of the key can reproduce or reverse the operation, while an entity without knowledge of the key cannot. Examples applicable to this Recommendation include:
-1. The computation of a keyed-hash message authentication code.
-2. The verification of a keyed-hash message authentication code.
-3. The generation of a digital signature on a message.
-4. The verification of a digital signature."
+> A parameter used with a cryptographic algorithm that determines its operation in such a way that an entity with knowledge of the key can reproduce or reverse the operation, while an entity without knowledge of the key cannot. Examples applicable to this Recommendation include:
+> 1. The computation of a keyed-hash message authentication code.
+> 2. The verification of a keyed-hash message authentication code.
+> 3. The generation of a digital signature on a message.
+> 4. The verification of a digital signature.
 > Link: https://csrc.nist.gov/glossary/term/key
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-108)
 > "A binary string used as a secret parameter by a cryptographic algorithm. In this Recommendation, a cryptographic key shall be either a truly random binary string of a length specified by the cryptographic algorithm or a pseudorandom binary string of the specified length that is computationally indistinguishable from one selected uniformly at random from the set of all binary strings of that length."
-> Link: https://csrc.nist.gov/glossary/term/key
-
-### NIST CSRC — NIST CSRC (NIST SP 800-152)
-> "A cryptographic key that can be directly used by a cryptographic algorithm to perform a cryptographic operation."
 > Link: https://csrc.nist.gov/glossary/term/key
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-20)
@@ -216,8 +196,8 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/key
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-3)
-> "A value used to control cryptographic operations, such as decryption, encryption, signature generation, or signature verification. For the purposes of these guidelines, key requirements shall meet the minimum requirements stated in Table 2 of NIST SP 800-57 Part 1.
-See also Asymmetric Keys, Symmetric Key."
+> A value used to control cryptographic operations, such as decryption, encryption, signature generation, or signature verification. For the purposes of these guidelines, key requirements shall meet the minimum requirements stated in Table 2 of NIST SP 800-57 Part 1.
+> See also Asymmetric Keys, Symmetric Key.
 > Link: https://csrc.nist.gov/glossary/term/key
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-67 Rev. 2, NIST SP 800-67 Rev. 1)
@@ -257,19 +237,21 @@ See also Asymmetric Keys, Symmetric Key."
 > Link: https://csrc.nist.gov/glossary/term/key
 
 ### IETF RFC 4949 — IETF RFC 4949
-> "1a. (I) /cryptography/ An input parameter used to vary a transformation function performed by a cryptographic algorithm. (See: private key, public key, storage key, symmetric key, traffic key. Compare: initialization value.) 1b. (O) /cryptography/ Used in singular form as a collective noun referring to keys or keying material. Example: A fill device can be used transfer key between two cryptographic devices. 2. (I) /anti-jam/ An input parameter used to vary a process that determines patterns for an anti-jam measure. (See: frequency hopping, spread spectrum.) Tutorial: A key is usually specified as a sequence of bits or other symbols. If a key value needs to be kept secret, the sequence of symbols that comprise it should be random, or at least pseudorandom, because that makes the key harder for an adversary to guess. (See: brute-force attack, cryptanalysis, strength.)"
+> 1a. (I) /cryptography/ An input parameter used to vary a transformation function performed by a cryptographic algorithm. (See: private key, public key, storage key, symmetric key, traffic key. Compare: initialization value.)
+>
+> 1b. (O) /cryptography/ Used in singular form as a collective noun referring to keys or keying material. Example: A fill device can be used transfer key between two cryptographic devices.
+>
+> 2. (I) /anti-jam/ An input parameter used to vary a process that determines patterns for an anti-jam measure. (See: frequency hopping, spread spectrum.)
+>
+> Tutorial: A key is usually specified as a sequence of bits or other symbols. If a key value needs to be kept secret, the sequence of symbols that comprise it should be random, or at least pseudorandom, because that makes the key harder for an adversary to guess. (See: brute-force attack, cryptanalysis, strength.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
+- [cryptographic-key](cryptographic-key.md)
+- [cryptanalysis](cryptanalysis.md)
+- [strength](strength.md)
 - [private-key](private-key.md)
 - [public-key](public-key.md)
 - [storage-key](storage-key.md)
 - [symmetric-key](symmetric-key.md)
 - [traffic-key](traffic-key.md)
-- [initialization-value-iv](initialization-value-iv.md)
-- [frequency-hopping](frequency-hopping.md)
-- [spread-spectrum](spread-spectrum.md)
-- [brute-force-attack](brute-force-attack.md)
-- [cryptanalysis](cryptanalysis.md)
-- [strength](strength.md)
-- [parameter](parameter.md)

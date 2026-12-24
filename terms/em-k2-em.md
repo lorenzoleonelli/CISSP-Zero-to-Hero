@@ -2,10 +2,10 @@
 term: <em>K2</em>
 slug: em-k2-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38B), the second subkey.
+summary: The second subkey.
+summary_source: NIST CSRC (NIST SP 800-38B)
 aliases: []
-related_terms:
-- subkey
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -17,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-38B)
 > "The second subkey."
 > Link: https://csrc.nist.gov/glossary/term/k2
-
-## Related Terms
-- [subkey](subkey.md)

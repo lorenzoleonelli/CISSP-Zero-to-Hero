@@ -2,14 +2,13 @@
 term: label flipping
 slug: label-flipping
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), a type of data poisoning attack in which
-  an adversary is restricted to changing the training labels.
+summary: A type of data poisoning attack in which an adversary is restricted to changing
+  the training labels.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
 - data-poisoning
-- attack
 - adversary
-- training
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,6 +23,4 @@ sources:
 
 ## Related Terms
 - [data-poisoning](data-poisoning.md)
-- [attack](attack.md)
 - [adversary](adversary.md)
-- [training](training.md)

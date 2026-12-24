@@ -2,15 +2,13 @@
 term: disallowed
 slug: disallowed
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-131A Rev.2, NIST IR 8547), the algorithm or key
-  length is no longer allowed for applying cryptographic protection.
+summary: The algorithm or key length is no longer allowed for applying cryptographic
+  protection.
+summary_source: NIST CSRC (NIST SP 800-131A Rev.2, NIST IR 8547)
 aliases: []
 related_terms:
 - algorithm
 - key-length
-- allowed
-- cryptographic
-- protection
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,6 +24,3 @@ sources:
 ## Related Terms
 - [algorithm](algorithm.md)
 - [key-length](key-length.md)
-- [allowed](allowed.md)
-- [cryptographic](cryptographic.md)
-- [protection](protection.md)

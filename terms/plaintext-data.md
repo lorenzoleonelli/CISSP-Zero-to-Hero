@@ -2,12 +2,12 @@
 term: Plaintext data
 slug: plaintext-data
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-133, NIST SP 800-133 Rev.1, NIST SP 800-133 Rev.
-  2), in this Recommendation, data that will be encrypted by an encryption algorithm
+summary: In this Recommendation, data that will be encrypted by an encryption algorithm
   or obtained from ciphertext using a decryption algorithm.
+summary_source: NIST CSRC (NIST SP 800-133, NIST SP 800-133 Rev.1, NIST SP 800-133
+  Rev. 2)
 aliases: []
 related_terms:
-- recommendation
 - encryption
 - algorithm
 - ciphertext
@@ -25,7 +25,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/plaintext_data
 
 ## Related Terms
-- [recommendation](recommendation.md)
 - [encryption](encryption.md)
 - [algorithm](algorithm.md)
 - [ciphertext](ciphertext.md)

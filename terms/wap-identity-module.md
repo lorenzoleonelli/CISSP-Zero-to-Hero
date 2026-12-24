@@ -2,17 +2,16 @@
 term: WAP identity module
 slug: wap-identity-module
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7250, NISTIR 7387), a security module implemented in
-  the SIM that provides a trusted environment for using WAP related applications and
-  services on a mobile device via a WAP gateway.
+summary: a security module implemented in the SIM that provides a trusted environment
+  for using WAP related applications and services on a mobile device via a WAP gateway.
+summary_source: NIST CSRC (NISTIR 7250, NISTIR 7387)
 aliases: []
 related_terms:
-- negative-control-security
-- module
+- cryptographic-module
 - trusted
-- environment
-- device
 - gateway
+- sim
+- wap
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,9 +25,8 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/wap_identity_module
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
-- [module](module.md)
+- [cryptographic-module](cryptographic-module.md)
 - [trusted](trusted.md)
-- [environment](environment.md)
-- [device](device.md)
 - [gateway](gateway.md)
+- [sim](sim.md)
+- [wap](wap.md)

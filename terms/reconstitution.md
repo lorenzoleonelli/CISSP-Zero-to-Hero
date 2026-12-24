@@ -2,19 +2,12 @@
 term: reconstitution
 slug: reconstitution
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2022), follows recovery operations during contingency
-  plan execution. Includes activities to return organizational systems to fully operational
-  states; the deactivation of any interim system capabilities needed during recovery
-  operations; assessments of fully restored system capabilities; reestablishment of
-  continuous monitoring activities; potential system reauthorizations, and activities
-  to prepare the systems against future disruptions, compromises, or failures.
+summary: Follows recovery operations during contingency plan execution.
+summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases: []
 related_terms:
 - recovery
 - contingency-plan
-- activities
-- backup
-- continuous-monitoring
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,6 +23,3 @@ sources:
 ## Related Terms
 - [recovery](recovery.md)
 - [contingency-plan](contingency-plan.md)
-- [activities](activities.md)
-- [backup](backup.md)
-- [continuous-monitoring](continuous-monitoring.md)

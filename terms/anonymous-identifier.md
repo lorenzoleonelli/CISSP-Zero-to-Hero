@@ -2,13 +2,12 @@
 term: anonymous identifier
 slug: anonymous-identifier
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8053), identifier of a person which does not allow
-  the unambiguous identification of the natural person.
+summary: identifier of a person which does not allow the unambiguous identification
+  of the natural person
+summary_source: NIST CSRC (NISTIR 8053)
 aliases: []
 related_terms:
 - identifier
-- person
-- identification
 - natural-person
 review_status: sourced_draft
 review_reasons: []
@@ -24,6 +23,4 @@ sources:
 
 ## Related Terms
 - [identifier](identifier.md)
-- [person](person.md)
-- [identification](identification.md)
 - [natural-person](natural-person.md)

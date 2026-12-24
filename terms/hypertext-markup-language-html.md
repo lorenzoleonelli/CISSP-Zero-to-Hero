@@ -2,24 +2,15 @@
 term: Hypertext Markup Language (HTML)
 slug: hypertext-markup-language-html
 manual_locked: false
-summary: 'Per SANS, the set of markup symbols or codes inserted in a file intended
-  for display on a World Wide Web browser page. Per CISA, is the standard markup language
-  used to create and structure content on the World Wide Web. It serves as the fundamental
-  structural skeleton for nearly every website, instructing web browsers on how to
-  display text, images, multimedia, and hyperlinks. Per IETF RFC 4949 (Informational
-  / Cross-reference), see: Hypertext Markup Language.'
+summary: The set of markup symbols or codes inserted in a file intended for display
+  on a World Wide Web browser page.
+summary_source: SANS Glossary
 aliases:
 - Hypertext Markup Language
 - HTML
 related_terms:
 - xml
 - web-browser
-- website
-- reference
-- platform
-- backup
-- syntax
-- semantics
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -57,9 +48,3 @@ sources:
 ## Related Terms
 - [xml](xml.md)
 - [web-browser](web-browser.md)
-- [website](website.md)
-- [reference](reference.md)
-- [platform](platform.md)
-- [backup](backup.md)
-- [syntax](syntax.md)
-- [semantics](semantics.md)

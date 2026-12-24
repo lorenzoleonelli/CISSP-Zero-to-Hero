@@ -2,13 +2,13 @@
 term: SOC Analyst
 slug: soc-analyst
 manual_locked: false
-summary: Per Huntress, a SOC analyst is a cybersecurity professional embedded within
-  a SOC. They’re responsible for monitoring, detecting, and responding to potential
-  threats within networks.
+summary: A SOC analyst is a cybersecurity professional embedded within a SOC. They’re
+  responsible for monitoring, detecting, and responding to potential threats within
+  networks.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - cybersecurity
-- monitoring
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,4 +23,3 @@ sources:
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [monitoring](monitoring.md)

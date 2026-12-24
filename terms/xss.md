@@ -2,22 +2,16 @@
 term: XSS
 slug: xss
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7711), cross-Site Scripting is a security flaw found
-  in some Web applications that enables unauthorized parties to cause client-side
-  scripts to be executed by other users of the Web application. Per Huntress, cross-Site
-  Scripting (XSS) is a web security vulnerability where attackers inject malicious
-  scripts into trusted websites, which then execute in victims' browsers to steal
-  credentials or hijack sessions.
+summary: Cross-Site Scripting is a security flaw found in some Web applications that
+  enables unauthorized parties to cause client-side scripts to be executed by other
+  users of the Web application.
+summary_source: NIST CSRC (NISTIR 7711)
 aliases:
 - Cross-Site Scripting (XSS)
 - Cross-Site Scripting
 related_terms:
 - cross-site-scripting-xss
-- negative-control-security
 - client-side
-- application
-- vulnerability
-- trusted
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -40,8 +34,4 @@ sources:
 
 ## Related Terms
 - [cross-site-scripting-xss](cross-site-scripting-xss.md)
-- [negative-control-security](negative-control-security.md)
 - [client-side](client-side.md)
-- [application](application.md)
-- [vulnerability](vulnerability.md)
-- [trusted](trusted.md)

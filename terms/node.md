@@ -2,18 +2,12 @@
 term: Node
 slug: node
 manual_locked: false
-summary: 'Per NIST CSRC (NISTIR 8202), an individual system within the blockchain
-  network. Per IETF RFC 4949 (Informational / Cross-reference), a collection of related
-  subsystems located on one or more computer platforms at a single site. (See: site.).'
+summary: An individual system within the blockchain network.
+summary_source: NIST CSRC (NISTIR 8202)
 aliases: []
 related_terms:
 - site
-- individual
-- backup
 - blockchain-network
-- reference
-- collection
-- computer
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -36,9 +30,4 @@ sources:
 
 ## Related Terms
 - [site](site.md)
-- [individual](individual.md)
-- [backup](backup.md)
 - [blockchain-network](blockchain-network.md)
-- [reference](reference.md)
-- [collection](collection.md)
-- [computer](computer.md)

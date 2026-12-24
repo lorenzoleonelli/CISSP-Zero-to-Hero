@@ -2,23 +2,14 @@
 term: Red Team Exercise
 slug: red-team-exercise
 manual_locked: false
-summary: Per CISA, an exercise, reflecting real-world conditions, that is conducted
-  as a simulated attempt by an adversary to attack or exploit vulnerabilities in an
-  enterprise's information systems. Per NIST CSRC (NIST SP 800-53 Rev. 4, NIST SP
-  1800-21B), an exercise, reflecting real-world conditions, that is conducted as a
-  simulated adversarial attempt to compromise organizational missions and/or business
-  processes to provide a comprehensive assessment of the security capability of the
-  information system and organization.
+summary: An exercise, reflecting real-world conditions, that is conducted as a simulated
+  attempt by an adversary to attack or exploit vulnerabilities in an enterprise's
+  information systems.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- exercise
 - adversary
-- attack
 - exploit
-- information
-- compromise
-- security-capability
-- information-system
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -47,11 +38,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/red_team_exercise
 
 ## Related Terms
-- [exercise](exercise.md)
 - [adversary](adversary.md)
-- [attack](attack.md)
 - [exploit](exploit.md)
-- [information](information.md)
-- [compromise](compromise.md)
-- [security-capability](security-capability.md)
-- [information-system](information-system.md)

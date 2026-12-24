@@ -2,18 +2,12 @@
 term: Authentication Key
 slug: authentication-key
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4), a private or symmetric key used by an authenticator
-  to generate the authenticator output.
+summary: A private or symmetric key used by an authenticator to generate the authenticator
+  output.
+summary_source: NIST CSRC (NIST SP 800-63-4)
 aliases: []
 related_terms:
 - symmetric-key
-- public-key
-- resolver
-- authenticate
-- authentication
-- first
-- trust-anchor
-- verify
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -36,10 +30,3 @@ sources:
 
 ## Related Terms
 - [symmetric-key](symmetric-key.md)
-- [public-key](public-key.md)
-- [resolver](resolver.md)
-- [authenticate](authenticate.md)
-- [authentication](authentication.md)
-- [first](first.md)
-- [trust-anchor](trust-anchor.md)
-- [verify](verify.md)

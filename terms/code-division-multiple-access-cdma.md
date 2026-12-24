@@ -2,15 +2,14 @@
 term: Code Division Multiple Access (CDMA)
 slug: code-division-multiple-access-cdma
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-101 Rev. 1, NISTIR 7250, NISTIR 7387), a spread
-  spectrum technology for cellular networks based on the Interim Standard-95 (IS-95)
-  from the Telecommunications Industry Association (TIA).
+summary: A spread spectrum technology for cellular networks based on the Interim Standard-95
+  (IS-95) from the Telecommunications Industry Association (TIA).
+summary_source: NIST CSRC (NIST SP 800-101 Rev. 1, NISTIR 7250, NISTIR 7387)
 aliases:
 - Code Division Multiple Access
 - CDMA
 related_terms:
 - spread-spectrum
-- telecommunications
 - association
 review_status: sourced_draft
 review_reasons: []
@@ -26,5 +25,4 @@ sources:
 
 ## Related Terms
 - [spread-spectrum](spread-spectrum.md)
-- [telecommunications](telecommunications.md)
 - [association](association.md)

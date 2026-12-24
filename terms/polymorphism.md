@@ -2,12 +2,11 @@
 term: Polymorphism
 slug: polymorphism
 manual_locked: false
-summary: Per SANS, polymorphism is the process by which malicious software changes
-  its underlying code to avoid detection.
+summary: Polymorphism is the process by which malicious software changes its underlying
+  code to avoid detection.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
-- process
-- software
 - detection
 review_status: sourced_draft
 review_reasons: []
@@ -22,6 +21,4 @@ sources:
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms
-- [process](process.md)
-- [software](software.md)
 - [detection](detection.md)

@@ -2,23 +2,18 @@
 term: operations security (OPSEC)
 slug: operations-security-opsec
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a process to identify,
-  control, and protect evidence of the planning and execution of sensitive activities
-  and operations, and thereby prevent potential adversaries from gaining knowledge
-  of capabilities and intentions. (See: communications cover. Compare: operational
-  security.).'
+summary: 'A process to identify, control, and protect evidence of the planning and
+  execution of sensitive activities and operations, and thereby prevent potential
+  adversaries from gaining knowledge of capabilities and intentions. (See: communications
+  cover. Compare: operational security.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases:
 - operations security
 - OPSEC
 related_terms:
 - communications-cover
 - operational-security
-- reference
-- process
-- identify
 - sensitive
-- activities
-- knowledge
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -34,9 +29,4 @@ sources:
 ## Related Terms
 - [communications-cover](communications-cover.md)
 - [operational-security](operational-security.md)
-- [reference](reference.md)
-- [process](process.md)
-- [identify](identify.md)
 - [sensitive](sensitive.md)
-- [activities](activities.md)
-- [knowledge](knowledge.md)

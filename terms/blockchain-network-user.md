@@ -2,12 +2,11 @@
 term: Blockchain network user
 slug: blockchain-network-user
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8202), any single person, group, business, or organization
-  which is using or operating a blockchain node.
+summary: Any single person, group, business, or organization which is using or operating
+  a blockchain node.
+summary_source: NIST CSRC (NISTIR 8202)
 aliases: []
 related_terms:
-- person
-- group
 - blockchain
 review_status: sourced_draft
 review_reasons: []
@@ -22,6 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/blockchain_network_user
 
 ## Related Terms
-- [person](person.md)
-- [group](group.md)
 - [blockchain](blockchain.md)

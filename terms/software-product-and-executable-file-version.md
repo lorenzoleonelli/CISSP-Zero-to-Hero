@@ -2,13 +2,12 @@
 term: software product and executable file version
 slug: software-product-and-executable-file-version
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8011 Vol. 4), a patch level versioning of the software
-  product or digital fingerprint version of a software file.
+summary: A patch level versioning of the software product or digital fingerprint version
+  of a software file.
+summary_source: NIST CSRC (NISTIR 8011 Vol. 4)
 aliases: []
 related_terms:
 - patch-level
-- software
-- product
 - digital-fingerprint
 review_status: sourced_draft
 review_reasons: []
@@ -24,6 +23,4 @@ sources:
 
 ## Related Terms
 - [patch-level](patch-level.md)
-- [software](software.md)
-- [product](product.md)
 - [digital-fingerprint](digital-fingerprint.md)

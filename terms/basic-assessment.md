@@ -2,7 +2,8 @@
 term: basic assessment
 slug: basic-assessment
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8212), an assessment that includes only critical elements.
+summary: An assessment that includes only critical elements.
+summary_source: NIST CSRC (NISTIR 8212)
 aliases: []
 related_terms:
 - critical

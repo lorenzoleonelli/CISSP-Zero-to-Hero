@@ -2,17 +2,17 @@
 term: Issuing Facility
 slug: issuing-facility
 manual_locked: false
-summary: 'Per NIST CSRC (FIPS 201-3), a physical site or location—including all equipment,
-  staff, and documentation—that is responsible for carrying out one or more of the
-  following PIV functions: identity proofing and registration; card and token production;
-  activation and issuance; post-issuance binding of derived PIV credentials; and maintenance.'
+summary: 'A physical site or location—including all equipment, staff, and documentation—that
+  is responsible for carrying out one or more of the following PIV functions: identity
+  proofing and registration; card and token production; activation and issuance; post-issuance
+  binding of derived PIV credentials; and maintenance.'
+summary_source: NIST CSRC (FIPS 201-3)
 aliases: []
 related_terms:
 - identity-proofing
 - registration
-- token
-- activation
-- issuance
+- dpc
+- derived-personal-identity-verification-piv
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -36,6 +36,5 @@ sources:
 ## Related Terms
 - [identity-proofing](identity-proofing.md)
 - [registration](registration.md)
-- [token](token.md)
-- [activation](activation.md)
-- [issuance](issuance.md)
+- [dpc](dpc.md)
+- [derived-personal-identity-verification-piv](derived-personal-identity-verification-piv.md)

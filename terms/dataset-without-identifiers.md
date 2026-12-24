@@ -2,7 +2,8 @@
 term: dataset without identifiers
 slug: dataset-without-identifiers
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-188), a dataset that does not contain direct identifiers.
+summary: A dataset that does not contain direct identifiers.
+summary_source: NIST CSRC (NIST SP 800-188)
 aliases: []
 related_terms: []
 review_status: sourced_draft

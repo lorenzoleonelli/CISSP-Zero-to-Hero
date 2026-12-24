@@ -2,13 +2,12 @@
 term: PASS
 slug: pass
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), see: personnel authentication
-  system string.'
+summary: Reference entry for PASS.
+summary_source: ''
 aliases:
 - personnel authentication system string (PASS)
 - personnel authentication system string
-related_terms:
-- personal-identification-number-pin
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -28,6 +27,3 @@ sources:
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
 > "See: Tutorial under "personal identification number"."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [personal-identification-number-pin](personal-identification-number-pin.md)

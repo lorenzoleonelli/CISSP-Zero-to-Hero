@@ -2,14 +2,12 @@
 term: cryptographic system analysis
 slug: cryptographic-system-analysis
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), process of establishing
-  the exploitability of a cryptographic system, normally by reviewing transmitted
-  traffic protected or secured by the system under study.
+summary: Process of establishing the exploitability of a cryptographic system, normally
+  by reviewing transmitted traffic protected or secured by the system under study.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
-- process
 - cryptographic-system
-- backup
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,6 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_system_analysis
 
 ## Related Terms
-- [process](process.md)
 - [cryptographic-system](cryptographic-system.md)
-- [backup](backup.md)

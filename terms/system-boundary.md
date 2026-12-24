@@ -2,17 +2,16 @@
 term: system boundary
 slug: system-boundary
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015), all components of an information system
-  to be authorized for operation by an authorizing official and excludes separately
-  authorized systems, to which the information system is connected.
-aliases: []
+summary: All components of an information system to be authorized for operation by
+  an authorizing official and excludes separately authorized systems, to which the
+  information system is connected.
+summary_source: NIST CSRC (CNSSI 4009-2015)
+aliases:
+- authorization boundary
 related_terms:
+- information-system-boundary
 - information-system
-- authorized
-- operation
-- accreditation-boundary
-- authorization
-- boundary
+- ao
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -42,9 +41,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/system_boundary
 
 ## Related Terms
+- [information-system-boundary](information-system-boundary.md)
 - [information-system](information-system.md)
-- [authorized](authorized.md)
-- [operation](operation.md)
-- [accreditation-boundary](accreditation-boundary.md)
-- [authorization](authorization.md)
-- [boundary](boundary.md)
+- [ao](ao.md)

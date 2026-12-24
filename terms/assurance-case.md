@@ -2,19 +2,13 @@
 term: assurance case
 slug: assurance-case
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-53A Rev. 5), a structured set of arguments and
-  a body of evidence showing that a system satisfies specific claims with respect
-  to a given quality attribute.
+summary: A structured set of arguments and a body of evidence showing that a system
+  satisfies specific claims with respect to a given quality attribute.
+summary_source: NIST CSRC (NIST SP 800-53A Rev. 5)
 aliases: []
 related_terms:
 - body-of-evidence
-- backup
-- specific
 - attribute
-- information-system
-- claim
-- metadata-explicit
-- support
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -45,10 +39,4 @@ sources:
 
 ## Related Terms
 - [body-of-evidence](body-of-evidence.md)
-- [backup](backup.md)
-- [specific](specific.md)
 - [attribute](attribute.md)
-- [information-system](information-system.md)
-- [claim](claim.md)
-- [metadata-explicit](metadata-explicit.md)
-- [support](support.md)

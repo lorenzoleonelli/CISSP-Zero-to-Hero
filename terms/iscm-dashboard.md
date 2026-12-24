@@ -2,14 +2,11 @@
 term: ISCM Dashboard
 slug: iscm-dashboard
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8011 Vol. 1), a hierarchy of dashboards to facilitate
-  reporting of appropriate security-related information at multiple organizational
-  levels.
+summary: A hierarchy of dashboards to facilitate reporting of appropriate security-related
+  information at multiple organizational levels.
+summary_source: NIST CSRC (NISTIR 8011 Vol. 1)
 aliases: []
-related_terms:
-- reporting
-- negative-control-security
-- information
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,8 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
 > "A hierarchy of dashboards to facilitate reporting of appropriate security-related information at multiple organizational levels."
 > Link: https://csrc.nist.gov/glossary/term/iscm_dashboard
-
-## Related Terms
-- [reporting](reporting.md)
-- [negative-control-security](negative-control-security.md)
-- [information](information.md)

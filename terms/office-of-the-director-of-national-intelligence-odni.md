@@ -2,8 +2,9 @@
 term: Office of the Director of National Intelligence (ODNI)
 slug: office-of-the-director-of-national-intelligence-odni
 manual_locked: false
-summary: Per CISA, an independent United States government agency established to lead
-  and coordinate the U.S. Intelligence Community (IC).
+summary: An independent United States government agency established to lead and coordinate
+  the U.S. Intelligence Community (IC).
+summary_source: CISA Glossary
 aliases:
 - Office of the Director of National Intelligence
 - ODNI

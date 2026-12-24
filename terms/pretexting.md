@@ -2,10 +2,11 @@
 term: Pretexting
 slug: pretexting
 manual_locked: false
-summary: Per Huntress, pretexting is one of the fastest-growing threats in today's
-  cybersecurity landscape, yet it remains a tactic many professionals underestimate.
-  Often described as an artful scam, pretexting exploits human psychology to trick
-  victims into revealing private or sensitive information.
+summary: Pretexting is one of the fastest-growing threats in today's cybersecurity
+  landscape, yet it remains a tactic many professionals underestimate. Often described
+  as an artful scam, pretexting exploits human psychology to trick victims into revealing
+  private or sensitive information.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - cybersecurity

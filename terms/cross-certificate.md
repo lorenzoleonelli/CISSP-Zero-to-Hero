@@ -2,14 +2,14 @@
 term: cross-certificate
 slug: cross-certificate
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a public-key certificate
-  issued by a CA in one PKI to a CA in another PKI. (See: cross-certification.).'
+summary: 'A public-key certificate issued by a CA in one PKI to a CA in another PKI.
+  (See: cross-certification.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - cross-certification
-- reference
-- public
 - certificate
+- public-key-infrastructure-pki
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,6 +24,5 @@ sources:
 
 ## Related Terms
 - [cross-certification](cross-certification.md)
-- [reference](reference.md)
-- [public](public.md)
 - [certificate](certificate.md)
+- [public-key-infrastructure-pki](public-key-infrastructure-pki.md)

@@ -2,14 +2,10 @@
 term: measurement
 slug: measurement
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-55v1, NIST SP 800-55v2), the process of obtaining
-  quantitative values using quantitative methods.
+summary: The process of obtaining quantitative values using quantitative methods.
+summary_source: NIST CSRC (NIST SP 800-55v1, NIST SP 800-55v2)
 aliases: []
-related_terms:
-- process
-- collection
-- analysis
-- reporting
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -29,9 +25,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-55)
 > "the process of data collection, analysis, and reporting"
 > Link: https://csrc.nist.gov/glossary/term/measurement
-
-## Related Terms
-- [process](process.md)
-- [collection](collection.md)
-- [analysis](analysis.md)
-- [reporting](reporting.md)

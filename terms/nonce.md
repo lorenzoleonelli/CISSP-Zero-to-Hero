@@ -2,22 +2,16 @@
 term: nonce
 slug: nonce
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-108r1), a time-varying value that has – at most
-  – a negligible chance of repeating; for example, a random value that is generated
-  anew for each use, a timestamp, a sequence number, or some combination of these.
-  Per IETF RFC 4949 (Informational / Cross-reference), a random or non-repeating value
-  that is included in data exchanged by a protocol, usually for the purpose of guaranteeing
-  liveness and thus detecting and protecting against replay attacks. (See: fresh.).'
-aliases: []
+summary: A time-varying value that has – at most – a negligible chance of repeating;
+  for example, a random value that is generated anew for each use, a timestamp, a
+  sequence number, or some combination of these.
+summary_source: NIST CSRC (NIST SP 800-108r1)
+aliases:
+- Cryptographic Nonce
+- NC
 related_terms:
 - fresh
-- value
-- negligible
 - random-value
-- timestamp
-- sequence
-- reference
-- random
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -187,10 +181,4 @@ sources:
 
 ## Related Terms
 - [fresh](fresh.md)
-- [value](value.md)
-- [negligible](negligible.md)
 - [random-value](random-value.md)
-- [timestamp](timestamp.md)
-- [sequence](sequence.md)
-- [reference](reference.md)
-- [random](random.md)

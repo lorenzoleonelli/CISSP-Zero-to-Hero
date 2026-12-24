@@ -2,15 +2,13 @@
 term: static
 slug: static
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), /adjective/ Refers
-  to a cryptographic key or other parameter that is relatively long-lived. (Compare:
-  ephemeral.).'
+summary: '/adjective/ Refers to a cryptographic key or other parameter that is relatively
+  long-lived. (Compare: ephemeral.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - ephemeral
-- reference
 - cryptographic-key
-- parameter
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,6 +23,4 @@ sources:
 
 ## Related Terms
 - [ephemeral](ephemeral.md)
-- [reference](reference.md)
 - [cryptographic-key](cryptographic-key.md)
-- [parameter](parameter.md)

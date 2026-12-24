@@ -2,8 +2,9 @@
 term: Temporal metrics
 slug: temporal-metrics
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7864), describe the characteristics of misuse vulnerabilities
-  that can change over time but remain constant across user environments.
+summary: describe the characteristics of misuse vulnerabilities that can change over
+  time but remain constant across user environments.
+summary_source: NIST CSRC (NISTIR 7864)
 aliases: []
 related_terms:
 - misuse

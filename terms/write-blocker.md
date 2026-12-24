@@ -2,15 +2,12 @@
 term: Write-Blocker
 slug: write-blocker
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72), a device that allows
-  investigators to examine media while preventing data writes from occurring on the
-  subject media.
+summary: A device that allows investigators to examine media while preventing data
+  writes from occurring on the subject media.
+summary_source: NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72)
 aliases: []
 related_terms:
-- device
-- media
 - subject
-- computer
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -32,7 +29,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/write_blocker
 
 ## Related Terms
-- [device](device.md)
-- [media](media.md)
 - [subject](subject.md)
-- [computer](computer.md)

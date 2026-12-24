@@ -2,19 +2,15 @@
 term: Double spend (problem)
 slug: double-spend-problem
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8202), transacting with the same set of digital assets
-  more than once. This is a problem which has plagued many digital money systems,
-  and a problem that most blockchain networks are designed to prevent.
+summary: Transacting with the same set of digital assets more than once. This is a
+  problem which has plagued many digital money systems, and a problem that most blockchain
+  networks are designed to prevent.
+summary_source: NIST CSRC (NISTIR 8202)
 aliases:
 - Double spend
 - problem
 related_terms:
-- double-spend-attack
 - blockchain
-- uncertainty
-- event
-- situation
-- investigation
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -36,9 +32,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/problem
 
 ## Related Terms
-- [double-spend-attack](double-spend-attack.md)
 - [blockchain](blockchain.md)
-- [uncertainty](uncertainty.md)
-- [event](event.md)
-- [situation](situation.md)
-- [investigation](investigation.md)

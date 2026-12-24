@@ -2,26 +2,23 @@
 term: System Security Officer (SSO)
 slug: system-security-officer-sso
 manual_locked: false
-summary: 'Per SANS, a person responsible for enforcement or administration of the
-  security policy that applies to the system. Per NIST CSRC (NIST SP 800-63-4), an
-  authentication process by which one account and its authenticators are used to access
-  multiple applications in a seamless manner, generally implemented with a federation
-  protocol. Per IETF RFC 4949 (Informational / Cross-reference), see: system security
-  officer.'
+summary: A person responsible for enforcement or administration of the security policy
+  that applies to the system.
+summary_source: SANS Glossary
 aliases:
 - System Security Officer
 - SSO
+- Standards-Setting Organization
+- Systems Security Officer
 - systems security officer (SSO)
-- systems security officer
+- information systems security officer (ISSO)
+- information system security officer
+- Information System Security Officer (ISSO)
 related_terms:
+- information-system-security-officer
 - manager
 - operator
-- person
 - security-policy
-- backup
-- authentication
-- process
-- account
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -46,9 +43,6 @@ sources:
   url: https://csrc.nist.gov/glossary/term/system_security_officer
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015)
-  url: https://csrc.nist.gov/glossary/term/system_security_officer
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-137A)
   url: https://csrc.nist.gov/glossary/term/system_security_officer
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5)
@@ -89,10 +83,6 @@ sources:
 > "See system security officer (SSO)."
 > Link: https://csrc.nist.gov/glossary/term/system_security_officer
 
-### NIST CSRC — NIST CSRC (NIST SP 800-137A)
-> "Individual assigned responsibility by the senior agency information security officer, authorizing official, management official, or information system owner for maintaining the appropriate operational security posture for an information system or program"
-> Link: https://csrc.nist.gov/glossary/term/system_security_officer
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5)
 > "Individual with assigned responsibility for maintaining the appropriate operational security posture for a system or program."
 > Link: https://csrc.nist.gov/glossary/term/system_security_officer
@@ -106,11 +96,7 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
+- [information-system-security-officer](information-system-security-officer.md)
 - [manager](manager.md)
 - [operator](operator.md)
-- [person](person.md)
 - [security-policy](security-policy.md)
-- [backup](backup.md)
-- [authentication](authentication.md)
-- [process](process.md)
-- [account](account.md)

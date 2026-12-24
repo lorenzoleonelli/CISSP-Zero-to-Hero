@@ -2,8 +2,9 @@
 term: War Chalking
 slug: war-chalking
 manual_locked: false
-summary: Per SANS, war chalking is marking areas, usually on sidewalks with chalk,
-  that receive wireless signals that can be accessed.
+summary: War chalking is marking areas, usually on sidewalks with chalk, that receive
+  wireless signals that can be accessed.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - marking

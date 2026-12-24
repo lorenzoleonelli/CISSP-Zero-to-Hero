@@ -2,12 +2,14 @@
 term: KDM
 slug: kdm
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-227), a method used to derive keying material
-  from initial shared secrets and possibly other information.
-aliases: []
+summary: A method used to derive keying material from initial shared secrets and possibly
+  other information.
+summary_source: NIST CSRC (NIST SP 800-227)
+aliases:
+- Key-Dependent Message
+- key-derivation method
 related_terms:
 - keying-material
-- information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +24,3 @@ sources:
 
 ## Related Terms
 - [keying-material](keying-material.md)
-- [information](information.md)

@@ -2,27 +2,22 @@
 term: Mode of Operation (Mode)
 slug: mode-of-operation-mode
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8459), an algorithm for the cryptographic transformation
-  of data that is based on a block cipher.
+summary: An algorithm for the cryptographic transformation of data that is based on
+  a block cipher.
+summary_source: NIST CSRC (NIST IR 8459)
 aliases:
 - Mode of Operation
 - Mode
+- block cipher mode of operation
 related_terms:
+- block-cipher-mode-of-operation
 - cbc
 - ccm
 - cmac
 - cfb
+- counter-mode-ctr
 - ecb
 - ofb
-- compartmented-security-mode
-- controlled-security-mode
-- dedicated-security-mode
-- multilevel-security-mode
-- partitioned-security-mode
-- system-high-security-mode
-- protection-level
-- internet-security-association-and-key-management-protocol-isakmp
-- algorithm
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -89,22 +84,21 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/mode_of_operation
 
 ### IETF RFC 4949 — IETF RFC 4949
-> "1. (I) /cryptographic operation/ A technique for enhancing the effect of a cryptographic algorithm or adapting the algorithm for an application, such as applying a block cipher to a sequence of data blocks or a data stream. (See: CBC, CCM, CMAC, CFB, CTR, ECB, OFB.) 2. (I) /system operation/ A type of security policy that states the range of classification levels of information that a system is permitted to handle and the range of clearances and authorizations of users who are permitted to access the system. (See: compartmented security mode, controlled security mode, dedicated security mode, multilevel security mode, partitioned security mode, system-high security mode. Compare: protection level.) 3. (I) /IKE/ IKE refers to its various types of ISAKMP-scripted exchanges of messages as "modes". Among these are the following: - "Main mode": One of IKE's two phase 1 modes. (See: ISAKMP.) - "Quick mode": IKE's only phase 2 mode. (See: ISAKMP.)"
+> 1. (I) /cryptographic operation/ A technique for enhancing the effect of a cryptographic algorithm or adapting the algorithm for an application, such as applying a block cipher to a sequence of data blocks or a data stream. (See: CBC, CCM, CMAC, CFB, CTR, ECB, OFB.)
+>
+> 2. (I) /system operation/ A type of security policy that states the range of classification levels of information that a system is permitted to handle and the range of clearances and authorizations of users who are permitted to access the system. (See: compartmented security mode, controlled security mode, dedicated security mode, multilevel security mode, partitioned security mode, system-high security mode. Compare: protection level.)
+>
+> 3. (I) /IKE/ IKE refers to its various types of ISAKMP-scripted exchanges of messages as "modes". Among these are the following:
+> - "Main mode": One of IKE's two phase 1 modes. (See: ISAKMP.)
+> - "Quick mode": IKE's only phase 2 mode. (See: ISAKMP.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
+- [block-cipher-mode-of-operation](block-cipher-mode-of-operation.md)
 - [cbc](cbc.md)
 - [ccm](ccm.md)
 - [cmac](cmac.md)
 - [cfb](cfb.md)
+- [counter-mode-ctr](counter-mode-ctr.md)
 - [ecb](ecb.md)
 - [ofb](ofb.md)
-- [compartmented-security-mode](compartmented-security-mode.md)
-- [controlled-security-mode](controlled-security-mode.md)
-- [dedicated-security-mode](dedicated-security-mode.md)
-- [multilevel-security-mode](multilevel-security-mode.md)
-- [partitioned-security-mode](partitioned-security-mode.md)
-- [system-high-security-mode](system-high-security-mode.md)
-- [protection-level](protection-level.md)
-- [internet-security-association-and-key-management-protocol-isakmp](internet-security-association-and-key-management-protocol-isakmp.md)
-- [algorithm](algorithm.md)

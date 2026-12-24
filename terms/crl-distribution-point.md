@@ -2,11 +2,17 @@
 term: CRL distribution point
 slug: crl-distribution-point
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), see: distribution point.'
+summary: An X.500 Directory entry or other information source that is named in a v3
+  X.509 public-key certificate extension as a location from which to obtain a CRL
+  that may list the certificate.
+summary_source: 'via distribution point: IETF RFC 4949 (Informational / Cross-reference)'
 aliases: []
 related_terms:
 - distribution-point
-- reference
+- x-509-public-key-certificate
+- extension
+- certificate
+- certificate-revocation-list-crl
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,4 +27,7 @@ sources:
 
 ## Related Terms
 - [distribution-point](distribution-point.md)
-- [reference](reference.md)
+- [x-509-public-key-certificate](x-509-public-key-certificate.md)
+- [extension](extension.md)
+- [certificate](certificate.md)
+- [certificate-revocation-list-crl](certificate-revocation-list-crl.md)

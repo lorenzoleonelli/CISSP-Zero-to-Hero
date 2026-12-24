@@ -2,18 +2,13 @@
 term: managed interface
 slug: managed-interface
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4), an interface within
-  an information system that provides boundary protection capability using automated
-  mechanisms or devices.
+summary: An interface within an information system that provides boundary protection
+  capability using automated mechanisms or devices.
+summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4)
 aliases: []
 related_terms:
-- interface
 - information-system
 - boundary-protection
-- capability
-- key-transport-automated
-- mechanisms
-- backup
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -35,10 +30,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/managed_interface
 
 ## Related Terms
-- [interface](interface.md)
 - [information-system](information-system.md)
 - [boundary-protection](boundary-protection.md)
-- [capability](capability.md)
-- [key-transport-automated](key-transport-automated.md)
-- [mechanisms](mechanisms.md)
-- [backup](backup.md)

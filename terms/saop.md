@@ -2,22 +2,15 @@
 term: SAOP
 slug: saop
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-50r1), the senior official designated by the head
-  of each agency who has agency-wide responsibility for privacy, including implementing
-  privacy protections; ensuring compliance with federal laws, regulations, and policies
-  related to privacy; managing privacy risks at the agency; and filling a central
-  policy-making role in the agency’s development and evaluation of legislative, regulatory,
-  and other policy proposals.
-aliases: []
+summary: The senior official designated by the head of each agency who has agency-wide
+  responsibility for privacy, including implementing privacy protections; ensuring
+  compliance with federal laws, regulations, and policies related to privacy; managing
+  privacy risks at the agency; and filling a central policy-making role in…
+summary_source: NIST CSRC (NIST SP 800-50r1)
+aliases:
+- Senior Agency Official for Privacy
 related_terms:
 - privacy
-- fckms-services-protections
-- policy
-- evaluation
-- person
-- privacy-requirements
-- personal-information
-- information
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -54,10 +47,3 @@ sources:
 
 ## Related Terms
 - [privacy](privacy.md)
-- [fckms-services-protections](fckms-services-protections.md)
-- [policy](policy.md)
-- [evaluation](evaluation.md)
-- [person](person.md)
-- [privacy-requirements](privacy-requirements.md)
-- [personal-information](personal-information.md)
-- [information](information.md)

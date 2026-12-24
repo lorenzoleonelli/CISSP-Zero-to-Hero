@@ -2,15 +2,10 @@
 term: jitter
 slug: jitter
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-127), as it relates to queuing, the difference
-  in latency of packets.
+summary: As it relates to queuing, the difference in latency of packets.
+summary_source: NIST CSRC (NIST SP 800-127)
 aliases: []
-related_terms:
-- latency
-- sequence
-- phase
-- clock
-- frequency
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -44,10 +39,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8323, NIST IR 8401, NIST IR 8323r1)
 > "The short-term variations of the significant instants of a timing signal from their ideal positions in time (where short-term implies that these variations are of frequency greater than or equal to 10 Hz)."
 > Link: https://csrc.nist.gov/glossary/term/jitter
-
-## Related Terms
-- [latency](latency.md)
-- [sequence](sequence.md)
-- [phase](phase.md)
-- [clock](clock.md)
-- [frequency](frequency.md)

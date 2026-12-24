@@ -2,21 +2,13 @@
 term: Tamper
 slug: tamper
 manual_locked: false
-summary: 'Per SANS, to deliberately alter a system''s logic, data, or control information
-  to cause the system to perform unauthorized functions or services. Per IETF RFC
-  4949 (Informational / Cross-reference), make an unauthorized modification in a system
-  that alters the system''s functioning in a way that degrades the security services
-  that the system was intended to provide. (See: QUADRANT. Compare: secondary definitions
-  under "corruption" and "misuse".).'
+summary: To deliberately alter a system's logic, data, or control information to cause
+  the system to perform unauthorized functions or services.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
-- quadrant
 - misuse
-- backup
-- information
-- reference
-- negative-control-security
-- corruption
+- quadrant
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -38,10 +30,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [quadrant](quadrant.md)
 - [misuse](misuse.md)
-- [backup](backup.md)
-- [information](information.md)
-- [reference](reference.md)
-- [negative-control-security](negative-control-security.md)
-- [corruption](corruption.md)
+- [quadrant](quadrant.md)

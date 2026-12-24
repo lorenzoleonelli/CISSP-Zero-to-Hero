@@ -2,19 +2,13 @@
 term: operational optimization
 slug: operational-optimization
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8286B-upd1), selection of those risks from the register
-  that are most valuable based upon leadership preferences, mission objectives, stakeholder
-  sentiment (e.g., those of customers, citizens, or shareholders), and other subjective
-  criteria. Another optimization factor is operational and based on an iterative communications
-  cycle of risk reporting and analytics.
+summary: Selection of those risks from the register that are most valuable based upon
+  leadership preferences, mission objectives, stakeholder sentiment (e.g., those of
+  customers, citizens, or shareholders), and other subjective criteria.
+summary_source: NIST CSRC (NISTIR 8286B-upd1)
 aliases: []
 related_terms:
-- register
 - mission
-- stakeholder
-- factor
-- communications
-- reporting
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,9 +22,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/operational_optimization
 
 ## Related Terms
-- [register](register.md)
 - [mission](mission.md)
-- [stakeholder](stakeholder.md)
-- [factor](factor.md)
-- [communications](communications.md)
-- [reporting](reporting.md)

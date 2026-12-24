@@ -2,17 +2,16 @@
 term: Software Bill of Materials
 slug: software-bill-of-materials
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-161r1-upd1), a formal record containing the details
-  and supply chain relationships of various components used in building software.
-  Software developers and vendors often create products by assembling existing open
-  source and commercial software components. The SBOM enumerates these components
-  in a product.
+summary: A formal record containing the details and supply chain relationships of
+  various components used in building software. Software developers and vendors often
+  create products by assembling existing open source and commercial software components.
+  The SBOM enumerates these components in a product.
+summary_source: NIST CSRC (NIST SP 800-161r1-upd1)
 aliases: []
 related_terms:
 - formal
 - supply-chain
-- software
-- product
+- sbom
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -36,5 +35,4 @@ sources:
 ## Related Terms
 - [formal](formal.md)
 - [supply-chain](supply-chain.md)
-- [software](software.md)
-- [product](product.md)
+- [sbom](sbom.md)

@@ -2,7 +2,8 @@
 term: a | x
 slug: a-x
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-135 Rev. 1), a divides x.
+summary: a divides x.
+summary_source: NIST CSRC (NIST SP 800-135 Rev. 1)
 aliases: []
 related_terms: []
 review_status: sourced_draft

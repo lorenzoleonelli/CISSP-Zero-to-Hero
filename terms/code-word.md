@@ -2,17 +2,15 @@
 term: code word
 slug: code-word
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Other / Non-security term), /U.S. Government/ A single
-  word that is used as a security label (usually applied to classified information)
-  but which itself has a classified meaning. (See: classified, /U.S. Government/ security
-  label.).'
+summary: '/U.S. Government/ A single word that is used as a security label (usually
+  applied to classified information) but which itself has a classified meaning. (See:
+  classified, /U.S. Government/ security label.)'
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases: []
 related_terms:
 - classified
 - u
-- negative-control-security
 - security-label
-- information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,6 +26,4 @@ sources:
 ## Related Terms
 - [classified](classified.md)
 - [u](u.md)
-- [negative-control-security](negative-control-security.md)
 - [security-label](security-label.md)
-- [information](information.md)

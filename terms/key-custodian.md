@@ -2,12 +2,13 @@
 term: Key custodian
 slug: key-custodian
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), an FCKMS role that is responsible for distributing
-  keys or key splits and/or entering them into a cryptographic module.
+summary: An FCKMS role that is responsible for distributing keys or key splits and/or
+  entering them into a cryptographic module.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
-- fckms
 - cryptographic-module
+- fckms
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,5 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/key_custodian
 
 ## Related Terms
-- [fckms](fckms.md)
 - [cryptographic-module](cryptographic-module.md)
+- [fckms](fckms.md)

@@ -2,8 +2,8 @@
 term: Interrupt
 slug: interrupt
 manual_locked: false
-summary: Per SANS, an Interrupt is a signal that informs the OS that something has
-  occurred.
+summary: An Interrupt is a signal that informs the OS that something has occurred.
+summary_source: SANS Glossary
 aliases: []
 related_terms: []
 review_status: sourced_draft

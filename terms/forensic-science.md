@@ -2,12 +2,10 @@
 term: Forensic science
 slug: forensic-science
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-86), the application of science to the law.
+summary: The application of science to the law.
+summary_source: NIST CSRC (NIST SP 800-86)
 aliases: []
-related_terms:
-- application
-- knowledge
-- investigation
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -27,8 +25,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8006)
 > "The use or application of scientific knowledge to a point of law, especially as it applies to the investigation of crime"
 > Link: https://csrc.nist.gov/glossary/term/forensic_science
-
-## Related Terms
-- [application](application.md)
-- [knowledge](knowledge.md)
-- [investigation](investigation.md)

@@ -2,19 +2,18 @@
 term: Extensible Firmware Interface (EFI)
 slug: extensible-firmware-interface-efi
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-147, NIST SP 800-147B), a specification for the
-  interface between the operating system and the platform firmware. Version 1.10 of
-  the EFI specifications was the final version of the EFI specifications, and subsequent
-  revisions made by the Unified EFI Forum are part of the UEFI specifications.
+summary: A specification for the interface between the operating system and the platform
+  firmware. Version 1.10 of the EFI specifications was the final version of the EFI
+  specifications, and subsequent revisions made by the Unified EFI Forum are part
+  of the UEFI specifications.
+summary_source: NIST CSRC (NIST SP 800-147, NIST SP 800-147B)
 aliases:
 - Extensible Firmware Interface
 - EFI
 related_terms:
-- specification
-- interface
-- backup
-- platform
+- os
 - firmware
+- unified-extensible-firmware-interface-uefi
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,8 +27,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/extensible_firmware_interface
 
 ## Related Terms
-- [specification](specification.md)
-- [interface](interface.md)
-- [backup](backup.md)
-- [platform](platform.md)
+- [os](os.md)
 - [firmware](firmware.md)
+- [unified-extensible-firmware-interface-uefi](unified-extensible-firmware-interface-uefi.md)

@@ -2,11 +2,12 @@
 term: CKMS Security Policy
 slug: ckms-security-policy
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), a security policy specific to a CKMS.
+summary: A security policy specific to a CKMS
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
 - security-policy
-- specific
+- ckms
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,4 +22,4 @@ sources:
 
 ## Related Terms
 - [security-policy](security-policy.md)
-- [specific](specific.md)
+- [ckms](ckms.md)

@@ -2,15 +2,13 @@
 term: system integrity service
 slug: system-integrity-service
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), a security service
-  that protects system resources in a verifiable manner against unauthorized or accidental
-  change, loss, or destruction. (See: system integrity.).'
+summary: 'A security service that protects system resources in a verifiable manner
+  against unauthorized or accidental change, loss, or destruction. (See: system integrity.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - system-integrity
-- reference
 - security-service
-- backup
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,6 +23,4 @@ sources:
 
 ## Related Terms
 - [system-integrity](system-integrity.md)
-- [reference](reference.md)
 - [security-service](security-service.md)
-- [backup](backup.md)

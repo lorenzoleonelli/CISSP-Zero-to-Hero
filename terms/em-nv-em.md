@@ -2,12 +2,10 @@
 term: <em>NV</em>
 slug: em-nv-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1), nonce contributed
-  by party V; a byte string.
+summary: Nonce contributed by party V; a byte string.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
 aliases: []
 related_terms:
-- nonce
-- party
 - byte-string
 review_status: sourced_draft
 review_reasons: []
@@ -22,6 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/nv
 
 ## Related Terms
-- [nonce](nonce.md)
-- [party](party.md)
 - [byte-string](byte-string.md)

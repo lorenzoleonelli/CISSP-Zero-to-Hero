@@ -2,7 +2,8 @@
 term: <em>C#j</em>
 slug: em-c-j-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38A), the jth ciphertext segment.
+summary: The jth ciphertext segment.
+summary_source: NIST CSRC (NIST SP 800-38A)
 aliases: []
 related_terms:
 - ciphertext

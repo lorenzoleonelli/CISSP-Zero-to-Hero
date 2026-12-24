@@ -2,11 +2,10 @@
 term: Run
 slug: run
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-22 Rev. 1a), an uninterrupted sequence of like
-  bits (i.e., either all zeroes or all ones).
+summary: An uninterrupted sequence of like bits (i.e., either all zeroes or all ones).
+summary_source: NIST CSRC (NIST SP 800-22 Rev. 1a)
 aliases: []
-related_terms:
-- sequence
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "An uninterrupted sequence of like bits (i.e., either all zeroes or all ones)."
 > Link: https://csrc.nist.gov/glossary/term/run
-
-## Related Terms
-- [sequence](sequence.md)

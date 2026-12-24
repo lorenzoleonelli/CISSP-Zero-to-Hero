@@ -2,18 +2,13 @@
 term: mission essential
 slug: mission-essential
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Other / Non-security term), /U.S. DoD/ Refers to materiel
-  that is authorized and available to combat, combat support, combat service support,
-  and combat readiness training forces to accomplish their assigned missions. [JP1]
-  (Compare: mission critical.).'
+summary: '/U.S. DoD/ Refers to materiel that is authorized and available to combat,
+  combat support, combat service support, and combat readiness training forces to
+  accomplish their assigned missions. [JP1] (Compare: mission critical.)'
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases: []
 related_terms:
 - mission-critical
-- negative-control-security
-- authorized
-- support
-- service
-- training
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -28,8 +23,3 @@ sources:
 
 ## Related Terms
 - [mission-critical](mission-critical.md)
-- [negative-control-security](negative-control-security.md)
-- [authorized](authorized.md)
-- [support](support.md)
-- [service](service.md)
-- [training](training.md)

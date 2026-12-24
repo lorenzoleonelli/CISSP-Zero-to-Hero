@@ -2,24 +2,17 @@
 term: SHA
 slug: sha
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2015), a hash algorithm with the property that
-  it is computationally infeasible 1) to find a message that corresponds to a given
-  message digest, or 2) to find two different messages that produce the same message
-  digest. Per IETF RFC 4949 (Normative / Defined term), a cryptographic hash function
-  (specified in SHS) that produces an output (see: "hash result") -- of selectable
-  length of either 160, 224, 256, 384, or 512 bits -- for input data of any length
-  < 2**64 bits.'
+summary: A hash algorithm with the property that it is computationally infeasible
+  1) to find a message that corresponds to a given message digest, or 2) to find two
+  different messages that produce the same message digest.
+summary_source: NIST CSRC (CNSSI 4009-2015)
 aliases:
-- Secure Hash Algorithm (SHA)
 - Secure Hash Algorithm
+- Secure Hashing Algorithm
+- Secure Hash Algorithm (SHA)
 related_terms:
 - hash-algorithm
-- infeasible
-- message
-- message-digest
-- cryptographic-hash-function
-- hash-result
-- secure-hash-algorithm
+- md
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -49,9 +42,4 @@ sources:
 
 ## Related Terms
 - [hash-algorithm](hash-algorithm.md)
-- [infeasible](infeasible.md)
-- [message](message.md)
-- [message-digest](message-digest.md)
-- [cryptographic-hash-function](cryptographic-hash-function.md)
-- [hash-result](hash-result.md)
-- [secure-hash-algorithm](secure-hash-algorithm.md)
+- [md](md.md)

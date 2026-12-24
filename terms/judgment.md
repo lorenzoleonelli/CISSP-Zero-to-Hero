@@ -2,17 +2,13 @@
 term: judgment
 slug: judgment
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-137A), the association of one of the preconfigured
-  evaluation choices with an element from the context of a specific organizational
-  level.
+summary: The association of one of the preconfigured evaluation choices with an element
+  from the context of a specific organizational level.
+summary_source: NIST CSRC (NIST SP 800-137A)
 aliases: []
 related_terms:
 - association
 - evaluation
-- element
-- context
-- specific
-- risk-management-level
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -36,7 +32,3 @@ sources:
 ## Related Terms
 - [association](association.md)
 - [evaluation](evaluation.md)
-- [element](element.md)
-- [context](context.md)
-- [specific](specific.md)
-- [risk-management-level](risk-management-level.md)

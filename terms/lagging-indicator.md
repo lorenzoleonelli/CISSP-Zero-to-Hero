@@ -2,11 +2,10 @@
 term: lagging indicator
 slug: lagging-indicator
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-55v1), a metric that tracks the outcome of events
-  or trends.
+summary: A metric that tracks the outcome of events or trends.
+summary_source: NIST CSRC (NIST SP 800-55v1)
 aliases: []
-related_terms:
-- outcome
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-55v1)
 > "A metric that tracks the outcome of events or trends."
 > Link: https://csrc.nist.gov/glossary/term/lagging_indicator
-
-## Related Terms
-- [outcome](outcome.md)

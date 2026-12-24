@@ -2,19 +2,17 @@
 term: ID
 slug: id
 manual_locked: false
-summary: Per NIST CSRC (FIPS 201-3), the process of discovering the identity (i.e.,
-  origin or initial history) of a person or item from the entire collection of similar
-  persons or items.
-aliases: []
-related_terms:
-- process
+summary: The process of discovering the identity (i.e., origin or initial history)
+  of a person or item from the entire collection of similar persons or items.
+summary_source: NIST CSRC (FIPS 201-3)
+aliases:
+- Identification
+- Identifier
+- Identify
+- identify (CSF function)
 - identity
-- person
-- collection
-- group
-- element
-- accuracy
-- operator
+related_terms:
+- identity
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -171,11 +169,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/id
 
 ## Related Terms
-- [process](process.md)
 - [identity](identity.md)
-- [person](person.md)
-- [collection](collection.md)
-- [group](group.md)
-- [element](element.md)
-- [accuracy](accuracy.md)
-- [operator](operator.md)

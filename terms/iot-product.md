@@ -2,14 +2,11 @@
 term: IoT Product
 slug: iot-product
 manual_locked: false
-summary: Per NIST CSRC (Cybersecurity Labeling for Consumer IoT Products), an IoT
-  device and any other product components necessary to use the IoT device.
+summary: An IoT device and any other product components necessary to use the IoT device.
+summary_source: NIST CSRC (Cybersecurity Labeling for Consumer IoT Products)
 aliases: []
 related_terms:
-- cybersecurity
 - iot-device
-- product
-- features
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -31,7 +28,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/iot_product
 
 ## Related Terms
-- [cybersecurity](cybersecurity.md)
 - [iot-device](iot-device.md)
-- [product](product.md)
-- [features](features.md)

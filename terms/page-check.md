@@ -2,8 +2,8 @@
 term: page check
 slug: page-check
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), the verification of the
-  presence of each required page in a physical publication.
+summary: The verification of the presence of each required page in a physical publication.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
 - verification

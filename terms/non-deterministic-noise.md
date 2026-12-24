@@ -2,7 +2,8 @@
 term: non-deterministic noise
 slug: non-deterministic-noise
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-188), a random value that cannot be predicted.
+summary: A random value that cannot be predicted.
+summary_source: NIST CSRC (NIST SP 800-188)
 aliases: []
 related_terms:
 - random-value

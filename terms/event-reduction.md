@@ -2,8 +2,9 @@
 term: Event Reduction
 slug: event-reduction
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-92), removing unneeded data fields from all log
-  entries to create a new log that is smaller.
+summary: Removing unneeded data fields from all log entries to create a new log that
+  is smaller.
+summary_source: NIST CSRC (NIST SP 800-92)
 aliases: []
 related_terms: []
 review_status: sourced_draft

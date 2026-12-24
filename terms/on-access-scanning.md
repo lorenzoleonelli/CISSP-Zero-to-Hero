@@ -2,13 +2,11 @@
 term: On-Access Scanning
 slug: on-access-scanning
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-69), performing real-time scans on a computer
-  of each file as it is downloaded, opened, or executed.
+summary: Performing real-time scans on a computer of each file as it is downloaded,
+  opened, or executed.
+summary_source: NIST CSRC (NIST SP 800-69)
 aliases: []
-related_terms:
-- computer
-- negative-control-security
-- malware
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -28,8 +26,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-83 Rev. 1)
 > "Configuring a security tool to perform real-time scans of each file for malware as the file is downloaded, opened, or executed."
 > Link: https://csrc.nist.gov/glossary/term/on_access_scanning
-
-## Related Terms
-- [computer](computer.md)
-- [negative-control-security](negative-control-security.md)
-- [malware](malware.md)

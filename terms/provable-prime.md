@@ -2,8 +2,9 @@
 term: Provable prime
 slug: provable-prime
 manual_locked: false
-summary: Per NIST CSRC (FIPS 186-5), an integer that is either constructed to be prime
-  or is demonstrated to be prime using a primality-proving algorithm.
+summary: An integer that is either constructed to be prime or is demonstrated to be
+  prime using a primality-proving algorithm.
+summary_source: NIST CSRC (FIPS 186-5)
 aliases: []
 related_terms:
 - algorithm

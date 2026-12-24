@@ -2,16 +2,14 @@
 term: Transaction fee
 slug: transaction-fee
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8202, NISTIR 8301), an amount of cryptocurrency charged
-  to process a blockchain transaction. Given to publishing nodes to include the transaction
-  within a block.
+summary: An amount of cryptocurrency charged to process a blockchain transaction.
+  Given to publishing nodes to include the transaction within a block.
+summary_source: NIST CSRC (NISTIR 8202, NISTIR 8301)
 aliases: []
 related_terms:
 - cryptocurrency
-- process
 - blockchain
 - transaction
-- block
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,7 +24,5 @@ sources:
 
 ## Related Terms
 - [cryptocurrency](cryptocurrency.md)
-- [process](process.md)
 - [blockchain](blockchain.md)
 - [transaction](transaction.md)
-- [block](block.md)

@@ -2,16 +2,13 @@
 term: KTS-OAEP-Party_V-confirmation
 slug: kts-oaep-party-v-confirmation
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1), key-transport
-  Scheme with Optimal Asymmetric Encryption Padding and key confirmation provided
-  by party V. Previously known as KTS-OAEP-receiver-confirmation.
+summary: Key-transport Scheme with Optimal Asymmetric Encryption Padding and key confirmation
+  provided by party V. Previously known as KTS-OAEP-receiver-confirmation.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
 aliases: []
 related_terms:
-- scheme
 - encryption
-- key-confirmation
-- party
-- receiver
+- kc
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,8 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/kts_oaep_party_v_confirmation
 
 ## Related Terms
-- [scheme](scheme.md)
 - [encryption](encryption.md)
-- [key-confirmation](key-confirmation.md)
-- [party](party.md)
-- [receiver](receiver.md)
+- [kc](kc.md)

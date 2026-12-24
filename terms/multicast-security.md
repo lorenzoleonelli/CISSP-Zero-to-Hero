@@ -2,7 +2,10 @@
 term: multicast security
 slug: multicast-security
 manual_locked: false
-summary: 'Per IETF RFC 4949, see: secure multicast.'
+summary: Refers generally to providing security services for multicast groups of various
+  types (e.g., 1-to-N and M-to-N) and to classes of protocols used to protect multicast
+  packets.
+summary_source: 'via secure multicast: IETF RFC 4949 (Informational / Cross-reference)'
 aliases: []
 related_terms:
 - secure-multicast

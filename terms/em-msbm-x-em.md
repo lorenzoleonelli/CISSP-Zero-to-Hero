@@ -2,8 +2,9 @@
 term: <em>MSBm(X)</em>
 slug: em-msbm-x-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38A), the bit string consisting of the m most
-  significant bits of the bit string X.
+summary: The bit string consisting of the m most significant bits of the bit string
+  X.
+summary_source: NIST CSRC (NIST SP 800-38A)
 aliases: []
 related_terms:
 - bit-string

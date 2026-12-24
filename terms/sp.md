@@ -2,19 +2,22 @@
 term: SP
 slug: sp
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-19), include proceedings of conferences sponsored
-  by NIST, NIST annual reports, and other special publications appropriate to this
-  grouping such as wall charts, pocket cards, and bibliographies.
-aliases: []
+summary: Include proceedings of conferences sponsored by NIST, NIST annual reports,
+  and other special publications appropriate to this grouping such as wall charts,
+  pocket cards, and bibliographies.
+summary_source: NIST CSRC (NIST SP 800-19)
+aliases:
+- (NIST) Special Publication
+- NIST Special Publication
+- Secure Partition
+- Service Pack
+- Service Processor
+- Service Provider
+- Special Publication
+- Special Publication (NIST)
+- Special Publications
 related_terms:
-- collection
-- update
-- provider
-- value
-- operation
-- network
-- public
-- information-technology
+- national-institute-of-standards-and-technology-nist
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -64,11 +67,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/sp
 
 ## Related Terms
-- [collection](collection.md)
-- [update](update.md)
-- [provider](provider.md)
-- [value](value.md)
-- [operation](operation.md)
-- [network](network.md)
-- [public](public.md)
-- [information-technology](information-technology.md)
+- [national-institute-of-standards-and-technology-nist](national-institute-of-standards-and-technology-nist.md)

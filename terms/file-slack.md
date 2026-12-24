@@ -2,8 +2,9 @@
 term: File Slack
 slug: file-slack
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-72), space between the logical end of the file
-  and the end of the last allocation unit for that file.
+summary: Space between the logical end of the file and the end of the last allocation
+  unit for that file.
+summary_source: NIST CSRC (NIST SP 800-72)
 aliases: []
 related_terms: []
 review_status: sourced_draft

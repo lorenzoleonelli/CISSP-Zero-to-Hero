@@ -2,14 +2,14 @@
 term: Business Impact Analysis (BIA)
 slug: business-impact-analysis-bia
 manual_locked: false
-summary: Per SANS, a Business Impact Analysis determines what levels of impact to
-  a system are tolerable.
+summary: A Business Impact Analysis determines what levels of impact to a system are
+  tolerable.
+summary_source: SANS Glossary
 aliases:
 - Business Impact Analysis
 - BIA
 related_terms:
 - impact
-- backup
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,4 +24,3 @@ sources:
 
 ## Related Terms
 - [impact](impact.md)
-- [backup](backup.md)

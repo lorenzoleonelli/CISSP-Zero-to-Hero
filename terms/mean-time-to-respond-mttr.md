@@ -2,15 +2,15 @@
 term: Mean Time to Respond (MTTR)
 slug: mean-time-to-respond-mttr
 manual_locked: false
-summary: Per Huntress, mean Time to Respond (MTTR) is the average time it takes a
-  security team to respond to and resolve a cybersecurity incident from the moment
-  they receive notification.
+summary: Mean Time to Respond (MTTR) is the average time it takes a security team
+  to respond to and resolve a cybersecurity incident from the moment they receive
+  notification.
+summary_source: Huntress Cybersecurity 101
 aliases:
 - Mean Time to Respond
 - MTTR
 related_terms:
-- negative-control-security
-- cybersecurity-incident
+- computer-security-incident
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,5 +24,4 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
-- [cybersecurity-incident](cybersecurity-incident.md)
+- [computer-security-incident](computer-security-incident.md)

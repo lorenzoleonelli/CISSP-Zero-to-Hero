@@ -2,13 +2,12 @@
 term: CIAC
 slug: ciac
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Other / Non-security term), see: Computer Incident Advisory
-  Capability.'
+summary: The centralized CSIRT of the U.S. Department of Energy; a member of FIRST.
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases:
 - Computer Incident Advisory Capability (CIAC)
 - Computer Incident Advisory Capability
 related_terms:
-- negative-control-security
 - computer-security-incident-response-team-csirt
 - first
 review_status: needs_review
@@ -32,6 +31,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
 - [computer-security-incident-response-team-csirt](computer-security-incident-response-team-csirt.md)
 - [first](first.md)

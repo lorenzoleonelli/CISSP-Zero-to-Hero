@@ -2,15 +2,13 @@
 term: CSF Core
 slug: csf-core
 manual_locked: false
-summary: Per NIST CSRC (NIST Cybersecurity Framework 2.0), a taxonomy of high-level
-  cybersecurity outcomes that can help any organization manage its cybersecurity risks.
-  Its components are a hierarchy of Functions, Categories, and Subcategories that
-  detail each outcome.
+summary: A taxonomy of high-level cybersecurity outcomes that can help any organization
+  manage its cybersecurity risks. Its components are a hierarchy of Functions, Categories,
+  and Subcategories that detail each outcome.
+summary_source: NIST CSRC (NIST Cybersecurity Framework 2.0)
 aliases: []
 related_terms:
 - cybersecurity
-- taxonomy
-- outcome
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,5 +23,3 @@ sources:
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [taxonomy](taxonomy.md)
-- [outcome](outcome.md)

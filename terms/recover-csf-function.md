@@ -2,14 +2,13 @@
 term: recover (CSF function)
 slug: recover-csf-function
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-37 Rev. 2, NIST Cybersecurity Framework Version
-  1.1), develop and implement the appropriate activities to maintain plans for resilience
+summary: Develop and implement the appropriate activities to maintain plans for resilience
   and to restore any capabilities or services that were impaired due to a cybersecurity
   event.
+summary_source: NIST CSRC (NIST SP 800-37 Rev. 2, NIST Cybersecurity Framework Version
+  1.1)
 aliases: []
 related_terms:
-- cybersecurity
-- activities
 - resilience
 - restore
 - cybersecurity-event
@@ -26,8 +25,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/recover_csf
 
 ## Related Terms
-- [cybersecurity](cybersecurity.md)
-- [activities](activities.md)
 - [resilience](resilience.md)
 - [restore](restore.md)
 - [cybersecurity-event](cybersecurity-event.md)

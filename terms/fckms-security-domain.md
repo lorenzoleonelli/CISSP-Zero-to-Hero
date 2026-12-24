@@ -2,13 +2,12 @@
 term: FCKMS Security Domain
 slug: fckms-security-domain
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), a collection of entities that share a common
-  FCKMS Security Policy.
+summary: A collection of entities that share a common FCKMS Security Policy
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
-- collection
-- share
 - fckms-security-policy
+- fckms
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,6 +21,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/fckms_security_domain
 
 ## Related Terms
-- [collection](collection.md)
-- [share](share.md)
 - [fckms-security-policy](fckms-security-policy.md)
+- [fckms](fckms.md)

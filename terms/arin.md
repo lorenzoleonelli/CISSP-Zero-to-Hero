@@ -2,10 +2,11 @@
 term: ARIN
 slug: arin
 manual_locked: false
-summary: Per NIST CSRC (NIST TN 2060), the American Registry for Internet Numbers
-  for Canada, the United States of America, and many Caribbean and North Atlantic
-  Islands.
-aliases: []
+summary: The American Registry for Internet Numbers for Canada, the United States
+  of America, and many Caribbean and North Atlantic Islands.
+summary_source: NIST CSRC (NIST TN 2060)
+aliases:
+- American Registry for Internet Numbers
 related_terms:
 - american-registry-for-internet-numbers
 review_status: sourced_draft

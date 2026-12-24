@@ -2,17 +2,14 @@
 term: Frequently Asked Questions (FAQ)
 slug: frequently-asked-questions-faq
 manual_locked: false
-summary: Per CISA, a collection of common questions and answers about a system, service,
-  or policy.
+summary: A collection of common questions and answers about a system, service, or
+  policy.
+summary_source: CISA Glossary
 aliases:
 - Frequently Asked Questions
 - FAQ
 related_terms:
-- collection
 - questions-and-answers-qna
-- backup
-- service
-- policy
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,8 +23,4 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [collection](collection.md)
 - [questions-and-answers-qna](questions-and-answers-qna.md)
-- [backup](backup.md)
-- [service](service.md)
-- [policy](policy.md)

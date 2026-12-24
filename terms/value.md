@@ -2,8 +2,9 @@
 term: Value
 slug: value
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7275 Rev. 4), a named data value that can be substituted
-  into other items’ properties or into checks.
+summary: A named data value that can be substituted into other items’ properties or
+  into checks.
+summary_source: NIST CSRC (NISTIR 7275 Rev. 4)
 aliases: []
 related_terms: []
 review_status: sourced_draft

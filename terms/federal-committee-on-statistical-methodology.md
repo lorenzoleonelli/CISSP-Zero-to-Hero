@@ -2,14 +2,15 @@
 term: Federal Committee on Statistical Methodology
 slug: federal-committee-on-statistical-methodology
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-188), an interagency committee dedicated to improving
-  the quality of Federal statistics. The FCSM was created by the Office of Management
-  and Budget (OMB) to inform and advise OMB and the Interagency Council on Statistical
-  Policy (ICSP) on methodological and statistical issues that affect the quality of
-  Federal data.
-aliases: []
+summary: An interagency committee dedicated to improving the quality of Federal statistics.
+  The FCSM was created by the Office of Management and Budget (OMB) to inform and
+  advise OMB and the Interagency Council on Statistical Policy (ICSP) on methodological
+  and statistical issues that affect the quality of Federal data.
+summary_source: NIST CSRC (NIST SP 800-188)
+aliases:
+- FCSM
 related_terms:
-- policy
+- fcsm
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,4 +24,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/federal_committee_on_statistical_methodology
 
 ## Related Terms
-- [policy](policy.md)
+- [fcsm](fcsm.md)

@@ -2,18 +2,13 @@
 term: module
 slug: module
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160v1r1), program unit that is discrete and identifiable
-  with respect to compiling, combining with other units, and loading.
-aliases: []
+summary: Program unit that is discrete and identifiable with respect to compiling,
+  combining with other units, and loading.
+summary_source: NIST CSRC (NIST SP 800-160v1r1)
+aliases:
+- Cryptographic module
 related_terms:
-- element
-- interface
-- state
-- hardware
-- software
-- firmware
-- security-functions
-- cryptographic
+- cryptographic-module
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -112,11 +107,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/module
 
 ## Related Terms
-- [element](element.md)
-- [interface](interface.md)
-- [state](state.md)
-- [hardware](hardware.md)
-- [software](software.md)
-- [firmware](firmware.md)
-- [security-functions](security-functions.md)
-- [cryptographic](cryptographic.md)
+- [cryptographic-module](cryptographic-module.md)

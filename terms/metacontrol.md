@@ -2,9 +2,9 @@
 term: metacontrol
 slug: metacontrol
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8011 Vol. 4), a control of, or about, a control. For
-  example, a control that specifies how the desired or actual state data for another
-  control is to be managed.
+summary: A control of, or about, a control. For example, a control that specifies
+  how the desired or actual state data for another control is to be managed.
+summary_source: NIST CSRC (NISTIR 8011 Vol. 4)
 aliases: []
 related_terms:
 - actual-state

@@ -2,8 +2,9 @@
 term: fresh random value
 slug: fresh-random-value
 manual_locked: false
-summary: Per NIST CSRC (FIPS 203), an output that was produced by a random bit generator
-  and has not been previously used.
+summary: An output that was produced by a random bit generator and has not been previously
+  used.
+summary_source: NIST CSRC (FIPS 203)
 aliases: []
 related_terms:
 - random-bit-generator-rbg

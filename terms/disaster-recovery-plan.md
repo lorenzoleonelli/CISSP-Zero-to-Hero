@@ -2,7 +2,8 @@
 term: Disaster Recovery (Plan)
 slug: disaster-recovery-plan
 manual_locked: false
-summary: Per Huntress, procedures to recover data and operations following a cyberattack.
+summary: Procedures to recover data and operations following a cyberattack.
+summary_source: Huntress Cybersecurity 101
 aliases:
 - Disaster Recovery
 - Plan

@@ -2,12 +2,12 @@
 term: PIN Entry Device
 slug: pin-entry-device
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16D, NIST SP 1800-16C), an
-  electronic device used in a debit, credit, or smart card-based transaction to accept
-  and encrypt the cardholder's personal identification number.
-aliases: []
+summary: An electronic device used in a debit, credit, or smart card-based transaction
+  to accept and encrypt the cardholder's personal identification number.
+summary_source: NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16D, NIST SP 1800-16C)
+aliases:
+- PED
 related_terms:
-- device
 - smart-card
 - transaction
 - encrypt
@@ -26,7 +26,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/pin_entry_device
 
 ## Related Terms
-- [device](device.md)
 - [smart-card](smart-card.md)
 - [transaction](transaction.md)
 - [encrypt](encrypt.md)

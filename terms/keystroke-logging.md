@@ -2,9 +2,10 @@
 term: Keystroke Logging
 slug: keystroke-logging
 manual_locked: false
-summary: Per Huntress, keystroke logging (or keylogging) is a method of tracking and
-  recording every keystroke you make on a keyboard. Keyloggers can monitor anything
-  you type, from passwords and emails to credit card numbers and private messages.
+summary: Keystroke logging (or keylogging) is a method of tracking and recording every
+  keystroke you make on a keyboard. Keyloggers can monitor anything you type, from
+  passwords and emails to credit card numbers and private messages.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms: []
 review_status: sourced_draft

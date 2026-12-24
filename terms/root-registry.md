@@ -2,12 +2,12 @@
 term: root registry
 slug: root-registry
 manual_locked: false
-summary: Per IETF RFC 4949 (Other / Non-security term), /MISSI/ A name previously
-  used for a MISSI PAA.
+summary: /MISSI/ A name previously used for a MISSI PAA.
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases: []
 related_terms:
-- negative-control-security
 - missi
+- principal-accrediting-authority-paa
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,5 +21,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
 - [missi](missi.md)
+- [principal-accrediting-authority-paa](principal-accrediting-authority-paa.md)

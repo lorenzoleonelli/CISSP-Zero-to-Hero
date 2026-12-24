@@ -2,17 +2,18 @@
 term: CCEP
 slug: ccep
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Other / Non-security term), see: Commercial COMSEC Endorsement
-  Program.'
+summary: '"Relationship between NSA and industry in which NSA provides the COMSEC
+  expertise (i.e., standards, algorithms, evaluations, and guidance) and industry
+  provides design, development, and production capabilities to produce a type 1 or
+  type 2 product." [C4009]'
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases:
 - Commercial COMSEC Evaluation Program (CCEP)
 - Commercial COMSEC Evaluation Program
 related_terms:
-- negative-control-security
-- administrative-incident-comsec
-- relationship
-- design
 - type-2-product
+- national-security-agency-nsa
+- administrative-incident-comsec
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,8 +35,6 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
-- [administrative-incident-comsec](administrative-incident-comsec.md)
-- [relationship](relationship.md)
-- [design](design.md)
 - [type-2-product](type-2-product.md)
+- [national-security-agency-nsa](national-security-agency-nsa.md)
+- [administrative-incident-comsec](administrative-incident-comsec.md)

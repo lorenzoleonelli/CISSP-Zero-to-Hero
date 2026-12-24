@@ -2,13 +2,13 @@
 term: S-box
 slug: s-box
 manual_locked: false
-summary: Per NIST CSRC (FIPS 197), a non-linear substitution table used in SUBBYTES
-  and KEYEXPANSION to perform a one-to-one substitution of a byte value.
+summary: A non-linear substitution table used in SUBBYTES and KEYEXPANSION to perform
+  a one-to-one substitution of a byte value.
+summary_source: NIST CSRC (FIPS 197)
 aliases: []
 related_terms:
 - substitution
 - one-to-one
-- value
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,4 +24,3 @@ sources:
 ## Related Terms
 - [substitution](substitution.md)
 - [one-to-one](one-to-one.md)
-- [value](value.md)

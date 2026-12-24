@@ -2,10 +2,10 @@
 term: <em>timestamp_time</em>
 slug: em-timestamp-time-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-89), the time provided in a timestamp.
+summary: The time provided in a timestamp.
+summary_source: NIST CSRC (NIST SP 800-89)
 aliases: []
-related_terms:
-- timestamp
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -17,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-89)
 > "The time provided in a timestamp."
 > Link: https://csrc.nist.gov/glossary/term/timestamp_time
-
-## Related Terms
-- [timestamp](timestamp.md)

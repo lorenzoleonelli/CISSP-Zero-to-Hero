@@ -2,13 +2,11 @@
 term: truncation
 slug: truncation
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-232), a process that shortens an input bitstring,
-  preserving only a sub-string of a specified length.
+summary: A process that shortens an input bitstring, preserving only a sub-string
+  of a specified length.
+summary_source: NIST CSRC (NIST SP 800-232)
 aliases: []
-related_terms:
-- process
-- bitstring
-- string
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,8 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-232)
 > "A process that shortens an input bitstring, preserving only a sub-string of a specified length."
 > Link: https://csrc.nist.gov/glossary/term/truncation
-
-## Related Terms
-- [process](process.md)
-- [bitstring](bitstring.md)
-- [string](string.md)

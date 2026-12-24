@@ -2,14 +2,14 @@
 term: Application Performance Monitoring
 slug: application-performance-monitoring
 manual_locked: false
-summary: Per Huntress, application Performance Monitoring (APM) a strategy used to
-  track the performance and availability of software applications to ensure they provide
-  a high-quality user experience and meet service-level agreements.
+summary: Application Performance Monitoring (APM) a strategy used to track the performance
+  and availability of software applications to ensure they provide a high-quality
+  user experience and meet service-level agreements.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - availability
-- software
-- service
+- service-level-agreement-sla
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,5 +24,4 @@ sources:
 
 ## Related Terms
 - [availability](availability.md)
-- [software](software.md)
-- [service](service.md)
+- [service-level-agreement-sla](service-level-agreement-sla.md)

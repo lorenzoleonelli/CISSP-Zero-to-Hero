@@ -2,20 +2,21 @@
 term: Data Encryption Algorithm (DEA)
 slug: data-encryption-algorithm-dea
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Normative / Defined term), a symmetric block cipher,
-  defined in the U.S. Government''s DES. DEA uses a 64-bit key, of which 56 bits are
-  independently chosen and 8 are parity bits, and maps a 64-bit block into another
-  64-bit block. [FP046] (See: AES, symmetric cryptography.) Usage: This algorithm
-  is usually referred to as "DES". The algorithm has also been adopted in standards
-  outside the Government (e.g., [A3092]).'
+summary: 'A symmetric block cipher, defined in the U.S. Government''s DES. DEA uses
+  a 64-bit key, of which 56 bits are independently chosen and 8 are parity bits, and
+  maps a 64-bit block into another 64-bit block. [FP046] (See: AES, symmetric cryptography.)
+  Usage: This algorithm is usually referred to as "DES".'
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases:
 - Data Encryption Algorithm
 - DEA
 related_terms:
+- advanced-encryption-standard-aes
 - symmetric-cryptography
 - block-cipher
-- block
 - algorithm
+- data-encryption-standard-des
+- data-encryption-algorithm
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,11 +26,15 @@ sources:
 ---
 
 ### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "A symmetric block cipher, defined in the U.S. Government's DES. DEA uses a 64-bit key, of which 56 bits are independently chosen and 8 are parity bits, and maps a 64-bit block into another 64-bit block. [FP046] (See: AES, symmetric cryptography.) Usage: This algorithm is usually referred to as "DES". The algorithm has also been adopted in standards outside the Government (e.g., [A3092])."
+> A symmetric block cipher, defined in the U.S. Government's DES. DEA uses a 64-bit key, of which 56 bits are independently chosen and 8 are parity bits, and maps a 64-bit block into another 64-bit block. [FP046] (See: AES, symmetric cryptography.)
+>
+> Usage: This algorithm is usually referred to as "DES". The algorithm has also been adopted in standards outside the Government (e.g., [A3092]).
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
+- [advanced-encryption-standard-aes](advanced-encryption-standard-aes.md)
 - [symmetric-cryptography](symmetric-cryptography.md)
 - [block-cipher](block-cipher.md)
-- [block](block.md)
 - [algorithm](algorithm.md)
+- [data-encryption-standard-des](data-encryption-standard-des.md)
+- [data-encryption-algorithm](data-encryption-algorithm.md)

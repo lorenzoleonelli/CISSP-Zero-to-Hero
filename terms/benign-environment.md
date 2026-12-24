@@ -2,13 +2,12 @@
 term: benign environment
 slug: benign-environment
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), a non-hostile location
-  protected from external hostile elements by physical, personnel, and procedural
-  security countermeasures.
+summary: A non-hostile location protected from external hostile elements by physical,
+  personnel, and procedural security countermeasures.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
 - procedural-security
-- countermeasures
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,4 +22,3 @@ sources:
 
 ## Related Terms
 - [procedural-security](procedural-security.md)
-- [countermeasures](countermeasures.md)

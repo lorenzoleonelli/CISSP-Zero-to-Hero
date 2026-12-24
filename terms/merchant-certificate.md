@@ -2,17 +2,17 @@
 term: merchant certificate
 slug: merchant-certificate
 manual_locked: false
-summary: Per IETF RFC 4949 (Other / Non-security term), /SET/ A public-key certificate
-  issued to a merchant. Sometimes used to refer to a pair of such certificates where
-  one is for digital signature use and the other is for encryption.
+summary: /SET/ A public-key certificate issued to a merchant. Sometimes used to refer
+  to a pair of such certificates where one is for digital signature use and the other
+  is for encryption.
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases: []
 related_terms:
-- negative-control-security
-- public
 - certificate
 - merchant
 - digital-signature
 - encryption
+- fortezza-trademark
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -26,9 +26,8 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
-- [public](public.md)
 - [certificate](certificate.md)
 - [merchant](merchant.md)
 - [digital-signature](digital-signature.md)
 - [encryption](encryption.md)
+- [fortezza-trademark](fortezza-trademark.md)

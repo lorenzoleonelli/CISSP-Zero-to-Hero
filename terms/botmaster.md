@@ -2,21 +2,12 @@
 term: Botmaster
 slug: botmaster
 manual_locked: false
-summary: Per CISA, a botmaster is a cybercriminal who controls a botnet - a network
-  of compromised internet-connected devices (computers, smartphones, IoT gadgets).
-  These devices, known as "bots" or "zombies," are infected with malware that allows
-  the bot herder to remotely command them to perform large-scale malicious activities,
-  often without the owners' knowledge.
+summary: A botmaster is a cybercriminal who controls a botnet - a network of compromised
+  internet-connected devices (computers, smartphones, IoT gadgets).
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- controls
 - botnet
-- network
-- metadata-compromised
-- internet
-- zombies
-- malware
-- bot-herder
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,11 +21,4 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [controls](controls.md)
 - [botnet](botnet.md)
-- [network](network.md)
-- [metadata-compromised](metadata-compromised.md)
-- [internet](internet.md)
-- [zombies](zombies.md)
-- [malware](malware.md)
-- [bot-herder](bot-herder.md)

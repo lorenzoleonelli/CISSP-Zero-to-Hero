@@ -2,13 +2,13 @@
 term: hardware
 slug: hardware
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), the material physical
-  components of an information system. (See: firmware, software.).'
+summary: 'The material physical components of an information system. (See: firmware,
+  software.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - firmware
 - software
-- reference
 - information-system
 review_status: sourced_draft
 review_reasons: []
@@ -25,5 +25,4 @@ sources:
 ## Related Terms
 - [firmware](firmware.md)
 - [software](software.md)
-- [reference](reference.md)
 - [information-system](information-system.md)

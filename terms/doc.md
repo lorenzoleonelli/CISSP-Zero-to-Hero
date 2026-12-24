@@ -2,10 +2,10 @@
 term: DOC
 slug: doc
 manual_locked: false
-summary: Per Huntress, dOC is the file extension for Microsoft Word documents created
-  before 2007. It's a binary file format that stores text, images, tables, and formatting
-  elements—making it one of the most widely used document formats in business and
-  cybersecurity documentation.
+summary: DOC is the file extension for Microsoft Word documents created before 2007.
+  It's a binary file format that stores text, images, tables, and formatting elements—making
+  it one of the most widely used document formats in business and cybersecurity documentation.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - extension

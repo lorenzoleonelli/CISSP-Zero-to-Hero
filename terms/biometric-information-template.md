@@ -2,11 +2,13 @@
 term: Biometric Information Template
 slug: biometric-information-template
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-76-2), biometric Information Template – a [CARD-BIO]
-  data structure indicating Card capability.
-aliases: []
+summary: Biometric Information Template – a [CARD-BIO] data structure indicating Card
+  capability
+summary_source: NIST CSRC (NIST SP 800-76-2)
+aliases:
+- BIT
 related_terms:
-- capability
+- bgpsec-input-output
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,4 +22,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/biometric_information_template
 
 ## Related Terms
-- [capability](capability.md)
+- [bgpsec-input-output](bgpsec-input-output.md)

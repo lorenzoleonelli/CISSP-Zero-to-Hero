@@ -2,21 +2,18 @@
 term: NULL encryption algorithm
 slug: null-encryption-algorithm
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), an algorithm [R2410]
-  that is specified as doing nothing to transform plaintext data; i.e., a no-op. It
-  originated because ESP always specifies the use of an encryption algorithm for confidentiality.
-  The NULL encryption algorithm is a convenient way to represent the option of not
-  applying encryption in ESP (or in any other context where a no-op is needed). (Compare:
-  null.).'
+summary: An algorithm [R2410] that is specified as doing nothing to transform plaintext
+  data; i.e., a no-op. It originated because ESP always specifies the use of an encryption
+  algorithm for confidentiality.
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - hypothesis-alternative
-- reference
 - algorithm
 - plaintext-data
 - encryption
 - confidentiality
-- context
+- encapsulating-security-payload-esp
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -31,9 +28,8 @@ sources:
 
 ## Related Terms
 - [hypothesis-alternative](hypothesis-alternative.md)
-- [reference](reference.md)
 - [algorithm](algorithm.md)
 - [plaintext-data](plaintext-data.md)
 - [encryption](encryption.md)
 - [confidentiality](confidentiality.md)
-- [context](context.md)
+- [encapsulating-security-payload-esp](encapsulating-security-payload-esp.md)

@@ -2,10 +2,10 @@
 term: Blockchain implementation
 slug: blockchain-implementation
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8202), a specific blockchain.
+summary: a specific blockchain.
+summary_source: NIST CSRC (NISTIR 8202)
 aliases: []
 related_terms:
-- specific
 - blockchain
 review_status: sourced_draft
 review_reasons: []
@@ -20,5 +20,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/blockchain_implementation
 
 ## Related Terms
-- [specific](specific.md)
 - [blockchain](blockchain.md)

@@ -2,13 +2,14 @@
 term: PI
 slug: pi
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-188), information with the purpose of uniquely
-  identifying a person within a given context.
-aliases: []
-related_terms:
-- information
-- person
-- context
+summary: Information with the purpose of uniquely identifying a person within a given
+  context.
+summary_source: NIST CSRC (NIST SP 800-188)
+aliases:
+- Pandemic Influenza
+- personal identifier
+- Process Information
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -28,8 +29,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8053)
 > "information with the purpose of uniquely identifying a person within a given context"
 > Link: https://csrc.nist.gov/glossary/term/pi
-
-## Related Terms
-- [information](information.md)
-- [person](person.md)
-- [context](context.md)

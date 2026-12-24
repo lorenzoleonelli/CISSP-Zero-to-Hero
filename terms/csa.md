@@ -2,18 +2,23 @@
 term: CSA
 slug: csa
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-32), a trusted entity that provides on-line verification
-  to a relying party of a subject certificate's trustworthiness, and may also provide
-  additional attribute information for the subject certificate.
-aliases: []
+summary: A trusted entity that provides on-line verification to a relying party of
+  a subject certificate's trustworthiness, and may also provide additional attribute
+  information for the subject certificate.
+summary_source: NIST CSRC (NIST SP 800-32)
+aliases:
+- Canadian Standards Association
+- Certificate Status Authority
+- Cloud Security Alliance
+- Core Specification Addendum
+- Cyber Survivability Attributes
 related_terms:
 - trusted
-- entity
 - verification
 - relying-party
 - subject
 - certificate
-- trustworthiness
+- backup-system
 - attribute
 review_status: sourced_draft
 review_reasons: []
@@ -29,10 +34,9 @@ sources:
 
 ## Related Terms
 - [trusted](trusted.md)
-- [entity](entity.md)
 - [verification](verification.md)
 - [relying-party](relying-party.md)
 - [subject](subject.md)
 - [certificate](certificate.md)
-- [trustworthiness](trustworthiness.md)
+- [backup-system](backup-system.md)
 - [attribute](attribute.md)

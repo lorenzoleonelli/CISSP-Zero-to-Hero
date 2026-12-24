@@ -2,7 +2,8 @@
 term: Autonomous System Number (ASN)
 slug: autonomous-system-number-asn
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-54), a two-byte number that identifies an AS.
+summary: A two-byte number that identifies an AS.
+summary_source: NIST CSRC (NIST SP 800-54)
 aliases:
 - Autonomous System Number
 - ASN

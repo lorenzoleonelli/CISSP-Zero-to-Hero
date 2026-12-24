@@ -2,15 +2,15 @@
 term: Pass-the-Cookie
 slug: pass-the-cookie
 manual_locked: false
-summary: Per Huntress, pass-the-cookie is a session hijacking attack where adversaries
-  steal authenticated browser cookies to impersonate a user—bypassing multi-factor
-  authentication entirely. The password is irrelevant. The cookie is the key.
+summary: Pass-the-cookie is a session hijacking attack where adversaries steal authenticated
+  browser cookies to impersonate a user—bypassing multi-factor authentication entirely.
+  The password is irrelevant. The cookie is the key.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - session-hijacking
-- attack
 - browser
-- multi-factor-authentication
+- mfa
 - password
 - cookie
 review_status: sourced_draft
@@ -27,8 +27,7 @@ sources:
 
 ## Related Terms
 - [session-hijacking](session-hijacking.md)
-- [attack](attack.md)
 - [browser](browser.md)
-- [multi-factor-authentication](multi-factor-authentication.md)
+- [mfa](mfa.md)
 - [password](password.md)
 - [cookie](cookie.md)

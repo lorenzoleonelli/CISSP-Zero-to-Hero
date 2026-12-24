@@ -2,8 +2,8 @@
 term: adverse consequence
 slug: adverse-consequence
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1), an undesirable
-  consequence associated with a loss.
+summary: An undesirable consequence associated with a loss.
+summary_source: NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
 aliases: []
 related_terms:
 - consequence

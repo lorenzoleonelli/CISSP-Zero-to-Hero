@@ -2,16 +2,13 @@
 term: common configuration enumeration (CCE)
 slug: common-configuration-enumeration-cce
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015), a nomenclature and dictionary of software
-  security configurations.
+summary: A nomenclature and dictionary of software security configurations.
+summary_source: NIST CSRC (CNSSI 4009-2015)
 aliases:
 - common configuration enumeration
 - CCE
 related_terms:
 - software-security
-- specification
-- hardware
-- software
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -34,6 +31,3 @@ sources:
 
 ## Related Terms
 - [software-security](software-security.md)
-- [specification](specification.md)
-- [hardware](hardware.md)
-- [software](software.md)

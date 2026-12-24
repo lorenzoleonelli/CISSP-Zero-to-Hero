@@ -2,16 +2,16 @@
 term: type 0 product
 slug: type-0-product
 manual_locked: false
-summary: Per IETF RFC 4949 (Other / Non-security term), /cryptography, U.S. Government/
-  Classified cryptographic equipment endorsed by NSA for use (when appropriately keyed)
-  in electronically distributing bulk keying material.
+summary: /cryptography, U.S. Government/ Classified cryptographic equipment endorsed
+  by NSA for use (when appropriately keyed) in electronically distributing bulk keying
+  material.
+summary_source: IETF RFC 4949 (Other / Non-security term)
 aliases: []
 related_terms:
-- negative-control-security
 - cryptography
 - classified
-- cryptographic
 - bulk-keying-material
+- national-security-agency-nsa
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,8 +25,7 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
 - [cryptography](cryptography.md)
 - [classified](classified.md)
-- [cryptographic](cryptographic.md)
 - [bulk-keying-material](bulk-keying-material.md)
+- [national-security-agency-nsa](national-security-agency-nsa.md)

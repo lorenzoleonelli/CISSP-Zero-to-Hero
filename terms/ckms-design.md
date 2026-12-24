@@ -2,12 +2,14 @@
 term: CKMS design
 slug: ckms-design
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), the capabilities that were selected and
-  specified by a CKMS designer to be implemented and supported in a CKMS product.
+summary: The capabilities that were selected and specified by a CKMS designer to be
+  implemented and supported in a CKMS product.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
 - ckms-designer
 - ckms-product
+- ckms
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,3 +25,4 @@ sources:
 ## Related Terms
 - [ckms-designer](ckms-designer.md)
 - [ckms-product](ckms-product.md)
+- [ckms](ckms.md)

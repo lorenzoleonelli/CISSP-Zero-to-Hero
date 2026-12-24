@@ -2,9 +2,9 @@
 term: principal accrediting authority (PAA)
 slug: principal-accrediting-authority-paa
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), senior official with authority
-  and responsibility for all intelligence systems within an agency. Per IETF RFC 4949
-  (Other / Non-security term), see: policy approving authority.'
+summary: Senior official with authority and responsibility for all intelligence systems
+  within an agency.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases:
 - principal accrediting authority
 - PAA
@@ -13,12 +13,6 @@ aliases:
 related_terms:
 - pma
 - root-registry
-- authority
-- negative-control-security
-- missi
-- certification-hierarchy
-- person
-- x-509
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -43,15 +37,11 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> "/MISSI/ The top-level signing authority of a MISSI certification hierarchy. The term refers both to that authoritative office or role and to the person who plays that role. (See: policy management authority, root registry.) Tutorial: A MISSI PAA (a) registers MISSI PCAs and signs their X.509 public-key certificates, (b) issues CRLs but does not issue a CKL, and (c) may issue cross-certificates to other PAAs."
+> /MISSI/ The top-level signing authority of a MISSI certification hierarchy. The term refers both to that authoritative office or role and to the person who plays that role. (See: policy management authority, root registry.)
+>
+> Tutorial: A MISSI PAA (a) registers MISSI PCAs and signs their X.509 public-key certificates, (b) issues CRLs but does not issue a CKL, and (c) may issue cross-certificates to other PAAs.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [pma](pma.md)
 - [root-registry](root-registry.md)
-- [authority](authority.md)
-- [negative-control-security](negative-control-security.md)
-- [missi](missi.md)
-- [certification-hierarchy](certification-hierarchy.md)
-- [person](person.md)
-- [x-509](x-509.md)

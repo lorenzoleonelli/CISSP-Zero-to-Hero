@@ -2,18 +2,14 @@
 term: IAC Scanning
 slug: iac-scanning
 manual_locked: false
-summary: Per Huntress, iaC scanning is the automated analysis of Infrastructure as
-  Code (IaC) files to detect misconfigurations, vulnerabilities, and policy violations
-  that could lead to security risks.It helps security teams catch and fix weak points
-  in cloud and DevOps environments before deployment, reducing the risk of breaches,
-  compliance failures, and downtime.
+summary: IaC scanning is the automated analysis of Infrastructure as Code (IaC) files
+  to detect misconfigurations, vulnerabilities, and policy violations that could lead
+  to security risks.It helps security teams catch and fix weak points in cloud and
+  DevOps environments before deployment, reducing the risk of breaches…
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
-- key-transport-automated
-- analysis
-- infrastructure-as-code-iac
-- policy
-- negative-control-security
+- information-assurance-component-iac
 - devops
 review_status: sourced_draft
 review_reasons: []
@@ -28,9 +24,5 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [key-transport-automated](key-transport-automated.md)
-- [analysis](analysis.md)
-- [infrastructure-as-code-iac](infrastructure-as-code-iac.md)
-- [policy](policy.md)
-- [negative-control-security](negative-control-security.md)
+- [information-assurance-component-iac](information-assurance-component-iac.md)
 - [devops](devops.md)

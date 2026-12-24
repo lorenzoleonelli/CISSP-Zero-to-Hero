@@ -2,15 +2,11 @@
 term: declassification
 slug: declassification
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), an authorized process
-  by which information is declassified. (Compare: classification.).'
+summary: 'An authorized process by which information is declassified. (Compare: classification.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - classification
-- reference
-- authorized
-- process
-- information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,7 +21,3 @@ sources:
 
 ## Related Terms
 - [classification](classification.md)
-- [reference](reference.md)
-- [authorized](authorized.md)
-- [process](process.md)
-- [information](information.md)

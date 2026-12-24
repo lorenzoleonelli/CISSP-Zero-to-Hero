@@ -2,15 +2,10 @@
 term: Hardening
 slug: hardening
 manual_locked: false
-summary: Per SANS, hardening is the process of identifying and fixing vulnerabilities
-  on a system. Per NIST CSRC (NIST SP 800-152), a process intended to eliminate a
-  means of attack by patching vulnerabilities and turning off nonessential services.
+summary: Hardening is the process of identifying and fixing vulnerabilities on a system.
+summary_source: SANS Glossary
 aliases: []
-related_terms:
-- process
-- backup
-- attack
-- patching
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -30,9 +25,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
 > "A process intended to eliminate a means of attack by patching vulnerabilities and turning off nonessential services."
 > Link: https://csrc.nist.gov/glossary/term/hardening
-
-## Related Terms
-- [process](process.md)
-- [backup](backup.md)
-- [attack](attack.md)
-- [patching](patching.md)

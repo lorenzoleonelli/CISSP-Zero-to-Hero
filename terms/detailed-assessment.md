@@ -2,13 +2,13 @@
 term: detailed assessment
 slug: detailed-assessment
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8212), an assessment that contains all the elements
-  (critical and non-critical) for a given breadth.
+summary: An assessment that contains all the elements (critical and non-critical)
+  for a given breadth.
+summary_source: NIST CSRC (NISTIR 8212)
 aliases: []
 related_terms:
 - critical
 - non-critical
-- breadth
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,4 +24,3 @@ sources:
 ## Related Terms
 - [critical](critical.md)
 - [non-critical](non-critical.md)
-- [breadth](breadth.md)

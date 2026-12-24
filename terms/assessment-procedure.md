@@ -2,14 +2,12 @@
 term: assessment procedure
 slug: assessment-procedure
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-137A, NIST SP 800-137, NIST SP
-  800-53A Rev. 4, NIST SP 800-53A Rev. 5), a set of assessment objectives and an associated
-  set of assessment methods and assessment objects.
+summary: A set of assessment objectives and an associated set of assessment methods
+  and assessment objects.
+summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-137A, NIST SP 800-137, NIST
+  SP 800-53A Rev. 4, NIST SP 800-53A Rev. 5)
 aliases: []
-related_terms:
-- activities
-- assessor
-- issuer
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -30,8 +28,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-79-2)
 > "A set of activities or actions employed by an Assessor to determine the extent that an issuer control is implemented."
 > Link: https://csrc.nist.gov/glossary/term/assessment_procedure
-
-## Related Terms
-- [activities](activities.md)
-- [assessor](assessor.md)
-- [issuer](issuer.md)

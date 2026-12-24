@@ -2,7 +2,8 @@
 term: Biba integrity
 slug: biba-integrity
 manual_locked: false
-summary: Per IETF RFC 4949 (Normative / Defined term), synonym for "source integrity".
+summary: Synonym for "source integrity".
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - source-integrity

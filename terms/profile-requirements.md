@@ -2,8 +2,9 @@
 term: Profile requirements
 slug: profile-requirements
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), the properties or characteristics that shall
-  be exhibited in FCKMSs in order to conform to, or comply with, this Profile.
+summary: The properties or characteristics that shall be exhibited in FCKMSs in order
+  to conform to, or comply with, this Profile.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
 - profile

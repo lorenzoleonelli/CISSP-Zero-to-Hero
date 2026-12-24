@@ -2,13 +2,12 @@
 term: source code control
 slug: source-code-control
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), a capability with which an attacker controls
-  the source code of a ma­chine learning algorithm.
+summary: A capability with which an attacker controls the source code of a ma­chine
+  learning algorithm.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
-- capability
 - attacker
-- controls
 - algorithm
 review_status: sourced_draft
 review_reasons: []
@@ -23,7 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/source_code_control
 
 ## Related Terms
-- [capability](capability.md)
 - [attacker](attacker.md)
-- [controls](controls.md)
 - [algorithm](algorithm.md)

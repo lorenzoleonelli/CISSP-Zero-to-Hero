@@ -2,13 +2,12 @@
 term: signal intelligence
 slug: signal-intelligence
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), the science and practice
-  of extracting information from signals. (See: signal security.).'
+summary: 'The science and practice of extracting information from signals. (See: signal
+  security.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
 - signal-security
-- reference
-- information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,5 +22,3 @@ sources:
 
 ## Related Terms
 - [signal-security](signal-security.md)
-- [reference](reference.md)
-- [information](information.md)

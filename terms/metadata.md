@@ -2,10 +2,10 @@
 term: metadata
 slug: metadata
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-150, NIST SP 800-53 Rev. 4),
-  information describing the characteristics of data including, for example, structural
-  metadata describing data structures (e.g., data format, syntax, and semantics) and
-  descriptive metadata describing data contents (e.g., information security labels).
+summary: Information describing the characteristics of data including, for example,
+  structural metadata describing data structures (e.g., data format, syntax, and semantics)
+  and descriptive metadata describing data contents (e.g., information security labels).
+summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-150, NIST SP 800-53 Rev. 4)
 aliases:
 - Metadata (bound)
 - bound
@@ -16,14 +16,7 @@ aliases:
 - Metadata (implicit)
 - implicit
 related_terms:
-- information
-- syntax
-- semantics
 - information-security
-- specific
-- constraints
-- acceptable
-- cryptographic-key
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -115,11 +108,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/metadata_implicit
 
 ## Related Terms
-- [information](information.md)
-- [syntax](syntax.md)
-- [semantics](semantics.md)
 - [information-security](information-security.md)
-- [specific](specific.md)
-- [constraints](constraints.md)
-- [acceptable](acceptable.md)
-- [cryptographic-key](cryptographic-key.md)

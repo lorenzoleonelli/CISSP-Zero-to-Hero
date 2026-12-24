@@ -2,19 +2,16 @@
 term: NSA-approved cryptography
 slug: nsa-approved-cryptography
 manual_locked: false
-summary: 'Per NIST CSRC (CNSSI 4009-2015), cryptography that consists of: (i) an approved
-  algorithm; (ii) an implementation that has been approved for the protection of classified
-  information in a particular environment; and (iii) a supporting key management infrastructure.'
+summary: 'Cryptography that consists of: (i) an approved algorithm; (ii) an implementation
+  that has been approved for the protection of classified information in a particular
+  environment; and (iii) a supporting key management infrastructure.'
+summary_source: NIST CSRC (CNSSI 4009-2015)
 aliases: []
 related_terms:
 - cryptography
-- approved
 - algorithm
-- implementation
-- protection
 - classified
-- information
-- environment
+- key-management
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -44,10 +41,6 @@ sources:
 
 ## Related Terms
 - [cryptography](cryptography.md)
-- [approved](approved.md)
 - [algorithm](algorithm.md)
-- [implementation](implementation.md)
-- [protection](protection.md)
 - [classified](classified.md)
-- [information](information.md)
-- [environment](environment.md)
+- [key-management](key-management.md)

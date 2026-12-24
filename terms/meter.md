@@ -2,11 +2,11 @@
 term: Meter
 slug: meter
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38C), the number of blocks in the formatted payload.
+summary: The number of blocks in the formatted payload.
+summary_source: NIST CSRC (NIST SP 800-38C)
 aliases: []
 related_terms:
 - payload
-- merkle-tree
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -29,4 +29,3 @@ sources:
 
 ## Related Terms
 - [payload](payload.md)
-- [merkle-tree](merkle-tree.md)

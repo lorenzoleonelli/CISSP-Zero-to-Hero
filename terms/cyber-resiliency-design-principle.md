@@ -2,14 +2,12 @@
 term: cyber resiliency design principle
 slug: cyber-resiliency-design-principle
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1), a guideline for how to select
-  and apply cyber resiliency analysis methods, techniques, approaches, and solutions
-  when making architectural or design decisions.
+summary: A guideline for how to select and apply cyber resiliency analysis methods,
+  techniques, approaches, and solutions when making architectural or design decisions.
+summary_source: NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1)
 aliases: []
 related_terms:
 - cyber-resiliency
-- analysis
-- design
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -32,5 +30,3 @@ sources:
 
 ## Related Terms
 - [cyber-resiliency](cyber-resiliency.md)
-- [analysis](analysis.md)
-- [design](design.md)

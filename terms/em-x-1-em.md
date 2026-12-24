@@ -2,12 +2,12 @@
 term: <em>X<< 1</em>
 slug: em-x-1-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38B), the bit string that results from discarding
-  the leftmost bit of the bit string X and appending a ‘0’ bit on the right.
+summary: The bit string that results from discarding the leftmost bit of the bit string
+  X and appending a ‘0’ bit on the right.
+summary_source: NIST CSRC (NIST SP 800-38B)
 aliases: []
 related_terms:
 - bit-string
-- results
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -30,4 +30,3 @@ sources:
 
 ## Related Terms
 - [bit-string](bit-string.md)
-- [results](results.md)

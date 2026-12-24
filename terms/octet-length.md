@@ -2,7 +2,8 @@
 term: Octet Length
 slug: octet-length
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38C), the number of octets in an octet string.
+summary: The number of octets in an octet string.
+summary_source: NIST CSRC (NIST SP 800-38C)
 aliases: []
 related_terms:
 - octet-string

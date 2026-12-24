@@ -2,10 +2,10 @@
 term: cyberspace attack
 slug: cyberspace-attack
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1), cyberspace actions that create
-  various direct denial effects (i.e., degradation, disruption, or destruction) and
-  manipulation that leads to denial and that is hidden or that manifests in the physical
-  domains.
+summary: Cyberspace actions that create various direct denial effects (i.e., degradation,
+  disruption, or destruction) and manipulation that leads to denial and that is hidden
+  or that manifests in the physical domains.
+summary_source: NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1)
 aliases: []
 related_terms:
 - disruption

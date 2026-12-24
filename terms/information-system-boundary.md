@@ -2,21 +2,17 @@
 term: information system boundary
 slug: information-system-boundary
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-137, NIST SP 800-161, NIST SP
-  800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST
-  SP 800-53A Rev. 4), all components of an information system to be authorized for
-  operation by an authorizing official and excludes separately authorized systems,
-  to which the information system is connected.
-aliases: []
+summary: All components of an information system to be authorized for operation by
+  an authorizing official and excludes separately authorized systems, to which the
+  information system is connected.
+summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-137, NIST SP 800-161, NIST
+  SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4,
+  NIST SP 800-53A Rev. 4)
+aliases:
+- authorization boundary
 related_terms:
 - information-system
-- authorized
-- operation
-- information
-- process
-- controls
-- accreditation-boundary
-- authorization
+- ao
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -58,10 +54,4 @@ sources:
 
 ## Related Terms
 - [information-system](information-system.md)
-- [authorized](authorized.md)
-- [operation](operation.md)
-- [information](information.md)
-- [process](process.md)
-- [controls](controls.md)
-- [accreditation-boundary](accreditation-boundary.md)
-- [authorization](authorization.md)
+- [ao](ao.md)

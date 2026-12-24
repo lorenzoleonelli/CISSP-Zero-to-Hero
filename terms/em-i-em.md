@@ -2,16 +2,17 @@
 term: <em>i</em>
 slug: em-i-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-108r1), a counter taking integer values in the
-  interval [1, 2<i><sup>r</sup></i>-1] that is encoded as a bit string of length <i>r</i>;
-  used as an input to each invocation of a PRF in the counter mode and (optionally)
-  in the feedback and double-pipeline iteration modes.
+summary: A counter taking integer values in the interval [1, 2<i><sup>r</sup></i>-1]
+  that is encoded as a bit string of length <i>r</i>; used as an input to each invocation
+  of a PRF in the counter mode and (optionally) in the feedback and double-pipeline
+  iteration modes.
+summary_source: NIST CSRC (NIST SP 800-108r1)
 aliases: []
 related_terms:
 - counter
 - bit-string
 - counter-mode-ctr
-- string
+- prf
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -36,4 +37,4 @@ sources:
 - [counter](counter.md)
 - [bit-string](bit-string.md)
 - [counter-mode-ctr](counter-mode-ctr.md)
-- [string](string.md)
+- [prf](prf.md)

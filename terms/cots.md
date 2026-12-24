@@ -2,13 +2,10 @@
 term: COTS
 slug: cots
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), a product that is commercially available.
+summary: A product that is commercially available.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
-related_terms:
-- product
-- software
-- hardware
-- public
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -35,9 +32,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 7711)
 > "Hardware and software IT products that are ready-made and available for purchase by the general public."
 > Link: https://csrc.nist.gov/glossary/term/cots
-
-## Related Terms
-- [product](product.md)
-- [software](software.md)
-- [hardware](hardware.md)
-- [public](public.md)

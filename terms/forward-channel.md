@@ -2,12 +2,11 @@
 term: Forward Channel
 slug: forward-channel
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-98), the channel on which a reader transmits its
-  signals.
+summary: The channel on which a reader transmits its signals.
+summary_source: NIST CSRC (NIST SP 800-98)
 aliases: []
 related_terms:
 - channel
-- reader
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +21,3 @@ sources:
 
 ## Related Terms
 - [channel](channel.md)
-- [reader](reader.md)

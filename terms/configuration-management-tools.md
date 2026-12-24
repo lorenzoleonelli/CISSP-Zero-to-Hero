@@ -2,11 +2,9 @@
 term: Configuration Management Tools
 slug: configuration-management-tools
 manual_locked: false
-summary: Per Huntress, configuration management tools automate the setup and upkeep
-  of end-user devices, tracking and enforcing a desired state so systems stay consistent
-  and predictable. They enforce configuration but do not monitor for threats, unauthorized
-  changes, or the exposures that accumulate as configuration drift between maintenance
-  cycles.
+summary: Configuration management tools automate the setup and upkeep of end-user
+  devices, tracking and enforcing a desired state so systems stay consistent and predictable.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - desired-state

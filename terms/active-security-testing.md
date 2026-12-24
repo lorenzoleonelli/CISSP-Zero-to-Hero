@@ -2,12 +2,12 @@
 term: Active Security Testing
 slug: active-security-testing
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-115), security testing that involves direct interaction
-  with a target, such as sending packets to a target.
+summary: Security testing that involves direct interaction with a target, such as
+  sending packets to a target.
+summary_source: NIST CSRC (NIST SP 800-115)
 aliases: []
 related_terms:
 - security-testing
-- target
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,3 @@ sources:
 
 ## Related Terms
 - [security-testing](security-testing.md)
-- [target](target.md)

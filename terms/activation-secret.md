@@ -2,13 +2,14 @@
 term: activation secret
 slug: activation-secret
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4), a password that is used locally as an activation
-  factor for a multi-factor authenticator.
+summary: A password that is used locally as an activation factor for a multi-factor
+  authenticator.
+summary_source: NIST CSRC (NIST SP 800-63-4)
 aliases: []
 related_terms:
 - password
 - activation-factor
-- multi-factor
+- mf
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,4 +25,4 @@ sources:
 ## Related Terms
 - [password](password.md)
 - [activation-factor](activation-factor.md)
-- [multi-factor](multi-factor.md)
+- [mf](mf.md)

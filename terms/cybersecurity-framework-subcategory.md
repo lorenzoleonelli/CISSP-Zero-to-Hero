@@ -2,13 +2,12 @@
 term: cybersecurity framework subcategory
 slug: cybersecurity-framework-subcategory
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-37 Rev. 2), the subdivision of a Category into
-  specific outcomes of technical and/or management activities.
+summary: The subdivision of a Category into specific outcomes of technical and/or
+  management activities.
+summary_source: NIST CSRC (NIST SP 800-37 Rev. 2)
 aliases: []
 related_terms:
 - category
-- specific
-- activities
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,5 +22,3 @@ sources:
 
 ## Related Terms
 - [category](category.md)
-- [specific](specific.md)
-- [activities](activities.md)

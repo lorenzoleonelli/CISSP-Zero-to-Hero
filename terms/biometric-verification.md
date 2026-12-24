@@ -2,14 +2,12 @@
 term: Biometric Verification
 slug: biometric-verification
 manual_locked: false
-summary: Per NIST CSRC (FIPS 201-3), automated process of confirming a biometric claim
-  through biometric comparison.
+summary: Automated process of confirming a biometric claim through biometric comparison.
+summary_source: NIST CSRC (FIPS 201-3)
 aliases: []
 related_terms:
 - automated-process
 - biometric
-- claim
-- comparison
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,5 +23,3 @@ sources:
 ## Related Terms
 - [automated-process](automated-process.md)
 - [biometric](biometric.md)
-- [claim](claim.md)
-- [comparison](comparison.md)

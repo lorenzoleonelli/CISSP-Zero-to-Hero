@@ -2,10 +2,12 @@
 term: NIST-approved
 slug: nist-approved
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-152), fIPS-approved or NIST-Recommended.
+summary: FIPS-approved or NIST-Recommended.
+summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms:
-- approved
+- federal-information-processing-standards-fips
+- national-institute-of-standards-and-technology-nist
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -19,4 +21,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/nist_approved
 
 ## Related Terms
-- [approved](approved.md)
+- [federal-information-processing-standards-fips](federal-information-processing-standards-fips.md)
+- [national-institute-of-standards-and-technology-nist](national-institute-of-standards-and-technology-nist.md)

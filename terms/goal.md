@@ -2,10 +2,10 @@
 term: Goal
 slug: goal
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8040), intended outcome.
+summary: Intended outcome.
+summary_source: NIST CSRC (NISTIR 8040)
 aliases: []
-related_terms:
-- outcome
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -17,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 8040)
 > "Intended outcome."
 > Link: https://csrc.nist.gov/glossary/term/goal
-
-## Related Terms
-- [outcome](outcome.md)

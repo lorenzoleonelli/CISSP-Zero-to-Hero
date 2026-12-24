@@ -2,11 +2,11 @@
 term: federation protocol
 slug: federation-protocol
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4), a technical protocol that is used in a
-  federation transaction between networked systems.
+summary: A technical protocol that is used in a federation transaction between networked
+  systems.
+summary_source: NIST CSRC (NIST SP 800-63-4)
 aliases: []
 related_terms:
-- protocol
 - federation-transaction
 review_status: sourced_draft
 review_reasons: []
@@ -21,5 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/federation_protocol
 
 ## Related Terms
-- [protocol](protocol.md)
 - [federation-transaction](federation-transaction.md)

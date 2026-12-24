@@ -2,14 +2,13 @@
 term: <em>TEXTn</em>
 slug: em-textn-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-20), block of data representing Plaintext n, if
-  encryption state, or Ciphertext n,.
+summary: Block of data representing Plaintext n, if encryption state, or Ciphertext
+  n,
+summary_source: NIST CSRC (NIST SP 800-20)
 aliases: []
 related_terms:
-- block
 - plaintext
 - encryption
-- state
 - ciphertext
 review_status: sourced_draft
 review_reasons: []
@@ -24,8 +23,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/textn
 
 ## Related Terms
-- [block](block.md)
 - [plaintext](plaintext.md)
 - [encryption](encryption.md)
-- [state](state.md)
 - [ciphertext](ciphertext.md)

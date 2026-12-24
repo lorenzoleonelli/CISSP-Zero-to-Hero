@@ -2,11 +2,11 @@
 term: access right
 slug: access-right
 manual_locked: false
-summary: Per IETF RFC 4949 (Informational / Cross-reference), synonym for "authorization";
-  emphasizes the possession of the authorization by a system entity.
+summary: Synonym for "authorization"; emphasizes the possession of the authorization
+  by a system entity.
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases: []
 related_terms:
-- reference
 - authorization
 - possession
 - system-entity
@@ -23,7 +23,6 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [reference](reference.md)
 - [authorization](authorization.md)
 - [possession](possession.md)
 - [system-entity](system-entity.md)

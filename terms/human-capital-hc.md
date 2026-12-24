@@ -2,14 +2,13 @@
 term: Human Capital (HC)
 slug: human-capital-hc
 manual_locked: false
-summary: Per CISA, refers to the economic value of a worker's accumulated knowledge,
-  skills, health, experience, and abilities.
+summary: Refers to the economic value of a worker's accumulated knowledge, skills,
+  health, experience, and abilities.
+summary_source: CISA Glossary
 aliases:
 - Human Capital
 - HC
-related_terms:
-- value
-- knowledge
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,7 +20,3 @@ sources:
 ### CISA — CISA Glossary
 > "Refers to the economic value of a worker's accumulated knowledge, skills, health, experience, and abilities."
 > Link: https://www.cisa.gov/
-
-## Related Terms
-- [value](value.md)
-- [knowledge](knowledge.md)

@@ -2,13 +2,11 @@
 term: Web Browser
 slug: web-browser
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-28 Version 2), client software used to view Web
-  content.
+summary: Client software used to view Web content.
+summary_source: NIST CSRC (NIST SP 800-28 Version 2)
 aliases: []
 related_terms:
 - client
-- software
-- access
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -31,5 +29,3 @@ sources:
 
 ## Related Terms
 - [client](client.md)
-- [software](software.md)
-- [access](access.md)

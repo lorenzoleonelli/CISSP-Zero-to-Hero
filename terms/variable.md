@@ -2,11 +2,10 @@
 term: variable
 slug: variable
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7692), a logical entity that holds a single value.
+summary: A logical entity that holds a single value.
+summary_source: NIST CSRC (NISTIR 7692)
 aliases: []
-related_terms:
-- entity
-- value
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,7 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 7692)
 > "A logical entity that holds a single value."
 > Link: https://csrc.nist.gov/glossary/term/variable
-
-## Related Terms
-- [entity](entity.md)
-- [value](value.md)

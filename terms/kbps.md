@@ -2,7 +2,8 @@
 term: Kbps
 slug: kbps
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-56B Rev. 1), length in bits of the keying material.
+summary: Length in bits of the keying material.
+summary_source: NIST CSRC (NIST SP 800-56B Rev. 1)
 aliases: []
 related_terms:
 - keying-material

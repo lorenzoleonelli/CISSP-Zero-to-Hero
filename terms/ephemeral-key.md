@@ -2,19 +2,16 @@
 term: Ephemeral Key
 slug: ephemeral-key
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-227), a cryptographic key that is generated for
-  each execution of a cryptographic process (e.g., key establishment) and meets other
-  requirements of the key type (e.g., unique to each message or session).
+summary: A cryptographic key that is generated for each execution of a cryptographic
+  process (e.g., key establishment) and meets other requirements of the key type (e.g.,
+  unique to each message or session).
+summary_source: NIST CSRC (NIST SP 800-227)
 aliases: []
 related_terms:
 - cryptographic-key
-- cryptographic
-- process
 - key-establishment
 - key-type
-- message
 - session
-- ephemeral
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -58,10 +55,6 @@ sources:
 
 ## Related Terms
 - [cryptographic-key](cryptographic-key.md)
-- [cryptographic](cryptographic.md)
-- [process](process.md)
 - [key-establishment](key-establishment.md)
 - [key-type](key-type.md)
-- [message](message.md)
 - [session](session.md)
-- [ephemeral](ephemeral.md)

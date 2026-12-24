@@ -2,14 +2,12 @@
 term: key combiner
 slug: key-combiner
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-227), a function that takes multiple keys or shared
-  secret values as input (possibly along with other information) and produces a single
-  combined key.
+summary: A function that takes multiple keys or shared secret values as input (possibly
+  along with other information) and produces a single combined key.
+summary_source: NIST CSRC (NIST SP 800-227)
 aliases: []
 related_terms:
-- communicate-p-function
 - shared-secret
-- information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,6 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/key_combiner
 
 ## Related Terms
-- [communicate-p-function](communicate-p-function.md)
 - [shared-secret](shared-secret.md)
-- [information](information.md)

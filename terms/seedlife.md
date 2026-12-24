@@ -2,7 +2,8 @@
 term: Seedlife
 slug: seedlife
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-90A Rev. 1), the length of the seed period.
+summary: The length of the seed period.
+summary_source: NIST CSRC (NIST SP 800-90A Rev. 1)
 aliases: []
 related_terms:
 - seed-period

@@ -2,12 +2,12 @@
 term: Synchronization Protocols
 slug: synchronization-protocols
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-101 Rev. 1), protocols that allow users to view,
-  modify, and transfer/update data between a cell phone and personal computer.
+summary: Protocols that allow users to view, modify, and transfer/update data between
+  a cell phone and personal computer.
+summary_source: NIST CSRC (NIST SP 800-101 Rev. 1)
 aliases: []
 related_terms:
 - update
-- computer
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -30,4 +30,3 @@ sources:
 
 ## Related Terms
 - [update](update.md)
-- [computer](computer.md)

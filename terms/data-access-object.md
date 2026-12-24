@@ -2,11 +2,13 @@
 term: Data Access Object
 slug: data-access-object
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-79-2), designated Authorizing Official; A senior
-  organization official that has been given the authorization to authorize the reliability
-  of an issuer.
-aliases: []
+summary: Designated Authorizing Official; A senior organization official that has
+  been given the authorization to authorize the reliability of an issuer.
+summary_source: NIST CSRC (NIST SP 800-79-2)
+aliases:
+- DAO
 related_terms:
+- ao
 - authorization
 - authorize
 - reliability
@@ -24,6 +26,7 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/data_access_object
 
 ## Related Terms
+- [ao](ao.md)
 - [authorization](authorization.md)
 - [authorize](authorize.md)
 - [reliability](reliability.md)

@@ -2,13 +2,13 @@
 term: certificate status server
 slug: certificate-status-server
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), an authority that provides
-  status information about certificates on behalf of the CA through online transactions
-  (e.g., an online certificate status protocol (OCSP) responder).
-aliases: []
+summary: An authority that provides status information about certificates on behalf
+  of the CA through online transactions (e.g., an online certificate status protocol
+  (OCSP) responder).
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
+aliases:
+- CSS
 related_terms:
-- authority
-- information
 - online-certificate-status-protocol-ocsp
 review_status: sourced_draft
 review_reasons: []
@@ -23,6 +23,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/certificate_status_server
 
 ## Related Terms
-- [authority](authority.md)
-- [information](information.md)
 - [online-certificate-status-protocol-ocsp](online-certificate-status-protocol-ocsp.md)

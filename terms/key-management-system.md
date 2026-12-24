@@ -2,20 +2,19 @@
 term: Key Management System
 slug: key-management-system
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 5), a system for the management
-  of cryptographic keys and their metadata (e.g., generation, distribution, storage,
-  backup, archive, recovery, use, revocation, and destruction). An automated key management
-  system may be used to oversee, automate, and secure the key management process.
-aliases: []
+summary: A system for the management of cryptographic keys and their metadata (e.g.,
+  generation, distribution, storage, backup, archive, recovery, use, revocation, and
+  destruction). An automated key management system may be used to oversee, automate,
+  and secure the key management process.
+summary_source: NIST CSRC (NIST SP 800-57 Part 1 Rev. 5)
+aliases:
+- KMS
 related_terms:
 - backup
-- cryptographic
-- metadata
-- distribution
 - archive
 - recovery
 - revocation
-- key-transport-automated
+- key-management
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -30,10 +29,7 @@ sources:
 
 ## Related Terms
 - [backup](backup.md)
-- [cryptographic](cryptographic.md)
-- [metadata](metadata.md)
-- [distribution](distribution.md)
 - [archive](archive.md)
 - [recovery](recovery.md)
 - [revocation](revocation.md)
-- [key-transport-automated](key-transport-automated.md)
+- [key-management](key-management.md)

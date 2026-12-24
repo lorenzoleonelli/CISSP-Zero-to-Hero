@@ -2,13 +2,11 @@
 term: block size
 slug: block-size
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8459), the number of bits in an input (or output)
-  block of the block cipher.
+summary: The number of bits in an input (or output) block of the block cipher.
+summary_source: NIST CSRC (NIST IR 8459)
 aliases: []
 related_terms:
-- block
 - block-cipher
-- bit-length
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -51,6 +49,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/block_size
 
 ## Related Terms
-- [block](block.md)
 - [block-cipher](block-cipher.md)
-- [bit-length](bit-length.md)

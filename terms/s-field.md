@@ -2,11 +2,16 @@
 term: S field
 slug: s-field
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Deprecated usage), see: Security Level field.'
+summary: 'A 16-bit field that specifies a security level value in the security option
+  (option type 130) of version 4 IP''s datagram header format. Deprecated Abbreviation:
+  IDOCs SHOULD NOT use the abbreviation "S field", which is potentially ambiguous.'
+summary_source: 'via Security Level field: IETF RFC 4949 (Informational / Cross-reference)'
 aliases: []
 related_terms:
 - security-level-field
-- deprecated
+- security-level
+- datagram
+- header
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,4 +26,6 @@ sources:
 
 ## Related Terms
 - [security-level-field](security-level-field.md)
-- [deprecated](deprecated.md)
+- [security-level](security-level.md)
+- [datagram](datagram.md)
+- [header](header.md)

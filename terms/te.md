@@ -2,12 +2,16 @@
 term: TE
 slug: te
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-12 Rev. 1, NIST SP 800-161, NIST SP 800-30 Rev.
-  1, NIST SP 800-82 Rev. 2), an event or situation that has the potential for causing
-  undesirable consequences or impact.
-aliases: []
+summary: An event or situation that has the potential for causing undesirable consequences
+  or impact.
+summary_source: NIST CSRC (NIST SP 800-12 Rev. 1, NIST SP 800-161, NIST SP 800-30
+  Rev. 1, NIST SP 800-82 Rev. 2)
+aliases:
+- Tennessee Eastman
+- Test Evidence
+- Threat Event
+- Tripwire Enterprise
 related_terms:
-- event
 - situation
 - impact
 review_status: sourced_draft
@@ -24,6 +28,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/te
 
 ## Related Terms
-- [event](event.md)
 - [situation](situation.md)
 - [impact](impact.md)

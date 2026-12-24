@@ -2,11 +2,11 @@
 term: <em>Vn(obs)</em>
 slug: em-vn-obs-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-22 Rev. 1a), the observed number of runs in a
-  sequence of length n. See Sections 2.3 and 3.3.
+summary: The observed number of runs in a sequence of length n. See Sections 2.3 and
+  3.3.
+summary_source: NIST CSRC (NIST SP 800-22 Rev. 1a)
 aliases: []
-related_terms:
-- sequence
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
 > "The observed number of runs in a sequence of length n. See Sections 2.3 and 3.3."
 > Link: https://csrc.nist.gov/glossary/term/vnobs
-
-## Related Terms
-- [sequence](sequence.md)

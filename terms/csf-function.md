@@ -2,13 +2,12 @@
 term: CSF Function
 slug: csf-function
 manual_locked: false
-summary: 'Per NIST CSRC (NIST Cybersecurity Framework 2.0), the highest level of organization
-  for cybersecurity outcomes. There are six CSF Functions: Govern, Identify, Protect,
-  Detect, Respond, and Recover.'
+summary: 'The highest level of organization for cybersecurity outcomes. There are
+  six CSF Functions: Govern, Identify, Protect, Detect, Respond, and Recover.'
+summary_source: NIST CSRC (NIST Cybersecurity Framework 2.0)
 aliases: []
 related_terms:
 - cybersecurity
-- identify
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,4 +22,3 @@ sources:
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [identify](identify.md)

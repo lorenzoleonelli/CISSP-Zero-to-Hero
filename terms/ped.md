@@ -2,12 +2,13 @@
 term: PED
 slug: ped
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16D, NIST SP 1800-16C), an
-  electronic device used in a debit, credit, or smart card-based transaction to accept
-  and encrypt the cardholder's personal identification number.
-aliases: []
+summary: An electronic device used in a debit, credit, or smart card-based transaction
+  to accept and encrypt the cardholder's personal identification number.
+summary_source: NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16D, NIST SP 1800-16C)
+aliases:
+- PIN Entry Device
+- Portable Electronic Device
 related_terms:
-- device
 - smart-card
 - transaction
 - encrypt
@@ -26,7 +27,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/ped
 
 ## Related Terms
-- [device](device.md)
 - [smart-card](smart-card.md)
 - [transaction](transaction.md)
 - [encrypt](encrypt.md)

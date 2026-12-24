@@ -2,11 +2,10 @@
 term: Circuit
 slug: circuit
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 7693), a dedicated single connection between two endpoints
-  on a network.
+summary: A dedicated single connection between two endpoints on a network.
+summary_source: NIST CSRC (NISTIR 7693)
 aliases: []
-related_terms:
-- network
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -18,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NISTIR 7693)
 > "A dedicated single connection between two endpoints on a network."
 > Link: https://csrc.nist.gov/glossary/term/circuit
-
-## Related Terms
-- [network](network.md)

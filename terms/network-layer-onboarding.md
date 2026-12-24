@@ -2,14 +2,12 @@
 term: network-layer onboarding
 slug: network-layer-onboarding
 manual_locked: false
-summary: Per NIST CSRC (NIST IR 8350), consists of the actions required to provide
-  an IoT device with the network credentials (and possibly other information) it needs
-  to connect securely to a network.
+summary: Consists of the actions required to provide an IoT device with the network
+  credentials (and possibly other information) it needs to connect securely to a network.
+summary_source: NIST CSRC (NIST IR 8350)
 aliases: []
 related_terms:
 - iot-device
-- network
-- information
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,5 +22,3 @@ sources:
 
 ## Related Terms
 - [iot-device](iot-device.md)
-- [network](network.md)
-- [information](information.md)

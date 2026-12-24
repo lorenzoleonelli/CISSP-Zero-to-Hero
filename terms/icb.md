@@ -2,11 +2,11 @@
 term: ICB
 slug: icb
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-38D), initial Counter Block.
+summary: Initial Counter Block
+summary_source: NIST CSRC (NIST SP 800-38D)
 aliases: []
 related_terms:
 - counter
-- block
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -29,4 +29,3 @@ sources:
 
 ## Related Terms
 - [counter](counter.md)
-- [block](block.md)

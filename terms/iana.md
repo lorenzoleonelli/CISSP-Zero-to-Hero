@@ -2,17 +2,16 @@
 term: IANA
 slug: iana
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), see: Internet Assigned
-  Numbers Authority.'
+summary: From the early days of the Internet, the IANA was chartered by the ISOC and
+  the U.S. Government's Federal Network Council to be the central coordination, allocation,
+  and registration body for parameters for Internet protocols. Superseded by ICANN.
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases:
 - Internet Assigned Numbers Authority (IANA)
 - Internet Assigned Numbers Authority
 related_terms:
-- reference
-- internet
-- network
-- coordination
 - registration
+- internet-society-isoc
 - icann
 review_status: needs_review
 review_reasons:
@@ -35,9 +34,6 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [reference](reference.md)
-- [internet](internet.md)
-- [network](network.md)
-- [coordination](coordination.md)
 - [registration](registration.md)
+- [internet-society-isoc](internet-society-isoc.md)
 - [icann](icann.md)

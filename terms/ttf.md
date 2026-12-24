@@ -2,12 +2,13 @@
 term: TTF
 slug: ttf
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-98), an RF transaction in which the tag communicates
-  its presence to a reader. The reader may then send commands to the tag.
-aliases: []
+summary: An RF transaction in which the tag communicates its presence to a reader.
+  The reader may then send commands to the tag.
+summary_source: NIST CSRC (NIST SP 800-98)
+aliases:
+- Tag Talks First
 related_terms:
 - transaction
-- reader
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +23,3 @@ sources:
 
 ## Related Terms
 - [transaction](transaction.md)
-- [reader](reader.md)

@@ -2,18 +2,14 @@
 term: boundary protection
 slug: boundary-protection
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015), monitoring and control of communications
-  at the external boundary of an information system to prevent and detect malicious
-  and other unauthorized communications, through the use of boundary protection devices
-  (e.g. gateways, routers, firewalls, guards, encrypted tunnels).
+summary: Monitoring and control of communications at the external boundary of an information
+  system to prevent and detect malicious and other unauthorized communications, through
+  the use of boundary protection devices (e.g. gateways, routers, firewalls, guards,
+  encrypted tunnels).
+summary_source: NIST CSRC (CNSSI 4009-2015)
 aliases: []
 related_terms:
-- monitoring
-- communications
-- boundary
 - information-system
-- interface
-- backup
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -42,9 +38,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/boundary_protection
 
 ## Related Terms
-- [monitoring](monitoring.md)
-- [communications](communications.md)
-- [boundary](boundary.md)
 - [information-system](information-system.md)
-- [interface](interface.md)
-- [backup](backup.md)

@@ -2,13 +2,11 @@
 term: Course of Action
 slug: course-of-action
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-39), a time-phased or situation-dependent combination
-  of risk response measures.
+summary: A time-phased or situation-dependent combination of risk response measures.
+summary_source: NIST CSRC (NIST SP 800-39)
 aliases: []
 related_terms:
 - situation
-- response
-- measures
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -31,5 +29,3 @@ sources:
 
 ## Related Terms
 - [situation](situation.md)
-- [response](response.md)
-- [measures](measures.md)

@@ -2,11 +2,11 @@
 term: fine-tuning circumvention
 slug: fine-tuning-circumvention
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), fine-tuning to remove model refusal behaviour
-  or other model-level safety interventions.
+summary: Fine-tuning to remove model refusal behaviour or other model-level safety
+  interventions.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
-- model
 - behaviour
 - safety
 review_status: sourced_draft
@@ -22,6 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/fine_tuning_circumvention
 
 ## Related Terms
-- [model](model.md)
 - [behaviour](behaviour.md)
 - [safety](safety.md)

@@ -2,16 +2,14 @@
 term: Virtual Tunnel Interface (VTI)
 slug: virtual-tunnel-interface-vti
 manual_locked: false
-summary: Per CISA, a logical interface that enables route-based IPsec VPNs without
-  needing complex, policy-based access control lists (ACLs).
+summary: A logical interface that enables route-based IPsec VPNs without needing complex,
+  policy-based access control lists (ACLs).
+summary_source: CISA Glossary
 aliases:
 - Virtual Tunnel Interface
 - VTI
 related_terms:
-- interface
-- internet-protocol-security-ipsec
-- policy
-- access-control
+- ac
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,7 +23,4 @@ sources:
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [interface](interface.md)
-- [internet-protocol-security-ipsec](internet-protocol-security-ipsec.md)
-- [policy](policy.md)
-- [access-control](access-control.md)
+- [ac](ac.md)

@@ -2,24 +2,17 @@
 term: classification
 slug: classification
 manual_locked: false
-summary: 'Per NIST CSRC (NIST AI 100-2e2025), the task of predicting which of a set
-  of discrete categories an input belongs to. Per IETF RFC 4949, 1. (I) A grouping
-  of classified information to which a hierarchical, restrictive security label is
-  applied to increase protection of the data from unauthorized disclosure. (See: aggregation,
-  classified, data confidentiality service. Compare: category, compartment.) 2. (I)
-  An authorized process by which information is determined to be classified and assigned
-  to a security level. (Compare: declassification.) Usage: Usually understood to involve
-  data confidentiality, but IDOCs SHOULD make this clear when data also is sensitive
-  in other ways and SHOULD use other terms for those other sensitivity concepts. (See:
-  sensitive information, data integrity.).'
+summary: The task of predicting which of a set of discrete categories an input belongs
+  to.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
 - aggregation
 - classified
-- data-confidentiality-service
 - category
 - compartment
 - declassification
+- data-confidentiality-service
 - sensitive-information
 - data-integrity
 review_status: needs_review
@@ -39,15 +32,19 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/classification
 
 ### IETF RFC 4949 — IETF RFC 4949
-> "1. (I) A grouping of classified information to which a hierarchical, restrictive security label is applied to increase protection of the data from unauthorized disclosure. (See: aggregation, classified, data confidentiality service. Compare: category, compartment.) 2. (I) An authorized process by which information is determined to be classified and assigned to a security level. (Compare: declassification.) Usage: Usually understood to involve data confidentiality, but IDOCs SHOULD make this clear when data also is sensitive in other ways and SHOULD use other terms for those other sensitivity concepts. (See: sensitive information, data integrity.)"
+> 1. (I) A grouping of classified information to which a hierarchical, restrictive security label is applied to increase protection of the data from unauthorized disclosure. (See: aggregation, classified, data confidentiality service. Compare: category, compartment.)
+>
+> 2. (I) An authorized process by which information is determined to be classified and assigned to a security level. (Compare: declassification.)
+>
+> Usage: Usually understood to involve data confidentiality, but IDOCs SHOULD make this clear when data also is sensitive in other ways and SHOULD use other terms for those other sensitivity concepts. (See: sensitive information, data integrity.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [aggregation](aggregation.md)
 - [classified](classified.md)
-- [data-confidentiality-service](data-confidentiality-service.md)
 - [category](category.md)
 - [compartment](compartment.md)
 - [declassification](declassification.md)
+- [data-confidentiality-service](data-confidentiality-service.md)
 - [sensitive-information](sensitive-information.md)
 - [data-integrity](data-integrity.md)

@@ -2,13 +2,15 @@
 term: MTD
 slug: mtd
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-34 Rev. 1), the amount of time mission/business
-  process can be disrupted without causing significant harm to the organization’s
-  mission.
-aliases: []
+summary: The amount of time mission/business process can be disrupted without causing
+  significant harm to the organization’s mission.
+summary_source: NIST CSRC (NIST SP 800-34 Rev. 1)
+aliases:
+- Maximum Tolerable Downtime
+- Mobile Threat Defense
+- Moving Target Defense
 related_terms:
 - mission
-- process
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -23,4 +25,3 @@ sources:
 
 ## Related Terms
 - [mission](mission.md)
-- [process](process.md)

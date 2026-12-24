@@ -2,8 +2,9 @@
 term: Network Control
 slug: network-control
 manual_locked: false
-summary: Per Huntress, network control refers to the set of processes, policies, and
-  tools that are used to monitor and manage the various aspects of a computer network.
+summary: Network control refers to the set of processes, policies, and tools that
+  are used to monitor and manage the various aspects of a computer network.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - computer-network

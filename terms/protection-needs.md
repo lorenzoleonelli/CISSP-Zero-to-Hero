@@ -2,19 +2,15 @@
 term: protection needs
 slug: protection-needs
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-160v1r1), informal statement or expression of
-  the stakeholder security requirements focused on protecting information, systems,
-  and services associated with mission and business functions throughout the system
-  life cycle.
+summary: Informal statement or expression of the stakeholder security requirements
+  focused on protecting information, systems, and services associated with mission
+  and business functions throughout the system life cycle.
+summary_source: NIST CSRC (NIST SP 800-160v1r1)
 aliases: []
 related_terms:
 - informal
-- stakeholder
-- negative-control-security
-- information
 - mission
-- system-life-cycle
-- baseline
+- life-cycle-stages
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -37,9 +33,5 @@ sources:
 
 ## Related Terms
 - [informal](informal.md)
-- [stakeholder](stakeholder.md)
-- [negative-control-security](negative-control-security.md)
-- [information](information.md)
 - [mission](mission.md)
-- [system-life-cycle](system-life-cycle.md)
-- [baseline](baseline.md)
+- [life-cycle-stages](life-cycle-stages.md)

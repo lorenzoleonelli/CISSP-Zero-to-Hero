@@ -2,12 +2,12 @@
 term: Hosted virtualization
 slug: hosted-virtualization
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-125), a form of full virtualization where the
-  hypervisor runs on top of a host OS.
+summary: A form of full virtualization where the hypervisor runs on top of a host
+  OS.
+summary_source: NIST CSRC (NIST SP 800-125)
 aliases: []
 related_terms:
 - virtualization
-- hypervisor
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,3 @@ sources:
 
 ## Related Terms
 - [virtualization](virtualization.md)
-- [hypervisor](hypervisor.md)

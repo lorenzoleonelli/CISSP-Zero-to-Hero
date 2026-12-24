@@ -2,14 +2,11 @@
 term: schema
 slug: schema
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2022), an object's defined organization and structure,
-  including the syntax, semantics, and metadata about each field in the structure.
+summary: An object's defined organization and structure, including the syntax, semantics,
+  and metadata about each field in the structure.
+summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases: []
-related_terms:
-- object
-- syntax
-- semantics
-- metadata
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -21,9 +18,3 @@ sources:
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
 > "An object's defined organization and structure, including the syntax, semantics, and metadata about each field in the structure."
 > Link: https://csrc.nist.gov/glossary/term/schema
-
-## Related Terms
-- [object](object.md)
-- [syntax](syntax.md)
-- [semantics](semantics.md)
-- [metadata](metadata.md)

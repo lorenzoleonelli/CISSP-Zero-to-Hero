@@ -2,15 +2,13 @@
 term: Assessment Completeness
 slug: assessment-completeness
 manual_locked: false
-summary: Per NIST CSRC (NISTIR 8011 Vol. 1), the degree to which the continuous monitoring-generated,
-  security-related information is collected on all assessment objects for all applicable
-  defect checks within a defined period of time.
+summary: The degree to which the continuous monitoring-generated, security-related
+  information is collected on all assessment objects for all applicable defect checks
+  within a defined period of time.
+summary_source: NIST CSRC (NISTIR 8011 Vol. 1)
 aliases: []
 related_terms:
 - continuous-monitoring
-- negative-control-security
-- information
-- defect
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,6 +23,3 @@ sources:
 
 ## Related Terms
 - [continuous-monitoring](continuous-monitoring.md)
-- [negative-control-security](negative-control-security.md)
-- [information](information.md)
-- [defect](defect.md)

@@ -2,12 +2,12 @@
 term: shared control
 slug: shared-control
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-53 Rev. 5), a security or privacy control that
-  is implemented for an information system in part as a common control and in part
-  as a system-specific control. See hybrid control.
+summary: A security or privacy control that is implemented for an information system
+  in part as a common control and in part as a system-specific control. See hybrid
+  control.
+summary_source: NIST CSRC (NIST SP 800-53 Rev. 5)
 aliases: []
 related_terms:
-- negative-control-security
 - privacy-control
 - information-system
 - common-control
@@ -25,7 +25,6 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/shared_control
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
 - [privacy-control](privacy-control.md)
 - [information-system](information-system.md)
 - [common-control](common-control.md)

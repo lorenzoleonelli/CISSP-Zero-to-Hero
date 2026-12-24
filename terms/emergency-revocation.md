@@ -2,13 +2,13 @@
 term: Emergency revocation
 slug: emergency-revocation
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-57 Part 2 Rev.1), a revocation of keying material
-  that is effected in response to an actual or suspected compromise of a key.
+summary: A revocation of keying material that is effected in response to an actual
+  or suspected compromise of a key.
+summary_source: NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
 aliases: []
 related_terms:
 - revocation
 - keying-material
-- response
 - compromise
 review_status: sourced_draft
 review_reasons: []
@@ -25,5 +25,4 @@ sources:
 ## Related Terms
 - [revocation](revocation.md)
 - [keying-material](keying-material.md)
-- [response](response.md)
 - [compromise](compromise.md)

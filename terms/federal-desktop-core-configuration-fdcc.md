@@ -2,13 +2,13 @@
 term: Federal Desktop Core Configuration (FDCC)
 slug: federal-desktop-core-configuration-fdcc
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-128), oMB-mandated set of security configurations
-  for all federal workstation and laptop devices that run either Windows XP or Vista.
+summary: OMB-mandated set of security configurations for all federal workstation and
+  laptop devices that run either Windows XP or Vista.
+summary_source: NIST CSRC (NIST SP 800-128)
 aliases:
 - Federal Desktop Core Configuration
 - FDCC
-related_terms:
-- negative-control-security
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -20,6 +20,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-128)
 > "OMB-mandated set of security configurations for all federal workstation and laptop devices that run either Windows XP or Vista."
 > Link: https://csrc.nist.gov/glossary/term/federal_desktop_core_configuration
-
-## Related Terms
-- [negative-control-security](negative-control-security.md)

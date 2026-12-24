@@ -2,8 +2,9 @@
 term: Traceroute (tracert.exe)
 slug: traceroute-tracert-exe
 manual_locked: false
-summary: Per SANS, traceroute is a tool the maps the route a packet takes from the
-  local machine to a remote destination.
+summary: Traceroute is a tool the maps the route a packet takes from the local machine
+  to a remote destination.
+summary_source: SANS Glossary
 aliases:
 - Traceroute
 - tracert.exe

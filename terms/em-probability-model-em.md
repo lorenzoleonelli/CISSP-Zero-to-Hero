@@ -2,8 +2,8 @@
 term: <em>Probability model</em>
 slug: em-probability-model-em
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-90B), a mathematical representation of a random
-  phenomenon.
+summary: A mathematical representation of a random phenomenon.
+summary_source: NIST CSRC (NIST SP 800-90B)
 aliases: []
 related_terms:
 - random

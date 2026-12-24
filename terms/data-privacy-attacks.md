@@ -2,13 +2,13 @@
 term: data privacy attacks
 slug: data-privacy-attacks
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), attacks against machine learning models
-  that extract sensitive infor­mation about training data.
+summary: Attacks against machine learning models that extract sensitive infor­mation
+  about training data.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
 - machine-learning
 - sensitive
-- training
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,4 +24,3 @@ sources:
 ## Related Terms
 - [machine-learning](machine-learning.md)
 - [sensitive](sensitive.md)
-- [training](training.md)

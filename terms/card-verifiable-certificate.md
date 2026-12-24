@@ -2,18 +2,19 @@
 term: Card Verifiable Certificate
 slug: card-verifiable-certificate
 manual_locked: false
-summary: Per NIST CSRC (FIPS 201-3), a certificate stored on the PIV Card that includes
-  a public key, the signature of a certification authority, and further information
-  needed to verify the certificate.
-aliases: []
+summary: A certificate stored on the PIV Card that includes a public key, the signature
+  of a certification authority, and further information needed to verify the certificate.
+summary_source: NIST CSRC (FIPS 201-3)
+aliases:
+- CVC
 related_terms:
 - certificate
 - piv-card
 - public-key
 - signature
 - ca
-- information
 - verify
+- derived-personal-identity-verification-piv
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -47,5 +48,5 @@ sources:
 - [public-key](public-key.md)
 - [signature](signature.md)
 - [ca](ca.md)
-- [information](information.md)
 - [verify](verify.md)
+- [derived-personal-identity-verification-piv](derived-personal-identity-verification-piv.md)

@@ -2,20 +2,18 @@
 term: Watering Hole Attack
 slug: watering-hole-attack
 manual_locked: false
-summary: Per Huntress, a watering hole attack is a cyberattack where hackers compromise
-  a legitimate and trusted website frequently visited by the intended target audience.
-  The goal is to infect specific individuals or organizations with malware or gain
-  unauthorized access to their networks.
+summary: A watering hole attack is a cyberattack where hackers compromise a legitimate
+  and trusted website frequently visited by the intended target audience. The goal
+  is to infect specific individuals or organizations with malware or gain unauthorized
+  access to their networks.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - cyberattack
 - compromise
 - trusted
-- website
-- target
-- audience
-- specific
-- individuals
+- malware
+- unauthorized-access
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -32,8 +30,5 @@ sources:
 - [cyberattack](cyberattack.md)
 - [compromise](compromise.md)
 - [trusted](trusted.md)
-- [website](website.md)
-- [target](target.md)
-- [audience](audience.md)
-- [specific](specific.md)
-- [individuals](individuals.md)
+- [malware](malware.md)
+- [unauthorized-access](unauthorized-access.md)

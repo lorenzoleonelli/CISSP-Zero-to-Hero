@@ -2,12 +2,11 @@
 term: Indicator of Compromise
 slug: indicator-of-compromise
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-61r3), technical artifacts or observables that
-  suggest that an attack is imminent or is currently underway or that a compromise
-  may have already occurred.
+summary: Technical artifacts or observables that suggest that an attack is imminent
+  or is currently underway or that a compromise may have already occurred.
+summary_source: NIST CSRC (NIST SP 800-61r3)
 aliases: []
 related_terms:
-- attack
 - compromise
 review_status: sourced_draft
 review_reasons: []
@@ -22,5 +21,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/indicator_of_compromise
 
 ## Related Terms
-- [attack](attack.md)
 - [compromise](compromise.md)

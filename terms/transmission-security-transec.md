@@ -2,21 +2,20 @@
 term: transmission security (TRANSEC)
 slug: transmission-security-transec
 manual_locked: false
-summary: 'Per IETF RFC 4949 (Informational / Cross-reference), cOMSEC measures that
-  protect communications from interception and exploitation by means other than cryptanalysis.
-  Example: frequency hopping. (Compare: anti-jam, traffic flow confidentiality.).'
+summary: 'COMSEC measures that protect communications from interception and exploitation
+  by means other than cryptanalysis. Example: frequency hopping. (Compare: anti-jam,
+  traffic flow confidentiality.)'
+summary_source: IETF RFC 4949 (Informational / Cross-reference)
 aliases:
 - transmission security
 - TRANSEC
 related_terms:
 - anti-jam
-- reference
-- administrative-incident-comsec
-- measures
-- communications
 - interception
 - cryptanalysis
 - frequency-hopping
+- confidentiality
+- administrative-incident-comsec
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -31,10 +30,8 @@ sources:
 
 ## Related Terms
 - [anti-jam](anti-jam.md)
-- [reference](reference.md)
-- [administrative-incident-comsec](administrative-incident-comsec.md)
-- [measures](measures.md)
-- [communications](communications.md)
 - [interception](interception.md)
 - [cryptanalysis](cryptanalysis.md)
 - [frequency-hopping](frequency-hopping.md)
+- [confidentiality](confidentiality.md)
+- [administrative-incident-comsec](administrative-incident-comsec.md)

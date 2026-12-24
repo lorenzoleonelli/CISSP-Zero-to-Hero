@@ -2,14 +2,12 @@
 term: environment conditions
 slug: environment-conditions
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-162), dynamic factors, independent of subject
-  and object, that may be used as attributes at decision time to influence an access
-  decision.
+summary: Dynamic factors, independent of subject and object, that may be used as attributes
+  at decision time to influence an access decision.
+summary_source: NIST CSRC (NIST SP 800-162)
 aliases: []
 related_terms:
 - subject
-- object
-- access
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,5 +22,3 @@ sources:
 
 ## Related Terms
 - [subject](subject.md)
-- [object](object.md)
-- [access](access.md)

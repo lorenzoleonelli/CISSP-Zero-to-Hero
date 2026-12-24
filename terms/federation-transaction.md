@@ -2,18 +2,13 @@
 term: federation transaction
 slug: federation-transaction
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-63-4), a specific instance of processing an authentication
-  using a federation process for a specific subscriber by conveying an assertion from
-  an IdP to an RP.
+summary: A specific instance of processing an authentication using a federation process
+  for a specific subscriber by conveying an assertion from an IdP to an RP.
+summary_source: NIST CSRC (NIST SP 800-63-4)
 aliases: []
 related_terms:
-- specific
-- processing
 - authentication
-- federation
-- process
 - subscriber
-- assertion
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -27,10 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/federation_transaction
 
 ## Related Terms
-- [specific](specific.md)
-- [processing](processing.md)
 - [authentication](authentication.md)
-- [federation](federation.md)
-- [process](process.md)
 - [subscriber](subscriber.md)
-- [assertion](assertion.md)

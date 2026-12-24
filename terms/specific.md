@@ -2,14 +2,12 @@
 term: Specific
 slug: specific
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-106), the desired security strength for a digital
-  signature.
+summary: The desired security strength for a digital signature.
+summary_source: NIST CSRC (NIST SP 800-106)
 aliases: []
 related_terms:
-- negative-control-security
 - strength
 - digital-signature
-- string
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -38,7 +36,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/specific
 
 ## Related Terms
-- [negative-control-security](negative-control-security.md)
 - [strength](strength.md)
 - [digital-signature](digital-signature.md)
-- [string](string.md)

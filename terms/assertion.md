@@ -2,19 +2,14 @@
 term: assertion
 slug: assertion
 manual_locked: false
-summary: Per NIST CSRC (FIPS 201-3), a verifiable statement from an IdP to an RP that
-  contains information about an end user. Assertions may also contain information
-  about the end user’s authentication event at the IdP.
+summary: A verifiable statement from an IdP to an RP that contains information about
+  an end user. Assertions may also contain information about the end user’s authentication
+  event at the IdP.
+summary_source: NIST CSRC (FIPS 201-3)
 aliases: []
 related_terms:
-- information
 - end-user
 - authentication-event
-- subscriber
-- identity
-- attribute
-- federation
-- address
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -57,11 +52,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/assertion
 
 ## Related Terms
-- [information](information.md)
 - [end-user](end-user.md)
 - [authentication-event](authentication-event.md)
-- [subscriber](subscriber.md)
-- [identity](identity.md)
-- [attribute](attribute.md)
-- [federation](federation.md)
-- [address](address.md)

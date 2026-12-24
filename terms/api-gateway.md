@@ -2,13 +2,13 @@
 term: API Gateway
 slug: api-gateway
 manual_locked: false
-summary: Per Huntress, an API (Application Programming Interface) gateway is software
-  that acts as a go-between for clients (like apps or users) and back-end services.
+summary: An API (Application Programming Interface) gateway is software that acts
+  as a go-between for clients (like apps or users) and back-end services.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - api
 - gateway
-- software
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -24,4 +24,3 @@ sources:
 ## Related Terms
 - [api](api.md)
 - [gateway](gateway.md)
-- [software](software.md)

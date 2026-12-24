@@ -2,23 +2,15 @@
 term: Information Assurance Component (IaC)
 slug: information-assurance-component-iac
 manual_locked: false
-summary: Per CISA, is built on core pillars and technical, administrative, and strategic
-  components that protect data and systems. Per NIST CSRC (NIST SP 800-172), the process
-  of managing and provisioning an organization’s IT infrastructure using machine-readable
-  configuration files, rather than employing physical hardware configuration or interactive
-  configuration tools.
+summary: Is built on core pillars and technical, administrative, and strategic components
+  that protect data and systems.
+summary_source: CISA Glossary
 aliases:
 - Information Assurance Component
 - IaC
 - Infrastructure as Code (IaC)
 - Infrastructure as Code
-related_terms:
-- process
-- provisioning
-- machine-readable
-- hardware
-- devops
-- console
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -45,11 +37,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-172)
 > "The process of managing and provisioning an organization’s IT infrastructure using machine-readable configuration files, rather than employing physical hardware configuration or interactive configuration tools."
 > Link: https://csrc.nist.gov/glossary/term/iac
-
-## Related Terms
-- [process](process.md)
-- [provisioning](provisioning.md)
-- [machine-readable](machine-readable.md)
-- [hardware](hardware.md)
-- [devops](devops.md)
-- [console](console.md)

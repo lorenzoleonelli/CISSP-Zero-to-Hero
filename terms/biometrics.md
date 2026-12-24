@@ -2,24 +2,10 @@
 term: Biometrics
 slug: biometrics
 manual_locked: false
-summary: Per SANS, biometrics use physical characteristics of the users to determine
-  access. Per NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4), automated recognition
-  of individuals based on their biological or behavioral characteristics. Biological
-  characteristics include but are not limited to fingerprints, palm prints, facial
-  features, iris and retina patterns, voice prints, and vein patterns. Behavioral
-  characteristics include keystroke cadence, the angle of holding a smartphone, screen
-  pressure, typing speed, mouse or mobile phone movements, and gyroscope position,
-  among others.
+summary: Biometrics use physical characteristics of the users to determine access.
+summary_source: SANS Glossary
 aliases: []
-related_terms:
-- access
-- key-transport-automated
-- individuals
-- features
-- identity
-- verify
-- applicant
-- information-technology
+related_terms: []
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -67,13 +53,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-2)
 > "Automated recognition of individuals based on their behavioral and biological characteristics. In this document, biometrics may be used to unlock authentication tokens and prevent repudiation of registration."
 > Link: https://csrc.nist.gov/glossary/term/biometrics
-
-## Related Terms
-- [access](access.md)
-- [key-transport-automated](key-transport-automated.md)
-- [individuals](individuals.md)
-- [features](features.md)
-- [identity](identity.md)
-- [verify](verify.md)
-- [applicant](applicant.md)
-- [information-technology](information-technology.md)

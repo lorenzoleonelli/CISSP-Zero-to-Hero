@@ -2,8 +2,8 @@
 term: direct prompt injection
 slug: direct-prompt-injection
 manual_locked: false
-summary: Per NIST CSRC (NIST AI 100-2e2025), a direct prompting attack in which the
-  attacker exploits prompt injection.
+summary: A direct prompting attack in which the attacker exploits prompt injection.
+summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
 - direct-prompting-attack

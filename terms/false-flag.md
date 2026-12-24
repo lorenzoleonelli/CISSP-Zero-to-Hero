@@ -2,12 +2,12 @@
 term: False Flag
 slug: false-flag
 manual_locked: false
-summary: Per Huntress, a false flag in cybersecurity is when bad actors launch an
-  attack but pretend to be someone else.
+summary: A false flag in cybersecurity is when bad actors launch an attack but pretend
+  to be someone else.
+summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - cybersecurity
-- attack
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -22,4 +22,3 @@ sources:
 
 ## Related Terms
 - [cybersecurity](cybersecurity.md)
-- [attack](attack.md)

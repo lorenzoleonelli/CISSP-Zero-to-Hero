@@ -2,31 +2,15 @@
 term: Border Gateway Protocol
 slug: border-gateway-protocol
 manual_locked: false
-summary: Per NIST CSRC (NIST TN 2060), the Border Gateway Protocol is a protocol designed
-  by the Internet Engineering Task Force (IETF) to exchange routing information between
-  autonomous systems.
+redirect_to: border-gateway-protocol-bgp
+summary: An inter-autonomous system routing protocol. BGP is used to exchange routing
+  information for the Internet and is the protocol used between Internet service providers
+  (ISP).
+summary_source: SANS Glossary
 aliases: []
 related_terms:
-- protocol
-- internet-engineering-task-force-ietf
-- information
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST TN 2060)
-  url: https://csrc.nist.gov/glossary/term/border_gateway_protocol
+- border-gateway-protocol-bgp
+review_status: redirect
 ---
 
-## Summary
-Per NIST CSRC (NIST TN 2060), the Border Gateway Protocol is a protocol designed by the Internet Engineering Task Force (IETF) to exchange routing information between autonomous systems.
-
-## Authoritative Sources
-### NIST CSRC — NIST CSRC (NIST TN 2060)
-> "The Border Gateway Protocol is a protocol designed by the Internet Engineering Task Force (IETF) to exchange routing information between autonomous systems."
-> Link: https://csrc.nist.gov/glossary/term/border_gateway_protocol
-
-## Related Terms
-- [protocol](protocol.md)
-- [internet-engineering-task-force-ietf](internet-engineering-task-force-ietf.md)
-- [information](information.md)
+This term is covered in [Border Gateway Protocol (BGP)](border-gateway-protocol-bgp.md).

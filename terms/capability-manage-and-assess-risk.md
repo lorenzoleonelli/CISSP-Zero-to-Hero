@@ -2,23 +2,19 @@
 term: Capability, Manage and Assess Risk
 slug: capability-manage-and-assess-risk
 manual_locked: false
-summary: 'Per NIST CSRC (NIST SP 800-12 Rev. 1, NIST SP 800-128, NIST SP 800-137,
-  NIST SP 800-161, NIST SP 800-30 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NISTIR
-  7621 Rev. 1), the program and supporting processes to manage information security
-  risk to organizational operations (including mission, functions, image, reputation),
+summary: 'The program and supporting processes to manage information security risk
+  to organizational operations (including mission, functions, image, reputation),
   organizational assets, individuals, other organizations, and the Nation, and includes:
-  (i) establishing the context for risk-related activities; (ii) assessing risk; (iii)
-  responding to risk once determined; and (iv) monitoring risk over time.'
-aliases: []
+  (i) establishing the context for risk-related activities; (ii) assessing risk…'
+summary_source: NIST CSRC (NIST SP 800-12 Rev. 1, NIST SP 800-128, NIST SP 800-137,
+  NIST SP 800-161, NIST SP 800-30 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NISTIR
+  7621 Rev. 1)
+aliases:
+- Risk (ISCM Capability)
+- Risk Management
 related_terms:
 - information-security-risk
 - mission
-- image
-- individuals
-- context
-- activities
-- monitoring
-- process
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -115,9 +111,3 @@ sources:
 ## Related Terms
 - [information-security-risk](information-security-risk.md)
 - [mission](mission.md)
-- [image](image.md)
-- [individuals](individuals.md)
-- [context](context.md)
-- [activities](activities.md)
-- [monitoring](monitoring.md)
-- [process](process.md)

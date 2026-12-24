@@ -2,19 +2,18 @@
 term: Inverse Cipher Operation/Inverse Transformation
 slug: inverse-cipher-operation-inverse-transformation
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-67 Rev. 2, NIST SP 800-67 Rev. 1), the block cipher
-  algorithm function that is the inverse of the forward cipher function. The term
-  “inverse cipher operation” is used for TDEA, while the term “inverse transformation”
-  is used for DEA.
+summary: The block cipher algorithm function that is the inverse of the forward cipher
+  function. The term “inverse cipher operation” is used for TDEA, while the term “inverse
+  transformation” is used for DEA.
+summary_source: NIST CSRC (NIST SP 800-67 Rev. 2, NIST SP 800-67 Rev. 1)
 aliases: []
 related_terms:
 - block-cipher-algorithm
-- communicate-p-function
-- inverse
 - forward-cipher-function
 - cipher
-- operation
 - inverse-transformation
+- tdea
+- data-encryption-algorithm
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -29,9 +28,8 @@ sources:
 
 ## Related Terms
 - [block-cipher-algorithm](block-cipher-algorithm.md)
-- [communicate-p-function](communicate-p-function.md)
-- [inverse](inverse.md)
 - [forward-cipher-function](forward-cipher-function.md)
 - [cipher](cipher.md)
-- [operation](operation.md)
 - [inverse-transformation](inverse-transformation.md)
+- [tdea](tdea.md)
+- [data-encryption-algorithm](data-encryption-algorithm.md)

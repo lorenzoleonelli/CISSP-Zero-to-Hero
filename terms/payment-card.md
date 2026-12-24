@@ -2,15 +2,15 @@
 term: payment card
 slug: payment-card
 manual_locked: false
-summary: Per IETF RFC 4949 (Normative / Defined term), /SET/ Collectively refers "to
-  credit cards, debit cards, charge cards, and bank cards issued by a financial institution
-  and which reflects a relationship between the cardholder and the financial institution."
-  [SET2].
+summary: /SET/ Collectively refers "to credit cards, debit cards, charge cards, and
+  bank cards issued by a financial institution and which reflects a relationship between
+  the cardholder and the financial institution." [SET2]
+summary_source: IETF RFC 4949 (Normative / Defined term)
 aliases: []
 related_terms:
 - financial-institution
-- relationship
 - cardholder
+- fortezza-trademark
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,5 +25,5 @@ sources:
 
 ## Related Terms
 - [financial-institution](financial-institution.md)
-- [relationship](relationship.md)
 - [cardholder](cardholder.md)
+- [fortezza-trademark](fortezza-trademark.md)

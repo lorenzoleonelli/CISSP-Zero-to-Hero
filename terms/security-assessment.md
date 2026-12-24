@@ -2,21 +2,18 @@
 term: security assessment
 slug: security-assessment
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, NIST SP 800-137, NIST SP 800-37 Rev. 1),
-  the testing and/or evaluation of the management, operational, and technical security
-  controls in an information system to determine the extent to which the controls
-  are implemented correctly, operating as intended, and producing the desired outcome
-  with respect to meeting the security requirements for the system.
-aliases: []
+summary: The testing and/or evaluation of the management, operational, and technical
+  security controls in an information system to determine the extent to which the
+  controls are implemented correctly, operating as intended, and producing the desired
+  outcome with respect to meeting the security requirements for the system.
+summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-137, NIST SP 800-37 Rev. 1)
+aliases:
+- security control assessment
 related_terms:
-- testing
+- security-control-assessment
 - evaluation
 - technical-security
-- controls
 - information-system
-- outcome
-- negative-control-security
-- backup
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -76,11 +73,7 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/security_assessment
 
 ## Related Terms
-- [testing](testing.md)
+- [security-control-assessment](security-control-assessment.md)
 - [evaluation](evaluation.md)
 - [technical-security](technical-security.md)
-- [controls](controls.md)
 - [information-system](information-system.md)
-- [outcome](outcome.md)
-- [negative-control-security](negative-control-security.md)
-- [backup](backup.md)

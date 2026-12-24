@@ -2,10 +2,10 @@
 term: cSHAKE
 slug: cshake
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-185), the customizable SHAKE function.
+summary: The customizable SHAKE function.
+summary_source: NIST CSRC (NIST SP 800-185)
 aliases: []
-related_terms:
-- communicate-p-function
+related_terms: []
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -17,6 +17,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-185)
 > "The customizable SHAKE function."
 > Link: https://csrc.nist.gov/glossary/term/cshake
-
-## Related Terms
-- [communicate-p-function](communicate-p-function.md)

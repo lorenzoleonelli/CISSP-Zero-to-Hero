@@ -2,20 +2,21 @@
 term: Air Traffic Organization
 slug: air-traffic-organization
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-79-2), authorization to Operate; One of three
-  possible decisions concerning an issuer made by a Designated Authorizing Official
-  after all assessment activities have been performed stating that the issuer is authorized
-  to perform specific PIV Card and/or Derived Credential issuance services.
-aliases: []
+summary: Authorization to Operate; One of three possible decisions concerning an issuer
+  made by a Designated Authorizing Official after all assessment activities have been
+  performed stating that the issuer is authorized to perform specific PIV Card and/or
+  Derived Credential issuance services.
+summary_source: NIST CSRC (NIST SP 800-79-2)
+aliases:
+- ATO
 related_terms:
-- authorization
+- approval-to-operate
 - issuer
+- ao
 - assessment-activities
-- authorized
-- specific
 - piv-card
 - credential
-- issuance
+- derived-personal-identity-verification-piv
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -29,11 +30,10 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/air_traffic_organization
 
 ## Related Terms
-- [authorization](authorization.md)
+- [approval-to-operate](approval-to-operate.md)
 - [issuer](issuer.md)
+- [ao](ao.md)
 - [assessment-activities](assessment-activities.md)
-- [authorized](authorized.md)
-- [specific](specific.md)
 - [piv-card](piv-card.md)
 - [credential](credential.md)
-- [issuance](issuance.md)
+- [derived-personal-identity-verification-piv](derived-personal-identity-verification-piv.md)

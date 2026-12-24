@@ -2,16 +2,13 @@
 term: Entity registration
 slug: entity-registration
 manual_locked: false
-summary: Per NIST CSRC (NIST SP 800-57 Part 1 Rev. 5), a function in the lifecycle
-  of a cryptographic key; a process whereby an entity becomes a member of a security
-  domain.
+summary: A function in the lifecycle of a cryptographic key; a process whereby an
+  entity becomes a member of a security domain.
+summary_source: NIST CSRC (NIST SP 800-57 Part 1 Rev. 5)
 aliases: []
 related_terms:
-- communicate-p-function
 - cryptographic-key
-- process
-- entity
-- security-domain
+- domain
 review_status: sourced_draft
 review_reasons: []
 sources:
@@ -25,8 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/entity_registration
 
 ## Related Terms
-- [communicate-p-function](communicate-p-function.md)
 - [cryptographic-key](cryptographic-key.md)
-- [process](process.md)
-- [entity](entity.md)
-- [security-domain](security-domain.md)
+- [domain](domain.md)

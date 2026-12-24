@@ -2,15 +2,14 @@
 term: privilege certificate manager (PCM)
 slug: privilege-certificate-manager-pcm
 manual_locked: false
-summary: Per NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022), the key management entity
-  (KME) authorized to create the privilege certificate for another KME.
+summary: The key management entity (KME) authorized to create the privilege certificate
+  for another KME.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases:
 - privilege certificate manager
 - PCM
 related_terms:
 - key-management
-- entity
-- authorized
 - privilege
 - certificate
 review_status: sourced_draft
@@ -27,7 +26,5 @@ sources:
 
 ## Related Terms
 - [key-management](key-management.md)
-- [entity](entity.md)
-- [authorized](authorized.md)
 - [privilege](privilege.md)
 - [certificate](certificate.md)

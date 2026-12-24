@@ -2,22 +2,16 @@
 term: personal identifying information / personally identifiable information (PII)
 slug: personal-identifying-information-personally-identifiable-information-pii
 manual_locked: false
-summary: Per CISA, the information that permits the identity of an individual to be
-  directly or indirectly inferred.
+summary: The information that permits the identity of an individual to be directly
+  or indirectly inferred.
+summary_source: CISA Glossary
 aliases:
 - personal identifying information / personally identifiable information
 - PII
+- personally identifiable information
 - Personally Identifiable Information (PII)
-- Personally Identifiable Information
 related_terms:
-- information
 - identity
-- individual
-- specific
-- negative-control-security
-- biometric
-- records
-- identifying-information
 review_status: needs_review
 review_reasons:
 - multiple_source_definitions
@@ -75,11 +69,4 @@ sources:
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [information](information.md)
 - [identity](identity.md)
-- [individual](individual.md)
-- [specific](specific.md)
-- [negative-control-security](negative-control-security.md)
-- [biometric](biometric.md)
-- [records](records.md)
-- [identifying-information](identifying-information.md)
