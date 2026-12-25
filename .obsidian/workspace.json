@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DOMAIN5 - Identity and Access Management (IAM)/5.6 Implement authentication and authorization systems.md",
+                "file": "SUMMARY.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "5.6 Implement authentication and authorization systems"
+              "title": "SUMMARY"
             }
           }
         ]
@@ -175,7 +175,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "DOMAIN5 - Identity and Access Management (IAM)/5.6 Implement authentication and authorization systems.md",
+                "file": "SUMMARY.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -206,8 +206,13 @@
   },
   "active": "33aa46571113e0c5",
   "lastOpenFiles": [
-    "DOMAIN5 - Identity and Access Management (IAM)/5.1 Manage Physical and logical access to assets.md",
+    "DOMAIN5 - Identity and Access Management (IAM)/5.L.1 Hunt the Forgotten Accounts.md",
+    "DOMAIN5 - Identity and Access Management (IAM)/5.D.2 Recap of NIST Special Publication (SP) 800-63B-4, Digital Identity Guidelines - Authentication and Authenticator Management.md",
+    "DOMAIN4 - Communication and Network Security/4.L.2 Understanding NetFlow, SNMP, and Syslog.md",
+    "DOMAIN4 - Communication and Network Security/4.L.1 First Steps with Wireshark.md",
+    "DOMAIN5 - Identity and Access Management (IAM)/5.D.1 FIDO and FIDO2 - Revolutionizing Authentication.md",
     "DOMAIN5 - Identity and Access Management (IAM)/5.6 Implement authentication and authorization systems.md",
+    "DOMAIN5 - Identity and Access Management (IAM)/5.1 Manage Physical and logical access to assets.md",
     "DOMAIN5 - Identity and Access Management (IAM)/5.5 Manage the identity and access provisioning lifecycle.md",
     "DOMAIN5 - Identity and Access Management (IAM)/5.4 Implement and manage authorization mechanisms.md",
     "DOMAIN5 - Identity and Access Management (IAM)/5.3 Federated identity with a third-party service.md",
@@ -227,12 +232,7 @@
     "DOMAIN3 - Security Architecture and Engineering/3.1 Research, implement, and manage engineering processes using secure design principles.md",
     "terms/access-management.md",
     "DOMAIN4 - Communication and Network Security/4.1 Apply secure design principles in network architectures.md",
-    "DOMAIN1 - Security Governance and Risk Management/1.2 Understand and apply security concepts.md",
-    "terms/information-security-infosec.md",
-    "terms/lifecycle-management.md",
     "scripts/output/backups/20261224_094229/manifest.json",
-    "scripts/output/backups/20261224_094229/blobs/3e6ac87362d58fe6.md",
-    "scripts/output/backups/20261224_094229/blobs/94fde085da9856a8.md",
     "scripts/output/backups/20261224_094229/blobs",
     "scripts/output/backups/20261224_094229",
     "scripts/__pycache__/link_kb_terms.cpython-314.pyc",
