@@ -268,7 +268,7 @@ A measure of confidence in the claimed identity of a user, often used in authent
 
 <details> <summary>Show answer</summary>
 
-A mechanism that reduces user privileges after authentication, limiting access to sensitive resources unless re-authenticated.
+Lowering a session’s privileges or assurance level, for example when an elevated task ends, so that sensitive actions need re-authentication.
 
 </details>
 
