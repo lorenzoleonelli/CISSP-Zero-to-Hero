@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DOMAIN6 - Security Assessment and Testing/6.3 Collect security process data (e.g., technical and administrative).md",
+                "file": "SUMMARY.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "6.3 Collect security process data (e.g., technical and administrative)"
+              "title": "SUMMARY"
             }
           }
         ]
@@ -175,7 +175,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "DOMAIN6 - Security Assessment and Testing/6.3 Collect security process data (e.g., technical and administrative).md",
+                "file": "SUMMARY.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -206,9 +206,13 @@
   },
   "active": "33aa46571113e0c5",
   "lastOpenFiles": [
+    "DOMAIN6 - Security Assessment and Testing/6.5 Conduct or facilitate security audits.md",
+    "DOMAIN6 - Security Assessment and Testing/6.6 Red Teaming and Continuous Security Testing for AI Systems.md",
+    "DOMAIN6 - Security Assessment and Testing/6.4 Analyze test output and generate report.md",
+    "DOMAIN6 - Security Assessment and Testing/6.3 Collect security process data (e.g., technical and administrative).md",
+    "terms/mean-time-to-respond-mttr.md",
     "DOMAIN6 - Security Assessment and Testing/6.2 Conduct security controls testing.md",
     "DOMAIN6 - Security Assessment and Testing/6.1 Design and validate assessment, test, and audit strategy.md",
-    "DOMAIN6 - Security Assessment and Testing/6.3 Collect security process data (e.g., technical and administrative).md",
     "DOMAIN5 - Identity and Access Management (IAM)/5.1 Manage Physical and logical access to assets.md",
     "DOMAIN5 - Identity and Access Management (IAM)/5.L.1 Hunt the Forgotten Accounts.md",
     "SUMMARY.md",
@@ -228,10 +232,6 @@
     "terms/strong-authentication.md",
     "DOMAIN2 - Asset Security/2.6 Determine data security controls and compliance requirements.md",
     "DOMAIN2 - Asset Security/2.5 Ensure appropriate asset retention.md",
-    "DOMAIN2 - Asset Security/2.4 Manage Data Lifecycle.md",
-    "DOMAIN2 - Asset Security/2.3 Provision information and assets securely.md",
-    "DOMAIN2 - Asset Security/2.2 Establish information and asset handling requirements.md",
-    "DOMAIN2 - Asset Security/2.1 Identify and classify information and assets.md",
     "scripts/output/backups/20261224_094229/manifest.json",
     "scripts/output/backups/20261224_094229/blobs",
     "scripts/output/backups/20261224_094229",
