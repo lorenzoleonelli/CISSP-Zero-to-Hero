@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DOMAIN5 - Identity and Access Management (IAM)/5.L.1 Hunt the Forgotten Accounts.md",
+                "file": "DOMAIN6 - Security Assessment and Testing/6.2 Conduct security controls testing.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "5.L.1 Hunt the Forgotten Accounts"
+              "title": "6.2 Conduct security controls testing"
             }
           }
         ]
@@ -175,7 +175,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "DOMAIN5 - Identity and Access Management (IAM)/5.L.1 Hunt the Forgotten Accounts.md",
+                "file": "DOMAIN6 - Security Assessment and Testing/6.2 Conduct security controls testing.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -206,14 +206,16 @@
   },
   "active": "33aa46571113e0c5",
   "lastOpenFiles": [
-    "SUMMARY.md",
+    "DOMAIN6 - Security Assessment and Testing/6.1 Design and validate assessment, test, and audit strategy.md",
+    "DOMAIN6 - Security Assessment and Testing/6.2 Conduct security controls testing.md",
+    "DOMAIN5 - Identity and Access Management (IAM)/5.1 Manage Physical and logical access to assets.md",
     "DOMAIN5 - Identity and Access Management (IAM)/5.L.1 Hunt the Forgotten Accounts.md",
+    "SUMMARY.md",
     "DOMAIN5 - Identity and Access Management (IAM)/5.D.2 Recap of NIST Special Publication (SP) 800-63B-4, Digital Identity Guidelines - Authentication and Authenticator Management.md",
     "DOMAIN4 - Communication and Network Security/4.L.2 Understanding NetFlow, SNMP, and Syslog.md",
     "DOMAIN4 - Communication and Network Security/4.L.1 First Steps with Wireshark.md",
     "DOMAIN5 - Identity and Access Management (IAM)/5.D.1 FIDO and FIDO2 - Revolutionizing Authentication.md",
     "DOMAIN5 - Identity and Access Management (IAM)/5.6 Implement authentication and authorization systems.md",
-    "DOMAIN5 - Identity and Access Management (IAM)/5.1 Manage Physical and logical access to assets.md",
     "DOMAIN5 - Identity and Access Management (IAM)/5.5 Manage the identity and access provisioning lifecycle.md",
     "DOMAIN5 - Identity and Access Management (IAM)/5.4 Implement and manage authorization mechanisms.md",
     "DOMAIN5 - Identity and Access Management (IAM)/5.3 Federated identity with a third-party service.md",
@@ -230,8 +232,6 @@
     "DOMAIN2 - Asset Security/2.2 Establish information and asset handling requirements.md",
     "DOMAIN2 - Asset Security/2.1 Identify and classify information and assets.md",
     "DOMAIN3 - Security Architecture and Engineering/3.1 Research, implement, and manage engineering processes using secure design principles.md",
-    "terms/access-management.md",
-    "DOMAIN4 - Communication and Network Security/4.1 Apply secure design principles in network architectures.md",
     "scripts/output/backups/20261224_094229/manifest.json",
     "scripts/output/backups/20261224_094229/blobs",
     "scripts/output/backups/20261224_094229",
