@@ -376,7 +376,7 @@ Self-Encrypting Drive (SED)
 
 </details>
 
-48. The level of harm that could result if an asset is compromised.
+48. The level of harm that could result if information is disclosed without authorization.
 
 <details> <summary>Show answer</summary>
 
@@ -472,11 +472,11 @@ The **Legal Hold always overrides** the retention schedule; automated deletion m
 
 </details>
 
-60. What are the eight stages of the Electronic Discovery Reference Model (EDRM) in order?
+60. What are the nine stages of the Electronic Discovery Reference Model (EDRM) in order?
 
 <details> <summary>Show answer</summary>
 
-Identification $\rightarrow$ Preservation $\rightarrow$ Collection $\rightarrow$ Processing $\rightarrow$ Review $\rightarrow$ Analysis $\rightarrow$ Production $\rightarrow$ Presentation.
+Information governance $\rightarrow$ Identification $\rightarrow$ Preservation $\rightarrow$ Collection $\rightarrow$ Processing $\rightarrow$ Review $\rightarrow$ Analysis $\rightarrow$ Production $\rightarrow$ Presentation.
 
 </details>
 
@@ -488,11 +488,11 @@ The unused space remaining inside an allocated disk cluster after a file is writ
 
 </details>
 
-62. What is the difference between Data Localization (Residency) and [Data Sovereignty](../terms/data-sovereignty.md)?
+62. What is the difference between Data Residency, Data Localization and Data Sovereignty?
 
 <details> <summary>Show answer</summary>
 
-**Data Localization** mandates storing/processing data physically within a country's borders; **Data Sovereignty** means data is subject to the laws of the nation where it is collected or governs citizens, regardless of storage location.
+**Residency** is where data is stored; **Localization** is a legal duty to store or process it inside a country; **Sovereignty** is which jurisdiction's laws apply to it, which may reach beyond the storage location.
 
 </details>
 
