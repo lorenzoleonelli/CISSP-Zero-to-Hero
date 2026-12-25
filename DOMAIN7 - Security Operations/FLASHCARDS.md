@@ -72,11 +72,11 @@ An IRP defines how to identify, contain, eradicate, and recover from cybersecuri
 
 </details>
 
-10. What is the first step in the [incident response](../terms/incident-response.md) process?
+10. What is the first step of the CISSP incident management process?
 
 <details> <summary>Show answer</summary>
 
-Preparation — ensuring teams, tools, and procedures are ready before an incident occurs.
+**Detection**. Preparation (plan, team, tools, training) comes before it; NIST SP 800-61 Rev. 2 listed preparation as its first phase.
 
 </details>
 
@@ -196,7 +196,7 @@ Data that is lost when power is removed, such as [RAM](../terms/random-access-me
 
 <details> <summary>Show answer</summary>
 
-A guideline for collecting evidence from most volatile (RAM) to least volatile (archives).
+A guideline for collecting evidence from most volatile (CPU registers and cache, then RAM) to least volatile (archives).
 
 </details>
 
