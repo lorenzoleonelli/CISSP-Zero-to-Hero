@@ -208,7 +208,7 @@ Cryptographic Life Cycle
 
 </details>
 
-27. An encryption method that uses a public-private key pair, which solves key distribution and enables digital signatures.
+27. An encryption method that uses a public-private key pair, which solves [key distribution](../terms/key-distribution.md) and enables [digital signatures](../terms/digital-signature.md).
 
 <details> <summary>Show answer</summary>
 
@@ -224,7 +224,7 @@ Cryptographic Life Cycle
 
 </details>
 
-29. A cryptographic approach that leverages quantum mechanics to enhance security and [key distribution](../terms/key-distribution.md).
+29. A cryptographic approach that leverages quantum mechanics to enhance security and key distribution.
 
 <details> <summary>Show answer</summary>
 
@@ -248,7 +248,7 @@ Cryptographic Life Cycle
 
 </details>
 
-32. An attack where the attacker has only ciphertext, with no known plaintext and no key.
+32. An attack where the attacker has only [ciphertext](../terms/ciphertext.md), with no known [plaintext](../terms/plaintext.md) and no key.
 
 <details> <summary>Show answer</summary>
 
@@ -256,7 +256,7 @@ Cryptographic Life Cycle
 
 </details>
 
-33. An attack where the attacker has both plaintext and [ciphertext](../terms/ciphertext.md) pairs to analyze and deduce encryption methods.
+33. An attack where the attacker has both plaintext and ciphertext pairs to analyze and deduce encryption methods.
 
 <details> <summary>Show answer</summary>
 

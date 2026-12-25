@@ -72,11 +72,11 @@ An IRP defines how to identify, contain, eradicate, and recover from cybersecuri
 
 </details>
 
-10. What is the first step of the CISSP incident management process?
+10. What is the first step of the CISSP [incident management](../terms/incident-management.md) process?
 
 <details> <summary>Show answer</summary>
 
-**Detection**. Preparation (plan, team, tools, training) comes before it; NIST SP 800-61 Rev. 2 listed preparation as its first phase.
+**Detection**. Preparation (plan, team, tools, training) comes before it; [NIST](../terms/national-institute-of-standards-and-technology-nist.md) SP 800-61 Rev. 2 listed preparation as its first phase.
 
 </details>
 
@@ -88,7 +88,7 @@ Any event that compromises or threatens the confidentiality, integrity, or avail
 
 </details>
 
-12. What is the purpose of detection and analysis in incident response?
+12. What is the purpose of detection and analysis in [incident response](../terms/incident-response.md)?
 
 <details> <summary>Show answer</summary>
 

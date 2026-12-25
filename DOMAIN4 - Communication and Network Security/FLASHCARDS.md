@@ -40,7 +40,7 @@ Firewall
 
 </details>
 
-6. An inline system that inspects traffic for attack patterns or anomalies and blocks them as they happen.
+6. An inline system that inspects traffic for [attack patterns](../terms/attack-pattern.md) or anomalies and blocks them as they happen.
 
 <details> <summary>Show answer</summary>
 
@@ -88,7 +88,7 @@ IPsec
 
 </details>
 
-12. A logical grouping of switch ports that forms a separate layer 2 broadcast domain on shared hardware.
+12. A logical grouping of switch ports that forms a separate layer 2 [broadcast](../terms/broadcast.md) domain on shared hardware.
 
 <details> <summary>Show answer</summary>
 
@@ -264,7 +264,7 @@ Detective control
 
 </details>
 
-34. The interim wireless security standard that replaced WEP, using TKIP (WPA2 then brought AES).
+34. The interim wireless security standard that replaced [WEP](../terms/wired-equivalent-privacy-wep.md), using TKIP (WPA2 then brought [AES](../terms/advanced-encryption-standard-aes.md)).
 
 <details> <summary>Show answer</summary>
 

@@ -488,7 +488,7 @@ The unused space remaining inside an allocated disk cluster after a file is writ
 
 </details>
 
-62. What is the difference between Data Residency, Data Localization and Data Sovereignty?
+62. What is the difference between Data Residency, Data Localization and [Data Sovereignty](../terms/data-sovereignty.md)?
 
 <details> <summary>Show answer</summary>
 
