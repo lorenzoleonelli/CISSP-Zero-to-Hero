@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DOMAIN8 - Software Development Security/8.2 Identify and apply security controls in software development ecosystems.md",
+                "file": "DOMAIN8 - Software Development Security/8.4 Assess security impact of acquired software.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "8.2 Identify and apply security controls in software development ecosystems"
+              "title": "8.4 Assess security impact of acquired software"
             }
           }
         ]
@@ -175,7 +175,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "DOMAIN8 - Software Development Security/8.2 Identify and apply security controls in software development ecosystems.md",
+                "file": "DOMAIN8 - Software Development Security/8.4 Assess security impact of acquired software.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -206,6 +206,8 @@
   },
   "active": "33aa46571113e0c5",
   "lastOpenFiles": [
+    "DOMAIN8 - Software Development Security/8.3 Assess the effectiveness of software security.md",
+    "DOMAIN8 - Software Development Security/8.2 Identify and apply security controls in software development ecosystems.md",
     "DOMAIN8 - Software Development Security/8.1 Understand and integrate security in the Software Development Life Cycle (SDLC).md",
     "terms/acceptable.md",
     "terms/abstraction.md",
@@ -216,8 +218,6 @@
     "terms/aba-guidelines.md",
     "DOMAIN8 - Software Development Security/8.5 Define and apply secure coding guidelines and standards.md",
     "DOMAIN8 - Software Development Security/8.4 Assess security impact of acquired software.md",
-    "DOMAIN8 - Software Development Security/8.3 Assess the effectiveness of software security.md",
-    "DOMAIN8 - Software Development Security/8.2 Identify and apply security controls in software development ecosystems.md",
     "DOMAIN7 - Security Operations/7.L.1Find a Brute-Force Attack in Windows Event Logs.md",
     "DOMAIN7 - Security Operations/7.D.1 Incident Response Models.md",
     "DOMAIN7 - Security Operations/7.15 Address personnel safety and security concerns.md",
