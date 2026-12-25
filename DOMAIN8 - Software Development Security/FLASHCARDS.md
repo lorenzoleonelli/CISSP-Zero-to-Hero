@@ -180,7 +180,7 @@ It dictates that a process or application should run with only the minimum acces
 
 <details> <summary>Show answer</summary>
 
-A "Fail-Secure" system denies access or service upon failure (e.g., a firewall blocking all traffic). A "Fail-Open" system permits access upon failure (e.g., a door unlocking during a fire).
+A "Fail-Secure" system denies access or service upon failure (e.g., a firewall blocking all traffic). A "Fail-Open" system permits access upon failure (e.g., a door unlocking during a fire, which physical security calls fail-safe).
 
 </details>
 
