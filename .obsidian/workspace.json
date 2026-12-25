@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DOMAIN1 - Security Governance and Risk Management/1.8 Contribute to and enforce personnel security policies and procedures.md",
+                "file": "README.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "1.8 Contribute to and enforce personnel security policies and procedures"
+              "title": "README"
             }
           }
         ]
@@ -175,7 +175,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "DOMAIN1 - Security Governance and Risk Management/1.8 Contribute to and enforce personnel security policies and procedures.md",
+                "file": "README.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -206,6 +206,7 @@
   },
   "active": "33aa46571113e0c5",
   "lastOpenFiles": [
+    "DOMAIN1 - Security Governance and Risk Management/1.8 Contribute to and enforce personnel security policies and procedures.md",
     "DOMAIN5 - Identity and Access Management (IAM)/sed5LE52I",
     "DOMAIN2 - Asset Security/sedmaBd0a",
     "DOMAIN1 - Security Governance and Risk Management/sed5sSzu5",
@@ -241,7 +242,6 @@
     "terms/security-operations.md",
     "terms/security-information-and-event-management-software.md",
     "scripts/output/personal_glossary.before-review.txt",
-    "DOMAIN7 - Security Operations/sedmsSMVG",
     "Images/SIEM.jpg",
     "Images/Screenshot 2026-02-06 184352.png",
     "Images/personnel_security.png",

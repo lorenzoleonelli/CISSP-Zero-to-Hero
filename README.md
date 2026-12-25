@@ -20,7 +20,7 @@
 Looking to test your managerial mindset under realistic exam conditions? 
 While this repository serves as your comprehensive study guide and core knowledge base, you can test your knowledge on **[TheInfoSecVault.com](https://www.theinfosecvault.com)**—the interactive simulator built for this curriculum. 
 
-* **1,300+ Scenario-Based Questions:** Built specifically to mirror the 2027 ([ISC](terms/international-information-systems-security-certification-consortium-isc.md))² Computerized Adaptive Testing (CAT) exam logic. 
+* **1,500+ Scenario-Based Questions:** Built specifically to mirror the 2027 ([ISC](terms/international-information-systems-security-certification-consortium-isc.md))² Computerized Adaptive Testing (CAT) exam logic. 
 * **Analytics:** Automatically track your domain accuracy and pinpoint exactly where to focus your study time. 
 * **100% Free & Open Access:** Designed to complement this repository with zero paywalls. 👉 **[Launch TheInfoSecVault](https://www.theinfosecvault.com)**
 
