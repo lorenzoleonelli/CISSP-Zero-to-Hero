@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DOMAIN5 - Identity and Access Management (IAM)/5.1 Manage Physical and logical access to assets.md",
+                "file": "DOMAIN7 - Security Operations/7.2 Conduct logging and monitoring activities.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "5.1 Manage Physical and logical access to assets"
+              "title": "7.2 Conduct logging and monitoring activities"
             }
           }
         ]
@@ -175,7 +175,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "DOMAIN5 - Identity and Access Management (IAM)/5.1 Manage Physical and logical access to assets.md",
+                "file": "DOMAIN7 - Security Operations/7.2 Conduct logging and monitoring activities.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -206,6 +206,17 @@
   },
   "active": "33aa46571113e0c5",
   "lastOpenFiles": [
+    "DOMAIN7 - Security Operations/7.1 Understand and comply with investigations.md",
+    "DOMAIN7 - Security Operations/7.2 Conduct logging and monitoring activities.md",
+    "DOMAIN6 - Security Assessment and Testing/6.D.2 The Hidden Diary of Hackers - Understanding CVEs.md",
+    "DOMAIN6 - Security Assessment and Testing/6.D.1 ISO 19011 - The Unsung Hero of InfoSec Audits.md",
+    "DOMAIN5 - Identity and Access Management (IAM)/5.1 Manage Physical and logical access to assets.md",
+    "DOMAIN5 - Identity and Access Management (IAM)/5.2 Design identification and authentication strategy (e.g. people, devices and services).md",
+    "DOMAIN5 - Identity and Access Management (IAM)/5.L.1 Hunt the Forgotten Accounts.md",
+    "DOMAIN5 - Identity and Access Management (IAM)/5.6 Implement authentication and authorization systems.md",
+    "DOMAIN6 - Security Assessment and Testing/6.6 Red Teaming and Continuous Security Testing for AI Systems.md",
+    "DOMAIN5 - Identity and Access Management (IAM)/5.D.2 Recap of NIST Special Publication (SP) 800-63B-4, Digital Identity Guidelines - Authentication and Authenticator Management.md",
+    "DOMAIN5 - Identity and Access Management (IAM)/5.6 Implement authentication systems.md",
     "DOMAIN6 - Security Assessment and Testing/6.5 Conduct or facilitate security audits.md",
     "DOMAIN6 - Security Assessment and Testing/6.4 Analyze test output and generate report.md",
     "DOMAIN6 - Security Assessment and Testing/6.3 Collect security process data (e.g., technical and administrative).md",
@@ -213,25 +224,14 @@
     "terms/indirect-prompt-injection.md",
     "DOMAIN6 - Security Assessment and Testing/6.1 Design and validate assessment, test, and audit strategy.md",
     "SUMMARY.md",
-    "DOMAIN6 - Security Assessment and Testing/6.6 Red Teaming and Continuous Security Testing for AI Systems.md",
     "terms/mean-time-to-respond-mttr.md",
-    "DOMAIN5 - Identity and Access Management (IAM)/5.1 Manage Physical and logical access to assets.md",
-    "DOMAIN5 - Identity and Access Management (IAM)/5.L.1 Hunt the Forgotten Accounts.md",
-    "DOMAIN5 - Identity and Access Management (IAM)/5.D.2 Recap of NIST Special Publication (SP) 800-63B-4, Digital Identity Guidelines - Authentication and Authenticator Management.md",
     "DOMAIN4 - Communication and Network Security/4.L.2 Understanding NetFlow, SNMP, and Syslog.md",
     "DOMAIN4 - Communication and Network Security/4.L.1 First Steps with Wireshark.md",
     "DOMAIN5 - Identity and Access Management (IAM)/5.D.1 FIDO and FIDO2 - Revolutionizing Authentication.md",
-    "DOMAIN5 - Identity and Access Management (IAM)/5.6 Implement authentication and authorization systems.md",
     "DOMAIN5 - Identity and Access Management (IAM)/5.5 Manage the identity and access provisioning lifecycle.md",
     "DOMAIN5 - Identity and Access Management (IAM)/5.4 Implement and manage authorization mechanisms.md",
     "DOMAIN5 - Identity and Access Management (IAM)/5.3 Federated identity with a third-party service.md",
-    "DOMAIN5 - Identity and Access Management (IAM)/5.2 Design identification and authentication strategy (e.g. people, devices and services).md",
     "README.md",
-    "DOMAIN1 - Security Governance and Risk Management/1.1 Understand, adhere to, and promote professional ethics.md",
-    "terms/human-resources-hr.md",
-    "terms/core-attributes.md",
-    "terms/strong-authentication.md",
-    "DOMAIN2 - Asset Security/2.6 Determine data security controls and compliance requirements.md",
     "scripts/output/backups/20261224_094229/manifest.json",
     "scripts/output/backups/20261224_094229/blobs",
     "scripts/output/backups/20261224_094229",
