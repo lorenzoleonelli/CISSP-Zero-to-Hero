@@ -92,7 +92,7 @@ Misuse case testing **simulates malicious actions or unintended use** of a syste
 
 <details> <summary>Show answer</summary>
 
-Coverage analysis evaluates **how well security tests cover the system**, ensuring that all potential [attack vectors](../terms/attack-vector.md) and vulnerabilities are assessed.
+Coverage analysis measures **how much was actually tested** (code, requirements, systems or controls), showing what remains untested.
 
 </details>
 
@@ -104,11 +104,11 @@ Interface testing evaluates **interactions between systems or components**—suc
 
 </details>
 
-14. What is a breach attack simulation?
+14. What is breach and attack simulation (BAS)?
 
 <details> <summary>Show answer</summary>
 
-A breach attack simulation **mimics real-world attacks** to assess how well a system or organization can detect, respond, and recover from [cyber threats](../terms/cyberthreats.md).
+BAS tools **run known attack techniques automatically and repeatedly** to check whether defenses block and detect them.
 
 </details>
 
@@ -172,7 +172,7 @@ Training and awareness programs **educate employees** about security risks, poli
 
 <details> <summary>Show answer</summary>
 
-DR focuses on **restoring systems and data** after an incident, while BC ensures that **critical business functions continue** without disruption during and after disasters.
+DR focuses on **restoring systems and data** after a disruption, while BC keeps **critical business functions running** during and after it.
 
 </details>
 
@@ -188,7 +188,7 @@ Remediation involves **implementing corrective actions** to resolve identified v
 
 <details> <summary>Show answer</summary>
 
-Exception handling involves **identifying, documenting, and responding** to deviations from expected security behaviors or policies, mitigating any adverse impact.
+An exception **documents a requirement that cannot be met**, with justification, compensating controls, an approver and an expiry date.
 
 </details>
 
