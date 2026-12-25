@@ -1,4 +1,4 @@
-## Flashcards ##
+# Flashcards ##
 
 1. What is the primary focus of internal assessments in [security audits](../terms/security-audit.md)?
 

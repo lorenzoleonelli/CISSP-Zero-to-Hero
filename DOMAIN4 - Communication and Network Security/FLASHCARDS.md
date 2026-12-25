@@ -1,4 +1,4 @@
-## Flashcards ##
+# Flashcards ##
 
 1. A network security architecture that segments internal networks into zones and monitors traffic moving between them to detect and prevent [lateral movement](../terms/lateral-movement.md) of threats.
 

@@ -1,4 +1,4 @@
-## Flashcards ##
+# Flashcards ##
 
 1. A [security model](../terms/security-model.md) where access is never automatically trusted and must always be verified.
 

@@ -1,4 +1,4 @@
-## Flashcards ##
+# Flashcards ##
 
 1. Controls that serve as mechanisms to revert a system to its original state before an unwanted activity occurred, thereby restoring normal operations and mitigating the impact of the incident
 

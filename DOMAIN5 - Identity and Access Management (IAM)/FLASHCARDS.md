@@ -1,4 +1,4 @@
-## Flashcards ##
+# Flashcards ##
 
 1. The purpose of [Identity and Access Management](../terms/identity-and-access-management.md) (IAM) in cybersecurity.
 

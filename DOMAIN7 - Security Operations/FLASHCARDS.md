@@ -1,4 +1,4 @@
-## Flashcards ##
+# Flashcards ##
 
 1. What is the main goal of [security operations](../terms/security-operations.md)?
 

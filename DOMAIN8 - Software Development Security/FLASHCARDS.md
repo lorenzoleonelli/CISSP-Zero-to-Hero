@@ -1,4 +1,4 @@
-## Flashcards ##
+# Flashcards ##
 
 1. What is the [Software Development Life Cycle](../terms/software-development-life-cycle.md) (SDLC)?
 
