@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "source": "https://github.com/lorenzoleonelli/CISSP-Zero-to-Hero",
-  "generated_at": "2026-12-25T17:18:49+00:00",
+  "generated_at": "2026-12-25T17:47:08+00:00",
   "totals": {
     "domains": 8,
     "objectives": 62,
     "subtopics": 326,
-    "words": 139984,
+    "words": 140210,
     "flashcards": 359,
     "kb_questions": 478,
     "terms": 6310
@@ -18,7 +18,7 @@
       "folder": "DOMAIN1 - Security Governance and Risk Management",
       "objective_count": 12,
       "subtopic_count": 44,
-      "word_count": 18118,
+      "word_count": 18189,
       "flashcard_count": 20,
       "objectives": [
         {
@@ -478,13 +478,13 @@
           "id": "1.4",
           "file": "DOMAIN1 - Security Governance and Risk Management/1.4 Understand legal,regulatory,compliance issues that pertain to infosec in a holistic context.md",
           "title": "Understand legal,regulatory,compliance issues that pertain to infosec in a holistic context",
-          "hash": "2342a6b0fe47",
-          "words": 2540,
+          "hash": "1d4a98c7dabb",
+          "words": 2575,
           "subtopics": [
             {
               "id": "1.4.1",
               "title": "Cybercrimes and data breaches",
-              "words": 691,
+              "words": 723,
               "sections": [
                 "Open Questions"
               ],
@@ -518,13 +518,13 @@
               "videos": [
                 "uZ3_35RfZYY"
               ],
-              "hash": "887392b8bfa8",
+              "hash": "3a40db1c5280",
               "numbered": true
             },
             {
               "id": "1.4.2",
               "title": "Licensing and Intellectual Property requirements",
-              "words": 343,
+              "words": 346,
               "sections": [
                 "Software licences",
                 "Open Questions"
@@ -557,7 +557,7 @@
               "videos": [
                 "804ycFCkFJU"
               ],
-              "hash": "1af1721d5f7a",
+              "hash": "f3f156c0f1bf",
               "numbered": true
             },
             {
@@ -1503,13 +1503,13 @@
           "id": "1.11",
           "file": "DOMAIN1 - Security Governance and Risk Management/1.11 Apply supply chain risk management (SCRM) concepts.md",
           "title": "Apply supply chain risk management (SCRM) concepts",
-          "hash": "ab57d80839ee",
-          "words": 2943,
+          "hash": "068464f23411",
+          "words": 2979,
           "subtopics": [
             {
               "id": "1.11.1",
               "title": "Risks associated with the acquisition of products and services from suppliers and providers (e.g., product tampering, counterfeits, implants, reputational)",
-              "words": 882,
+              "words": 891,
               "sections": [
                 "Open Questions"
               ],
@@ -1540,18 +1540,19 @@
               "videos": [
                 "c4v7TxKa7l4"
               ],
-              "hash": "44198fedfce8",
+              "hash": "702019e8ec65",
               "numbered": true
             },
             {
               "id": "1.11.2",
               "title": "Risk mitigations (e.g., third-party assessment and monitoring, minimum security requirements, service level requirements, silicon root of trust, physically unclonable function, software bill of materials (SBOM))",
-              "words": 2000,
+              "words": 2027,
               "sections": [
                 "Open Questions"
               ],
               "has_open_questions": true,
               "key_terms": [
+                "before",
                 "document reviews",
                 "independent assurance",
                 "minimum security requirements",
@@ -1562,6 +1563,8 @@
                 "ongoing monitoring",
                 "physically unclonable function (puf)",
                 "prefer watching?",
+                "service level agreement (sla)",
+                "service level requirement (slr)",
                 "silicon root of trust (rot)",
                 "technical assessments",
                 "third-party risk assessment and due diligence"
@@ -1590,7 +1593,7 @@
               "videos": [
                 "eMGygo1wzg8"
               ],
-              "hash": "173dc1330132",
+              "hash": "8f533e7008eb",
               "numbered": true
             }
           ],
@@ -1634,7 +1637,7 @@
           "id": "1.12",
           "file": "DOMAIN1 - Security Governance and Risk Management/1.12 Establish and maintain a security awareness, education, and training program.md",
           "title": "Establish and maintain a security awareness, education, and training program",
-          "hash": "ca00062d5452",
+          "hash": "fb5018e0394a",
           "words": 2323,
           "subtopics": [
             {
@@ -1677,7 +1680,7 @@
               "videos": [
                 "B8l1BqpSSvA"
               ],
-              "hash": "7ea691ca7442",
+              "hash": "06eaa337c772",
               "numbered": true
             },
             {
@@ -1752,7 +1755,7 @@
           "type": "deep_dive",
           "file": "DOMAIN1 - Security Governance and Risk Management/1.D.1 How Service Owners, Legal Teams, CISOs, and Privacy Officers Can Collaborate Effectively Without Getting Stuck.md",
           "title": "How Service Owners, Legal Teams, CISOs, and Privacy Officers Can Collaborate Effectively Without Getting Stuck",
-          "hash": "701cf9742ddf",
+          "hash": "060d2c288383",
           "words": 692,
           "term_links": [
             "attack-surface",
@@ -1768,8 +1771,8 @@
           "type": "deep_dive",
           "file": "DOMAIN1 - Security Governance and Risk Management/1.D.2 Understanding Patents, Copyrights, and Trademarks (Without Falling Asleep).md",
           "title": "Understanding Patents, Copyrights, and Trademarks (Without Falling Asleep)",
-          "hash": "cffa097fcf92",
-          "words": 597,
+          "hash": "70790de86db3",
+          "words": 590,
           "term_links": []
         },
         {
@@ -1804,7 +1807,7 @@
           "type": "deep_dive",
           "file": "DOMAIN1 - Security Governance and Risk Management/1.D.5 Service Level Agreement (SLA).md",
           "title": "Service Level Agreement (SLA)",
-          "hash": "87176d5da482",
+          "hash": "67bcbd2f9a2f",
           "words": 521,
           "term_links": [
             "disaster-recovery-dr",
@@ -1825,7 +1828,7 @@
           "type": "lab",
           "file": "DOMAIN1 - Security Governance and Risk Management/1.L.1 Github as a learning tool.md",
           "title": "Github as a learning tool",
-          "hash": "9db335748911",
+          "hash": "aaa301e78686",
           "words": 721,
           "term_links": [
             "cloud-based",
@@ -1942,8 +1945,8 @@
           "type": "recap",
           "file": "DOMAIN1 - Security Governance and Risk Management/1.R.1 Domain 1 Summary.md",
           "title": "Domain 1 Summary",
-          "hash": "7bd902f73c5f",
-          "words": 548,
+          "hash": "45c10ebde246",
+          "words": 560,
           "term_links": [
             "business-impact-analysis-bia",
             "confidentiality-integrity-availability",
@@ -1988,20 +1991,20 @@
       "folder": "DOMAIN2 - Asset Security",
       "objective_count": 6,
       "subtopic_count": 24,
-      "word_count": 29314,
+      "word_count": 29412,
       "flashcard_count": 70,
       "objectives": [
         {
           "id": "2.1",
           "file": "DOMAIN2 - Asset Security/2.1 Identify and classify information and assets.md",
           "title": "Identify and classify information and assets",
-          "hash": "55028374202b",
-          "words": 3989,
+          "hash": "bfff1ea6643b",
+          "words": 3996,
           "subtopics": [
             {
               "id": "2.1.1",
               "title": "Data Classification",
-              "words": 2731,
+              "words": 2738,
               "sections": [
                 "Open Questions"
               ],
@@ -2063,7 +2066,7 @@
               "videos": [
                 "dAFXzc6cQRs"
               ],
-              "hash": "d12860727722",
+              "hash": "bd9ba89c63c2",
               "numbered": true
             },
             {
@@ -2139,8 +2142,8 @@
           "id": "2.2",
           "file": "DOMAIN2 - Asset Security/2.2 Establish information and asset handling requirements.md",
           "title": "Establish information and asset handling requirements",
-          "hash": "aeb181a4d690",
-          "words": 3882,
+          "hash": "9c78497bdb25",
+          "words": 3888,
           "subtopics": [
             {
               "id": "2.2.1",
@@ -2217,7 +2220,7 @@
               "videos": [
                 "amHbhVsskhA"
               ],
-              "hash": "52bffe402552",
+              "hash": "9a2183992372",
               "numbered": true
             },
             {
@@ -2243,7 +2246,7 @@
             {
               "id": "2.2.4",
               "title": "Data Encryption (At Rest and In Transit)",
-              "words": 1109,
+              "words": 1115,
               "sections": [
                 "Open Questions"
               ],
@@ -2283,7 +2286,7 @@
               "videos": [
                 "LPU3fcPNcVc"
               ],
-              "hash": "18d290f65e67",
+              "hash": "b51ea500a7fb",
               "numbered": true
             }
           ],
@@ -2341,13 +2344,13 @@
           "id": "2.3",
           "file": "DOMAIN2 - Asset Security/2.3 Provision information and assets securely.md",
           "title": "Provision information and assets securely",
-          "hash": "76d430a55977",
-          "words": 4304,
+          "hash": "fdf934e95f18",
+          "words": 4327,
           "subtopics": [
             {
               "id": "2.3.1",
               "title": "Information and Asset Ownership",
-              "words": 961,
+              "words": 968,
               "sections": [
                 "Open Questions"
               ],
@@ -2355,7 +2358,7 @@
               "key_terms": [
                 "asset owner",
                 "configuration management database (cmdb)",
-                "data owners",
+                "data owner",
                 "intangible assets",
                 "prefer watching?",
                 "tangible assets"
@@ -2376,13 +2379,13 @@
               "videos": [
                 "mmETrA0I4Ak"
               ],
-              "hash": "53b8a638b86f",
+              "hash": "a9ca43cd89f3",
               "numbered": true
             },
             {
               "id": "2.3.2",
               "title": "Asset Inventory",
-              "words": 2008,
+              "words": 2024,
               "sections": [
                 "Open Questions"
               ],
@@ -2415,7 +2418,7 @@
               "videos": [
                 "GnHOqOCqqXs"
               ],
-              "hash": "93bd0a8d3570",
+              "hash": "b856c7e8280d",
               "numbered": true
             },
             {
@@ -2481,8 +2484,8 @@
           "id": "2.4",
           "file": "DOMAIN2 - Asset Security/2.4 Manage Data Lifecycle.md",
           "title": "Manage Data Lifecycle",
-          "hash": "a7faae0a0d55",
-          "words": 9434,
+          "hash": "29d19f03b333",
+          "words": 9495,
           "subtopics": [
             {
               "id": "2.4.1",
@@ -2506,7 +2509,7 @@
             {
               "id": "2.4.2",
               "title": "Data roles (i.e., owners, controllers, custodians, processors, users/subjects)",
-              "words": 1501,
+              "words": 1519,
               "sections": [
                 "Open Questions"
               ],
@@ -2520,6 +2523,8 @@
                 "data owner / controller",
                 "data processor",
                 "data processors",
+                "data steward",
+                "data stewards",
                 "data subject",
                 "data subjects",
                 "data user",
@@ -2540,13 +2545,12 @@
                 "due-care",
                 "general-data-protection-regulation-gdpr",
                 "security-control",
-                "sensitive-information",
-                "service-level-agreement-sla"
+                "sensitive-information"
               ],
               "videos": [
                 "Kwq0NSpy4yw"
               ],
-              "hash": "33034cb0c79e",
+              "hash": "49495528e4a7",
               "numbered": true
             },
             {
@@ -2635,7 +2639,7 @@
             {
               "id": "2.4.6",
               "title": "Data Retention",
-              "words": 1653,
+              "words": 1682,
               "sections": [
                 "Open Questions"
               ],
@@ -2663,13 +2667,13 @@
               "videos": [
                 "fqK9uWs2sUs"
               ],
-              "hash": "7011ded8b79c",
+              "hash": "768a8eb02207",
               "numbered": true
             },
             {
               "id": "2.4.7",
               "title": "Data Remanence",
-              "words": 1694,
+              "words": 1708,
               "sections": [
                 "Open Questions"
               ],
@@ -2696,7 +2700,7 @@
               "videos": [
                 "B-YE7i62WGU"
               ],
-              "hash": "8213d8684024",
+              "hash": "a98093fcb8de",
               "numbered": true
             },
             {
@@ -2774,7 +2778,6 @@
             "security-posture",
             "sensitive-information",
             "separation-of-duties",
-            "service-level-agreement-sla",
             "slack-space",
             "synchronization",
             "unauthorized-access",
@@ -2795,7 +2798,7 @@
           "id": "2.5",
           "file": "DOMAIN2 - Asset Security/2.5 Ensure appropriate asset retention.md",
           "title": "Ensure appropriate asset retention",
-          "hash": "775a515d932b",
+          "hash": "673525e222c7",
           "words": 1379,
           "subtopics": [
             {
@@ -2814,7 +2817,7 @@
               "videos": [
                 "bFIiWcuSP7o"
               ],
-              "hash": "5ccfa1dde003",
+              "hash": "d7546a7385ee",
               "numbered": true
             },
             {
@@ -2883,8 +2886,8 @@
           "id": "2.6",
           "file": "DOMAIN2 - Asset Security/2.6 Determine data security controls and compliance requirements.md",
           "title": "Determine data security controls and compliance requirements",
-          "hash": "037537c1fbb0",
-          "words": 6326,
+          "hash": "9feaf2edc703",
+          "words": 6327,
           "subtopics": [
             {
               "id": "2.6.1",
@@ -2979,7 +2982,7 @@
             {
               "id": "2.6.3",
               "title": "Standards and Controls Selection",
-              "words": 1486,
+              "words": 1487,
               "sections": [
                 "Open Questions"
               ],
@@ -3016,7 +3019,7 @@
               "videos": [
                 "zjabE3El-4o"
               ],
-              "hash": "21205237cb91",
+              "hash": "e2702dcfbeb1",
               "numbered": true
             },
             {
@@ -3175,8 +3178,8 @@
           "type": "deep_dive",
           "file": "DOMAIN2 - Asset Security/2.D.2 Mobile wallets (e.g., Apple Pay, Google Pay) - tokenization in action.md",
           "title": "Mobile wallets (e.g., Apple Pay, Google Pay) - tokenization in action",
-          "hash": "8009cbc16180",
-          "words": 484,
+          "hash": "a9b0a7bea10c",
+          "words": 482,
           "term_links": [
             "digital-signature",
             "one-time-password",
@@ -3188,8 +3191,8 @@
           "type": "deep_dive",
           "file": "DOMAIN2 - Asset Security/2.D.3 Digital Rights Management.md",
           "title": "Digital Rights Management",
-          "hash": "513920396b59",
-          "words": 602,
+          "hash": "ca856decf001",
+          "words": 601,
           "term_links": [
             "access-control",
             "audit-trail",
@@ -3197,7 +3200,6 @@
             "decryption",
             "digital-rights-management",
             "insider-threat",
-            "non-repudiation",
             "sandboxing",
             "trusted-platform-module-tpm"
           ]
@@ -3207,15 +3209,13 @@
           "type": "lab",
           "file": "DOMAIN2 - Asset Security/2.L.1 Media Sanitization, Crypto-Shredding & Legal Hold Lab.md",
           "title": "Media Sanitization, Crypto-Shredding & Legal Hold Lab",
-          "hash": "1c2d2053efd9",
-          "words": 550,
+          "hash": "6665f2cc9581",
+          "words": 555,
           "term_links": [
             "chief-information-security-officer",
             "end-of-life-eol",
             "national-institute-of-standards-and-technology-nist",
-            "physical-destruction",
             "public-cloud",
-            "residual-risk",
             "sanitization"
           ]
         },
@@ -3241,8 +3241,8 @@
           "type": "questions",
           "file": "DOMAIN2 - Asset Security/2.Q.1 Easy Questions.md",
           "title": "Easy Questions",
-          "hash": "a0921f70cd6b",
-          "words": 9048,
+          "hash": "3f645d89258d",
+          "words": 9077,
           "term_links": [
             "access-control",
             "active-directory",
@@ -3326,8 +3326,8 @@
           "type": "recap",
           "file": "DOMAIN2 - Asset Security/2.R.1 Domain 2 Summary.md",
           "title": "Domain 2 Summary",
-          "hash": "3eb5cd98756c",
-          "words": 388,
+          "hash": "d74c13cc7531",
+          "words": 400,
           "term_links": [
             "cloud-access-security-broker-casb",
             "data-custodian",
@@ -3354,7 +3354,7 @@
       "folder": "DOMAIN3 - Security Architecture and Engineering",
       "objective_count": 10,
       "subtopic_count": 73,
-      "word_count": 17776,
+      "word_count": 17816,
       "flashcard_count": 50,
       "objectives": [
         {
@@ -4551,8 +4551,8 @@
           "id": "3.6",
           "file": "DOMAIN3 - Security Architecture and Engineering/3.6 Select and determine cryptographic solutions.md",
           "title": "Select and determine cryptographic solutions",
-          "hash": "fa4f3a667f6f",
-          "words": 2631,
+          "hash": "aee12e1eb827",
+          "words": 2636,
           "subtopics": [
             {
               "id": "3.6.0",
@@ -4645,7 +4645,7 @@
             {
               "id": "3.6.2",
               "title": "Cryptographic methods (e.g., symmetric, asymmetric, elliptic curves, quantum)",
-              "words": 926,
+              "words": 931,
               "sections": [
                 "Algorithms to know",
                 "Stream and block ciphers",
@@ -4723,7 +4723,7 @@
                 "transport-layer-security-tls"
               ],
               "videos": [],
-              "hash": "8b516bebcfd5",
+              "hash": "21521d14e3b5",
               "numbered": true
             },
             {
@@ -5255,8 +5255,8 @@
           "id": "3.8",
           "file": "DOMAIN3 - Security Architecture and Engineering/3.8 Apply security principles to site and facility design.md",
           "title": "Apply security principles to site and facility design",
-          "hash": "1ec5d0f7a0fd",
-          "words": 467,
+          "hash": "13cd0a3a2c96",
+          "words": 487,
           "subtopics": [],
           "term_links": [
             "access-control",
@@ -5270,8 +5270,8 @@
           "id": "3.9",
           "file": "DOMAIN3 - Security Architecture and Engineering/3.9 Design site and facility security controls.md",
           "title": "Design site and facility security controls",
-          "hash": "0a7427b1b404",
-          "words": 1453,
+          "hash": "2042136cd0d9",
+          "words": 1468,
           "subtopics": [
             {
               "id": "3.9.1",
@@ -5293,14 +5293,15 @@
             {
               "id": "3.9.2",
               "title": "Server rooms/data centers",
-              "words": 173,
+              "words": 188,
               "sections": [
                 "Open Questions"
               ],
               "has_open_questions": true,
               "key_terms": [
+                "15 to 32 °c",
                 "18 to 27 °c",
-                "40 to 60 %",
+                "20 to 80 %",
                 "hot and cold aisles",
                 "positive pressure",
                 "static electricity",
@@ -5314,7 +5315,7 @@
                 "uninterruptible-power-supply"
               ],
               "videos": [],
-              "hash": "3b167e9d7ed4",
+              "hash": "77f68a2d7194",
               "numbered": true
             },
             {
@@ -5693,8 +5694,8 @@
           "type": "deep_dive",
           "file": "DOMAIN3 - Security Architecture and Engineering/3.D.1 System Design Basics.md",
           "title": "System Design Basics",
-          "hash": "a2dc3ff08155",
-          "words": 1260,
+          "hash": "333261377de6",
+          "words": 1272,
           "term_links": [
             "decode",
             "fault-tolerance",
@@ -5722,8 +5723,8 @@
           "type": "deep_dive",
           "file": "DOMAIN3 - Security Architecture and Engineering/3.D.3 IP Surveillance Cameras — Technical Overview.md",
           "title": "IP Surveillance Cameras — Technical Overview",
-          "hash": "070d3fc1d7df",
-          "words": 1082,
+          "hash": "54c5c07f66a4",
+          "words": 1070,
           "term_links": [
             "access-control",
             "access-point-ap",
@@ -5740,6 +5741,7 @@
             "redundancy",
             "redundant-array-of-independent-disks-raid",
             "strong-authentication",
+            "transport-layer-security-tls",
             "virtual-local-area-network"
           ]
         },
@@ -5748,8 +5750,8 @@
           "type": "lab",
           "file": "DOMAIN3 - Security Architecture and Engineering/3.L.1 Windows CLI for Security Beginners.md",
           "title": "Windows CLI for Security Beginners",
-          "hash": "a422c4c51e6a",
-          "words": 1443,
+          "hash": "013824c595b8",
+          "words": 1448,
           "term_links": [
             "address-resolution-protocol-arp",
             "arp-spoofing",
@@ -5919,8 +5921,8 @@
           "type": "recap",
           "file": "DOMAIN3 - Security Architecture and Engineering/3.R.1 Domain 3 Summary.md",
           "title": "Domain 3 Summary",
-          "hash": "a42c2bd6fdbf",
-          "words": 609,
+          "hash": "c061f0ce9a3a",
+          "words": 626,
           "term_links": [
             "advanced-encryption-standard-aes",
             "asymmetric-cryptography",
@@ -5986,15 +5988,15 @@
       "folder": "DOMAIN4 - Communication and Network Security",
       "objective_count": 3,
       "subtopic_count": 28,
-      "word_count": 10859,
+      "word_count": 10858,
       "flashcard_count": 49,
       "objectives": [
         {
           "id": "4.1",
           "file": "DOMAIN4 - Communication and Network Security/4.1 Apply secure design principles in network architectures.md",
           "title": "Apply secure design principles in network architectures",
-          "hash": "d90581ec3978",
-          "words": 7608,
+          "hash": "42d0e647e57d",
+          "words": 7607,
           "subtopics": [
             {
               "id": "4.1.0",
@@ -6028,7 +6030,7 @@
             {
               "id": "4.1.1",
               "title": "Open System Interconnection (OSI) and Transmission Control Protocol/Internet Protocol (TCP/IP) models",
-              "words": 953,
+              "words": 949,
               "sections": [
                 "TCP and UDP",
                 "Ports",
@@ -6105,7 +6107,6 @@
                 "osi-layers",
                 "phishing",
                 "point-to-point-protocol-ppp",
-                "point-to-point-tunneling-protocol-pptp",
                 "remote-authentication-dial-in-user-service-radius",
                 "remote-desktop-protocol",
                 "router",
@@ -6130,7 +6131,7 @@
                 "wiretapping"
               ],
               "videos": [],
-              "hash": "4cdf86a70022",
+              "hash": "493ea69c0575",
               "numbered": true
             },
             {
@@ -6206,7 +6207,7 @@
             {
               "id": "4.1.3",
               "title": "Secure protocols (e.g., Internet Protocol Security (IPSec), Secure Shell (SSH), Secure Sockets Layer (SSL)/ Transport Layer Security (TLS))",
-              "words": 1109,
+              "words": 1112,
               "sections": [
                 "IPsec",
                 "SSH",
@@ -6287,7 +6288,7 @@
                 "web-server"
               ],
               "videos": [],
-              "hash": "1bef6d1ad856",
+              "hash": "a8015e754f18",
               "numbered": true
             },
             {
@@ -6914,7 +6915,6 @@
             "physical-security",
             "ping-of-death",
             "point-to-point-protocol-ppp",
-            "point-to-point-tunneling-protocol-pptp",
             "pretty-good-privacy-pgp",
             "private-key",
             "public-cloud",
@@ -7494,8 +7494,8 @@
           "type": "deep_dive",
           "file": "DOMAIN4 - Communication and Network Security/4.D.2 DNS.md",
           "title": "DNS",
-          "hash": "7324882c8d47",
-          "words": 588,
+          "hash": "fd3d843c147f",
+          "words": 589,
           "term_links": [
             "application-layer",
             "cache-poisoning",
@@ -7517,8 +7517,8 @@
           "type": "lab",
           "file": "DOMAIN4 - Communication and Network Security/4.L.1 First Steps with Wireshark.md",
           "title": "First Steps with Wireshark",
-          "hash": "a27de67bd3af",
-          "words": 855,
+          "hash": "d3d1e00cd8ec",
+          "words": 867,
           "term_links": [
             "address-resolution-protocol-arp",
             "anomaly-detection",
@@ -7555,8 +7555,8 @@
           "type": "lab",
           "file": "DOMAIN4 - Communication and Network Security/4.L.2 Understanding NetFlow, SNMP, and Syslog.md",
           "title": "Understanding NetFlow, SNMP, and Syslog",
-          "hash": "60cda3665354",
-          "words": 805,
+          "hash": "849752c183e2",
+          "words": 815,
           "term_links": [
             "anomaly-detection",
             "centralized-logging",
@@ -7564,6 +7564,7 @@
             "ddos-attack",
             "event-logging",
             "forensics",
+            "internet-engineering-task-force-ietf",
             "malware",
             "message-authentication",
             "plaintext",
@@ -7584,20 +7585,19 @@
           "type": "lab",
           "file": "DOMAIN4 - Communication and Network Security/4.L.3 Locking Down RDP - Expert-Level Setup, Ports, Authentication & Monitoring.md",
           "title": "Locking Down RDP - Expert-Level Setup, Ports, Authentication & Monitoring",
-          "hash": "ccccf04f3650",
-          "words": 711,
+          "hash": "4a7344361b4b",
+          "words": 703,
           "term_links": [
             "active-directory",
             "auditing",
             "brute-force",
             "brute-force-attack",
-            "center-for-internet-security-cis",
             "certificate-based-authentication",
+            "cis-benchmarks",
             "credential-theft",
             "domain-controller",
             "event-logging",
             "gateway",
-            "hardening",
             "hypertext-transfer-protocol-secure-https",
             "least-privilege",
             "multi-factor-authentication",
@@ -7769,8 +7769,8 @@
           "type": "recap",
           "file": "DOMAIN4 - Communication and Network Security/4.R.1 Domain 4 Summary.md",
           "title": "Domain 4 Summary",
-          "hash": "551e97557e44",
-          "words": 468,
+          "hash": "00b794d2a558",
+          "words": 480,
           "term_links": [
             "address-resolution-protocol-arp",
             "arp-spoofing",
@@ -7813,15 +7813,15 @@
       "folder": "DOMAIN5 - Identity and Access Management (IAM)",
       "objective_count": 6,
       "subtopic_count": 36,
-      "word_count": 22467,
+      "word_count": 22469,
       "flashcard_count": 40,
       "objectives": [
         {
           "id": "5.1",
           "file": "DOMAIN5 - Identity and Access Management (IAM)/5.1 Manage Physical and logical access to assets.md",
           "title": "Manage Physical and logical access to assets",
-          "hash": "5f6c54506f8a",
-          "words": 5946,
+          "hash": "55cb857aef32",
+          "words": 5953,
           "subtopics": [
             {
               "id": "5.1.0",
@@ -7908,13 +7908,13 @@
                 "web-server"
               ],
               "videos": [],
-              "hash": "ec75490bde16",
+              "hash": "122347a04fe1",
               "numbered": true
             },
             {
               "id": "5.1.1",
               "title": "Information",
-              "words": 268,
+              "words": 275,
               "sections": [],
               "has_open_questions": false,
               "key_terms": [
@@ -7927,10 +7927,11 @@
                 "data-loss-prevention",
                 "data-owner",
                 "digital-rights-management",
+                "digital-signature",
                 "non-repudiation"
               ],
               "videos": [],
-              "hash": "31830738a45b",
+              "hash": "c840f65b08c3",
               "numbered": true
             },
             {
@@ -8100,6 +8101,7 @@
             "deepfake",
             "digital-certificate",
             "digital-rights-management",
+            "digital-signature",
             "endpoint-detection-and-response-edr",
             "gateway",
             "identity-and-access-management",
@@ -8141,8 +8143,8 @@
           "id": "5.2",
           "file": "DOMAIN5 - Identity and Access Management (IAM)/5.2 Design identification and authentication strategy (e.g. people, devices and services).md",
           "title": "Design identification and authentication strategy (e.g. people, devices and services)",
-          "hash": "eacab7750535",
-          "words": 10972,
+          "hash": "f7748149d774",
+          "words": 10967,
           "subtopics": [
             {
               "id": "5.2.0",
@@ -8198,7 +8200,7 @@
             {
               "id": "5.2.2",
               "title": "Authentication, Authorization and Accounting (AAA) (e.g. multifactor authentication (MFA), password-less authentication)",
-              "words": 2172,
+              "words": 2170,
               "sections": [
                 "Open Questions"
               ],
@@ -8259,13 +8261,13 @@
                 "two-factor-authentication"
               ],
               "videos": [],
-              "hash": "e82f65b6e62d",
+              "hash": "dec447023869",
               "numbered": true
             },
             {
               "id": "5.2.3",
               "title": "Session Management",
-              "words": 1315,
+              "words": 1320,
               "sections": [
                 "Open Questions"
               ],
@@ -8292,13 +8294,13 @@
                 "virtual-private-network-vpn"
               ],
               "videos": [],
-              "hash": "64c80ccc80ac",
+              "hash": "2e1afad19177",
               "numbered": true
             },
             {
               "id": "5.2.4",
               "title": "Registration, proofing, and establishment of identity",
-              "words": 852,
+              "words": 836,
               "sections": [
                 "Open Questions"
               ],
@@ -8314,10 +8316,11 @@
               ],
               "term_links": [
                 "authenticator-assurance-level-aal",
+                "private-key",
                 "provisioning"
               ],
               "videos": [],
-              "hash": "42d393900c53",
+              "hash": "5379aaf6d579",
               "numbered": true
             },
             {
@@ -8375,7 +8378,7 @@
             {
               "id": "5.2.7",
               "title": "Single sign-on (SSO)",
-              "words": 856,
+              "words": 867,
               "sections": [
                 "Open Questions"
               ],
@@ -8408,7 +8411,7 @@
                 "redundancy"
               ],
               "videos": [],
-              "hash": "34e3cf6bff49",
+              "hash": "7fb40b59f8ac",
               "numbered": true
             },
             {
@@ -8440,7 +8443,7 @@
             {
               "id": "5.2.9",
               "title": "Passwordless authentication (e.g., Fast Identity Online (FIDO), WebAuthn, Passkeys, Biometrics)",
-              "words": 889,
+              "words": 886,
               "sections": [
                 "Open Questions"
               ],
@@ -8453,13 +8456,12 @@
                 "public key"
               ],
               "term_links": [
-                "private-key",
                 "public-key",
                 "public-key-cryptography",
                 "shared-secret"
               ],
               "videos": [],
-              "hash": "874668cc6e0a",
+              "hash": "78e568674ab2",
               "numbered": true
             }
           ],
@@ -9035,8 +9037,8 @@
           "type": "deep_dive",
           "file": "DOMAIN5 - Identity and Access Management (IAM)/5.D.1 FIDO and FIDO2 - Revolutionizing Authentication.md",
           "title": "FIDO and FIDO2 - Revolutionizing Authentication",
-          "hash": "b511a4f10e20",
-          "words": 926,
+          "hash": "f1dec21f1e5f",
+          "words": 936,
           "term_links": [
             "application-programming-interface-api",
             "biometrics",
@@ -9174,8 +9176,8 @@
           "type": "recap",
           "file": "DOMAIN5 - Identity and Access Management (IAM)/5.R.1 Domain 5 Summary.md",
           "title": "Domain 5 Summary",
-          "hash": "0e02c53f7193",
-          "words": 417,
+          "hash": "40aa9ee2f95e",
+          "words": 429,
           "term_links": [
             "access-control",
             "access-management",
@@ -10105,7 +10107,7 @@
           "type": "deep_dive",
           "file": "DOMAIN6 - Security Assessment and Testing/6.D.1 ISO 19011 - The Unsung Hero of InfoSec Audits.md",
           "title": "ISO 19011 - The Unsung Hero of InfoSec Audits",
-          "hash": "da277cdaa55f",
+          "hash": "83253624998e",
           "words": 280,
           "term_links": [
             "auditing",
@@ -10120,12 +10122,13 @@
           "type": "deep_dive",
           "file": "DOMAIN6 - Security Assessment and Testing/6.D.2 The Hidden Diary of Hackers - Understanding CVEs.md",
           "title": "The Hidden Diary of Hackers - Understanding CVEs",
-          "hash": "0bb0ad5a166a",
-          "words": 474,
+          "hash": "f825072f54ba",
+          "words": 483,
           "term_links": [
             "buffer-overflow",
             "common-vulnerabilities-and-exposures-cve",
             "common-vulnerability-scoring-system-cvss",
+            "national-vulnerability-database-nvd",
             "privilege-escalation",
             "ransomware",
             "sql-injection",
@@ -10217,8 +10220,8 @@
           "type": "recap",
           "file": "DOMAIN6 - Security Assessment and Testing/6.R.1 Domain 6 Summary.md",
           "title": "Domain 6 Summary",
-          "hash": "1a2f0943b0bd",
-          "words": 362,
+          "hash": "051d8f184703",
+          "words": 374,
           "term_links": [
             "common-vulnerabilities-and-exposures-cve",
             "common-vulnerability-scoring-system-cvss",
@@ -10243,15 +10246,15 @@
       "folder": "DOMAIN7 - Security Operations",
       "objective_count": 15,
       "subtopic_count": 62,
-      "word_count": 21327,
+      "word_count": 21343,
       "flashcard_count": 50,
       "objectives": [
         {
           "id": "7.1",
           "file": "DOMAIN7 - Security Operations/7.1 Understand and comply with investigations.md",
           "title": "Understand and comply with investigations",
-          "hash": "fdba41b64797",
-          "words": 1490,
+          "hash": "f05b52d16250",
+          "words": 1495,
           "subtopics": [
             {
               "id": "7.1.0",
@@ -10286,7 +10289,7 @@
             {
               "id": "7.1.1",
               "title": "Evidence collection and handling",
-              "words": 361,
+              "words": 366,
               "sections": [
                 "Open Questions"
               ],
@@ -10320,7 +10323,7 @@
                 "write-blocker"
               ],
               "videos": [],
-              "hash": "c94cd8fc6814",
+              "hash": "c5b7d5cf8827",
               "numbered": true
             },
             {
@@ -11468,13 +11471,13 @@
           "id": "7.8",
           "file": "DOMAIN7 - Security Operations/7.8 Implement and support patch and vulnerability management.md",
           "title": "Implement and support patch and vulnerability management",
-          "hash": "926aa0bacc28",
-          "words": 1402,
+          "hash": "9f83b06a87fa",
+          "words": 1401,
           "subtopics": [
             {
               "id": "7.8.u1",
               "title": "7.8 Implement and support patch and vulnerability management",
-              "words": 1393,
+              "words": 1392,
               "sections": [
                 "Open Questions"
               ],
@@ -11520,7 +11523,7 @@
                 "zero-day-vulnerabilities"
               ],
               "videos": [],
-              "hash": "5798f919b624",
+              "hash": "e39232d5d6cd",
               "numbered": false
             }
           ],
@@ -11561,7 +11564,7 @@
           "id": "7.9",
           "file": "DOMAIN7 - Security Operations/7.9 Understand and participate in change management processes.md",
           "title": "Understand and participate in change management processes",
-          "hash": "6f0a23756000",
+          "hash": "974f5c3d8745",
           "words": 1247,
           "subtopics": [],
           "term_links": [
@@ -12184,13 +12187,13 @@
           "id": "7.14",
           "file": "DOMAIN7 - Security Operations/7.14 Implement and manage physical security.md",
           "title": "Implement and manage physical security",
-          "hash": "908983dd022a",
-          "words": 543,
+          "hash": "2c815232f5bf",
+          "words": 555,
           "subtopics": [
             {
               "id": "7.14.1",
               "title": "External Security Controls",
-              "words": 208,
+              "words": 220,
               "sections": [
                 "Open Questions"
               ],
@@ -12200,7 +12203,7 @@
                 "bollards",
                 "cctv",
                 "cpted",
-                "deter, deny (prevent), detect, delay, respond",
+                "deter, deny, detect, delay, determine, decide",
                 "dogs",
                 "gates",
                 "guards",
@@ -12214,7 +12217,7 @@
                 "intrusion-detection"
               ],
               "videos": [],
-              "hash": "8727e716b93c",
+              "hash": "8112cbbbe39c",
               "numbered": true
             },
             {
@@ -12421,8 +12424,8 @@
           "type": "questions",
           "file": "DOMAIN7 - Security Operations/7.Q.1 Easy Questions.md",
           "title": "Easy Questions",
-          "hash": "f4055fa119e3",
-          "words": 8589,
+          "hash": "939259d5a919",
+          "words": 8592,
           "term_links": [
             "access-control",
             "allowlisting",
@@ -12516,8 +12519,8 @@
           "type": "recap",
           "file": "DOMAIN7 - Security Operations/7.R.1 Domain 7 Summary.md",
           "title": "Domain 7 Summary",
-          "hash": "4ffdfeb3bb8e",
-          "words": 512,
+          "hash": "2710b9b37837",
+          "words": 525,
           "term_links": [
             "access-control",
             "allowlist",
@@ -12571,7 +12574,7 @@
           "id": "8.1",
           "file": "DOMAIN8 - Software Development Security/8.1 Understand and integrate security in the Software Development Life Cycle (SDLC).md",
           "title": "Understand and integrate security in the Software Development Life Cycle (SDLC)",
-          "hash": "2411c6cadb05",
+          "hash": "4b05c7a154c6",
           "words": 2975,
           "subtopics": [
             {
@@ -12675,7 +12678,7 @@
                 "threat-assessment"
               ],
               "videos": [],
-              "hash": "9027e12a8edb",
+              "hash": "10a8ddef4a19",
               "numbered": true
             },
             {
@@ -12848,7 +12851,7 @@
           "id": "8.2",
           "file": "DOMAIN8 - Software Development Security/8.2 Identify and apply security controls in software development ecosystems.md",
           "title": "Identify and apply security controls in software development ecosystems",
-          "hash": "577ba34da4b7",
+          "hash": "4655446f9f47",
           "words": 3103,
           "subtopics": [
             {
@@ -12916,7 +12919,7 @@
                 "virtual-machine-vm"
               ],
               "videos": [],
-              "hash": "125615873471",
+              "hash": "cfb0a221e261",
               "numbered": true
             },
             {
@@ -13115,7 +13118,7 @@
                 "configuration-management"
               ],
               "videos": [],
-              "hash": "31896f9cd365",
+              "hash": "5d2a53e21054",
               "numbered": true
             },
             {
@@ -13230,7 +13233,7 @@
           "id": "8.3",
           "file": "DOMAIN8 - Software Development Security/8.3 Assess the effectiveness of software security.md",
           "title": "Assess the effectiveness of software security",
-          "hash": "26dabab346f2",
+          "hash": "4d2d2771581a",
           "words": 1056,
           "subtopics": [
             {
@@ -13316,7 +13319,7 @@
                 "spoofing"
               ],
               "videos": [],
-              "hash": "075fdbe2d7da",
+              "hash": "1fe8730da038",
               "numbered": true
             }
           ],
@@ -13342,7 +13345,7 @@
           "id": "8.4",
           "file": "DOMAIN8 - Software Development Security/8.4 Assess security impact of acquired software.md",
           "title": "Assess security impact of acquired software",
-          "hash": "5ab76b8a80b0",
+          "hash": "67ad272014da",
           "words": 1837,
           "subtopics": [
             {
@@ -13386,7 +13389,7 @@
                 "web-application-firewall-waf"
               ],
               "videos": [],
-              "hash": "6b34f0381b4e",
+              "hash": "6b1c07146a9b",
               "numbered": true
             },
             {
@@ -13822,7 +13825,7 @@
           "type": "deep_dive",
           "file": "DOMAIN8 - Software Development Security/8.D.1 Databases Basics.md",
           "title": "Databases Basics",
-          "hash": "141855e43bdb",
+          "hash": "1e00a391ee2b",
           "words": 2097,
           "term_links": [
             "access-control",
@@ -13841,8 +13844,8 @@
           "type": "questions",
           "file": "DOMAIN8 - Software Development Security/8.Q.1 Easy Questions.md",
           "title": "Easy Questions",
-          "hash": "ee6c67317260",
-          "words": 8721,
+          "hash": "a3174ed69077",
+          "words": 8752,
           "term_links": [
             "access-control",
             "adware",
@@ -13923,7 +13926,6 @@
             "transport-layer-security-tls",
             "trojan",
             "trojan-horse",
-            "unauthorized-access",
             "uniform-resource-locator-url",
             "web-application-firewall-waf"
           ],
@@ -13934,8 +13936,8 @@
           "type": "recap",
           "file": "DOMAIN8 - Software Development Security/8.R.1 Domain 8 Summary.md",
           "title": "Domain 8 Summary",
-          "hash": "5ed4b2ebcc13",
-          "words": 425,
+          "hash": "8cfd88df34f6",
+          "words": 437,
           "term_links": [
             "access-control",
             "application-programming-interface-api",
