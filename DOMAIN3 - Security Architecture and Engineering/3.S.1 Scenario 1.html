@@ -318,7 +318,7 @@ He demands you completely redesign the cryptography architecture by tomorrow mor
 &lt;&lt;/silently&gt;&gt;\
 &lt;span class=&quot;badge&quot;&gt;DECISION RECORDED  DAY 02
 Your choice: A. Double the key size to RSA-8192.
-Shor’s algorithm on a sufficiently powerful quantum computer breaks the integer factorization problem at an exponential speed. Doubling the RSA key size only slightly delays a quantum computer while severely bogging down your own network&#39;s CPU performance. It is a dead-end architecture.
+Shor’s algorithm on a sufficiently powerful quantum computer solves integer factorization in polynomial time, an exponential speed-up. Doubling the RSA key size only slightly delays a quantum computer while severely bogging down your own network&#39;s CPU performance. It is a dead-end architecture.
 &lt;br&gt;
 &lt;span class=&quot;delta&quot;&gt;[ Budget: -$5,000 | Risk: +18 | Board: -10 | Compliance: -15 ]&lt;/span&gt;
 &lt;br&gt;
@@ -344,7 +344,7 @@ Incorrect (Trap). While AES-256 is quantum-resistant (thanks to Grover&#39;s alg
 &lt;&lt;/silently&gt;&gt;\
 &lt;span class=&quot;badge&quot;&gt;DECISION RECORDED  DAY 02
 Your choice: C. Upgrade to lattice-based Post-Quantum Cryptography (PQC).
-Correct! Asymmetric algorithms based on prime factorization (RSA) and discrete logarithms (Diffie-Hellman, ECC) are vulnerable to Shor&#39;s algorithm. To secure key exchange in a post-quantum world, you must transition to mathematical problems quantum computers struggle with, such as lattice-based cryptography (e.g., Kyber).
+Correct! Asymmetric algorithms based on prime factorization (RSA) and discrete logarithms (Diffie-Hellman, ECC) are vulnerable to Shor&#39;s algorithm. To secure key exchange in a post-quantum world, you must transition to mathematical problems quantum computers struggle with, such as lattice-based cryptography (ML-KEM, formerly Kyber, in FIPS 203).
 &lt;br&gt;
 &lt;span class=&quot;delta&quot;&gt;[ Budget: -$18,000 | Risk: -16 | Board: +15 | Compliance: +18 ]&lt;/span&gt;
 &lt;br&gt;
@@ -365,7 +365,7 @@ SHA-512 is a one-way hashing algorithm used for integrity, not an encryption alg
 &lt;/span&gt;</tw-passagedata><tw-passagedata pid="15" name="Debrief2" tags="" position="800,200" size="100,100">&lt;span class=&quot;badge&quot;&gt;DAY 02 DEBRIEF  QUANTUM THREATS
 The most critical threat quantum computing poses is against Asymmetric Cryptography (RSA, ECC, Diffie-Hellman), which relies on math problems that are easy to compute but extremely hard to reverse (like factoring a huge number into its two prime factors). Quantum computers bypass this using Shor&#39;s Algorithm.
 Symmetric Cryptography (AES) is largely safe against Shor&#39;s. A different quantum algorithm (Grover&#39;s) can attack symmetric keys, but simply doubling the key size (AES-128 to AES-256) entirely mitigates the threat.
-For key exchange, systems must migrate to Post-Quantum Cryptography (PQC) standards approved by NIST, predominantly focusing on Lattice-based or Hash-based signatures.
+Systems must migrate to the NIST Post-Quantum Cryptography (PQC) standards: ML-KEM (FIPS 203, lattice-based) for key establishment, and ML-DSA (FIPS 204, lattice-based) or SLH-DSA (FIPS 205, hash-based) for digital signatures.
 &lt;br&gt;
 [[Proceed to Day 3-&gt;Day3]]
 &lt;/span&gt;</tw-passagedata><tw-passagedata pid="16" name="Day3" tags="" position="950,200" size="100,100">&lt;span class=&quot;badge&quot;&gt;DAY 03  
@@ -520,7 +520,7 @@ TOCTOU (Time-of-Check to Time-of-Use) is the most famous race condition.
 &lt;/span&gt;</tw-passagedata><tw-passagedata pid="28" name="Day5" tags="" position="1850,200" size="100,100">&lt;span class=&quot;badge&quot;&gt;DAY 05 
 Site Omega is powered by a massive underground hydroelectric generator, managed by an Industrial Control System (ICS/SCADA). 
 Currently, the SCADA network is physically patched into the main corporate IT network. The civilian researchers claim this is necessary so their AI can read real-time power telemetry and optimize the cooling grids dynamically. 
-As a CISO, you know that bridging fragile, legacy OT (Operational Technology) networks with internet-connected IT networks is a recipe for a catastrophic ransomware blackout (like Stuxnet or Colonial Pipeline).
+As a CISO, you know that bridging fragile, legacy OT (Operational Technology) networks with internet-connected IT networks is a recipe for a catastrophic attack or outage (think of Stuxnet, or the Colonial Pipeline shutdown after ransomware hit its IT network).
 How do you architect the network to allow the AI to receive telemetry while ensuring it is physically impossible for hackers to send malicious commands back into the generator?
 &lt;div class=&quot;decision-card&quot;&gt;&lt;strong&gt;A. Implement a Stateful Inspection Firewall between the networks, blocking all traffic except port 443.&lt;/strong&gt;
 [[Select A-&gt;D5A]]&lt;/div&gt;
@@ -659,7 +659,7 @@ Site Omega is a subterranean, classified military facility producing weaponized 
 [[Proceed to Day 7-&gt;Day7]]
 &lt;/span&gt;</tw-passagedata><tw-passagedata pid="40" name="Day7" tags="" position="2750,200" size="100,100">&lt;span class=&quot;badge&quot;&gt;DAY 07  
 To maximize resource efficiency, Site Omega utilizes heavy local virtualization, packing dozens of researcher environments (Guest VMs) onto single physical hypervisors.
-A zero-day alert hits your desk. A vulnerability exists where a malicious script executed inside a Civilian Guest VM can manipulate the memory registers of the underlying hypervisor (Type 1 VMM). Once the hypervisor is compromised, the attacker can silently extract memory from a Classified VM sitting on the exact same physical rack.
+A zero-day alert hits your desk. A vulnerability exists where a malicious script executed inside a Civilian Guest VM can manipulate the memory registers of the underlying hypervisor (Type 1 VMM). Once the hypervisor is compromised, the attacker can silently extract memory from a Classified VM running on the exact same physical host.
 What is the formal architectural term for this specific attack path?
 &lt;div class=&quot;decision-card&quot;&gt;&lt;strong&gt;A. VDI Spoofing.&lt;/strong&gt;
 [[Select A-&gt;D7A]]&lt;/div&gt;
@@ -752,7 +752,7 @@ Incorrect (Trap). Passwords should never be encrypted. Encryption is reversible.
 &lt;br&gt;
 [[Review the Architecture Lesson-&gt;Debrief8]]
 &lt;/span&gt;</tw-passagedata><tw-passagedata pid="48" name="D8B" tags="" position="3350,225" size="100,100">&lt;&lt;silently&gt;&gt;\
-&lt;&lt;set $budget = ath.max(0, $budget + (-5000))&gt;&gt;
+&lt;&lt;set $budget = Math.max(0, $budget + (-5000))&gt;&gt;
 &lt;&lt;set $risk = Math.max(0, Math.min(100, $risk + (-16)))&gt;&gt;
 &lt;&lt;set $board = Math.max(0, Math.min(100, $board + (12)))&gt;&gt;
 &lt;&lt;set $compliance = Math.max(0, Math.min(100, $compliance + (18)))&gt;&gt;
@@ -844,7 +844,7 @@ HDCP prevents commercial movie piracy by encrypting the digital stream. However,
 &lt;&lt;/silently&gt;&gt;\
 &lt;span class=&quot;badge&quot;&gt;DECISION RECORDED  DAY 09
 Your choice: C. Implement TEMPEST shielding.
-Correct! TEMPEST (Telecommunications Electronics Material Protected from Emanating Spurious Transmissions) is the strict US Government specification for protecting against side-channel emanations. By building a Faraday cage (copper mesh) around the room, RF emissions cannot escape.
+Correct! TEMPEST is the US government code name for the study and control of compromising emanations. By building a Faraday cage (copper mesh) around the room, RF emissions cannot escape.
 &lt;br&gt;
 &lt;span class=&quot;delta&quot;&gt;[ Budget: -$45,000 | Risk: -15 | Board: +12 | Compliance: +20 ]&lt;/span&gt;
 &lt;br&gt;
@@ -867,14 +867,14 @@ Every electronic device emits electromagnetic radiation. A spy with a receiver o
 To stop this, architects use TEMPEST standards:
    Faraday Cages: Wrapping a room in conductive mesh to block RF.
    White Noise: Used to mask acoustic leakage (conversations).
-   Control Zones: Ensuring physical distance between the classified hardware and the outer perimeter of the facility, as RF signal strength drops exponentially over distance.
+   Control Zones: Ensuring physical distance between the classified hardware and the outer perimeter of the facility, as RF signal strength drops quickly with distance (roughly with the square of the distance).
 &lt;br&gt;
 [[Proceed to Day 10-&gt;Day10]]
 &lt;/span&gt;</tw-passagedata><tw-passagedata pid="58" name="Day10" tags="" position="4100,200" size="100,100">&lt;span class=&quot;badge&quot;&gt;DAY 10  
 The regulators from the Ministry of Defense have arrived. Site Omega is officially locking down.
 During the final interview, the lead auditor asks the CEO to explain why the facility is secure. The CEO boasts: &quot;Our perimeter firewall is impenetrable. If an attacker tries to hack us, the firewall stops them dead. That single device guarantees our security.&quot;
 The auditor glares at you, waiting to see if the CISO agrees with this flawed philosophy. How do you articulate the true security architecture of Site Omega?
-&lt;div class=&quot;decision-card&quot;&gt;&lt;strong&gt;A. &quot;The CEO is We practice a single-choke-point topology to ensure all security efforts are concentrated on the edge.&quot;&lt;/strong&gt;
+&lt;div class=&quot;decision-card&quot;&gt;&lt;strong&gt;A. &quot;The CEO is right. We practice a single-choke-point topology to ensure all security efforts are concentrated on the edge.&quot;&lt;/strong&gt;
 [[Select A-&gt;D10A]]&lt;/div&gt;
 &lt;div class=&quot;decision-card&quot;&gt;&lt;strong&gt;B. &quot;Security relies on a heterogeneous Defense-in-Depth architecture, backed by a localized Trusted Computing Base (TCB) where failures default to a closed state.&quot;&lt;/strong&gt;
 [[Select B-&gt;D10B]]&lt;/div&gt;
@@ -937,8 +937,8 @@ The cloud is simply someone else&#39;s computer. As we learned from the VM Escap
 &lt;/span&gt;</tw-passagedata><tw-passagedata pid="63" name="Debrief10" tags="" position="4400,200" size="100,100">&lt;span class=&quot;badge&quot;&gt;DAY 10 DEBRIEF  
    Defense-in-Depth: Also called Layered Defense. Attackers must bypass physical controls, then network controls, then host controls, and finally data encryption. 
    Heterogeneity: Don&#39;t buy 3 firewalls from the same vendor. If a zero-day drops for that vendor, all three layers fail simultaneously. 
-   Fail Safe / Fail Secure: If a system crashes, it must default to a secure state. (e.g., A firewall fails closed, dropping all traffic. A physical access gate during a fire alarm fails open to save human life).
-   Trusted Computing Base (TCB): The foundational core of a system (hardware, kernel, reference monitor) that is mathematically and physically isolated. If the TCB is compromised, the entire system is breached.
+   Fail Secure vs. Fail Safe: Fail secure means a failure leaves assets protected (a firewall fails closed and drops all traffic). Fail safe means a failure protects people (doors unlock during a fire alarm). Where human life is at stake, fail safe wins.
+   Trusted Computing Base (TCB): The foundational core of a system (hardware, kernel, reference monitor) that must be isolated and protected. If the TCB is compromised, the entire system is breached.
 &lt;br&gt;
 [[View Final Audit Results-&gt;Ending]]
 &lt;/span&gt;</tw-passagedata><tw-passagedata pid="64" name="Ending" tags="" position="4550,200" size="100,100">&lt;span class=&quot;badge&quot;&gt;FINAL AUDIT REPORT  SITE OMEGA
@@ -946,7 +946,7 @@ The 10-day architectural review has concluded. The Ministry of Defense auditors 
 &lt;&lt;if $risk &lt;= 40 and $compliance &gt;= 70 and $board &gt;= 60&gt;&gt;
 &lt;div class=&quot;debrief-box&quot; style=&quot;border-left: 3px solid #2ea043;&quot;&gt;
 &lt;strong&gt;CDR PASSED: EXCEPTIONAL ENGINEERING&lt;/strong&gt;&lt;br&gt;
-You have successfully guided Aegis Horizon through the highest tier of defense architecture. By strictly enforcing the Brewer-Nash model, isolating the SCADA network with Data Diodes, protecting quantum data with HSMs, and utilizing TEMPEST shielding, Site Omega is an impenetrable fortress. The facility goes dark.
+You have successfully guided Aegis Horizon through the highest tier of defense architecture. By strictly enforcing the Brewer-Nash model, isolating the SCADA network with Data Diodes, protecting quantum data with HSMs, and utilizing TEMPEST shielding, Site Omega is a well-defended facility. The facility goes dark.
 &lt;/div&gt;
 &lt;&lt;elseif $compliance &gt;= 50&gt;&gt;
 &lt;div class=&quot;debrief-box&quot; style=&quot;border-left: 3px solid #d29922;&quot;&gt;
@@ -960,7 +960,7 @@ A total failure in Security Architecture. The auditors cited catastrophic flaws 
 &lt;/div&gt;
 &lt;&lt;/if&gt;&gt;
 Thank you for playing this CISSP Domain 3 Mentorship Scenario.
-&lt;b&gt;If you like learning with us, please review us on [[Trustpilot-&gt;https:www.trustpilot.com/review/theinfosecvault.com?utm_medium=trustbox&amp;utm_source=TrustBoxReviewCollector]]&lt;/b&gt;
+&lt;b&gt;If you like learning with us, please review us on [[Trustpilot-&gt;https://www.trustpilot.com/review/theinfosecvault.com?utm_medium=trustbox&amp;utm_source=TrustBoxReviewCollector]]&lt;/b&gt;
 &lt;/span&gt;</tw-passagedata></tw-storydata>
 	<script id="script-sugarcube" type="text/javascript">
 	/*! SugarCube JS */
