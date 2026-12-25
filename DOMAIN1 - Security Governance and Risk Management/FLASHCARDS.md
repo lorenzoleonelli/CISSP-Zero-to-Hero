@@ -140,7 +140,7 @@ Access permissions
 
 <details> <summary>Show answer</summary>
 
-Access control list (ACL)
+Preventive controls
 
 </details>
 
