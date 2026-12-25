@@ -1,16 +1,13 @@
 ---
 term: Malspam
 slug: malspam
-manual_locked: false
 summary: Malspam is a short for "malicious spam," this refers to unsolicited emails
   used to deliver malware through infected attachments or links to malicious websites.
 summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - malware
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -21,11 +18,11 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "Malspam is a short for "malicious spam," this refers to unsolicited emails used to deliver malware through infected attachments or links to malicious websites."
+> Malspam is a short for "malicious spam," this refers to unsolicited emails used to deliver malware through infected attachments or links to malicious websites.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ### Huntress — Huntress Cybersecurity 101
-> "Malspam is a spam email that delivers malware, often through malicious attachments (like infected documents or executables) or links that, when clicked, download malware onto the recipient's device."
+> Malspam is a spam email that delivers malware, often through malicious attachments (like infected documents or executables) or links that, when clicked, download malware onto the recipient's device.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms

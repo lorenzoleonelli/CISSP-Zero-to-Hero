@@ -1,35 +1,26 @@
 ---
 term: evaluation
 slug: evaluation
-manual_locked: false
-summary: 'Assessment of an information system against defined security criteria (for
-  example, against the TCSEC or against a profile based on the Common Criteria). (Compare:
-  certification.)'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary: Assessment of an information system against defined security criteria (for
+  example, against the TCSEC or against a profile based on the Common Criteria).
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- certification
 - information-system
-- security-criteria
-- profile
-- cc
-- tcsec
-review_status: sourced_draft
-review_reasons: []
+- trusted-computer-system-evaluation-criteria-tcsec
+- common-criteria
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "Assessment of an information system against defined security criteria (for example, against the TCSEC or against a profile based on the Common Criteria). (Compare: certification.)"
+### IETF RFC 4949 — IETF RFC 4949
+> (I) Assessment of an information system against defined security criteria (for example, against the TCSEC or against a profile based on the Common Criteria). (Compare: certification.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [certification](certification.md)
 - [information-system](information-system.md)
-- [security-criteria](security-criteria.md)
-- [profile](profile.md)
-- [cc](cc.md)
-- [tcsec](tcsec.md)
+- [trusted-computer-system-evaluation-criteria-tcsec](trusted-computer-system-evaluation-criteria-tcsec.md)
+- [common-criteria](common-criteria.md)

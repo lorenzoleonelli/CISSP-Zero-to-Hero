@@ -1,15 +1,13 @@
 ---
 term: Dump data
 slug: dump-data
-manual_locked: false
 summary: Dump data is a complete copy of information from a database that's been exported
   into a structured file format. It includes both the actual data stored in the database
   and the underlying structure that defines how that data is organized.
 summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -17,5 +15,5 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "Dump data is a complete copy of information from a database that's been exported into a structured file format. It includes both the actual data stored in the database and the underlying structure that defines how that data is organized."
+> Dump data is a complete copy of information from a database that's been exported into a structured file format. It includes both the actual data stored in the database and the underlying structure that defines how that data is organized.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101

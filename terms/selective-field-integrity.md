@@ -1,31 +1,21 @@
 ---
 term: selective-field integrity
 slug: selective-field-integrity
-manual_locked: false
-summary: 'A data integrity service that preserves integrity for one or more parts
-  (i.e., fields) of each packet. (See: selective-field confidentiality.) Tutorial:
-  Data integrity service may be implemented in a protocol to protect the SDU part
-  of packets, the PCI part, or both.'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary: A data integrity service that preserves integrity for one or more parts (i.e.,
+  fields) of each packet.
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- selective-field-confidentiality
-- authentication-header-ah
-- data-integrity-service
-- integrity
-- packet
-- sdu
-- pci
-review_status: sourced_draft
-review_reasons: []
+- data-integrity
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> A data integrity service that preserves integrity for one or more parts (i.e., fields) of each packet. (See: selective-field confidentiality.)
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A data integrity service that preserves integrity for one or more parts (i.e., fields) of each packet. (See: selective-field confidentiality.)
 >
 > Tutorial: Data integrity service may be implemented in a protocol to protect the SDU part of packets, the PCI part, or both.
 > - SDU protection: When service is provided for SDUs, it usually is applied to entire SDUs, but it might be applied only to parts of SDUs in some situations. For example, an IPS Application-Layer protocol might need protection of only part of each packet, and this might enable faster processing.
@@ -33,10 +23,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [selective-field-confidentiality](selective-field-confidentiality.md)
-- [authentication-header-ah](authentication-header-ah.md)
-- [data-integrity-service](data-integrity-service.md)
-- [integrity](integrity.md)
-- [packet](packet.md)
-- [sdu](sdu.md)
-- [pci](pci.md)
+- [data-integrity](data-integrity.md)

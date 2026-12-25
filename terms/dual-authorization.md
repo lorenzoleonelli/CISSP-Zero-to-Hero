@@ -1,7 +1,6 @@
 ---
 term: dual authorization
 slug: dual-authorization
-manual_locked: false
 summary: A system of storage and handling that is designed to prohibit individual
   access to certain resources by requiring the presence and actions of at least two
   authorized persons, each capable of detecting incorrect or unauthorized security
@@ -9,9 +8,7 @@ summary: A system of storage and handling that is designed to prohibit individua
 summary_source: NIST CSRC (NIST SP 800-172r3)
 aliases: []
 related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-172r3)
@@ -22,9 +19,9 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-172r3)
-> "A system of storage and handling that is designed to prohibit individual access to certain resources by requiring the presence and actions of at least two authorized persons, each capable of detecting incorrect or unauthorized security procedures with respect to the task being performed."
+> A system of storage and handling that is designed to prohibit individual access to certain resources by requiring the presence and actions of at least two authorized persons, each capable of detecting incorrect or unauthorized security procedures with respect to the task being performed.
 > Link: https://csrc.nist.gov/glossary/term/dual_authorization
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-171 Rev. 2, NIST SP 800-172, NIST SP 800-172A)
-> "The system of storage and handling designed to prohibit individual access to certain resources by requiring the presence and actions of at least two authorized persons, each capable of detecting incorrect or unauthorized security procedures with respect to the task being performed."
+> The system of storage and handling designed to prohibit individual access to certain resources by requiring the presence and actions of at least two authorized persons, each capable of detecting incorrect or unauthorized security procedures with respect to the task being performed.
 > Link: https://csrc.nist.gov/glossary/term/dual_authorization

@@ -1,38 +1,31 @@
 ---
-term: Infrastructure as Code (IaC)
+term: infrastructure as code
 slug: infrastructure-as-code-iac
-manual_locked: false
-summary: A DevOps practice that manages and provisions IT infrastructure using machine-readable
-  configuration files instead of physical hardware setup or manual console clicking.
-summary_source: CISA Glossary
+summary: The process of managing and provisioning an organization’s IT infrastructure
+  using machine-readable configuration files, rather than employing physical hardware
+  configuration or interactive configuration tools.
+summary_source: NIST CSRC (NIST SP 800-172)
 aliases:
-- Infrastructure as Code
-- IaC
+- IAC
 related_terms:
-- devops
-- machine-readable
-- hardware
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- provisioning
+review_status: sourced
 sources:
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-172)
+  url: https://csrc.nist.gov/glossary/term/iac
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-172)
-  url: https://csrc.nist.gov/glossary/term/infrastructure_as_code
 ---
 
+### NIST CSRC — NIST CSRC (NIST SP 800-172)
+> The process of managing and provisioning an organization’s IT infrastructure using machine-readable configuration files, rather than employing physical hardware configuration or interactive configuration tools.
+> Link: https://csrc.nist.gov/glossary/term/iac
+
 ### CISA — CISA Glossary
-> "A DevOps practice that manages and provisions IT infrastructure using machine-readable configuration files instead of physical hardware setup or manual console clicking."
+> A DevOps practice that manages and provisions IT infrastructure using machine-readable configuration files instead of physical hardware setup or manual console clicking.
 > Link: https://www.cisa.gov/
 
-### NIST CSRC — NIST CSRC (NIST SP 800-172)
-> "The process of managing and provisioning an organization’s IT infrastructure using machine-readable configuration files, rather than employing physical hardware configuration or interactive configuration tools."
-> Link: https://csrc.nist.gov/glossary/term/infrastructure_as_code
-
 ## Related Terms
-- [devops](devops.md)
-- [machine-readable](machine-readable.md)
-- [hardware](hardware.md)
+- [provisioning](provisioning.md)

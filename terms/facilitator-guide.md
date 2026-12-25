@@ -1,7 +1,6 @@
 ---
 term: Facilitator Guide
 slug: facilitator-guide
-manual_locked: false
 summary: A document for an exercise facilitator that includes the material the facilitator
   needs for the exercise, such as the exercise’s purpose, scope, objectives, and scenario;
   a list of questions regarding the scenario that address the exercise’s objectives;
@@ -9,8 +8,7 @@ summary: A document for an exercise facilitator that includes the material the f
 summary_source: NIST CSRC (NIST SP 800-84)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-84)
@@ -18,5 +16,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-84)
-> "A document for an exercise facilitator that includes the material the facilitator needs for the exercise, such as the exercise’s purpose, scope, objectives, and scenario; a list of questions regarding the scenario that address the exercise’s objectives; and a copy of the IT plan being exercised."
+> A document for an exercise facilitator that includes the material the facilitator needs for the exercise, such as the exercise’s purpose, scope, objectives, and scenario; a list of questions regarding the scenario that address the exercise’s objectives; and a copy of the IT plan being exercised.
 > Link: https://csrc.nist.gov/glossary/term/facilitator_guide

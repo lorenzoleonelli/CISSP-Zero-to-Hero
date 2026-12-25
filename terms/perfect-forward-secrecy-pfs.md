@@ -1,39 +1,45 @@
 ---
 term: Perfect Forward Secrecy (PFS)
 slug: perfect-forward-secrecy-pfs
-manual_locked: false
-summary: An option that causes a new secret key to be created and shared through a
-  new Diffie-Hellman key exchange for each IPsec SA. This provides protection against
-  the use of compromised old keys that could be used to attack the newer derived keys
-  still in use for integrity and confidentiality protection.
-summary_source: NIST CSRC (NIST SP 800-77 Rev. 1)
+summary: 'Another name for forward secrecy: compromising a long-term key does not
+  expose earlier sessions, because each session uses fresh ephemeral keys. In IPsec,
+  enabling PFS makes each new security association run a new Diffie-Hellman exchange.'
+summary_source: theinfosecvault
 aliases:
-- Perfect Forward Secrecy
 - PFS
 related_terms:
-- public-key-forward-secrecy-pfs
-- secret-key
-- diffie-hellman-key-exchange
-- integrity
-- confidentiality
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- forward-secrecy
+- diffie-hellman
+review_status: verified
 sources:
+- name: Personal
+  ref: theinfosecvault
+  url: https://theinfosecvault.com
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-77)
+  url: https://csrc.nist.gov/glossary/term/perfect_forward_secrecy
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-77 Rev. 1)
   url: https://csrc.nist.gov/glossary/term/perfect_forward_secrecy
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-77 Rev. 1)
-> "An option that causes a new secret key to be created and shared through a new Diffie-Hellman key exchange for each IPsec SA. This provides protection against the use of compromised old keys that could be used to attack the newer derived keys still in use for integrity and confidentiality protection."
+### Personal — theinfosecvault
+> Another name for forward secrecy: compromising a long-term key does not expose earlier sessions, because each session uses fresh ephemeral keys. In IPsec, enabling PFS makes each new security association run a new Diffie-Hellman exchange.
+> Link: https://theinfosecvault.com
+
+### NIST CSRC — NIST CSRC (NIST SP 800-77)
+> An option available during quick mode that causes a new shared secret to be created through a Diffie-Hellman exchange for each IPsec SA.
 > Link: https://csrc.nist.gov/glossary/term/perfect_forward_secrecy
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> For a key agreement protocol, the property that compromises long-term keying material does not compromise session keys that were previously derived from the long-term material. (Compare: public-key forward secrecy.)
+### NIST CSRC — NIST CSRC (NIST SP 800-77 Rev. 1)
+> An option that causes a new secret key to be created and shared through a new Diffie-Hellman key exchange for each IPsec SA. This provides protection against the use of compromised old keys that could be used to attack the newer derived keys still in use for integrity and confidentiality protection.
+> Link: https://csrc.nist.gov/glossary/term/perfect_forward_secrecy
+
+### IETF RFC 4949 — IETF RFC 4949
+> (I) For a key agreement protocol, the property that compromises long-term keying material does not compromise session keys that were previously derived from the long-term material. (Compare: public-key forward secrecy.)
 >
 > Usage: Some existing RFCs use this term but either do not define it or do not define it precisely. While preparing this Glossary, we found this to be a muddled area. Experts did not agree. For all practical purposes, the literature defines "perfect forward secrecy" by stating the Diffie-Hellman-Merkle algorithm. The term "public-key forward secrecy" (suggested by Hilarie Orman) and the definition stated for it in this Glossary were crafted to be compatible with current Internet documents, yet be narrow and leave room for improved terminology.
 >
@@ -56,8 +62,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [public-key-forward-secrecy-pfs](public-key-forward-secrecy-pfs.md)
-- [secret-key](secret-key.md)
-- [diffie-hellman-key-exchange](diffie-hellman-key-exchange.md)
-- [integrity](integrity.md)
-- [confidentiality](confidentiality.md)
+- [forward-secrecy](forward-secrecy.md)
+- [diffie-hellman](diffie-hellman.md)

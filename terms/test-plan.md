@@ -1,15 +1,13 @@
 ---
 term: Test Plan
 slug: test-plan
-manual_locked: false
 summary: A document that outlines the specific steps that will be performed for a
   particular test, including the required logistical items and expected outcome or
   response for each step.
 summary_source: NIST CSRC (NIST SP 800-84)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-84)
@@ -17,5 +15,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-84)
-> "A document that outlines the specific steps that will be performed for a particular test, including the required logistical items and expected outcome or response for each step."
+> A document that outlines the specific steps that will be performed for a particular test, including the required logistical items and expected outcome or response for each step.
 > Link: https://csrc.nist.gov/glossary/term/test_plan

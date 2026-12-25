@@ -1,7 +1,6 @@
 ---
 term: Clickjacking
 slug: clickjacking
-manual_locked: false
 summary: Clickjacking, also known as a UI redress attack, is a method used by hackers
   to trick users into clicking something different from what they intend. Using deceptive
   design techniques, attackers overlay hidden or invisible elements (like buttons
@@ -9,8 +8,7 @@ summary: Clickjacking, also known as a UI redress attack, is a method used by ha
 summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -18,5 +16,5 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "Clickjacking, also known as a UI redress attack, is a method used by hackers to trick users into clicking something different from what they intend. Using deceptive design techniques, attackers overlay hidden or invisible elements (like buttons or links) over seemingly harmless interfaces."
+> Clickjacking, also known as a UI redress attack, is a method used by hackers to trick users into clicking something different from what they intend. Using deceptive design techniques, attackers overlay hidden or invisible elements (like buttons or links) over seemingly harmless interfaces.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101

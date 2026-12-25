@@ -1,7 +1,6 @@
 ---
 term: risk escalation
 slug: risk-escalation
-manual_locked: false
 summary: Occurs when a particular threshold is reached, either based on a time frame
   or some other risk condition, thus requiring a higher level of attention. For example,
   a risk that has remained through more than two fiscal periods without adequate treatment
@@ -9,8 +8,7 @@ summary: Occurs when a particular threshold is reached, either based on a time f
 summary_source: NIST CSRC (NISTIR 8286B-upd1)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8286B-upd1)
@@ -18,5 +16,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 8286B-upd1)
-> "Occurs when a particular threshold is reached, either based on a time frame or some other risk condition, thus requiring a higher level of attention. For example, a risk that has remained through more than two fiscal periods without adequate treatment might be flagged for additional scrutiny. Another condition for escalation might occur if, during risk monitoring, conditions indicate that the risk exposure rating will significantly exceed the initial estimates."
+> Occurs when a particular threshold is reached, either based on a time frame or some other risk condition, thus requiring a higher level of attention. For example, a risk that has remained through more than two fiscal periods without adequate treatment might be flagged for additional scrutiny. Another condition for escalation might occur if, during risk monitoring, conditions indicate that the risk exposure rating will significantly exceed the initial estimates.
 > Link: https://csrc.nist.gov/glossary/term/risk_escalation

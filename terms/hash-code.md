@@ -1,40 +1,28 @@
 ---
 term: hash code
 slug: hash-code
-manual_locked: false
 summary: 'Synonym for "hash result" or "hash function". Deprecated Term: IDOCs SHOULD
   NOT use this term; it mixes concepts in a potentially misleading way. A hash result
   is not a "code", and a hash function does not "encode" in any sense defined by this
-  glossary. (See: hash value, message digest.)'
-summary_source: IETF RFC 4949 (Deprecated usage)
+  glossary.'
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- hash-value
-- message-digest
-- hash-result
-- cryptographic-hash-function
+- hash-function
 - encode
-- hash-digest
-- md
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Deprecated usage)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
-> Synonym for "hash result" or "hash function".
+### IETF RFC 4949 — IETF RFC 4949
+> (D) Synonym for "hash result" or "hash function".
 >
 > Deprecated Term: IDOCs SHOULD NOT use this term; it mixes concepts in a potentially misleading way. A hash result is not a "code", and a hash function does not "encode" in any sense defined by this glossary. (See: hash value, message digest.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [hash-value](hash-value.md)
-- [message-digest](message-digest.md)
-- [hash-result](hash-result.md)
-- [cryptographic-hash-function](cryptographic-hash-function.md)
+- [hash-function](hash-function.md)
 - [encode](encode.md)
-- [hash-digest](hash-digest.md)
-- [md](md.md)

@@ -1,17 +1,14 @@
 ---
 term: phenomenologies
 slug: phenomenologies
-manual_locked: false
 summary: Physical phenomena such as radio frequencies, inertial sensors, and scene
   mapping, as well as diverse sources and data paths using those physical phenomena
   (e.g., multiple radio frequencies) to provide interchangeable solutions to users
   to ensure robust availability.
 summary_source: NIST CSRC (NISTIR 8323, NIST IR 8323r1)
 aliases: []
-related_terms:
-- availability
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8323, NIST IR 8323r1)
@@ -19,8 +16,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 8323, NIST IR 8323r1)
-> "Physical phenomena such as radio frequencies, inertial sensors, and scene mapping, as well as diverse sources and data paths using those physical phenomena (e.g., multiple radio frequencies) to provide interchangeable solutions to users to ensure robust availability."
+> Physical phenomena such as radio frequencies, inertial sensors, and scene mapping, as well as diverse sources and data paths using those physical phenomena (e.g., multiple radio frequencies) to provide interchangeable solutions to users to ensure robust availability.
 > Link: https://csrc.nist.gov/glossary/term/phenomenologies
-
-## Related Terms
-- [availability](availability.md)

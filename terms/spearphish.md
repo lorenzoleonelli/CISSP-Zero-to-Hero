@@ -1,7 +1,6 @@
 ---
 term: Spearphish
 slug: spearphish
-manual_locked: false
 summary: A malicious attack, spear phishing is a targeted form of phishing that uses
   personalized emails or messages to trick a specific individual or organization into
   revealing sensitive information or downloading malware
@@ -12,8 +11,7 @@ related_terms:
 - phishing
 - sensitive-information
 - malware
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -21,7 +19,7 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "A malicious attack, spear phishing is a targeted form of phishing that uses personalized emails or messages to trick a specific individual or organization into revealing sensitive information or downloading malware"
+> A malicious attack, spear phishing is a targeted form of phishing that uses personalized emails or messages to trick a specific individual or organization into revealing sensitive information or downloading malware
 > Link: https://www.cisa.gov/
 
 ## Related Terms

@@ -1,37 +1,10 @@
 ---
 term: SCIF
 slug: scif
-manual_locked: false
-summary: '/U.S. Government/ "An accredited area, room, group of rooms, building, or
-  installation where SCI may be stored, used, discussed, and/or processed." [C4009]
-  (See: SCI. Compare: shielded enclosure.)'
-summary_source: IETF RFC 4949 (Other / Non-security term)
-aliases:
-- sensitive compartmented information facility (SCIF)
-- sensitive compartmented information facility
-related_terms:
-- sci
-- shielded-enclosure
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
-sources:
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Other / Non-security term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Other / Non-security term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
+redirect_to: sensitive-compartmented-information-facility-scif
+summary: '"An accredited area, room, group of rooms, building, or installation where
+  SCI may be stored, used, discussed, and/or processed." [C4009]'
+review_status: redirect
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> "See: sensitive compartmented information facility."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> "/U.S. Government/ "An accredited area, room, group of rooms, building, or installation where SCI may be stored, used, discussed, and/or processed." [C4009] (See: SCI. Compare: shielded enclosure.)"
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [sci](sci.md)
-- [shielded-enclosure](shielded-enclosure.md)
+This term is covered in [sensitive compartmented information facility (SCIF)](sensitive-compartmented-information-facility-scif.md).

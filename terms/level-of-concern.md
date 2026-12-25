@@ -1,31 +1,22 @@
 ---
 term: level of concern
 slug: level-of-concern
-manual_locked: false
-summary: '/U.S. DoD/ A rating assigned to an information system that indicates the
-  extent to which protective measures, techniques, and procedures must be applied.
-  (See: critical, sensitive, level of robustness.)'
-summary_source: IETF RFC 4949 (Normative / Defined term)
+summary: A rating assigned to an information system that indicates the extent to which
+  protective measures, techniques, and procedures must be applied.
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- critical
-- sensitive
-- level-of-robustness
 - information-system
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "/U.S. DoD/ A rating assigned to an information system that indicates the extent to which protective measures, techniques, and procedures must be applied. (See: critical, sensitive, level of robustness.)"
+### IETF RFC 4949 — IETF RFC 4949
+> (N) /U.S. DoD/ A rating assigned to an information system that indicates the extent to which protective measures, techniques, and procedures must be applied. (See: critical, sensitive, level of robustness.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [critical](critical.md)
-- [sensitive](sensitive.md)
-- [level-of-robustness](level-of-robustness.md)
 - [information-system](information-system.md)

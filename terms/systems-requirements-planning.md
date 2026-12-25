@@ -1,7 +1,6 @@
 ---
 term: Systems Requirements Planning
 slug: systems-requirements-planning
-manual_locked: false
 summary: 'In the NICE Framework, cybersecurity work where a person: Consults with
   customers to gather and evaluate functional requirements and translates these requirements
   into technical solutions; provides guidance to customers about applicability of
@@ -9,9 +8,8 @@ summary: 'In the NICE Framework, cybersecurity work where a person: Consults wit
 summary_source: CISA Glossary
 aliases: []
 related_terms:
-- cybersecurity
-review_status: sourced_draft
-review_reasons: []
+- information-system
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -19,8 +17,8 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "In the NICE Framework, cybersecurity work where a person: Consults with customers to gather and evaluate functional requirements and translates these requirements into technical solutions; provides guidance to customers about applicability of information systems to meet business needs."
+> In the NICE Framework, cybersecurity work where a person: Consults with customers to gather and evaluate functional requirements and translates these requirements into technical solutions; provides guidance to customers about applicability of information systems to meet business needs.
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [cybersecurity](cybersecurity.md)
+- [information-system](information-system.md)

@@ -1,34 +1,22 @@
 ---
 term: identification information
 slug: identification-information
-manual_locked: false
-summary: 'Synonym for "identifier"; synonym for "authentication information". (See:
-  authentication, identifying information.) Deprecated Term: IDOCs SHOULD NOT use
-  this term as a synonym for either of those terms; this term (a) is not as precise
-  as they are and (b) mixes concepts in a potentially misleading way.'
-summary_source: IETF RFC 4949 (Deprecated usage)
+summary: 'Synonym for "identifier"; synonym for "authentication information". Deprecated
+  Term: IDOCs SHOULD NOT use this term as a synonym for either of those terms; this
+  term (a) is not as precise as they are and (b) mixes concepts in a potentially misleading
+  way.'
+summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- authentication
-- identifying-information
-- identifier
-- authentication-information
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Deprecated usage)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
-> Synonym for "identifier"; synonym for "authentication information". (See: authentication, identifying information.)
+### IETF RFC 4949 — IETF RFC 4949
+> (D) Synonym for "identifier"; synonym for "authentication information". (See: authentication, identifying information.)
 >
 > Deprecated Term: IDOCs SHOULD NOT use this term as a synonym for either of those terms; this term (a) is not as precise as they are and (b) mixes concepts in a potentially misleading way. Instead, use "identifier" or "authentication information", depending on what is meant.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [authentication](authentication.md)
-- [identifying-information](identifying-information.md)
-- [identifier](identifier.md)
-- [authentication-information](authentication-information.md)

@@ -1,30 +1,27 @@
 ---
-term: Internet Protocol Suite (IPS)
+term: Internet Protocol Suite
 slug: internet-protocol-suite-ips
-manual_locked: false
 summary: 'The set of network communication protocols that are specified by the IETF,
   and approved as Internet Standards by the IESG, within the oversight of the IAB.
-  (See: OSIRM Security Architecture.'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+  Usage: This set of protocols is popularly known as "TCP/IP" because TCP and IP are
+  its most basic and important components.'
+summary_source: IETF RFC 4949
 aliases:
-- Internet Protocol Suite
 - IPS
 related_terms:
-- osirm-security-architecture
-- open-systems-interconnection-osi-reference-model-osirm
 - internet-engineering-task-force-ietf
-- iesg
-- iab
-review_status: sourced_draft
-review_reasons: []
+- internet-standard
+- transmission-control-protocol-internet-protocol-tcp-ip
+- transmission-control-protocol-tcp
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> The set of network communication protocols that are specified by the IETF, and approved as Internet Standards by the IESG, within the oversight of the IAB. (See: OSIRM Security Architecture. Compare: OSIRM.)
+### IETF RFC 4949 — IETF RFC 4949
+> (I) The set of network communication protocols that are specified by the IETF, and approved as Internet Standards by the IESG, within the oversight of the IAB. (See: OSIRM Security Architecture. Compare: OSIRM.)
 >
 > Usage: This set of protocols is popularly known as "TCP/IP" because TCP and IP are its most basic and important components.
 >
@@ -87,8 +84,7 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [osirm-security-architecture](osirm-security-architecture.md)
-- [open-systems-interconnection-osi-reference-model-osirm](open-systems-interconnection-osi-reference-model-osirm.md)
 - [internet-engineering-task-force-ietf](internet-engineering-task-force-ietf.md)
-- [iesg](iesg.md)
-- [iab](iab.md)
+- [internet-standard](internet-standard.md)
+- [transmission-control-protocol-internet-protocol-tcp-ip](transmission-control-protocol-internet-protocol-tcp-ip.md)
+- [transmission-control-protocol-tcp](transmission-control-protocol-tcp.md)

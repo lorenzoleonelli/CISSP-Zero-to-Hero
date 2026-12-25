@@ -1,20 +1,14 @@
 ---
 term: System Integrity
 slug: system-integrity
-manual_locked: false
 summary: The attribute of an information system when it performs its intended function
   in an unimpaired manner, free from deliberate or inadvertent unauthorized manipulation
   of the system.
 summary_source: CISA Glossary
 aliases: []
 related_terms:
-- recovery
-- system-integrity-service
-- attribute
 - information-system
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -25,7 +19,7 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "The attribute of an information system when it performs its intended function in an unimpaired manner, free from deliberate or inadvertent unauthorized manipulation of the system."
+> The attribute of an information system when it performs its intended function in an unimpaired manner, free from deliberate or inadvertent unauthorized manipulation of the system.
 > Link: https://www.cisa.gov/
 
 ### IETF RFC 4949 — IETF RFC 4949
@@ -37,7 +31,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [recovery](recovery.md)
-- [system-integrity-service](system-integrity-service.md)
-- [attribute](attribute.md)
 - [information-system](information-system.md)

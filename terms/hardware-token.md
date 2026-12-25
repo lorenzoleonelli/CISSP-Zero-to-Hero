@@ -1,30 +1,26 @@
 ---
-term: hardware token
+term: Hardware Token
 slug: hardware-token
-manual_locked: false
-summary: Something that the claimant possesses and controls (such as a key or password)
-  that is used to authenticate a claim. See cryptographic token.
-summary_source: 'via token: NIST CSRC (CNSSI 4009-2015)'
+summary: A physical device that proves possession during authentication, for example
+  by generating one-time passwords or holding a private key.
+summary_source: theinfosecvault
 aliases: []
 related_terms:
-- token
-- password
-- authenticate
-- cryptographic-token
-review_status: sourced_draft
-review_reasons: []
+- possession
+- one-time-password
+- private-key
+review_status: verified
 sources:
-- name: IETF RFC 4949
-  ref: IETF RFC 4949
-  url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: Personal
+  ref: theinfosecvault
+  url: https://theinfosecvault.com
 ---
 
-### IETF RFC 4949 — IETF RFC 4949
-> "See: token."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
+### Personal — theinfosecvault
+> A physical device that proves possession during authentication, for example by generating one-time passwords or holding a private key.
+> Link: https://theinfosecvault.com
 
 ## Related Terms
-- [token](token.md)
-- [password](password.md)
-- [authenticate](authenticate.md)
-- [cryptographic-token](cryptographic-token.md)
+- [possession](possession.md)
+- [one-time-password](one-time-password.md)
+- [private-key](private-key.md)

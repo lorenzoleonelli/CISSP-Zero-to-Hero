@@ -6,13 +6,13 @@
 
 2. Who is responsible for classifying data?
 
-<details> <summary>Show answer</summary> The [data owner](../terms/data-owner.md). </details>
+<details> <summary>Show answer</summary> The data owner. </details>
 
 3. What is the purpose of data classification?
 
 <details> <summary>Show answer</summary> To ensure proper handling, protection, and retention based on sensitivity. </details>
 
-4. What are common data classification levels in a business environment?
+4. What are common data [classification levels](../terms/classification-level.md) in a business environment?
 
 <details> <summary>Show answer</summary> Public, internal, confidential, and restricted. </details>
 
@@ -20,9 +20,9 @@
 
 <details> <summary>Show answer</summary> Unclassified, confidential, secret, and top secret. </details>
 
-6. What role ensures [security controls](../terms/security-controls.md) are applied correctly?
+6. What role ensures [security controls](../terms/security-control.md) are applied correctly?
 
-<details> <summary>Show answer</summary> The [data custodian](../terms/data-custodian.md). </details>
+<details> <summary>Show answer</summary> The data custodian. </details>
 
 7. Who is responsible for ensuring security policies are enforced on data?
 
@@ -54,7 +54,7 @@
 
 14. What control is used to protect data in transit?
 
-<details> <summary>Show answer</summary> Encryption (e.g., TLS, IPsec) </details>
+<details> <summary>Show answer</summary> Encryption (e.g., [TLS](../terms/transport-layer-security-tls.md), IPsec) </details>
 
 15. Make 2 Examples of controls used to protect data at rest?
 
@@ -66,7 +66,7 @@
 
 17. How can organizations prevent unauthorized data access during disposal?
 
-<details> <summary>Show answer</summary> Sanitization (clearing, purging, or cryptographic erasure), shredding, or degaussing. </details>
+<details> <summary>Show answer</summary> [Sanitization](../terms/sanitization.md) (clearing, purging, or cryptographic erasure), shredding, or degaussing. </details>
 
 18. What is the purpose of a data retention policy?
 
@@ -74,7 +74,7 @@
 
 19. What regulation heavily influences data retention policies in healthcare?
 
-<details> <summary>Show answer</summary> HIPAA </details>
+<details> <summary>Show answer</summary> [HIPAA](../terms/health-insurance-portability-and-accountability-act.md) </details>
 
 20. What is tokenization?
 
@@ -82,9 +82,9 @@
 
 21. What is masking in [data security](../terms/data-security.md)?
 
-<details> <summary>Show answer</summary> Hiding parts of data to protect sensitive information. </details>
+<details> <summary>Show answer</summary> Hiding parts of data to protect [sensitive information](../terms/sensitive-information.md). </details>
 
-22. How does hashing help in [data security](../terms/data-security.md)?
+22. How does [hashing](../terms/hashing.md) help in data security?
 
 <details> <summary>Show answer</summary> It converts data into a fixed-length output that cannot be reversed. </details>
 
@@ -106,23 +106,23 @@
 
 27. What is an example of an [access control model](../terms/access-control-model.md) that protects data?
 
-<details> <summary>Show answer</summary> Role-based access control (RBAC). </details>
+<details> <summary>Show answer</summary> [Role-based access control](../terms/role-based-access-control.md) (RBAC). </details>
 
-28. What type of access control is based on security labels and classifications?
+28. What type of [access control](../terms/access-control.md) is based on security labels and classifications?
 
-<details> <summary>Show answer</summary> Mandatory Access Control (MAC). </details>
+<details> <summary>Show answer</summary> [Mandatory Access Control](../terms/mandatory-access-control-mac.md) (MAC). </details>
 
-29. What is [personally identifiable information (PII)](../terms/personally-identifiable-information-pii.md)?
+29. What is [personally identifiable information](../terms/personally-identifiable-information-pii.md) (PII)?
 
 <details> <summary>Show answer</summary> Information that can identify an individual, like name or SSN. </details>
 
-30. What does GDPR stand for?
+30. What does [GDPR](../terms/general-data-protection-regulation-gdpr.md) stand for?
 
-<details> <summary>Show answer</summary> [General Data Protection Regulation](../terms/general-data-protection-regulation-gdpr.md). </details>
+<details> <summary>Show answer</summary> General Data Protection Regulation. </details>
 
 31. What is the main focus of HIPAA?
 
-<details> <summary>Show answer</summary> Protecting healthcare-related personal information (PHI). </details>
+<details> <summary>Show answer</summary> Protecting healthcare-related personal information ([PHI](../terms/protected-health-information-phi.md)). </details>
 
 32. What is data minimization?
 
@@ -132,15 +132,15 @@
 
 <details> <summary>Show answer</summary> GDPR provision allowing individuals to request data deletion. </details>
 
-34. What compliance standard focuses on [payment card](../terms/payment-card.md) security?
+34. What compliance standard focuses on payment card security?
 
-<details> <summary>Show answer</summary> [PCI DSS](../terms/pci-dss.md) ([Payment Card Industry Data Security Standard](../terms/payment-card-industry-data-security-standard.md)). </details>
+<details> <summary>Show answer</summary> [PCI DSS](../terms/payment-card-industry-data-security-standard.md) (Payment Card Industry Data Security Standard). </details>
 
 35. What is the purpose of a [data breach](../terms/data-breach.md) response policy?
 
-<details> <summary>Show answer</summary> To define how an organization should respond to a [data breach](../terms/data-breach.md). </details>
+<details> <summary>Show answer</summary> To define how an organization should respond to a data breach. </details>
 
-36. What is an [Information Security](../terms/information-security-infosec.md) Policy (ISP)?
+36. What is an [Information Security Policy](../terms/information-security-policy.md) (ISP)?
 
 <details> <summary>Show answer</summary> A high-level document outlining security expectations and responsibilities. </details>
 
@@ -150,13 +150,13 @@
 
 38. An example of a [risk management](../terms/risk-management.md) framework widely used for asset security?
 
-<details> <summary>Show answer</summary> NIST Risk Management Framework (RMF). </details>
+<details> <summary>Show answer</summary> [NIST](../terms/national-institute-of-standards-and-technology-nist.md) Risk Management Framework (RMF). </details>
 
 39. What is shadow IT?
 
 <details> <summary>Show answer</summary> Unauthorized use of IT resources or applications. </details>
 
-40. What is the biggest insider threat to [data security](../terms/data-security.md)?
+40. What is the biggest [insider threat](../terms/insider-threat.md) to data security?
 
 <details> <summary>Show answer</summary> Employees mishandling sensitive information. </details>
 
@@ -170,17 +170,17 @@
 
 43. What is Scoping in risk management?
 
-<details> <summary>Show answer</summary> The process of selecting only relevant [security controls](../terms/security-controls.md) from a broader standard or baseline for a specific system or environment. </details>
+<details> <summary>Show answer</summary> The process of selecting only relevant security controls from a broader standard or baseline for a specific system or environment. </details>
 
 44. What is Secure Disposal?
 
 <details> <summary>Show answer</summary> The process of permanently destroying or erasing data to prevent [unauthorized access](../terms/unauthorized-access.md) or recovery. </details>
 
-45. A minimum set of [security controls](../terms/security-controls.md) required to protect a system, often customized for specific operating systems or applications.
+45. A minimum set of security controls required to protect a system, often customized for specific operating systems or applications.
 
 <details> <summary>Show answer</summary> Security Baseline </details>
 
-46. A measure designed to protect data and systems from [unauthorized access](../terms/unauthorized-access.md), use, disclosure, modification, or destruction.
+46. A measure designed to protect data and systems from unauthorized access, use, disclosure, modification, or destruction.
 
 <details> <summary>Show answer</summary> Security Control </details>
 
@@ -192,7 +192,7 @@
 
 <details> <summary>Show answer</summary> Sensitivity </details>
 
-49. A method of physically destroying storage media by disintegrating it into small pieces to prevent [data reconstruction](../terms/data-reconstruction.md).
+49. A method of physically destroying storage media by disintegrating it into small pieces to prevent data reconstruction.
 
 <details> <summary>Show answer</summary> Shredding </details>
 
@@ -212,13 +212,13 @@
 
 <details> <summary>Show answer</summary> **Labeling** embeds machine-readable metadata so systems like DLP can enforce rules automatically; **Marking** places human-readable headers, footers, or physical stickers to alert users. </details>
 
-54. Which [classification level](../terms/classification-level.md) should be applied to a server or storage medium holding multiple datasets of different sensitivity levels?
+54. Which classification level should be applied to a server or storage medium holding multiple datasets of different sensitivity levels?
 
-<details> <summary>Show answer</summary> Always classify and protect the asset according to the **highest [classification level](../terms/classification-level.md)** of the data it contains. </details>
+<details> <summary>Show answer</summary> Always classify and protect the asset according to the **highest classification level** of the data it contains. </details>
 
 55. What is Controlled Unclassified Information (CUI)?
 
-<details> <summary>Show answer</summary> Sensitive government information that does not meet [national security](../terms/national-security.md) classification criteria (Confidential/Secret/Top Secret) but still requires mandatory safeguarding under law or policy. </details>
+<details> <summary>Show answer</summary> Sensitive government information that does not meet national security classification criteria (Confidential/Secret/Top Secret) but still requires mandatory safeguarding under law or policy. </details>
 
 56. What are the three sanitization categories defined in NIST SP 800-88?
 
@@ -230,7 +230,7 @@
 
 58. What is Cryptographic Erasure (Crypto-Shredding)?
 
-<details> <summary>Show answer</summary> A Purge [sanitization technique](../terms/sanitization-technique.md) that renders encrypted data permanently unrecoverable by destroying the cryptographic keys used to decrypt it—ideal for SSDs and multi-tenant cloud storage. </details>
+<details> <summary>Show answer</summary> A Purge sanitization technique that renders encrypted data permanently unrecoverable by destroying the cryptographic keys used to decrypt it—ideal for SSDs and multi-tenant cloud storage. </details>
 
 59. What happens when a Legal Hold (Litigation Hold) conflicts with an automated data retention destruction schedule?
 
@@ -248,33 +248,33 @@
 
 <details> <summary>Show answer</summary> **Data Localization** mandates storing/processing data physically within a country's borders; **Data Sovereignty** means data is subject to the laws of the nation where it is collected or governs citizens, regardless of storage location. </details>
 
-63. Under GDPR, how does pseudonymized data differ from [anonymized data](../terms/anonymized-data.md)?
+63. Under GDPR, how does pseudonymized data differ from anonymized data?
 
 <details> <summary>Show answer</summary> **Pseudonymized** data can still be re-identified using a separate key/table and remains regulated personal data; **Anonymized** data is irreversibly stripped of identifiers and falls outside GDPR. </details>
 
-64. How does Tokenization reduce [PCI DSS](../terms/pci-dss.md) compliance scope compared to Encryption?
+64. How does Tokenization reduce PCI DSS compliance scope compared to Encryption?
 
 <details> <summary>Show answer</summary> Tokenization replaces the real card number (FPAN) with a mathematically unrelated random token (DPAN) mapped in a secure Token Vault, removing downstream merchant systems from cardholder data scope. </details>
 
 65. Which technology protects Data in Use inside CPU memory?
 
-<details> <summary>Show answer</summary> **Trusted Execution Environments (TEEs)** / [Confidential Computing](../terms/confidential-computing.md) (hardware-encrypted memory enclaves) and emerging **Homomorphic Encryption**. </details>
+<details> <summary>Show answer</summary> **[Trusted Execution Environments](../terms/trusted-execution-environment.md) (TEEs)** / [Confidential Computing](../terms/confidential-computing.md) (hardware-encrypted memory enclaves) and emerging **Homomorphic Encryption**. </details>
 
-66. What are the three deployment architectures for a [Cloud Access Security Broker (CASB)](../terms/cloud-access-security-broker-casb.md)?
+66. What are the three deployment architectures for a [Cloud Access Security Broker](../terms/cloud-access-security-broker-casb.md) (CASB)?
 
-<details> <summary>Show answer</summary> **[Forward Proxy](../terms/forward-proxy.md)** (inline between users and cloud), **[Reverse Proxy](../terms/reverse-proxy.md)** (inline in front of cloud apps), and **API-based** (out-of-band direct integration with cloud service APIs). </details>
+<details> <summary>Show answer</summary> **[Forward Proxy](../terms/forward-proxy.md)** (inline between users and cloud), **[Reverse Proxy](../terms/reverse-proxy.md)** (inline in front of cloud apps), and **API-based** (out-of-band direct integration with cloud service [APIs](../terms/application-programming-interface-api.md)). </details>
 
 67. What is the difference between Scoping and Tailoring when applying a security control baseline?
 
 <details> <summary>Show answer</summary> **Scoping** removes non-applicable controls from a baseline with documented justification; **Tailoring** customizes applicable controls (adjusting parameters or adding compensating controls) to fit the environment. </details>
 
-68. What is the difference between End-of-Life (EOL) and End-of-Support (EOS)?
+68. What is the difference between [End-of-Life](../terms/end-of-life-eol.md) (EOL) and End-of-Support (EOS)?
 
 <details> <summary>Show answer</summary> **EOL** means the vendor stops selling/producing the product; **EOS** means the vendor stops providing security patches and technical support. </details>
 
-69. What is [Data Poisoning](../terms/data-poisoning.md) in AI security, and how is it mitigated?
+69. What is [Data Poisoning](../terms/data-poisoning.md) in [AI](../terms/artificial-intelligence.md) security, and how is it mitigated?
 
-<details> <summary>Show answer</summary> Injecting manipulated data into an AI training set to corrupt model behavior or insert backdoors; mitigated via strict **data provenance**, access controls, and cryptographic hashing of datasets. </details>
+<details> <summary>Show answer</summary> Injecting manipulated data into an AI training set to corrupt model behavior or insert [backdoors](../terms/backdoor.md); mitigated via strict **data provenance**, access controls, and cryptographic hashing of datasets. </details>
 
 70. What is Differential Privacy, and how does it protect AI training datasets?
 

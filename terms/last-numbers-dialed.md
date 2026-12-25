@@ -1,16 +1,13 @@
 ---
-term: Last Numbers Dialed
+term: Last Numbers Dialed (LND)
 slug: last-numbers-dialed
-manual_locked: false
 summary: a log of last numbers dialed, similar to that kept on the phone, but kept
   on the SIM without a timestamp.
 summary_source: NIST CSRC (NISTIR 7250, NISTIR 7387)
 aliases:
 - LND
-related_terms:
-- sim
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 7250, NISTIR 7387)
@@ -18,8 +15,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 7250, NISTIR 7387)
-> "a log of last numbers dialed, similar to that kept on the phone, but kept on the SIM without a timestamp."
+> a log of last numbers dialed, similar to that kept on the phone, but kept on the SIM without a timestamp.
 > Link: https://csrc.nist.gov/glossary/term/last_numbers_dialed
-
-## Related Terms
-- [sim](sim.md)

@@ -1,7 +1,6 @@
 ---
 term: Broadcast Address
 slug: broadcast-address
-manual_locked: false
 summary: An address used to broadcast a datagram to all hosts on a given network using
   UDP or ICMP protocol.
 summary_source: SANS Glossary
@@ -11,8 +10,7 @@ related_terms:
 - datagram
 - user-datagram-protocol-udp
 - internet-control-message-protocol-icmp
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -20,7 +18,7 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "An address used to broadcast a datagram to all hosts on a given network using UDP or ICMP protocol."
+> An address used to broadcast a datagram to all hosts on a given network using UDP or ICMP protocol.
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms

@@ -1,14 +1,12 @@
 ---
 term: MATLAB
 slug: matlab
-manual_locked: false
 summary: An integrated, technical computer environment that combines numeric computation,
   advanced graphics and visualization, and a high level programming language.
 summary_source: NIST CSRC (NIST SP 800-22 Rev. 1a)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-22 Rev. 1a)
@@ -16,5 +14,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
-> "An integrated, technical computer environment that combines numeric computation, advanced graphics and visualization, and a high level programming language. MATLAB includes functions for data analysis and visu alization; numeric and symbolic computation; engineering and scientific graphics; modeling, simulation and prototyping; and programming, application development and a GUI design."
+> An integrated, technical computer environment that combines numeric computation, advanced graphics and visualization, and a high level programming language. MATLAB includes functions for data analysis and visu alization; numeric and symbolic computation; engineering and scientific graphics; modeling, simulation and prototyping; and programming, application development and a GUI design.
 > Link: https://csrc.nist.gov/glossary/term/matlab

@@ -1,24 +1,9 @@
 ---
 term: IUT
 slug: iut
-manual_locked: false
+redirect_to: implementation-under-test
 summary: Implementation Under Test
-summary_source: NIST CSRC (NIST SP 800-20)
-aliases:
-- Implementation Under Test
-related_terms:
-- implementation-under-test
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-20)
-  url: https://csrc.nist.gov/glossary/term/iut
+review_status: redirect
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-20)
-> "Implementation Under Test"
-> Link: https://csrc.nist.gov/glossary/term/iut
-
-## Related Terms
-- [implementation-under-test](implementation-under-test.md)
+This term is covered in [Implementation Under Test (IUT)](implementation-under-test.md).

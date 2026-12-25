@@ -1,16 +1,11 @@
 ---
 term: internet, Internet
 slug: internet-internet
-manual_locked: false
-summary: /not capitalized/ Abbreviation of "internetwork". 2.
+summary: Abbreviation of "internetwork".
 summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- internet-layer
-- internet-protocol-suite-ips
-- internetwork
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -24,8 +19,3 @@ sources:
 >
 > Usage: Use with definite article ("the") when using as a noun. For example, say "My LAN is small, but the Internet is large." Don't say "My LAN is small, but Internet is large."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [internet-layer](internet-layer.md)
-- [internet-protocol-suite-ips](internet-protocol-suite-ips.md)
-- [internetwork](internetwork.md)

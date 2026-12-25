@@ -1,57 +1,23 @@
 ---
 term: information system boundary
 slug: information-system-boundary
-manual_locked: false
-summary: All components of an information system to be authorized for operation by
-  an authorizing official and excludes separately authorized systems, to which the
-  information system is connected.
-summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-137, NIST SP 800-161, NIST
-  SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4,
-  NIST SP 800-53A Rev. 4)
-aliases:
-- authorization boundary
+summary: 'Note: Information systems also include specialized systems such as industrial/process
+  controls systems, telephone switching and private branch exchange (PBX) systems,
+  and environmental control systems.'
+summary_source: NIST CSRC (NIST SP 800-53 Rev. 4)
+aliases: []
 related_terms:
 - information-system
-- ao
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015, NIST SP 800-137, NIST SP 800-161, NIST SP 800-30
-    Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP
-    800-53A Rev. 4)
-  url: https://csrc.nist.gov/glossary/term/information_system_boundary
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-53 Rev. 4)
   url: https://csrc.nist.gov/glossary/term/information_system_boundary
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev.
-    5, NIST SP 800-161r1-upd1, CNSSI 4009-2022)
-  url: https://csrc.nist.gov/glossary/term/information_system_boundary
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015, NIST SP 800-37 Rev. 2, NIST SP 800-137, NIST SP
-    800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST
-    SP 800-53A Rev. 4)
-  url: https://csrc.nist.gov/glossary/term/information_system_boundary
 ---
 
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-137, NIST SP 800-161, NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4)
-> "All components of an information system to be authorized for operation by an authorizing official and excludes separately authorized systems, to which the information system is connected."
-> Link: https://csrc.nist.gov/glossary/term/information_system_boundary
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
-> "Note: Information systems also include specialized systems such as industrial/process controls systems, telephone switching and private branch exchange (PBX) systems, and environmental control systems."
-> Link: https://csrc.nist.gov/glossary/term/information_system_boundary
-
-### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5, NIST SP 800-161r1-upd1, CNSSI 4009-2022)
-> "All components of an information system to be authorized for operation by an authorizing official. This excludes separately authorized systems to which the information system is connected. Formerly known as "accreditation boundary"."
-> Link: https://csrc.nist.gov/glossary/term/information_system_boundary
-
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-37 Rev. 2, NIST SP 800-137, NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4)
-> "See Authorization Boundary."
+> Note: Information systems also include specialized systems such as industrial/process controls systems, telephone switching and private branch exchange (PBX) systems, and environmental control systems.
 > Link: https://csrc.nist.gov/glossary/term/information_system_boundary
 
 ## Related Terms
 - [information-system](information-system.md)
-- [ao](ao.md)

@@ -1,20 +1,17 @@
 ---
 term: compartment
 slug: compartment
-manual_locked: false
 summary: 'A grouping of sensitive information items that require special access controls
   beyond those normally provided for the basic classification level of the information.
-  (See: compartmented security mode.'
+  Usage: The term is usually understood to include the special handling procedures
+  to be used for the information.'
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- category
-- classification
-- compartmented-security-mode
 - sensitive-information
+- access-control
 - classification-level
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -32,8 +29,6 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [category](category.md)
-- [classification](classification.md)
-- [compartmented-security-mode](compartmented-security-mode.md)
 - [sensitive-information](sensitive-information.md)
+- [access-control](access-control.md)
 - [classification-level](classification-level.md)

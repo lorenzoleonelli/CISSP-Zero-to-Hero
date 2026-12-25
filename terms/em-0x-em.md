@@ -1,14 +1,11 @@
 ---
 term: <em>0x</em>
 slug: em-0x-em
-manual_locked: false
 summary: A string of x zero bits. For example, 05 = 00000.
 summary_source: NIST CSRC (NIST SP 800-106)
 aliases: []
 related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-106)
@@ -25,17 +22,17 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-106)
-> "A string of x zero bits. For example, 05 = 00000."
+> A string of x zero bits. For example, 05 = 00000.
 > Link: https://csrc.nist.gov/glossary/term/x_power_x
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-38C)
-> "The prefix to a bit string that is represented in hexadecimal characters."
+> The prefix to a bit string that is represented in hexadecimal characters.
 > Link: https://csrc.nist.gov/glossary/term/x_power_x
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-38F)
-> "The marker for the beginning of a hexadecimal representation of a bit string."
+> The marker for the beginning of a hexadecimal representation of a bit string.
 > Link: https://csrc.nist.gov/glossary/term/x_power_x
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-90A Rev. 1)
-> "A string of x zero bits."
+> A string of x zero bits.
 > Link: https://csrc.nist.gov/glossary/term/x_power_x

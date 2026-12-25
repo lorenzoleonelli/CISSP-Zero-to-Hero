@@ -1,17 +1,14 @@
 ---
 term: enclave
 slug: enclave
-manual_locked: false
-summary: 'A set of system resources that operate in the same security domain and that
-  share the protection of a single, common, continuous security perimeter. (Compare:
-  domain.) 2. (D) /U.S.'
+summary: A set of system resources that operate in the same security domain and that
+  share the protection of a single, common, continuous security perimeter.
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- domain
+- security-domain
 - security-perimeter
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -27,5 +24,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [domain](domain.md)
+- [security-domain](security-domain.md)
 - [security-perimeter](security-perimeter.md)

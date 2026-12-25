@@ -1,15 +1,12 @@
 ---
 term: account recovery
 slug: account-recovery
-manual_locked: false
 summary: The ability to regain ownership of a subscriber account and its associated
   information and privileges.
 summary_source: NIST CSRC (NIST SP 800-63-4)
 aliases: []
-related_terms:
-- subscriber-account
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-63-4)
@@ -17,8 +14,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
-> "The ability to regain ownership of a subscriber account and its associated information and privileges."
+> The ability to regain ownership of a subscriber account and its associated information and privileges.
 > Link: https://csrc.nist.gov/glossary/term/account_recovery
-
-## Related Terms
-- [subscriber-account](subscriber-account.md)

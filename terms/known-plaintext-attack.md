@@ -1,31 +1,25 @@
 ---
-term: known-plaintext attack
+term: Known-Plaintext Attack
 slug: known-plaintext-attack
-manual_locked: false
 summary: A cryptanalysis technique in which the analyst tries to determine the key
   from knowledge of some plaintext-ciphertext pairs (although the analyst may also
   have other clues, such as knowing the cryptographic algorithm).
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
 - cryptanalysis
-- plaintext
-- ciphertext
 - cryptographic-algorithm
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "A cryptanalysis technique in which the analyst tries to determine the key from knowledge of some plaintext-ciphertext pairs (although the analyst may also have other clues, such as knowing the cryptographic algorithm)."
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A cryptanalysis technique in which the analyst tries to determine the key from knowledge of some plaintext-ciphertext pairs (although the analyst may also have other clues, such as knowing the cryptographic algorithm).
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [cryptanalysis](cryptanalysis.md)
-- [plaintext](plaintext.md)
-- [ciphertext](ciphertext.md)
 - [cryptographic-algorithm](cryptographic-algorithm.md)

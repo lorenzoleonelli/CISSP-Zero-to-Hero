@@ -1,30 +1,26 @@
 ---
 term: Extension
 slug: extension
-manual_locked: false
 summary: The set of individual products to which a WFN refers.
 summary_source: NIST CSRC (NISTIR 7696)
 aliases: []
-related_terms:
-- authority-information-access-extension
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 7696)
   url: https://csrc.nist.gov/glossary/term/extension
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 7696)
-> "The set of individual products to which a WFN refers."
+> The set of individual products to which a WFN refers.
 > Link: https://csrc.nist.gov/glossary/term/extension
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> /protocol/ A data item or a mechanism that is defined in a protocol to extend the protocol's basic or original functionality.
+### IETF RFC 4949 — IETF RFC 4949
+> (I) /protocol/ A data item or a mechanism that is defined in a protocol to extend the protocol's basic or original functionality.
 >
 > Tutorial: Many protocols have extension mechanisms, and the use of these extension is usually optional. IP and X.509 are two examples of protocols that have optional extensions. In IP version 4, extensions are called "options", and some of the options have security purposes (see: IPSO).
 >
@@ -34,6 +30,3 @@ sources:
 >
 > - A "private extension": Additional extensions, each named by an OID, can be locally defined as needed by applications or communities. (See: Authority Information Access extension, SET private extensions.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [authority-information-access-extension](authority-information-access-extension.md)

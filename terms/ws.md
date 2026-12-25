@@ -1,20 +1,14 @@
 ---
 term: WS
 slug: ws
-manual_locked: false
-summary: A computer used for tasks such as programming, engineering, and design.
-summary_source: NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3)
-aliases:
-- Web Services
-related_terms: []
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3)
-  url: https://csrc.nist.gov/glossary/term/ws
+summary: WS has 2 meanings.
+related_terms:
+- web-service
+- workstation
+review_status: disambiguation
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3)
-> "A computer used for tasks such as programming, engineering, and design."
-> Link: https://csrc.nist.gov/glossary/term/ws
+**WS** can mean:
+
+- [Web Service](web-service.md): A software component or system designed to support interoperable machine- or application- oriented interaction over a network.
+- [workstation](workstation.md): A computer used for tasks such as programming, engineering, and design.

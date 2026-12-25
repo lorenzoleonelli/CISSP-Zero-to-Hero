@@ -1,24 +1,14 @@
 ---
 term: MOA
 slug: moa
-manual_locked: false
-summary: Memorandum of Agreement (as used in the context of this CP, between an Agency
-  and the FPKIPA allowing interoperation between the FBCA and Agency Principal CA)
-summary_source: NIST CSRC (NIST SP 800-32)
-aliases: []
+summary: MOA has 2 meanings.
 related_terms:
-- principal
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-32)
-  url: https://csrc.nist.gov/glossary/term/moa
+- memorandum-of-agreement
+- memorandum-of-understanding-or-agreement
+review_status: disambiguation
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-32)
-> "Memorandum of Agreement (as used in the context of this CP, between an Agency and the FPKIPA allowing interoperation between the FBCA and Agency Principal CA)"
-> Link: https://csrc.nist.gov/glossary/term/moa
+**MOA** can mean:
 
-## Related Terms
-- [principal](principal.md)
+- [Memorandum of Agreement](memorandum-of-agreement.md): Used to document agreements and execute or deliver support with or without reimbursement between any two or more parties.
+- [Memorandum of Understanding or Agreement](memorandum-of-understanding-or-agreement.md): Memorandum of Agreement (as used in the context of this CP, between an Agency and the FPKIPA allowing interoperation between the FBCA and Agency Principal CA)

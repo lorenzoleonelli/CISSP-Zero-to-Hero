@@ -1,24 +1,14 @@
 ---
 term: administrative security
 slug: administrative-security
-manual_locked: false
 summary: 'Management procedures and constraints to prevent unauthorized access to
-  a system. (See: "third law" under "Courtney''s laws", manager, operational security,
-  procedural security, security architecture. Compare: technical security.) Examples:
-  Clear delineation and separation of duties; configuration control.'
+  a system. Examples: Clear delineation and separation of duties; configuration control.'
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- manager
-- operational-security
-- procedural-security
-- security-architecture
-- technical-security
 - unauthorized-access
-- courtney-s-laws
-- architecture
-review_status: sourced_draft
-review_reasons: []
+- separation-of-duties
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -36,11 +26,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [manager](manager.md)
-- [operational-security](operational-security.md)
-- [procedural-security](procedural-security.md)
-- [security-architecture](security-architecture.md)
-- [technical-security](technical-security.md)
 - [unauthorized-access](unauthorized-access.md)
-- [courtney-s-laws](courtney-s-laws.md)
-- [architecture](architecture.md)
+- [separation-of-duties](separation-of-duties.md)

@@ -1,24 +1,24 @@
 ---
-term: object identifier (OID)
+term: Object Identifier
 slug: object-identifier-oid
-manual_locked: false
-summary: An official, globally unique name for a thing, written as a sequence of integers
-  (which are formed and assigned as defined in the ASN.1 standard) and used to reference
-  the thing in abstract specifications and during negotiation of security services
-  in a protocol. 2.
-summary_source: IETF RFC 4949
+summary: A globally unique identifier of a data object as defined in ISO/IEC 8824-2.
+summary_source: NIST CSRC (NIST SP 800-73-4)
 aliases:
-- object identifier
 - OID
-related_terms:
-- autonomous-system-number-asn
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-73-4)
+  url: https://csrc.nist.gov/glossary/term/oid
 - name: IETF RFC 4949
   ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
+
+### NIST CSRC — NIST CSRC (NIST SP 800-73-4)
+> A globally unique identifier of a data object as defined in ISO/IEC 8824-2.
+> Link: https://csrc.nist.gov/glossary/term/oid
 
 ### IETF RFC 4949 — IETF RFC 4949
 > 1. (N) An official, globally unique name for a thing, written as a sequence of integers (which are formed and assigned as defined in the ASN.1 standard) and used to reference the thing in abstract specifications and during negotiation of security services in a protocol.
@@ -33,6 +33,3 @@ sources:
 >
 > The IETF's Public-Key Infrastructure (pkix) Working Group registers PKI objects below the branch {iso(1) identified- organization(3) dod(6) internet(1) security(5) mechanisms(5) pkix(7)}. [R3280]
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [autonomous-system-number-asn](autonomous-system-number-asn.md)

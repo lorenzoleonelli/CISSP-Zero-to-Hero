@@ -1,23 +1,10 @@
 ---
 term: WAP
 slug: wap
-manual_locked: false
+redirect_to: wireless-application-protocol
 summary: A standard that defines the way in which Internet communications and other
   advanced services are provided on wireless mobile devices.
-summary_source: NIST CSRC (NISTIR 7250, NISTIR 7387)
-aliases:
-- Web Application Proxy
-- Wireless Access Point
-- Wireless Application Protocol
-related_terms: []
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NISTIR 7250, NISTIR 7387)
-  url: https://csrc.nist.gov/glossary/term/wap
+review_status: redirect
 ---
 
-### NIST CSRC — NIST CSRC (NISTIR 7250, NISTIR 7387)
-> "A standard that defines the way in which Internet communications and other advanced services are provided on wireless mobile devices."
-> Link: https://csrc.nist.gov/glossary/term/wap
+This term is covered in [Wireless Application Protocol](wireless-application-protocol.md).

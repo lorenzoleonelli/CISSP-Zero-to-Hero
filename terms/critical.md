@@ -1,21 +1,14 @@
 ---
 term: critical
 slug: critical
-manual_locked: false
-summary: '/system resource/ A condition of a system resource such that denial of access
-  to, or lack of availability of, that resource would jeopardize a system user''s
-  ability to perform a primary function or would result in other serious consequences,
-  such as human injury or loss of life. (See: availability, precedence.'
+summary: A condition of a system resource such that denial of access to, or lack of
+  availability of, that resource would jeopardize a system user's ability to perform
+  a primary function or would result in other serious consequences, such as human
+  injury or loss of life.
 summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- availability
-- precedence
-- sensitive
-- system-resource
-- system-user
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -33,10 +26,3 @@ sources:
 >
 > When a program does not recognize a critical extension that is associated with the CRL as a whole, the program is required to assume that all listed certificates have been revoked and are no longer valid. However, since failing to process the extension may mean that the list has not been completed, the program cannot assume that other certificates are valid, and the program needs to take whatever action is therefore required by local policy.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [availability](availability.md)
-- [precedence](precedence.md)
-- [sensitive](sensitive.md)
-- [system-resource](system-resource.md)
-- [system-user](system-user.md)

@@ -1,15 +1,12 @@
 ---
 term: Trust Framework
 slug: trust-framework
-manual_locked: false
 summary: 'The “rules” underpinning federated identity management, typically consisting
   of: system, legal, conformance, and recognition.'
 summary_source: NIST CSRC (NISTIR 8149)
 aliases: []
-related_terms:
-- federated-identity-management
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8149)
@@ -17,8 +14,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 8149)
-> "The “rules” underpinning federated identity management, typically consisting of: system, legal, conformance, and recognition."
+> The “rules” underpinning federated identity management, typically consisting of: system, legal, conformance, and recognition.
 > Link: https://csrc.nist.gov/glossary/term/trust_framework
-
-## Related Terms
-- [federated-identity-management](federated-identity-management.md)

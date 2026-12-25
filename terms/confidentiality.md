@@ -1,39 +1,31 @@
 ---
 term: Confidentiality
 slug: confidentiality
-manual_locked: false
-summary: Confidentiality is the need to ensure that information is disclosed only
-  to those who are authorized to view it.
-summary_source: SANS Glossary
+summary: A property that information is not disclosed to users, processes, or devices
+  unless they have been authorized to access the information. Preserving authorized
+  restrictions on information access and disclosure, including means for protecting
+  personal privacy and proprietary information.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- data-confidentiality
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- proprietary-information
+review_status: sourced
 sources:
-- name: SANS
-  ref: SANS Glossary
-  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: IETF RFC 4949
-  ref: IETF RFC 4949
-  url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-### SANS — SANS Glossary
-> "Confidentiality is the need to ensure that information is disclosed only to those who are authorized to view it."
-> Link: https://www.sans.org/security-resources/glossary-of-terms
-
 ### CISA — CISA Glossary
-> "A property that information is not disclosed to users, processes, or devices unless they have been authorized to access the information. Preserving authorized restrictions on information access and disclosure, including means for protecting personal privacy and proprietary information."
+> A property that information is not disclosed to users, processes, or devices unless they have been authorized to access the information. Preserving authorized restrictions on information access and disclosure, including means for protecting personal privacy and proprietary information.
 > Link: https://www.cisa.gov/
 
-### IETF RFC 4949 — IETF RFC 4949
-> "See: data confidentiality."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
+### SANS — SANS Glossary
+> Confidentiality is the need to ensure that information is disclosed only to those who are authorized to view it.
+> Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms
-- [data-confidentiality](data-confidentiality.md)
+- [proprietary-information](proprietary-information.md)

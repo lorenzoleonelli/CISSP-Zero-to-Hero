@@ -1,7 +1,6 @@
 ---
 term: complex system
 slug: complex-system
-manual_locked: false
 summary: 'A system in which there are non-trivial relationships between cause and
   effect: each effect may be due to multiple causes; each cause may contribute to
   multiple effects; causes and effects may be related as feedback loops, both positive
@@ -9,8 +8,7 @@ summary: 'A system in which there are non-trivial relationships between cause an
 summary_source: NIST CSRC (NIST SP 800-160v1r1)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160v1r1)
@@ -18,5 +16,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
-> "A system in which there are non-trivial relationships between cause and effect: each effect may be due to multiple causes; each cause may contribute to multiple effects; causes and effects may be related as feedback loops, both positive and negative; and cause-effect chains are cyclic and highly entangled rather than linear and separable."
+> A system in which there are non-trivial relationships between cause and effect: each effect may be due to multiple causes; each cause may contribute to multiple effects; causes and effects may be related as feedback loops, both positive and negative; and cause-effect chains are cyclic and highly entangled rather than linear and separable.
 > Link: https://csrc.nist.gov/glossary/term/complex_system

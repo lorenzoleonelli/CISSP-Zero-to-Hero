@@ -1,14 +1,11 @@
 ---
 term: Group Identifier Level 2
 slug: group-identifier-level-2
-manual_locked: false
 summary: a GID1-like identifier.
 summary_source: NIST CSRC (NISTIR 7250, NISTIR 7387)
 aliases: []
-related_terms:
-- identifier
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 7250, NISTIR 7387)
@@ -16,8 +13,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 7250, NISTIR 7387)
-> "a GID1-like identifier."
+> a GID1-like identifier.
 > Link: https://csrc.nist.gov/glossary/term/group_identifier_level_2
-
-## Related Terms
-- [identifier](identifier.md)

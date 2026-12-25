@@ -1,27 +1,21 @@
 ---
 term: data integrity service
 slug: data-integrity-service
-manual_locked: false
 summary: A security service that protects against unauthorized changes to data, including
   both intentional change or destruction and accidental change or loss, by ensuring
   that changes to data are detectable.
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- checksum
-- data-integrity
-- datagram-integrity-service
-- security-service
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> A security service that protects against unauthorized changes to data, including both intentional change or destruction and accidental change or loss, by ensuring that changes to data are detectable. (See: data integrity, checksum, datagram integrity service.)
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A security service that protects against unauthorized changes to data, including both intentional change or destruction and accidental change or loss, by ensuring that changes to data are detectable. (See: data integrity, checksum, datagram integrity service.)
 >
 > Tutorial: A data integrity service can only detect a change and report it to an appropriate system entity; changes cannot be prevented unless the system is perfect (error-free) and no malicious user has access. However, a system that offers data integrity service might also attempt to correct and recover from changes.
 >
@@ -31,9 +25,3 @@ sources:
 >
 > verification that the identity of the original source of a received data unit is as claimed; there can be no such verification if the data unit has been altered. Peer entity authentication service provides verification that the identity of a peer entity in a current association is as claimed; there can be no such verification if the claimed identity has been altered.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [checksum](checksum.md)
-- [data-integrity](data-integrity.md)
-- [datagram-integrity-service](datagram-integrity-service.md)
-- [security-service](security-service.md)

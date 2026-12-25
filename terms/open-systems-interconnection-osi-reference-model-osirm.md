@@ -1,27 +1,21 @@
 ---
 term: Open Systems Interconnection (OSI) Reference Model (OSIRM)
 slug: open-systems-interconnection-osi-reference-model-osirm
-manual_locked: false
-summary: 'A joint ISO/ITU-T standard [I7498-1] for a seven-layer, architectural communication
-  framework for interconnection of computers in networks. (See: OSIRM Security Architecture.'
-summary_source: IETF RFC 4949 (Normative / Defined term)
+summary: A joint ISO/ITU-T standard [I7498-1] for a seven-layer, architectural communication
+  framework for interconnection of computers in networks.
+summary_source: IETF RFC 4949
 aliases:
-- Open Systems Interconnection (OSI) Reference Model
 - OSIRM
-related_terms:
-- osirm-security-architecture
-- internet-protocol-suite-ips
-- information-security-officer
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> A joint ISO/ITU-T standard [I7498-1] for a seven-layer, architectural communication framework for interconnection of computers in networks. (See: OSIRM Security Architecture. Compare: Internet Protocol Suite.)
+### IETF RFC 4949 — IETF RFC 4949
+> (N) A joint ISO/ITU-T standard [I7498-1] for a seven-layer, architectural communication framework for interconnection of computers in networks. (See: OSIRM Security Architecture. Compare: Internet Protocol Suite.)
 >
 > Tutorial: OSIRM-based standards include communication protocols that are mostly incompatible with the IPS, but also include security models, such as X.509, that are used in the Internet.
 >
@@ -39,8 +33,3 @@ sources:
 >
 > 6. Sleepy: Presentation is indolent, being guilty of the sin of Sloth. 5. Dopey: Session is confused because its charter is not very clear. 4. Grumpy: Transport is irritated because Network has encroached on Transport's turf. 3. Happy: Network smiles for the same reason that Transport is irritated. 2. Sneezy: Data Link makes loud noises in the hope of attracting attention. 1. Bashful: Physical quietly does its work, unnoticed by the others.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [osirm-security-architecture](osirm-security-architecture.md)
-- [internet-protocol-suite-ips](internet-protocol-suite-ips.md)
-- [information-security-officer](information-security-officer.md)

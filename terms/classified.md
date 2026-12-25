@@ -1,24 +1,16 @@
 ---
 term: classified
 slug: classified
-manual_locked: false
-summary: 'Refers to information (stored or conveyed, in any form) that is formally
+summary: Refers to information (stored or conveyed, in any form) that is formally
   required by a security policy to receive data confidentiality service and to be
   marked with a security label (which, in some cases, might be implicit) to indicate
-  its protected status. (See: classify, collateral information, SAP, security level.'
+  its protected status.
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- classify
-- unclassified
-- collateral-information
-- sap
-- security-level
-- sensitive-information
-- data-integrity
 - security-policy
-review_status: sourced_draft
-review_reasons: []
+- data-confidentiality
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -38,11 +30,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [classify](classify.md)
-- [unclassified](unclassified.md)
-- [collateral-information](collateral-information.md)
-- [sap](sap.md)
-- [security-level](security-level.md)
-- [sensitive-information](sensitive-information.md)
-- [data-integrity](data-integrity.md)
 - [security-policy](security-policy.md)
+- [data-confidentiality](data-confidentiality.md)

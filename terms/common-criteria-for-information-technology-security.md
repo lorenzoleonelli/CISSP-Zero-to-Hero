@@ -1,31 +1,20 @@
 ---
 term: Common Criteria for Information Technology Security
 slug: common-criteria-for-information-technology-security
-manual_locked: false
-summary: 'A standard for evaluating information technology (IT) products and systems.
-  It states requirements for security functions and for assurance measures. [CCIB]
-  (See: CLEF, EAL, packages, protection profile, security target, TOE.'
-summary_source: IETF RFC 4949 (Normative / Defined term)
+summary: A standard for evaluating information technology (IT) products and systems.
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- clef
-- eal
-- protection-profile
-- security-target
-- target-of-evaluation-toe
-- capability-maturity-model-cmm
-- national-information-assurance-partnership-niap
 - information-technology
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> A standard for evaluating information technology (IT) products and systems. It states requirements for security functions and for assurance measures. [CCIB] (See: CLEF, EAL, packages, protection profile, security target, TOE. Compare: CMM.)
+### IETF RFC 4949 — IETF RFC 4949
+> (N) A standard for evaluating information technology (IT) products and systems. It states requirements for security functions and for assurance measures. [CCIB] (See: CLEF, EAL, packages, protection profile, security target, TOE. Compare: CMM.)
 >
 > Tutorial: Canada, France, Germany, the Netherlands, the United Kingdom, and the United States (NIST and NSA) began developing this standard in 1993, based on the European ITSEC, the Canadian Trusted Computer Product Evaluation Criteria (CTCPEC), and the U.S. "Federal Criteria for Information Technology Security" and its precursor, the TCSEC. Work was done in cooperation with ISO/IEC Joint Technical Committee 1 (Information Technology),
 >
@@ -41,11 +30,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [clef](clef.md)
-- [eal](eal.md)
-- [protection-profile](protection-profile.md)
-- [security-target](security-target.md)
-- [target-of-evaluation-toe](target-of-evaluation-toe.md)
-- [capability-maturity-model-cmm](capability-maturity-model-cmm.md)
-- [national-information-assurance-partnership-niap](national-information-assurance-partnership-niap.md)
 - [information-technology](information-technology.md)

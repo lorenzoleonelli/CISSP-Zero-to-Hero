@@ -1,96 +1,23 @@
 ---
-term: chief information security officer
+term: Chief Information Security Officer (CISO)
 slug: chief-information-security-officer
-manual_locked: false
-summary: Official responsible for carrying out the Chief Information Officer responsibilities
-  under FISMA and serving as the Chief Information Officer’s primary liaison to the
-  agency’s authorizing officials, information system owners, and information system
-  security officers.
-summary_source: NIST CSRC (NIST SP 800-18 Rev. 1, NIST SP 800-60 Vol. 1 Rev. 1, NIST
-  SP 800-60 Vol. 2 Rev. 1, NIST SP 800-37 Rev. 2, NIST SP 800-53A Rev. 5)
+summary: 'The senior executive responsible for the information security program: strategy,
+  policy, risk and reporting to leadership.'
+summary_source: theinfosecvault
 aliases:
 - CISO
-- senior agency information security officer
 related_terms:
-- chief-information-officer-cio
-- information-system
-- federal-information-security-management-act-fisma
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- information-security
+review_status: verified
 sources:
-- name: NIST CSRC
-  ref: NIST CSRC (FIPS 200, NIST SP 800-137, NIST SP 800-30 Rev. 1, NIST SP 800-37
-    Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4, NIST SP
-    800-37 Rev. 2, NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5)
-  url: https://csrc.nist.gov/glossary/term/chief_information_security_officer
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-18 Rev. 1, NIST SP 800-60 Vol. 1 Rev. 1, NIST SP 800-60
-    Vol. 2 Rev. 1, NIST SP 800-37 Rev. 2, NIST SP 800-53A Rev. 5)
-  url: https://csrc.nist.gov/glossary/term/chief_information_security_officer
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-128)
-  url: https://csrc.nist.gov/glossary/term/chief_information_security_officer
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-30 Rev. 1, NIST SP 800-53A Rev. 4, NISTIR 8170)
-  url: https://csrc.nist.gov/glossary/term/chief_information_security_officer
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-39)
-  url: https://csrc.nist.gov/glossary/term/chief_information_security_officer
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-53 Rev. 4)
-  url: https://csrc.nist.gov/glossary/term/chief_information_security_officer
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-128)
-  url: https://csrc.nist.gov/glossary/term/chief_information_security_officer
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-53 Rev. 5)
-  url: https://csrc.nist.gov/glossary/term/chief_information_security_officer
-- name: NIST CSRC
-  ref: NIST CSRC (NISTIR 8170)
-  url: https://csrc.nist.gov/glossary/term/chief_information_security_officer
+- name: Personal
+  ref: theinfosecvault
+  url: https://theinfosecvault.com
 ---
 
-### NIST CSRC — NIST CSRC (FIPS 200, NIST SP 800-137, NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4, NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5)
-> "See Senior Agency Information Security Officer."
-> Link: https://csrc.nist.gov/glossary/term/chief_information_security_officer
-
-### NIST CSRC — NIST CSRC (NIST SP 800-18 Rev. 1, NIST SP 800-60 Vol. 1 Rev. 1, NIST SP 800-60 Vol. 2 Rev. 1, NIST SP 800-37 Rev. 2, NIST SP 800-53A Rev. 5)
-> "Official responsible for carrying out the Chief Information Officer responsibilities under FISMA and serving as the Chief Information Officer’s primary liaison to the agency’s authorizing officials, information system owners, and information system security officers."
-> Link: https://csrc.nist.gov/glossary/term/chief_information_security_officer
-
-### NIST CSRC — NIST CSRC (NIST SP 800-128)
-> Official responsible for carrying out the Chief Information Officer responsibilities under the Federal Information Security Management Act (FISMA) and serving as the Chief Information Officer’s primary liaison to the agency’s authorizing officials, information system owners, and information systems security officers. [Note 1: With respect to SecCM, a Senior Agency Information Security Officer is an individual that provides organization-wide procedures and/or templates for SecCM, manages or participates in the Configuration Control Board, and/or provides technical staff for security impact analyses.
-> Note 2: Organizations subordinate to federal agencies may use the term Senior Information Security Officer or Chief Information Security Officer to denote individuals filling positions with similar responsibilities to Senior Agency Information Security Officers.]
-> Link: https://csrc.nist.gov/glossary/term/chief_information_security_officer
-
-### NIST CSRC — NIST CSRC (NIST SP 800-30 Rev. 1, NIST SP 800-53A Rev. 4, NISTIR 8170)
-> "Official responsible for carrying out the Chief Information Officer responsibilities under FISMA and serving as the Chief Information Officer’s primary liaison to the agency’s authorizing officials, information system owners, and information system security officers. [Note: Organizations subordinate to federal agencies may use the term Senior Information Security Officer or Chief Information Security Officer to denote individuals filling positions with similar responsibilities to Senior Agency Information Security Officers.]"
-> Link: https://csrc.nist.gov/glossary/term/chief_information_security_officer
-
-### NIST CSRC — NIST CSRC (NIST SP 800-39)
-> Official responsible for carrying out the Chief Information Officer responsibilities under FISMA and serving as the Chief Information Officer’s primary liaison to the agency’s authorizing officials, information system owners, and information system security officers.
-> [Note: Organizations subordinate to federal agencies may use the term Senior Information Security Officer or Chief Information Security Officer to denote individuals filling positions with similar responsibilities to Senior Agency Information Security Officers.]
-> Link: https://csrc.nist.gov/glossary/term/chief_information_security_officer
-
-### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
-> Official responsible for carrying out the Chief Information Officer responsibilities under FISMA and serving as the Chief Information Officer’s primary liaison to the agency’s authorizing officials, information system owners, and information system security officers.
-> Note: Organizations subordinate to federal agencies may use the term Senior Information Security Officer or Chief Information Security Officer to denote individuals filling positions with similar responsibilities to Senior Agency Information Security Officers.
-> Link: https://csrc.nist.gov/glossary/term/chief_information_security_officer
-
-### NIST CSRC — NIST CSRC (NIST SP 800-128)
-> "Official responsible for carrying out the Chief Information Officer responsibilities under the Federal Information Security Modernization Act FISMA and serving as the Chief Information Officer’s primary liaison to the agency’s authorizing officials, information system owners, and information system security officers. Note 1: With respect to SecCM, a Senior Agency Information Security Officer is an individual that provides organization-wide procedures and/or templates for SecCM, manages or participates in the Configuration Control Board, and/or provides technical staff for security impact analyses. Note 2: Organizations subordinate to federal agencies may use the term Senior Agency Information Security Officer or Chief Information Security Officer to denote individuals filling positions with similar responsibilities to Senior Agency Information Security Officers."
-> Link: https://csrc.nist.gov/glossary/term/chief_information_security_officer
-
-### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 5)
-> "Official responsible for carrying out the Chief Information Officer responsibilities under FISMA and serving as the Chief Information Officer’s primary liaison to the agency’s authorizing officials, information system owners, and information system security officers. Note: Organizations subordinate to federal agencies may use the term senior information security officer or chief information security officer to denote individuals who fill positions with similar responsibilities to senior agency information security officers."
-> Link: https://csrc.nist.gov/glossary/term/chief_information_security_officer
-
-### NIST CSRC — NIST CSRC (NISTIR 8170)
-> "See Senior Agency Information Security Officer"
-> Link: https://csrc.nist.gov/glossary/term/chief_information_security_officer
+### Personal — theinfosecvault
+> The senior executive responsible for the information security program: strategy, policy, risk and reporting to leadership.
+> Link: https://theinfosecvault.com
 
 ## Related Terms
-- [chief-information-officer-cio](chief-information-officer-cio.md)
-- [information-system](information-system.md)
-- [federal-information-security-management-act-fisma](federal-information-security-management-act-fisma.md)
+- [information-security](information-security.md)

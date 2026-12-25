@@ -1,20 +1,15 @@
 ---
 term: Data Authentication Algorithm, data authentication algorithm
 slug: data-authentication-algorithm-data-authentication-algorithm
-manual_locked: false
-summary: /capitalized/ The ANSI standard for a keyed hash function that is equivalent
-  to DES cipher block chaining with IV = 0. [A9009] 2. (D) /not capitalized/ Synonym
-  for some kind of "checksum".
+summary: The ANSI standard for a keyed hash function that is equivalent to DES cipher
+  block chaining with IV = 0. [A9009]
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- keyed-hash
-- cbc
-- checksum
-- american-national-standards-institute-ansi
+- hash-function
 - data-encryption-standard-des
-review_status: sourced_draft
-review_reasons: []
+- cipher-block-chaining-cbc
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -32,8 +27,6 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [keyed-hash](keyed-hash.md)
-- [cbc](cbc.md)
-- [checksum](checksum.md)
-- [american-national-standards-institute-ansi](american-national-standards-institute-ansi.md)
+- [hash-function](hash-function.md)
 - [data-encryption-standard-des](data-encryption-standard-des.md)
+- [cipher-block-chaining-cbc](cipher-block-chaining-cbc.md)

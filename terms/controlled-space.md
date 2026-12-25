@@ -1,7 +1,6 @@
 ---
 term: controlled space
 slug: controlled-space
-manual_locked: false
 summary: Three-dimensional space surrounding information system equipment, within
   which unauthorized individuals are denied unrestricted access and are either escorted
   by authorized individuals or are under continuous physical or electronic surveillance.
@@ -9,8 +8,7 @@ summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
 - information-system
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
@@ -18,7 +16,7 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "Three-dimensional space surrounding information system equipment, within which unauthorized individuals are denied unrestricted access and are either escorted by authorized individuals or are under continuous physical or electronic surveillance."
+> Three-dimensional space surrounding information system equipment, within which unauthorized individuals are denied unrestricted access and are either escorted by authorized individuals or are under continuous physical or electronic surveillance.
 > Link: https://csrc.nist.gov/glossary/term/controlled_space
 
 ## Related Terms

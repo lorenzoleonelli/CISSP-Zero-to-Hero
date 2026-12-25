@@ -1,32 +1,47 @@
 ---
 term: validation
 slug: validation
-manual_locked: false
-summary: 'Usage: To ensure consistency and align with ordinary English usage, IDOCs
-  SHOULD comply with the following two rules: Rule 1: Use "validate" when referring
-  to a process intended to establish the soundness or correctness of a construct (e.g.,
-  "certificate validation").'
-summary_source: 'via validate vs. verify: IETF RFC 4949'
+summary: The process or act of checking and confirming that the evidence and attributes
+  supplied by an applicant are authentic, accurate, and associated with a real-life
+  identity.
+summary_source: NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
 aliases: []
-related_terms:
-- validate-vs-verify
-- validate
-- correctness
-- certificate-validation
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
+  url: https://csrc.nist.gov/glossary/term/attribute_validation
+- name: NIST CSRC
+  ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
+  url: https://csrc.nist.gov/glossary/term/attribute_validation
+- name: NIST CSRC
+  ref: NIST CSRC (NIST IR 8401, NIST IR 8323r1)
+  url: https://csrc.nist.gov/glossary/term/attribute_validation
+- name: NIST CSRC
+  ref: NIST CSRC (NIST CSWP 31)
+  url: https://csrc.nist.gov/glossary/term/attribute_validation
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-161r1-upd1, NIST SP 800-160v1r1)
+  url: https://csrc.nist.gov/glossary/term/attribute_validation
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "See: validate vs. verify."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
+### NIST CSRC — NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
+> The process or act of checking and confirming that the evidence and attributes supplied by an applicant are authentic, accurate, and associated with a real-life identity.
+> Link: https://csrc.nist.gov/glossary/term/attribute_validation
 
-## Related Terms
-- [validate-vs-verify](validate-vs-verify.md)
-- [validate](validate.md)
-- [correctness](correctness.md)
-- [certificate-validation](certificate-validation.md)
+### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
+> An activity that measures that a stakeholder's true needs and expectations are met.
+> Link: https://csrc.nist.gov/glossary/term/attribute_validation
+
+### NIST CSRC — NIST CSRC (NIST IR 8401, NIST IR 8323r1)
+> Confirmation (through the provision of strong, sound, and objective evidence and demonstration) that requirements for a specific intended use or application have been fulfilled and that the system, while in use, fulfills its mission or business objectives while being able to provide adequate protection for stakeholder and mission or business assets, minimize or contain asset loss and associated consequences, and achieve its intended use in its intended operational environment with the desired level of trustworthiness.
+> Link: https://csrc.nist.gov/glossary/term/attribute_validation
+
+### NIST CSRC — NIST CSRC (NIST CSWP 31)
+> The process of evaluating a system or component during or at the end of the development process to determine whether it satisfies specified requirements (INCOSE).
+> Link: https://csrc.nist.gov/glossary/term/attribute_validation
+
+### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-161r1-upd1, NIST SP 800-160v1r1)
+> Confirmation, through the provision of objective evidence, that the requirements for a specific intended use or application have been fulfilled.
+> Link: https://csrc.nist.gov/glossary/term/attribute_validation

@@ -1,18 +1,13 @@
 ---
 term: link
 slug: link
-manual_locked: false
-summary: 1a. (I) A communication facility or physical medium that can sustain data
-  communications between multiple network nodes, in the protocol layer immediately
-  below IP. (RFC 3753) 1b.
+summary: A communication facility or physical medium that can sustain data communications
+  between multiple network nodes, in the protocol layer immediately below IP. (RFC
+  3753)
 summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- hyperlink
-- link-encryption
-- request-for-comment-rfc
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -28,8 +23,3 @@ sources:
 >
 > 2. (I) /World Wide Web/ See: hyperlink.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [hyperlink](hyperlink.md)
-- [link-encryption](link-encryption.md)
-- [request-for-comment-rfc](request-for-comment-rfc.md)

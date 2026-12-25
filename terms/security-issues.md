@@ -1,7 +1,6 @@
 ---
 term: Security issues
 slug: security-issues
-manual_locked: false
 summary: Security issues are potential vulnerabilities or weaknesses in systems, networks,
   or processes that cybercriminals can exploit to gain unauthorized access, steal
   data, or disrupt operations. These issues represent gaps in an organization's defense
@@ -9,10 +8,9 @@ summary: Security issues are potential vulnerabilities or weaknesses in systems,
 summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
-- exploit
+- cybercriminals
 - unauthorized-access
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -20,9 +18,9 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "Security issues are potential vulnerabilities or weaknesses in systems, networks, or processes that cybercriminals can exploit to gain unauthorized access, steal data, or disrupt operations. These issues represent gaps in an organization's defense that, if left unaddressed, can lead to devastating consequences."
+> Security issues are potential vulnerabilities or weaknesses in systems, networks, or processes that cybercriminals can exploit to gain unauthorized access, steal data, or disrupt operations. These issues represent gaps in an organization's defense that, if left unaddressed, can lead to devastating consequences.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [exploit](exploit.md)
+- [cybercriminals](cybercriminals.md)
 - [unauthorized-access](unauthorized-access.md)

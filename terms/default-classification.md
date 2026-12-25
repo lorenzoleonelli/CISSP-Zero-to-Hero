@@ -1,17 +1,14 @@
 ---
 term: default classification
 slug: default-classification
-manual_locked: false
 summary: Classification reflecting the highest classification being processed in an
   information system. Default classification is included in the caution statement
   affixed to an object.
 summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
-- classification
 - information-system
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
@@ -19,9 +16,8 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "Classification reflecting the highest classification being processed in an information system. Default classification is included in the caution statement affixed to an object."
+> Classification reflecting the highest classification being processed in an information system. Default classification is included in the caution statement affixed to an object.
 > Link: https://csrc.nist.gov/glossary/term/default_classification
 
 ## Related Terms
-- [classification](classification.md)
 - [information-system](information-system.md)

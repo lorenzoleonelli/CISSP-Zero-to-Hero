@@ -1,20 +1,15 @@
 ---
 term: certificate rekey
 slug: certificate-rekey
-manual_locked: false
-summary: The act or process by which an existing public-key certificate has its key
+summary: 'The act or process by which an existing public-key certificate has its key
   value changed by issuing a new certificate with a different (usually new) public
-  key.
+  key. Tutorial: For an X.509 public-key certificate, the essence of rekey is that
+  the subject stays the same and a new public key is bound to that subject.'
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- rekey
-- certificate-renewal
-- certificate-update
-- certificate
 - public-key
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -32,8 +27,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [rekey](rekey.md)
-- [certificate-renewal](certificate-renewal.md)
-- [certificate-update](certificate-update.md)
-- [certificate](certificate.md)
 - [public-key](public-key.md)

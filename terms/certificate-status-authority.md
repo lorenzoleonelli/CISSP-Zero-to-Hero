@@ -1,7 +1,6 @@
 ---
 term: Certificate Status Authority
 slug: certificate-status-authority
-manual_locked: false
 summary: A trusted entity that provides on-line verification to a relying party of
   a subject certificate's trustworthiness, and may also provide additional attribute
   information for the subject certificate.
@@ -9,40 +8,26 @@ summary_source: NIST CSRC (NIST SP 800-32)
 aliases:
 - CSA
 related_terms:
-- trusted
-- verification
 - relying-party
-- subject
-- certificate
-- backup-system
-- attribute
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-32)
   url: https://csrc.nist.gov/glossary/term/certificate_status_authority
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Deprecated usage)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-32)
-> "A trusted entity that provides on-line verification to a relying party of a subject certificate's trustworthiness, and may also provide additional attribute information for the subject certificate."
+> A trusted entity that provides on-line verification to a relying party of a subject certificate's trustworthiness, and may also provide additional attribute information for the subject certificate.
 > Link: https://csrc.nist.gov/glossary/term/certificate_status_authority
 
-### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
-> /U.S. DoD/ "A trusted entity that provides on-line verification to a Relying Party of a subject certificate's trustworthiness [should instead say 'validity'], and may also provide additional attribute information for the subject certificate." [DoD7]
+### IETF RFC 4949 — IETF RFC 4949
+> (D) /U.S. DoD/ "A trusted entity that provides on-line verification to a Relying Party of a subject certificate's trustworthiness [should instead say 'validity'], and may also provide additional attribute information for the subject certificate." [DoD7]
 >
 > Deprecated Term: IDOCs SHOULD NOT use this term because it is not widely accepted; instead, use "certificate status responder" or "OCSP server", or otherwise explain what is meant.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [trusted](trusted.md)
-- [verification](verification.md)
 - [relying-party](relying-party.md)
-- [subject](subject.md)
-- [certificate](certificate.md)
-- [backup-system](backup-system.md)
-- [attribute](attribute.md)

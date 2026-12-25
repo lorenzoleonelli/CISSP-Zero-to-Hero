@@ -1,22 +1,13 @@
 ---
 term: Privacy
 slug: privacy
-manual_locked: false
 summary: The assurance that the confidentiality of, and access to, certain information
-  about an entity is protected. The ability of individuals to understand and exercise
+  about an entity is protected.The ability of individuals to understand and exercise
   control over how information about themselves may be used by others.
 summary_source: CISA Glossary
 aliases: []
-related_terms:
-- anonymity
-- hipaa
-- personal-information
-- privacy-act-of-1974
-- data-confidentiality
-- confidentiality
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -27,8 +18,7 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> The assurance that the confidentiality of, and access to, certain information about an entity is protected.
-> The ability of individuals to understand and exercise control over how information about themselves may be used by others.
+> The assurance that the confidentiality of, and access to, certain information about an entity is protected.The ability of individuals to understand and exercise control over how information about themselves may be used by others.
 > Link: https://www.cisa.gov/
 
 ### IETF RFC 4949 — IETF RFC 4949
@@ -44,11 +34,3 @@ sources:
 >
 > IDOCs are not expected to address information privacy, but this Glossary provides definition 1 for that concept because personal information privacy is often confused with communication privacy. IDOCs are not expected to address bodily privacy or territorial privacy, and this Glossary does not define those concepts because they are not easily confused with communication privacy.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [anonymity](anonymity.md)
-- [hipaa](hipaa.md)
-- [personal-information](personal-information.md)
-- [privacy-act-of-1974](privacy-act-of-1974.md)
-- [data-confidentiality](data-confidentiality.md)
-- [confidentiality](confidentiality.md)

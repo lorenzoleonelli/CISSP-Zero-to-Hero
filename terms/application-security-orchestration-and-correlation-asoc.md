@@ -1,18 +1,15 @@
 ---
 term: Application Security Orchestration and Correlation (ASOC)
 slug: application-security-orchestration-and-correlation-asoc
-manual_locked: false
 summary: ASOC tools are a category of application security (AppSec) solutions designed
   to streamline and automate key workflows and security processes.
 summary_source: Huntress Cybersecurity 101
 aliases:
-- Application Security Orchestration and Correlation
 - ASOC
 related_terms:
-- category
-- application-security-appsec
-review_status: sourced_draft
-review_reasons: []
+- application-security
+- appsec
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -20,9 +17,9 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "ASOC tools are a category of application security (AppSec) solutions designed to streamline and automate key workflows and security processes. These tools assist development teams in automating vulnerability management, risk assessment, and remediation and orchestrating data from various security solutions, thereby enhancing vulnerability testing and remediation through workflow automation."
+> ASOC tools are a category of application security (AppSec) solutions designed to streamline and automate key workflows and security processes. These tools assist development teams in automating vulnerability management, risk assessment, and remediation and orchestrating data from various security solutions, thereby enhancing vulnerability testing and remediation through workflow automation.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [category](category.md)
-- [application-security-appsec](application-security-appsec.md)
+- [application-security](application-security.md)
+- [appsec](appsec.md)

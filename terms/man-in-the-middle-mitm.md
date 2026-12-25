@@ -1,31 +1,10 @@
 ---
 term: Man in the Middle (MitM)
 slug: man-in-the-middle-mitm
-manual_locked: false
-summary: A man-in-the-middle attack is a cyberattack where the attacker secretly relays
-  and possibly alters the communications between two parties who believe that they
-  are directly communicating.
-summary_source: CISA Glossary
-aliases:
-- Man in the Middle
-- MitM
-related_terms:
-- man-in-the-middle-attack-mitm
-- cyberattack
-- attacker
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
+redirect_to: man-in-the-middle
+summary: An attack where the adversary positions himself in between the user and the
+  system so that he can intercept and alter data traveling between them.
+review_status: redirect
 ---
 
-### CISA — CISA Glossary
-> "A man-in-the-middle attack is a cyberattack where the attacker secretly relays and possibly alters the communications between two parties who believe that they are directly communicating."
-> Link: https://www.cisa.gov/
-
-## Related Terms
-- [man-in-the-middle-attack-mitm](man-in-the-middle-attack-mitm.md)
-- [cyberattack](cyberattack.md)
-- [attacker](attacker.md)
+This term is covered in [Man-In-The-Middle](man-in-the-middle.md).

@@ -1,13 +1,11 @@
 ---
 term: data linking
 slug: data-linking
-manual_locked: false
 summary: matching and combining data from multiple databases
 summary_source: NIST CSRC (NISTIR 8053)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8053)
@@ -15,5 +13,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 8053)
-> "matching and combining data from multiple databases"
+> matching and combining data from multiple databases
 > Link: https://csrc.nist.gov/glossary/term/data_linking

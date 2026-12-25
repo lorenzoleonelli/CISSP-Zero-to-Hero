@@ -1,13 +1,11 @@
 ---
 term: Static Host Tables
 slug: static-host-tables
-manual_locked: false
 summary: Static host tables are text files that contain hostname and address mapping.
 summary_source: SANS Glossary
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -15,5 +13,5 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "Static host tables are text files that contain hostname and address mapping."
+> Static host tables are text files that contain hostname and address mapping.
 > Link: https://www.sans.org/security-resources/glossary-of-terms

@@ -1,19 +1,13 @@
 ---
-term: DKEYx(Y)
+term: Y
 slug: dkeyx-y
-manual_locked: false
 summary: Decrypt Y with the key KEYx
 summary_source: NIST CSRC (NIST SP 800-20)
 aliases:
 - DKEYx
-- Y
-- EKEYx(Y)
 - EKEYx
-related_terms:
-- decrypt
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-20)
@@ -24,12 +18,9 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-20)
-> "Decrypt Y with the key KEYx"
+> Decrypt Y with the key KEYx
 > Link: https://csrc.nist.gov/glossary/term/dkeyy
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-20)
-> "Encrypt Y with the key KEYx"
+> Encrypt Y with the key KEYx
 > Link: https://csrc.nist.gov/glossary/term/ekeyy
-
-## Related Terms
-- [decrypt](decrypt.md)

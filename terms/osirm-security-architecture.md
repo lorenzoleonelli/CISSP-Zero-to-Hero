@@ -1,27 +1,22 @@
 ---
 term: OSIRM Security Architecture
 slug: osirm-security-architecture
-manual_locked: false
 summary: 'The part of the OSIRM [I7498-2] that specifies the security services and
   security mechanisms that can be applied to protect communications between two systems.
-  (See: security architecture.) Tutorial: This part of the OSIRM includes an allocation
-  of security services to protocol layers.'
-summary_source: IETF RFC 4949 (Normative / Defined term)
+  Tutorial: This part of the OSIRM includes an allocation of security services to
+  protocol layers.'
+summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- security-architecture
-- architecture
-- open-systems-interconnection-osi-reference-model-osirm
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> The part of the OSIRM [I7498-2] that specifies the security services and security mechanisms that can be applied to protect communications between two systems. (See: security architecture.)
+### IETF RFC 4949 — IETF RFC 4949
+> (N) The part of the OSIRM [I7498-2] that specifies the security services and security mechanisms that can be applied to protect communications between two systems. (See: security architecture.)
 >
 > Tutorial: This part of the OSIRM includes an allocation of security services to protocol layers. The following table shows which security services (see definitions in this Glossary) are permitted by the OSIRM in each of its layers. (Also, an application process that operates above the Application Layer may itself provide security services.) Similarly, the table suggests which services are suitable for each IPS layer. However, explaining and justifying these allocations is beyond the scope of this Glossary.
 >
@@ -55,8 +50,3 @@ sources:
 >                        +-----------------------------------------+
 > ```
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [security-architecture](security-architecture.md)
-- [architecture](architecture.md)
-- [open-systems-interconnection-osi-reference-model-osirm](open-systems-interconnection-osi-reference-model-osirm.md)

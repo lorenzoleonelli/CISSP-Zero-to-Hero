@@ -1,30 +1,63 @@
 ---
-term: information system
+term: Information System
 slug: information-system
-manual_locked: false
-summary: An organized assembly of computing and communication resources and procedures
-  -- i.e., equipment and services, together with their supporting infrastructure,
-  facilities, and personnel -- that create, collect, record, process, store, transport,
-  retrieve, display, disseminate, control, or dispose of information to…
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
-aliases: []
-related_terms:
-- system-entity
-- system-resource
-- computer-platform
-review_status: sourced_draft
-review_reasons: []
+summary: Discrete set of information resources organized for the collection, processing,
+  maintenance, use, sharing, dissemination, or disposition of information.
+summary_source: NIST CSRC (NIST SP 800-137, NIST SP 800-18 Rev. 1, NIST SP 800-30
+  Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A
+  Rev. 4, NIST SP 800-60 Vol. 1 Rev. 1, NIST SP 800-60 Vol. 2 Rev. 1, NIST SP 800-66
+  Rev. 1, NIST SP 1800-25B, NIST SP 1800-26B, NISTIR 7622, NISTIR 8170, NISTIR 8286,
+  NIST SP 1800-10B)
+aliases:
+- IS
+related_terms: []
+review_status: sourced
 sources:
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-137, NIST SP 800-18 Rev. 1, NIST SP 800-30 Rev. 1, NIST
+    SP 800-37 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev.
+    4, NIST SP 800-60 Vol. 1 Rev. 1, NIST SP 800-60 Vol. 2 Rev. 1, NIST SP 800-66
+    Rev. 1, NIST SP 1800-25B, NIST SP 1800-26B, NISTIR 7622, NISTIR 8170, NISTIR 8286,
+    NIST SP 1800-10B)
+  url: https://csrc.nist.gov/glossary/term/is
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-34 Rev. 1)
+  url: https://csrc.nist.gov/glossary/term/is
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-53 Rev. 4)
+  url: https://csrc.nist.gov/glossary/term/is
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-53 Rev. 4)
+  url: https://csrc.nist.gov/glossary/term/is
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-59)
+  url: https://csrc.nist.gov/glossary/term/is
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-66 Rev. 1)
+  url: https://csrc.nist.gov/glossary/term/is
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "An organized assembly of computing and communication resources and procedures -- i.e., equipment and services, together with their supporting infrastructure, facilities, and personnel -- that create, collect, record, process, store, transport, retrieve, display, disseminate, control, or dispose of information to accomplish a specified set of functions. (See: system entity, system resource. Compare: computer platform.)"
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
+### NIST CSRC — NIST CSRC (NIST SP 800-137, NIST SP 800-18 Rev. 1, NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4, NIST SP 800-60 Vol. 1 Rev. 1, NIST SP 800-60 Vol. 2 Rev. 1, NIST SP 800-66 Rev. 1, NIST SP 1800-25B, NIST SP 1800-26B, NISTIR 7622, NISTIR 8170, NISTIR 8286, NIST SP 1800-10B)
+> Discrete set of information resources organized for the collection, processing, maintenance, use, sharing, dissemination, or disposition of information.
+> Link: https://csrc.nist.gov/glossary/term/is
 
-## Related Terms
-- [system-entity](system-entity.md)
-- [system-resource](system-resource.md)
-- [computer-platform](computer-platform.md)
+### NIST CSRC — NIST CSRC (NIST SP 800-34 Rev. 1)
+> A discrete set of resources organized for the collection, processing, maintenance, use, sharing, dissemination, or disposition of information.
+> Link: https://csrc.nist.gov/glossary/term/is
+
+### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
+> The ability of an information system to continue to: (i) operate under adverse conditions or stress, even if in a degraded or debilitated state, while maintaining essential operational capabilities; and (ii) recover to an effective operational posture in a time frame consistent with mission needs.
+> Link: https://csrc.nist.gov/glossary/term/is
+
+### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
+> A discrete set of information resources organized for the collection, processing, maintenance, use, sharing, dissemination, or disposition of information.
+> Note: Information systems also include specialized systems such as industrial/process controls systems, telephone switching and private branch exchange (PBX) systems, and environmental control systems.
+> Link: https://csrc.nist.gov/glossary/term/is
+
+### NIST CSRC — NIST CSRC (NIST SP 800-59)
+> The term 'information system' means a discrete set of information resources organized for the collection, processing, maintenance, use, sharing, dissemination, or disposition of information.
+> Link: https://csrc.nist.gov/glossary/term/is
+
+### NIST CSRC — NIST CSRC (NIST SP 800-66 Rev. 1)
+> An interconnected set of information resources under the same direct management control that shares common functionality. A system normally includes hardware, software, information, data, applications, communications, and people.
+> Link: https://csrc.nist.gov/glossary/term/is

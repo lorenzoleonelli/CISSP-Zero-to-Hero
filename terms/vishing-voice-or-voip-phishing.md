@@ -1,7 +1,6 @@
 ---
 term: Vishing (voice or VoIP phishing)
 slug: vishing-voice-or-voip-phishing
-manual_locked: false
 summary: Vishing refers to phishing attacks that involve the use of voice calls, using
   either conventional phone systems or Voice over Internet Procotol (VoIP) systems.
 summary_source: SANS Glossary
@@ -9,8 +8,7 @@ aliases: []
 related_terms:
 - vishing
 - phishing
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -18,7 +16,7 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "Vishing refers to phishing attacks that involve the use of voice calls, using either conventional phone systems or Voice over Internet Procotol (VoIP) systems."
+> Vishing refers to phishing attacks that involve the use of voice calls, using either conventional phone systems or Voice over Internet Procotol (VoIP) systems.
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms

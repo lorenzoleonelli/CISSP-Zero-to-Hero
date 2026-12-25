@@ -1,15 +1,12 @@
 ---
 term: Cryptominers
 slug: cryptominers
-manual_locked: false
 summary: Cryptomining is an online threat that hides on a computer or mobile device
   and uses the machine’s resources to "mine" cryptocurrencies.
 summary_source: CISA Glossary
 aliases: []
-related_terms:
-- threat
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -17,8 +14,5 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "Cryptomining is an online threat that hides on a computer or mobile device and uses the machine’s resources to "mine" cryptocurrencies."
+> Cryptomining is an online threat that hides on a computer or mobile device and uses the machine’s resources to "mine" cryptocurrencies.
 > Link: https://www.cisa.gov/
-
-## Related Terms
-- [threat](threat.md)

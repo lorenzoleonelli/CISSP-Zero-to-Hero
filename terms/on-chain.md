@@ -1,15 +1,13 @@
 ---
 term: On-Chain
 slug: on-chain
-manual_locked: false
 summary: Refers to data that is stored or a process that is implemented and executed
   within a blockchain system.
 summary_source: NIST CSRC (NISTIR 8301)
 aliases: []
 related_terms:
 - blockchain
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8301)
@@ -17,7 +15,7 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 8301)
-> "Refers to data that is stored or a process that is implemented and executed within a blockchain system."
+> Refers to data that is stored or a process that is implemented and executed within a blockchain system.
 > Link: https://csrc.nist.gov/glossary/term/on_chain
 
 ## Related Terms

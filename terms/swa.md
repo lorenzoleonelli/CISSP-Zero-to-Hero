@@ -1,34 +1,12 @@
 ---
 term: SwA
 slug: swa
-manual_locked: false
+redirect_to: software-assurance
 summary: The level of confidence that software is free from vulnerabilities, either
   intentionally designed into the software or accidentally inserted at any time during
   its life cycle, and that the software functions as intended by the purchaser or
   user.
-summary_source: NIST CSRC (NISTIR 8074 Vol. 2)
-aliases: []
-related_terms:
-- life-cycle
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NISTIR 8074 Vol. 2)
-  url: https://csrc.nist.gov/glossary/term/swa
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-163)
-  url: https://csrc.nist.gov/glossary/term/swa
+review_status: redirect
 ---
 
-### NIST CSRC — NIST CSRC (NISTIR 8074 Vol. 2)
-> "The level of confidence that software is free from vulnerabilities, either intentionally designed into the software or accidentally inserted at any time during its life cycle, and that the software functions as intended by the purchaser or user."
-> Link: https://csrc.nist.gov/glossary/term/swa
-
-### NIST CSRC — NIST CSRC (NIST SP 800-163)
-> "The level of confidence that software is free from vulnerabilities, either intentionally designed into the software or accidentally inserted at any time during its life cycle and that the software functions in the intended manner."
-> Link: https://csrc.nist.gov/glossary/term/swa
-
-## Related Terms
-- [life-cycle](life-cycle.md)
+This term is covered in [Software Assurance (SwA)](software-assurance.md).

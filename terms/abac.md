@@ -1,46 +1,12 @@
 ---
 term: ABAC
 slug: abac
-manual_locked: false
-summary: An access control approach in which access is mediated based on attributes
-  associated with subjects (requesters) and the objects to be accessed. Each object
-  and subject has a set of associated attributes, such as location, time of creation,
-  access rights, etc.
-summary_source: NIST CSRC (NIST SP 800-95)
-aliases:
-- Attribute Based Access Control
-- Attribute-Based Access Control
-- attribute-based access control (ABAC)
-related_terms:
-- ac
-- subject
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-95)
-  url: https://csrc.nist.gov/glossary/term/abac
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015)
-  url: https://csrc.nist.gov/glossary/term/abac
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-192)
-  url: https://csrc.nist.gov/glossary/term/abac
+redirect_to: attribute-based-access-control-abac
+summary: Access control based on attributes associated with and about subjects, objects,
+  targets, initiators, resources, or the environment. An access control rule set defines
+  the combination of attributes under which an access may take place. See also identity,
+  credential, and access management (ICAM).
+review_status: redirect
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-95)
-> "An access control approach in which access is mediated based on attributes associated with subjects (requesters) and the objects to be accessed. Each object and subject has a set of associated attributes, such as location, time of creation, access rights, etc. Access to an object is authorized or denied depending upon whether the required (e.g., policy-defined) correlation can be made between the attributes of that object and of the requesting subject."
-> Link: https://csrc.nist.gov/glossary/term/abac
-
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
-> "Access control based on attributes associated with and about subjects, objects, targets, initiators, resources, or the environment. An access control rule set defines the combination of attributes under which an access may take place. See also identity, credential, and access management (ICAM)."
-> Link: https://csrc.nist.gov/glossary/term/abac
-
-### NIST CSRC — NIST CSRC (NIST SP 800-192)
-> "an access control paradigm whereby access rights are granted to users through the use of policies which combine attributes together. The policies can use any type of attributes (user attributes, resource attributes, environment attribute etc."
-> Link: https://csrc.nist.gov/glossary/term/abac
-
-## Related Terms
-- [ac](ac.md)
-- [subject](subject.md)
+This term is covered in [Attribute Based Access Control (ABAC)](attribute-based-access-control-abac.md).

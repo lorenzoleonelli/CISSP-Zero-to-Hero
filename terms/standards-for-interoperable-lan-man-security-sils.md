@@ -1,17 +1,13 @@
 ---
 term: Standards for Interoperable LAN/MAN Security (SILS)
 slug: standards-for-interoperable-lan-man-security-sils
-manual_locked: false
-summary: 'The IEEE 802.10 standards committee. (See: [FP191].) 2.'
+summary: The IEEE 802.10 standards committee.
 summary_source: IETF RFC 4949
 aliases:
-- Standards for Interoperable LAN/MAN Security
 - SILS
 related_terms:
-- ieee-802-10
 - institute-of-electrical-and-electronics-engineers-ieee
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -25,5 +21,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [ieee-802-10](ieee-802-10.md)
 - [institute-of-electrical-and-electronics-engineers-ieee](institute-of-electrical-and-electronics-engineers-ieee.md)

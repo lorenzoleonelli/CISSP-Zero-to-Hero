@@ -1,27 +1,25 @@
 ---
 term: class 2, 3, 4, 5
 slug: class-2-3-4-5
-manual_locked: false
-summary: '/U.S. DoD/ Assurance levels for PKIs, and for X.509 public-key certificates
-  issued by a PKI. [DoD7] (See: "first law" under "Courtney''s laws".) "Class 2":
-  Intended for applications handling unclassified, low-value data in minimally or
-  moderately protected environments.'
-summary_source: IETF RFC 4949 (Other / Non-security term)
+summary: 'Assurance levels for PKIs, and for X.509 public-key certificates issued
+  by a PKI. [DoD7] - "Class 2": Intended for applications handling unclassified, low-value
+  data in minimally or moderately protected environments. - "Class 3": Intended for
+  applications handling unclassified, medium-value data in moderately…'
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- courtney-s-laws
-- unclassified
+- assurance-level
 - public-key-infrastructure-pki
-review_status: sourced_draft
-review_reasons: []
+- public-key
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Other / Non-security term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> /U.S. DoD/ Assurance levels for PKIs, and for X.509 public-key certificates issued by a PKI. [DoD7] (See: "first law" under "Courtney's laws".)
+### IETF RFC 4949 — IETF RFC 4949
+> (O) /U.S. DoD/ Assurance levels for PKIs, and for X.509 public-key certificates issued by a PKI. [DoD7] (See: "first law" under "Courtney's laws".)
 > - "Class 2": Intended for applications handling unclassified, low-value data in minimally or moderately protected environments.
 > - "Class 3": Intended for applications handling unclassified, medium-value data in moderately protected environments, or handling unclassified or high-value data in highly protected environments, and for discretionary access control of classified data in highly protected environments.
 > - "Class 4": Intended for applications handling unclassified, high-value data in minimally protected environments.
@@ -34,6 +32,6 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [courtney-s-laws](courtney-s-laws.md)
-- [unclassified](unclassified.md)
+- [assurance-level](assurance-level.md)
 - [public-key-infrastructure-pki](public-key-infrastructure-pki.md)
+- [public-key](public-key.md)

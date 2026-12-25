@@ -1,16 +1,13 @@
 ---
 term: Firewall Control Proxy
 slug: firewall-control-proxy
-manual_locked: false
 summary: component that controls a firewall’s handling of a call. The firewall control
   proxy can instruct the firewall to open specific ports that are needed by a call,
   and direct the firewall to close these ports at call termination.
 summary_source: NIST CSRC (NIST SP 800-58)
 aliases: []
-related_terms:
-- firewall
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-58)
@@ -18,8 +15,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-58)
-> "component that controls a firewall’s handling of a call. The firewall control proxy can instruct the firewall to open specific ports that are needed by a call, and direct the firewall to close these ports at call termination."
+> component that controls a firewall’s handling of a call. The firewall control proxy can instruct the firewall to open specific ports that are needed by a call, and direct the firewall to close these ports at call termination.
 > Link: https://csrc.nist.gov/glossary/term/firewall_control_proxy
-
-## Related Terms
-- [firewall](firewall.md)

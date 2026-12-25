@@ -1,26 +1,22 @@
 ---
 term: effectiveness
 slug: effectiveness
-manual_locked: false
-summary: /ITSEC/ A property of a TOE representing how well it provides security in
-  the context of its actual or proposed operational use.
-summary_source: IETF RFC 4949 (Other / Non-security term)
+summary: A property of a TOE representing how well it provides security in the context
+  of its actual or proposed operational use.
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- information-technology-security-evaluation-criteria-itsec
 - target-of-evaluation-toe
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Other / Non-security term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> "/ITSEC/ A property of a TOE representing how well it provides security in the context of its actual or proposed operational use."
+### IETF RFC 4949 — IETF RFC 4949
+> (O) /ITSEC/ A property of a TOE representing how well it provides security in the context of its actual or proposed operational use.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [information-technology-security-evaluation-criteria-itsec](information-technology-security-evaluation-criteria-itsec.md)
 - [target-of-evaluation-toe](target-of-evaluation-toe.md)

@@ -1,17 +1,13 @@
 ---
-term: risk mitigation plan (RMP)
+term: risk mitigation plan
 slug: risk-mitigation-plan-rmp
-manual_locked: false
 summary: A plan that describes the risks to a mission arising from an asset's operational
   factors and the decisions that balance risk cost with mission benefits.
 summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases:
-- risk mitigation plan
 - RMP
-related_terms:
-- mission
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2022)
@@ -19,8 +15,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
-> "A plan that describes the risks to a mission arising from an asset's operational factors and the decisions that balance risk cost with mission benefits."
+> A plan that describes the risks to a mission arising from an asset's operational factors and the decisions that balance risk cost with mission benefits.
 > Link: https://csrc.nist.gov/glossary/term/risk_mitigation_plan
-
-## Related Terms
-- [mission](mission.md)

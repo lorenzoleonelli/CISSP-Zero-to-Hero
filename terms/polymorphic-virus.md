@@ -1,7 +1,6 @@
 ---
 term: Polymorphic Virus
 slug: polymorphic-virus
-manual_locked: false
 summary: A polymorphic virus is malware that modifies its code or appearance with
   each infection, while its harmful functionality remains the same. These changes
   make traditional, signature-based antivirus tools ineffective, as each new variant
@@ -10,9 +9,8 @@ summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - malware
-- signature
-review_status: sourced_draft
-review_reasons: []
+- antivirus-av
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -20,9 +18,9 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "A polymorphic virus is malware that modifies its code or appearance with each infection, while its harmful functionality remains the same. These changes make traditional, signature-based antivirus tools ineffective, as each new variant looks unique."
+> A polymorphic virus is malware that modifies its code or appearance with each infection, while its harmful functionality remains the same. These changes make traditional, signature-based antivirus tools ineffective, as each new variant looks unique.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
 - [malware](malware.md)
-- [signature](signature.md)
+- [antivirus-av](antivirus-av.md)

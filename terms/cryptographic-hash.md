@@ -1,19 +1,23 @@
 ---
-term: cryptographic hash
+term: Cryptographic Hash
 slug: cryptographic-hash
-manual_locked: false
-summary: Reference entry for cryptographic hash.
-summary_source: ''
+summary: The fixed-length output of a cryptographic hash function. The function is
+  one-way and collision resistant, and a small change to the input changes the hash
+  completely, so it is used to verify integrity.
+summary_source: theinfosecvault
 aliases: []
-related_terms: []
-review_status: sourced_draft
-review_reasons: []
+related_terms:
+- collision
+review_status: verified
 sources:
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: Personal
+  ref: theinfosecvault
+  url: https://theinfosecvault.com
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "See: secondary definition under "hash function"."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
+### Personal — theinfosecvault
+> The fixed-length output of a cryptographic hash function. The function is one-way and collision resistant, and a small change to the input changes the hash completely, so it is used to verify integrity.
+> Link: https://theinfosecvault.com
+
+## Related Terms
+- [collision](collision.md)

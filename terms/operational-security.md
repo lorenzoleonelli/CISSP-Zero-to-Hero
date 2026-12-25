@@ -1,18 +1,14 @@
 ---
 term: operational security
 slug: operational-security
-manual_locked: false
-summary: System capabilities, or performance of system functions, that are needed
-  either (a) to securely manage a system or (b) to manage security features of a system.
+summary: 'System capabilities, or performance of system functions, that are needed
+  either (a) to securely manage a system or (b) to manage security features of a system..)
+  Usage: IDOCs that use this term SHOULD state a definition because (a) the definition
+  provided here is general and vague and (b) the term could easily be…'
 summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- operations-security-opsec
-- security-architecture
-- operational-integrity
-- opsec
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -30,9 +26,3 @@ sources:
 >
 > Deprecated Definition: IDOCs SHOULD NOT use this term as a synonym for "administrative security". Any type of security may affect system operations; therefore, the term may be misleading. Instead, use "administrative security", "communication security", "computer security", "emanations security", "personnel security", "physical security", or whatever specific type is meant. (See: security architecture. Compare: operational integrity, OPSEC.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [operations-security-opsec](operations-security-opsec.md)
-- [security-architecture](security-architecture.md)
-- [operational-integrity](operational-integrity.md)
-- [opsec](opsec.md)

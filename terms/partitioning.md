@@ -1,18 +1,14 @@
 ---
 term: Partitioning
 slug: partitioning
-manual_locked: false
 summary: Managing guest operating system access to hardware so that each guest OS
   can access its own resources but cannot encroach on the other guest OSs’ resources
   or any resources not allocated for virtualization use.
 summary_source: NIST CSRC (NIST SP 800-125)
 aliases: []
 related_terms:
-- guest-operating-system
-- hardware
 - virtualization
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-125)
@@ -20,10 +16,8 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-125)
-> "Managing guest operating system access to hardware so that each guest OS can access its own resources but cannot encroach on the other guest OSs’ resources or any resources not allocated for virtualization use."
+> Managing guest operating system access to hardware so that each guest OS can access its own resources but cannot encroach on the other guest OSs’ resources or any resources not allocated for virtualization use.
 > Link: https://csrc.nist.gov/glossary/term/partitioning
 
 ## Related Terms
-- [guest-operating-system](guest-operating-system.md)
-- [hardware](hardware.md)
 - [virtualization](virtualization.md)

@@ -1,16 +1,12 @@
 ---
 term: Retention period
 slug: retention-period
-manual_locked: false
 summary: The minimum amount of time that a key or other cryptographically related
   information should be retained in an archive.
 summary_source: NIST CSRC (NIST SP 800-57 Part 1 Rev. 4)
 aliases: []
-related_terms:
-- archive
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-57 Part 1 Rev. 4)
@@ -24,16 +20,13 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 4)
-> "The minimum amount of time that a key or other cryptographically related information should be retained in an archive."
+> The minimum amount of time that a key or other cryptographically related information should be retained in an archive.
 > Link: https://csrc.nist.gov/glossary/term/retention_period
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 5)
-> "The minimum amount of time that a key or other cryptographically related information should be retained."
+> The minimum amount of time that a key or other cryptographically related information should be retained.
 > Link: https://csrc.nist.gov/glossary/term/retention_period
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 3)
-> "The minimum amount of time that a key or other cryptographically related information should be retained in the archive."
+> The minimum amount of time that a key or other cryptographically related information should be retained in the archive.
 > Link: https://csrc.nist.gov/glossary/term/retention_period
-
-## Related Terms
-- [archive](archive.md)

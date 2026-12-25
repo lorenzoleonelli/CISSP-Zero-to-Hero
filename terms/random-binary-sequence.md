@@ -1,15 +1,13 @@
 ---
 term: Random Binary Sequence
 slug: random-binary-sequence
-manual_locked: false
 summary: A sequence of bits for which the probability of each bit being a “0” or “1”
   is ½. The value of each bit is independent of any other bit in the sequence, i.e.,
   each bit is unpredictable.
 summary_source: NIST CSRC (NIST SP 800-22 Rev. 1a)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-22 Rev. 1a)
@@ -17,5 +15,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
-> "A sequence of bits for which the probability of each bit being a “0” or “1” is ½. The value of each bit is independent of any other bit in the sequence, i.e., each bit is unpredictable."
+> A sequence of bits for which the probability of each bit being a “0” or “1” is ½. The value of each bit is independent of any other bit in the sequence, i.e., each bit is unpredictable.
 > Link: https://csrc.nist.gov/glossary/term/random_binary_sequence

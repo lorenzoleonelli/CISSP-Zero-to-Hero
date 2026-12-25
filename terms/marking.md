@@ -1,25 +1,25 @@
 ---
 term: marking
 slug: marking
-manual_locked: false
-summary: Reference entry for marking.
-summary_source: ''
+summary: Visible tag, brand, mark, pictorial, or other informative matter, written,
+  printed, stenciled, marked, embossed, or impressed on, or attached to, the packaging
+  or container of a product.
+summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 5, CNSSI 4009-2022,
+  NIST SP 800-53 Rev. 4)
 aliases: []
 related_terms:
-- time-stamp
-- security-marking
-review_status: sourced_draft
-review_reasons: []
+- container
+review_status: sourced
 sources:
-- name: IETF RFC 4949
-  ref: IETF RFC 4949
-  url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: NIST CSRC
+  ref: NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 5, CNSSI 4009-2022, NIST SP
+    800-53 Rev. 4)
+  url: https://csrc.nist.gov/glossary/term/security_marking
 ---
 
-### IETF RFC 4949 — IETF RFC 4949
-> "See: time stamp, security marking."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
+### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 5, CNSSI 4009-2022, NIST SP 800-53 Rev. 4)
+> Visible tag, brand, mark, pictorial, or other informative matter, written, printed, stenciled, marked, embossed, or impressed on, or attached to, the packaging or container of a product.
+> Link: https://csrc.nist.gov/glossary/term/security_marking
 
 ## Related Terms
-- [time-stamp](time-stamp.md)
-- [security-marking](security-marking.md)
+- [container](container.md)

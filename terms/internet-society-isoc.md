@@ -1,31 +1,24 @@
 ---
 term: Internet Society (ISOC)
 slug: internet-society-isoc
-manual_locked: false
 summary: A professional society concerned with Internet development (including technical
   Internet Standards); with how the Internet is and can be used; and with social,
   political, and technical issues that result.
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary_source: IETF RFC 4949
 aliases:
-- Internet Society
 - ISOC
-related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms:
+- internet-standard
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "A professional society concerned with Internet development (including technical Internet Standards); with how the Internet is and can be used; and with social, political, and technical issues that result. The ISOC Board of Trustees approves appointments to the IAB from among nominees submitted by the IETF nominating committee. (RFC 2026)"
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A professional society concerned with Internet development (including technical Internet Standards); with how the Internet is and can be used; and with social, political, and technical issues that result. The ISOC Board of Trustees approves appointments to the IAB from among nominees submitted by the IETF nominating committee. (RFC 2026)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "See: Internet Society."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
+## Related Terms
+- [internet-standard](internet-standard.md)

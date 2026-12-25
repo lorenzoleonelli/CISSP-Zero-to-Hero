@@ -1,13 +1,11 @@
 ---
 term: Cell
 slug: cell
-manual_locked: false
 summary: A cell is a unit of data transmitted over an ATM network.
 summary_source: SANS Glossary
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -15,5 +13,5 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "A cell is a unit of data transmitted over an ATM network."
+> A cell is a unit of data transmitted over an ATM network.
 > Link: https://www.sans.org/security-resources/glossary-of-terms

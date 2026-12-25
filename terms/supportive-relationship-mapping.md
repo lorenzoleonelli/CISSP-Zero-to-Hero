@@ -1,15 +1,12 @@
 ---
 term: supportive relationship mapping
 slug: supportive-relationship-mapping
-manual_locked: false
 summary: A concept relationship style that identifies how one concept can or does
   help achieve another concept.
 summary_source: NIST CSRC (NIST IR 8477)
 aliases: []
-related_terms:
-- concept-relationship-style
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST IR 8477)
@@ -17,8 +14,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST IR 8477)
-> "A concept relationship style that identifies how one concept can or does help achieve another concept."
+> A concept relationship style that identifies how one concept can or does help achieve another concept.
 > Link: https://csrc.nist.gov/glossary/term/supportive_relationship_mapping
-
-## Related Terms
-- [concept-relationship-style](concept-relationship-style.md)

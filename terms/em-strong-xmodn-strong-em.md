@@ -1,14 +1,12 @@
 ---
 term: <em><strong>xmodn</strong></em>
 slug: em-strong-xmodn-strong-em
-manual_locked: false
 summary: The unique remainder r (where 0£ r £ n-1) when integer x is divided by n.
   For example, 23 mod 7 = 2.
 summary_source: NIST CSRC (NIST SP 800-90A Rev. 1)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-90A Rev. 1)
@@ -16,5 +14,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-90A Rev. 1)
-> "The unique remainder r (where 0£ r £ n-1) when integer x is divided by n. For example, 23 mod 7 = 2."
+> The unique remainder r (where 0£ r £ n-1) when integer x is divided by n. For example, 23 mod 7 = 2.
 > Link: https://csrc.nist.gov/glossary/term/xmodn

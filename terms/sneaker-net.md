@@ -1,23 +1,26 @@
 ---
 term: sneaker net
 slug: sneaker-net
-manual_locked: false
-summary: '/slang/ A process that transfers data between systems only manually, under
-  human control; i.e., a data transfer process that involves an air gap. Deprecated
-  Term: It is likely that other cultures use different metaphors for this concept.'
-summary_source: IETF RFC 4949 (Deprecated usage)
+summary: 'A process that transfers data between systems only manually, under human
+  control; i.e., a data transfer process that involves an air gap. Deprecated Term:
+  It is likely that other cultures use different metaphors for this concept. Therefore,
+  to avoid international misunderstanding, IDOCs SHOULD NOT use this term.'
+summary_source: IETF RFC 4949
 aliases: []
-related_terms: []
-review_status: sourced_draft
-review_reasons: []
+related_terms:
+- air-gap
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Deprecated usage)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
-> /slang/ A process that transfers data between systems only manually, under human control; i.e., a data transfer process that involves an air gap.
+### IETF RFC 4949 — IETF RFC 4949
+> (D) /slang/ A process that transfers data between systems only manually, under human control; i.e., a data transfer process that involves an air gap.
 >
 > Deprecated Term: It is likely that other cultures use different metaphors for this concept. Therefore, to avoid international misunderstanding, IDOCs SHOULD NOT use this term.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
+
+## Related Terms
+- [air-gap](air-gap.md)

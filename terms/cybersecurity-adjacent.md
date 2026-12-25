@@ -1,15 +1,12 @@
 ---
 term: Cybersecurity Adjacent
 slug: cybersecurity-adjacent
-manual_locked: false
 summary: A number of roles that have cybersecurity responsibilities which typically
   form only part of their overall responsibilities within an organization.
 summary_source: CISA Glossary
 aliases: []
-related_terms:
-- cybersecurity
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -17,8 +14,5 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "A number of roles that have cybersecurity responsibilities which typically form only part of their overall responsibilities within an organization."
+> A number of roles that have cybersecurity responsibilities which typically form only part of their overall responsibilities within an organization.
 > Link: https://www.cisa.gov/
-
-## Related Terms
-- [cybersecurity](cybersecurity.md)

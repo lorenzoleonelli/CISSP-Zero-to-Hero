@@ -1,14 +1,14 @@
 ## Flashcards ##
 
-1. What is the main goal of [security operations](../terms/security-operations-secops.md)?
+1. What is the main goal of [security operations](../terms/security-operations.md)?
 
-<details> <summary>Show answer</summary> The main goal of [security operations](../terms/security-operations-secops.md) is to maintain the ongoing protection of an organization’s assets by detecting, responding to, and recovering from security incidents. </details>
+<details> <summary>Show answer</summary> The main goal of security operations is to maintain the ongoing protection of an organization’s assets by detecting, responding to, and recovering from [security incidents](../terms/security-incident.md). </details>
 
-2. What is the purpose of a [Security Operations Center (SOC)](../terms/security-operations-center-soc.md)?
+2. What is the purpose of a [Security Operations Center](../terms/security-operations-center-soc.md) (SOC)?
 
 <details> <summary>Show answer</summary> A SOC monitors, analyzes, and responds to cybersecurity incidents in real time to protect the organization’s systems and data. </details>
 
-3. What does the principle of [least privilege](../terms/least-privilege.md) mean in operations?
+3. What does the [principle of least privilege](../terms/principle-of-least-privilege-polp.md) mean in operations?
 
 <details> <summary>Show answer</summary> It means users and processes are granted only the permissions they need to perform their tasks, minimizing potential misuse or compromise. </details>
 
@@ -16,7 +16,7 @@
 
 <details> <summary>Show answer</summary> A control ensuring that no single person has enough authority to complete a critical process alone, reducing the risk of fraud or errors. </details>
 
-5. What is job rotation in [security operations](../terms/security-operations-secops.md)?
+5. What is job rotation in security operations?
 
 <details> <summary>Show answer</summary> It’s the practice of regularly moving employees between roles to prevent collusion and detect fraud or policy violations. </details>
 
@@ -24,7 +24,7 @@
 
 <details> <summary>Show answer</summary> Mandatory vacations help detect irregularities or fraudulent activities that might go unnoticed when employees are always present. </details>
 
-7. What is configuration management?
+7. What is [configuration management](../terms/configuration-management.md)?
 
 <details> <summary>Show answer</summary> It is the process of maintaining the integrity and consistency of systems through version control, change tracking, and documentation. </details>
 
@@ -32,11 +32,11 @@
 
 <details> <summary>Show answer</summary> Change management ensures that system changes are planned, approved, tested, and documented to minimize disruptions and security risks. </details>
 
-9. What is an incident [response plan](../terms/response-plan.md) (IRP)?
+9. What is an [incident response plan](../terms/incident-response-plan.md) (IRP)?
 
 <details> <summary>Show answer</summary> An IRP defines how to identify, contain, eradicate, and recover from cybersecurity incidents. </details>
 
-10. What is the first step in the incident response process?
+10. What is the first step in the [incident response](../terms/incident-response.md) process?
 
 <details> <summary>Show answer</summary> Preparation — ensuring teams, tools, and procedures are ready before an incident occurs. </details>
 
@@ -58,7 +58,7 @@
 
 15. What is the recovery phase of incident response?
 
-<details> <summary>Show answer</summary> Systems are restored to [normal operation](../terms/normal-operation.md) and monitored for signs of recurrence. </details>
+<details> <summary>Show answer</summary> Systems are restored to normal operation and monitored for signs of recurrence. </details>
 
 16. What is post-incident activity?
 
@@ -66,11 +66,11 @@
 
 17. What is logging in security operations?
 
-<details> <summary>Show answer</summary> Logging records system and user activities to support monitoring, auditing, and investigations. </details>
+<details> <summary>Show answer</summary> Logging records system and user activities to support monitoring, [auditing](../terms/auditing.md), and investigations. </details>
 
-18. What is a SIEM system used for?
+18. What is a [SIEM](../terms/security-information-and-event-management-siem.md) system used for?
 
-<details> <summary>Show answer</summary> A [Security Information and Event Management (SIEM)](../terms/security-information-and-event-management-siem.md) system collects and correlates log data from multiple sources to detect anomalies. </details>
+<details> <summary>Show answer</summary> A Security Information and Event Management (SIEM) system collects and correlates log data from multiple sources to detect anomalies. </details>
 
 19. What is vulnerability management?
 
@@ -94,7 +94,7 @@
 
 24. What is [volatile data](../terms/volatile-data.md)?
 
-<details> <summary>Show answer</summary> Data that is lost when power is removed, such as RAM contents or active network connections. </details>
+<details> <summary>Show answer</summary> Data that is lost when power is removed, such as [RAM](../terms/random-access-memory-ram.md) contents or active network connections. </details>
 
 25. What is the order of volatility?
 
@@ -116,7 +116,7 @@
 
 <details> <summary>Show answer</summary> Residual data that remains on storage media after attempts to erase or delete it. </details>
 
-30. What is sanitization?
+30. What is [sanitization](../terms/sanitization.md)?
 
 <details> <summary>Show answer</summary> The process of securely erasing or destroying media so data cannot be recovered. </details>
 
@@ -152,7 +152,7 @@
 
 <details> <summary>Show answer</summary> A method like Grandfather-Father-Son that manages how backup versions are rotated and retained. </details>
 
-39. What is redundancy in operations?
+39. What is [redundancy](../terms/redundancy.md) in operations?
 
 <details> <summary>Show answer</summary> The duplication of critical components or systems to increase reliability and availability. </details>
 
@@ -160,13 +160,13 @@
 
 <details> <summary>Show answer</summary> The ability of a system to continue operating properly even if one or more components fail. </details>
 
-41. What is failover?
+41. What is [failover](../terms/failover.md)?
 
 <details> <summary>Show answer</summary> An automatic switch to a redundant system or component when the primary one fails. </details>
 
 42. What is a hot site?
 
-<details> <summary>Show answer</summary> A fully operational [backup facility](../terms/backup-facility.md) with real-time data replication ready for immediate use. </details>
+<details> <summary>Show answer</summary> A fully operational backup facility with real-time data replication ready for immediate use. </details>
 
 43. What is a cold site?
 
@@ -176,23 +176,23 @@
 
 <details> <summary>Show answer</summary> A partially equipped backup site with hardware and some data, allowing quicker activation than a cold site. </details>
 
-45. What is [disaster recovery](../terms/disaster-recovery-plan.md) testing?
+45. What is [disaster recovery](../terms/disaster-recovery-dr.md) testing?
 
 <details> <summary>Show answer</summary> A process of validating that recovery procedures and backup systems work as planned. </details>
 
 46. What is the purpose of [continuous monitoring](../terms/continuous-monitoring.md)?
 
-<details> <summary>Show answer</summary> To maintain ongoing awareness of [security controls](../terms/security-controls.md) and risks within an organization’s systems. </details>
+<details> <summary>Show answer</summary> To maintain ongoing awareness of [security controls](../terms/security-control.md) and risks within an organization’s systems. </details>
 
 47. What is [intrusion detection](../terms/intrusion-detection.md)?
 
-<details> <summary>Show answer</summary> The process of identifying [unauthorized access](../terms/unauthorized-access.md) or policy violations through IDS tools or monitoring. </details>
+<details> <summary>Show answer</summary> The process of identifying [unauthorized access](../terms/unauthorized-access.md) or policy violations through [IDS](../terms/intrusion-detection-system-ids.md) tools or monitoring. </details>
 
-48. What is an intrusion prevention system (IPS)?
+48. What is an [intrusion prevention system](../terms/ips-intrusion-prevention-system.md) (IPS)?
 
 <details> <summary>Show answer</summary> A security tool that detects and actively blocks malicious activity in real time. </details>
 
-49. What is [security orchestration](../terms/security-orchestration.md), automation, and response (SOAR)?
+49. What is [security orchestration](../terms/security-orchestration.md), automation, and response ([SOAR](../terms/security-orchestration-automation-and-response-soar.md))?
 
 <details> <summary>Show answer</summary> A technology that automates incident response and integrates SOC tools to improve efficiency. </details>
 

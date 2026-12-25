@@ -1,7 +1,6 @@
 ---
 term: audience restriction
 slug: audience-restriction
-manual_locked: false
 summary: The restriction of a message to a specific target audience to prevent a receiver
   from unknowingly processing a message that is intended for another recipient. In
   federation protocols, assertions are audience-restricted to specific RPs to prevent
@@ -9,8 +8,7 @@ summary: The restriction of a message to a specific target audience to prevent a
 summary_source: NIST CSRC (NIST SP 800-63-4)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-63-4)
@@ -18,5 +16,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
-> "The restriction of a message to a specific target audience to prevent a receiver from unknowingly processing a message that is intended for another recipient. In federation protocols, assertions are audience-restricted to specific RPs to prevent an RP from accepting an assertion that was generated for a different RP."
+> The restriction of a message to a specific target audience to prevent a receiver from unknowingly processing a message that is intended for another recipient. In federation protocols, assertions are audience-restricted to specific RPs to prevent an RP from accepting an assertion that was generated for a different RP.
 > Link: https://csrc.nist.gov/glossary/term/audience_restriction

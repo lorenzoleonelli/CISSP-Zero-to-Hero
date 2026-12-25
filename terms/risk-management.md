@@ -1,38 +1,63 @@
 ---
 term: Risk Management
 slug: risk-management
-manual_locked: false
-summary: The process of identifying, analyzing, assessing, and communicating risk
-  and accepting, avoiding, transferring or controlling it to an acceptable level considering
-  associated costs and benefits of any actions taken.
-summary_source: CISA Glossary
+summary: 'The program and supporting processes to manage information security risk
+  to organizational operations (including mission, functions, image, reputation),
+  organizational assets, individuals, other organizations, and the Nation, and includes:
+  (i) establishing the context for risk-related activities; (ii) assessing risk…'
+summary_source: NIST CSRC (NIST SP 800-12 Rev. 1, NIST SP 800-128, NIST SP 800-137,
+  NIST SP 800-161, NIST SP 800-30 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NISTIR
+  7621 Rev. 1)
 aliases: []
 related_terms:
-- risk-analysis
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- information-security
+review_status: sourced
 sources:
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: IETF RFC 4949
-  ref: IETF RFC 4949
-  url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-12 Rev. 1, NIST SP 800-128, NIST SP 800-137, NIST SP
+    800-161, NIST SP 800-30 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NISTIR
+    7621 Rev. 1)
+  url: https://csrc.nist.gov/glossary/term/capability_manage_and_assess_risk
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-18 Rev. 1, NIST SP 800-34 Rev. 1)
+  url: https://csrc.nist.gov/glossary/term/capability_manage_and_assess_risk
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-63-3)
+  url: https://csrc.nist.gov/glossary/term/capability_manage_and_assess_risk
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-37 Rev. 1, NIST SP 800-82 Rev. 2)
+  url: https://csrc.nist.gov/glossary/term/capability_manage_and_assess_risk
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-16)
+  url: https://csrc.nist.gov/glossary/term/capability_manage_and_assess_risk
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-53A Rev. 4)
+  url: https://csrc.nist.gov/glossary/term/capability_manage_and_assess_risk
 ---
 
-### CISA — CISA Glossary
-> The process of identifying, analyzing, assessing, and communicating risk and accepting, avoiding, transferring or controlling it to an acceptable level considering associated costs and benefits of any actions taken.
-> Includes: 1) conducting a risk assessment; 2) implementing strategies to mitigate risks; 3) continuous monitoring of risk over time; and 4) documenting the overall risk management program.
-> Link: https://www.cisa.gov/
+### NIST CSRC — NIST CSRC (NIST SP 800-12 Rev. 1, NIST SP 800-128, NIST SP 800-137, NIST SP 800-161, NIST SP 800-30 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NISTIR 7621 Rev. 1)
+> The program and supporting processes to manage information security risk to organizational operations (including mission, functions, image, reputation), organizational assets, individuals, other organizations, and the Nation, and includes: (i) establishing the context for risk-related activities; (ii) assessing risk; (iii) responding to risk once determined; and (iv) monitoring risk over time.
+> Link: https://csrc.nist.gov/glossary/term/capability_manage_and_assess_risk
 
-### IETF RFC 4949 — IETF RFC 4949
-> 1. (I) The process of identifying, measuring, and controlling (i.e., mitigating) risks in information systems so as to reduce the risks to a level commensurate with the value of the assets protected. (See: risk analysis.)
->
-> 2. (I) The process of controlling uncertain events that may affect information system resources.
->
-> 3. (O) "The total process of identifying, controlling, and mitigating information system-related risks. It includes risk assessment; cost-benefit analysis; and the selection, implementation, test, and security evaluation of safeguards. This overall system security review considers both effectiveness and efficiency, including impact on the mission and constraints due to policy, regulations, and laws." [SP30]
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
+### NIST CSRC — NIST CSRC (NIST SP 800-18 Rev. 1, NIST SP 800-34 Rev. 1)
+> The process of managing risks to agency operations (including mission, functions, image, or reputation), agency assets, or individuals resulting from the operation of an information system. It includes risk assessment; cost-benefit analysis; the selection, implementation, and assessment of security controls; and the formal authorization to operate the system. The process considers effectiveness, efficiency, and constraints due to laws, directives, policies, or regulations.
+> Link: https://csrc.nist.gov/glossary/term/capability_manage_and_assess_risk
+
+### NIST CSRC — NIST CSRC (NIST SP 800-63-3)
+> The program and supporting processes to manage information security risk to organizational operations (including mission, functions, image, reputation), organizational assets, individuals, other organizations, and includes: (i) establishing the context for risk-related activities; (ii) assessing risk; (iii) responding to risk once determined; and (iv) monitoring risk over time.
+> Link: https://csrc.nist.gov/glossary/term/capability_manage_and_assess_risk
+
+### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 1, NIST SP 800-82 Rev. 2)
+> The process of managing risks to organizational operations (including mission, functions, image, reputation), organizational assets, individuals, other organizations, and the Nation, resulting from the operation of an information system, and includes: (i) the conduct of a risk assessment; (ii) the implementation of a risk mitigation strategy; and (iii) employment of techniques and procedures for the continuous monitoring of the security state of the information system.
+> Link: https://csrc.nist.gov/glossary/term/capability_manage_and_assess_risk
+
+### NIST CSRC — NIST CSRC (NIST SP 800-16)
+> the on-going process of assessing the risk to IT resources andinformation, as part of a risk-based approach used to determine adequate security for a system, by analyzing the threats and vulnerabilities and selecting appropriate cost-effective controls to achieve and maintain an acceptable level of risk.
+> Link: https://csrc.nist.gov/glossary/term/capability_manage_and_assess_risk
+
+### NIST CSRC — NIST CSRC (NIST SP 800-53A Rev. 4)
+> The process of managing risks to organizational operations (including mission, functions, image, reputation), organizational assets, individuals, other organizations, and the Nation, resulting from the operation of an information system, and includes: (i) the conduct of a risk assessment; (ii) the implementation of a risk mitigation strategy; and (iii) employment of techniques and procedures for the continuous monitoring of the security and privacy state of the information system.
+> Link: https://csrc.nist.gov/glossary/term/capability_manage_and_assess_risk
 
 ## Related Terms
-- [risk-analysis](risk-analysis.md)
+- [information-security](information-security.md)

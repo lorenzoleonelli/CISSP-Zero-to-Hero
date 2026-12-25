@@ -1,17 +1,13 @@
 ---
 term: Questions and Answers (QnA)
 slug: questions-and-answers-qna
-manual_locked: false
 summary: A structured method, session, or format consisting of alternating questions
   and answers.
 summary_source: CISA Glossary
 aliases:
-- Questions and Answers
 - QnA
-related_terms:
-- session
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -19,8 +15,5 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "A structured method, session, or format consisting of alternating questions and answers."
+> A structured method, session, or format consisting of alternating questions and answers.
 > Link: https://www.cisa.gov/
-
-## Related Terms
-- [session](session.md)

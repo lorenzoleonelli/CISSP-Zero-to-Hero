@@ -1,17 +1,15 @@
 ---
 term: Antispoofing
 slug: antispoofing
-manual_locked: false
 summary: Antispoofing refers to techniques, technologies, and policies designed to
   detect and prevent attackers from masquerading as trusted entities to steal data,
-  bypass security, or gain unauthorized access.
+  bypass security, or gain unauthorized access.In a spoofing attack, the source address
+  of an incoming packet is changed to make it appear as if it is coming from a…
 summary_source: CISA Glossary
 aliases: []
 related_terms:
-- trusted
-- unauthorized-access
-review_status: sourced_draft
-review_reasons: []
+- spoofing
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -19,10 +17,8 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> Antispoofing refers to techniques, technologies, and policies designed to detect and prevent attackers from masquerading as trusted entities to steal data, bypass security, or gain unauthorized access.
-> In a spoofing attack, the source address of an incoming packet is changed to make it appear as if it is coming from a known, trusted source. Spoofed packets are commonly used to carry out denial-of-service (DoS) attacks, exploit network and system vulnerabilities, and gain unauthorized access to corporate networks and data.
+> Antispoofing refers to techniques, technologies, and policies designed to detect and prevent attackers from masquerading as trusted entities to steal data, bypass security, or gain unauthorized access.In a spoofing attack, the source address of an incoming packet is changed to make it appear as if it is coming from a known, trusted source. Spoofed packets are commonly used to carry out denial-of-service (DoS) attacks, exploit network and system vulnerabilities, and gain unauthorized access to corporate networks and data.
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [trusted](trusted.md)
-- [unauthorized-access](unauthorized-access.md)
+- [spoofing](spoofing.md)

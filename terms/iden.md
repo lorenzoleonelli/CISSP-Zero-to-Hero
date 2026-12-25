@@ -1,34 +1,10 @@
 ---
 term: iDEN
 slug: iden
-manual_locked: false
+redirect_to: integrated-digital-enhanced-network-iden
 summary: a proprietary mobile communications technology developed by Motorola that
   combine the capabilities of a digital cellular telephone with two-way radio.
-summary_source: NIST CSRC (NISTIR 7250, NISTIR 7387)
-aliases:
-- Integrated Digital Enhanced Network
-- Integrated Digital Enhanced Network (iDEN)
-related_terms:
-- proprietary
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NISTIR 7250, NISTIR 7387)
-  url: https://csrc.nist.gov/glossary/term/iden
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-101 Rev. 1)
-  url: https://csrc.nist.gov/glossary/term/integrated_digital_enhanced_network
+review_status: redirect
 ---
 
-### NIST CSRC — NIST CSRC (NISTIR 7250, NISTIR 7387)
-> "a proprietary mobile communications technology developed by Motorola that combine the capabilities of a digital cellular telephone with two-way radio."
-> Link: https://csrc.nist.gov/glossary/term/iden
-
-### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1)
-> "A proprietary mobile communications technology developed by Motorola that combines the capabilities of a digital cellular telephone with two-way radio."
-> Link: https://csrc.nist.gov/glossary/term/integrated_digital_enhanced_network
-
-## Related Terms
-- [proprietary](proprietary.md)
+This term is covered in [Integrated Digital Enhanced Network (iDEN)](integrated-digital-enhanced-network-iden.md).

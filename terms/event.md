@@ -1,84 +1,52 @@
 ---
-term: Event
+term: event
 slug: event
-manual_locked: false
-summary: An event is an observable occurrence in a system or network.
-summary_source: SANS Glossary
+summary: Any observable occurrence in a network or system.
+summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-61 Rev. 2)
 aliases: []
 related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
-- name: SANS
-  ref: SANS Glossary
-  url: https://www.sans.org/security-resources/glossary-of-terms
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-61r3)
-  url: https://csrc.nist.gov/glossary/term/event
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-53 Rev. 4)
-  url: https://csrc.nist.gov/glossary/term/event
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, NIST SP 800-61 Rev. 2)
   url: https://csrc.nist.gov/glossary/term/event
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-92)
-  url: https://csrc.nist.gov/glossary/term/event
-- name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-37 Rev. 2)
-  url: https://csrc.nist.gov/glossary/term/event
+  url: https://csrc.nist.gov/glossary/term/cyber_incident
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-53 Rev. 5)
+  url: https://csrc.nist.gov/glossary/term/cyber_incident
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-53 Rev. 4)
   url: https://csrc.nist.gov/glossary/term/event
 - name: NIST CSRC
-  ref: NIST CSRC (NISTIR 8183, NISTIR 8183A Vol. 1, NISTIR 8183A Vol. 2, NISTIR 8183A
-    Vol. 3, NISTIR 8183 Rev. 1)
-  url: https://csrc.nist.gov/glossary/term/event
+  ref: NIST CSRC (NIST SP 800-61r3)
+  url: https://csrc.nist.gov/glossary/term/cyber_incident
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
-  url: https://csrc.nist.gov/glossary/term/event
+  url: https://csrc.nist.gov/glossary/term/cyber_incident
 ---
 
-### SANS — SANS Glossary
-> "An event is an observable occurrence in a system or network."
-> Link: https://www.sans.org/security-resources/glossary-of-terms
-
-### CISA — CISA Glossary
-> "Any observable occurrence within a system or network, such as a login attempt, file access, or system alert. Events may be benign or may indicate potential security incidents."
-> Link: https://www.cisa.gov/
-
-### NIST CSRC — NIST CSRC (NIST SP 800-61r3)
-> "Any observable occurrence involving computing assets, including physical and virtual platforms, networks, services, and cloud environments."
-> Link: https://csrc.nist.gov/glossary/term/event
-
-### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
-> "Any observable occurrence in an information system."
-> Link: https://csrc.nist.gov/glossary/term/event
-
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-61 Rev. 2)
-> "Any observable occurrence in a network or system."
-> Link: https://csrc.nist.gov/glossary/term/event
-
-### NIST CSRC — NIST CSRC (NIST SP 800-92)
-> "Something that occurs within a system or network."
+> Any observable occurrence in a network or system.
 > Link: https://csrc.nist.gov/glossary/term/event
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2)
-> "Any observable occurrence in a network or information system."
-> Link: https://csrc.nist.gov/glossary/term/event
+> Any observable occurrence in a network or information system.
+> Link: https://csrc.nist.gov/glossary/term/cyber_incident
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 5)
-> "Any observable occurrence in a system."
+> Any observable occurrence in a system.
+> Link: https://csrc.nist.gov/glossary/term/cyber_incident
+
+### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
+> Any observable occurrence in an information system.
 > Link: https://csrc.nist.gov/glossary/term/event
 
-### NIST CSRC — NIST CSRC (NISTIR 8183, NISTIR 8183A Vol. 1, NISTIR 8183A Vol. 2, NISTIR 8183A Vol. 3, NISTIR 8183 Rev. 1)
-> "Any observable occurrence on a manufacturing system. Events can include cybersecurity changes that may have an impact on manufacturing operations (including mission, capabilities, or reputation)."
-> Link: https://csrc.nist.gov/glossary/term/event
+### NIST CSRC — NIST CSRC (NIST SP 800-61r3)
+> Any observable occurrence involving computing assets, including physical and virtual platforms, networks, services, and cloud environments.
+> Link: https://csrc.nist.gov/glossary/term/cyber_incident
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
-> "Occurrence or change of a particular set of circumstances."
-> Link: https://csrc.nist.gov/glossary/term/event
+> Occurrence or change of a particular set of circumstances.
+> Link: https://csrc.nist.gov/glossary/term/cyber_incident

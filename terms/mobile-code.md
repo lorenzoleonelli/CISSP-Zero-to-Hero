@@ -1,18 +1,13 @@
 ---
-term: mobile code
+term: Mobile Code
 slug: mobile-code
-manual_locked: false
-summary: 1a. (I) Software that originates from a remote server, is transmitted across
-  a network, and is loaded onto and executed on a local client system without explicit
-  initiation by the client's user and, in some cases, without that user's knowledge.
+summary: Software that originates from a remote server, is transmitted across a network,
+  and is loaded onto and executed on a local client system without explicit initiation
+  by the client's user and, in some cases, without that user's knowledge.
 summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- active-content
-- server
-- client
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -32,8 +27,3 @@ sources:
 >
 > Tutorial: Mobile code might be malicious. Using techniques such as "code signing" and a "sandbox" can reduce the risks of receiving and executing mobile code.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [active-content](active-content.md)
-- [server](server.md)
-- [client](client.md)

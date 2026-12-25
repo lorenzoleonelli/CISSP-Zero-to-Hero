@@ -1,17 +1,14 @@
 ---
 term: Notification and Federal Employee Antidiscrimination and Retaliation (No FEAR)
 slug: notification-and-federal-employee-antidiscrimination-and-retaliation-no-fear
-manual_locked: false
 summary: The Notification and Federal Employee Antidiscrimination and Retaliation
   Act of 2002 (No FEAR Act) is a federal law signed on May 15, 2002, and effective
   October 1, 2003, designed to increase the accountability of federal agencies for
   discrimination and whistleblower protection violations.
 summary_source: CISA Glossary
 aliases: []
-related_terms:
-- accountability
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -19,8 +16,5 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "The Notification and Federal Employee Antidiscrimination and Retaliation Act of 2002 (No FEAR Act) is a federal law signed on May 15, 2002, and effective October 1, 2003, designed to increase the accountability of federal agencies for discrimination and whistleblower protection violations."
+> The Notification and Federal Employee Antidiscrimination and Retaliation Act of 2002 (No FEAR Act) is a federal law signed on May 15, 2002, and effective October 1, 2003, designed to increase the accountability of federal agencies for discrimination and whistleblower protection violations.
 > Link: https://www.cisa.gov/
-
-## Related Terms
-- [accountability](accountability.md)

@@ -1,39 +1,25 @@
 ---
 term: Internet Policy Registration Authority (IPRA)
 slug: internet-policy-registration-authority-ipra
-manual_locked: false
-summary: 'An X.509-compliant CA that is the top CA of the Internet certification hierarchy
-  operated under the auspices of the ISOC [R1422]. (See: /PEM/ under "certification
-  hierarchy".)'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary: An X.509-compliant CA that is the top CA of the Internet certification hierarchy
+  operated under the auspices of the ISOC [R1422].
+summary_source: IETF RFC 4949
 aliases:
-- Internet Policy Registration Authority
 - IPRA
 related_terms:
-- certification-hierarchy
-- internet-society-isoc
-- pem
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- certificate-authority-ca
+- certification
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "An X.509-compliant CA that is the top CA of the Internet certification hierarchy operated under the auspices of the ISOC [R1422]. (See: /PEM/ under "certification hierarchy".)"
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "See: Internet Policy Registration Authority."
+### IETF RFC 4949 — IETF RFC 4949
+> (I) An X.509-compliant CA that is the top CA of the Internet certification hierarchy operated under the auspices of the ISOC [R1422]. (See: /PEM/ under "certification hierarchy".)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [certification-hierarchy](certification-hierarchy.md)
-- [internet-society-isoc](internet-society-isoc.md)
-- [pem](pem.md)
+- [certificate-authority-ca](certificate-authority-ca.md)
+- [certification](certification.md)

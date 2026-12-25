@@ -1,28 +1,22 @@
 ---
 term: protocol data unit (PDU)
 slug: protocol-data-unit-pdu
-manual_locked: false
 summary: 'A data packet that is defined for peer-to-peer transfers in a protocol layer.
   Tutorial: A PDU consists of two disjoint subsets of data: the SDU and the PCI.'
-summary_source: IETF RFC 4949 (Normative / Defined term)
+summary_source: IETF RFC 4949
 aliases:
-- protocol data unit
 - PDU
 related_terms:
-- packet
-- pdu
-- sdu
-- pci
-review_status: sourced_draft
-review_reasons: []
+- payment-card-industry-pci
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> A data packet that is defined for peer-to-peer transfers in a protocol layer.
+### IETF RFC 4949 — IETF RFC 4949
+> (N) A data packet that is defined for peer-to-peer transfers in a protocol layer.
 >
 > Tutorial: A PDU consists of two disjoint subsets of data: the SDU and the PCI. (Although these terms -- PDU, SDU, and PCI -- originated in the OSIRM, they are also useful and permissible in an IPS context.)
 >
@@ -31,7 +25,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [packet](packet.md)
-- [pdu](pdu.md)
-- [sdu](sdu.md)
-- [pci](pci.md)
+- [payment-card-industry-pci](payment-card-industry-pci.md)

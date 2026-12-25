@@ -1,21 +1,18 @@
 ---
 term: Open Shortest Path First (OSPF)
 slug: open-shortest-path-first-ospf
-manual_locked: false
 summary: Open Shortest Path First is a link state routing algorithm used in interior
   gateway routing. Routers maintain a database of all routers in the autonomous system
   with links between the routers, link costs, and link states (up and down).
 summary_source: SANS Glossary
 aliases:
-- Open Shortest Path First
 - OSPF
 related_terms:
 - link-state
-- algorithm
 - gateway
-- as
-review_status: sourced_draft
-review_reasons: []
+- router
+- autonomous-system
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -23,11 +20,11 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "Open Shortest Path First is a link state routing algorithm used in interior gateway routing. Routers maintain a database of all routers in the autonomous system with links between the routers, link costs, and link states (up and down)."
+> Open Shortest Path First is a link state routing algorithm used in interior gateway routing. Routers maintain a database of all routers in the autonomous system with links between the routers, link costs, and link states (up and down).
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms
 - [link-state](link-state.md)
-- [algorithm](algorithm.md)
 - [gateway](gateway.md)
-- [as](as.md)
+- [router](router.md)
+- [autonomous-system](autonomous-system.md)

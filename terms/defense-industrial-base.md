@@ -1,7 +1,6 @@
 ---
-term: Defense Industrial Base
+term: defense industrial base (DIB)
 slug: defense-industrial-base
-manual_locked: false
 summary: The Department of Defense, government, and private sector worldwide industrial
   complex with capabilities to perform research and development and design, produce,
   and maintain military weapon systems, subsystems, components, or parts to meet military
@@ -11,8 +10,7 @@ aliases:
 - DIB
 related_terms:
 - department-of-defense-dod
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2022)
@@ -20,7 +18,7 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
-> "The Department of Defense, government, and private sector worldwide industrial complex with capabilities to perform research and development and design, produce, and maintain military weapon systems, subsystems, components, or parts to meet military requirements."
+> The Department of Defense, government, and private sector worldwide industrial complex with capabilities to perform research and development and design, produce, and maintain military weapon systems, subsystems, components, or parts to meet military requirements.
 > Link: https://csrc.nist.gov/glossary/term/defense_industrial_base
 
 ## Related Terms

@@ -1,67 +1,41 @@
 ---
 term: Cyclic Redundancy Check (CRC)
 slug: cyclic-redundancy-check-crc
-manual_locked: false
-summary: Sometimes called "cyclic redundancy code." A type of checksum algorithm that
-  is not a cryptographic hash but is used to implement data integrity service where
-  accidental changes to data are expected.
-summary_source: SANS Glossary
+summary: A type of checksum algorithm that is not a cryptographic hash but is used
+  to implement data integrity service where accidental changes to data are expected.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases:
-- Cyclic Redundancy Check
 - CRC
-- Collaborative Research Cycle
-- Contagion Research Center
-- Cyclical Redundancy Check
 related_terms:
-- redundancy
 - checksum
-- algorithm
 - cryptographic-hash
-- data-integrity-service
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- data-integrity
+review_status: sourced
 sources:
-- name: SANS
-  ref: SANS Glossary
-  url: https://www.sans.org/security-resources/glossary-of-terms
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-72)
-  url: https://csrc.nist.gov/glossary/term/crc
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
   url: https://csrc.nist.gov/glossary/term/cyclic_redundancy_check
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-### SANS — SANS Glossary
-> "Sometimes called "cyclic redundancy code." A type of checksum algorithm that is not a cryptographic hash but is used to implement data integrity service where accidental changes to data are expected."
-> Link: https://www.sans.org/security-resources/glossary-of-terms
-
-### NIST CSRC — NIST CSRC (NIST SP 800-72)
-> "A method to ensure data has not been altered after being sent through a communication channel."
-> Link: https://csrc.nist.gov/glossary/term/crc
-
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "A type of checksum algorithm that is not a cryptographic hash but is used to implement data integrity service where accidental changes to data are expected."
+> A type of checksum algorithm that is not a cryptographic hash but is used to implement data integrity service where accidental changes to data are expected.
 > Link: https://csrc.nist.gov/glossary/term/cyclic_redundancy_check
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "See: cyclic redundancy check."
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A type of checksum algorithm that is not a cryptographic hash but is used to implement data integrity service where accidental changes to data are expected. Sometimes called "cyclic redundancy code".
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "A type of checksum algorithm that is not a cryptographic hash but is used to implement data integrity service where accidental changes to data are expected. Sometimes called "cyclic redundancy code"."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
+### SANS — SANS Glossary
+> Sometimes called "cyclic redundancy code." A type of checksum algorithm that is not a cryptographic hash but is used to implement data integrity service where accidental changes to data are expected. D-F
+> Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms
-- [redundancy](redundancy.md)
 - [checksum](checksum.md)
-- [algorithm](algorithm.md)
 - [cryptographic-hash](cryptographic-hash.md)
-- [data-integrity-service](data-integrity-service.md)
+- [data-integrity](data-integrity.md)

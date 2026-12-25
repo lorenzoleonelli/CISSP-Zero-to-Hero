@@ -1,15 +1,13 @@
 ---
 term: <em>SKEY</em>
 slug: em-skey-em
-manual_locked: false
 summary: A session key in TPM.
 summary_source: NIST CSRC (NIST SP 800-135 Rev. 1)
 aliases: []
 related_terms:
 - session-key
 - trusted-platform-module-tpm
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-135 Rev. 1)
@@ -17,7 +15,7 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-135 Rev. 1)
-> "A session key in TPM."
+> A session key in TPM.
 > Link: https://csrc.nist.gov/glossary/term/skey
 
 ## Related Terms

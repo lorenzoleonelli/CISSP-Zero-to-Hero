@@ -1,15 +1,11 @@
 ---
 term: <em>T</em>
 slug: em-t-em
-manual_locked: false
 summary: The MAC.
 summary_source: NIST CSRC (NIST SP 800-38B)
 aliases: []
-related_terms:
-- mandatory-access-control-mac
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-38B)
@@ -29,24 +25,21 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-38B)
-> "The MAC."
+> The MAC.
 > Link: https://csrc.nist.gov/glossary/term/t_uppercase
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-38C)
-> "The MAC that is generated as an internal variable in the CCM processes."
+> The MAC that is generated as an internal variable in the CCM processes.
 > Link: https://csrc.nist.gov/glossary/term/t_uppercase
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-38D)
-> "The authentication tag."
+> The authentication tag.
 > Link: https://csrc.nist.gov/glossary/term/t_uppercase
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-38C)
-> "The octet length of the MAC."
+> The octet length of the MAC.
 > Link: https://csrc.nist.gov/glossary/term/t
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-38D)
-> "The bit length of the authentication tag."
+> The bit length of the authentication tag.
 > Link: https://csrc.nist.gov/glossary/term/t
-
-## Related Terms
-- [mandatory-access-control-mac](mandatory-access-control-mac.md)

@@ -1,16 +1,13 @@
 ---
 term: Committee Draft
 slug: committee-draft
-manual_locked: false
 summary: A Compact Disc(CD)is a class of media from which data are readby optical
   means.
 summary_source: NIST CSRC (NIST SP 800-88 Rev. 1)
 aliases:
 - CD
-related_terms:
-- cd
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-88 Rev. 1)
@@ -18,8 +15,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-88 Rev. 1)
-> "A Compact Disc(CD)is a class of media from which data are readby optical means."
+> A Compact Disc(CD)is a class of media from which data are readby optical means.
 > Link: https://csrc.nist.gov/glossary/term/committee_draft
-
-## Related Terms
-- [cd](cd.md)

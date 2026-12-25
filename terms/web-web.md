@@ -1,18 +1,16 @@
 ---
 term: web, Web
 slug: web-web
-manual_locked: false
-summary: /not capitalized/ IDOCs SHOULD NOT capitalize "web" when using the term (usually
-  as an adjective) to refer generically to technology -- such as web browsers, web
-  servers, HTTP, and HTML -- that is used in the Web or similar networks. 2.
+summary: IDOCs SHOULD NOT capitalize "web" when using the term (usually as an adjective)
+  to refer generically to technology -- such as web browsers, web servers, HTTP, and
+  HTML -- that is used in the Web or similar networks.
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- internet
+- web-server
 - hypertext-transfer-protocol-http
 - hypertext-markup-language-html
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -28,6 +26,6 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [internet](internet.md)
+- [web-server](web-server.md)
 - [hypertext-transfer-protocol-http](hypertext-transfer-protocol-http.md)
 - [hypertext-markup-language-html](hypertext-markup-language-html.md)

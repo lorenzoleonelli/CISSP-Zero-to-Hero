@@ -1,14 +1,12 @@
 ---
 term: out-of-distribution
 slug: out-of-distribution
-manual_locked: false
 summary: Data that was collected at a different time and possibly under different
   conditions or in a different environment than the data collected to train the model.
 summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST AI 100-2e2025)
@@ -16,5 +14,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
-> "Data that was collected at a different time and possibly under different conditions or in a different environment than the data collected to train the model."
+> Data that was collected at a different time and possibly under different conditions or in a different environment than the data collected to train the model.
 > Link: https://csrc.nist.gov/glossary/term/out_of_distribution

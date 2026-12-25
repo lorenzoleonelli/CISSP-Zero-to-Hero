@@ -1,124 +1,33 @@
 ---
-term: information system component
+term: Information System Component
 slug: information-system-component
-manual_locked: false
-summary: An element of a large system—such as an identity card, issuer, card reader,
-  or identity verification support—within the PIV system.
-summary_source: NIST CSRC (FIPS 201-3)
+summary: A discrete, identifiable information technology asset (e.g., hardware, software,
+  firmware) that represents a building block of an information system. Information
+  system components include commercial information technology products.
+summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4)
 aliases:
-- Component
-- information technology product
 - ISC
 related_terms:
-- information-system-boundary
-- system-component
-- identity
-- issuer
-- card-interface-device
-- identity-verification
-- derived-personal-identity-verification-piv
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- information-technology
+- information-system
+review_status: sourced
 sources:
-- name: NIST CSRC
-  ref: NIST CSRC (FIPS 201-3)
-  url: https://csrc.nist.gov/glossary/term/information_system_component
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4)
   url: https://csrc.nist.gov/glossary/term/information_system_component
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-95)
-  url: https://csrc.nist.gov/glossary/term/information_system_component
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-128, NIST SP 800-128)
-  url: https://csrc.nist.gov/glossary/term/information_system_component
-- name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-128)
-  url: https://csrc.nist.gov/glossary/term/information_system_component
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-152)
-  url: https://csrc.nist.gov/glossary/term/information_system_component
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-79-2)
-  url: https://csrc.nist.gov/glossary/term/information_system_component
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-128, NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5)
-  url: https://csrc.nist.gov/glossary/term/information_system_component
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-53 Rev. 4)
-  url: https://csrc.nist.gov/glossary/term/information_system_component
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015, NIST SP 800-128, NIST SP 800-53 Rev. 4)
-  url: https://csrc.nist.gov/glossary/term/information_system_component
-- name: NIST CSRC
-  ref: NIST CSRC (NISTIR 7695)
-  url: https://csrc.nist.gov/glossary/term/information_system_component
-- name: NIST CSRC
-  ref: NIST CSRC (NISTIR 8323)
-  url: https://csrc.nist.gov/glossary/term/information_system_component
-- name: NIST CSRC
-  ref: NIST CSRC (FIPS 201)
   url: https://csrc.nist.gov/glossary/term/information_system_component
 ---
 
-### NIST CSRC — NIST CSRC (FIPS 201-3)
-> "An element of a large system—such as an identity card, issuer, card reader, or identity verification support—within the PIV system."
-> Link: https://csrc.nist.gov/glossary/term/information_system_component
-
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4)
-> "A discrete, identifiable information technology asset (e.g., hardware, software, firmware) that represents a building block of an information system. Information system components include commercial information technology products."
-> Link: https://csrc.nist.gov/glossary/term/information_system_component
-
-### NIST CSRC — NIST CSRC (NIST SP 800-95)
-> "A software object, meant to interact with other components, encapsulating certain functionality or a set of functionalities. A component has a clearly defined interface and conforms to a prescribed behavior common to all components within an architecture."
-> Link: https://csrc.nist.gov/glossary/term/information_system_component
-
-### NIST CSRC — NIST CSRC (NIST SP 800-128, NIST SP 800-128)
-> "A discrete identifiable IT asset that represents a building block of an information system."
+> A discrete, identifiable information technology asset (e.g., hardware, software, firmware) that represents a building block of an information system. Information system components include commercial information technology products.
 > Link: https://csrc.nist.gov/glossary/term/information_system_component
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-128)
-> "A system, component, application, etc., that is based upon technology which is used to electronically process, store, or transmit information."
-> Link: https://csrc.nist.gov/glossary/term/information_system_component
-
-### NIST CSRC — NIST CSRC (NIST SP 800-152)
-> "Any hardware, software, and/or firmware required to construct a CKMS."
-> Link: https://csrc.nist.gov/glossary/term/information_system_component
-
-### NIST CSRC — NIST CSRC (NIST SP 800-79-2)
-> "An element such as a fingerprint capture station or card reader used by an issuer, for which [FIPS 201-2] has defined specific requirements."
-> Link: https://csrc.nist.gov/glossary/term/information_system_component
-
-### NIST CSRC — NIST CSRC (NIST SP 800-128, NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5)
-> "See system component."
-> Link: https://csrc.nist.gov/glossary/term/information_system_component
-
-### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
-> "See Authorization Boundary."
-> Link: https://csrc.nist.gov/glossary/term/information_system_component
-
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-128, NIST SP 800-53 Rev. 4)
-> "See information system component."
-> Link: https://csrc.nist.gov/glossary/term/information_system_component
-
-### NIST CSRC — NIST CSRC (NISTIR 7695)
-> "An entity with discrete structure, such as an assembly or software module, within a system considered at a particular level of analysis. Component refers to a part of a whole, such as a component of a software product, a component of a software identification tag, etc."
-> Link: https://csrc.nist.gov/glossary/term/information_system_component
-
-### NIST CSRC — NIST CSRC (NISTIR 8323)
-> "A hardware, software, firmware part or element of a larger PNT system with well-defined inputs and outputs and a specific function."
-> Link: https://csrc.nist.gov/glossary/term/information_system_component
-
-### NIST CSRC — NIST CSRC (FIPS 201)
-> "An element of a large system, such as an identity card, PIV Issuer, PIV Registrar, card reader, or identity verification support, within the PIV system."
+> A discrete identifiable IT asset that represents a building block of an information system.
 > Link: https://csrc.nist.gov/glossary/term/information_system_component
 
 ## Related Terms
-- [information-system-boundary](information-system-boundary.md)
-- [system-component](system-component.md)
-- [identity](identity.md)
-- [issuer](issuer.md)
-- [card-interface-device](card-interface-device.md)
-- [identity-verification](identity-verification.md)
-- [derived-personal-identity-verification-piv](derived-personal-identity-verification-piv.md)
+- [information-technology](information-technology.md)
+- [information-system](information-system.md)

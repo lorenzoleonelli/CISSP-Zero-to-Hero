@@ -1,18 +1,14 @@
 ---
 term: Intrusion Detection and Prevention System (IDPS)
 slug: intrusion-detection-and-prevention-system-idps
-manual_locked: false
 summary: Software that automates the process of monitoring the events occurring in
   a computer system or network and analyzing them for signs of possible incidents
   and attempting to stop detected possible incidents
 summary_source: CISA Glossary
 aliases:
-- Intrusion Detection and Prevention System
 - IDPS
-related_terms:
-- computer-system
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -20,8 +16,5 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "Software that automates the process of monitoring the events occurring in a computer system or network and analyzing them for signs of possible incidents and attempting to stop detected possible incidents"
+> Software that automates the process of monitoring the events occurring in a computer system or network and analyzing them for signs of possible incidents and attempting to stop detected possible incidents
 > Link: https://www.cisa.gov/
-
-## Related Terms
-- [computer-system](computer-system.md)

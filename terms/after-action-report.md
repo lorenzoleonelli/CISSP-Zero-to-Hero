@@ -1,21 +1,19 @@
 ---
-term: After Action Report
+term: After Action Report (AAR)
 slug: after-action-report
-manual_locked: false
 summary: A document containing findings and recommendations from an exercise or a
   test.
 summary_source: NIST CSRC (NIST SP 800-84)
 aliases:
 - AAR
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-84)
-  url: https://csrc.nist.gov/glossary/term/after_action_report
+  url: https://csrc.nist.gov/glossary/term/aar
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-84)
-> "A document containing findings and recommendations from an exercise or a test."
-> Link: https://csrc.nist.gov/glossary/term/after_action_report
+> A document containing findings and recommendations from an exercise or a test.
+> Link: https://csrc.nist.gov/glossary/term/aar

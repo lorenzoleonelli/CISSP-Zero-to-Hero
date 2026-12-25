@@ -1,16 +1,13 @@
 ---
 term: Open Source Intelligence (OSINT)
 slug: open-source-intelligence-osint
-manual_locked: false
 summary: OSINT refers to the gathering and analysis of publicly available data for
   intelligence purposes.
 summary_source: Huntress Cybersecurity 101
 aliases:
-- Open Source Intelligence
 - OSINT
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -18,5 +15,5 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "OSINT refers to the gathering and analysis of publicly available data for intelligence purposes."
+> OSINT refers to the gathering and analysis of publicly available data for intelligence purposes.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101

@@ -1,21 +1,15 @@
 ---
 term: purge
 slug: purge
-manual_locked: false
-summary: A method of sanitization that applies physical or logical techniques to render
-  target data recovery infeasible using state-of-the-art laboratory techniques.
-summary_source: NIST CSRC (NIST SP 800-88r2)
+summary: A method of sanitization that applies physical or logical techniques that
+  render Target Data recovery infeasible using state of the art laboratory techniques.
+summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 5)
 aliases: []
 related_terms:
-- u
+- sanitization
 - data-recovery
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-88r2)
-  url: https://csrc.nist.gov/glossary/term/purge
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 5)
   url: https://csrc.nist.gov/glossary/term/purge
@@ -25,25 +19,28 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-88 Rev. 1)
   url: https://csrc.nist.gov/glossary/term/purge
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-88r2)
+  url: https://csrc.nist.gov/glossary/term/purge
 - name: IETF RFC 4949
   ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-88r2)
-> "A method of sanitization that applies physical or logical techniques to render target data recovery infeasible using state-of-the-art laboratory techniques."
-> Link: https://csrc.nist.gov/glossary/term/purge
-
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 5)
-> "A method of sanitization that applies physical or logical techniques that render Target Data recovery infeasible using state of the art laboratory techniques."
+> A method of sanitization that applies physical or logical techniques that render Target Data recovery infeasible using state of the art laboratory techniques.
 > Link: https://csrc.nist.gov/glossary/term/purge
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
-> "Rendering sanitized data unrecoverable by laboratory attack methods."
+> Rendering sanitized data unrecoverable by laboratory attack methods.
 > Link: https://csrc.nist.gov/glossary/term/purge
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-88 Rev. 1)
-> "A method of Sanitization by applying physical or logical techniques that renders Target Data recovery infeasible using state of the art laboratory techniques."
+> A method of Sanitization by applying physical or logical techniques that renders Target Data recovery infeasible using state of the art laboratory techniques.
+> Link: https://csrc.nist.gov/glossary/term/purge
+
+### NIST CSRC — NIST CSRC (NIST SP 800-88r2)
+> A method of sanitization that applies physical or logical techniques to render target data recovery infeasible using state-of-the-art laboratory techniques.
 > Link: https://csrc.nist.gov/glossary/term/purge
 
 ### IETF RFC 4949 — IETF RFC 4949
@@ -53,5 +50,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [u](u.md)
+- [sanitization](sanitization.md)
 - [data-recovery](data-recovery.md)

@@ -1,33 +1,25 @@
 ---
 term: Trusted Systems Interoperability Group (TSIG)
 slug: trusted-systems-interoperability-group-tsig
-manual_locked: false
-summary: 'A forum of computer vendors, system integrators, and users devoted to promoting
-  interoperability of trusted computer systems. (See: trusted system. Compare: TCG.)'
-summary_source: IETF RFC 4949 (Normative / Defined term)
+summary: A forum of computer vendors, system integrators, and users devoted to promoting
+  interoperability of trusted computer systems.
+summary_source: IETF RFC 4949
 aliases:
-- Trusted Systems Interoperability Group
 - TSIG
 related_terms:
-- trusted-system
-- tcg
-- tkey
 - interoperability
-- trusted
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 - name: IETF RFC 4949
   ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "A forum of computer vendors, system integrators, and users devoted to promoting interoperability of trusted computer systems. (See: trusted system. Compare: TCG.)"
+### IETF RFC 4949 — IETF RFC 4949
+> (N) A forum of computer vendors, system integrators, and users devoted to promoting interoperability of trusted computer systems. (See: trusted system. Compare: TCG.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ### IETF RFC 4949 — IETF RFC 4949
@@ -37,8 +29,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [trusted-system](trusted-system.md)
-- [tcg](tcg.md)
-- [tkey](tkey.md)
 - [interoperability](interoperability.md)
-- [trusted](trusted.md)

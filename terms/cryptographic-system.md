@@ -1,17 +1,15 @@
 ---
 term: cryptographic system
 slug: cryptographic-system
-manual_locked: false
 summary: 'A set of cryptographic algorithms together with the key management processes
   that support use of the algorithms in some application context. Usage: IDOCs SHOULD
-  use definition 1 because it covers a wider range of algorithms than definition 2.
-  2.'
+  use definition 1 because it covers a wider range of algorithms than definition 2.'
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
+- cryptographic-algorithm
 - key-management
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -27,4 +25,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
+- [cryptographic-algorithm](cryptographic-algorithm.md)
 - [key-management](key-management.md)

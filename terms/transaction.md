@@ -1,57 +1,42 @@
 ---
 term: Transaction
 slug: transaction
-manual_locked: false
-summary: A discrete digital event between a user and a system that supports a business
-  or programmatic purpose.
-summary_source: NIST CSRC (NIST SP 800-63-4)
-aliases:
-- digital transaction
-related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+summary: A discrete event between a user and a system that supports a business or
+  programmatic purpose. A government digital system may have multiple categories or
+  types of transactions, which may require separate analysis within the overall digital
+  identity risk assessment.
+summary_source: NIST CSRC (NIST SP 800-63-3)
+aliases: []
+related_terms:
+- risk-assessment
+review_status: sourced
 sources:
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-63-4)
-  url: https://csrc.nist.gov/glossary/term/transaction
-- name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-63-3)
-  url: https://csrc.nist.gov/glossary/term/transaction
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 1800-17b, NIST SP 1800-17c, NIST SP 800-63-3)
-  url: https://csrc.nist.gov/glossary/term/transaction
+  url: https://csrc.nist.gov/glossary/term/digital_transaction
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8202)
-  url: https://csrc.nist.gov/glossary/term/transaction
+  url: https://csrc.nist.gov/glossary/term/digital_transaction
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8301)
-  url: https://csrc.nist.gov/glossary/term/transaction
+  url: https://csrc.nist.gov/glossary/term/digital_transaction
 - name: IETF RFC 4949
   ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
-> "A discrete digital event between a user and a system that supports a business or programmatic purpose."
-> Link: https://csrc.nist.gov/glossary/term/transaction
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-3)
 > A discrete event between a user and a system that supports a business or programmatic purpose.
 > A government digital system may have multiple categories or types of transactions, which may require separate analysis within the overall digital identity risk assessment.
-> Link: https://csrc.nist.gov/glossary/term/transaction
-
-### NIST CSRC — NIST CSRC (NIST SP 1800-17b, NIST SP 1800-17c, NIST SP 800-63-3)
-> "A discrete event between a user and a system that supports a business or programmatic purpose. A government digital system may have multiple categories or types of transactions, which may require separate analysis within the overall digital identity risk assessment."
-> Link: https://csrc.nist.gov/glossary/term/transaction
+> Link: https://csrc.nist.gov/glossary/term/digital_transaction
 
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
-> "A recording of an event, such as the transfer of assets (digital currency, units of inventory, etc.) between parties, or the creation of new assets."
-> Link: https://csrc.nist.gov/glossary/term/transaction
+> A recording of an event, such as the transfer of assets (digital currency, units of inventory, etc.) between parties, or the creation of new assets.
+> Link: https://csrc.nist.gov/glossary/term/digital_transaction
 
 ### NIST CSRC — NIST CSRC (NISTIR 8301)
-> "A recording of an event, such as the transfer of tokens between parties, or the creation of new assets."
-> Link: https://csrc.nist.gov/glossary/term/transaction
+> A recording of an event, such as the transfer of tokens between parties, or the creation of new assets.
+> Link: https://csrc.nist.gov/glossary/term/digital_transaction
 
 ### IETF RFC 4949 — IETF RFC 4949
 > 1. (I) A unit of interaction between an external entity and a system, or between components within a system, that involves a series of system actions or events.
@@ -65,3 +50,6 @@ sources:
 > - "Isolated": If two transactions are performed concurrently, they do not interfere with each other, and it appears as though the system performs one at a time.
 > - "Durable": System state and transaction semantics survive system failures.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
+
+## Related Terms
+- [risk-assessment](risk-assessment.md)

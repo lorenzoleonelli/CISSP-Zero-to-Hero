@@ -1,16 +1,12 @@
 ---
 term: Innovation Corps (I-Corps)
 slug: innovation-corps-i-corps
-manual_locked: false
 summary: An experiential training program designed to accelerate the commercialization
   of deep-technology research from university laboratories into the marketplace.
 summary_source: CISA Glossary
-aliases:
-- Innovation Corps
-- I-Corps
+aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -18,5 +14,5 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "An experiential training program designed to accelerate the commercialization of deep-technology research from university laboratories into the marketplace."
+> An experiential training program designed to accelerate the commercialization of deep-technology research from university laboratories into the marketplace.
 > Link: https://www.cisa.gov/

@@ -1,29 +1,25 @@
 ---
 term: protected checksum
 slug: protected-checksum
-manual_locked: false
-summary: 'A checksum that is computed for a data object by means that protect against
+summary: A checksum that is computed for a data object by means that protect against
   active attacks that would attempt to change the checksum to make it match changes
-  made to the data object. (See: digital signature, keyed hash, Tutorial under "checksum".)'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+  made to the data object.
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- digital-signature
-- keyed-hash
 - checksum
-review_status: sourced_draft
-review_reasons: []
+- active-attack
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "A checksum that is computed for a data object by means that protect against active attacks that would attempt to change the checksum to make it match changes made to the data object. (See: digital signature, keyed hash, Tutorial under "checksum".)"
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A checksum that is computed for a data object by means that protect against active attacks that would attempt to change the checksum to make it match changes made to the data object. (See: digital signature, keyed hash, Tutorial under "checksum".)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [digital-signature](digital-signature.md)
-- [keyed-hash](keyed-hash.md)
 - [checksum](checksum.md)
+- [active-attack](active-attack.md)

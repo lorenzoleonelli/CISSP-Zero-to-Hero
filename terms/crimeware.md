@@ -1,37 +1,28 @@
 ---
 term: Crimeware
 slug: crimeware
-manual_locked: false
-summary: A type of malware used by cyber criminals. The malware is designed to enable
-  the cyber criminal to make money off of the infected system (such as harvesting
-  key strokes, using the infected systems to launch Denial of Service Attacks, etc.).
-summary_source: SANS Glossary
+summary: A class of malware designed specifically to automate cybercrime.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
 - malware
-- cyber-criminals
-- denial-of-service
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
-- name: SANS
-  ref: SANS Glossary
-  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-### SANS — SANS Glossary
-> "A type of malware used by cyber criminals. The malware is designed to enable the cyber criminal to make money off of the infected system (such as harvesting key strokes, using the infected systems to launch Denial of Service Attacks, etc.)."
-> Link: https://www.sans.org/security-resources/glossary-of-terms
-
 ### CISA — CISA Glossary
-> "A class of malware designed specifically to automate cybercrime."
+> A class of malware designed specifically to automate cybercrime.
 > Link: https://www.cisa.gov/
+
+### SANS — SANS Glossary
+> A type of malware used by cyber criminals. The malware is designed to enable the cyber criminal to make money off of the infected system (such as harvesting key strokes, using the infected systems to launch Denial of Service Attacks, etc.).
+> Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms
 - [malware](malware.md)
-- [cyber-criminals](cyber-criminals.md)
-- [denial-of-service](denial-of-service.md)

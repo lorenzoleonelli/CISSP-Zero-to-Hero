@@ -1,18 +1,14 @@
 ---
-term: Filter
+term: filter
 slug: filter
-manual_locked: false
 summary: A filter is used to specify which packets will or will not be used. It can
   be used in sniffers to determine which packets get displayed, or by firewalls to
   determine which packets get blocked.
 summary_source: SANS Glossary
 aliases: []
 related_terms:
-- content-filter
-- filtering-router
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- sniffer
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -23,7 +19,7 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "A filter is used to specify which packets will or will not be used. It can be used in sniffers to determine which packets get displayed, or by firewalls to determine which packets get blocked."
+> A filter is used to specify which packets will or will not be used. It can be used in sniffers to determine which packets get displayed, or by firewalls to determine which packets get blocked.
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ### IETF RFC 4949 — IETF RFC 4949
@@ -33,5 +29,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [content-filter](content-filter.md)
-- [filtering-router](filtering-router.md)
+- [sniffer](sniffer.md)

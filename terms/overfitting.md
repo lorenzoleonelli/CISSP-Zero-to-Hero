@@ -1,15 +1,13 @@
 ---
 term: Overfitting
 slug: overfitting
-manual_locked: false
 summary: An undesirable machine learning behavior that occurs when the machine learning
   model gives accurate predictions for training data but not for new data
 summary_source: CISA Glossary
 aliases: []
 related_terms:
 - machine-learning
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -17,7 +15,7 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "An undesirable machine learning behavior that occurs when the machine learning model gives accurate predictions for training data but not for new data"
+> An undesirable machine learning behavior that occurs when the machine learning model gives accurate predictions for training data but not for new data
 > Link: https://www.cisa.gov/
 
 ## Related Terms

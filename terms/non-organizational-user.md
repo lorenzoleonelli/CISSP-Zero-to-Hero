@@ -1,15 +1,12 @@
 ---
 term: non-organizational user
 slug: non-organizational-user
-manual_locked: false
 summary: A user who is not an organizational user (including public users).
 summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 5, NIST SP 800-53
   Rev. 4)
 aliases: []
-related_terms:
-- organizational-user
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 5, NIST SP 800-53 Rev. 4)
@@ -17,8 +14,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 5, NIST SP 800-53 Rev. 4)
-> "A user who is not an organizational user (including public users)."
+> A user who is not an organizational user (including public users).
 > Link: https://csrc.nist.gov/glossary/term/non_organizational_user
-
-## Related Terms
-- [organizational-user](organizational-user.md)

@@ -1,20 +1,18 @@
 ---
 term: acquirer
 slug: acquirer
-manual_locked: false
-summary: Organization or entity that acquires or procures a product or service.
-summary_source: NIST CSRC (NIST SP 800-161r1-upd1)
+summary: Stakeholder that acquires or procures a product or service.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022, NIST SP 800-161, NISTIR
+  7622)
 aliases: []
 related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-161r1-upd1)
+  ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022, NIST SP 800-161, NISTIR 7622)
   url: https://csrc.nist.gov/glossary/term/acquirer
 - name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022, NIST SP 800-161, NISTIR 7622)
+  ref: NIST CSRC (NIST SP 800-161r1-upd1)
   url: https://csrc.nist.gov/glossary/term/acquirer
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
@@ -24,16 +22,16 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-161r1-upd1)
-> "Organization or entity that acquires or procures a product or service."
+### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022, NIST SP 800-161, NISTIR 7622)
+> Stakeholder that acquires or procures a product or service.
 > Link: https://csrc.nist.gov/glossary/term/acquirer
 
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022, NIST SP 800-161, NISTIR 7622)
-> "Stakeholder that acquires or procures a product or service."
+### NIST CSRC — NIST CSRC (NIST SP 800-161r1-upd1)
+> Organization or entity that acquires or procures a product or service.
 > Link: https://csrc.nist.gov/glossary/term/acquirer
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
-> "Stakeholder that acquires or procures a product or service from a supplier."
+> Stakeholder that acquires or procures a product or service from a supplier.
 > Link: https://csrc.nist.gov/glossary/term/acquirer
 
 ### IETF RFC 4949 — IETF RFC 4949

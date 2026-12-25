@@ -1,25 +1,23 @@
 ---
-term: physical destruction
+term: Physical Destruction
 slug: physical-destruction
-manual_locked: false
-summary: '/threat action/ See: secondary definition under "incapacitation".'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary: Sanitization that leaves media unusable and its data unrecoverable, for example
+  by shredding, disintegrating, pulverizing, incinerating or melting it. It is the
+  choice when media will not be reused and the data is highly sensitive.
+summary_source: theinfosecvault
 aliases: []
 related_terms:
-- threat-action
-- incapacitation
-review_status: sourced_draft
-review_reasons: []
+- sanitization
+review_status: verified
 sources:
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: Personal
+  ref: theinfosecvault
+  url: https://theinfosecvault.com
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "/threat action/ See: secondary definition under "incapacitation"."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
+### Personal — theinfosecvault
+> Sanitization that leaves media unusable and its data unrecoverable, for example by shredding, disintegrating, pulverizing, incinerating or melting it. It is the choice when media will not be reused and the data is highly sensitive.
+> Link: https://theinfosecvault.com
 
 ## Related Terms
-- [threat-action](threat-action.md)
-- [incapacitation](incapacitation.md)
+- [sanitization](sanitization.md)

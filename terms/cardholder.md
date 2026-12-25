@@ -1,18 +1,11 @@
 ---
 term: cardholder
 slug: cardholder
-manual_locked: false
 summary: An individual who possesses an issued PIV Card.
 summary_source: NIST CSRC (FIPS 201-3)
 aliases: []
-related_terms:
-- billet
-- user
-- piv-card
-- derived-personal-identity-verification-piv
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (FIPS 201-3)
@@ -26,11 +19,11 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (FIPS 201-3)
-> "An individual who possesses an issued PIV Card."
+> An individual who possesses an issued PIV Card.
 > Link: https://csrc.nist.gov/glossary/term/cardholder
 
 ### NIST CSRC — NIST CSRC (NIST SP 1800-12b, FIPS 201)
-> "An individual possessing an issued PIV Card."
+> An individual possessing an issued PIV Card.
 > Link: https://csrc.nist.gov/glossary/term/cardholder
 
 ### IETF RFC 4949 — IETF RFC 4949
@@ -40,9 +33,3 @@ sources:
 >
 > 2. (O) /SET/ "The holder of a valid payment card account and user of software supporting electronic commerce." [SET2] A cardholder is issued a payment card by an issuer. SET ensures that in the cardholder's interactions with merchants, the payment card account information remains confidential. [SET1]
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [billet](billet.md)
-- [user](user.md)
-- [piv-card](piv-card.md)
-- [derived-personal-identity-verification-piv](derived-personal-identity-verification-piv.md)

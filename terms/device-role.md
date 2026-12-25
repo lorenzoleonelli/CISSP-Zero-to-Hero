@@ -1,16 +1,13 @@
 ---
 term: Device Role
 slug: device-role
-manual_locked: false
 summary: A device role is a group of devices with the same rules. For example, the
   list of white-listed software for a server is likely different from that for a workstation.
   This would cause servers and devices to have separate device roles.
 summary_source: NIST CSRC (NISTIR 8011 Vol. 1)
 aliases: []
-related_terms:
-- server
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8011 Vol. 1)
@@ -18,8 +15,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
-> "A device role is a group of devices with the same rules. For example, the list of white-listed software for a server is likely different from that for a workstation. This would cause servers and devices to have separate device roles."
+> A device role is a group of devices with the same rules. For example, the list of white-listed software for a server is likely different from that for a workstation. This would cause servers and devices to have separate device roles.
 > Link: https://csrc.nist.gov/glossary/term/device_role
-
-## Related Terms
-- [server](server.md)

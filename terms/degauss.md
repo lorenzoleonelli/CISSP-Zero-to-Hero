@@ -1,44 +1,38 @@
 ---
 term: degauss
 slug: degauss
-manual_locked: false
 summary: To reduce the magnetic flux to virtual zero by applying a reverse magnetizing
-  field that is matched to the ISM coercivity.
-summary_source: NIST CSRC (NIST SP 800-88r2)
+  field. Also called demagnetizing.
+summary_source: NIST CSRC (CNSSI 4009-2015)
 aliases: []
-related_terms:
-- erase
-- purge
-- sanitize
-- magnetic-remanence
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-88r2)
-  url: https://csrc.nist.gov/glossary/term/degauss
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015)
   url: https://csrc.nist.gov/glossary/term/degauss
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-88 Rev. 1)
   url: https://csrc.nist.gov/glossary/term/degauss
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-88r2)
+  url: https://csrc.nist.gov/glossary/term/degauss
 - name: IETF RFC 4949
   ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-88r2)
-> "To reduce the magnetic flux to virtual zero by applying a reverse magnetizing field that is matched to the ISM coercivity."
-> Link: https://csrc.nist.gov/glossary/term/degauss
-
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
-> "To reduce the magnetic flux to virtual zero by applying a reverse magnetizing field. Also called demagnetizing."
+> To reduce the magnetic flux to virtual zero by applying a reverse magnetizing field. Also called demagnetizing.
 > Link: https://csrc.nist.gov/glossary/term/degauss
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-88 Rev. 1)
-> "To reduce the magnetic flux to virtual zero by applying a reverse magnetizing field. Degaussing any current generation hard disk (including but not limited to IDE, EIDE, ATA, SCSI and Jaz) will render the drive permanently unusable since these drives store track location information on the hard drive. Also called “demagnetizing.”"
+> To reduce the magnetic flux to virtual zero by applying a reverse magnetizing field. Degaussing any current generation hard disk (including but not limited to IDE, EIDE, ATA, SCSI and Jaz) will render the drive permanently unusable since these drives store track location information on the hard drive. 
+> Also called “demagnetizing.”
+> Link: https://csrc.nist.gov/glossary/term/degauss
+
+### NIST CSRC — NIST CSRC (NIST SP 800-88r2)
+> To reduce the magnetic flux to virtual zero by applying a reverse magnetizing field that is matched to the ISM coercivity.
 > Link: https://csrc.nist.gov/glossary/term/degauss
 
 ### IETF RFC 4949 — IETF RFC 4949
@@ -46,9 +40,3 @@ sources:
 >
 > 1b. (N) Reduce magnetic flux density to zero by applying a reversing magnetic field. (See: magnetic remanence.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [erase](erase.md)
-- [purge](purge.md)
-- [sanitize](sanitize.md)
-- [magnetic-remanence](magnetic-remanence.md)

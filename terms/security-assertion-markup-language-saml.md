@@ -1,31 +1,20 @@
 ---
 term: Security Assertion Markup Language (SAML)
 slug: security-assertion-markup-language-saml
-manual_locked: false
 summary: A protocol consisting of XML-based request and response message formats for
   exchanging security information, expressed in the form of assertions about subjects,
   between on-line business partners. [SAML]
-summary_source: IETF RFC 4949 (Normative / Defined term)
+summary_source: IETF RFC 4949
 aliases:
-- Security Assertion Markup Language
 - SAML
-related_terms:
-- security-information
-- extensible-markup-language-xml
-- saml
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "A protocol consisting of XML-based request and response message formats for exchanging security information, expressed in the form of assertions about subjects, between on-line business partners. [SAML]"
+### IETF RFC 4949 — IETF RFC 4949
+> (N) A protocol consisting of XML-based request and response message formats for exchanging security information, expressed in the form of assertions about subjects, between on-line business partners. [SAML]
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [security-information](security-information.md)
-- [extensible-markup-language-xml](extensible-markup-language-xml.md)
-- [saml](saml.md)

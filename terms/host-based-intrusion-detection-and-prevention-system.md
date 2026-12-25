@@ -1,20 +1,18 @@
 ---
 term: host-based intrusion detection and prevention system
 slug: host-based-intrusion-detection-and-prevention-system
-manual_locked: false
 summary: A program that monitors the characteristics of a single host and the events
   occurring within that host to identify and stop suspicious activity.
-summary_source: NIST CSRC (NIST SP 800-128, NIST SP 800-128)
+summary_source: NIST CSRC (NIST SP 800-128)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-128, NIST SP 800-128)
+  ref: NIST CSRC (NIST SP 800-128)
   url: https://csrc.nist.gov/glossary/term/host_based_intrusion_detection_and_prevention_system
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-128, NIST SP 800-128)
-> "A program that monitors the characteristics of a single host and the events occurring within that host to identify and stop suspicious activity."
+### NIST CSRC — NIST CSRC (NIST SP 800-128)
+> A program that monitors the characteristics of a single host and the events occurring within that host to identify and stop suspicious activity.
 > Link: https://csrc.nist.gov/glossary/term/host_based_intrusion_detection_and_prevention_system

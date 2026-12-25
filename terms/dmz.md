@@ -1,15 +1,9 @@
 ---
 term: DMZ
 slug: dmz
-manual_locked: false
 redirect_to: demilitarized-zone-dmz
-summary: In computer security, in general a demilitarized zone (DMZ) or perimeter
-  network is a network area (a subnetwork) that sits between an organization's internal
-  network and an external network, usually the Internet.
-summary_source: SANS Glossary
-aliases: []
-related_terms:
-- demilitarized-zone-dmz
+summary: A perimeter network or screened subnet separating an internal network that
+  is more trusted from an external network that is less trusted.
 review_status: redirect
 ---
 

@@ -1,48 +1,56 @@
 ---
 term: Information Security
 slug: information-security
-manual_locked: false
-summary: Information security (InfoSec) refers to the practice of protecting information
-  from unauthorized access, disclosure, alteration, destruction, or disruption. Learn
-  more.
-summary_source: SANS Glossary
+summary: The protection of information and information systems from unauthorized access,
+  use, disclosure, disruption, modification, or destruction in order to provide confidentiality,
+  integrity, and availability.
+summary_source: NIST CSRC (NIST SP 800-12 Rev. 1, NIST SP 800-128, NIST SP 800-137,
+  NIST SP 800-18 Rev. 1, NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39,
+  NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4, NIST SP 800-60 Vol. 1 Rev. 1, NIST
+  SP 800-60 Vol. 2 Rev. 1, NIST SP 1800-25B, NIST SP 1800-26B, NIST SP 1800-27B, NIST
+  SP 1800-27C, NISTIR 7621 Rev. 1, NISTIR 8170, NIST SP 1800-10B)
 aliases:
-- Information Security (InfoSec)
-- InfoSec
+- INFOSEC
+- IS
 related_terms:
-- compusec
+- information-system
 - unauthorized-access
-- disclosure
-- disruption
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-12 Rev. 1, NIST SP 800-128, NIST SP 800-137, NIST SP
+    800-18 Rev. 1, NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39, NIST
+    SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4, NIST SP 800-60 Vol. 1 Rev. 1, NIST SP
+    800-60 Vol. 2 Rev. 1, NIST SP 1800-25B, NIST SP 1800-26B, NIST SP 1800-27B, NIST
+    SP 1800-27C, NISTIR 7621 Rev. 1, NISTIR 8170, NIST SP 1800-10B)
+  url: https://csrc.nist.gov/glossary/term/infosec
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-59)
+  url: https://csrc.nist.gov/glossary/term/infosec
+- name: IETF RFC 4949
+  ref: IETF RFC 4949
+  url: https://datatracker.ietf.org/doc/html/rfc4949
 - name: SANS
   ref: SANS Glossary
   url: https://www.sans.org/security-resources/glossary-of-terms
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### SANS — SANS Glossary
-> "Information security (InfoSec) refers to the practice of protecting information from unauthorized access, disclosure, alteration, destruction, or disruption. Learn more."
-> Link: https://www.sans.org/security-resources/glossary-of-terms
+### NIST CSRC — NIST CSRC (NIST SP 800-12 Rev. 1, NIST SP 800-128, NIST SP 800-137, NIST SP 800-18 Rev. 1, NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4, NIST SP 800-60 Vol. 1 Rev. 1, NIST SP 800-60 Vol. 2 Rev. 1, NIST SP 1800-25B, NIST SP 1800-26B, NIST SP 1800-27B, NIST SP 1800-27C, NISTIR 7621 Rev. 1, NISTIR 8170, NIST SP 1800-10B)
+> The protection of information and information systems from unauthorized access, use, disclosure, disruption, modification, or destruction in order to provide confidentiality, integrity, and availability.
+> Link: https://csrc.nist.gov/glossary/term/infosec
 
-### CISA — CISA Glossary
-> "The processes and tools designed and deployed to protect sensitive business information from modification, disruption, destruction, and inspection."
-> Link: https://www.cisa.gov/
+### NIST CSRC — NIST CSRC (NIST SP 800-59)
+> The term 'information security' means protecting information and information systems from unauthorized access, use, disclosure, disruption, modification, or destruction in order to provide integrity, confidentiality, and availability.
+> Link: https://csrc.nist.gov/glossary/term/infosec
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "Measures that implement and assure security services in information systems, including in computer systems (see: COMPUSEC) and in communication systems (see: COMSEC)."
+### IETF RFC 4949 — IETF RFC 4949
+> (N) Measures that implement and assure security services in information systems, including in computer systems (see: COMPUSEC) and in communication systems (see: COMSEC).
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
+### SANS — SANS Glossary
+> Information security (InfoSec) refers to the practice of protecting information from unauthorized access, disclosure, alteration, destruction, or disruption. Learn more.
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ## Related Terms
-- [compusec](compusec.md)
+- [information-system](information-system.md)
 - [unauthorized-access](unauthorized-access.md)
-- [disclosure](disclosure.md)
-- [disruption](disruption.md)

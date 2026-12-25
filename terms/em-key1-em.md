@@ -1,14 +1,11 @@
 ---
 term: <em>Key1</em>
 slug: em-key1-em
-manual_locked: false
 summary: The first component of a TDEA key.
 summary_source: NIST CSRC (NIST SP 800-38B)
 aliases: []
-related_terms:
-- tdea
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-38B)
@@ -16,8 +13,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-38B)
-> "The first component of a TDEA key."
+> The first component of a TDEA key.
 > Link: https://csrc.nist.gov/glossary/term/key1
-
-## Related Terms
-- [tdea](tdea.md)

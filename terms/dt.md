@@ -1,22 +1,10 @@
 ---
 term: DT
 slug: dt
-manual_locked: false
+redirect_to: digital-twin
 summary: The virtual (i.e., digital) representation of a physical or perceived real-world
   entity, concept, or notion.
-summary_source: NIST CSRC (NIST IR 8356)
-aliases:
-- decision tree
-- digital twin
-related_terms: []
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST IR 8356)
-  url: https://csrc.nist.gov/glossary/term/dt
+review_status: redirect
 ---
 
-### NIST CSRC — NIST CSRC (NIST IR 8356)
-> "The virtual (i.e., digital) representation of a physical or perceived real-world entity, concept, or notion."
-> Link: https://csrc.nist.gov/glossary/term/dt
+This term is covered in [digital twin](digital-twin.md).

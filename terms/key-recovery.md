@@ -1,24 +1,28 @@
 ---
-term: key recovery
+term: Key Recovery
 slug: key-recovery
-manual_locked: false
-summary: '/cryptanalysis/ A process for learning the value of a cryptographic key
-  that was previously used to perform some cryptographic operation. (See: cryptanalysis,
-  recovery.) 2.'
-summary_source: IETF RFC 4949
+summary: Obtaining a cryptographic key that has been lost or is unavailable, typically
+  from a protected backup or key escrow, under controls such as dual control and split
+  knowledge. In cryptanalysis, the term also means an attacker deriving a key.
+summary_source: theinfosecvault
 aliases: []
 related_terms:
+- dual-control
+- split-knowledge
 - cryptanalysis
-- recovery
-- cryptographic-key
-- cryptographic-operation
-review_status: sourced_draft
-review_reasons: []
+review_status: verified
 sources:
+- name: Personal
+  ref: theinfosecvault
+  url: https://theinfosecvault.com
 - name: IETF RFC 4949
   ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
+
+### Personal — theinfosecvault
+> Obtaining a cryptographic key that has been lost or is unavailable, typically from a protected backup or key escrow, under controls such as dual control and split knowledge. In cryptanalysis, the term also means an attacker deriving a key.
+> Link: https://theinfosecvault.com
 
 ### IETF RFC 4949 — IETF RFC 4949
 > 1. (I) /cryptanalysis/ A process for learning the value of a cryptographic key that was previously used to perform some cryptographic operation. (See: cryptanalysis, recovery.)
@@ -29,7 +33,6 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
+- [dual-control](dual-control.md)
+- [split-knowledge](split-knowledge.md)
 - [cryptanalysis](cryptanalysis.md)
-- [recovery](recovery.md)
-- [cryptographic-key](cryptographic-key.md)
-- [cryptographic-operation](cryptographic-operation.md)

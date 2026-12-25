@@ -1,19 +1,14 @@
 ---
 term: adaptability
 slug: adaptability
-manual_locked: false
 summary: The property of an architecture, design, and implementation that can accommodate
   changes to the threat model, mission or business functions, systems, and technologies
   without major programmatic impacts.
 summary_source: NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1)
 aliases: []
 related_terms:
-- architecture
 - threat-model
-- mission
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1)
@@ -24,14 +19,12 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1)
-> "The property of an architecture, design, and implementation that can accommodate changes to the threat model, mission or business functions, systems, and technologies without major programmatic impacts."
+> The property of an architecture, design, and implementation that can accommodate changes to the threat model, mission or business functions, systems, and technologies without major programmatic impacts.
 > Link: https://csrc.nist.gov/glossary/term/adaptability
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 2)
-> "The property of an architecture, design, and implementation which can accommodate changes to the threat model, mission or business functions, systems, and technologies without major programmatic impacts."
+> The property of an architecture, design, and implementation which can accommodate changes to the threat model, mission or business functions, systems, and technologies without major programmatic impacts.
 > Link: https://csrc.nist.gov/glossary/term/adaptability
 
 ## Related Terms
-- [architecture](architecture.md)
 - [threat-model](threat-model.md)
-- [mission](mission.md)

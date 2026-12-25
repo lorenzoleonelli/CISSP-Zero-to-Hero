@@ -1,7 +1,6 @@
 ---
 term: SIP gateway
 slug: sip-gateway
-manual_locked: false
 summary: A SIP Gateway is a technology that connects traditional telephony systems,
   like analog phones, with modern Voice over Internet Protocol (VoIP) networks. This
   allows organizations to integrate older equipment with internet-based communication
@@ -10,8 +9,7 @@ summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - internet-protocol-ip
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -19,7 +17,7 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "A SIP Gateway is a technology that connects traditional telephony systems, like analog phones, with modern Voice over Internet Protocol (VoIP) networks. This allows organizations to integrate older equipment with internet-based communication services seamlessly."
+> A SIP Gateway is a technology that connects traditional telephony systems, like analog phones, with modern Voice over Internet Protocol (VoIP) networks. This allows organizations to integrate older equipment with internet-based communication services seamlessly.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms

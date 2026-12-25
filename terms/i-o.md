@@ -1,21 +1,10 @@
 ---
 term: I/O
 slug: i-o
-manual_locked: false
+redirect_to: input-output-i-o
 summary: A general term for the equipment that is used to communicate with a computer
   as well as the data involved in the communications.
-summary_source: NIST CSRC (NIST SP 800-82r3)
-aliases:
-- Input/Output
-related_terms: []
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-82r3)
-  url: https://csrc.nist.gov/glossary/term/i_o
+review_status: redirect
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-82r3)
-> "A general term for the equipment that is used to communicate with a computer as well as the data involved in the communications."
-> Link: https://csrc.nist.gov/glossary/term/i_o
+This term is covered in [Input/Output (I/O)](input-output-i-o.md).

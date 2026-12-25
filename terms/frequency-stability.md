@@ -1,18 +1,14 @@
 ---
 term: frequency stability
 slug: frequency-stability
-manual_locked: false
 summary: The degree to which an oscillating signal produces the same frequency for
   a specified interval of time. It is important to note the time interval—some devices
   have good short-term stability while others have good long-term stability. Stability
   does not determine whether the frequency of a signal is right or wrong.
 summary_source: NIST CSRC (NISTIR 8323, NIST IR 8323r1)
 aliases: []
-related_terms:
-- time-interval
-- short-term-stability
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8323, NIST IR 8323r1)
@@ -20,9 +16,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 8323, NIST IR 8323r1)
-> "The degree to which an oscillating signal produces the same frequency for a specified interval of time. It is important to note the time interval—some devices have good short-term stability while others have good long-term stability. Stability does not determine whether the frequency of a signal is right or wrong. It only indicates whether that frequency stays the same. The Allan deviation is the most common metric used to estimate frequency stability, but several similar statistics are also used."
+> The degree to which an oscillating signal produces the same frequency for a specified interval of time. It is important to note the time interval—some devices have good short-term stability while others have good long-term stability. Stability does not determine whether the frequency of a signal is right or wrong. It only indicates whether that frequency stays the same. The Allan deviation is the most common metric used to estimate frequency stability, but several similar statistics are also used.
 > Link: https://csrc.nist.gov/glossary/term/frequency_stability
-
-## Related Terms
-- [time-interval](time-interval.md)
-- [short-term-stability](short-term-stability.md)

@@ -1,45 +1,24 @@
 ---
 term: endorsed-for-unclassified cryptographic item (EUCI)
 slug: endorsed-for-unclassified-cryptographic-item-euci
-manual_locked: false
-summary: '/U.S. Government/ "Unclassified cryptographic equipment that embodies a
-  U.S. Government classified cryptographic logic and is endorsed by NSA for the protection
-  of national security information." [C4009] (Compare: CCI, type 2 product.)'
-summary_source: IETF RFC 4949 (Other / Non-security term)
+summary: '"Unclassified cryptographic equipment that embodies a U.S. Government classified
+  cryptographic logic and is endorsed by NSA for the protection of national security
+  information." [C4009]'
+summary_source: IETF RFC 4949
 aliases:
-- endorsed-for-unclassified cryptographic item
 - EUCI
 related_terms:
-- cci
-- type-2-product
-- unclassified
-- classified
-- national-security-information
 - national-security-agency-nsa
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Other / Non-security term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Other / Non-security term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> "/U.S. Government/ "Unclassified cryptographic equipment that embodies a U.S. Government classified cryptographic logic and is endorsed by NSA for the protection of national security information." [C4009] (Compare: CCI, type 2 product.)"
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> "See: endorsed-for-unclassified cryptographic item."
+### IETF RFC 4949 — IETF RFC 4949
+> (O) /U.S. Government/ "Unclassified cryptographic equipment that embodies a U.S. Government classified cryptographic logic and is endorsed by NSA for the protection of national security information." [C4009] (Compare: CCI, type 2 product.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [cci](cci.md)
-- [type-2-product](type-2-product.md)
-- [unclassified](unclassified.md)
-- [classified](classified.md)
-- [national-security-information](national-security-information.md)
 - [national-security-agency-nsa](national-security-agency-nsa.md)

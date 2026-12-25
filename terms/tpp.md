@@ -1,25 +1,10 @@
 ---
 term: TPP
 slug: tpp
-manual_locked: false
+redirect_to: trust-protection-platform
 summary: The Venafi Machine Identity Protection platform used in the example implementation
   described in this practice guide.
-summary_source: NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D)
-aliases:
-- Trust Protection Platform
-related_terms:
-- identity
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D)
-  url: https://csrc.nist.gov/glossary/term/tpp
+review_status: redirect
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D)
-> "The Venafi Machine Identity Protection platform used in the example implementation described in this practice guide."
-> Link: https://csrc.nist.gov/glossary/term/tpp
-
-## Related Terms
-- [identity](identity.md)
+This term is covered in [Trust Protection Platform (TPP)](trust-protection-platform.md).

@@ -1,18 +1,14 @@
 ---
 term: repository
 slug: repository
-manual_locked: false
-summary: 'A system for storing and distributing digital certificates and related information
-  (including CRLs, CPSs, and certificate policies) to certificate users. (Compare:
-  archive, directory.) 2.'
+summary: A system for storing and distributing digital certificates and related information
+  (including CRLs, CPSs, and certificate policies) to certificate users.
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- archive
-- directory
-- certificate
-review_status: sourced_draft
-review_reasons: []
+- digital-certificate
+- certificate-revocation-list-crl
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -28,6 +24,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [archive](archive.md)
-- [directory](directory.md)
-- [certificate](certificate.md)
+- [digital-certificate](digital-certificate.md)
+- [certificate-revocation-list-crl](certificate-revocation-list-crl.md)

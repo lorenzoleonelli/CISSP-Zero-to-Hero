@@ -1,26 +1,19 @@
 ---
-term: information security continuous monitoring (ISCM)
+term: Information Security Continuous Monitoring (ISCM)
 slug: information-security-continuous-monitoring-iscm
-manual_locked: false
 summary: Maintaining ongoing awareness of information security, vulnerabilities, and
   threats to support organizational risk management decisions.
 summary_source: NIST CSRC (CNSSI 4009-2015)
 aliases:
-- information security continuous monitoring
 - ISCM
-- automated security monitoring
+- ISO
 related_terms:
 - information-security
-- capability-manage-and-assess-risk
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- risk-management
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015)
-  url: https://csrc.nist.gov/glossary/term/information_security_continuous_monitoring
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
   url: https://csrc.nist.gov/glossary/term/information_security_continuous_monitoring
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-137)
@@ -28,17 +21,16 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
-> "Maintaining ongoing awareness of information security, vulnerabilities, and threats to support organizational risk management decisions. Note: The terms “continuous” and “ongoing” in this context mean that security controls and organizational risks are assessed and analyzed at a frequency sufficient to support risk-based security decisions to adequately protect organization information. See organizational information security continuous monitoring and automated security monitoring."
-> Link: https://csrc.nist.gov/glossary/term/information_security_continuous_monitoring
-
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "Use of automated procedures to ensure security controls are not circumvented or the use of these tools to track actions taken by subjects suspected of misusing the information system."
+> Maintaining ongoing awareness of information security, vulnerabilities, and threats to support organizational risk management decisions. 
+> Note: The terms “continuous” and “ongoing” in this context mean that security controls and organizational risks are assessed and analyzed at a frequency sufficient to support risk-based security decisions to adequately protect organization information. 
+> See organizational information security continuous monitoring and automated security monitoring.
 > Link: https://csrc.nist.gov/glossary/term/information_security_continuous_monitoring
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-137)
-> "Maintaining ongoing awareness of information security, vulnerabilities, and threats to support organizational risk management decisions. [Note: The terms “continuous” and “ongoing” in this context mean that security controls and organizational risks are assessed and analyzed at a frequency sufficient to support risk-based security decisions to adequately protect organization information.]"
+> Maintaining ongoing awareness of information security, vulnerabilities, and threats to support organizational risk management decisions. 
+> [Note: The terms “continuous” and “ongoing” in this context mean that security controls and organizational risks are assessed and analyzed at a frequency sufficient to support risk-based security decisions to adequately protect organization information.]
 > Link: https://csrc.nist.gov/glossary/term/information_security_continuous_monitoring
 
 ## Related Terms
 - [information-security](information-security.md)
-- [capability-manage-and-assess-risk](capability-manage-and-assess-risk.md)
+- [risk-management](risk-management.md)

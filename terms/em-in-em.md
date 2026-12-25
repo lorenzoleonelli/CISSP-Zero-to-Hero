@@ -1,14 +1,11 @@
 ---
 term: <em>In</em>
 slug: em-in-em
-manual_locked: false
 summary: Block of data representing the Input Block n
 summary_source: NIST CSRC (NIST SP 800-20)
 aliases: []
-related_terms:
-- input-block
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-20)
@@ -16,8 +13,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-20)
-> "Block of data representing the Input Block n"
+> Block of data representing the Input Block n
 > Link: https://csrc.nist.gov/glossary/term/input_block_n
-
-## Related Terms
-- [input-block](input-block.md)

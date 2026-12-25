@@ -1,14 +1,13 @@
 ---
-term: User Agent
+term: User Agent (UA)
 slug: user-agent
-manual_locked: false
 summary: A user agent is a piece of software that acts on your behalf to communicate
   with websites.
 summary_source: Huntress Cybersecurity 101
-aliases: []
+aliases:
+- UA
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -16,5 +15,5 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "A user agent is a piece of software that acts on your behalf to communicate with websites."
+> A user agent is a piece of software that acts on your behalf to communicate with websites.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101

@@ -1,35 +1,17 @@
 ---
 term: Public Key Infrastructure (PKI)
 slug: public-key-infrastructure-pki
-manual_locked: false
-summary: A PKI (public key infrastructure) enables users of a basically unsecured
-  public network such as the Internet to securely and privately exchange data and
-  money through the use of a public and a private cryptographic key pair that is obtained
-  and shared through a trusted authority.
-summary_source: SANS Glossary
+summary: The architecture, organization, techniques, practices, and procedures that
+  collectively support the implementation and operation of a certificate-based public
+  key cryptographic system. Framework established to issue, maintain, and revoke public
+  key certificates.
+summary_source: NIST CSRC (NIST SP 800-53 Rev. 5)
 aliases:
-- Public Key Infrastructure
 - PKI
-- Private Key Infrastructure
-- Public-Key Infrastructure
-- public-key infrastructure (PKI)
 related_terms:
-- hierarchical-pki
-- mesh-pki
-- security-management-infrastructure-smi
-- trust-file-pki
-- cryptographic-key
-- trusted
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- public-key
+review_status: sourced
 sources:
-- name: SANS
-  ref: SANS Glossary
-  url: https://www.sans.org/security-resources/glossary-of-terms
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-53 Rev. 5)
   url: https://csrc.nist.gov/glossary/term/pki
@@ -42,42 +24,33 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 7711)
   url: https://csrc.nist.gov/glossary/term/pki
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: CISA
+  ref: CISA Glossary
+  url: https://www.cisa.gov/
 - name: IETF RFC 4949
   ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### SANS — SANS Glossary
-> "A PKI (public key infrastructure) enables users of a basically unsecured public network such as the Internet to securely and privately exchange data and money through the use of a public and a private cryptographic key pair that is obtained and shared through a trusted authority. The public key infrastructure provides for a digital certificate that can identify an individual or an organization and directory services that can store and, when necessary, revoke the certificates."
-> Link: https://www.sans.org/security-resources/glossary-of-terms
-
-### CISA — CISA Glossary
-> A framework consisting of standards and services to enable secure, encrypted communication and authentication over potentially insecure networks such as the Internet.
-> A framework and services for generating, producing, distributing, controlling, accounting for, and revoking (destroying) public key certificates.
-> Link: https://www.cisa.gov/
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 5)
-> "The architecture, organization, techniques, practices, and procedures that collectively support the implementation and operation of a certificate-based public key cryptographic system. Framework established to issue, maintain, and revoke public key certificates."
+> The architecture, organization, techniques, practices, and procedures that collectively support the implementation and operation of a certificate-based public key cryptographic system. Framework established to issue, maintain, and revoke public key certificates.
 > Link: https://csrc.nist.gov/glossary/term/pki
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
-> "The framework and services that provide for the generation, production, distribution, control, accounting, and destruction of public key certificates. Components include the personnel, policies, processes, server platforms, software, and workstations used for the purpose of administering certificates and public-private key pairs, including the ability to issue, maintain, recover, and revoke public key certificates."
+> The framework and services that provide for the generation, production, distribution, control, accounting, and destruction of public key certificates. Components include the personnel, policies, processes, server platforms, software, and workstations used for the purpose of administering certificates and public-private key pairs, including the ability to issue, maintain, recover, and revoke public key certificates.
 > Link: https://csrc.nist.gov/glossary/term/pki
 
 ### NIST CSRC — NIST CSRC (NIST SP 1800-12b)
-> "A support service to the PIV system that provides the cryptographic keys needed to perform digital signature-based identity verification and to protect communications and storage of enterprise data."
+> A support service to the PIV system that provides the cryptographic keys needed to perform digital signature-based identity verification and to protect communications and storage of enterprise data.
 > Link: https://csrc.nist.gov/glossary/term/pki
 
 ### NIST CSRC — NIST CSRC (NISTIR 7711)
-> "A set of policies, processes, server platforms, software and workstations used for the purpose of administering certificates and public-private key pairs, including the ability to issue, maintain, and revoke public key certificates."
+> A set of policies, processes, server platforms, software and workstations used for the purpose of administering certificates and public-private key pairs, including the ability to issue, maintain, and revoke public key certificates.
 > Link: https://csrc.nist.gov/glossary/term/pki
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "See: public-key infrastructure."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
+### CISA — CISA Glossary
+> A framework consisting of standards and services to enable secure, encrypted communication and authentication over potentially insecure networks such as the Internet.A framework and services for generating, producing, distributing, controlling, accounting for, and revoking (destroying) public key certificates.
+> Link: https://www.cisa.gov/
 
 ### IETF RFC 4949 — IETF RFC 4949
 > 1. (I) A system of CAs (and, optionally, RAs and other supporting servers and agents) that perform some set of certificate management, archive management, key management, and token management functions for a community of users in an application of asymmetric cryptography. (See: hierarchical PKI, mesh PKI, security management infrastructure, trust-file PKI.)
@@ -90,9 +63,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [hierarchical-pki](hierarchical-pki.md)
-- [mesh-pki](mesh-pki.md)
-- [security-management-infrastructure-smi](security-management-infrastructure-smi.md)
-- [trust-file-pki](trust-file-pki.md)
-- [cryptographic-key](cryptographic-key.md)
-- [trusted](trusted.md)
+- [public-key](public-key.md)

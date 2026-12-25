@@ -1,7 +1,6 @@
 ---
 term: DNS Changer
 slug: dns-changer
-manual_locked: false
 summary: DNS Changer is a type of malware that alters a device's Domain Name System
   (DNS) settings to redirect users to fraudulent or malicious websites without their
   knowledge.
@@ -10,8 +9,7 @@ aliases: []
 related_terms:
 - malware
 - domain-name-system-dns
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -19,7 +17,7 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "DNS Changer is a type of malware that alters a device's Domain Name System (DNS) settings to redirect users to fraudulent or malicious websites without their knowledge."
+> DNS Changer is a type of malware that alters a device's Domain Name System (DNS) settings to redirect users to fraudulent or malicious websites without their knowledge.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms

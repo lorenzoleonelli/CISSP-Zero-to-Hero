@@ -1,17 +1,14 @@
 ---
 term: Features
 slug: features
-manual_locked: false
 summary: The basic elements through which artifacts are compared. Comparison of two
   features always yields a binary {0, 1} outcome indicating a match or non-match;
   because features are defined as the most basic comparison unit that the algorithm
   considers, partial matches are not permitted.
 summary_source: NIST CSRC (NIST SP 800-168)
 aliases: []
-related_terms:
-- algorithm
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-168)
@@ -19,8 +16,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-168)
-> "The basic elements through which artifacts are compared. Comparison of two features always yields a binary {0, 1} outcome indicating a match or non-match; because features are defined as the most basic comparison unit that the algorithm considers, partial matches are not permitted. Generally, a feature can be any value derived from an artifact. Each approximate matching algorithm must define the structure of its features and the method by which they are derived. For example, an algorithm might define a feature as a (byte, offset) pair produced by reading the value of a byte and storing it along with the offset at which it was read."
+> The basic elements through which artifacts are compared. Comparison of two features always yields a binary {0, 1} outcome indicating a match or non-match; because features are defined as the most basic comparison unit that the algorithm considers, partial matches are not permitted. Generally, a feature can be any value derived from an artifact. Each approximate matching algorithm must define the structure of its features and the method by which they are derived. For example, an algorithm might define a feature as a (byte, offset) pair produced by reading the value of a byte and storing it along with the offset at which it was read.
 > Link: https://csrc.nist.gov/glossary/term/features
-
-## Related Terms
-- [algorithm](algorithm.md)

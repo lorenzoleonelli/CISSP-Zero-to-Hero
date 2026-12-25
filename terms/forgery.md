@@ -1,7 +1,6 @@
 ---
 term: forgery
 slug: forgery
-manual_locked: false
 summary: A (ciphertext, tag) pair produced by an adversary who is not knowledgeable
   of the secret key and yet is accepted as valid by the verified decryption procedure.
 summary_source: NIST CSRC (NIST SP 800-232)
@@ -11,8 +10,7 @@ related_terms:
 - adversary
 - secret-key
 - decryption
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-232)
@@ -20,7 +18,7 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-232)
-> "A (ciphertext, tag) pair produced by an adversary who is not knowledgeable of the secret key and yet is accepted as valid by the verified decryption procedure."
+> A (ciphertext, tag) pair produced by an adversary who is not knowledgeable of the secret key and yet is accepted as valid by the verified decryption procedure.
 > Link: https://csrc.nist.gov/glossary/term/forgery
 
 ## Related Terms

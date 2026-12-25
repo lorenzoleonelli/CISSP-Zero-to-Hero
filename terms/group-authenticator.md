@@ -1,14 +1,12 @@
 ---
 term: group authenticator
 slug: group-authenticator
-manual_locked: false
 summary: Used, sometimes in addition to a sign-on authenticator, to allow access to
   specific data or functions that may be shared by all members of a particular group.
 summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
@@ -16,5 +14,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "Used, sometimes in addition to a sign-on authenticator, to allow access to specific data or functions that may be shared by all members of a particular group."
+> Used, sometimes in addition to a sign-on authenticator, to allow access to specific data or functions that may be shared by all members of a particular group.
 > Link: https://csrc.nist.gov/glossary/term/group_authenticator

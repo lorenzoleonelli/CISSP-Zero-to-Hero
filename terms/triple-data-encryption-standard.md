@@ -1,16 +1,13 @@
 ---
-term: Triple Data Encryption Standard
+term: Triple Data Encryption Standard (TDES)
 slug: triple-data-encryption-standard
-manual_locked: false
 summary: Triple Data Encryption Standard specified in FIPS 46-3
 summary_source: NIST CSRC (NIST SP 800-20)
 aliases:
 - TDES
 related_terms:
-- tdes
-- federal-information-processing-standards-fips
-review_status: sourced_draft
-review_reasons: []
+- data-encryption-standard-des
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-20)
@@ -18,9 +15,8 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-20)
-> "Triple Data Encryption Standard specified in FIPS 46-3"
+> Triple Data Encryption Standard specified in FIPS 46-3
 > Link: https://csrc.nist.gov/glossary/term/triple_data_encryption_standard
 
 ## Related Terms
-- [tdes](tdes.md)
-- [federal-information-processing-standards-fips](federal-information-processing-standards-fips.md)
+- [data-encryption-standard-des](data-encryption-standard-des.md)

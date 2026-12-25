@@ -1,15 +1,10 @@
 ---
 term: LDAP
 slug: ldap
-manual_locked: false
 redirect_to: lightweight-directory-access-protocol-ldap
-summary: A software protocol for enabling anyone to locate organizations, individuals,
-  and other resources such as files and devices in a network, whether on the public
-  Internet or on a corporate Intranet.
-summary_source: SANS Glossary
-aliases: []
-related_terms:
-- lightweight-directory-access-protocol-ldap
+summary: An Internet client-server protocol (RFC 3377) that supports basic use of
+  the X.500 Directory (or other directory servers) without incurring the resource
+  requirements of the full Directory Access Protocol (DAP).
 review_status: redirect
 ---
 

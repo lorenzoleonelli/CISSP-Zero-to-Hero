@@ -1,31 +1,27 @@
 ---
 term: signal analysis
 slug: signal-analysis
-manual_locked: false
-summary: 'Gaining indirect knowledge (inference) of communicated data by monitoring
+summary: Gaining indirect knowledge (inference) of communicated data by monitoring
   and analyzing a signal that is emitted by a system and that contains the data but
-  is not intended to communicate the data. (See: emanation. Compare: traffic analysis.)'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
-aliases: []
-related_terms:
-- emanation
-- traffic-analysis
-- inference
-- ta
-review_status: sourced_draft
-review_reasons: []
+  is not intended to communicate the data.
+summary_source: IETF RFC 4949
+aliases:
+- Signals Analysis
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "Gaining indirect knowledge (inference) of communicated data by monitoring and analyzing a signal that is emitted by a system and that contains the data but is not intended to communicate the data. (See: emanation. Compare: traffic analysis.)"
+### IETF RFC 4949 — IETF RFC 4949
+> (I) Gaining indirect knowledge (inference) of communicated data by monitoring and analyzing a signal that is emitted by a system and that contains the data but is not intended to communicate the data. (See: emanation. Compare: traffic analysis.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
-## Related Terms
-- [emanation](emanation.md)
-- [traffic-analysis](traffic-analysis.md)
-- [inference](inference.md)
-- [ta](ta.md)
+### SANS — SANS Glossary
+> Gaining indirect knowledge of communicated data by monitoring and analyzing a signal that is emitted by a system and that contains the data but is not intended to communicate the data.
+> Link: https://www.sans.org/security-resources/glossary-of-terms

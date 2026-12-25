@@ -1,14 +1,12 @@
 ---
 term: Cron
 slug: cron
-manual_locked: false
 summary: Cron is a Unix application that runs jobs for users and administrators at
   scheduled times of the day.
 summary_source: SANS Glossary
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -16,5 +14,5 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "Cron is a Unix application that runs jobs for users and administrators at scheduled times of the day."
+> Cron is a Unix application that runs jobs for users and administrators at scheduled times of the day.
 > Link: https://www.sans.org/security-resources/glossary-of-terms

@@ -1,45 +1,40 @@
 ---
-term: Host
+term: host
 slug: host
-manual_locked: false
-summary: Any computer that has full two-way access to other computers on the Internet.
-  Or a computer with a web server that serves the pages for one or more Web sites.
-summary_source: SANS Glossary
+summary: A host is any hardware device that has the capability of permitting access
+  to a network via a user interface, specialized software, network address, protocol
+  stack, or any other means. Some examples include, but are not limited to, computers,
+  personal electronic devices, thin clients, and multi-functional devices.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
-related_terms:
-- server
-- router
-- end-system
-- web-server
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
-- name: SANS
-  ref: SANS Glossary
-  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
   url: https://csrc.nist.gov/glossary/term/host
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-44 Version 2)
   url: https://csrc.nist.gov/glossary/term/host
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: IETF RFC 4949
   ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### SANS — SANS Glossary
-> "Any computer that has full two-way access to other computers on the Internet. Or a computer with a web server that serves the pages for one or more Web sites."
-> Link: https://www.sans.org/security-resources/glossary-of-terms
-
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "A host is any hardware device that has the capability of permitting access to a network via a user interface, specialized software, network address, protocol stack, or any other means. Some examples include, but are not limited to, computers, personal electronic devices, thin clients, and multi-functional devices."
+> A host is any hardware device that has the capability of permitting access to a network via a user interface, specialized software, network address, protocol stack, or any other means. Some examples include, but are not limited to, computers, personal electronic devices, thin clients, and multi-functional devices.
 > Link: https://csrc.nist.gov/glossary/term/host
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-44 Version 2)
-> "Almost any kind of computer, including a centralized mainframe that is a host to its terminals, a server that is host to its clients, or a desktop personal computer (PC) that is host to its peripherals. In network architectures, a client station (user’s machine) is also considered a host because it is a source of information to the network, in contrast to a device, such as a router or switch, that directs traffic."
+> Almost any kind of computer, including a centralized mainframe that is a host to its terminals, a server that is host to its clients, or a desktop personal computer (PC) that is host to its peripherals. In network architectures, a client station (user’s machine) is also considered a host because it is a source of information to the network, in contrast to a device, such as a router or switch, that directs traffic.
 > Link: https://csrc.nist.gov/glossary/term/host
+
+### SANS — SANS Glossary
+> Any computer that has full two-way access to other computers on the Internet. Or a computer with a web server that serves the pages for one or more Web sites.
+> Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ### IETF RFC 4949 — IETF RFC 4949
 > 1. (I) /general/ A computer that is attached to a communication subnetwork or internetwork and can use services provided by the network to exchange data with other attached systems. (See: end system. Compare: server.)
@@ -50,9 +45,3 @@ sources:
 >
 > independently connected to networks, they are not usually called hosts.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [server](server.md)
-- [router](router.md)
-- [end-system](end-system.md)
-- [web-server](web-server.md)

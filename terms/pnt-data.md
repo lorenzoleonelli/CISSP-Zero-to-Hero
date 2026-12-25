@@ -1,15 +1,12 @@
 ---
 term: PNT data
 slug: pnt-data
-manual_locked: false
 summary: All information used to form or disseminate PNT solutions, including signals,
   waveforms, and network packets.
 summary_source: NIST CSRC (NISTIR 8323, NIST IR 8323r1)
 aliases: []
-related_terms:
-- availability
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8323, NIST IR 8323r1)
@@ -17,8 +14,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 8323, NIST IR 8323r1)
-> "All information used to form or disseminate PNT solutions, including signals, waveforms, and network packets."
+> All information used to form or disseminate PNT solutions, including signals, waveforms, and network packets.
 > Link: https://csrc.nist.gov/glossary/term/pnt_data
-
-## Related Terms
-- [availability](availability.md)

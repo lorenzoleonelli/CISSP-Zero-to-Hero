@@ -1,30 +1,11 @@
 ---
 term: FEA
 slug: fea
-manual_locked: false
+redirect_to: federal-enterprise-architecture-fea
 summary: A business-based framework for governmentwide improvement developed by the
   Office of Management and Budget that is intended to facilitate efforts to transform
   the federal government to one that is citizen-centered, results-oriented, and market-based.
-summary_source: NIST CSRC (NIST SP 800-53 Rev. 4)
-aliases:
-- Federal Enterprise Architecture
-related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-53 Rev. 4)
-  url: https://csrc.nist.gov/glossary/term/fea
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-18 Rev. 1)
-  url: https://csrc.nist.gov/glossary/term/fea
+review_status: redirect
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
-> "A business-based framework for governmentwide improvement developed by the Office of Management and Budget that is intended to facilitate efforts to transform the federal government to one that is citizen-centered, results-oriented, and market-based."
-> Link: https://csrc.nist.gov/glossary/term/fea
-
-### NIST CSRC — NIST CSRC (NIST SP 800-18 Rev. 1)
-> "A business-based framework for government-wide improvement developed by the Office of Management and Budget that is intended to facilitate efforts to transform the federal government to one that is citizen-centered, results-oriented, and market-based."
-> Link: https://csrc.nist.gov/glossary/term/fea
+This term is covered in [Federal Enterprise Architecture (FEA)](federal-enterprise-architecture-fea.md).

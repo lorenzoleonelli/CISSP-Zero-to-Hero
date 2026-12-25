@@ -1,29 +1,24 @@
 ---
 term: trustworthiness
 slug: trustworthiness
-manual_locked: false
-summary: The interdependent combination of attributes of a person, system, or enterprise
-  that provides confidence to others of the qualifications, capabilities, and reliability
-  of that entity to perform specific tasks and fulfill assigned responsibilities.
-summary_source: NIST CSRC (NIST SP 800-161r1-upd1)
-aliases:
-- trustworthiness (system)
-- system
-related_terms:
-- reliability
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+summary: The attribute of a person or enterprise that provides confidence to others
+  of the qualifications, capabilities, and reliability of that entity to perform specific
+  tasks and fulfill assigned responsibilities.
+summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-37 Rev. 2, NIST SP 800-53
+  Rev. 5, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 5)
+aliases: []
+related_terms: []
+review_status: sourced
 sources:
+- name: NIST CSRC
+  ref: NIST CSRC (CNSSI 4009-2015, NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5, NIST
+    SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 5)
+  url: https://csrc.nist.gov/glossary/term/trustworthiness
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-161r1-upd1)
   url: https://csrc.nist.gov/glossary/term/trustworthiness
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160v1r1)
-  url: https://csrc.nist.gov/glossary/term/trustworthiness
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015, NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5, NIST
-    SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 5)
   url: https://csrc.nist.gov/glossary/term/trustworthiness
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160 Vol. 2, NIST SP 800-160 Vol. 2 Rev. 1)
@@ -34,52 +29,28 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (FIPS 201)
   url: https://csrc.nist.gov/glossary/term/trustworthiness
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-160 Vol. 1)
-  url: https://csrc.nist.gov/glossary/term/trustworthiness
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-37 Rev. 2)
-  url: https://csrc.nist.gov/glossary/term/trustworthiness_system
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5)
-  url: https://csrc.nist.gov/glossary/term/trustworthiness_system
 ---
 
+### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 5)
+> The attribute of a person or enterprise that provides confidence to others of the qualifications, capabilities, and reliability of that entity to perform specific tasks and fulfill assigned responsibilities.
+> Link: https://csrc.nist.gov/glossary/term/trustworthiness
+
 ### NIST CSRC — NIST CSRC (NIST SP 800-161r1-upd1)
-> "The interdependent combination of attributes of a person, system, or enterprise that provides confidence to others of the qualifications, capabilities, and reliability of that entity to perform specific tasks and fulfill assigned responsibilities. The degree to which a system (including the technology components that are used to build the system) can be expected to preserve the confidentiality, integrity, and availability of the information being processed, stored, or transmitted by the system across the full range of threats."
+> The interdependent combination of attributes of a person, system, or enterprise that provides confidence to others of the qualifications, capabilities, and reliability of that entity to perform specific tasks and fulfill assigned responsibilities. The degree to which a system (including the technology components that are used to build the system) can be expected to preserve the confidentiality, integrity, and availability of the information being processed, stored, or transmitted by the system across the full range of threats.
 > Link: https://csrc.nist.gov/glossary/term/trustworthiness
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
-> "Worthy of being trusted to fulfill whatever critical requirements may be needed for a particular component, subsystem, system, network, application, mission, enterprise, or other entity."
-> Link: https://csrc.nist.gov/glossary/term/trustworthiness
-
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 5)
-> "The attribute of a person or enterprise that provides confidence to others of the qualifications, capabilities, and reliability of that entity to perform specific tasks and fulfill assigned responsibilities."
+> Worthy of being trusted to fulfill whatever critical requirements may be needed for a particular component, subsystem, system, network, application, mission, enterprise, or other entity.
 > Link: https://csrc.nist.gov/glossary/term/trustworthiness
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 2, NIST SP 800-160 Vol. 2 Rev. 1)
-> "Worthy of being trusted to fulfill whatever critical requirements may be needed for a particular component, subsystem, system, network, application, mission, business function, enterprise, or other entity."
+> Worthy of being trusted to fulfill whatever critical requirements may be needed for a particular component, subsystem, system, network, application, mission, business function, enterprise, or other entity.
 > Link: https://csrc.nist.gov/glossary/term/trustworthiness
 
 ### NIST CSRC — NIST CSRC (NISTIR 8062)
-> "Worthy of being trusted to fulfill whatever critical requirements may be needed for a particular component, subsystem, system, network, application, mission, enterprise, or other entity. Note: From a privacy perspective, a trustworthy system is a system that meets specific privacy requirements in addition to meeting other critical requirements."
+> Worthy of being trusted to fulfill whatever critical requirements may be needed for a particular component, subsystem, system, network, application, mission, enterprise, or other entity.  Note: From a privacy perspective, a trustworthy system is a system that meets specific privacy requirements in addition to meeting other critical requirements.
 > Link: https://csrc.nist.gov/glossary/term/trustworthiness
 
 ### NIST CSRC — NIST CSRC (FIPS 201)
-> "Security decision with respect to extended investigations to determine and confirm qualifications, and suitability to perform specific tasks and responsibilities."
+> Security decision with respect to extended investigations to determine and confirm qualifications, and suitability to perform specific tasks and responsibilities.
 > Link: https://csrc.nist.gov/glossary/term/trustworthiness
-
-### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
-> "Worthy of being trusted to fulfill whatever critical requirements may be needed for a particular component, subsystem, system, network, application, mission, enterprise, or other entity. Note: From a security perspective, a trustworthy system is a system that meets specific security requirements in addition to meeting other critical requirements."
-> Link: https://csrc.nist.gov/glossary/term/trustworthiness
-
-### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2)
-> "The degree to which an information system (including the information technology components that are used to build the system) can be expected to preserve the confidentiality, integrity, and availability of the information being processed, stored, or transmitted by the system across the full range of threats and individuals’ privacy."
-> Link: https://csrc.nist.gov/glossary/term/trustworthiness_system
-
-### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5)
-> "The degree to which an information system (including the information technology components that are used to build the system) can be expected to preserve the confidentiality, integrity, and availability of the information being processed, stored, or transmitted by the system across the full range of threats. A trustworthy information system is believed to operate within defined levels of risk despite the environmental disruptions, human errors, structural failures, and purposeful attacks that are expected to occur in its environment of operation."
-> Link: https://csrc.nist.gov/glossary/term/trustworthiness_system
-
-## Related Terms
-- [reliability](reliability.md)

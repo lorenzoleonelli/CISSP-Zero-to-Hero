@@ -1,16 +1,12 @@
 ---
 term: TCBC
 slug: tcbc
-manual_locked: false
 summary: TDEA Cipher Block Chaining Mode of Operation
 summary_source: NIST CSRC (NIST SP 800-20)
 aliases: []
 related_terms:
-- cbc
-- mode-of-operation-mode
-- tdea
-review_status: sourced_draft
-review_reasons: []
+- cipher-block-chaining-cbc
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-20)
@@ -18,10 +14,8 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-20)
-> "TDEA Cipher Block Chaining Mode of Operation"
+> TDEA Cipher Block Chaining Mode of Operation
 > Link: https://csrc.nist.gov/glossary/term/tcbc
 
 ## Related Terms
-- [cbc](cbc.md)
-- [mode-of-operation-mode](mode-of-operation-mode.md)
-- [tdea](tdea.md)
+- [cipher-block-chaining-cbc](cipher-block-chaining-cbc.md)

@@ -1,29 +1,31 @@
 ---
-term: personal identification number (PIN)
+term: Personal Identification Number (PIN)
 slug: personal-identification-number-pin
-manual_locked: false
-summary: '1a. (I) A character string used as a password to gain access to a system
-  resource. (See: authentication information.) Example: A cryptographic token typically
-  requires its user to enter a PIN in order to access information stored in the token
-  and invoke the token''s cryptographic functions. 1b.'
-summary_source: IETF RFC 4949
+summary: A memorized secret typically consisting of only decimal digits.
+summary_source: NIST CSRC (NIST SP 1800-17b, NIST SP 1800-17c)
 aliases:
-- personal identification number
 - PIN
-related_terms:
-- authentication-information
-- sso-pin
-- user-pin
-- password
-- system-resource
-- cryptographic-token
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 1800-17b, NIST SP 1800-17c)
+  url: https://csrc.nist.gov/glossary/term/pin
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 1800-12b)
+  url: https://csrc.nist.gov/glossary/term/pin
 - name: IETF RFC 4949
   ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
+
+### NIST CSRC — NIST CSRC (NIST SP 1800-17b, NIST SP 1800-17c)
+> A memorized secret typically consisting of only decimal digits.
+> Link: https://csrc.nist.gov/glossary/term/pin
+
+### NIST CSRC — NIST CSRC (NIST SP 1800-12b)
+> A secret number that a cardholder memorizes and uses to authenticate his or her identity as part of multifactor authentication.
+> Link: https://csrc.nist.gov/glossary/term/pin
 
 ### IETF RFC 4949 — IETF RFC 4949
 > 1a. (I) A character string used as a password to gain access to a system resource. (See: authentication information.)
@@ -36,11 +38,3 @@ sources:
 >
 > A better name for this concept would have been "personnel authentication system string" (PASS), in which case, an alphanumeric character string for this purpose would have been called, obviously, a "PASSword".
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [authentication-information](authentication-information.md)
-- [sso-pin](sso-pin.md)
-- [user-pin](user-pin.md)
-- [password](password.md)
-- [system-resource](system-resource.md)
-- [cryptographic-token](cryptographic-token.md)

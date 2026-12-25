@@ -1,14 +1,12 @@
 ---
 term: Fungible
 slug: fungible
-manual_locked: false
 summary: Refers to something that is replaceable or interchangeable (i.e., not uniquely
   identifiable).
 summary_source: NIST CSRC (NISTIR 8301)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8301)
@@ -16,5 +14,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 8301)
-> "Refers to something that is replaceable or interchangeable (i.e., not uniquely identifiable)."
+> Refers to something that is replaceable or interchangeable (i.e., not uniquely identifiable).
 > Link: https://csrc.nist.gov/glossary/term/fungible

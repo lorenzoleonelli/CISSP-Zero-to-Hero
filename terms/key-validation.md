@@ -1,18 +1,14 @@
 ---
 term: key validation
 slug: key-validation
-manual_locked: false
 summary: '"The procedure for the receiver of a public key to check that the key conforms
   to the arithmetic requirements for such a key in order to thwart certain types of
-  attacks." [A9042] (See: weak key) 2. (D) Synonym for "certificate validation".'
+  attacks." [A9042]'
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
 - public-key
-- weak-key
-- certificate-validation
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -29,5 +25,3 @@ sources:
 
 ## Related Terms
 - [public-key](public-key.md)
-- [weak-key](weak-key.md)
-- [certificate-validation](certificate-validation.md)

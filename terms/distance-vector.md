@@ -1,14 +1,12 @@
 ---
 term: Distance Vector
 slug: distance-vector
-manual_locked: false
 summary: Distance vectors measure the cost of routes to determine the best route to
   all known networks.
 summary_source: SANS Glossary
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -16,5 +14,5 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "Distance vectors measure the cost of routes to determine the best route to all known networks."
+> Distance vectors measure the cost of routes to determine the best route to all known networks.
 > Link: https://www.sans.org/security-resources/glossary-of-terms

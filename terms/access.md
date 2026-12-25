@@ -1,17 +1,13 @@
 ---
 term: Access
 slug: access
-manual_locked: false
 summary: The ability and means to communicate with or otherwise interact with a system,
   to use system resources to handle information, to gain knowledge of the information
   the system contains, or to control system components and functions.
 summary_source: CISA Glossary
 aliases: []
-related_terms:
-- handle
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -22,7 +18,7 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "The ability and means to communicate with or otherwise interact with a system, to use system resources to handle information, to gain knowledge of the information the system contains, or to control system components and functions."
+> The ability and means to communicate with or otherwise interact with a system, to use system resources to handle information, to gain knowledge of the information the system contains, or to control system components and functions.
 > Link: https://www.cisa.gov/
 
 ### IETF RFC 4949 — IETF RFC 4949
@@ -34,6 +30,3 @@ sources:
 >
 > 2. (O) /formal model/ "A specific type of interaction between a subject and an object that results in the flow of information from one to the other." [NCS04]
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [handle](handle.md)

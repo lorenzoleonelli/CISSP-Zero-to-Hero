@@ -1,18 +1,14 @@
 ---
 term: mission-specific enterprise cross domain service (MS-ECDS)
 slug: mission-specific-enterprise-cross-domain-service-ms-ecds
-manual_locked: false
 summary: An enterprise cross domain service available to a select community [e.g.,
   signals intelligence (SIGINT), geospatial intelligence (GEOINT), Maritime] with
   a limited set of data types and domains.
 summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases:
-- mission-specific enterprise cross domain service
 - MS-ECDS
-related_terms:
-- cd
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2022)
@@ -20,8 +16,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
-> "An enterprise cross domain service available to a select community [e.g., signals intelligence (SIGINT), geospatial intelligence (GEOINT), Maritime] with a limited set of data types and domains."
+> An enterprise cross domain service available to a select community [e.g., signals intelligence (SIGINT), geospatial intelligence (GEOINT), Maritime] with a limited set of data types and domains.
 > Link: https://csrc.nist.gov/glossary/term/mission_specific_ecds
-
-## Related Terms
-- [cd](cd.md)

@@ -1,16 +1,13 @@
 ---
-term: Validated ROA Payload
+term: Validated ROA Payload (VRP)
 slug: validated-roa-payload
-manual_locked: false
 summary: Validated ROA Payload contains {prefix, max length, origin AS} information
   from an X.509 validated ROA.
 summary_source: NIST CSRC (NIST TN 2060)
 aliases:
 - VRP
-related_terms:
-- roa
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST TN 2060)
@@ -18,8 +15,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST TN 2060)
-> "Validated ROA Payload contains {prefix, max length, origin AS} information from an X.509 validated ROA."
+> Validated ROA Payload contains {prefix, max length, origin AS} information from an X.509 validated ROA.
 > Link: https://csrc.nist.gov/glossary/term/validated_roa_payload
-
-## Related Terms
-- [roa](roa.md)

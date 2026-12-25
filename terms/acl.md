@@ -1,14 +1,10 @@
 ---
 term: ACL
 slug: acl
-manual_locked: false
 redirect_to: access-control-list-acl
-summary: A mechanism that implements access control for a system resource by listing
-  the identities of the system entities that are permitted to access the resource.
-summary_source: SANS Glossary
-aliases: []
-related_terms:
-- access-control-list-acl
+summary: A mechanism that implements access control for a system resource by enumerating
+  the system entities that are permitted to access the resource and stating, either
+  implicitly or explicitly, the access modes granted to each entity.
 review_status: redirect
 ---
 

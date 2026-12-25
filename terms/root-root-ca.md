@@ -1,22 +1,12 @@
 ---
 term: root, root CA
 slug: root-root-ca
-manual_locked: false
-summary: '/PKI/ A CA that is directly trusted by an end entity. (See: trust anchor,
-  trusted CA.) 2.'
+summary: A CA that is directly trusted by an end entity.
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- trust-anchor
-- trusted-ca
-- top-ca
-- domain-name
-- trusted
-- end-entity
-- ta
-- public-key-infrastructure-pki
-review_status: sourced_draft
-review_reasons: []
+- certificate-authority-ca
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -40,11 +30,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [trust-anchor](trust-anchor.md)
-- [trusted-ca](trusted-ca.md)
-- [top-ca](top-ca.md)
-- [domain-name](domain-name.md)
-- [trusted](trusted.md)
-- [end-entity](end-entity.md)
-- [ta](ta.md)
-- [public-key-infrastructure-pki](public-key-infrastructure-pki.md)
+- [certificate-authority-ca](certificate-authority-ca.md)

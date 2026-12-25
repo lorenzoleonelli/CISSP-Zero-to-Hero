@@ -1,14 +1,11 @@
 ---
 term: Spanning Port
 slug: spanning-port
-manual_locked: false
 summary: Configures the switch to behave like a hub for a specific port.
 summary_source: SANS Glossary
 aliases: []
-related_terms:
-- switch
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -16,8 +13,5 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "Configures the switch to behave like a hub for a specific port."
+> Configures the switch to behave like a hub for a specific port.
 > Link: https://www.sans.org/security-resources/glossary-of-terms
-
-## Related Terms
-- [switch](switch.md)

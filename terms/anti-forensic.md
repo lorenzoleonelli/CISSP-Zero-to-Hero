@@ -1,38 +1,25 @@
 ---
-term: Anti-forensic
+term: Anti-Forensic
 slug: anti-forensic
-manual_locked: false
-summary: Anti-forensics refers to techniques designed to deliberately hinder, confuse,
-  or destroy digital evidence, making forensic investigation difficult or impossible.
-summary_source: CISA Glossary
+summary: A technique for concealing or destroying data so that others cannot access
+  it.
+summary_source: NIST CSRC (NIST SP 800-86)
 aliases: []
-related_terms:
-- forensics
-- digital-evidence
-- investigation
-- impossible
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-86)
   url: https://csrc.nist.gov/glossary/term/anti_forensic
+- name: CISA
+  ref: CISA Glossary
+  url: https://www.cisa.gov/
 ---
 
-### CISA — CISA Glossary
-> "Anti-forensics refers to techniques designed to deliberately hinder, confuse, or destroy digital evidence, making forensic investigation difficult or impossible."
-> Link: https://www.cisa.gov/
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
-> "A technique for concealing or destroying data so that others cannot access it."
+> A technique for concealing or destroying data so that others cannot access it.
 > Link: https://csrc.nist.gov/glossary/term/anti_forensic
 
-## Related Terms
-- [forensics](forensics.md)
-- [digital-evidence](digital-evidence.md)
-- [investigation](investigation.md)
-- [impossible](impossible.md)
+### CISA — CISA Glossary
+> Anti-forensics refers to techniques designed to deliberately hinder, confuse, or destroy digital evidence, making forensic investigation difficult or impossible.
+> Link: https://www.cisa.gov/

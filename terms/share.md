@@ -1,14 +1,12 @@
 ---
 term: Share
 slug: share
-manual_locked: false
 summary: A share is a resource made public on a machine, such as a directory (file
   share) or printer (printer share).
 summary_source: SANS Glossary
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -16,5 +14,5 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "A share is a resource made public on a machine, such as a directory (file share) or printer (printer share)."
+> A share is a resource made public on a machine, such as a directory (file share) or printer (printer share).
 > Link: https://www.sans.org/security-resources/glossary-of-terms

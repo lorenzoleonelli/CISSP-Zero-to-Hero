@@ -1,25 +1,17 @@
 ---
 term: Cryptography
 slug: cryptography
-manual_locked: false
 summary: The use of mathematical techniques to provide security services, such as
-  confidentiality, data integrity, entity authentication, and data origin authentication.
-  The art or science concerning the principles, means, and methods for converting
-  plaintext into ciphertext and for restoring encrypted ciphertext to plaintext.
+  confidentiality, data integrity, entity authentication, and data origin authentication.The
+  art or science concerning the principles, means, and methods for converting plaintext
+  into ciphertext and for restoring encrypted ciphertext to plaintext.
 summary_source: CISA Glossary
 aliases: []
 related_terms:
-- cryptology
-- steganography
-- confidentiality
 - data-integrity
-- entity-authentication
-- data-origin-authentication
 - plaintext
 - ciphertext
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -30,8 +22,7 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> The use of mathematical techniques to provide security services, such as confidentiality, data integrity, entity authentication, and data origin authentication.
-> The art or science concerning the principles, means, and methods for converting plaintext into ciphertext and for restoring encrypted ciphertext to plaintext.
+> The use of mathematical techniques to provide security services, such as confidentiality, data integrity, entity authentication, and data origin authentication.The art or science concerning the principles, means, and methods for converting plaintext into ciphertext and for restoring encrypted ciphertext to plaintext.
 > Link: https://www.cisa.gov/
 
 ### IETF RFC 4949 — IETF RFC 4949
@@ -43,11 +34,6 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [cryptology](cryptology.md)
-- [steganography](steganography.md)
-- [confidentiality](confidentiality.md)
 - [data-integrity](data-integrity.md)
-- [entity-authentication](entity-authentication.md)
-- [data-origin-authentication](data-origin-authentication.md)
 - [plaintext](plaintext.md)
 - [ciphertext](ciphertext.md)

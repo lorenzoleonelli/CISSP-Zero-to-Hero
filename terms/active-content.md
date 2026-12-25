@@ -1,36 +1,26 @@
 ---
 term: Active Content
 slug: active-content
-manual_locked: false
-summary: Program code embedded in the contents of a web page. When the page is accessed
-  by a web browser, the embedded code is automatically downloaded and executed on
-  the user's workstation. Ex. Java, ActiveX (MS)
-summary_source: SANS Glossary
+summary: Software that is able to automatically carry out or trigger actions without
+  the explicit intervention of a user.
+summary_source: CISA Glossary
 aliases: []
-related_terms:
-- mobile-code
-- web-browser
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
-- name: SANS
-  ref: SANS Glossary
-  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
 - name: IETF RFC 4949
   ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-### SANS — SANS Glossary
-> "Program code embedded in the contents of a web page. When the page is accessed by a web browser, the embedded code is automatically downloaded and executed on the user's workstation. Ex. Java, ActiveX (MS)"
-> Link: https://www.sans.org/security-resources/glossary-of-terms
-
 ### CISA — CISA Glossary
-> "Software that is able to automatically carry out or trigger actions without the explicit intervention of a user."
+> Software that is able to automatically carry out or trigger actions without the explicit intervention of a user.
 > Link: https://www.cisa.gov/
 
 ### IETF RFC 4949 — IETF RFC 4949
@@ -41,6 +31,6 @@ sources:
 > 1b. (O) "Electronic documents that can carry out or trigger actions automatically on a computer platform without the intervention of a user. [This technology enables] mobile code associated with a document to execute as the document is rendered." [SP28]
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
-## Related Terms
-- [mobile-code](mobile-code.md)
-- [web-browser](web-browser.md)
+### SANS — SANS Glossary
+> Program code embedded in the contents of a web page. When the page is accessed by a web browser, the embedded code is automatically downloaded and executed on the user's workstation. Ex. Java, ActiveX (MS)
+> Link: https://www.sans.org/security-resources/glossary-of-terms

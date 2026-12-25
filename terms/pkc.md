@@ -1,63 +1,10 @@
 ---
 term: PKC
 slug: pkc
-manual_locked: false
+redirect_to: public-key-cryptography
 summary: Encryption system that uses a public-private key pair for encryption and/or
   digital signature.
-summary_source: NIST CSRC (NIST SP 800-12 Rev. 1)
-aliases:
-- Public Key Cryptography
-- public key cryptography (PKC)
-- asymmetric cryptography
-- Asymmetric-key cryptography
-related_terms:
-- public-key-cryptography-pkc
-- encryption
-- private-key
-- digital-signature
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-12 Rev. 1)
-  url: https://csrc.nist.gov/glossary/term/pkc
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-77, NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D)
-  url: https://csrc.nist.gov/glossary/term/pkc
-- name: NIST CSRC
-  ref: NIST CSRC (FIPS 204)
-  url: https://csrc.nist.gov/glossary/term/public_key_cryptography
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015)
-  url: https://csrc.nist.gov/glossary/term/public_key_cryptography
-- name: NIST CSRC
-  ref: NIST CSRC (NISTIR 8202)
-  url: https://csrc.nist.gov/glossary/term/public_key_cryptography
+review_status: redirect
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-12 Rev. 1)
-> "Encryption system that uses a public-private key pair for encryption and/or digital signature."
-> Link: https://csrc.nist.gov/glossary/term/pkc
-
-### NIST CSRC — NIST CSRC (NIST SP 800-77, NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D)
-> "Cryptography that uses separate keys for encryption and decryption; also known as asymmetric cryptography."
-> Link: https://csrc.nist.gov/glossary/term/pkc
-
-### NIST CSRC — NIST CSRC (FIPS 204)
-> "Cryptography that uses two separate keys to exchange data — one to encrypt or digitally sign the data and one to decrypt the data or verify the digital signature. Also known as public-key cryptography."
-> Link: https://csrc.nist.gov/glossary/term/public_key_cryptography
-
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
-> "See public key cryptography (PKC)."
-> Link: https://csrc.nist.gov/glossary/term/public_key_cryptography
-
-### NIST CSRC — NIST CSRC (NISTIR 8202)
-> "A cryptographic system where users have a private key that is kept secret and used to generate a public key (which is freely provided to others). Users can digitally sign data with their private key and the resulting signature can be verified by anyone using the corresponding public key. Also known as a Public-key cryptography."
-> Link: https://csrc.nist.gov/glossary/term/public_key_cryptography
-
-## Related Terms
-- [public-key-cryptography-pkc](public-key-cryptography-pkc.md)
-- [encryption](encryption.md)
-- [private-key](private-key.md)
-- [digital-signature](digital-signature.md)
+This term is covered in [Public Key Cryptography (PKC)](public-key-cryptography.md).

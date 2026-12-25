@@ -1,15 +1,13 @@
 ---
 term: On-Prem
 slug: on-prem
-manual_locked: false
 summary: On-premises is a physical infrastructural setup deployed, running, and maintained
   within the confines of an organization typically in a datacenter or COLO (Colocation
   Facility).
 summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -17,5 +15,5 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "On-premises is a physical infrastructural setup deployed, running, and maintained within the confines of an organization typically in a datacenter or COLO (Colocation Facility)."
+> On-premises is a physical infrastructural setup deployed, running, and maintained within the confines of an organization typically in a datacenter or COLO (Colocation Facility).
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101

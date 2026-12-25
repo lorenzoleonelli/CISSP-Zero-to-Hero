@@ -1,15 +1,11 @@
 ---
 term: computing environment
 slug: computing-environment
-manual_locked: false
 summary: Workstation or server (host) and its operating system, peripherals, and applications.
 summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
-related_terms:
-- server
-- os
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
@@ -17,9 +13,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "Workstation or server (host) and its operating system, peripherals, and applications."
+> Workstation or server (host) and its operating system, peripherals, and applications.
 > Link: https://csrc.nist.gov/glossary/term/computing_environment
-
-## Related Terms
-- [server](server.md)
-- [os](os.md)

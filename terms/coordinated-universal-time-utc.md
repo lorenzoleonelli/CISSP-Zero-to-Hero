@@ -1,29 +1,20 @@
 ---
-term: Coordinated Universal Time (UTC)
+term: Coordinated Universal Time
 slug: coordinated-universal-time-utc
-manual_locked: false
-summary: 'UTC is derived from International Atomic Time (TAI) by adding a number of
+summary: UTC is derived from International Atomic Time (TAI) by adding a number of
   leap seconds. The International Bureau of Weights and Measures computes TAI once
-  each month by averaging data from many laboratories. (See: GeneralizedTime, UTCTime.)'
-summary_source: IETF RFC 4949 (Normative / Defined term)
+  each month by averaging data from many laboratories.
+summary_source: IETF RFC 4949
 aliases:
-- Coordinated Universal Time
 - UTC
-related_terms:
-- generalizedtime
-- utctime
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "UTC is derived from International Atomic Time (TAI) by adding a number of leap seconds. The International Bureau of Weights and Measures computes TAI once each month by averaging data from many laboratories. (See: GeneralizedTime, UTCTime.)"
+### IETF RFC 4949 — IETF RFC 4949
+> (N) UTC is derived from International Atomic Time (TAI) by adding a number of leap seconds. The International Bureau of Weights and Measures computes TAI once each month by averaging data from many laboratories. (See: GeneralizedTime, UTCTime.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [generalizedtime](generalizedtime.md)
-- [utctime](utctime.md)

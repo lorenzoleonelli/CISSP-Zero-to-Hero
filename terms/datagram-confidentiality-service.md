@@ -1,28 +1,24 @@
 ---
 term: datagram confidentiality service
 slug: datagram-confidentiality-service
-manual_locked: false
 summary: 'A data confidentiality service that preserves the confidentiality of data
   in a single, independent, packet; i.e., the service applies to datagrams one-at-a-time.
   Example: ESP.'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
 - data-confidentiality
-- data-confidentiality-service
-- confidentiality
-- packet
+- datagram
 - encapsulating-security-payload-esp
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> A data confidentiality service that preserves the confidentiality of data in a single, independent, packet; i.e., the service applies to datagrams one-at-a-time. Example: ESP. (See: data confidentiality.)
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A data confidentiality service that preserves the confidentiality of data in a single, independent, packet; i.e., the service applies to datagrams one-at-a-time. Example: ESP. (See: data confidentiality.)
 >
 > Usage: When a protocol is said to provide data confidentiality service, this is usually understood to mean that only the SDU is protected in each packet. IDOCs that use the term to mean that the entire PDU is protected should include a highlighted definition.
 >
@@ -31,7 +27,5 @@ sources:
 
 ## Related Terms
 - [data-confidentiality](data-confidentiality.md)
-- [data-confidentiality-service](data-confidentiality-service.md)
-- [confidentiality](confidentiality.md)
-- [packet](packet.md)
+- [datagram](datagram.md)
 - [encapsulating-security-payload-esp](encapsulating-security-payload-esp.md)

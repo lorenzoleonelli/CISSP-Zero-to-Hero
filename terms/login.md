@@ -1,18 +1,12 @@
 ---
 term: login
 slug: login
-manual_locked: false
 summary: The establishment of an authenticated session between a person and a system.
   Also known as “sign in,” “log on,” or “sign on.”
 summary_source: NIST CSRC (NIST SP 800-63-4)
 aliases: []
-related_terms:
-- principal
-- session
-- authenticated-session
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-63-4)
@@ -23,7 +17,7 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
-> "The establishment of an authenticated session between a person and a system. Also known as “sign in,” “log on,” or “sign on.”"
+> The establishment of an authenticated session between a person and a system. Also known as “sign in,” “log on,” or “sign on.”
 > Link: https://csrc.nist.gov/glossary/term/login
 
 ### IETF RFC 4949 — IETF RFC 4949
@@ -35,8 +29,3 @@ sources:
 >
 > Derivation: Refers to "log" file, a security audit trail that records (a) security events, such as the beginning of a session, and (b) the names of the system entities that initiate events.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [principal](principal.md)
-- [session](session.md)
-- [authenticated-session](authenticated-session.md)

@@ -1,19 +1,16 @@
 ---
 term: data compromise
 slug: data-compromise
-manual_locked: false
-summary: 'A security incident in which information is exposed to potential unauthorized
+summary: A security incident in which information is exposed to potential unauthorized
   access, such that unauthorized disclosure, alteration, or use of the information
-  might have occurred. (Compare: security compromise, security incident.) 2. (O) /U.S.'
+  might have occurred.
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- security-compromise
 - security-incident
 - unauthorized-access
 - unauthorized-disclosure
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -29,7 +26,6 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [security-compromise](security-compromise.md)
 - [security-incident](security-incident.md)
 - [unauthorized-access](unauthorized-access.md)
 - [unauthorized-disclosure](unauthorized-disclosure.md)

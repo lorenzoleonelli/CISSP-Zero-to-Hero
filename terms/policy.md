@@ -1,29 +1,22 @@
 ---
 term: Policy
 slug: policy
-manual_locked: false
-summary: The set of basic principles and associated guidelines, formulated and enforced
-  by the governing body of an organization, to direct and limit its actions in pursuit
-  of long-term goals.
-summary_source: NIST CSRC (NIST SP 800-175A)
+summary: The representation of rules or relationships that makes it possible to determine
+  if a requested access should be allowed, given the values of the attributes of the
+  subject/entity, object/resource, and possibly environment conditions.
+summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases: []
-related_terms:
-- security-policy
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-175A)
-  url: https://csrc.nist.gov/glossary/term/policy
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2022)
   url: https://csrc.nist.gov/glossary/term/policy
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-95, NISTIR 7621 Rev. 1)
+  ref: NIST CSRC (NIST SP 800-175A)
   url: https://csrc.nist.gov/glossary/term/policy
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 1800-15B, NIST SP 1800-15C)
+  ref: NIST CSRC (NIST SP 800-95, NISTIR 7621 Rev. 1)
   url: https://csrc.nist.gov/glossary/term/policy
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 4734)
@@ -33,24 +26,20 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-175A)
-> "The set of basic principles and associated guidelines, formulated and enforced by the governing body of an organization, to direct and limit its actions in pursuit of long-term goals."
+### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
+> The representation of rules or relationships that makes it possible to determine if a requested access should be allowed, given the values of the attributes of the subject/entity, object/resource, and possibly environment conditions.
 > Link: https://csrc.nist.gov/glossary/term/policy
 
-### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
-> "The representation of rules or relationships that makes it possible to determine if a requested access should be allowed, given the values of the attributes of the subject/entity, object/resource, and possibly environment conditions."
+### NIST CSRC — NIST CSRC (NIST SP 800-175A)
+> The set of basic principles and associated guidelines, formulated and enforced by the governing body of an organization, to direct and limit its actions in pursuit of long-term goals.
 > Link: https://csrc.nist.gov/glossary/term/policy
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-95, NISTIR 7621 Rev. 1)
-> "Statements, rules or assertions that specify the correct or expected behavior of an entity. For example, an authorization policy might specify the correct access control rules for a software component."
-> Link: https://csrc.nist.gov/glossary/term/policy
-
-### NIST CSRC — NIST CSRC (NIST SP 1800-15B, NIST SP 1800-15C)
-> "Statements, rules, or assertions that specify the correct or expected behavior of an entity. For example, an authorization policy might specify the correct access control rules for a software component."
+> Statements, rules or assertions that specify the correct or expected behavior of an entity. For example, an authorization policy might specify the correct access control rules for a software component.
 > Link: https://csrc.nist.gov/glossary/term/policy
 
 ### NIST CSRC — NIST CSRC (NISTIR 4734)
-> "A statement of objectives, rules, practices or regulations governing the activities of people within a certain context."
+> A statement of objectives, rules, practices or regulations governing the activities of people within a certain context.
 > Link: https://csrc.nist.gov/glossary/term/policy
 
 ### IETF RFC 4949 — IETF RFC 4949
@@ -69,6 +58,3 @@ sources:
 > - "Procedures" define how a system is operated, and relate closely to issues of what technology is used, who the operators are, and how the system is deployed physically. Procedures define both normal and abnormal operating circumstances.
 > - For every control defined by a practice statement, there should be corresponding procedures to implement the control and provide ongoing measurement of the control parameters. Conversely, procedures require management practices to insure consistent and correct operational behavior.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [security-policy](security-policy.md)

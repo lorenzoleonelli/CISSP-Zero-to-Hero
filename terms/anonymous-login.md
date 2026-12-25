@@ -1,36 +1,28 @@
 ---
 term: anonymous login
 slug: anonymous-login
-manual_locked: false
 summary: An access control feature (actually, an access control vulnerability) in
   many Internet hosts that enables users to gain access to general-purpose or public
   services and resources of a host (such as allowing any user to transfer data using
   FTP) without having a pre-established, identity-specific account (i.e., user…
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- anonymity
-- ac
-- vulnerability
-- identity
+- access-control
 - file-transfer-protocol-ftp
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> An access control feature (actually, an access control vulnerability) in many Internet hosts that enables users to gain access to general-purpose or public services and resources of a host (such as allowing any user to transfer data using FTP) without having a pre-established, identity-specific account (i.e., user name and password). (See: anonymity.)
+### IETF RFC 4949 — IETF RFC 4949
+> (I) An access control feature (actually, an access control vulnerability) in many Internet hosts that enables users to gain access to general-purpose or public services and resources of a host (such as allowing any user to transfer data using FTP) without having a pre-established, identity-specific account (i.e., user name and password). (See: anonymity.)
 >
 > Tutorial: This feature exposes a system to more threats than when all the users are known, pre-registered entities that are individually accountable for their actions. A user logs in using a special, publicly known user name (e.g., "anonymous", "guest", or "ftp"). To use the public login name, the user is not required to know a secret password and may not be required to input anything at all except the name. In other cases, to complete the normal sequence of steps in a login protocol, the system may require the user to input a matching, publicly known password (such as "anonymous") or may ask the user for an e-mail address or some other arbitrary character string.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [anonymity](anonymity.md)
-- [ac](ac.md)
-- [vulnerability](vulnerability.md)
-- [identity](identity.md)
+- [access-control](access-control.md)
 - [file-transfer-protocol-ftp](file-transfer-protocol-ftp.md)

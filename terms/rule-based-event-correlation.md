@@ -1,15 +1,13 @@
 ---
 term: Rule-Based Event Correlation
 slug: rule-based-event-correlation
-manual_locked: false
 summary: Correlating events by matching multiple log entries from a single source
   or multiple sources based on logged values, such as timestamps, IP addresses, and
   event types.
 summary_source: NIST CSRC (NIST SP 800-92)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-92)
@@ -17,5 +15,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-92)
-> "Correlating events by matching multiple log entries from a single source or multiple sources based on logged values, such as timestamps, IP addresses, and event types."
+> Correlating events by matching multiple log entries from a single source or multiple sources based on logged values, such as timestamps, IP addresses, and event types.
 > Link: https://csrc.nist.gov/glossary/term/rule_based_event_correlation

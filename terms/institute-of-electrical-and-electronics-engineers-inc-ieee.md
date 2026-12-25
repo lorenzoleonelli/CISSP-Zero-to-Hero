@@ -1,30 +1,23 @@
 ---
-term: Institute of Electrical and Electronics Engineers, Inc. (IEEE)
+term: Institute of Electrical and Electronics Engineers, Inc.
 slug: institute-of-electrical-and-electronics-engineers-inc-ieee
-manual_locked: false
 summary: The IEEE is a not-for-profit association of approximately 300,000 individual
   members in 150 countries.
-summary_source: IETF RFC 4949 (Normative / Defined term)
+summary_source: IETF RFC 4949
 aliases:
-- Institute of Electrical and Electronics Engineers, Inc.
 - IEEE
 related_terms:
-- sils
-- association
 - institute-of-electrical-and-electronics-engineers-ieee
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "The IEEE is a not-for-profit association of approximately 300,000 individual members in 150 countries. The IEEE produces nearly one third of the world's published literature in electrical engineering, computers, and control technology; holds hundreds of major, annual conferences; and maintains more than 800 active standards, with many more under development. (See: SILS.)"
+### IETF RFC 4949 — IETF RFC 4949
+> (N) The IEEE is a not-for-profit association of approximately 300,000 individual members in 150 countries. The IEEE produces nearly one third of the world's published literature in electrical engineering, computers, and control technology; holds hundreds of major, annual conferences; and maintains more than 800 active standards, with many more under development. (See: SILS.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [sils](sils.md)
-- [association](association.md)
 - [institute-of-electrical-and-electronics-engineers-ieee](institute-of-electrical-and-electronics-engineers-ieee.md)

@@ -1,18 +1,12 @@
 ---
 term: handle
 slug: handle
-manual_locked: false
-summary: '/verb/ Perform processing operations on data, such as receive and transmit,
-  collect and disseminate, create and delete, store and retrieve, read and write,
-  and compare. (See: access.) 2. (I) /noun/ An online pseudonym, particularly one
-  used by a cracker; derived from citizens'' band radio culture.'
+summary: Perform processing operations on data, such as receive and transmit, collect
+  and disseminate, create and delete, store and retrieve, read and write, and compare.
 summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- access
-- cracker
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -24,7 +18,3 @@ sources:
 >
 > 2. (I) /noun/ An online pseudonym, particularly one used by a cracker; derived from citizens' band radio culture.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [access](access.md)
-- [cracker](cracker.md)

@@ -1,31 +1,24 @@
 ---
 term: American National Standards Institute (ANSI)
 slug: american-national-standards-institute-ansi
-manual_locked: false
 summary: 'A private, not-for-profit association that administers U.S. private-sector
   voluntary standards. Tutorial: ANSI has approximately 1,000 member organizations,
   including equipment users, manufacturers, and others. These include commercial firms,
   governmental agencies, and other institutions and international entities.'
-summary_source: IETF RFC 4949 (Normative / Defined term)
+summary_source: IETF RFC 4949
 aliases:
-- American National Standards Institute
 - ANSI
-related_terms:
-- association
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- American National Standard Institute
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> A private, not-for-profit association that administers U.S. private-sector voluntary standards.
+### IETF RFC 4949 — IETF RFC 4949
+> (N) A private, not-for-profit association that administers U.S. private-sector voluntary standards.
 >
 > Tutorial: ANSI has approximately 1,000 member organizations, including equipment users, manufacturers, and others. These include commercial firms, governmental agencies, and other institutions and international entities.
 >
@@ -36,10 +29,3 @@ sources:
 > - Accredited Standards Committee X9: Develops, establishes, maintains, and promotes standards for the financial services industry. Example: [A9009].
 > - Alliance for Telecommunications Industry Solutions (ATIS): Develops standards, specifications, guidelines, requirements, technical reports, industry processes, and verification tests for interoperability and reliability of telecommunications networks, equipment, and software. Example: [A1523].
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "See: American National Standards Institute."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [association](association.md)

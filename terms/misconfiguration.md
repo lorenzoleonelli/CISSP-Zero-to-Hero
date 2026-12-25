@@ -1,17 +1,13 @@
 ---
 term: misconfiguration
 slug: misconfiguration
-manual_locked: false
 summary: An incorrect or subobtimal configuration of an information system or system
   component that may lead to vulnerabilities.
 summary_source: NIST CSRC (NIST SP 800-128)
 aliases: []
 related_terms:
 - information-system
-- sc
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-128)
@@ -25,11 +21,11 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-128)
-> "An incorrect or subobtimal configuration of an information system or system component that may lead to vulnerabilities."
+> An incorrect or subobtimal configuration of an information system or system component that may lead to vulnerabilities.
 > Link: https://csrc.nist.gov/glossary/term/misconfiguration
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-128)
-> "An incorrect or suboptimal configuration of an information system or system component that may lead to vulnerabilities."
+> An incorrect or suboptimal configuration of an information system or system component that may lead to vulnerabilities.
 > Link: https://csrc.nist.gov/glossary/term/misconfiguration
 
 ### NIST CSRC — NIST CSRC (NISTIR 7511 Rev. 4)
@@ -39,4 +35,3 @@ sources:
 
 ## Related Terms
 - [information-system](information-system.md)
-- [sc](sc.md)

@@ -1,18 +1,12 @@
 ---
 term: certificate management
 slug: certificate-management
-manual_locked: false
 summary: Process whereby certificates (as defined above) are generated, stored, protected,
   transferred, loaded, used, and destroyed.
 summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
-related_terms:
-- key-management
-- security-architecture
-- token-management
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
@@ -20,36 +14,24 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16D)
   url: https://csrc.nist.gov/glossary/term/certificate_management
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 1800-16C)
-  url: https://csrc.nist.gov/glossary/term/certificate_management
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "Process whereby certificates (as defined above) are generated, stored, protected, transferred, loaded, used, and destroyed."
+> Process whereby certificates (as defined above) are generated, stored, protected, transferred, loaded, used, and destroyed.
 > Link: https://csrc.nist.gov/glossary/term/certificate_management
 
 ### NIST CSRC — NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16D)
-> "Process whereby certificates (as defined above) are generated, stored, protected, transferred, loaded, used, and destroyed. (In the context of this practice guide, it also includes inventory, monitoring, enrolling, installing, and revoking.)"
+> Process whereby certificates (as defined above) are generated, stored, protected, transferred, loaded, used, and destroyed. (In the context of this practice guide, it also includes inventory, monitoring, enrolling, installing, and revoking.)
 > Link: https://csrc.nist.gov/glossary/term/certificate_management
 
-### NIST CSRC — NIST CSRC (NIST SP 1800-16C)
-> "Process whereby certificates (as defined above) are generated, stored, protected, transferred, loaded, used, and destroyed. (In the context of this practice guide, it also includes inventory, monitoring, enrolling, installing, and revoking)."
-> Link: https://csrc.nist.gov/glossary/term/certificate_management
-
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> The functions that a CA may perform during the lifecycle of a digital certificate, including the following:
+### IETF RFC 4949 — IETF RFC 4949
+> (I) The functions that a CA may perform during the lifecycle of a digital certificate, including the following:
 > - Acquire and verify data items to bind into the certificate.
 > - Encode and sign the certificate.
 > - Store the certificate in a directory or repository.
 > - Renew, rekey, and update the certificate.
 > - Revoke the certificate and issue a CRL. (See: archive management, certificate management, key management, security architecture, token management.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [key-management](key-management.md)
-- [security-architecture](security-architecture.md)
-- [token-management](token-management.md)

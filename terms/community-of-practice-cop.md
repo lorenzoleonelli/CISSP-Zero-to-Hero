@@ -1,17 +1,13 @@
 ---
-term: Community of Practice (COP)
+term: Community of Practice
 slug: community-of-practice-cop
-manual_locked: false
 summary: A group of people who share a common concern, passion, or profession, and
   who interact regularly to learn from each other and improve how they do it.
 summary_source: CISA Glossary
 aliases:
-- Community of Practice
 - COP
-related_terms:
-- backup-system
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -19,8 +15,5 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "A group of people who share a common concern, passion, or profession, and who interact regularly to learn from each other and improve how they do it."
+> A group of people who share a common concern, passion, or profession, and who interact regularly to learn from each other and improve how they do it.
 > Link: https://www.cisa.gov/
-
-## Related Terms
-- [backup-system](backup-system.md)

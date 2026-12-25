@@ -1,14 +1,12 @@
 ---
 term: Asymmetric Warfare
 slug: asymmetric-warfare
-manual_locked: false
 summary: Asymmetric warfare is the fact that a small investment, properly leveraged,
   can yield incredible results.
 summary_source: SANS Glossary
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -16,5 +14,5 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "Asymmetric warfare is the fact that a small investment, properly leveraged, can yield incredible results."
+> Asymmetric warfare is the fact that a small investment, properly leveraged, can yield incredible results.
 > Link: https://www.sans.org/security-resources/glossary-of-terms

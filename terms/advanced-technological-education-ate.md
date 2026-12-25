@@ -1,18 +1,15 @@
 ---
 term: Advanced Technological Education (ATE)
 slug: advanced-technological-education-ate
-manual_locked: false
 summary: The National Science Foundation's (NSF) Advanced Technological Education
   (ATE) program funds partnerships between two-year colleges, industry, and secondary
   schools to train technicians for high-tech fields.
 summary_source: CISA Glossary
 aliases:
-- Advanced Technological Education
 - ATE
 related_terms:
 - national-science-foundation-nsf
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -20,7 +17,7 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "The National Science Foundation's (NSF) Advanced Technological Education (ATE) program funds partnerships between two-year colleges, industry, and secondary schools to train technicians for high-tech fields. ATE supports curriculum development, faculty professional development, and career pathways in STEM, aiming to improve technician education and meet workforce needs in advanced technology areas"
+> The National Science Foundation's (NSF) Advanced Technological Education (ATE) program funds partnerships between two-year colleges, industry, and secondary schools to train technicians for high-tech fields. ATE supports curriculum development, faculty professional development, and career pathways in STEM, aiming to improve technician education and meet workforce needs in advanced technology areas
 > Link: https://www.cisa.gov/
 
 ## Related Terms

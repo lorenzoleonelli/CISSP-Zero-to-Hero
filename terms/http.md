@@ -1,14 +1,8 @@
 ---
 term: HTTP
 slug: http
-manual_locked: false
 redirect_to: hypertext-transfer-protocol-http
-summary: The protocol in the Internet Protocol (IP) family used to transport hypertext
-  documents across an internet.
-summary_source: SANS Glossary
-aliases: []
-related_terms:
-- hypertext-transfer-protocol-http
+summary: A standard method for communication between clients and Web servers.
 review_status: redirect
 ---
 

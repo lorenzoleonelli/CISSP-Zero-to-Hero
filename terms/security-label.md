@@ -1,27 +1,21 @@
 ---
 term: security label
 slug: security-label
-manual_locked: false
-summary: 'An item of meta-data that designates the value of one or more security-relevant
-  attributes (e.g., security level) of a system resource. (See: [R1457].'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary: An item of meta-data that designates the value of one or more security-relevant
+  attributes (e.g., security level) of a system resource.
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- security-marking
-- for-official-use-only-fouo
-- meta-data
 - security-level
-- system-resource
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> An item of meta-data that designates the value of one or more security-relevant attributes (e.g., security level) of a system resource. (See: [R1457]. Compare: security marking.)
+### IETF RFC 4949 — IETF RFC 4949
+> (I) An item of meta-data that designates the value of one or more security-relevant attributes (e.g., security level) of a system resource. (See: [R1457]. Compare: security marking.)
 >
 > Deprecated usage: To avoid confusion, IDOCs SHOULD NOT use "security label" for "security marking", or vice versa, even though that is commonly done (including in some national and international standards that should know better).
 >
@@ -33,8 +27,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [security-marking](security-marking.md)
-- [for-official-use-only-fouo](for-official-use-only-fouo.md)
-- [meta-data](meta-data.md)
 - [security-level](security-level.md)
-- [system-resource](system-resource.md)

@@ -1,38 +1,27 @@
 ---
 term: merchant certification authority (MCA)
 slug: merchant-certification-authority-mca
-manual_locked: false
-summary: /SET/ A CA that issues digital certificates to merchants and is operated
-  on behalf of a payment card brand, an acquirer, or another party according to brand
-  rules. Acquirers verify and approve requests for merchant certificates prior to
-  issuance by the MCA.
-summary_source: IETF RFC 4949 (Other / Non-security term)
+summary: A CA that issues digital certificates to merchants and is operated on behalf
+  of a payment card brand, an acquirer, or another party according to brand rules.
+  Acquirers verify and approve requests for merchant certificates prior to issuance
+  by the MCA.
+summary_source: IETF RFC 4949
 aliases:
-- merchant certification authority
 - MCA
 related_terms:
-- payment-card
-- acquirer
-- verify
-- merchant
-- fortezza-trademark
-- mca
-review_status: sourced_draft
-review_reasons: []
+- certificate-authority-ca
+- digital-certificate
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Other / Non-security term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> "/SET/ A CA that issues digital certificates to merchants and is operated on behalf of a payment card brand, an acquirer, or another party according to brand rules. Acquirers verify and approve requests for merchant certificates prior to issuance by the MCA. An MCA does not issue a CRL, but does distribute CRLs issued by root CAs, brand CAs, geopolitical CAs, and payment gateway CAs. [SET2]"
+### IETF RFC 4949 — IETF RFC 4949
+> (O) /SET/ A CA that issues digital certificates to merchants and is operated on behalf of a payment card brand, an acquirer, or another party according to brand rules. Acquirers verify and approve requests for merchant certificates prior to issuance by the MCA. An MCA does not issue a CRL, but does distribute CRLs issued by root CAs, brand CAs, geopolitical CAs, and payment gateway CAs. [SET2]
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [payment-card](payment-card.md)
-- [acquirer](acquirer.md)
-- [verify](verify.md)
-- [merchant](merchant.md)
-- [fortezza-trademark](fortezza-trademark.md)
-- [mca](mca.md)
+- [certificate-authority-ca](certificate-authority-ca.md)
+- [digital-certificate](digital-certificate.md)

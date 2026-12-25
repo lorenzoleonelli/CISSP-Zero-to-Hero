@@ -1,24 +1,16 @@
 ---
-term: Derived Personal Identity Verification (PIV)
+term: Derived Personal Identity Verification
 slug: derived-personal-identity-verification-piv
-manual_locked: false
 summary: A credential issued based on proof of possession and control of the PIV Card,
   so as not to duplicate the identity proofing process as defined in [SP 800-63-2].
   A Derived PIV Credential token is a hardware or software-based token that contains
   the Derived PIV Credential.
 summary_source: NIST CSRC (NIST SP 1800-21C)
 aliases:
-- Derived Personal Identity Verification
 - PIV
 related_terms:
-- credential
-- pop
-- piv-card
-- identity-proofing
-- derived-piv-credential
-- hardware
-review_status: sourced_draft
-review_reasons: []
+- possession
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 1800-21C)
@@ -26,13 +18,8 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 1800-21C)
-> "A credential issued based on proof of possession and control of the PIV Card, so as not to duplicate the identity proofing process as defined in [SP 800-63-2]. A Derived PIV Credential token is a hardware or software-based token that contains the Derived PIV Credential."
+> A credential issued based on proof of possession and control of the PIV Card, so as not to duplicate the identity proofing process as defined in [SP 800-63-2]. A Derived PIV Credential token is a hardware or software-based token that contains the Derived PIV Credential.
 > Link: https://csrc.nist.gov/glossary/term/derived_personal_identity_verification
 
 ## Related Terms
-- [credential](credential.md)
-- [pop](pop.md)
-- [piv-card](piv-card.md)
-- [identity-proofing](identity-proofing.md)
-- [derived-piv-credential](derived-piv-credential.md)
-- [hardware](hardware.md)
+- [possession](possession.md)

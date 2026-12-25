@@ -1,25 +1,13 @@
 ---
 term: traffic-flow confidentiality (TFC)
 slug: traffic-flow-confidentiality-tfc
-manual_locked: false
-summary: 'A data confidentiality service to protect against traffic analysis. (See:
-  communications cover.) 2. (O) "A confidentiality service to protect against traffic
-  analysis." [I7498-2] Tutorial: Confidentiality concerns involve both direct and
-  indirect disclosure of data, and the latter includes traffic analysis.'
+summary: A data confidentiality service to protect against traffic analysis.
 summary_source: IETF RFC 4949
 aliases:
-- traffic-flow confidentiality
 - TFC
 related_terms:
-- communications-cover
-- onion-routing
-- selective-field-confidentiality
-- data-confidentiality-service
-- ta
-- confidentiality
-- disclosure
-review_status: sourced_draft
-review_reasons: []
+- data-confidentiality
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -43,10 +31,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [communications-cover](communications-cover.md)
-- [onion-routing](onion-routing.md)
-- [selective-field-confidentiality](selective-field-confidentiality.md)
-- [data-confidentiality-service](data-confidentiality-service.md)
-- [ta](ta.md)
-- [confidentiality](confidentiality.md)
-- [disclosure](disclosure.md)
+- [data-confidentiality](data-confidentiality.md)

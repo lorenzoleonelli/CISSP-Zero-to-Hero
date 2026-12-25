@@ -1,22 +1,16 @@
 ---
 term: Ransomware as a Service (RaaS)
 slug: ransomware-as-a-service-raas
-manual_locked: false
 summary: A cybercrime business model in which ransomware developers sell ransomware
   code or malware to other hackers, called "affiliates", who then use the code to
   initiate their own ransomware attacks.
 summary_source: CISA Glossary
 aliases:
-- Ransomware as a Service
 - RaaS
-- Ransomware-as-a-Service (RaaS)
-- Ransomware-as-a-Service
 related_terms:
 - ransomware
 - malware
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -27,11 +21,11 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "A cybercrime business model in which ransomware developers sell ransomware code or malware to other hackers, called "affiliates", who then use the code to initiate their own ransomware attacks."
+> A cybercrime business model in which ransomware developers sell ransomware code or malware to other hackers, called "affiliates", who then use the code to initiate their own ransomware attacks.
 > Link: https://www.cisa.gov/
 
 ### Huntress — Huntress Cybersecurity 101
-> "Ransomware-as-a-Service (RaaS) is a cybercrime business model in which ransomware developers create and lease malware to affiliates, who use it to launch attacks in exchange for a subscription fee or a share of ransom payments. By providing ready-to-use tools, infrastructure, and support, RaaS lowers the barrier to entry for attackers and enables the rapid spread of ransomware campaigns."
+> Ransomware-as-a-Service (RaaS) is a cybercrime business model in which ransomware developers create and lease malware to affiliates, who use it to launch attacks in exchange for a subscription fee or a share of ransom payments. By providing ready-to-use tools, infrastructure, and support, RaaS lowers the barrier to entry for attackers and enables the rapid spread of ransomware campaigns.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms

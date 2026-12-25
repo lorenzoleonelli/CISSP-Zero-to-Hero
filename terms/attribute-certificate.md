@@ -1,21 +1,15 @@
 ---
 term: attribute certificate
 slug: attribute-certificate
-manual_locked: false
-summary: 'A digital certificate that binds a set of descriptive data items, other
-  than a public key, either directly to a subject name or to the identifier of another
-  certificate that is a public-key certificate. (See: capability token.) 2.'
+summary: A digital certificate that binds a set of descriptive data items, other than
+  a public key, either directly to a subject name or to the identifier of another
+  certificate that is a public-key certificate.
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- capability-token
 - digital-certificate
 - public-key
-- subject
-- identifier
-- certificate
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -35,9 +29,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [capability-token](capability-token.md)
 - [digital-certificate](digital-certificate.md)
 - [public-key](public-key.md)
-- [subject](subject.md)
-- [identifier](identifier.md)
-- [certificate](certificate.md)

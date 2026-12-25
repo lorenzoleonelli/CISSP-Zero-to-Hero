@@ -1,15 +1,13 @@
 ---
 term: <em>fn</em>
 slug: em-fn-em
-manual_locked: false
 summary: The sum of the log2 distances between matching L-bit templates, i.e., the
   sum of the number of digits in the distance between L-bit templates. See Sections
   2.9 and 3.9.
 summary_source: NIST CSRC (NIST SP 800-22 Rev. 1a)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-22 Rev. 1a)
@@ -17,5 +15,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
-> "The sum of the log2 distances between matching L-bit templates, i.e., the sum of the number of digits in the distance between L-bit templates. See Sections 2.9 and 3.9."
+> The sum of the log2 distances between matching L-bit templates, i.e., the sum of the number of digits in the distance between L-bit templates. See Sections 2.9 and 3.9.
 > Link: https://csrc.nist.gov/glossary/term/f_n

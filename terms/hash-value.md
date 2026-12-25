@@ -1,47 +1,57 @@
 ---
-term: Hash Value
+term: Hash value
 slug: hash-value
-manual_locked: false
-summary: A numeric value resulting from applying a mathematical algorithm against
-  a set of data such as a file.
-summary_source: CISA Glossary
+summary: The result of applying a hash function to data.
+summary_source: NIST CSRC (NIST SP 800-102)
 aliases: []
 related_terms:
-- hash-code
-- hash-result
-- message-digest
-- algorithm
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- hash-function
+review_status: sourced
 sources:
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Deprecated usage)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: Huntress
-  ref: Huntress Cybersecurity 101
-  url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-102)
+  url: https://csrc.nist.gov/glossary/term/hash_digest
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-106)
+  url: https://csrc.nist.gov/glossary/term/hash_digest
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
+  url: https://csrc.nist.gov/glossary/term/hash_digest
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 5, NIST
+    SP 800-57 Part 1 Rev. 3)
+  url: https://csrc.nist.gov/glossary/term/hash_digest
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-175B Rev. 1)
+  url: https://csrc.nist.gov/glossary/term/hash_digest
+- name: NIST CSRC
+  ref: NIST CSRC (NISTIR 8011 Vol. 3)
+  url: https://csrc.nist.gov/glossary/term/hash_output
 ---
 
-### CISA — CISA Glossary
-> "A numeric value resulting from applying a mathematical algorithm against a set of data such as a file."
-> Link: https://www.cisa.gov/
+### NIST CSRC — NIST CSRC (NIST SP 800-102)
+> The result of applying a hash function to data.
+> Link: https://csrc.nist.gov/glossary/term/hash_digest
 
-### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
-> Synonym for "hash result".
->
-> Deprecated Term: IDOCs SHOULD NOT use this term for the output of a hash function; the term could easily be confused with "hashed value", which means the input to a hash function. (See: hash code, hash result, message digest.)
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
+### NIST CSRC — NIST CSRC (NIST SP 800-106)
+> The result of applying a cryptographic hash function to data (e.g., a message). Also known as a “message digest”.
+> Link: https://csrc.nist.gov/glossary/term/hash_digest
 
-### Huntress — Huntress Cybersecurity 101
-> "You’ve heard cybersecurity pros toss around terms like encryption, authentication, and hash values, but what exactly does a hash value do (and why should you care)? Here’s the short answer: it’s the digital fingerprint for your data."
-> Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
+### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
+> The fixed-length bit string produced by a hash function.
+> Link: https://csrc.nist.gov/glossary/term/hash_digest
+
+### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 5, NIST SP 800-57 Part 1 Rev. 3)
+> The result of applying a hash function to information.
+> Link: https://csrc.nist.gov/glossary/term/hash_digest
+
+### NIST CSRC — NIST CSRC (NIST SP 800-175B Rev. 1)
+> The result of applying a hash function to information; also called a message digest.
+> Link: https://csrc.nist.gov/glossary/term/hash_digest
+
+### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 3)
+> The result of applying a hash function to a message
+> Link: https://csrc.nist.gov/glossary/term/hash_output
 
 ## Related Terms
-- [hash-code](hash-code.md)
-- [hash-result](hash-result.md)
-- [message-digest](message-digest.md)
-- [algorithm](algorithm.md)
+- [hash-function](hash-function.md)

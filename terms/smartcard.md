@@ -1,20 +1,10 @@
 ---
 term: Smartcard
 slug: smartcard
-manual_locked: false
-summary: A smartcard is an electronic badge that includes a magnetic strip or chip
-  that can record and replay a set key.
-summary_source: SANS Glossary
-aliases: []
-related_terms: []
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: SANS
-  ref: SANS Glossary
-  url: https://www.sans.org/security-resources/glossary-of-terms
+redirect_to: smart-card
+summary: A credit card-sized card with embedded integrated circuits that can store,
+  process, and communicate information.
+review_status: redirect
 ---
 
-### SANS — SANS Glossary
-> "A smartcard is an electronic badge that includes a magnetic strip or chip that can record and replay a set key."
-> Link: https://www.sans.org/security-resources/glossary-of-terms
+This term is covered in [smart card](smart-card.md).

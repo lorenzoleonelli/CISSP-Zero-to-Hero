@@ -1,19 +1,17 @@
 ---
 term: Antivirus (AV)
 slug: antivirus-av
-manual_locked: false
 summary: Antivirus is a type of software that is designed to prevent, search for,
   detect and remove viruses and other malware from a computer. AV software is typically
   installed on the endpoint to block malicious software from infecting the machine,
   mobile device or network.
 summary_source: Huntress Cybersecurity 101
 aliases:
-- Antivirus
 - AV
+- Anti-Virus
 related_terms:
 - malware
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -21,7 +19,7 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "Antivirus is a type of software that is designed to prevent, search for, detect and remove viruses and other malware from a computer. AV software is typically installed on the endpoint to block malicious software from infecting the machine, mobile device or network. It works by scanning a file, program or application and comparing a specific set of code with information stored in its database. If the software finds code that is identical or similar to a piece of known malware in the database, that code is deemed malicious and is quarantined or removed."
+> Antivirus is a type of software that is designed to prevent, search for, detect and remove viruses and other malware from a computer. AV software is typically installed on the endpoint to block malicious software from infecting the machine, mobile device or network. It works by scanning a file, program or application and comparing a specific set of code with information stored in its database. If the software finds code that is identical or similar to a piece of known malware in the database, that code is deemed malicious and is quarantined or removed.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms

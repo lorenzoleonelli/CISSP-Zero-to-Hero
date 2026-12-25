@@ -1,25 +1,13 @@
 ---
 term: IP Security Protocol (IPsec)
 slug: ip-security-protocol-ipsec
-manual_locked: false
-summary: '1a. (I) The name of the IETF working group that is specifying an architecture
-  [R2401, R4301] and set of protocols to provide security services for IP traffic.
-  (See: AH, ESP, IKE, SAD, SPD. Compare: IPSO.) 1b.'
+summary: The name of the IETF working group that is specifying an architecture [R2401,
+  R4301] and set of protocols to provide security services for IP traffic.
 summary_source: IETF RFC 4949
-aliases:
-- IP Security Protocol
-- IPsec
+aliases: []
 related_terms:
-- authentication-header-ah
-- encapsulating-security-payload-esp
-- internet-key-exchange-ike
-- security-association-database-sad
-- security-policy-database-spd
-- internet-protocol-security-option-ipso
-- transport-mode
-- tunnel-mode
-review_status: sourced_draft
-review_reasons: []
+- internet-engineering-task-force-ietf
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -39,11 +27,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [authentication-header-ah](authentication-header-ah.md)
-- [encapsulating-security-payload-esp](encapsulating-security-payload-esp.md)
-- [internet-key-exchange-ike](internet-key-exchange-ike.md)
-- [security-association-database-sad](security-association-database-sad.md)
-- [security-policy-database-spd](security-policy-database-spd.md)
-- [internet-protocol-security-option-ipso](internet-protocol-security-option-ipso.md)
-- [transport-mode](transport-mode.md)
-- [tunnel-mode](tunnel-mode.md)
+- [internet-engineering-task-force-ietf](internet-engineering-task-force-ietf.md)

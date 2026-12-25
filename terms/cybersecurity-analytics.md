@@ -1,15 +1,13 @@
 ---
 term: Cybersecurity Analytics
 slug: cybersecurity-analytics
-manual_locked: false
 summary: Cybersecurity analytics is the practice of collecting and studying data from
   across a network, devices, and applications to find signs of an attack before it
   causes damage.
 summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -17,5 +15,5 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "Cybersecurity analytics is the practice of collecting and studying data from across a network, devices, and applications to find signs of an attack before it causes damage. It uses behavioral baselines and machine learning to surface activity that rule-based defenses miss, turning a high volume of logs into a short, prioritized list worth investigating."
+> Cybersecurity analytics is the practice of collecting and studying data from across a network, devices, and applications to find signs of an attack before it causes damage. It uses behavioral baselines and machine learning to surface activity that rule-based defenses miss, turning a high volume of logs into a short, prioritized list worth investigating.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101

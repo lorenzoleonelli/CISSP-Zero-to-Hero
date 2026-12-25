@@ -1,16 +1,13 @@
 ---
 term: wander
 slug: wander
-manual_locked: false
 summary: The long-term variations—random walk frequency noise—of the significant instants
   of a digital signal from their ideal position in time (where long-term implies that
   these variations are of frequency less than 10 Hz).
 summary_source: NIST CSRC (NISTIR 8323, NIST IR 8323r1)
 aliases: []
-related_terms:
-- random
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8323, NIST IR 8323r1)
@@ -18,8 +15,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 8323, NIST IR 8323r1)
-> "The long-term variations—random walk frequency noise—of the significant instants of a digital signal from their ideal position in time (where long-term implies that these variations are of frequency less than 10 Hz)."
+> The long-term variations—random walk frequency noise—of the significant instants of a digital signal from their ideal position in time (where long-term implies that these variations are of frequency less than 10 Hz).
 > Link: https://csrc.nist.gov/glossary/term/wander
-
-## Related Terms
-- [random](random.md)

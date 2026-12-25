@@ -1,23 +1,17 @@
 ---
 term: traffic-flow analysis
 slug: traffic-flow-analysis
-manual_locked: false
 summary: Synonym for "traffic analysis".
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- ta
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "Synonym for "traffic analysis"."
+### IETF RFC 4949 — IETF RFC 4949
+> (I) Synonym for "traffic analysis".
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [ta](ta.md)

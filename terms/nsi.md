@@ -1,33 +1,12 @@
 ---
 term: NSI
 slug: nsi
-manual_locked: false
-summary: Information that has been determined pursuant to Executive Order 12958 as
-  amended by Executive Order 13292, or any predecessor order, or by the Atomic Energy
-  Act of 1954, as amended, to require protection against unauthorized disclosure and
-  is marked to indicate its classified status.
-summary_source: NIST CSRC (NIST SP 800-18 Rev. 1, NIST SP 800-60 Vol. 1 Rev. 1, NIST
-  SP 800-60 Vol. 2 Rev. 1, NIST SP 800-53A Rev. 4)
-aliases:
-- National Security Information
-related_terms:
-- executive-order
-- unauthorized-disclosure
-- classified
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-18 Rev. 1, NIST SP 800-60 Vol. 1 Rev. 1, NIST SP 800-60
-    Vol. 2 Rev. 1, NIST SP 800-53A Rev. 4)
-  url: https://csrc.nist.gov/glossary/term/nsi
+redirect_to: national-security-information
+summary: Information that Executive Order 13526, "Classified National Security Information,"
+  December 29, 2009 (3 CFR, 2010 Comp., p. 298), or any predecessor or successor order,
+  or the Atomic Energy Act of 1954, as amended, requires agencies to mark with classified
+  markings and protect against unauthorized disclosure.
+review_status: redirect
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-18 Rev. 1, NIST SP 800-60 Vol. 1 Rev. 1, NIST SP 800-60 Vol. 2 Rev. 1, NIST SP 800-53A Rev. 4)
-> "Information that has been determined pursuant to Executive Order 12958 as amended by Executive Order 13292, or any predecessor order, or by the Atomic Energy Act of 1954, as amended, to require protection against unauthorized disclosure and is marked to indicate its classified status."
-> Link: https://csrc.nist.gov/glossary/term/nsi
-
-## Related Terms
-- [executive-order](executive-order.md)
-- [unauthorized-disclosure](unauthorized-disclosure.md)
-- [classified](classified.md)
+This term is covered in [National Security Information (NSI)](national-security-information.md).

@@ -1,7 +1,6 @@
 ---
 term: service of common concern
 slug: service-of-common-concern
-manual_locked: false
 summary: A service deemed to be more efficiently or effectively accomplished in a
   consolidated manner that is developed and maintained on behalf of the Intelligence
   Community by one or more Intelligence Community elements designated by the Director
@@ -10,8 +9,7 @@ summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases: []
 related_terms:
 - intelligence-community-ic
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2022)
@@ -19,7 +17,7 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
-> "A service deemed to be more efficiently or effectively accomplished in a consolidated manner that is developed and maintained on behalf of the Intelligence Community by one or more Intelligence Community elements designated by the Director of National Intelligence, in consultation with affected heads of departments or Intelligence Community elements."
+> A service deemed to be more efficiently or effectively accomplished in a consolidated manner that is developed and maintained on behalf of the Intelligence Community by one or more Intelligence Community elements designated by the Director of National Intelligence, in consultation with affected heads of departments or Intelligence Community elements.
 > Link: https://csrc.nist.gov/glossary/term/service_of_common_concern
 
 ## Related Terms

@@ -1,16 +1,13 @@
 ---
 term: Major Revision
 slug: major-revision
-manual_locked: false
 summary: Any increase in the version of an SCAP component’s specification or SCAP
   related data set that involves substantive changes that will break backwards compatibility
   with previous releases.
 summary_source: NIST CSRC (NISTIR 7511 Rev. 4)
 aliases: []
-related_terms:
-- scap-component
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 7511 Rev. 4)
@@ -18,8 +15,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 7511 Rev. 4)
-> "Any increase in the version of an SCAP component’s specification or SCAP related data set that involves substantive changes that will break backwards compatibility with previous releases."
+> Any increase in the version of an SCAP component’s specification or SCAP related data set that involves substantive changes that will break backwards compatibility with previous releases.
 > Link: https://csrc.nist.gov/glossary/term/major_revision
-
-## Related Terms
-- [scap-component](scap-component.md)

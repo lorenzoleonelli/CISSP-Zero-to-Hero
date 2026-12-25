@@ -1,18 +1,12 @@
 ---
 term: bulk encryption
 slug: bulk-encryption
-manual_locked: false
 summary: Simultaneous encryption of all channels of a multi-channel telecommunications
   link.
 summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
-related_terms:
-- channel
-- bulk-keying-material
-- encryption
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
@@ -23,7 +17,7 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "Simultaneous encryption of all channels of a multi-channel telecommunications link."
+> Simultaneous encryption of all channels of a multi-channel telecommunications link.
 > Link: https://csrc.nist.gov/glossary/term/bulk_encryption
 
 ### IETF RFC 4949 — IETF RFC 4949
@@ -33,8 +27,3 @@ sources:
 >
 > Usage: The use of "simultaneous" in definition 2 could be interpreted to mean that multiple channels are encrypted separately but at the same time. However, the common meaning of the term is that multiple data flows are combined into a single stream and then that stream is encrypted as a whole.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [channel](channel.md)
-- [bulk-keying-material](bulk-keying-material.md)
-- [encryption](encryption.md)

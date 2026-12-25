@@ -1,15 +1,13 @@
 ---
 term: Application Interface Capability
 slug: application-interface-capability
-manual_locked: false
 summary: The ability for other computing devices to communicate with an IoT device
   through an IoT device application.
 summary_source: NIST CSRC (NISTIR 8228)
 aliases: []
 related_terms:
-- iot-device
-review_status: sourced_draft
-review_reasons: []
+- internet-of-things-iot
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8228)
@@ -17,8 +15,8 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 8228)
-> "The ability for other computing devices to communicate with an IoT device through an IoT device application."
+> The ability for other computing devices to communicate with an IoT device through an IoT device application.
 > Link: https://csrc.nist.gov/glossary/term/application_interface_capability
 
 ## Related Terms
-- [iot-device](iot-device.md)
+- [internet-of-things-iot](internet-of-things-iot.md)

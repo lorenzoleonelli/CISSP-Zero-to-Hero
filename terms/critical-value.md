@@ -1,15 +1,13 @@
 ---
 term: Critical Value
 slug: critical-value
-manual_locked: false
 summary: The value that is exceeded by the test statistic with a small probability
   (significance level). A "look-up" or calculated value of a test statistic (i.e.,
   a test statistic value) that, by construction, has a small probability of
 summary_source: NIST CSRC (NIST SP 800-22 Rev. 1a)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-22 Rev. 1a)
@@ -17,5 +15,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
-> "The value that is exceeded by the test statistic with a small probability (significance level). A "look-up" or calculated value of a test statistic (i.e., a test statistic value) that, by construction, has a small probability of"
+> The value that is exceeded by the test statistic with a small probability (significance level). A "look-up" or calculated value of a test statistic (i.e., a test statistic value) that, by construction, has a small probability of
 > Link: https://csrc.nist.gov/glossary/term/critical_value

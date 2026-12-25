@@ -1,16 +1,13 @@
 ---
 term: Forensically Clean
 slug: forensically-clean
-manual_locked: false
 summary: Digital media that is completely wiped of all data, including nonessential
   and residual data, scanned for malware, and verified before use.
 summary_source: NIST CSRC (NIST SP 800-86)
 aliases: []
 related_terms:
-- digital-media
 - malware
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-86)
@@ -18,9 +15,8 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
-> "Digital media that is completely wiped of all data, including nonessential and residual data, scanned for malware, and verified before use."
+> Digital media that is completely wiped of all data, including nonessential and residual data, scanned for malware, and verified before use.
 > Link: https://csrc.nist.gov/glossary/term/forensically_clean
 
 ## Related Terms
-- [digital-media](digital-media.md)
 - [malware](malware.md)

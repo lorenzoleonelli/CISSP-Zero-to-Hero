@@ -1,18 +1,14 @@
 ---
 term: computerized telephone system (CTS)
 slug: computerized-telephone-system-cts
-manual_locked: false
 summary: A generic term used to describe any telephone system that uses centralized
   stored program computer technology to provide switched telephone networking features
   and/or VoIP services.
 summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases:
-- computerized telephone system
 - CTS
 related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2022)
@@ -23,9 +19,9 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
-> "A generic term used to describe any telephone system that uses centralized stored program computer technology to provide switched telephone networking features and/or VoIP services."
+> A generic term used to describe any telephone system that uses centralized stored program computer technology to provide switched telephone networking features and/or VoIP services.
 > Link: https://csrc.nist.gov/glossary/term/computerized_telephone_system
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
-> "A generic term used to describe any telephone system that uses centralized stored program computer technology to provide switched telephone networking features and services. CTSs are referred to commercially, by such terms, as: computerized private branch exchange (CPBX); private branch exchange (PBX); private automatic branch exchange (PABX); electronic private automatic branch exchange (EABX); computerized branch exchange (CBX); computerized key telephone systems (CKTS); hybrid key systems; business communications systems; and office communications systems."
+> A generic term used to describe any telephone system that uses centralized stored program computer technology to provide switched telephone networking features and services. CTSs are referred to commercially, by such terms, as: computerized private branch exchange (CPBX); private branch exchange (PBX); private automatic branch exchange (PABX); electronic private automatic branch exchange (EABX); computerized branch exchange (CBX); computerized key telephone systems (CKTS); hybrid key systems; business communications systems; and office communications systems.
 > Link: https://csrc.nist.gov/glossary/term/computerized_telephone_system

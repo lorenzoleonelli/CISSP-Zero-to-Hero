@@ -1,15 +1,13 @@
 ---
 term: Full node
 slug: full-node
-manual_locked: false
 summary: A blockchain node that stores the blockchain data, passes along the data
   to other nodes, and ensures that newly added blocks are valid and authentic.
 summary_source: NIST CSRC (NISTIR 8202)
 aliases: []
 related_terms:
 - blockchain
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8202)
@@ -17,7 +15,7 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
-> "A blockchain node that stores the blockchain data, passes along the data to other nodes, and ensures that newly added blocks are valid and authentic."
+> A blockchain node that stores the blockchain data, passes along the data to other nodes, and ensures that newly added blocks are valid and authentic.
 > Link: https://csrc.nist.gov/glossary/term/full_node
 
 ## Related Terms

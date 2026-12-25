@@ -1,21 +1,11 @@
 ---
 term: proxy
 slug: proxy
-manual_locked: false
-summary: A computer process that acts on behalf of a user or client. 2. (I) A computer
-  process -- often used as, or as part of, a firewall -- that relays application transactions
-  or a protocol between client and server computer systems, by appearing to the client
-  to be the server and appearing to the server to be the client.
+summary: A computer process that acts on behalf of a user or client.
 summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- socks
-- client
-- firewall
-- server
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -36,11 +26,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ### Huntress — Huntress Cybersecurity 101
-> "A system or router that acts as a middleman between a user and the internet."
+> A system or router that acts as a middleman between a user and the internet.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
-
-## Related Terms
-- [socks](socks.md)
-- [client](client.md)
-- [firewall](firewall.md)
-- [server](server.md)

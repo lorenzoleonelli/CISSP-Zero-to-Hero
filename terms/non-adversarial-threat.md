@@ -1,18 +1,12 @@
 ---
 term: non-adversarial threat
 slug: non-adversarial-threat
-manual_locked: false
 summary: A threat associated with accident or human error, structural failure, or
   environmental causes.
 summary_source: NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1)
 aliases: []
-related_terms:
-- threat
-- human-error
-- failure
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1)
@@ -23,14 +17,9 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1)
-> "A threat associated with accident or human error, structural failure, or environmental causes."
+> A threat associated with accident or human error, structural failure, or environmental causes.
 > Link: https://csrc.nist.gov/glossary/term/non_adversarial_threat
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 2)
-> "A threat associated with accident or human error, structural failure, or environmental causes. Note: See Appendix D of [SP 800-30]."
+> A threat associated with accident or human error, structural failure, or environmental causes. Note: See Appendix D of [SP 800-30].
 > Link: https://csrc.nist.gov/glossary/term/non_adversarial_threat
-
-## Related Terms
-- [threat](threat.md)
-- [human-error](human-error.md)
-- [failure](failure.md)

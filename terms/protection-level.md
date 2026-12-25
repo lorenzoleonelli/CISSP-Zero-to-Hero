@@ -1,26 +1,21 @@
 ---
 term: protection level
 slug: protection-level
-manual_locked: false
-summary: /U.S. Government/ An indication of the trust that is needed in a system's
-  technical ability to enforce security policy for confidentiality.
-summary_source: IETF RFC 4949 (Normative / Defined term)
+summary: An indication of the trust that is needed in a system's technical ability
+  to enforce security policy for confidentiality.
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- clearance
-- formal-access-approval
 - security-policy
-- confidentiality
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> /U.S. Government/ An indication of the trust that is needed in a system's technical ability to enforce security policy for confidentiality. (Compare: /system operation/ under "mode of operation".)
+### IETF RFC 4949 — IETF RFC 4949
+> (N) /U.S. Government/ An indication of the trust that is needed in a system's technical ability to enforce security policy for confidentiality. (Compare: /system operation/ under "mode of operation".)
 >
 > Tutorial: An organization's security policy could define protection levels that are based on comparing (a) the sensitivity of information handled by a system to (b) the authorizations of users that receive information from the system without manual intervention and reliable human review. For each level, the policy could specify security features and assurances that must be included in any system that was intended to operate at that level.
 >
@@ -56,7 +51,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [clearance](clearance.md)
-- [formal-access-approval](formal-access-approval.md)
 - [security-policy](security-policy.md)
-- [confidentiality](confidentiality.md)

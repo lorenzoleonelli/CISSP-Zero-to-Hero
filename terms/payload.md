@@ -1,15 +1,11 @@
 ---
 term: Payload
 slug: payload
-manual_locked: false
 summary: Payload is the actual application data a packet contains.
 summary_source: SANS Glossary
 aliases: []
-related_terms:
-- packet
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -20,12 +16,9 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "Payload is the actual application data a packet contains."
+> Payload is the actual application data a packet contains.
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ### Huntress — Huntress Cybersecurity 101
-> "A payload in cybersecurity refers to the part of a cyberattack that delivers the malicious activity or outcome. Think of it as the “cargo” in a cyberattack that’s programmed to perform a specific task, such as stealing data, disrupting systems, or installing more malware."
+> A payload in cybersecurity refers to the part of a cyberattack that delivers the malicious activity or outcome. Think of it as the “cargo” in a cyberattack that’s programmed to perform a specific task, such as stealing data, disrupting systems, or installing more malware.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
-
-## Related Terms
-- [packet](packet.md)

@@ -1,25 +1,26 @@
 ---
-term: Simple Object Access Protocol
+term: Simple Object Access Protocol (SOAP)
 slug: simple-object-access-protocol
-manual_locked: false
 summary: An XML-based protocol for exchanging structured information in a decentralized,
   distributed environment.
 summary_source: NIST CSRC (NIST SP 800-95)
 aliases:
 - SOAP
-related_terms:
-- extensible-markup-language-xml
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-95)
   url: https://csrc.nist.gov/glossary/term/simple_object_access_protocol
+- name: Huntress
+  ref: Huntress Cybersecurity 101
+  url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-95)
-> "An XML-based protocol for exchanging structured information in a decentralized, distributed environment."
+> An XML-based protocol for exchanging structured information in a decentralized, distributed environment.
 > Link: https://csrc.nist.gov/glossary/term/simple_object_access_protocol
 
-## Related Terms
-- [extensible-markup-language-xml](extensible-markup-language-xml.md)
+### Huntress — Huntress Cybersecurity 101
+> SOAP (Simple Object Access Protocol) is a messaging protocol that enables different systems to communicate securely over a network, especially the internet. It’s often used for sending and receiving data between applications, regardless of the technology or programming language they use.
+> Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101

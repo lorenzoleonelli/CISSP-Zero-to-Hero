@@ -1,16 +1,12 @@
 ---
 term: replay resistance
 slug: replay-resistance
-manual_locked: false
 summary: The property of an authentication process to resist replay attacks, typically
   by the use of an authenticator output that is only valid for a specific authentication.
 summary_source: NIST CSRC (NIST SP 800-63-4)
 aliases: []
-related_terms:
-- authentication
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-63-4)
@@ -25,16 +21,13 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
-> "The property of an authentication process to resist replay attacks, typically by the use of an authenticator output that is only valid for a specific authentication."
+> The property of an authentication process to resist replay attacks, typically by the use of an authenticator output that is only valid for a specific authentication.
 > Link: https://csrc.nist.gov/glossary/term/replay_resistance
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-171 Rev. 2, NIST SP 800-53 Rev. 5, NIST SP 800-172, NIST SP 1800-21B, NIST SP 800-171 Rev. 1, NIST SP 800-171r3)
-> "Protection against the capture of transmitted authentication or access control information and its subsequent retransmission with the intent of producing an unauthorized effect or gaining unauthorized access."
+> Protection against the capture of transmitted authentication or access control information and its subsequent retransmission with the intent of producing an unauthorized effect or gaining unauthorized access.
 > Link: https://csrc.nist.gov/glossary/term/replay_resistance
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-3)
-> "The property of an authentication process to resist replay attacks, typically by use of an authenticator output that is valid only for a specific authentication."
+> The property of an authentication process to resist replay attacks, typically by use of an authenticator output that is valid only for a specific authentication.
 > Link: https://csrc.nist.gov/glossary/term/replay_resistance
-
-## Related Terms
-- [authentication](authentication.md)

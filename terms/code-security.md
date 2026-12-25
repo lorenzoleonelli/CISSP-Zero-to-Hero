@@ -1,7 +1,6 @@
 ---
 term: Code Security
 slug: code-security
-manual_locked: false
 summary: Code security is the practice of protecting software code from vulnerabilities
   that could be exploited by cyber attackers. It involves identifying, managing, and
   eliminating weaknesses during the software development lifecycle to ensure applications
@@ -9,8 +8,7 @@ summary: Code security is the practice of protecting software code from vulnerab
 summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -18,5 +16,5 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "Code security is the practice of protecting software code from vulnerabilities that could be exploited by cyber attackers. It involves identifying, managing, and eliminating weaknesses during the software development lifecycle to ensure applications are safe and secure."
+> Code security is the practice of protecting software code from vulnerabilities that could be exploited by cyber attackers. It involves identifying, managing, and eliminating weaknesses during the software development lifecycle to ensure applications are safe and secure.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101

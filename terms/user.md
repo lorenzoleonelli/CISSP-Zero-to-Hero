@@ -1,36 +1,60 @@
 ---
 term: User
 slug: user
-manual_locked: false
-summary: A person, organization entity, or automated process that accesses a system,
-  whether authorized to do so or not.
-summary_source: SANS Glossary
+summary: Individual, or (system) process acting on behalf of an individual, authorized
+  to access an information system. See Organizational User and Non-Organizational
+  User.
+summary_source: NIST CSRC (NIST SP 800-53 Rev. 4)
 aliases: []
 related_terms:
-- system-user
-- automated-process
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- information-system
+review_status: sourced
 sources:
-- name: SANS
-  ref: SANS Glossary
-  url: https://www.sans.org/security-resources/glossary-of-terms
-- name: IETF RFC 4949
-  ref: IETF RFC 4949
-  url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-53 Rev. 4)
+  url: https://csrc.nist.gov/glossary/term/information_system_user
+- name: NIST CSRC
+  ref: NIST CSRC (NIST IR 8278r1, NIST IR 8278Ar1)
+  url: https://csrc.nist.gov/glossary/term/information_system_user
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-66 Rev. 1)
+  url: https://csrc.nist.gov/glossary/term/information_system_user
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-18 Rev. 1)
+  url: https://csrc.nist.gov/glossary/term/information_system_user
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-13)
+  url: https://csrc.nist.gov/glossary/term/information_system_user
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
+  url: https://csrc.nist.gov/glossary/term/information_system_user
 ---
 
-### SANS — SANS Glossary
-> "A person, organization entity, or automated process that accesses a system, whether authorized to do so or not."
-> Link: https://www.sans.org/security-resources/glossary-of-terms
+### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
+> Individual, or (system) process acting on behalf of an individual, authorized to access an information system.
+> See Organizational User and Non-Organizational User.
+> Link: https://csrc.nist.gov/glossary/term/information_system_user
 
-### IETF RFC 4949 — IETF RFC 4949
-> See: system user.
->
-> Usage: IDOCs that use this term SHOULD state a definition for it because the term is used in many ways and could easily be misunderstood.
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
+### NIST CSRC — NIST CSRC (NIST IR 8278r1, NIST IR 8278Ar1)
+> A person, team, or organization that accesses or otherwise uses an OLIR.
+> Link: https://csrc.nist.gov/glossary/term/information_system_user
+
+### NIST CSRC — NIST CSRC (NIST SP 800-66 Rev. 1)
+> A person or entity with authorized access.
+> Link: https://csrc.nist.gov/glossary/term/information_system_user
+
+### NIST CSRC — NIST CSRC (NIST SP 800-18 Rev. 1)
+> Individual or (system) process authorized to access an information system.
+> Link: https://csrc.nist.gov/glossary/term/information_system_user
+
+### NIST CSRC — NIST CSRC (NIST SP 800-13)
+> The term user refers to an individual, group, host, domain, trusted communication channel, network address/port, another netwoik, a remote system (e.g., operations system), or a process (e.g., service or program) that accesses the network, or is accessed by it, including any entity that accesses a network support entity to perform OAM&Prelated tasks. Regardless of their role, users must be required to successfully pass an identification and authentication (I&A) mechanism. For example, I&A would be required for a security or system administrator. For customers, I&A could be required for billing purposes.
+> For some services (e.g.. Emergency Services) a customer may not need to be authenticated by the system.
+> Link: https://csrc.nist.gov/glossary/term/information_system_user
+
+### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
+> A human entity.
+> Link: https://csrc.nist.gov/glossary/term/information_system_user
 
 ## Related Terms
-- [system-user](system-user.md)
-- [automated-process](automated-process.md)
+- [information-system](information-system.md)

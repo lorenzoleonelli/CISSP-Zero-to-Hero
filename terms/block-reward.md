@@ -1,7 +1,6 @@
 ---
 term: Block reward
 slug: block-reward
-manual_locked: false
 summary: A reward (typically cryptocurrency) awarded to publishing nodes for successfully
   adding a block to the blockchain.
 summary_source: NIST CSRC (NISTIR 8202)
@@ -9,8 +8,7 @@ aliases: []
 related_terms:
 - cryptocurrency
 - blockchain
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8202)
@@ -18,7 +16,7 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
-> "A reward (typically cryptocurrency) awarded to publishing nodes for successfully adding a block to the blockchain."
+> A reward (typically cryptocurrency) awarded to publishing nodes for successfully adding a block to the blockchain.
 > Link: https://csrc.nist.gov/glossary/term/block_reward
 
 ## Related Terms

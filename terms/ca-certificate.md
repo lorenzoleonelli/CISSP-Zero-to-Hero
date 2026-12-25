@@ -1,26 +1,23 @@
 ---
 term: CA certificate
 slug: ca-certificate
-manual_locked: false
 summary: '"A [digital] certificate for one CA issued by another CA." [X509] Deprecated
   Definition: IDOCs SHOULD NOT use the term with this definition; the definition is
   ambiguous with regard to how the certificate is constructed and how it is intended
   to be used.'
-summary_source: IETF RFC 4949 (Deprecated usage)
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- certificate-profile
-- certificate
-review_status: sourced_draft
-review_reasons: []
+- certificate-authority-ca
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Deprecated usage)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
-> "A [digital] certificate for one CA issued by another CA." [X509]
+### IETF RFC 4949 — IETF RFC 4949
+> (D) "A [digital] certificate for one CA issued by another CA." [X509]
 >
 > Deprecated Definition: IDOCs SHOULD NOT use the term with this definition; the definition is ambiguous with regard to how the certificate is constructed and how it is intended to be used. IDOCs that use this term SHOULD provide a technical definition for it. (See: certificate profile.)
 >
@@ -30,5 +27,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [certificate-profile](certificate-profile.md)
-- [certificate](certificate.md)
+- [certificate-authority-ca](certificate-authority-ca.md)

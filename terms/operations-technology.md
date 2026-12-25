@@ -1,14 +1,12 @@
 ---
 term: Operations Technology
 slug: operations-technology
-manual_locked: false
 summary: The hardware and software systems used to operate industrial control devices.
 summary_source: CISA Glossary
-aliases: []
-related_terms:
-- hardware
-review_status: sourced_draft
-review_reasons: []
+aliases:
+- OT
+related_terms: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -16,8 +14,5 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "The hardware and software systems used to operate industrial control devices."
+> The hardware and software systems used to operate industrial control devices.
 > Link: https://www.cisa.gov/
-
-## Related Terms
-- [hardware](hardware.md)

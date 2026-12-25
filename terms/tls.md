@@ -1,16 +1,11 @@
 ---
 term: TLS
 slug: tls
-manual_locked: false
 redirect_to: transport-layer-security-tls
-summary: A protocol that ensures privacy between communicating applications and their
-  users on the Internet. When a server and client communicate, TLS ensures that no
-  third party may eavesdrop or tamper with any message. TLS is the successor to the
-  Secure Sockets Layer.
-summary_source: SANS Glossary
-aliases: []
-related_terms:
-- transport-layer-security-tls
+summary: An authentication and security protocol that is widely implemented in browsers
+  and web servers. TLS provides confidentiality, certificate-based authentication
+  of the receiving (server) endpoint, and certificate-based authentication of the
+  originating (client) endpoint. TLS is specified in [RFC8446] and [SP800-52].
 review_status: redirect
 ---
 

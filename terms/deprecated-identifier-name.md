@@ -1,15 +1,12 @@
 ---
 term: Deprecated Identifier Name
 slug: deprecated-identifier-name
-manual_locked: false
 summary: An identifier name that is no longer valid because it has either been replaced
   by a new identifier name or set of identifier names or was created erroneously.
 summary_source: NIST CSRC (NISTIR 7697)
 aliases: []
-related_terms:
-- identifier
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 7697)
@@ -17,8 +14,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 7697)
-> "An identifier name that is no longer valid because it has either been replaced by a new identifier name or set of identifier names or was created erroneously."
+> An identifier name that is no longer valid because it has either been replaced by a new identifier name or set of identifier names or was created erroneously.
 > Link: https://csrc.nist.gov/glossary/term/deprecated_identifier_name
-
-## Related Terms
-- [identifier](identifier.md)

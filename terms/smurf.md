@@ -1,7 +1,6 @@
 ---
 term: Smurf
 slug: smurf
-manual_locked: false
 summary: The Smurf attack works by spoofing the target address and sending a ping
   to the broadcast address for a remote network, which results in a large amount of
   ping replies being sent to the target.
@@ -11,8 +10,7 @@ related_terms:
 - smurf-attack
 - spoofing
 - broadcast-address
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -20,7 +18,7 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "The Smurf attack works by spoofing the target address and sending a ping to the broadcast address for a remote network, which results in a large amount of ping replies being sent to the target."
+> The Smurf attack works by spoofing the target address and sending a ping to the broadcast address for a remote network, which results in a large amount of ping replies being sent to the target.
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms

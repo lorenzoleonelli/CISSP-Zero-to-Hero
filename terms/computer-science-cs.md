@@ -1,17 +1,14 @@
 ---
-term: Computer Science (CS)
+term: Computer Science
 slug: computer-science-cs
-manual_locked: false
 summary: The study of computers, computation, information systems, and how software
   and hardware interact to solve real-world problems.
 summary_source: CISA Glossary
 aliases:
-- Computer Science
 - CS
 related_terms:
-- hardware
-review_status: sourced_draft
-review_reasons: []
+- information-system
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -19,8 +16,8 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "The study of computers, computation, information systems, and how software and hardware interact to solve real-world problems."
+> The study of computers, computation, information systems, and how software and hardware interact to solve real-world problems.
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [hardware](hardware.md)
+- [information-system](information-system.md)

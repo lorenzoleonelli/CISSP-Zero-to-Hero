@@ -1,7 +1,6 @@
 ---
 term: Quantitative Risk Analysis
 slug: quantitative-risk-analysis
-manual_locked: false
 summary: A method for risk analysis where numerical values are assigned to both impact
   and likelihood based on statistical probabilities and monetarized valuation of loss
   or gain.
@@ -9,9 +8,7 @@ summary_source: NIST CSRC (NISTIR 8286)
 aliases: []
 related_terms:
 - risk-analysis
-- impact
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8286)
@@ -19,9 +16,8 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 8286)
-> "A method for risk analysis where numerical values are assigned to both impact and likelihood based on statistical probabilities and monetarized valuation of loss or gain."
+> A method for risk analysis where numerical values are assigned to both impact and likelihood based on statistical probabilities and monetarized valuation of loss or gain.
 > Link: https://csrc.nist.gov/glossary/term/quantitative_risk_analysis
 
 ## Related Terms
 - [risk-analysis](risk-analysis.md)
-- [impact](impact.md)

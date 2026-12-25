@@ -1,13 +1,11 @@
 ---
 term: Domain of Use
 slug: domain-of-use
-manual_locked: false
 summary: The intended usage of a format
 summary_source: NIST CSRC (NISTIR 6529-A)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 6529-A)
@@ -15,5 +13,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 6529-A)
-> "The intended usage of a format"
+> The intended usage of a format
 > Link: https://csrc.nist.gov/glossary/term/domain_of_use

@@ -1,29 +1,22 @@
 ---
 term: tranquility property
 slug: tranquility-property
-manual_locked: false
-summary: '/formal model/ Property of a system whereby the security level of an object
-  cannot change while the object is being processed by the system. (See: Bell-LaPadula
-  model.)'
-summary_source: IETF RFC 4949 (Normative / Defined term)
+summary: Property of a system whereby the security level of an object cannot change
+  while the object is being processed by the system.
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- bell-lapadula-model
-- formal-model
 - security-level
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "/formal model/ Property of a system whereby the security level of an object cannot change while the object is being processed by the system. (See: Bell-LaPadula model.)"
+### IETF RFC 4949 — IETF RFC 4949
+> (N) /formal model/ Property of a system whereby the security level of an object cannot change while the object is being processed by the system. (See: Bell-LaPadula model.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [bell-lapadula-model](bell-lapadula-model.md)
-- [formal-model](formal-model.md)
 - [security-level](security-level.md)

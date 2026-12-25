@@ -1,14 +1,11 @@
 ---
 term: Threat Vector
 slug: threat-vector
-manual_locked: false
 summary: The method a threat uses to get to the target.
 summary_source: SANS Glossary
 aliases: []
-related_terms:
-- threat
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -16,8 +13,5 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "The method a threat uses to get to the target."
+> The method a threat uses to get to the target.
 > Link: https://www.sans.org/security-resources/glossary-of-terms
-
-## Related Terms
-- [threat](threat.md)

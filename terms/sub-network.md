@@ -1,25 +1,12 @@
 ---
 term: Sub Network
 slug: sub-network
-manual_locked: false
-summary: A separately identifiable part of a larger network that typically represents
-  a certain limited number of host computers, the hosts in a building or geographic
-  area, or the hosts on an individual local area network.
-summary_source: SANS Glossary
-aliases: []
-related_terms:
-- lan
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: SANS
-  ref: SANS Glossary
-  url: https://www.sans.org/security-resources/glossary-of-terms
+redirect_to: subnetwork
+summary: An OSI term for a system of packet relays and connecting links that implement
+  OSIRM layer 2 or 3 to provide a communication service that interconnects attached
+  end systems. Usually, the relays are all of the same type (e.g., X.25 packet switches,
+  or interface units in an IEEE 802.3 LAN).
+review_status: redirect
 ---
 
-### SANS — SANS Glossary
-> "A separately identifiable part of a larger network that typically represents a certain limited number of host computers, the hosts in a building or geographic area, or the hosts on an individual local area network."
-> Link: https://www.sans.org/security-resources/glossary-of-terms
-
-## Related Terms
-- [lan](lan.md)
+This term is covered in [subnetwork](subnetwork.md).

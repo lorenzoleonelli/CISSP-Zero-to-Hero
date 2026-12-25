@@ -1,7 +1,6 @@
 ---
 term: Quishing (QR Code Phishing)
 slug: quishing-qr-code-phishing
-manual_locked: false
 summary: Quishing is a type of phishing attack that uses malicious QR codes to trick
   people into visiting dangerous websites, downloading malware, or giving up sensitive
   information like passwords and credit card numbers. The term combines QR code +
@@ -12,8 +11,7 @@ related_terms:
 - phishing
 - malware
 - sensitive-information
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -21,7 +19,7 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "Quishing is a type of phishing attack that uses malicious QR codes to trick people into visiting dangerous websites, downloading malware, or giving up sensitive information like passwords and credit card numbers. The term combines QR code + phishing."
+> Quishing is a type of phishing attack that uses malicious QR codes to trick people into visiting dangerous websites, downloading malware, or giving up sensitive information like passwords and credit card numbers. The term combines QR code + phishing.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms

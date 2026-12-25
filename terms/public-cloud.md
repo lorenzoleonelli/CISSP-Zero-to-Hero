@@ -1,17 +1,13 @@
 ---
-term: Public cloud
+term: Public Cloud
 slug: public-cloud
-manual_locked: false
 summary: The cloud infrastructure is provisioned for open use by the general public.
   It may be owned, managed, and operated by a business, academic, or government organization,
   or some combination of them. It exists on the premises of the cloud provider.
 summary_source: NIST CSRC (NIST SP 800-145)
 aliases: []
-related_terms:
-- cloud-infrastructure
-- cloud-provider
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-145)
@@ -19,9 +15,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-145)
-> "The cloud infrastructure is provisioned for open use by the general public. It may be owned, managed, and operated by a business, academic, or government organization, or some combination of them. It exists on the premises of the cloud provider."
+> The cloud infrastructure is provisioned for open use by the general public. It may be owned, managed, and operated by a business, academic, or government organization, or some combination of them. It exists on the premises of the cloud provider.
 > Link: https://csrc.nist.gov/glossary/term/public_cloud
-
-## Related Terms
-- [cloud-infrastructure](cloud-infrastructure.md)
-- [cloud-provider](cloud-provider.md)

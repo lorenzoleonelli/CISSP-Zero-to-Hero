@@ -1,15 +1,13 @@
 ---
 term: Logical Volume
 slug: logical-volume
-manual_locked: false
 summary: A partition or a collection of partitions acting as a single entity that
   has been formatted with a filesystem.
 summary_source: NIST CSRC (NIST SP 800-86)
 aliases: []
 related_terms:
-- partitions
-review_status: sourced_draft
-review_reasons: []
+- partition
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-86)
@@ -17,8 +15,8 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
-> "A partition or a collection of partitions acting as a single entity that has been formatted with a filesystem."
+> A partition or a collection of partitions acting as a single entity that has been formatted with a filesystem.
 > Link: https://csrc.nist.gov/glossary/term/logical_volume
 
 ## Related Terms
-- [partitions](partitions.md)
+- [partition](partition.md)

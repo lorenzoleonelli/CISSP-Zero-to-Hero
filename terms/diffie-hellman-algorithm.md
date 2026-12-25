@@ -1,17 +1,13 @@
 ---
 term: Diffie Hellman (algorithm)
 slug: diffie-hellman-algorithm
-manual_locked: false
 summary: The (non-cofactor) FFC Diffie-Hellman key-agreement primitive.
 summary_source: NIST CSRC (NIST SP 800-56A Rev. 2)
 aliases:
-- Diffie Hellman
-- algorithm
+- DH
 related_terms:
-- dh
-- ffc
-review_status: sourced_draft
-review_reasons: []
+- diffie-hellman
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-56A Rev. 2)
@@ -19,9 +15,8 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-56A Rev. 2)
-> "The (non-cofactor) FFC Diffie-Hellman key-agreement primitive."
+> The (non-cofactor) FFC Diffie-Hellman key-agreement primitive.
 > Link: https://csrc.nist.gov/glossary/term/diffie_hellman_algorithm
 
 ## Related Terms
-- [dh](dh.md)
-- [ffc](ffc.md)
+- [diffie-hellman](diffie-hellman.md)

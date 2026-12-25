@@ -1,28 +1,23 @@
 ---
 term: security doctrine
 slug: security-doctrine
-manual_locked: false
 summary: 'A specified set of procedures or practices that direct or provide guidance
-  for how to comply with security policy. (Compare: security mechanism, security policy.)
-  Tutorial: Security policy and security doctrine are closely related. However, policy
-  deals mainly with strategy, and doctrine deals with tactics.'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+  for how to comply with security policy. Tutorial: Security policy and security doctrine
+  are closely related. However, policy deals mainly with strategy, and doctrine deals
+  with tactics.'
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- security-mechanism
 - security-policy
-- mechanism
-- doctrine
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> A specified set of procedures or practices that direct or provide guidance for how to comply with security policy. (Compare: security mechanism, security policy.)
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A specified set of procedures or practices that direct or provide guidance for how to comply with security policy. (Compare: security mechanism, security policy.)
 >
 > Tutorial: Security policy and security doctrine are closely related. However, policy deals mainly with strategy, and doctrine deals with tactics.
 >
@@ -30,7 +25,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [security-mechanism](security-mechanism.md)
 - [security-policy](security-policy.md)
-- [mechanism](mechanism.md)
-- [doctrine](doctrine.md)

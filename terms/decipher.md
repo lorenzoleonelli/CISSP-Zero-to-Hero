@@ -1,42 +1,37 @@
 ---
-term: Decipher
+term: decipher
 slug: decipher
-manual_locked: false
-summary: To convert enciphered text to plain text by means of a cryptographic system.
-summary_source: CISA Glossary
+summary: Convert enciphered text to plain text by means of a cryptographic system.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
-- plain-text
-- cryptographic-system
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- plaintext
+review_status: sourced
 sources:
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
   url: https://csrc.nist.gov/glossary/term/decipher
+- name: CISA
+  ref: CISA Glossary
+  url: https://www.cisa.gov/
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Deprecated usage)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### CISA — CISA Glossary
-> "To convert enciphered text to plain text by means of a cryptographic system."
-> Link: https://www.cisa.gov/
-
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "Convert enciphered text to plain text by means of a cryptographic system."
+> Convert enciphered text to plain text by means of a cryptographic system.
 > Link: https://csrc.nist.gov/glossary/term/decipher
 
-### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
-> Synonym for "decrypt".
+### CISA — CISA Glossary
+> To convert enciphered text to plain text by means of a cryptographic system.
+> Link: https://www.cisa.gov/
+
+### IETF RFC 4949 — IETF RFC 4949
+> (D) Synonym for "decrypt".
 >
 > Deprecated Definition: IDOCs SHOULD NOT use this term as a synonym for "decrypt". However, see usage note under "encryption".
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [plain-text](plain-text.md)
-- [cryptographic-system](cryptographic-system.md)
+- [plaintext](plaintext.md)

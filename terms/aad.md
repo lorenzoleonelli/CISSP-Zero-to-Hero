@@ -1,26 +1,10 @@
 ---
 term: AAD
 slug: aad
-manual_locked: false
+redirect_to: additional-authenticated-data
 summary: The input data to the authenticated encryption function that is authenticated
   but not encrypted.
-summary_source: NIST CSRC (NIST SP 800-38D)
-aliases:
-- Additional Authenticated Data
-- Additional Authentication Data
-related_terms:
-- ae
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-38D)
-  url: https://csrc.nist.gov/glossary/term/aad
+review_status: redirect
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-38D)
-> "The input data to the authenticated encryption function that is authenticated but not encrypted."
-> Link: https://csrc.nist.gov/glossary/term/aad
-
-## Related Terms
-- [ae](ae.md)
+This term is covered in [Additional Authenticated Data](additional-authenticated-data.md).

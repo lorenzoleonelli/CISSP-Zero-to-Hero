@@ -1,24 +1,25 @@
 ---
 term: inference control
 slug: inference-control
-manual_locked: false
-summary: Protection of data confidentiality against inference attack.
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary: 'Protection of data confidentiality against inference attack. Tutorial: A
+  database management system containing N records about individuals may be required
+  to provide statistical summaries about subsets of the population, while not revealing
+  sensitive information about a single individual.'
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- traffic-flow-confidentiality-tfc
 - data-confidentiality
 - inference-attack
-review_status: sourced_draft
-review_reasons: []
+- sensitive-information
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> Protection of data confidentiality against inference attack. (See: traffic-flow confidentiality.)
+### IETF RFC 4949 — IETF RFC 4949
+> (I) Protection of data confidentiality against inference attack. (See: traffic-flow confidentiality.)
 >
 > Tutorial: A database management system containing N records about individuals may be required to provide statistical summaries about subsets of the population, while not revealing sensitive information about a single individual. An attacker may try to obtain sensitive information about an individual by isolating a desired record at the intersection of a set of overlapping queries. A system can attempt to prevent this by restricting the size and overlap of query sets, distorting responses by rounding or otherwise perturbing database values, and limiting queries to random samples. However, these techniques may be impractical to implement or use, and no technique is totally effective. For example, restricting the minimum size of a query set -- that is,
 >
@@ -26,6 +27,6 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [traffic-flow-confidentiality-tfc](traffic-flow-confidentiality-tfc.md)
 - [data-confidentiality](data-confidentiality.md)
 - [inference-attack](inference-attack.md)
+- [sensitive-information](sensitive-information.md)

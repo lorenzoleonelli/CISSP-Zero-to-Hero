@@ -1,24 +1,9 @@
 ---
 term: FNMR
 slug: fnmr
-manual_locked: false
+redirect_to: false-non-match-rate
 summary: False Non-Match Rate (defined over single comparisons)
-summary_source: NIST CSRC (NIST SP 800-76-2)
-aliases:
-- False Non-Match Rate
-related_terms:
-- false-non-match-rate
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-76-2)
-  url: https://csrc.nist.gov/glossary/term/fnmr
+review_status: redirect
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-76-2)
-> "False Non-Match Rate (defined over single comparisons)"
-> Link: https://csrc.nist.gov/glossary/term/fnmr
-
-## Related Terms
-- [false-non-match-rate](false-non-match-rate.md)
+This term is covered in [False Non-Match Rate (FNMR)](false-non-match-rate.md).

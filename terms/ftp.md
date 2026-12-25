@@ -1,14 +1,10 @@
 ---
 term: FTP
 slug: ftp
-manual_locked: false
 redirect_to: file-transfer-protocol-ftp
-summary: A TCP/IP protocol specifying the transfer of text or binary files across
-  the network.
-summary_source: SANS Glossary
-aliases: []
-related_terms:
-- file-transfer-protocol-ftp
+summary: A standard for transferring files over the internet. FTP programs and utilities
+  are used to upload and download web pages, graphics, and other files between local
+  media and a remote server that allows FTP access.
 review_status: redirect
 ---
 

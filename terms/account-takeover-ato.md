@@ -1,20 +1,18 @@
 ---
-term: Account Takeover (ATO)
+term: Account Takeover
 slug: account-takeover-ato
-manual_locked: false
 summary: An account takeover, or ATO, is an attack that occurs when a threat actor
   gains unauthorized access to a user’s account credentials and takes over the account
   to commit malicious activity, such as fraud or data theft.
 summary_source: Huntress Cybersecurity 101
 aliases:
-- Account Takeover
 - ATO
 related_terms:
-- actor
+- authorization-to-operate-ato
+- threat-actor
 - unauthorized-access
 - data-theft
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -22,10 +20,11 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "An account takeover, or ATO, is an attack that occurs when a threat actor gains unauthorized access to a user’s account credentials and takes over the account to commit malicious activity, such as fraud or data theft."
+> An account takeover, or ATO, is an attack that occurs when a threat actor gains unauthorized access to a user’s account credentials and takes over the account to commit malicious activity, such as fraud or data theft.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [actor](actor.md)
+- [authorization-to-operate-ato](authorization-to-operate-ato.md)
+- [threat-actor](threat-actor.md)
 - [unauthorized-access](unauthorized-access.md)
 - [data-theft](data-theft.md)

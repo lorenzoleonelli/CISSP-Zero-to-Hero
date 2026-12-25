@@ -1,20 +1,10 @@
 ---
 term: CD-RW
 slug: cd-rw
-manual_locked: false
+redirect_to: cd-rewritable
 summary: ACompact Disc Read/Write(CD-RW) isaCD that can be Purged and rewritten multiple
   times.
-summary_source: NIST CSRC (NIST SP 800-88 Rev. 1)
-aliases: []
-related_terms: []
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-88 Rev. 1)
-  url: https://csrc.nist.gov/glossary/term/cd_rw
+review_status: redirect
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-88 Rev. 1)
-> "ACompact Disc Read/Write(CD-RW) isaCD that can be Purged and rewritten multiple times."
-> Link: https://csrc.nist.gov/glossary/term/cd_rw
+This term is covered in [CD-Rewritable (CD-RW)](cd-rewritable.md).

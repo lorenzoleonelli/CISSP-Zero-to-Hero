@@ -1,51 +1,49 @@
 ---
 term: clear
 slug: clear
-manual_locked: false
 summary: A method of sanitization that applies logical techniques to sanitize data
-  in all user-addressable storage locations for protection against simple, non-invasive
-  data recovery techniques using the same interface that is available to the user.
-summary_source: NIST CSRC (NIST SP 800-88r2)
+  in all user-addressable storage locations for protection against simple non-invasive
+  data recovery techniques; typically applied through the standard Read and Write
+  commands to the storage device, such as by rewriting with a new value or using a…
+summary_source: NIST CSRC (CNSSI 4009-2015)
 aliases: []
 related_terms:
-- sanitize
+- sanitization
 - data-recovery
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-88r2)
-  url: https://csrc.nist.gov/glossary/term/clear
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015)
   url: https://csrc.nist.gov/glossary/term/clear
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-88 Rev. 1)
   url: https://csrc.nist.gov/glossary/term/clear
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-88r2)
+  url: https://csrc.nist.gov/glossary/term/clear
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Deprecated usage)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-88r2)
-> "A method of sanitization that applies logical techniques to sanitize data in all user-addressable storage locations for protection against simple, non-invasive data recovery techniques using the same interface that is available to the user. Typically applied through the standard read and write commands to the storage device, such as by rewriting with a new value or using a menu option to reset the device to the factory state, where rewriting is not supported."
-> Link: https://csrc.nist.gov/glossary/term/clear
-
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
-> "A method of sanitization that applies logical techniques to sanitize data in all user-addressable storage locations for protection against simple non-invasive data recovery techniques; typically applied through the standard Read and Write commands to the storage device, such as by rewriting with a new value or using a menu option to reset the device to the factory state (where rewriting is not supported)."
+> A method of sanitization that applies logical techniques to sanitize data in all user-addressable storage locations for protection against simple non-invasive data recovery techniques; typically applied through the standard Read and Write commands to the storage device, such as by rewriting with a new value or using a menu option to reset the device to the factory state (where rewriting is not supported).
 > Link: https://csrc.nist.gov/glossary/term/clear
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-88 Rev. 1)
-> "A method of Sanitization by applying logical techniques to sanitizedata in all user-addressable storage locations for protection againstsimple non-invasive data recovery techniques using the sameinterface available to the user; typicallyapplied through the standard read and write commands to the storage device, such as by rewritingwith a new value or using a menu option to reset the device to thefactory state(where rewriting is not supported)."
+> A method of Sanitization by applying logical techniques to sanitizedata in all user-addressable storage locations for protection againstsimple non-invasive data recovery techniques using the sameinterface available to the user; typicallyapplied through the standard read and write commands to the storage device, such as by rewritingwith a new value or using a menu option to reset the device to thefactory state(where rewriting is not supported).
 > Link: https://csrc.nist.gov/glossary/term/clear
 
-### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
-> /verb/ Synonym for "erase". [C4009]
+### NIST CSRC — NIST CSRC (NIST SP 800-88r2)
+> A method of sanitization that applies logical techniques to sanitize data in all user-addressable storage locations for protection against simple, non-invasive data recovery techniques using the same interface that is available to the user. Typically applied through the standard read and write commands to the storage device, such as by rewriting with a new value or using a menu option to reset the device to the factory state, where rewriting is not supported.
+> Link: https://csrc.nist.gov/glossary/term/clear
+
+### IETF RFC 4949 — IETF RFC 4949
+> (D) /verb/ Synonym for "erase". [C4009]
 >
 > Deprecated Definition: IDOCs SHOULD NOT use the term with this definition; that could be confused with "clear text" in which information is directly recoverable.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [sanitize](sanitize.md)
+- [sanitization](sanitization.md)
 - [data-recovery](data-recovery.md)

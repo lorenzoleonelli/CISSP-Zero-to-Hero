@@ -1,15 +1,13 @@
 ---
 term: Google Cloud Messenger
 slug: google-cloud-messenger
-manual_locked: false
 summary: Galois/Counter Mode
 summary_source: NIST CSRC (NIST SP 800-38D)
 aliases:
 - GCM
 related_terms:
 - galois-counter-mode
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-38D)
@@ -17,7 +15,7 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-38D)
-> "Galois/Counter Mode"
+> Galois/Counter Mode
 > Link: https://csrc.nist.gov/glossary/term/google_cloud_messenger
 
 ## Related Terms

@@ -1,29 +1,14 @@
 ---
 term: PRA
 slug: pra
-manual_locked: false
-summary: A privacy risk management sub-process for identifying and evaluating specific
-  privacy risks.
-summary_source: NIST CSRC (NIST Privacy Framework Version 1.0)
-aliases:
-- Paperwork Reduction Act
-- Penetration-Resistant Architecture
-- Privacy Risk Assessment
+summary: PRA has 2 meanings.
 related_terms:
-- privacy-risk-management
-- privacy
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST Privacy Framework Version 1.0)
-  url: https://csrc.nist.gov/glossary/term/pra
+- penetration-resistant-architecture
+- privacy-risk-assessment
+review_status: disambiguation
 ---
 
-### NIST CSRC — NIST CSRC (NIST Privacy Framework Version 1.0)
-> "A privacy risk management sub-process for identifying and evaluating specific privacy risks."
-> Link: https://csrc.nist.gov/glossary/term/pra
+**PRA** can mean:
 
-## Related Terms
-- [privacy-risk-management](privacy-risk-management.md)
-- [privacy](privacy.md)
+- [penetration-resistant architecture](penetration-resistant-architecture.md): An architecture that uses technology and procedures to limit the opportunities for an adversary to compromise an organizational system and achieve a persistent…
+- [Privacy Risk Assessment](privacy-risk-assessment.md): A privacy risk management sub-process for identifying and evaluating specific privacy risks.

@@ -1,14 +1,12 @@
 ---
 term: NewSQL
 slug: newsql
-manual_locked: false
 summary: Relational database system that bridges the gap between SQL and NoSQL. NewSQL
   databases aim to scale and stay consistent.
 summary_source: CISA Glossary
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -16,5 +14,5 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "Relational database system that bridges the gap between SQL and NoSQL. NewSQL databases aim to scale and stay consistent."
+> Relational database system that bridges the gap between SQL and NoSQL. NewSQL databases aim to scale and stay consistent.
 > Link: https://www.cisa.gov/

@@ -1,27 +1,10 @@
 ---
 term: program manager
 slug: program-manager
-manual_locked: false
+redirect_to: system-owner
 summary: 'Note: Examples of systems or devices are workstations, guards, firewalls,
   routers, web server, database server, and other infrastructure components.'
-summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022, NISTIR 8286B-upd1, NIST
-  SP 800-216)
-aliases: []
-related_terms:
-- web-server
-- server
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022, NISTIR 8286B-upd1, NIST SP 800-216)
-  url: https://csrc.nist.gov/glossary/term/program_manager
+review_status: redirect
 ---
 
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022, NISTIR 8286B-upd1, NIST SP 800-216)
-> "Note: Examples of systems or devices are workstations, guards, firewalls, routers, web server, database server, and other infrastructure components."
-> Link: https://csrc.nist.gov/glossary/term/program_manager
-
-## Related Terms
-- [web-server](web-server.md)
-- [server](server.md)
+This term is covered in [System Owner](system-owner.md).

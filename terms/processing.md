@@ -1,19 +1,13 @@
 ---
 term: processing
 slug: processing
-manual_locked: false
 summary: An operation or set of operations performed on personal information that
   can include, but is not limited to, the collection, retention, logging, generation,
   transformation, use, disclosure, transfer, or disposal of personal information.
 summary_source: NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
 aliases: []
-related_terms:
-- data-processing
-- personal-information
-- disclosure
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
@@ -24,35 +18,16 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-63-3)
   url: https://csrc.nist.gov/glossary/term/processing
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-53B)
-  url: https://csrc.nist.gov/glossary/term/processing
-- name: NIST CSRC
-  ref: NIST CSRC (NIST Privacy Framework Version 1.0)
-  url: https://csrc.nist.gov/glossary/term/processing
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
-> "An operation or set of operations performed on personal information that can include, but is not limited to, the collection, retention, logging, generation, transformation, use, disclosure, transfer, or disposal of personal information."
+> An operation or set of operations performed on personal information that can include, but is not limited to, the collection, retention, logging, generation, transformation, use, disclosure, transfer, or disposal of personal information.
 > Link: https://csrc.nist.gov/glossary/term/processing
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-3, NISTIR 8062)
-> "Operation or set of operations performed upon PII that can include, but is not limited to, the collection, retention, logging, generation, transformation, use, disclosure, transfer, and disposal of PII."
+> Operation or set of operations performed upon PII that can include, but is not limited to, the collection, retention, logging, generation, transformation, use, disclosure, transfer, and disposal of PII.
 > Link: https://csrc.nist.gov/glossary/term/processing
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-3)
-> "Per NISTIR8062: Operation or set of operations performed upon PII that can include, but is not limited to, the collection, retention, logging, generation, transformation, use, disclosure, transfer, and disposal of PII."
+> Per NISTIR8062: Operation or set of operations performed upon PII that can include, but is not limited to, the collection, retention, logging, generation, transformation, use, disclosure, transfer, and disposal of PII.
 > Link: https://csrc.nist.gov/glossary/term/processing
-
-### NIST CSRC — NIST CSRC (NIST SP 800-53B)
-> "Operation or set of operations performed upon PII that can include but is not limited to the collection, retention, logging, generation, transformation, use, disclosure, transfer, and disposal of PII."
-> Link: https://csrc.nist.gov/glossary/term/processing
-
-### NIST CSRC — NIST CSRC (NIST Privacy Framework Version 1.0)
-> "See Data Processing."
-> Link: https://csrc.nist.gov/glossary/term/processing
-
-## Related Terms
-- [data-processing](data-processing.md)
-- [personal-information](personal-information.md)
-- [disclosure](disclosure.md)

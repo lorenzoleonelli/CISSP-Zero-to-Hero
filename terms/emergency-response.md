@@ -1,40 +1,23 @@
 ---
-term: emergency response
+term: Emergency Response
 slug: emergency-response
-manual_locked: false
-summary: 'An urgent response to a fire, flood, civil commotion, natural disaster,
-  bomb threat, or other serious situation, with the intent of protecting lives, limiting
-  damage to property, and minimizing disruption of system operations. [FP087] (See:
-  availability, CERT, emergency plan.)'
-summary_source: IETF RFC 4949 (Other / Non-security term)
+summary: An urgent response to a fire, flood, civil commotion, natural disaster, bomb
+  threat, or other serious situation, with the intent of protecting lives, limiting
+  damage to property, and minimizing disruption of system operations. [FP087]
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- availability
-- computer-emergency-response-team-cert
-- emergency-plan
 - natural-disaster
-- threat
-- situation
-- intent
-- disruption
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Other / Non-security term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> "An urgent response to a fire, flood, civil commotion, natural disaster, bomb threat, or other serious situation, with the intent of protecting lives, limiting damage to property, and minimizing disruption of system operations. [FP087] (See: availability, CERT, emergency plan.)"
+### IETF RFC 4949 — IETF RFC 4949
+> (O) An urgent response to a fire, flood, civil commotion, natural disaster, bomb threat, or other serious situation, with the intent of protecting lives, limiting damage to property, and minimizing disruption of system operations. [FP087] (See: availability, CERT, emergency plan.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [availability](availability.md)
-- [computer-emergency-response-team-cert](computer-emergency-response-team-cert.md)
-- [emergency-plan](emergency-plan.md)
 - [natural-disaster](natural-disaster.md)
-- [threat](threat.md)
-- [situation](situation.md)
-- [intent](intent.md)
-- [disruption](disruption.md)

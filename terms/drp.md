@@ -1,15 +1,11 @@
 ---
 term: DRP
 slug: drp
-manual_locked: false
-redirect_to: disaster-recovery-plan-drp
-summary: A Disaster Recovery Plan is the process of recovery of IT systems in the
-  event of a disruption or disaster.
-summary_source: SANS Glossary
-aliases: []
-related_terms:
-- disaster-recovery-plan-drp
+redirect_to: disaster-recovery-plan
+summary: A documented plan for restoring IT systems, data and operations after a disruptive
+  event such as a fire, flood, hardware failure or cyberattack. It sets priorities,
+  procedures, roles and targets such as RTO and RPO, and is one part of business continuity.
 review_status: redirect
 ---
 
-This term is covered in [Disaster Recovery Plan (DRP)](disaster-recovery-plan-drp.md).
+This term is covered in [Disaster Recovery Plan (DRP)](disaster-recovery-plan.md).

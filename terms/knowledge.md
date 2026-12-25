@@ -1,14 +1,11 @@
 ---
 term: Knowledge
 slug: knowledge
-manual_locked: false
 summary: A retrievable set of concepts within memory.
 summary_source: NIST CSRC (NIST SP 800-181 Rev. 1, NIST IR 8355)
 aliases: []
 related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-181 Rev. 1, NIST IR 8355)
@@ -19,9 +16,9 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-181 Rev. 1, NIST IR 8355)
-> "A retrievable set of concepts within memory."
+> A retrievable set of concepts within memory.
 > Link: https://csrc.nist.gov/glossary/term/knowledge
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-181)
-> "a body of information applied directly to the performance of a function."
+> a body of information applied directly to the performance of a function.
 > Link: https://csrc.nist.gov/glossary/term/knowledge

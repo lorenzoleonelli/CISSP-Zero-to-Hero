@@ -1,7 +1,6 @@
 ---
 term: CAPTCHA
 slug: captcha
-manual_locked: false
 summary: CAPTCHA stands for Completely Automated Public Turing Test to Tell Computers
   and Humans Apart. It’s designed to differentiate humans from bots by presenting
   tasks that are easy for people but difficult for automated programs. CAPTCHA helps
@@ -9,8 +8,7 @@ summary: CAPTCHA stands for Completely Automated Public Turing Test to Tell Comp
 summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -18,5 +16,5 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "CAPTCHA stands for Completely Automated Public Turing Test to Tell Computers and Humans Apart. It’s designed to differentiate humans from bots by presenting tasks that are easy for people but difficult for automated programs. CAPTCHA helps safeguard websites from spam, fraud, and malicious bot activities."
+> CAPTCHA stands for Completely Automated Public Turing Test to Tell Computers and Humans Apart. It’s designed to differentiate humans from bots by presenting tasks that are easy for people but difficult for automated programs. CAPTCHA helps safeguard websites from spam, fraud, and malicious bot activities.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101

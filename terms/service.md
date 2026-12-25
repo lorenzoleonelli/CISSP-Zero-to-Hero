@@ -1,16 +1,13 @@
 ---
 term: service
 slug: service
-manual_locked: false
 summary: A software component participating in a service-oriented architecture that
   provides functionality or participates in realizing one or more capabilities.
 summary_source: NIST CSRC (NIST SP 800-95)
 aliases: []
 related_terms:
 - service-oriented-architecture-soa
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-95)
@@ -27,19 +24,19 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-95)
-> "A software component participating in a service-oriented architecture that provides functionality or participates in realizing one or more capabilities."
+> A software component participating in a service-oriented architecture that provides functionality or participates in realizing one or more capabilities.
 > Link: https://csrc.nist.gov/glossary/term/service
 
 ### NIST CSRC — NIST CSRC (NISTIR 7693)
-> "A set of related IT components provided in support of one or more business processes."
+> A set of related IT components provided in support of one or more business processes.
 > Link: https://csrc.nist.gov/glossary/term/service
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
-> "Performance of activities, work, or duties."
+> Performance of activities, work, or duties.
 > Link: https://csrc.nist.gov/glossary/term/service
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
-> "A capability or function provided by an entity."
+> A capability or function provided by an entity.
 > Link: https://csrc.nist.gov/glossary/term/service
 
 ## Related Terms

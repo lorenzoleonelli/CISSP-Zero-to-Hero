@@ -1,34 +1,22 @@
 ---
 term: Trusted Computer System Evaluation Criteria (TCSEC)
 slug: trusted-computer-system-evaluation-criteria-tcsec
-manual_locked: false
-summary: 'A standard for evaluating the security provided by operating systems [CSC1,
+summary: A standard for evaluating the security provided by operating systems [CSC1,
   DoD1]. Known as the "Orange Book" because of the color of its cover; first document
-  in the Rainbow Series. (See: Common Criteria, Deprecated Usage under "Green Book",
-  Orange Book, trust level, trusted system. Compare: TSEC.)'
-summary_source: IETF RFC 4949 (Normative / Defined term)
+  in the Rainbow Series.
+summary_source: IETF RFC 4949
 aliases:
-- Trusted Computer System Evaluation Criteria
 - TCSEC
-related_terms:
-- common-criteria
-- orange-book
-- trust-level
-- trusted-system
-- telecommunications-security-word-system-tsec
-- beyond-a1
-- scomp
-- multics
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> A standard for evaluating the security provided by operating systems [CSC1, DoD1]. Known as the "Orange Book" because of the color of its cover; first document in the Rainbow Series. (See: Common Criteria, Deprecated Usage under "Green Book", Orange Book, trust level, trusted system. Compare: TSEC.)
+### IETF RFC 4949 — IETF RFC 4949
+> (N) A standard for evaluating the security provided by operating systems [CSC1, DoD1]. Known as the "Orange Book" because of the color of its cover; first document in the Rainbow Series. (See: Common Criteria, Deprecated Usage under "Green Book", Orange Book, trust level, trusted system. Compare: TSEC.)
 >
 > ```text
 > Tutorial: The TCSEC defines classes of hierarchically ordered
@@ -41,6 +29,9 @@ sources:
 >      Class  B3    Security domains.
 >      Class  B2    Structured protection. (See: Multics.)
 >      Class  B1    Labeled security protection.
+> ```
+>
+> ```text
 > -  Division C:  Discretionary protection.
 >      Class  C2    Controlled access protection.
 >      Class  C1    Discretionary security protection.
@@ -48,13 +39,3 @@ sources:
 >    does not meet the requirements for a higher evaluation class.
 > ```
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [common-criteria](common-criteria.md)
-- [orange-book](orange-book.md)
-- [trust-level](trust-level.md)
-- [trusted-system](trusted-system.md)
-- [telecommunications-security-word-system-tsec](telecommunications-security-word-system-tsec.md)
-- [beyond-a1](beyond-a1.md)
-- [scomp](scomp.md)
-- [multics](multics.md)

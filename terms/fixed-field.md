@@ -1,15 +1,13 @@
 ---
 term: Fixed Field
 slug: fixed-field
-manual_locked: false
 summary: In the deterministic construction of IVs, the field that identifies the device
   or context for the instance of the authenticated encryption function.
 summary_source: NIST CSRC (NIST SP 800-38D)
 aliases: []
 related_terms:
-- ae
-review_status: sourced_draft
-review_reasons: []
+- authenticated-encryption
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-38D)
@@ -17,8 +15,8 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-38D)
-> "In the deterministic construction of IVs, the field that identifies the device or context for the instance of the authenticated encryption function."
+> In the deterministic construction of IVs, the field that identifies the device or context for the instance of the authenticated encryption function.
 > Link: https://csrc.nist.gov/glossary/term/fixed_field
 
 ## Related Terms
-- [ae](ae.md)
+- [authenticated-encryption](authenticated-encryption.md)

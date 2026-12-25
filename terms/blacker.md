@@ -1,25 +1,21 @@
 ---
 term: BLACKER
 slug: blacker
-manual_locked: false
 summary: An end-to-end encryption system for computer data networks that was developed
   by the U.S.
-summary_source: IETF RFC 4949 (Other / Non-security term)
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- caneware
-- internet-protocol-security-ipsec
 - end-to-end-encryption
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Other / Non-security term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> An end-to-end encryption system for computer data networks that was developed by the U.S. DoD in the 1980s to provide host- to-host data confidentiality service for datagrams at OSIRM Layer 3. [Weis] (Compare: CANEWARE, IPsec.)
+### IETF RFC 4949 — IETF RFC 4949
+> (O) An end-to-end encryption system for computer data networks that was developed by the U.S. DoD in the 1980s to provide host- to-host data confidentiality service for datagrams at OSIRM Layer 3. [Weis] (Compare: CANEWARE, IPsec.)
 >
 > Tutorial: Each user host connects to its own bump-in-the-wire encryption device called a BLACKER Front End (BFE, TSEC/KI-111), through which the host connects to the subnetwork. The system also includes two types of centralized devices: one or more KDCs connect to the subnetwork and communicate with assigned sets of BFEs, and one or more ACCs connect to the subnetwork and communicate with assigned KDCs. BLACKER uses only symmetric encryption. A KDC distributes session keys to BFE pairs as authorized by an ACC. Each ACC maintains a database for a set of BFEs, and the database determines which pairs from that set (i.e., which pairs of user hosts behind the BFEs) are authorized to communicate and at what security levels.
 >
@@ -29,6 +25,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [caneware](caneware.md)
-- [internet-protocol-security-ipsec](internet-protocol-security-ipsec.md)
 - [end-to-end-encryption](end-to-end-encryption.md)

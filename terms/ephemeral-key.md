@@ -1,20 +1,13 @@
 ---
 term: Ephemeral Key
 slug: ephemeral-key
-manual_locked: false
 summary: A cryptographic key that is generated for each execution of a cryptographic
   process (e.g., key establishment) and meets other requirements of the key type (e.g.,
   unique to each message or session).
 summary_source: NIST CSRC (NIST SP 800-227)
 aliases: []
-related_terms:
-- cryptographic-key
-- key-establishment
-- key-type
-- session
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-227)
@@ -34,27 +27,22 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-227)
-> "A cryptographic key that is generated for each execution of a cryptographic process (e.g., key establishment) and meets other requirements of the key type (e.g., unique to each message or session)."
+> A cryptographic key that is generated for each execution of a cryptographic process (e.g., key establishment) and meets other requirements of the key type (e.g., unique to each message or session).
 > Link: https://csrc.nist.gov/glossary/term/ephemeral_key
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
-> "A cryptographic key that is generated for each execution of a key-establishment process and that meets other requirements of the key type (e.g., unique to each message or session)."
+> A cryptographic key that is generated for each execution of a key-establishment process and that meets other requirements of the key type (e.g., unique to each message or session).
 > Link: https://csrc.nist.gov/glossary/term/ephemeral_key
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 4)
-> "A cryptographic key that is generated for each execution of a key-establishment process and that meets other requirements of the key type (e.g., unique to each message or session). In some cases, ephemeral keys are used more than once within a single session (e.g., for broadcast applications) where the sender generates only one ephemeral key pair per message, and the private key is combined separately with each recipient’s public key."
+> A cryptographic key that is generated for each execution of a key-establishment process and that meets other requirements of the key type (e.g., unique to each message or session). 
+> In some cases, ephemeral keys are used more than once within a single session (e.g., for broadcast applications) where the sender generates only one ephemeral key pair per message, and the private key is combined separately with each recipient’s public key.
 > Link: https://csrc.nist.gov/glossary/term/ephemeral_key
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 5)
-> "A cryptographic key that is generated for each execution of a cryptographic process (e.g., key establishment) and that meets other requirements of the key type (e.g., unique to each message or session)."
+> A cryptographic key that is generated for each execution of a cryptographic process (e.g., key establishment) and that meets other requirements of the key type (e.g., unique to each message or session).
 > Link: https://csrc.nist.gov/glossary/term/ephemeral_key
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 3)
-> "A cryptographic key that is generated for each execution of a key- establishment process and that meets other requirements of the key type (e.g., unique to each message or session). In some cases, ephemeral keys are used more than once within a single session (e.g., broadcast applications) where the sender generates only one ephemeral key pair per message, and the private key is combined separately with each recipient’s public key."
+> A cryptographic key that is generated for each execution of a key- establishment process and that meets other requirements of the key type (e.g., unique to each message or session). In some cases, ephemeral keys are used more than once within a single session (e.g., broadcast applications) where the sender generates only one ephemeral key pair per message, and the private key is combined separately with each recipient’s public key.
 > Link: https://csrc.nist.gov/glossary/term/ephemeral_key
-
-## Related Terms
-- [cryptographic-key](cryptographic-key.md)
-- [key-establishment](key-establishment.md)
-- [key-type](key-type.md)
-- [session](session.md)

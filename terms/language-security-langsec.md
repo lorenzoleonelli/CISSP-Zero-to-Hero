@@ -1,16 +1,12 @@
 ---
 term: Language Security (LangSec)
 slug: language-security-langsec
-manual_locked: false
 summary: A design and programming philosophy that focuses on formally correct and
   verifiable input handling throughout all phases of the software development lifecycle.
 summary_source: CISA Glossary
-aliases:
-- Language Security
-- LangSec
+aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -18,5 +14,5 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "A design and programming philosophy that focuses on formally correct and verifiable input handling throughout all phases of the software development lifecycle."
+> A design and programming philosophy that focuses on formally correct and verifiable input handling throughout all phases of the software development lifecycle.
 > Link: https://www.cisa.gov/

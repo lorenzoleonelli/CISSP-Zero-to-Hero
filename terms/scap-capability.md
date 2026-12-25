@@ -1,17 +1,14 @@
 ---
 term: SCAP Capability
 slug: scap-capability
-manual_locked: false
 summary: 'A specific function or functions of a product as defined below: Authenticated
   Configuration Scanner: the capability to audit and assess a target system to determine
   its compliance with a defined set of configuration requirements using target system
   logon privileges.'
 summary_source: NIST CSRC (NISTIR 7511 Rev. 4)
 aliases: []
-related_terms:
-- authenticated-configuration-scanner
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 7511 Rev. 4)
@@ -24,6 +21,3 @@ sources:
 > Common Vulnerabilities and Exposures (CVE) Option: the capability to process and present CVEs correctly and completely.
 > Open Checklist Interactive Language (OCIL) Option: the capability to process and present OCIL correctly and completely.
 > Link: https://csrc.nist.gov/glossary/term/scap_capability
-
-## Related Terms
-- [authenticated-configuration-scanner](authenticated-configuration-scanner.md)

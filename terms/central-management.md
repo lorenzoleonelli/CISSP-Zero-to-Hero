@@ -1,7 +1,6 @@
 ---
 term: central management
 slug: central-management
-manual_locked: false
 summary: The organization-wide management and implementation of selected security
   controls and related processes. Central management includes planning, implementing,
   assessing, authorizing, and monitoring the organization-defined, centrally managed
@@ -9,10 +8,8 @@ summary: The organization-wide management and implementation of selected securit
 summary_source: NIST CSRC (NIST SP 800-53 Rev. 4)
 aliases: []
 related_terms:
-- security-controls
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- security-control
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-53 Rev. 4)
@@ -23,12 +20,12 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
-> "The organization-wide management and implementation of selected security controls and related processes. Central management includes planning, implementing, assessing, authorizing, and monitoring the organization-defined, centrally managed security controls and processes."
+> The organization-wide management and implementation of selected security controls and related processes. Central management includes planning, implementing, assessing, authorizing, and monitoring the organization-defined, centrally managed security controls and processes.
 > Link: https://csrc.nist.gov/glossary/term/central_management
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 5)
-> "The organization-wide management and implementation of selected security and privacy controls and related processes. Central management includes planning, implementing, assessing, authorizing, and monitoring the organization-defined, centrally managed security and privacy controls and processes."
+> The organization-wide management and implementation of selected security and privacy controls and related processes. Central management includes planning, implementing, assessing, authorizing, and monitoring the organization-defined, centrally managed security and privacy controls and processes.
 > Link: https://csrc.nist.gov/glossary/term/central_management
 
 ## Related Terms
-- [security-controls](security-controls.md)
+- [security-control](security-control.md)

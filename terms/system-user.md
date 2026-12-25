@@ -1,53 +1,43 @@
 ---
-term: system user
+term: system user (SU)
 slug: system-user
-manual_locked: false
-summary: An individual or (system) process acting on behalf of an individual that
-  is authorized to access a system.
-summary_source: NIST CSRC (NIST SP 800-171r3)
+summary: Individual, or (system) process acting on behalf of an individual, authorized
+  to access a system.
+summary_source: NIST CSRC (NIST SP 800-171 Rev. 2, NIST SP 800-37 Rev. 2)
 aliases:
 - SU
-related_terms:
-- access
-- manager
-- operator
-- principal
-- subject
-- subscriber
-- authorized-user
-- privileged-user
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-171r3)
+  ref: NIST CSRC (NIST SP 800-171 Rev. 2, NIST SP 800-37 Rev. 2)
   url: https://csrc.nist.gov/glossary/term/systemuser
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-171 Rev. 2, NIST SP 800-37 Rev. 2)
+  ref: NIST CSRC (NIST SP 800-171r3)
   url: https://csrc.nist.gov/glossary/term/systemuser
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-128)
   url: https://csrc.nist.gov/glossary/term/systemuser
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-171r3)
-> "An individual or (system) process acting on behalf of an individual that is authorized to access a system."
+### NIST CSRC — NIST CSRC (NIST SP 800-171 Rev. 2, NIST SP 800-37 Rev. 2)
+> Individual, or (system) process acting on behalf of an individual, authorized to access a system.
 > Link: https://csrc.nist.gov/glossary/term/systemuser
 
-### NIST CSRC — NIST CSRC (NIST SP 800-171 Rev. 2, NIST SP 800-37 Rev. 2)
-> "Individual, or (system) process acting on behalf of an individual, authorized to access a system."
+### NIST CSRC — NIST CSRC (NIST SP 800-171r3)
+> An individual or (system) process acting on behalf of an individual that is authorized to access a system.
 > Link: https://csrc.nist.gov/glossary/term/systemuser
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-128)
-> "An individual or (system) process acting on behalf of an individual that is authorized to access information and information systems to perform assigned duties. Note: With respect to SecCM, an information system user is an individual who uses the information system functions, initiates change requests, and assists with functional testing."
+> An individual or (system) process acting on behalf of an individual that is authorized to access information and information systems to perform assigned duties. 
+> Note: With respect to SecCM, an information system user is an individual who uses the information system functions, initiates change requests, and assists with functional testing.
 > Link: https://csrc.nist.gov/glossary/term/systemuser
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> A system entity that consumes a product or service provided by the system, or that accesses and employs system resources to produce a product or service of the system. (See: access, [R2504]. Compare: authorized user, manager, operator, principal, privileged user, subject, subscriber, system entity, unauthorized user.)
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A system entity that consumes a product or service provided by the system, or that accesses and employs system resources to produce a product or service of the system. (See: access, [R2504]. Compare: authorized user, manager, operator, principal, privileged user, subject, subscriber, system entity, unauthorized user.)
 >
 > Usage: IDOCs that use this term SHOULD state a definition for it because the term is used in many ways and could easily be misunderstood:
 > - This term usually refers to an entity that has been authorized to access the system, but the term sometimes is used without regard for whether access is authorized.
@@ -58,13 +48,3 @@ sources:
 > - "Passive user": A system entity that is (a) outside the system's security perimeter *and* (b) can receive output from the system but cannot provide input or otherwise interact with the system.
 > - "Active user": A system entity that is (a) inside the system's security perimeter *or* (b) can provide input or otherwise interact with the system.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [access](access.md)
-- [manager](manager.md)
-- [operator](operator.md)
-- [principal](principal.md)
-- [subject](subject.md)
-- [subscriber](subscriber.md)
-- [authorized-user](authorized-user.md)
-- [privileged-user](privileged-user.md)

@@ -1,18 +1,11 @@
 ---
 term: thumbprint
 slug: thumbprint
-manual_locked: false
-summary: 'A pattern of curves formed by the ridges on the tip of a thumb. (See: biometric
-  authentication, fingerprint.) 2. (D) Synonym for some type of "hash result". (See:
-  biometric authentication.'
+summary: A pattern of curves formed by the ridges on the tip of a thumb.
 summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- fingerprint
-- biometric-authentication
-- hash-result
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -26,8 +19,3 @@ sources:
 >
 > Deprecated Usage: IDOCs SHOULD NOT use this term with definition 2 because that meaning mixes concepts in a potentially misleading way.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [fingerprint](fingerprint.md)
-- [biometric-authentication](biometric-authentication.md)
-- [hash-result](hash-result.md)

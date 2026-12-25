@@ -1,19 +1,16 @@
 ---
-term: Security Orchestration, Automation and Response (SOAR)
+term: Security Orchestration Automation and Response (SOAR)
 slug: security-orchestration-automation-and-response-soar
-manual_locked: false
 summary: SOAR stands for Security Orchestration, Automation, and Response. It is a
   stack of compatible software solutions that allows an organization to collect data
   about security threats from multiple sources and respond to low-level security events
   without human assistance.
 summary_source: Huntress Cybersecurity 101
 aliases:
-- Security Orchestration, Automation and Response
 - SOAR
 related_terms:
 - security-orchestration
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -21,7 +18,7 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "SOAR stands for Security Orchestration, Automation, and Response. It is a stack of compatible software solutions that allows an organization to collect data about security threats from multiple sources and respond to low-level security events without human assistance."
+> SOAR stands for Security Orchestration, Automation, and Response. It is a stack of compatible software solutions that allows an organization to collect data about security threats from multiple sources and respond to low-level security events without human assistance.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms

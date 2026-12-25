@@ -1,14 +1,11 @@
 ---
 term: <em>Oj</em>
 slug: em-oj-em
-manual_locked: false
 summary: The jth output block.
 summary_source: NIST CSRC (NIST SP 800-38A)
 aliases: []
-related_terms:
-- output-block
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-38A)
@@ -16,8 +13,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-38A)
-> "The jth output block."
+> The jth output block.
 > Link: https://csrc.nist.gov/glossary/term/o_sub_j
-
-## Related Terms
-- [output-block](output-block.md)

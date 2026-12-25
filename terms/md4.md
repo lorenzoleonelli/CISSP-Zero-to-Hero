@@ -1,32 +1,22 @@
 ---
 term: MD4
 slug: md4
-manual_locked: false
-summary: 'A cryptographic hash [R1320] that produces a 128-bit hash result and was
-  designed by Ron Rivest. (See: Derivation under "MD2", SHA-1.)'
-summary_source: IETF RFC 4949 (Normative / Defined term)
+summary: A cryptographic hash [R1320] that produces a 128-bit hash result and was
+  designed by Ron Rivest.
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- sha-1
 - cryptographic-hash
-- hash-result
-- md2
-- secure-hash-algorithm
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "A cryptographic hash [R1320] that produces a 128-bit hash result and was designed by Ron Rivest. (See: Derivation under "MD2", SHA-1.)"
+### IETF RFC 4949 — IETF RFC 4949
+> (N) A cryptographic hash [R1320] that produces a 128-bit hash result and was designed by Ron Rivest. (See: Derivation under "MD2", SHA-1.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [sha-1](sha-1.md)
 - [cryptographic-hash](cryptographic-hash.md)
-- [hash-result](hash-result.md)
-- [md2](md2.md)
-- [secure-hash-algorithm](secure-hash-algorithm.md)

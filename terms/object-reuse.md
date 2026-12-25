@@ -1,34 +1,24 @@
 ---
-term: object reuse
+term: Object Reuse
 slug: object-reuse
-manual_locked: false
-summary: '/COMPUSEC/ Reassignment and reuse of an area of a storage medium (e.g.,
-  random-access memory, floppy disk, magnetic tape) that once contained sensitive
-  data objects. Before being reassigned for use by a new subject, the area needs to
-  be erased or, in some cases, purged. [NCS04] (See: object.)'
-summary_source: IETF RFC 4949 (Normative / Defined term)
+summary: Reassignment and reuse of an area of a storage medium (e.g., random-access
+  memory, floppy disk, magnetic tape) that once contained sensitive data objects.
+  Before being reassigned for use by a new subject, the area needs to be erased or,
+  in some cases, purged. [NCS04]
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- object
-- random
-- sensitive
-- subject
-- compusec
-review_status: sourced_draft
-review_reasons: []
+- random-access-memory-ram
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "/COMPUSEC/ Reassignment and reuse of an area of a storage medium (e.g., random-access memory, floppy disk, magnetic tape) that once contained sensitive data objects. Before being reassigned for use by a new subject, the area needs to be erased or, in some cases, purged. [NCS04] (See: object.)"
+### IETF RFC 4949 — IETF RFC 4949
+> (N) /COMPUSEC/ Reassignment and reuse of an area of a storage medium (e.g., random-access memory, floppy disk, magnetic tape) that once contained sensitive data objects. Before being reassigned for use by a new subject, the area needs to be erased or, in some cases, purged. [NCS04] (See: object.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [object](object.md)
-- [random](random.md)
-- [sensitive](sensitive.md)
-- [subject](subject.md)
-- [compusec](compusec.md)
+- [random-access-memory-ram](random-access-memory-ram.md)

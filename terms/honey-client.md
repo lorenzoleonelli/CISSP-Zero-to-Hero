@@ -1,18 +1,12 @@
 ---
 term: Honey Client
 slug: honey-client
-manual_locked: false
-summary: Automated system simulating a user browsing websites. The system is typically
-  configured to detect web sites which exploit vulnerabilities in the browser. Also
-  known as Honey Client.
-summary_source: 'via Honeymonkey: SANS Glossary'
+summary: see Honeymonkey.
+summary_source: SANS Glossary
 aliases: []
 related_terms:
 - honeymonkey
-- exploit
-- browser
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -20,10 +14,8 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "see Honeymonkey."
+> see Honeymonkey.
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms
 - [honeymonkey](honeymonkey.md)
-- [exploit](exploit.md)
-- [browser](browser.md)

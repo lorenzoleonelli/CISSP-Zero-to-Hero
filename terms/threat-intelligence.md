@@ -1,17 +1,13 @@
 ---
 term: threat intelligence
 slug: threat-intelligence
-manual_locked: false
 summary: Threat information that has been aggregated, transformed, analyzed, interpreted,
   or enriched to provide the necessary context for decision-making processes.
 summary_source: NIST CSRC (NIST SP 800-150, NIST SP 1800-21B, NIST SP 800-172, NIST
   SP 800-172A, NIST SP 800-172r3)
 aliases: []
-related_terms:
-- threat-information
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-150, NIST SP 1800-21B, NIST SP 800-172, NIST SP 800-172A,
@@ -23,12 +19,9 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-150, NIST SP 1800-21B, NIST SP 800-172, NIST SP 800-172A, NIST SP 800-172r3)
-> "Threat information that has been aggregated, transformed, analyzed, interpreted, or enriched to provide the necessary context for decision-making processes."
+> Threat information that has been aggregated, transformed, analyzed, interpreted, or enriched to provide the necessary context for decision-making processes.
 > Link: https://csrc.nist.gov/glossary/term/threat_intelligence
 
 ### Huntress — Huntress Cybersecurity 101
-> "Threat intelligence is understanding what adversaries are doing, how they’re doing it, finding ways that you can implement the data to detect and disrupt them, and areas where you can gain advantages over attackers."
+> Threat intelligence is understanding what adversaries are doing, how they’re doing it, finding ways that you can implement the data to detect and disrupt them, and areas where you can gain advantages over attackers.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
-
-## Related Terms
-- [threat-information](threat-information.md)

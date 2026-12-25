@@ -1,18 +1,13 @@
 ---
 term: beyond A1
 slug: beyond-a1
-manual_locked: false
-summary: '/formal/ A level of security assurance that is beyond the highest level
-  (level A1) of criteria specified by the TCSEC. (See: Tutorial under "Trusted Computer
-  System Evaluation Criteria".) 2.'
+summary: A level of security assurance that is beyond the highest level (level A1)
+  of criteria specified by the TCSEC.
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- formal
-- assurance
-- tcsec
-review_status: sourced_draft
-review_reasons: []
+- trusted-computer-system-evaluation-criteria-tcsec
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -26,6 +21,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [formal](formal.md)
-- [assurance](assurance.md)
-- [tcsec](tcsec.md)
+- [trusted-computer-system-evaluation-criteria-tcsec](trusted-computer-system-evaluation-criteria-tcsec.md)

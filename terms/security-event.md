@@ -1,24 +1,22 @@
 ---
 term: security event
 slug: security-event
-manual_locked: false
 summary: 'An occurrence in a system that is relevant to the security of the system.
-  (See: security incident.) Tutorial: The term covers both events that are security
-  incidents and those that are not.'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+  Tutorial: The term covers both events that are security incidents and those that
+  are not.'
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
 - security-incident
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> An occurrence in a system that is relevant to the security of the system. (See: security incident.)
+### IETF RFC 4949 — IETF RFC 4949
+> (I) An occurrence in a system that is relevant to the security of the system. (See: security incident.)
 >
 > Tutorial: The term covers both events that are security incidents and those that are not. In a CA workstation, for example, a list of security events might include the following:
 > - Logging an operator into or out of the system.

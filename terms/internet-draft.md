@@ -1,26 +1,23 @@
 ---
 term: Internet-Draft
 slug: internet-draft
-manual_locked: false
 summary: 'A working document of the IETF, its areas, and its working groups. (RFC
-  2026) (Compare: RFC.) Usage: The term is customarily hyphenated when used either
-  as a adjective or a noun, even though the latter is not standard English punctuation.
-  Tutorial: An Internet-Draft is not an archival document like an RFC is.'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+  2026) Usage: The term is customarily hyphenated when used either as a adjective
+  or a noun, even though the latter is not standard English punctuation. Tutorial:
+  An Internet-Draft is not an archival document like an RFC is.'
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- request-for-comment-rfc
 - internet-engineering-task-force-ietf
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> A working document of the IETF, its areas, and its working groups. (RFC 2026) (Compare: RFC.)
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A working document of the IETF, its areas, and its working groups. (RFC 2026) (Compare: RFC.)
 >
 > Usage: The term is customarily hyphenated when used either as a adjective or a noun, even though the latter is not standard English punctuation.
 >
@@ -28,5 +25,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [request-for-comment-rfc](request-for-comment-rfc.md)
 - [internet-engineering-task-force-ietf](internet-engineering-task-force-ietf.md)

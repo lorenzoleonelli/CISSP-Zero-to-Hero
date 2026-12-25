@@ -1,20 +1,17 @@
 ---
 term: Measures of Effectiveness (MOE)
 slug: measures-of-effectiveness-moe
-manual_locked: false
 summary: Measures of Effectiveness is a probability model based on engineering concepts
   that allows one to approximate the impact a give action will have on an environment.
   In Information warfare it is the ability to attack or defend within an Internet
   environment.
 summary_source: SANS Glossary
 aliases:
-- Measures of Effectiveness
 - MOE
+- Measure of Effectiveness
 related_terms:
-- impact
 - information-warfare
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -22,9 +19,8 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "Measures of Effectiveness is a probability model based on engineering concepts that allows one to approximate the impact a give action will have on an environment. In Information warfare it is the ability to attack or defend within an Internet environment."
+> Measures of Effectiveness is a probability model based on engineering concepts that allows one to approximate the impact a give action will have on an environment. In Information warfare it is the ability to attack or defend within an Internet environment.
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms
-- [impact](impact.md)
 - [information-warfare](information-warfare.md)

@@ -1,16 +1,13 @@
 ---
 term: Incremental Backups
 slug: incremental-backups
-manual_locked: false
 summary: Incremental backups only backup the files that have been modified since the
   last backup. If dump levels are used, incremental backups only backup files changed
   since last backup of a lower dump level.
 summary_source: SANS Glossary
 aliases: []
-related_terms:
-- backup
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -18,8 +15,5 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "Incremental backups only backup the files that have been modified since the last backup. If dump levels are used, incremental backups only backup files changed since last backup of a lower dump level."
+> Incremental backups only backup the files that have been modified since the last backup. If dump levels are used, incremental backups only backup files changed since last backup of a lower dump level.
 > Link: https://www.sans.org/security-resources/glossary-of-terms
-
-## Related Terms
-- [backup](backup.md)

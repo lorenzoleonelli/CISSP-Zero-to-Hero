@@ -1,7 +1,6 @@
 ---
-term: National Essential Functions
+term: National Essential Functions (NEF)
 slug: national-essential-functions
-manual_locked: false
 summary: The select functions that are necessary to lead and sustain the United States
   during a catastrophic emergency and that, therefore, must be supported through COOP,
   COG, and ECG capabilities.
@@ -10,8 +9,7 @@ aliases:
 - NEF
 related_terms:
 - continuity-of-operations-plan-coop
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2022)
@@ -19,7 +17,7 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
-> "The select functions that are necessary to lead and sustain the United States during a catastrophic emergency and that, therefore, must be supported through COOP, COG, and ECG capabilities."
+> The select functions that are necessary to lead and sustain the United States during a catastrophic emergency and that, therefore, must be supported through COOP, COG, and ECG capabilities.
 > Link: https://csrc.nist.gov/glossary/term/national_essential_functions
 
 ## Related Terms

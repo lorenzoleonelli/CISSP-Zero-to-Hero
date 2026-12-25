@@ -1,7 +1,6 @@
 ---
 term: multilevel security mode
 slug: multilevel-security-mode
-manual_locked: false
 summary: A mode of system operation wherein (a) two or more security levels of information
   are allowed to be to be handled concurrently within the same system when some users
   having access to the system have neither a security clearance nor need-to-know for
@@ -9,11 +8,9 @@ summary: A mode of system operation wherein (a) two or more security levels of i
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- protection-level
+- security-level
 - security-clearance
-- formal-access-approval
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -29,6 +26,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [protection-level](protection-level.md)
+- [security-level](security-level.md)
 - [security-clearance](security-clearance.md)
-- [formal-access-approval](formal-access-approval.md)

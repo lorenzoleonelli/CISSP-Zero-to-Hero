@@ -1,46 +1,11 @@
 ---
 term: S-HTTP
 slug: s-http
-manual_locked: false
+redirect_to: secure-hypertext-transfer-protocol-s-http
 summary: 'An Internet protocol [R2660] for providing client-server security services
-  for HTTP communications. (Compare: https.) Tutorial: S-HTTP was originally specified
-  by CommerceNet, a coalition of businesses interested in developing the Internet
-  for commercial uses.'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
-aliases:
-- Secure Hypertext Transfer Protocol (S-HTTP)
-- Secure Hypertext Transfer Protocol
-related_terms:
-- https
-- internet-protocol-ip
-- client
-- server
-- hypertext-transfer-protocol-http
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
-sources:
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
+  for HTTP communications. Tutorial: S-HTTP was originally specified by CommerceNet,
+  a coalition of businesses interested in developing the Internet for commercial uses.'
+review_status: redirect
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "See: Secure Hypertext Transfer Protocol."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> An Internet protocol [R2660] for providing client-server security services for HTTP communications. (Compare: https.)
->
-> Tutorial: S-HTTP was originally specified by CommerceNet, a coalition of businesses interested in developing the Internet for commercial uses. Several message formats may be incorporated into S-HTTP clients and servers, particularly CMS and MOSS. S-HTTP supports choice of security policies, key management mechanisms, and cryptographic algorithms through option negotiation between parties for each transaction. S-HTTP supports modes of operation for both asymmetric and symmetric cryptography. S-HTTP attempts to avoid presuming a particular trust model, but it attempts to facilitate multiply rooted, hierarchical trust and anticipates that principals may have many public-key certificates.
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [https](https.md)
-- [internet-protocol-ip](internet-protocol-ip.md)
-- [client](client.md)
-- [server](server.md)
-- [hypertext-transfer-protocol-http](hypertext-transfer-protocol-http.md)
+This term is covered in [Secure Hypertext Transfer Protocol (S-HTTP)](secure-hypertext-transfer-protocol-s-http.md).

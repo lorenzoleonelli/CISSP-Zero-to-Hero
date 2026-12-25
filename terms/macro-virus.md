@@ -1,7 +1,6 @@
 ---
 term: Macro Virus
 slug: macro-virus
-manual_locked: false
 summary: A type of malicious code that attaches itself to documents and uses the macro
   programming capabilities of the document's application to execute, replicate, and
   spread or propagate itself.
@@ -9,8 +8,7 @@ summary_source: CISA Glossary
 aliases: []
 related_terms:
 - malicious-code
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -18,7 +16,7 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "A type of malicious code that attaches itself to documents and uses the macro programming capabilities of the document's application to execute, replicate, and spread or propagate itself."
+> A type of malicious code that attaches itself to documents and uses the macro programming capabilities of the document's application to execute, replicate, and spread or propagate itself.
 > Link: https://www.cisa.gov/
 
 ## Related Terms

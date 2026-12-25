@@ -1,22 +1,17 @@
 ---
-term: Payment Card Industry Data Security Standard
+term: Payment Card Industry Data Security Standard (PCI-DSS)
 slug: payment-card-industry-data-security-standard
-manual_locked: false
 summary: An information security standard administered by the Payment Card Industry
   Security Standards Council that is for organizations that handle branded credit
   cards from the major card schemes.
 summary_source: NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D)
 aliases:
-- PCI DSS
 - PCI-DSS
-- Payment Card Industry Data Security Standard (PCI-DSS)
+- PCI DSS
 related_terms:
 - information-security
-- payment-card
-- handle
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- payment-card-industry-pci
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D)
@@ -27,14 +22,13 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D)
-> "An information security standard administered by the Payment Card Industry Security Standards Council that is for organizations that handle branded credit cards from the major card schemes."
+> An information security standard administered by the Payment Card Industry Security Standards Council that is for organizations that handle branded credit cards from the major card schemes.
 > Link: https://csrc.nist.gov/glossary/term/payment_card_industry_data_security_standard
 
 ### Huntress — Huntress Cybersecurity 101
-> "The Payment Card Industry Data Security Standard (PCI DSS) is a globally recognized set of security protocols that protect credit card transactions from theft and fraud. It was established in 2004 and is maintained by the Payment Card Industry Security Standards Council (PCI SSC), which includes major financial brands like Visa, Mastercard, and American Express."
+> The Payment Card Industry Data Security Standard (PCI DSS) is a globally recognized set of security protocols that protect credit card transactions from theft and fraud. It was established in 2004 and is maintained by the Payment Card Industry Security Standards Council (PCI SSC), which includes major financial brands like Visa, Mastercard, and American Express.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
 - [information-security](information-security.md)
-- [payment-card](payment-card.md)
-- [handle](handle.md)
+- [payment-card-industry-pci](payment-card-industry-pci.md)

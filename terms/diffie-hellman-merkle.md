@@ -1,24 +1,21 @@
 ---
 term: Diffie-Hellman-Merkle
 slug: diffie-hellman-merkle
-manual_locked: false
 summary: 'A key-agreement algorithm published in 1976 by Whitfield Diffie and Martin
   Hellman [DH76, R2631]. Usage: The algorithm is most often called "Diffie-Hellman".'
-summary_source: IETF RFC 4949 (Normative / Defined term)
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- algorithm
-- dh
-review_status: sourced_draft
-review_reasons: []
+- diffie-hellman
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> A key-agreement algorithm published in 1976 by Whitfield Diffie and Martin Hellman [DH76, R2631].
+### IETF RFC 4949 — IETF RFC 4949
+> (N) A key-agreement algorithm published in 1976 by Whitfield Diffie and Martin Hellman [DH76, R2631].
 >
 > Usage: The algorithm is most often called "Diffie-Hellman". However, in the November 1978 issue of "IEEE Communications Magazine", Hellman wrote that the algorithm "is a public key distribution system, a concept developed by [Ralph C.] Merkle, and hence should be called 'Diffie-Hellman-Merkle' ... to recognize Merkle's equal contribution to the invention of public key cryptography."
 >
@@ -32,5 +29,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [algorithm](algorithm.md)
-- [dh](dh.md)
+- [diffie-hellman](diffie-hellman.md)

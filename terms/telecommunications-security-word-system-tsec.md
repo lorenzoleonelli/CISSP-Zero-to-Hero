@@ -1,30 +1,22 @@
 ---
-term: Telecommunications Security Word System (TSEC)
+term: Telecommunications Security Word System
 slug: telecommunications-security-word-system-tsec
-manual_locked: false
-summary: '/U.S. Government/ A terminology for designating telecommunication security
-  equipment. (Compare: TCSEC.) Tutorial: A TSEC designator has the following parts:
-  Prefix "TSEC/" for items and systems, or suffix "/TSEC" for assemblies.'
-summary_source: IETF RFC 4949 (Other / Non-security term)
+summary: 'A terminology for designating telecommunication security equipment. Tutorial:
+  A TSEC designator has the following parts: - Prefix "TSEC/" for items and systems,
+  or suffix "/TSEC" for assemblies.'
+summary_source: IETF RFC 4949
 aliases:
-- Telecommunications Security Word System
 - TSEC
-related_terms:
-- tcsec
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Other / Non-security term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Other / Non-security term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> /U.S. Government/ A terminology for designating telecommunication security equipment. (Compare: TCSEC.)
+### IETF RFC 4949 — IETF RFC 4949
+> (O) /U.S. Government/ A terminology for designating telecommunication security equipment. (Compare: TCSEC.)
 >
 > Tutorial: A TSEC designator has the following parts:
 > - Prefix "TSEC/" for items and systems, or suffix "/TSEC" for assemblies. (Often omitted when the context is clear.)
@@ -36,10 +28,3 @@ sources:
 > - Model number, usually two or three digits, assigned sequentially within each letter combination (e.g., KG-34, KG- 84).
 > - Optional suffix letter, used to designate a version. First version has no letter, next version has "A" (e.g., KG-84, KG- 84A), etc.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> "See: Telecommunications Security Nomenclature System. (Compare: TCSEC.)"
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [tcsec](tcsec.md)

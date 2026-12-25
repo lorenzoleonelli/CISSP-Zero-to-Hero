@@ -1,30 +1,23 @@
 ---
 term: brand certification authority (BCA)
 slug: brand-certification-authority-bca
-manual_locked: false
-summary: '/SET/ A CA owned by a payment card brand, such as MasterCard, Visa, or American
-  Express. [SET2] (See: certification hierarchy, SET.)'
-summary_source: IETF RFC 4949 (Other / Non-security term)
+summary: A CA owned by a payment card brand, such as MasterCard, Visa, or American
+  Express. [SET2]
+summary_source: IETF RFC 4949
 aliases:
-- brand certification authority
 - BCA
 related_terms:
-- certification-hierarchy
-- fortezza-trademark
-- payment-card
-review_status: sourced_draft
-review_reasons: []
+- certificate-authority-ca
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Other / Non-security term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> "/SET/ A CA owned by a payment card brand, such as MasterCard, Visa, or American Express. [SET2] (See: certification hierarchy, SET.)"
+### IETF RFC 4949 — IETF RFC 4949
+> (O) /SET/ A CA owned by a payment card brand, such as MasterCard, Visa, or American Express. [SET2] (See: certification hierarchy, SET.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [certification-hierarchy](certification-hierarchy.md)
-- [fortezza-trademark](fortezza-trademark.md)
-- [payment-card](payment-card.md)
+- [certificate-authority-ca](certificate-authority-ca.md)

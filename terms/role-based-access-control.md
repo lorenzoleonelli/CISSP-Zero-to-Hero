@@ -1,26 +1,90 @@
 ---
-term: Role Based Access Control
+term: Role-Based Access Control (RBAC)
 slug: role-based-access-control
-manual_locked: false
-summary: Role based access control assigns users to roles based on their organizational
-  functions and determines authorization based on those roles.
-summary_source: SANS Glossary
-aliases: []
+summary: Access control based on user roles (i.e., a collection of access authorizations
+  a user receives based on an explicit or implicit assumption of a given role). Role
+  permissions may be inherited through a role hierarchy and typically reflect the
+  permissions needed to perform defined functions within an organization.
+summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4)
+aliases:
+- RBAC
 related_terms:
-- rbac
-- authorization
-review_status: sourced_draft
-review_reasons: []
+- access-control
+review_status: sourced
 sources:
+- name: NIST CSRC
+  ref: NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4)
+  url: https://csrc.nist.gov/glossary/term/rbac
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-53 Rev. 5)
+  url: https://csrc.nist.gov/glossary/term/role_based_access_control
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-95)
+  url: https://csrc.nist.gov/glossary/term/role_based_access_control
+- name: IETF RFC 4949
+  ref: IETF RFC 4949
+  url: https://datatracker.ietf.org/doc/html/rfc4949
 - name: SANS
   ref: SANS Glossary
   url: https://www.sans.org/security-resources/glossary-of-terms
+- name: IETF RFC 4949
+  ref: IETF RFC 4949
+  url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
+### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4)
+> Access control based on user roles (i.e., a collection of access authorizations a user receives based on an explicit or implicit assumption of a given role). Role permissions may be inherited through a role hierarchy and typically reflect the permissions needed to perform defined functions within an organization. A given role may apply to a single individual or to several individuals.
+> Link: https://csrc.nist.gov/glossary/term/rbac
+
+### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 5)
+> Access control based on user roles (i.e., a collection of access authorizations that a user receives based on an explicit or implicit assumption of a given role). Role permissions may be inherited through a role hierarchy and typically reflect the permissions needed to perform defined functions within an organization. A given role may apply to a single individual or to several individuals.
+> Link: https://csrc.nist.gov/glossary/term/role_based_access_control
+
+### NIST CSRC — NIST CSRC (NIST SP 800-95)
+> A model for controlling access to resources where permitted actions on resources are identified with roles rather than with individual subject identities.
+> Link: https://csrc.nist.gov/glossary/term/role_based_access_control
+
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A form of identity-based access control wherein the system entities that are identified and controlled are functional positions in an organization or process. [Sand] (See: authorization, constraint, identity, principal, role.)
+>
+> Tutorial: Administrators assign permissions to roles as needed to perform functions in the system. Administrators separately assign user identities to roles. When a user accesses the system in an identity (for which the user has been registered) and initiates a session using a role (to which the user has been assigned), then the permissions that have been assigned to the role are available to be exercised by the user.
+>
+> The following diagram shows that role-based access control involves five different relationships: (a) administrators assign identities to roles, (b) administrators assign permissions to roles, (c) administrators assign roles to roles, (d) users select identities in sessions, and (e) users select roles in sessions. Security policies may define constraints on these assignments and selections.
+>
+> ```text
+>    (c) Permission Inheritance Assignments (i.e., Role Hierarchy)
+>                          [Constraints]
+>                             +=====+
+>                             |     |
+>              (a) Identity   v     v  (b) Permission
+> +----------+  Assignments  +-------+  Assignments  +----------+
+> |Identities|<=============>| Roles |<=============>|Permissions|
+> +----------+ [Constraints] +-------+ [Constraints] +----------+
+>      |   |                   ^   ^
+>      |   |   +-----------+   |   |       +---------------------+
+>      |   |   | +-------+ |   |   |       |       Legend        |
+>      |   +====>|Session|=====+   |       |                     |
+>      |       | +-------+ |       |       |     One-to-One      |
+>      |       |    ...   |       |       | =================== |
+>      |       | +-------+ |       |       |                     |
+>      +========>|Session|=========+       |     One-to-Many     |
+> (d) Identity | +-------+ |  (e) Role     | ==================> |
+>  Selections  |           | Selections    |                     |
+> [Constraints]|  Access   |[Constraints]  |    Many-to-Many     |
+>              | Sessions  |               | <=================> |
+>              +-----------+               +---------------------+
+> ```
+> Link: https://datatracker.ietf.org/doc/html/rfc4949
+
 ### SANS — SANS Glossary
-> "Role based access control assigns users to roles based on their organizational functions and determines authorization based on those roles."
+> Role based access control assigns users to roles based on their organizational functions and determines authorization based on those roles.
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
+### IETF RFC 4949 — IETF RFC 4949
+> (N) See: role-based access control, rule-based access control.
+>
+> Deprecated Usage: IDOCs that use this term SHOULD state a definition for it because the abbreviation is ambiguous.
+> Link: https://datatracker.ietf.org/doc/html/rfc4949
+
 ## Related Terms
-- [rbac](rbac.md)
-- [authorization](authorization.md)
+- [access-control](access-control.md)

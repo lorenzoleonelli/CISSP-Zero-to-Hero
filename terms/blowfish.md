@@ -1,31 +1,25 @@
 ---
 term: Blowfish
 slug: blowfish
-manual_locked: false
-summary: 'A symmetric block cipher with variable-length key (32 to 448 bits) designed
+summary: A symmetric block cipher with variable-length key (32 to 448 bits) designed
   in 1993 by Bruce Schneier as an unpatented, license-free, royalty-free replacement
-  for DES or IDEA. [Schn] (See: Twofish.)'
-summary_source: IETF RFC 4949 (Normative / Defined term)
+  for DES or IDEA. [Schn]
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- twofish
 - block-cipher
 - data-encryption-standard-des
-- idea
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "A symmetric block cipher with variable-length key (32 to 448 bits) designed in 1993 by Bruce Schneier as an unpatented, license-free, royalty-free replacement for DES or IDEA. [Schn] (See: Twofish.)"
+### IETF RFC 4949 — IETF RFC 4949
+> (N) A symmetric block cipher with variable-length key (32 to 448 bits) designed in 1993 by Bruce Schneier as an unpatented, license-free, royalty-free replacement for DES or IDEA. [Schn] (See: Twofish.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [twofish](twofish.md)
 - [block-cipher](block-cipher.md)
 - [data-encryption-standard-des](data-encryption-standard-des.md)
-- [idea](idea.md)

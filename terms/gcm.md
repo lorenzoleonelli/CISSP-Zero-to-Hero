@@ -1,26 +1,11 @@
 ---
 term: GCM
 slug: gcm
-manual_locked: false
-summary: Galois/Counter Mode
-summary_source: NIST CSRC (NIST SP 800-38D)
-aliases:
-- Galois Counter Mode
-- Galois/Counter Mode
-- Google Cloud Messenger
-related_terms:
-- galois-counter-mode
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-38D)
-  url: https://csrc.nist.gov/glossary/term/gcm
+redirect_to: galois-counter-mode
+summary: 'Galois/Counter Mode (GCM): a block cipher mode that combines counter-mode
+  encryption with Galois-field authentication, providing confidentiality and integrity
+  together, as in AES-GCM. A nonce must never be reused with the same key.'
+review_status: redirect
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-38D)
-> "Galois/Counter Mode"
-> Link: https://csrc.nist.gov/glossary/term/gcm
-
-## Related Terms
-- [galois-counter-mode](galois-counter-mode.md)
+This term is covered in [Galois/Counter Mode (GCM)](galois-counter-mode.md).

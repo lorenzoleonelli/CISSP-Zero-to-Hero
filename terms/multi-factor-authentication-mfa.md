@@ -1,36 +1,11 @@
 ---
 term: Multi-Factor Authentication (MFA)
 slug: multi-factor-authentication-mfa
-manual_locked: false
-summary: An authentication method that requires users to provide two or more verification
-  factors before granting access or signing in. These factors can include something
-  only the user would know (e.g., password/PIN), something only the user would have
-  (e.g., token) or something only the user is (e.g., biometric).
-summary_source: Huntress Cybersecurity 101
-aliases:
-- Multi-Factor Authentication
-- MFA
-related_terms:
-- authentication
-- verification
-- password
-- biometric
-- personal-identification-number-pin
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: Huntress
-  ref: Huntress Cybersecurity 101
-  url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
+redirect_to: multi-factor-authentication
+summary: Authentication using two or more different factors to achieve authentication.
+  Factors include something you know (e.g., PIN, password); something you have (e.g.,
+  cryptographic identification device, token); or something you are (e.g., biometric).
+review_status: redirect
 ---
 
-### Huntress — Huntress Cybersecurity 101
-> "An authentication method that requires users to provide two or more verification factors before granting access or signing in. These factors can include something only the user would know (e.g., password/PIN), something only the user would have (e.g., token) or something only the user is (e.g., biometric). MFA then uses these factors to confirm the identity of someone who is requesting access to an application, website or another resource. MFA is a key factor in account takeover defense."
-> Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
-
-## Related Terms
-- [authentication](authentication.md)
-- [verification](verification.md)
-- [password](password.md)
-- [biometric](biometric.md)
-- [personal-identification-number-pin](personal-identification-number-pin.md)
+This term is covered in [Multifactor Authentication (MFA)](multi-factor-authentication.md).

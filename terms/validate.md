@@ -1,20 +1,12 @@
 ---
 term: validate
 slug: validate
-manual_locked: false
 summary: 'Establish the soundness or correctness of a construct. Example: certificate
-  validation. (See: validate vs. verify.) 2. (I) To officially approve something,
-  sometimes in relation to a standard. Example: NIST validates cryptographic modules
-  for conformance with [FP140].'
+  validation.'
 summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- correctness
-- certificate-validation
-- validate-vs-verify
-- national-institute-of-standards-and-technology-nist
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -26,9 +18,3 @@ sources:
 >
 > 2. (I) To officially approve something, sometimes in relation to a standard. Example: NIST validates cryptographic modules for conformance with [FP140].
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [correctness](correctness.md)
-- [certificate-validation](certificate-validation.md)
-- [validate-vs-verify](validate-vs-verify.md)
-- [national-institute-of-standards-and-technology-nist](national-institute-of-standards-and-technology-nist.md)

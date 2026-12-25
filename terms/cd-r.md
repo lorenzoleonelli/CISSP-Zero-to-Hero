@@ -1,26 +1,14 @@
 ---
 term: CD-R
 slug: cd-r
-manual_locked: false
-summary: ACompact Disc Recordable(CD-R) is aCD thatcan be written on only once but
-  read manytimes. Also known as WORM.
-summary_source: NIST CSRC (NIST SP 800-88 Rev. 1)
-aliases:
-- CD-Recordable
-- Compact Disc-Recordable
+summary: CD-R has 2 meanings.
 related_terms:
-- write-once-read-many
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-88 Rev. 1)
-  url: https://csrc.nist.gov/glossary/term/cd_r
+- cd-recordable
+- compact-disc-recordable
+review_status: disambiguation
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-88 Rev. 1)
-> "ACompact Disc Recordable(CD-R) is aCD thatcan be written on only once but read manytimes. Also known as WORM."
-> Link: https://csrc.nist.gov/glossary/term/cd_r
+**CD-R** can mean:
 
-## Related Terms
-- [write-once-read-many](write-once-read-many.md)
+- [CD-Recordable](cd-recordable.md): ACompact Disc Recordable(CD-R) is aCD thatcan be written on only once but read manytimes. Also known as WORM.
+- [Compact Disc-Recordable](compact-disc-recordable.md): ACompact Disc Recordable(CD-R) is aCD thatcan be written on only once but read manytimes. Also known as WORM.

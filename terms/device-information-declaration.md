@@ -1,7 +1,6 @@
 ---
 term: device information declaration
 slug: device-information-declaration
-manual_locked: false
 summary: A trusted digital assertion with information about the IoT device, such as
   the identity or certificate of the device owner and possibly the identities or certificates
   of any other entities that the device owner has authorized to onboard the device
@@ -9,12 +8,8 @@ summary: A trusted digital assertion with information about the IoT device, such
 summary_source: NIST CSRC (NIST IR 8350)
 aliases: []
 related_terms:
-- trusted
-- iot-device
-- identity
-- certificate
-review_status: sourced_draft
-review_reasons: []
+- internet-of-things-iot
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST IR 8350)
@@ -22,11 +17,8 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST IR 8350)
-> "A trusted digital assertion with information about the IoT device, such as the identity or certificate of the device owner and possibly the identities or certificates of any other entities that the device owner has authorized to onboard the device on its behalf."
+> A trusted digital assertion with information about the IoT device, such as the identity or certificate of the device owner and possibly the identities or certificates of any other entities that the device owner has authorized to onboard the device on its behalf.
 > Link: https://csrc.nist.gov/glossary/term/device_information_declaration
 
 ## Related Terms
-- [trusted](trusted.md)
-- [iot-device](iot-device.md)
-- [identity](identity.md)
-- [certificate](certificate.md)
+- [internet-of-things-iot](internet-of-things-iot.md)

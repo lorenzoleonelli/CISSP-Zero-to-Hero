@@ -1,30 +1,23 @@
 ---
 term: OAKLEY
 slug: oakley
-manual_locked: false
 summary: 'A key establishment protocol (proposed for IPsec but superseded by IKE)
   based on the Diffie-Hellman-Merkle algorithm and designed to be a compatible component
   of ISAKMP. [R2412] Tutorial: OAKLEY establishes a shared key with an assigned identifier
   and associated authenticated identities for parties; i.e., OAKLEY…'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- key-establishment
-- diffie-hellman-merkle
-- algorithm
-- identifier
 - internet-key-exchange-ike
-- internet-security-association-and-key-management-protocol-isakmp
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> A key establishment protocol (proposed for IPsec but superseded by IKE) based on the Diffie-Hellman-Merkle algorithm and designed to be a compatible component of ISAKMP. [R2412]
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A key establishment protocol (proposed for IPsec but superseded by IKE) based on the Diffie-Hellman-Merkle algorithm and designed to be a compatible component of ISAKMP. [R2412]
 >
 > Tutorial: OAKLEY establishes a shared key with an assigned identifier and associated authenticated identities for parties;
 >
@@ -32,9 +25,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [key-establishment](key-establishment.md)
-- [diffie-hellman-merkle](diffie-hellman-merkle.md)
-- [algorithm](algorithm.md)
-- [identifier](identifier.md)
 - [internet-key-exchange-ike](internet-key-exchange-ike.md)
-- [internet-security-association-and-key-management-protocol-isakmp](internet-security-association-and-key-management-protocol-isakmp.md)

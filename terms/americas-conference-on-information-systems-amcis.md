@@ -1,17 +1,15 @@
 ---
 term: Americas Conference on Information Systems (AMCIS)
 slug: americas-conference-on-information-systems-amcis
-manual_locked: false
 summary: The Americas' Conference on Information Systems (AMCIS) is one of the leading
   annual conferences for presenting the broadest variety of research by IS/IT scholars
   in North America and beyond.
 summary_source: CISA Glossary
 aliases:
-- Americas Conference on Information Systems
 - AMCIS
-related_terms: []
-review_status: sourced_draft
-review_reasons: []
+related_terms:
+- information-system
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -19,5 +17,8 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "The Americas' Conference on Information Systems (AMCIS) is one of the leading annual conferences for presenting the broadest variety of research by IS/IT scholars in North America and beyond."
+> The Americas' Conference on Information Systems (AMCIS) is one of the leading annual conferences for presenting the broadest variety of research by IS/IT scholars in North America and beyond.
 > Link: https://www.cisa.gov/
+
+## Related Terms
+- [information-system](information-system.md)

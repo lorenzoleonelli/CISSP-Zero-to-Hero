@@ -1,16 +1,12 @@
 ---
 term: Entropy Source
 slug: entropy-source
-manual_locked: false
 summary: The combination of a noise source, health tests, and optional conditioning
   component that produce bitstrings containing entropy.
 summary_source: NIST CSRC (NIST IR 8427)
 aliases: []
-related_terms:
-- entropy
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST IR 8427)
@@ -24,16 +20,13 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST IR 8427)
-> "The combination of a noise source, health tests, and optional conditioning component that produce bitstrings containing entropy."
+> The combination of a noise source, health tests, and optional conditioning component that produce bitstrings containing entropy.
 > Link: https://csrc.nist.gov/glossary/term/entropy_source
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
-> "A physical source of information whose output either appears to be random in itself or by applying some filtering/distillation process. This output is used as input to either a RNG or PRNG."
+> A physical source of information whose output either appears to be random in itself or by applying some filtering/distillation process. This output is used as input to either a RNG or PRNG.
 > Link: https://csrc.nist.gov/glossary/term/entropy_source
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-90A Rev. 1)
-> "A combination of a noise source (e.g., thermal noise or hard drive seek times), health tests, and an optional conditioning component. The entropy source produces random bitstrings to be used by an RBG."
+> A combination of a noise source (e.g., thermal noise or hard drive seek times), health tests, and an optional conditioning component. The entropy source produces random bitstrings to be used by an RBG.
 > Link: https://csrc.nist.gov/glossary/term/entropy_source
-
-## Related Terms
-- [entropy](entropy.md)

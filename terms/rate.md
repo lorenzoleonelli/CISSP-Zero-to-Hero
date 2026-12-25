@@ -1,16 +1,13 @@
 ---
 term: Rate
 slug: rate
-manual_locked: false
 summary: The number of input bits processed or output bits generated per invocation
   of the underlying permutation.
 summary_source: NIST CSRC (NIST SP 800-232)
 aliases: []
 related_terms:
 - permutation
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-232)
@@ -21,11 +18,11 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-232)
-> "The number of input bits processed or output bits generated per invocation of the underlying permutation."
+> The number of input bits processed or output bits generated per invocation of the underlying permutation.
 > Link: https://csrc.nist.gov/glossary/term/rate
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-185)
-> "In the sponge construction, the number of input bits processed per invocation of the underlying function."
+> In the sponge construction, the number of input bits processed per invocation of the underlying function.
 > Link: https://csrc.nist.gov/glossary/term/rate
 
 ## Related Terms

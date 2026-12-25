@@ -1,18 +1,13 @@
 ---
-term: lattice model
+term: Lattice Model
 slug: lattice-model
-manual_locked: false
-summary: 'A description of the semantic structure formed by a finite set of security
-  levels, such as those used in military organizations. (See: dominate, lattice, security
-  model.) 2.'
+summary: A description of the semantic structure formed by a finite set of security
+  levels, such as those used in military organizations.
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- dominate
-- lattice
-- security-model
-review_status: sourced_draft
-review_reasons: []
+- security-level
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -26,6 +21,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [dominate](dominate.md)
-- [lattice](lattice.md)
-- [security-model](security-model.md)
+- [security-level](security-level.md)

@@ -1,18 +1,11 @@
 ---
 term: hack
 slug: hack
-manual_locked: false
-summary: '1a. (I) /verb/ To work on something, especially to program a computer. (See:
-  hacker.) 1b. (I) /verb/ To do some kind of mischief, especially to play a prank
-  on, or penetrate, a system. (See: hacker, cracker.) 2.'
+summary: To work on something, especially to program a computer.
 summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- hacker
-- cracker
-- penetrate
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -30,8 +23,3 @@ sources:
 >
 > See [Raym] for several other meanings of this term and also definitions of several derivative terms.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [hacker](hacker.md)
-- [cracker](cracker.md)
-- [penetrate](penetrate.md)

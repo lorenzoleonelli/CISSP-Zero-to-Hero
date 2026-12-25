@@ -1,67 +1,58 @@
 ---
 term: Uniform Resource Locator (URL)
 slug: uniform-resource-locator-url
-manual_locked: false
-summary: The global address of documents and other resources on the World Wide Web.
-  The first part of the address indicates what protocol to use, and the second part
-  specifies the IP address or the domain name where the resource is located. For example,
-  http://www.pcwebopedia.com/ind....
-summary_source: SANS Glossary
+summary: A uniform resource locator, or URL, is a short string containing an address
+  which refers to an object in the "web." URLs are a subset of URIs.
+summary_source: NIST CSRC (NIST SP 800-15)
 aliases:
-- Uniform Resource Locator
 - URL
-- Universal Resource Locator
-- Universal Resource Locators
-related_terms:
-- uniform-resource-name-urn
-- ip-address
-- domain-name
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
-- name: SANS
-  ref: SANS Glossary
-  url: https://www.sans.org/security-resources/glossary-of-terms
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-15)
   url: https://csrc.nist.gov/glossary/term/uniform_resource_locator
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 1800-15B)
+  url: https://csrc.nist.gov/glossary/term/uniform_resource_locator
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 1800-15C)
+  url: https://csrc.nist.gov/glossary/term/uniform_resource_locator
+- name: CISA
+  ref: CISA Glossary
+  url: https://www.cisa.gov/
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-### SANS — SANS Glossary
-> "The global address of documents and other resources on the World Wide Web. The first part of the address indicates what protocol to use, and the second part specifies the IP address or the domain name where the resource is located. For example, http://www.pcwebopedia.com/ind...."
-> Link: https://www.sans.org/security-resources/glossary-of-terms
-
-### CISA — CISA Glossary
-> "A web address that specifies the location of a resource on the internet and the mechanism used to retrieve it."
-> Link: https://www.cisa.gov/
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-15)
-> "A uniform resource locator, or URL, is a short string containing an address which refers to an object in the "web." URLs are a subset of URIs."
+> A uniform resource locator, or URL, is a short string containing an address which refers to an object in the "web." URLs are a subset of URIs.
 > Link: https://csrc.nist.gov/glossary/term/uniform_resource_locator
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> A URI that describes the access method and location of an information resource object on the Internet. (See: Usage under "URI". Compare: URN.)
+### NIST CSRC — NIST CSRC (NIST SP 1800-15B)
+> A reference to a web resource that specifies its location on a computer network and a mechanism for retrieving it. A typical URL could have the form http://www.example.com/index.html, which indicates a protocol (http), a host name (www.example.com), and a file name (index.html). Also sometimes referred to as a web address.
+> Link: https://csrc.nist.gov/glossary/term/uniform_resource_locator
+
+### NIST CSRC — NIST CSRC (NIST SP 1800-15C)
+> A reference to a web resource that specifies its location on a computer network and a mechanism for retrieving it. A typical URL could have the form http://www.example.com/index.html, which indicates a protocol (hypertext transfer protocol [http]), a host name (www.example.com), and a file name (index.html). Also sometimes referred to as a web address.
+> Link: https://csrc.nist.gov/glossary/term/uniform_resource_locator
+
+### CISA — CISA Glossary
+> A web address that specifies the location of a resource on the internet and the mechanism used to retrieve it.
+> Link: https://www.cisa.gov/
+
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A URI that describes the access method and location of an information resource object on the Internet. (See: Usage under "URI". Compare: URN.)
 >
 > Tutorial: The term URL "refers to the subset of URIs that, besides identifying a resource, provide a means of locating the resource by describing its primary access mechanism (e.g., its network 'location')." (RFC 3986)
 >
 > A URL provides explicit instructions on how to access the named object. For example, "ftp://bbnarchive.bbn.com/foo/bar/picture/cambridge.zip" is a URL. The part before the colon specifies the access scheme or protocol, and the part after the colon is interpreted according to that access method. Usually, two slashes after the colon indicate the host name of a server (written as a domain name). In an FTP or HTTP URL, the host name is followed by the path name of a file on the server. The last (optional) part of a URL may be either a fragment identifier that indicates a position in the file, or a query string.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "See: uniform resource locator."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [uniform-resource-name-urn](uniform-resource-name-urn.md)
-- [ip-address](ip-address.md)
-- [domain-name](domain-name.md)
+### SANS — SANS Glossary
+> The global address of documents and other resources on the World Wide Web. The first part of the address indicates what protocol to use, and the second part specifies the IP address or the domain name where the resource is located. For example, http://www.pcwebopedia.com/ind....
+> Link: https://www.sans.org/security-resources/glossary-of-terms

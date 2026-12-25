@@ -1,16 +1,15 @@
 ---
-term: central services node
+term: central services node (CSN)
 slug: central-services-node
-manual_locked: false
 summary: The Key Management Infrastructure core node that provides central security
   management and data management services.
 summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases:
 - CSN
+- Central Service Node
 related_terms:
 - key-management
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
@@ -18,7 +17,7 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "The Key Management Infrastructure core node that provides central security management and data management services."
+> The Key Management Infrastructure core node that provides central security management and data management services.
 > Link: https://csrc.nist.gov/glossary/term/central_services_node
 
 ## Related Terms

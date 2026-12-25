@@ -1,17 +1,14 @@
 ---
 term: multipath
 slug: multipath
-manual_locked: false
 summary: The propagation phenomenon that results in signals reaching the receiving
   antenna by two or more paths. When two or more signals arrive simultaneously, wave
   interference results. The received signal fades if the wave interference is time
   varying or if one of the terminals is in motion.
 summary_source: NIST CSRC (NISTIR 8323, NIST IR 8323r1)
 aliases: []
-related_terms:
-- interference
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8323, NIST IR 8323r1)
@@ -19,8 +16,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 8323, NIST IR 8323r1)
-> "The propagation phenomenon that results in signals reaching the receiving antenna by two or more paths. When two or more signals arrive simultaneously, wave interference results. The received signal fades if the wave interference is time varying or if one of the terminals is in motion."
+> The propagation phenomenon that results in signals reaching the receiving antenna by two or more paths. When two or more signals arrive simultaneously, wave interference results. The received signal fades if the wave interference is time varying or if one of the terminals is in motion.
 > Link: https://csrc.nist.gov/glossary/term/multipath
-
-## Related Terms
-- [interference](interference.md)

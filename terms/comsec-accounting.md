@@ -1,25 +1,20 @@
 ---
 term: COMSEC accounting
 slug: comsec-accounting
-manual_locked: false
-summary: /U.S. Government/ The process of creating, collecting, and maintaining data
-  records that describe the status and custody of designated items of COMSEC material.
-summary_source: IETF RFC 4949 (Other / Non-security term)
+summary: The process of creating, collecting, and maintaining data records that describe
+  the status and custody of designated items of COMSEC material.
+summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- accounting-legend-code
-- comsec-material
-- administrative-incident-comsec
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Other / Non-security term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> /U.S. Government/ The process of creating, collecting, and maintaining data records that describe the status and custody of designated items of COMSEC material. (See: accounting legend code.)
+### IETF RFC 4949 — IETF RFC 4949
+> (O) /U.S. Government/ The process of creating, collecting, and maintaining data records that describe the status and custody of designated items of COMSEC material. (See: accounting legend code.)
 >
 > Tutorial: Almost any secure information system needs to record a security audit trail, but a system that manages COMSEC material needs to record additional data about the status and custody of COMSEC items.
 > - COMSEC tracking: The process of automatically collecting, recording, and managing information that describes the status of designated items of COMSEC material at all times during each product's lifecycle.
@@ -29,8 +24,3 @@ sources:
 >
 > Data that is used purely for tracking need be retained only temporarily, until an item's status changes. Data that is used for controlling is retained indefinitely to ensure accountability and support compromise recovery.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [accounting-legend-code](accounting-legend-code.md)
-- [comsec-material](comsec-material.md)
-- [administrative-incident-comsec](administrative-incident-comsec.md)

@@ -1,53 +1,27 @@
 ---
-term: Identity Provider (IdP)
+term: Identity Provider
 slug: identity-provider-idp
-manual_locked: false
 summary: The party in a federation transaction that creates an assertion for the subscriber
   and transmits the assertion to the RP.
 summary_source: NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
 aliases:
-- Identity Provider
 - IdP
-- Credential Service Provider
-related_terms:
-- credential-service-provider-csp
-- federation-transaction
-- subscriber
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- IP
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
   url: https://csrc.nist.gov/glossary/term/identity_provider
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 1800-17c)
-  url: https://csrc.nist.gov/glossary/term/identity_provider
-- name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-63-3)
-  url: https://csrc.nist.gov/glossary/term/identity_provider
-- name: NIST CSRC
-  ref: NIST CSRC (NISTIR 8149)
-  url: https://csrc.nist.gov/glossary/term/identity_provider
+  url: https://csrc.nist.gov/glossary/term/credential_service_provider
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
-> "The party in a federation transaction that creates an assertion for the subscriber and transmits the assertion to the RP."
-> Link: https://csrc.nist.gov/glossary/term/identity_provider
-
-### NIST CSRC — NIST CSRC (NIST SP 1800-17c)
-> "A trusted entity that issues or registers subscriber authenticators and issues electronic credentials to subscribers. A CSP may be an independent third party or issue credentials for its own use."
+> The party in a federation transaction that creates an assertion for the subscriber and transmits the assertion to the RP.
 > Link: https://csrc.nist.gov/glossary/term/identity_provider
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-3)
-> "The party that manages the subscriber’s primary authentication credentials and issues assertions derived from those credentials. This is commonly the CSP as discussed within this document suite."
-> Link: https://csrc.nist.gov/glossary/term/identity_provider
-
-### NIST CSRC — NIST CSRC (NISTIR 8149)
-> "See Credential Service Provider."
-> Link: https://csrc.nist.gov/glossary/term/identity_provider
-
-## Related Terms
-- [credential-service-provider-csp](credential-service-provider-csp.md)
-- [federation-transaction](federation-transaction.md)
-- [subscriber](subscriber.md)
+> The party that manages the subscriber’s primary authentication credentials and issues assertions derived from those credentials. This is commonly the CSP as discussed within this document suite.
+> Link: https://csrc.nist.gov/glossary/term/credential_service_provider

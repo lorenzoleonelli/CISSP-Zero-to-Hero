@@ -1,17 +1,14 @@
 ---
 term: Token Theft
 slug: token-theft
-manual_locked: false
 summary: Token theft is when cybercriminals steal authentication tokens to gain unauthorized
   access to online accounts, systems, or sensitive data.
 summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
-- authentication
+- cybercriminals
 - unauthorized-access
-- sensitive
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -19,10 +16,9 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "Token theft is when cybercriminals steal authentication tokens to gain unauthorized access to online accounts, systems, or sensitive data."
+> Token theft is when cybercriminals steal authentication tokens to gain unauthorized access to online accounts, systems, or sensitive data.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [authentication](authentication.md)
+- [cybercriminals](cybercriminals.md)
 - [unauthorized-access](unauthorized-access.md)
-- [sensitive](sensitive.md)

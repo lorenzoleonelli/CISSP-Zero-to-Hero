@@ -1,15 +1,12 @@
 ---
 term: Fault Line Attacks
 slug: fault-line-attacks
-manual_locked: false
 summary: Fault Line Attacks use weaknesses between interfaces of systems to exploit
   gaps in coverage.
 summary_source: SANS Glossary
 aliases: []
-related_terms:
-- exploit
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -17,8 +14,5 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "Fault Line Attacks use weaknesses between interfaces of systems to exploit gaps in coverage."
+> Fault Line Attacks use weaknesses between interfaces of systems to exploit gaps in coverage.
 > Link: https://www.sans.org/security-resources/glossary-of-terms
-
-## Related Terms
-- [exploit](exploit.md)

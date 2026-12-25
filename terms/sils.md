@@ -1,37 +1,9 @@
 ---
 term: SILS
 slug: sils
-manual_locked: false
-summary: 'The IEEE 802.10 standards committee. (See: [FP191].) 2.'
-summary_source: IETF RFC 4949
-aliases:
-- Standards for Interoperable LAN/MAN Security (SILS)
-- Standards for Interoperable LAN/MAN Security
-related_terms:
-- ieee-802-10
-- institute-of-electrical-and-electronics-engineers-ieee
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
-sources:
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: IETF RFC 4949
-  ref: IETF RFC 4949
-  url: https://datatracker.ietf.org/doc/html/rfc4949
+redirect_to: standards-for-interoperable-lan-man-security-sils
+summary: The IEEE 802.10 standards committee.
+review_status: redirect
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "See: Standards for Interoperable LAN/MAN Security."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### IETF RFC 4949 — IETF RFC 4949
-> 1. (N) The IEEE 802.10 standards committee. (See: [FP191].)
->
-> 2. (N) A set of IEEE standards, which has eight parts: (a) Model, including security management, (b) Secure Data Exchange protocol, (c) Key Management, (d) [has been incorporated in (a)], (e) SDE Over Ethernet 2.0, (f) SDE Sublayer Management, (g) SDE Security Labels, and (h) SDE PICS Conformance. Parts b, e, f, g, and h are incorporated in IEEE Standard 802.10-1998.
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [ieee-802-10](ieee-802-10.md)
-- [institute-of-electrical-and-electronics-engineers-ieee](institute-of-electrical-and-electronics-engineers-ieee.md)
+This term is covered in [Standards for Interoperable LAN/MAN Security (SILS)](standards-for-interoperable-lan-man-security-sils.md).

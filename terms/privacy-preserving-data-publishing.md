@@ -1,15 +1,12 @@
 ---
 term: privacy preserving data publishing
 slug: privacy-preserving-data-publishing
-manual_locked: false
 summary: methods and tools for publishing data in a more hostile environment, so that
   the published data remains practically useful while individual privacy is preserved
 summary_source: NIST CSRC (NISTIR 8053)
 aliases: []
-related_terms:
-- internet-protocol-ip
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8053)
@@ -17,8 +14,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 8053)
-> "methods and tools for publishing data in a more hostile environment, so that the published data remains practically useful while individual privacy is preserved"
+> methods and tools for publishing data in a more hostile environment, so that the published data remains practically useful while individual privacy is preserved
 > Link: https://csrc.nist.gov/glossary/term/privacy_preserving_data_publishing
-
-## Related Terms
-- [internet-protocol-ip](internet-protocol-ip.md)

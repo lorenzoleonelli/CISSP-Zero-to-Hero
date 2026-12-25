@@ -1,24 +1,18 @@
 ---
 term: seal
 slug: seal
-manual_locked: false
 summary: 'To use asymmetric cryptography to encrypt plain text with a public key in
   such a way that only the holder of the matching private key can learn what was the
-  plain text. [Chau] (Compare: shroud, wrap.) Deprecated Usage: An IDOC SHOULD NOT
-  use this term with definition 1 unless the IDOC includes the definition, because…'
+  plain text. [Chau] Deprecated Usage: An IDOC SHOULD NOT use this term with definition
+  1 unless the IDOC includes the definition, because the definition is not…'
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- shroud
-- wrap
-- salt
-- sign
 - asymmetric-cryptography
-- encrypt
-- plain-text
+- plaintext
 - public-key
-review_status: sourced_draft
-review_reasons: []
+- private-key
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -38,11 +32,7 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [shroud](shroud.md)
-- [wrap](wrap.md)
-- [salt](salt.md)
-- [sign](sign.md)
 - [asymmetric-cryptography](asymmetric-cryptography.md)
-- [encrypt](encrypt.md)
-- [plain-text](plain-text.md)
+- [plaintext](plaintext.md)
 - [public-key](public-key.md)
+- [private-key](private-key.md)

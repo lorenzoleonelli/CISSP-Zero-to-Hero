@@ -1,14 +1,9 @@
 ---
 term: WEP
 slug: wep
-manual_locked: false
 redirect_to: wired-equivalent-privacy-wep
-summary: A security protocol for wireless local area networks defined in the standard
-  IEEE 802.11b.
-summary_source: SANS Glossary
-aliases: []
-related_terms:
-- wired-equivalent-privacy-wep
+summary: 'A cryptographic protocol that is defined in the IEEE 802.11 standard and
+  encapsulates the packets on wireless LANs. Usage: a.k.a. "Wired Equivalency Protocol".'
 review_status: redirect
 ---
 

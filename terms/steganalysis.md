@@ -1,14 +1,12 @@
 ---
 term: Steganalysis
 slug: steganalysis
-manual_locked: false
 summary: Steganalysis is the process of detecting and defeating the use of steganography.
 summary_source: SANS Glossary
 aliases: []
 related_terms:
 - steganography
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -16,7 +14,7 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "Steganalysis is the process of detecting and defeating the use of steganography."
+> Steganalysis is the process of detecting and defeating the use of steganography.
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms

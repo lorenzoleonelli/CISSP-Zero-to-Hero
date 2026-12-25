@@ -1,37 +1,33 @@
 ---
 term: Simple Network Management Protocol (SNMP)
 slug: simple-network-management-protocol-snmp
-manual_locked: false
-summary: The protocol governing network management and the monitoring of network devices
-  and their functions. A set of protocols for managing complex networks.
-summary_source: SANS Glossary
+summary: A (usually) UDP-based, Application-Layer, Internet Standard protocol (RFCs
+  3410-3418) for conveying management information between system components that act
+  as managers and agents.
+summary_source: IETF RFC 4949
 aliases:
-- Simple Network Management Protocol
 - SNMP
-related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms:
+- application-layer
+- internet-standard
+review_status: sourced
 sources:
+- name: IETF RFC 4949
+  ref: IETF RFC 4949
+  url: https://datatracker.ietf.org/doc/html/rfc4949
 - name: SANS
   ref: SANS Glossary
   url: https://www.sans.org/security-resources/glossary-of-terms
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A (usually) UDP-based, Application-Layer, Internet Standard protocol (RFCs 3410-3418) for conveying management information between system components that act as managers and agents.
+> Link: https://datatracker.ietf.org/doc/html/rfc4949
+
 ### SANS — SANS Glossary
-> "The protocol governing network management and the monitoring of network devices and their functions. A set of protocols for managing complex networks."
+> The protocol governing network management and the monitoring of network devices and their functions. A set of protocols for managing complex networks.
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "A (usually) UDP-based, Application-Layer, Internet Standard protocol (RFCs 3410-3418) for conveying management information between system components that act as managers and agents."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "See: Simple Network Management Protocol."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
+## Related Terms
+- [application-layer](application-layer.md)
+- [internet-standard](internet-standard.md)

@@ -1,13 +1,11 @@
 ---
 term: assessment results
 slug: assessment-results
-manual_locked: false
 summary: The output or outcome of an assessment.
 summary_source: NIST CSRC (NIST SP 800-55v1, NIST SP 800-55v2)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-55v1, NIST SP 800-55v2)
@@ -15,5 +13,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-55v1, NIST SP 800-55v2)
-> "The output or outcome of an assessment."
+> The output or outcome of an assessment.
 > Link: https://csrc.nist.gov/glossary/term/assessment_results

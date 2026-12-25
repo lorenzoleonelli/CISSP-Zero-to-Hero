@@ -1,27 +1,18 @@
 ---
-term: Collision
+term: collision
 slug: collision
-manual_locked: false
-summary: A collision occurs when multiple systems transmit simultaneously on the same
-  wire.
-summary_source: SANS Glossary
+summary: For a given function, a pair of distinct input values that yield the same
+  output value.
+summary_source: NIST CSRC (NIST IR 8459)
 aliases: []
 related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
-- name: SANS
-  ref: SANS Glossary
-  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: NIST CSRC
   ref: NIST CSRC (NIST IR 8459)
   url: https://csrc.nist.gov/glossary/term/collision
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-106, NIST SP 800-107 Rev. 1)
-  url: https://csrc.nist.gov/glossary/term/collision
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-38B)
   url: https://csrc.nist.gov/glossary/term/collision
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-38F)
@@ -33,32 +24,31 @@ sources:
   ref: NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 5, NIST
     SP 800-57 Part 1 Rev. 3)
   url: https://csrc.nist.gov/glossary/term/collision
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-### SANS — SANS Glossary
-> "A collision occurs when multiple systems transmit simultaneously on the same wire."
-> Link: https://www.sans.org/security-resources/glossary-of-terms
-
 ### NIST CSRC — NIST CSRC (NIST IR 8459)
-> "For a given function, a pair of distinct input values that yield the same output value."
+> For a given function, a pair of distinct input values that yield the same output value.
 > Link: https://csrc.nist.gov/glossary/term/collision
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-106, NIST SP 800-107 Rev. 1)
-> "An event in which two different messages have the same message digest."
-> Link: https://csrc.nist.gov/glossary/term/collision
-
-### NIST CSRC — NIST CSRC (NIST SP 800-38B)
-> "For a given function, a pair of distinct input values that yield the same output value."
+> An event in which two different messages have the same message digest.
 > Link: https://csrc.nist.gov/glossary/term/collision
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-38F)
-> "In a given context, the equality of two values, usually out of a large number of possible values."
+> In a given context, the equality of two values, usually out of a large number of possible values.
 > Link: https://csrc.nist.gov/glossary/term/collision
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-90B)
-> "An instance of duplicate sample values occurring in a dataset."
+> An instance of duplicate sample values occurring in a dataset.
 > Link: https://csrc.nist.gov/glossary/term/collision
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NIST SP 800-57 Part 1 Rev. 5, NIST SP 800-57 Part 1 Rev. 3)
-> "Two or more distinct inputs produce the same output. Also see hash function."
+> Two or more distinct inputs produce the same output. Also see hash function.
 > Link: https://csrc.nist.gov/glossary/term/collision
+
+### SANS — SANS Glossary
+> A collision occurs when multiple systems transmit simultaneously on the same wire.
+> Link: https://www.sans.org/security-resources/glossary-of-terms

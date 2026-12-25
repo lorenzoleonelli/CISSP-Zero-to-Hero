@@ -1,27 +1,18 @@
 ---
 term: system architecture
 slug: system-architecture
-manual_locked: false
-summary: 'The structure of system components, their relationships, and the principles
-  and guidelines governing their design and evolution over time. [DoD10] (Compare:
-  security architecture.)'
-summary_source: IETF RFC 4949 (Normative / Defined term)
+summary: The structure of system components, their relationships, and the principles
+  and guidelines governing their design and evolution over time. [DoD10]
+summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- security-architecture
-- architecture
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "The structure of system components, their relationships, and the principles and guidelines governing their design and evolution over time. [DoD10] (Compare: security architecture.)"
+### IETF RFC 4949 — IETF RFC 4949
+> (N) The structure of system components, their relationships, and the principles and guidelines governing their design and evolution over time. [DoD10] (Compare: security architecture.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [security-architecture](security-architecture.md)
-- [architecture](architecture.md)

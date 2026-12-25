@@ -1,20 +1,13 @@
 ---
 term: Encode
 slug: encode
-manual_locked: false
 summary: To convert data into a different format using a publicly known scheme (such
   as Base64) for compatibility or transmission purposes. Encoding does not provide
   security because it is easily reversible.
 summary_source: CISA Glossary
 aliases: []
-related_terms:
-- code
-- decode
-- american-standard-code-for-information-interchange-ascii
-- basic-encoding-rules-ber
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -25,7 +18,7 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "To convert data into a different format using a publicly known scheme (such as Base64) for compatibility or transmission purposes. Encoding does not provide security because it is easily reversible."
+> To convert data into a different format using a publicly known scheme (such as Base64) for compatibility or transmission purposes. Encoding does not provide security because it is easily reversible.
 > Link: https://www.cisa.gov/
 
 ### IETF RFC 4949 — IETF RFC 4949
@@ -35,9 +28,3 @@ sources:
 >
 > Deprecated Definition: IDOCs SHOULD NOT use this term as a synonym for "encrypt"; encoding is not always meant to conceal meaning.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [code](code.md)
-- [decode](decode.md)
-- [american-standard-code-for-information-interchange-ascii](american-standard-code-for-information-interchange-ascii.md)
-- [basic-encoding-rules-ber](basic-encoding-rules-ber.md)

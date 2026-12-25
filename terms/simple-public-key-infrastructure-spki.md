@@ -1,34 +1,19 @@
 ---
-term: Simple Public Key Infrastructure (SPKI)
+term: Simple Public Key Infrastructure
 slug: simple-public-key-infrastructure-spki
-manual_locked: false
 summary: A set of experimental concepts (RFCs 2692, 2693) that were proposed as alternatives
   to the concepts standardized in PKIX.
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary_source: IETF RFC 4949
 aliases:
-- Simple Public Key Infrastructure
 - SPKI
-related_terms:
-- pkix
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "A set of experimental concepts (RFCs 2692, 2693) that were proposed as alternatives to the concepts standardized in PKIX."
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A set of experimental concepts (RFCs 2692, 2693) that were proposed as alternatives to the concepts standardized in PKIX.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "See: Simple Public Key Infrastructure."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [pkix](pkix.md)

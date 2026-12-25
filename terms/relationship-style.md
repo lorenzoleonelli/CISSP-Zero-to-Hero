@@ -1,21 +1,10 @@
 ---
 term: relationship style
 slug: relationship-style
-manual_locked: false
+redirect_to: concept-relationship-style
 summary: An explicitly defined convention for characterizing relationships for a use
   case.
-summary_source: NIST CSRC (NIST IR 8477)
-aliases:
-- concept relationship style
-related_terms: []
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST IR 8477)
-  url: https://csrc.nist.gov/glossary/term/relationship_style
+review_status: redirect
 ---
 
-### NIST CSRC — NIST CSRC (NIST IR 8477)
-> "An explicitly defined convention for characterizing relationships for a use case."
-> Link: https://csrc.nist.gov/glossary/term/relationship_style
+This term is covered in [concept relationship style](concept-relationship-style.md).

@@ -1,15 +1,13 @@
 ---
 term: Best Practice
 slug: best-practice
-manual_locked: false
 summary: A procedure that has been shown by research and experience to produce optimal
   results and that is established or proposed as a standard suitable for widespread
   adoption.
 summary_source: NIST CSRC (NIST SP 1800-15B, NIST SP 1800-15C)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 1800-15B, NIST SP 1800-15C)
@@ -17,5 +15,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 1800-15B, NIST SP 1800-15C)
-> "A procedure that has been shown by research and experience to produce optimal results and that is established or proposed as a standard suitable for widespread adoption."
+> A procedure that has been shown by research and experience to produce optimal results and that is established or proposed as a standard suitable for widespread adoption.
 > Link: https://csrc.nist.gov/glossary/term/best_practice

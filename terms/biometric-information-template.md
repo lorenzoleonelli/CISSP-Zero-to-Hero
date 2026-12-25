@@ -1,16 +1,14 @@
 ---
-term: Biometric Information Template
+term: Biometric Information Template (BIT)
 slug: biometric-information-template
-manual_locked: false
 summary: Biometric Information Template – a [CARD-BIO] data structure indicating Card
   capability
 summary_source: NIST CSRC (NIST SP 800-76-2)
 aliases:
 - BIT
 related_terms:
-- bgpsec-input-output
-review_status: sourced_draft
-review_reasons: []
+- biometrics
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-76-2)
@@ -18,8 +16,8 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-76-2)
-> "Biometric Information Template – a [CARD-BIO] data structure indicating Card capability"
+> Biometric Information Template – a [CARD-BIO] data structure indicating Card capability
 > Link: https://csrc.nist.gov/glossary/term/biometric_information_template
 
 ## Related Terms
-- [bgpsec-input-output](bgpsec-input-output.md)
+- [biometrics](biometrics.md)

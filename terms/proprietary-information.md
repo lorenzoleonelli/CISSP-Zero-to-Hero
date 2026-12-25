@@ -1,14 +1,13 @@
 ---
-term: Proprietary Information
+term: Proprietary Information (PROPIN)
 slug: proprietary-information
-manual_locked: false
 summary: Proprietary information is that information unique to a company and its ability
   to compete, such as customer lists, technical data, product costs, and trade secrets.
 summary_source: SANS Glossary
-aliases: []
+aliases:
+- PROPIN
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -16,5 +15,5 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "Proprietary information is that information unique to a company and its ability to compete, such as customer lists, technical data, product costs, and trade secrets."
+> Proprietary information is that information unique to a company and its ability to compete, such as customer lists, technical data, product costs, and trade secrets.
 > Link: https://www.sans.org/security-resources/glossary-of-terms

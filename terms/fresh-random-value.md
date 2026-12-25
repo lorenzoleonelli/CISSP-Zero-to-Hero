@@ -1,16 +1,12 @@
 ---
 term: fresh random value
 slug: fresh-random-value
-manual_locked: false
 summary: An output that was produced by a random bit generator and has not been previously
   used.
 summary_source: NIST CSRC (FIPS 203)
 aliases: []
-related_terms:
-- random-bit-generator-rbg
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (FIPS 203)
@@ -21,12 +17,9 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (FIPS 203)
-> "An output that was produced by a random bit generator and has not been previously used."
+> An output that was produced by a random bit generator and has not been previously used.
 > Link: https://csrc.nist.gov/glossary/term/fresh_random_value
 
 ### NIST CSRC — NIST CSRC (FIPS 204, FIPS 205)
-> "A previously unused output of a random bit generator."
+> A previously unused output of a random bit generator.
 > Link: https://csrc.nist.gov/glossary/term/fresh_random_value
-
-## Related Terms
-- [random-bit-generator-rbg](random-bit-generator-rbg.md)

@@ -1,14 +1,11 @@
 ---
 term: MASK
 slug: mask
-manual_locked: false
 summary: a byte string.
 summary_source: NIST CSRC (NIST SP 800-56B Rev. 2)
 aliases: []
-related_terms:
-- byte-string
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-56B Rev. 2)
@@ -16,8 +13,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2)
-> "a byte string."
+> a byte string.
 > Link: https://csrc.nist.gov/glossary/term/mask_cap
-
-## Related Terms
-- [byte-string](byte-string.md)

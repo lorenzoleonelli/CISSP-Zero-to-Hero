@@ -1,14 +1,11 @@
 ---
 term: life cycle
 slug: life-cycle
-manual_locked: false
 summary: Evolution of a system, product, service, project, or other human-made entity.
 summary_source: NIST CSRC (NIST SP 800-161r1-upd1)
 aliases: []
 related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-161r1-upd1)
@@ -16,26 +13,12 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-161)
   url: https://csrc.nist.gov/glossary/term/life_cycle
-- name: NIST CSRC
-  ref: NIST CSRC (NISTIR 7622)
-  url: https://csrc.nist.gov/glossary/term/life_cycle
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
-  url: https://csrc.nist.gov/glossary/term/life_cycle
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-161r1-upd1)
-> "Evolution of a system, product, service, project, or other human-made entity."
+> Evolution of a system, product, service, project, or other human-made entity.
 > Link: https://csrc.nist.gov/glossary/term/life_cycle
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-161)
-> "Evolution of a system, product, service, project, or other human-made entity from conception through retirement."
-> Link: https://csrc.nist.gov/glossary/term/life_cycle
-
-### NIST CSRC — NIST CSRC (NISTIR 7622)
-> "Evolution of a system, product, service, project, or other human-made entity from conception through retirement."
-> Link: https://csrc.nist.gov/glossary/term/life_cycle
-
-### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
-> "Evolution of a system, product, service, project or other human-made entity from conception through retirement."
+> Evolution of a system, product, service, project, or other human-made entity from conception through retirement.  
 > Link: https://csrc.nist.gov/glossary/term/life_cycle

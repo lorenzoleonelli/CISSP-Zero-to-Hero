@@ -1,30 +1,25 @@
 ---
 term: Secure BGP (S-BGP)
 slug: secure-bgp-s-bgp
-manual_locked: false
 summary: A project of BBN Technologies, sponsored by the U.S. DoD's Defense Advanced
   Research Projects Agency, to design and demonstrate an architecture to secure the
   Border Gateway Protocol (RFC 1771) and to promote deployment of that architecture
   in the Internet.
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary_source: IETF RFC 4949
 aliases:
-- Secure BGP
 - S-BGP
 related_terms:
-- architecture
+- department-of-defense-dod
 - border-gateway-protocol-bgp
-- bbn-technologies-corp-bbn
-- request-for-comment-rfc
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> A project of BBN Technologies, sponsored by the U.S. DoD's Defense Advanced Research Projects Agency, to design and demonstrate an architecture to secure the Border Gateway Protocol (RFC 1771) and to promote deployment of that architecture in the Internet.
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A project of BBN Technologies, sponsored by the U.S. DoD's Defense Advanced Research Projects Agency, to design and demonstrate an architecture to secure the Border Gateway Protocol (RFC 1771) and to promote deployment of that architecture in the Internet.
 >
 > Tutorial: S-BGP incorporates three security mechanisms:
 > - A PKI supports authentication of ownership of IP address blocks, autonomous system (AS) numbers, an AS's identity, and a BGP router's identity and its authorization to represent an AS. This PKI parallels and takes advantage of the Internet's existing IP address and AS number assignment system.
@@ -35,7 +30,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [architecture](architecture.md)
+- [department-of-defense-dod](department-of-defense-dod.md)
 - [border-gateway-protocol-bgp](border-gateway-protocol-bgp.md)
-- [bbn-technologies-corp-bbn](bbn-technologies-corp-bbn.md)
-- [request-for-comment-rfc](request-for-comment-rfc.md)

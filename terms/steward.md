@@ -1,14 +1,11 @@
 ---
 term: steward
 slug: steward
-manual_locked: false
 summary: A privileged person entity responsible for curating ICAM data.
 summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases: []
-related_terms:
-- identity-credential-and-access-management-icam
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2022)
@@ -16,8 +13,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
-> "A privileged person entity responsible for curating ICAM data."
+> A privileged person entity responsible for curating ICAM data.
 > Link: https://csrc.nist.gov/glossary/term/steward
-
-## Related Terms
-- [identity-credential-and-access-management-icam](identity-credential-and-access-management-icam.md)

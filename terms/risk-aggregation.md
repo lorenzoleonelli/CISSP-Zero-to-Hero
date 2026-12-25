@@ -1,14 +1,12 @@
 ---
 term: risk aggregation
 slug: risk-aggregation
-manual_locked: false
 summary: The combination of several risks into one risk to develop a more complete
   understanding of the overall risk.
 summary_source: NIST CSRC (NISTIR 8286B-upd1)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8286B-upd1)
@@ -16,5 +14,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 8286B-upd1)
-> "The combination of several risks into one risk to develop a more complete understanding of the overall risk."
+> The combination of several risks into one risk to develop a more complete understanding of the overall risk.
 > Link: https://csrc.nist.gov/glossary/term/risk_aggregation

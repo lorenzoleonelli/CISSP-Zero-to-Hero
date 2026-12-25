@@ -1,42 +1,29 @@
 ---
 term: SKIPJACK
 slug: skipjack
-manual_locked: false
 summary: 'A type 2, 64-bit block cipher [SKIP, R2773] with a key size of 80 bits.
-  (See: CAPSTONE, CLIPPER, FORTEZZA, Key Exchange Algorithm.) Tutorial: SKIPJACK was
-  developed by NSA and formerly classified at the U.S. DoD "Secret" level. On 23 June
-  1998, NSA announced that SKIPJACK had been declassified.'
-summary_source: IETF RFC 4949 (Normative / Defined term)
+  Tutorial: SKIPJACK was developed by NSA and formerly classified at the U.S. DoD
+  "Secret" level. On 23 June 1998, NSA announced that SKIPJACK had been declassified.'
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- capstone
-- clipper
-- fortezza-trademark
-- kea
 - block-cipher
-- key-size
-- classified
-- secret
-review_status: sourced_draft
-review_reasons: []
+- national-security-agency-nsa
+- department-of-defense-dod
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> A type 2, 64-bit block cipher [SKIP, R2773] with a key size of 80 bits. (See: CAPSTONE, CLIPPER, FORTEZZA, Key Exchange Algorithm.)
+### IETF RFC 4949 — IETF RFC 4949
+> (N) A type 2, 64-bit block cipher [SKIP, R2773] with a key size of 80 bits. (See: CAPSTONE, CLIPPER, FORTEZZA, Key Exchange Algorithm.)
 >
 > Tutorial: SKIPJACK was developed by NSA and formerly classified at the U.S. DoD "Secret" level. On 23 June 1998, NSA announced that SKIPJACK had been declassified.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [capstone](capstone.md)
-- [clipper](clipper.md)
-- [fortezza-trademark](fortezza-trademark.md)
-- [kea](kea.md)
 - [block-cipher](block-cipher.md)
-- [key-size](key-size.md)
-- [classified](classified.md)
-- [secret](secret.md)
+- [national-security-agency-nsa](national-security-agency-nsa.md)
+- [department-of-defense-dod](department-of-defense-dod.md)

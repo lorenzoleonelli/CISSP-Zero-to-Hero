@@ -30,13 +30,13 @@ Preventative, detective, corrective, deterrent, compensating
 Compensating controls
 </details>
 
-6. Different categories delineating the nature of security control mechanisms
+6. Different categories delineating the nature of [security control](../terms/security-control.md) mechanisms
 <details>
   <summary>Show answer</summary>
 Administrative, logical/technical, physical
 </details>
 
-7. Controls encompassing policies, procedures, [disaster recovery](../terms/disaster-recovery-plan.md) plans, [awareness training](../terms/awareness-training.md), security reviews and audits, background checks, reviews of vacation history, [separation of duties](../terms/separation-of-duties.md), and job rotation to manage security risks
+7. Controls encompassing policies, procedures, [disaster recovery plans](../terms/disaster-recovery-plan.md), [awareness training](../terms/awareness-training.md), security reviews and audits, background checks, reviews of vacation history, [separation of duties](../terms/separation-of-duties.md), and job rotation to manage security risks
 <details>
   <summary>Show answer</summary>
 Administrative controls
@@ -54,13 +54,13 @@ Identification
 Logical/technical controls
 </details>
 
-10. Controls implemented to safeguard facilities housing information systems and prevent [unauthorized access](../terms/unauthorized-access.md) to tangible assets and infrastructure
+10. Controls implemented to safeguard facilities housing [information systems](../terms/information-system.md) and prevent [unauthorized access](../terms/unauthorized-access.md) to tangible assets and infrastructure
 <details>
   <summary>Show answer</summary>
 Physical control
 </details>
 
-11. User verifies his or her identity through one or more methods, such as passwords, biometrics, or security tokens
+11. User verifies his or her identity through one or more methods, such as passwords, [biometrics](../terms/biometrics.md), or security tokens
 <details>
   <summary>Show answer</summary>
 Authentication
@@ -78,7 +78,7 @@ Subjects
 Authorization
 </details>
 
-14. System maintains a detailed record of the user's actions and interactions with resources, ensuring accountability and facilitating auditing
+14. System maintains a detailed record of the user's actions and interactions with resources, ensuring accountability and facilitating [auditing](../terms/auditing.md)
 <details>
   <summary>Show answer</summary>
 Accounting
@@ -96,16 +96,16 @@ Objects
 Access permissions
 </details>
 
-17. Repository containing Access Control Entries (ACEs) corresponding to specific access permissions granted or denied to subjects
+17. Repository containing [Access Control](../terms/access-control.md) Entries ([ACEs](../terms/access-control-entry-ace.md)) corresponding to specific access permissions granted or denied to subjects
 <details>
   <summary>Show answer</summary>
-[Access control list (ACL)](../terms/access-control-list-acl.md)
+[Access control list](../terms/access-control-list-acl.md) (ACL)
 </details>
 
 18. Controls implemented to proactively prevent unauthorized activities or security breaches from occurring within the system
 <details>
   <summary>Show answer</summary>
-[Access control list (ACL)](../terms/access-control-list-acl.md)
+Access control list (ACL)
 </details>
 
 19. Controls implemented to detect and identify unauthorized activities or security breaches that have already occurred within the system.

@@ -1,34 +1,27 @@
 ---
 term: 'Rivest Cipher #6 (RC6)'
 slug: rivest-cipher-6-rc6
-manual_locked: false
 summary: A symmetric, block cipher with 128-bit or longer key length, developed by
   Ron Rivest for RSA Data Security, Inc. as a candidate for the AES.
-summary_source: IETF RFC 4949 (Normative / Defined term)
+summary_source: IETF RFC 4949
 aliases:
-- 'Rivest Cipher #6'
 - RC6
 related_terms:
 - block-cipher
-- key-length
 - data-security
-- rivest-shamir-adleman-rsa
 - advanced-encryption-standard-aes
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "A symmetric, block cipher with 128-bit or longer key length, developed by Ron Rivest for RSA Data Security, Inc. as a candidate for the AES."
+### IETF RFC 4949 — IETF RFC 4949
+> (N) A symmetric, block cipher with 128-bit or longer key length, developed by Ron Rivest for RSA Data Security, Inc. as a candidate for the AES.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [block-cipher](block-cipher.md)
-- [key-length](key-length.md)
 - [data-security](data-security.md)
-- [rivest-shamir-adleman-rsa](rivest-shamir-adleman-rsa.md)
 - [advanced-encryption-standard-aes](advanced-encryption-standard-aes.md)

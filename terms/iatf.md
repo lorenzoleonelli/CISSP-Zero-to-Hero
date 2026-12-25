@@ -1,36 +1,10 @@
 ---
 term: IATF
 slug: iatf
-manual_locked: false
+redirect_to: information-assurance-technical-framework-iatf
 summary: A publicly available document [IATF], developed through a collaborative effort
   by organizations in the U.S. Government and industry, and issued by NSA.
-summary_source: IETF RFC 4949 (Other / Non-security term)
-aliases:
-- Information Assurance Technical Framework (IATF)
-- Information Assurance Technical Framework
-related_terms:
-- iso-17799
-- national-security-agency-nsa
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
-sources:
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Other / Non-security term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Other / Non-security term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
+review_status: redirect
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> "See: Information Assurance Technical Framework."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> "A publicly available document [IATF], developed through a collaborative effort by organizations in the U.S. Government and industry, and issued by NSA. Intended for security managers and system security engineers as a tutorial and reference document about security problems in information systems and networks, to improve awareness of tradeoffs among available technology solutions and of desired characteristics of security approaches for particular problems. (See: ISO 17799, [SP14].)"
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [iso-17799](iso-17799.md)
-- [national-security-agency-nsa](national-security-agency-nsa.md)
+This term is covered in [Information Assurance Technical Framework (IATF)](information-assurance-technical-framework-iatf.md).

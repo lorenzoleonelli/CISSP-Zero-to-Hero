@@ -1,29 +1,21 @@
 ---
 term: incapacitation
 slug: incapacitation
-manual_locked: false
 summary: A type of threat action that prevents or interrupts system operation by disabling
   a system component.
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- disruption
-- corruption
-- masquerade
-- misuse
-- exposure
-- threat-action
-- sc
-review_status: sourced_draft
-review_reasons: []
+- interrupt
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> A type of threat action that prevents or interrupts system operation by disabling a system component. (See: disruption.)
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A type of threat action that prevents or interrupts system operation by disabling a system component. (See: disruption.)
 >
 > Usage: This type of threat action includes the following subtypes:
 > - "Malicious logic": In context of incapacitation, any hardware, firmware, or software (e.g., logic bomb) intentionally introduced into a system to destroy system functions or resources. (See: corruption, main entry for "malicious logic", masquerade, misuse.)
@@ -34,10 +26,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [disruption](disruption.md)
-- [corruption](corruption.md)
-- [masquerade](masquerade.md)
-- [misuse](misuse.md)
-- [exposure](exposure.md)
-- [threat-action](threat-action.md)
-- [sc](sc.md)
+- [interrupt](interrupt.md)

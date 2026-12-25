@@ -1,16 +1,11 @@
 ---
 term: information
 slug: information
-manual_locked: false
-summary: 'Facts and ideas, which can be represented (encoded) as various forms of
-  data. 2. (I) Knowledge -- e.g., data, instructions -- in any medium or form that
-  can be communicated between system entities. Tutorial: Internet security could be
-  defined simply as protecting information in the Internet.'
+summary: Facts and ideas, which can be represented (encoded) as various forms of data.
 summary_source: IETF RFC 4949
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949

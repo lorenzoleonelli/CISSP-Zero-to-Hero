@@ -1,15 +1,13 @@
 ---
 term: signaling rate
 slug: signaling-rate
-manual_locked: false
 summary: The signaling rate of a digital signal is defined as the reciprocal of the
   bit width (1/bit width). The signaling rate is used to determine the frequency range
   of electrical isolation.
 summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
@@ -17,5 +15,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "The signaling rate of a digital signal is defined as the reciprocal of the bit width (1/bit width). The signaling rate is used to determine the frequency range of electrical isolation."
+> The signaling rate of a digital signal is defined as the reciprocal of the bit width (1/bit width). The signaling rate is used to determine the frequency range of electrical isolation.
 > Link: https://csrc.nist.gov/glossary/term/signaling_rate

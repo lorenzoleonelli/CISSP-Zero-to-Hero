@@ -1,14 +1,13 @@
 ---
 term: Non-Custodial
 slug: non-custodial
-manual_locked: false
 summary: Refers to an application or process that does not require users to relinquish
   any control over their data or private keys.
 summary_source: NIST CSRC (NISTIR 8301)
 aliases: []
-related_terms: []
-review_status: sourced_draft
-review_reasons: []
+related_terms:
+- private-key
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8301)
@@ -16,5 +15,8 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 8301)
-> "Refers to an application or process that does not require users to relinquish any control over their data or private keys."
+> Refers to an application or process that does not require users to relinquish any control over their data or private keys.
 > Link: https://csrc.nist.gov/glossary/term/non_custodial
+
+## Related Terms
+- [private-key](private-key.md)

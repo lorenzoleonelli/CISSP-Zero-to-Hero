@@ -1,16 +1,13 @@
 ---
 term: threat information
 slug: threat-information
-manual_locked: false
 summary: Analytical insights into trends, technologies, or tactics of an adversarial
   nature affecting information systems security.
 summary_source: NIST CSRC (NIST SP 800-137)
 aliases: []
 related_terms:
-- information-security-infosec
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- information-system
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-137)
@@ -24,16 +21,16 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-137)
-> "Analytical insights into trends, technologies, or tactics of an adversarial nature affecting information systems security."
+> Analytical insights into trends, technologies, or tactics of an adversarial nature affecting information systems security.
 > Link: https://csrc.nist.gov/glossary/term/threat_information
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-150)
-> "Any information related to a threat that might help an organization protect itself against a threat or detect the activities of an actor. Major types of threat information include indicators, TTPs, security alerts, threat intelligence reports, and tool configurations."
+> Any information related to a threat that might help an organization protect itself against a threat or detect the activities of an actor. Major types of threat information include indicators, TTPs, security alerts, threat intelligence reports, and tool configurations.
 > Link: https://csrc.nist.gov/glossary/term/threat_information
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-172, NIST SP 800-172A, NIST SP 800-172r3)
-> "Any information related to a threat that might help an organization protect itself against the threat or detect the activities of an actor. Major types of threat information include indicators, TTPs, security alerts, threat intelligence reports, and tool configurations."
+> Any information related to a threat that might help an organization protect itself against the threat or detect the activities of an actor. Major types of threat information include indicators, TTPs, security alerts, threat intelligence reports, and tool configurations.
 > Link: https://csrc.nist.gov/glossary/term/threat_information
 
 ## Related Terms
-- [information-security-infosec](information-security-infosec.md)
+- [information-system](information-system.md)

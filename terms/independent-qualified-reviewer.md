@@ -1,16 +1,13 @@
 ---
 term: Independent Qualified Reviewer
 slug: independent-qualified-reviewer
-manual_locked: false
 summary: A Reviewer tasked by NIST with making a recommendation to NIST regarding
   public review or listing of the checklist.
 summary_source: NIST CSRC (NIST SP 800-70 Rev. 4)
 aliases: []
 related_terms:
 - national-institute-of-standards-and-technology-nist
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-70 Rev. 4)
@@ -21,11 +18,11 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-70 Rev. 4)
-> "A Reviewer tasked by NIST with making a recommendation to NIST regarding public review or listing of the checklist."
+> A Reviewer tasked by NIST with making a recommendation to NIST regarding public review or listing of the checklist.
 > Link: https://csrc.nist.gov/glossary/term/independent_qualified_reviewer
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-70 Rev. 2, NIST SP 800-70 Rev. 3)
-> "Reviewer tasked by NIST to make a recommendation about a checklist."
+> Reviewer tasked by NIST to make a recommendation about a checklist.
 > Link: https://csrc.nist.gov/glossary/term/independent_qualified_reviewer
 
 ## Related Terms

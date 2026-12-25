@@ -1,17 +1,18 @@
 ---
 term: interface
 slug: interface
-manual_locked: false
-summary: 'A boundary between the IoT device and entities where interactions take place.
-  There are two types of interfaces: network and local.'
-summary_source: NIST CSRC (NIST SP 800-213)
+summary: Common boundary between independent systems or modules where interactions
+  take place.
+summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-37 Rev. 2, NIST SP 800-53
+  Rev. 5, CNSSI 4009-2022)
 aliases: []
-related_terms:
-- iot-device
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
+- name: NIST CSRC
+  ref: NIST CSRC (CNSSI 4009-2015, NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5, CNSSI
+    4009-2022)
+  url: https://csrc.nist.gov/glossary/term/interface
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-213)
   url: https://csrc.nist.gov/glossary/term/interface
@@ -22,33 +23,26 @@ sources:
   ref: NIST CSRC (NIST SP 800-95)
   url: https://csrc.nist.gov/glossary/term/interface
 - name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015, NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5, CNSSI
-    4009-2022)
-  url: https://csrc.nist.gov/glossary/term/interface
-- name: NIST CSRC
   ref: NIST CSRC (NISTIR 8259A)
   url: https://csrc.nist.gov/glossary/term/interface
 ---
 
+### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5, CNSSI 4009-2022)
+> Common boundary between independent systems or modules where interactions take place.
+> Link: https://csrc.nist.gov/glossary/term/interface
+
 ### NIST CSRC — NIST CSRC (NIST SP 800-213)
-> "A boundary between the IoT device and entities where interactions take place. There are two types of interfaces: network and local."
+> A boundary between the IoT device and entities where interactions take place. There are two types of interfaces: network and local.
 > Link: https://csrc.nist.gov/glossary/term/interface
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
-> "Wherever two or more logical, physical, or both system elements or software system elements meet and act on or communicate with each other."
+> Wherever two or more logical, physical, or both system elements or software system elements meet and act on or communicate with each other.
 > Link: https://csrc.nist.gov/glossary/term/interface
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-95)
-> "In a service-oriented architecture, a specification of the operations that a service offers its clients. In WSDL 2.0 an interface component describes sequences of messages that a service sends or receives. In WSDL 1.1 an interface is specified in a portType element."
-> Link: https://csrc.nist.gov/glossary/term/interface
-
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5, CNSSI 4009-2022)
-> "Common boundary between independent systems or modules where interactions take place."
+> In a service-oriented architecture, a specification of the operations that a service offers its clients. In WSDL 2.0 an interface component describes sequences of messages that a service sends or receives. In WSDL 1.1 an interface is specified in a portType element.
 > Link: https://csrc.nist.gov/glossary/term/interface
 
 ### NIST CSRC — NIST CSRC (NISTIR 8259A)
-> "A boundary between the IoT device and entities where interactio"
+> A boundary between the IoT device and entities where interactio
 > Link: https://csrc.nist.gov/glossary/term/interface
-
-## Related Terms
-- [iot-device](iot-device.md)

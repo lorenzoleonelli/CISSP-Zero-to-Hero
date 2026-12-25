@@ -1,22 +1,14 @@
 ---
 term: flow control
 slug: flow-control
-manual_locked: false
-summary: '/data security/ A procedure or technique to ensure that information transfers
-  within a system are not made from one security level to another security level,
-  and especially not from a higher level to a lower level. [Denns] (See: covert channel,
-  confinement property, information flow policy, simple security property.)…'
+summary: A procedure or technique to ensure that information transfers within a system
+  are not made from one security level to another security level, and especially not
+  from a higher level to a lower level. [Denns]
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- covert-channel
-- confinement-property
-- information-flow-policy
-- simple-security-property
-- data-security
 - security-level
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -30,9 +22,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [covert-channel](covert-channel.md)
-- [confinement-property](confinement-property.md)
-- [information-flow-policy](information-flow-policy.md)
-- [simple-security-property](simple-security-property.md)
-- [data-security](data-security.md)
 - [security-level](security-level.md)

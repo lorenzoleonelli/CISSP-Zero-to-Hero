@@ -1,7 +1,6 @@
 ---
 term: Socket Pair
 slug: socket-pair
-manual_locked: false
 summary: A way to uniquely specify a connection, i.e., source IP address, source port,
   destination IP address, destination port.
 summary_source: SANS Glossary
@@ -9,8 +8,7 @@ aliases: []
 related_terms:
 - ip-address
 - source-port
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -18,7 +16,7 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "A way to uniquely specify a connection, i.e., source IP address, source port, destination IP address, destination port."
+> A way to uniquely specify a connection, i.e., source IP address, source port, destination IP address, destination port.
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms

@@ -1,16 +1,13 @@
 ---
 term: Universal Statistical Test
 slug: universal-statistical-test
-manual_locked: false
 summary: The purpose of the test is to detect whether or not the sequence can be significantly
   compressed without loss of information. A compressible sequence is considered to
   be non­ random.
 summary_source: NIST CSRC (NISTIR 6390, NISTIR 6483)
 aliases: []
-related_terms:
-- random
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 6390, NISTIR 6483)
@@ -18,8 +15,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 6390, NISTIR 6483)
-> "The purpose of the test is to detect whether or not the sequence can be significantly compressed without loss of information. A compressible sequence is considered to be non­ random."
+> The purpose of the test is to detect whether or not the sequence can be significantly compressed without loss of information. A compressible sequence is considered to be non­ random.
 > Link: https://csrc.nist.gov/glossary/term/universal_statistical_test
-
-## Related Terms
-- [random](random.md)

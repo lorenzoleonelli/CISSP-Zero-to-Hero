@@ -1,17 +1,15 @@
 ---
 term: Loadable Kernel Modules (LKM)
 slug: loadable-kernel-modules-lkm
-manual_locked: false
 summary: Loadable Kernel Modules allow for the adding of additional functionality
   directly into the kernel while the system is running.
 summary_source: SANS Glossary
 aliases:
-- Loadable Kernel Modules
 - LKM
+- Loadable Kernel Module
 related_terms:
 - kernel
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -19,7 +17,7 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "Loadable Kernel Modules allow for the adding of additional functionality directly into the kernel while the system is running."
+> Loadable Kernel Modules allow for the adding of additional functionality directly into the kernel while the system is running.
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms

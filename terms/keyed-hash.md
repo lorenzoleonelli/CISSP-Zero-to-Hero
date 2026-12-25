@@ -1,29 +1,24 @@
 ---
 term: keyed hash
 slug: keyed-hash
-manual_locked: false
 summary: 'A cryptographic hash (e.g., [R1828]) in which the mapping to a hash result
-  is varied by a second input parameter that is a cryptographic key. (See: checksum.)
-  Tutorial: If the input data object is changed, a new, corresponding hash result
-  cannot be correctly computed without knowledge of the secret key.'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+  is varied by a second input parameter that is a cryptographic key. Tutorial: If
+  the input data object is changed, a new, corresponding hash result cannot be correctly
+  computed without knowledge of the secret key.'
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- checksum
 - cryptographic-hash
-- hash-result
-- cryptographic-key
 - secret-key
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> A cryptographic hash (e.g., [R1828]) in which the mapping to a hash result is varied by a second input parameter that is a cryptographic key. (See: checksum.)
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A cryptographic hash (e.g., [R1828]) in which the mapping to a hash result is varied by a second input parameter that is a cryptographic key. (See: checksum.)
 >
 > Tutorial: If the input data object is changed, a new, corresponding hash result cannot be correctly computed without knowledge of the secret key. Thus, the secret key protects the hash result so it can be used as a checksum even when there is a threat of an active attack on the data. There are two basic types of keyed hash:
 > - A function based on a keyed encryption algorithm. Example: Data Authentication Code.
@@ -31,8 +26,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [checksum](checksum.md)
 - [cryptographic-hash](cryptographic-hash.md)
-- [hash-result](hash-result.md)
-- [cryptographic-key](cryptographic-key.md)
 - [secret-key](secret-key.md)

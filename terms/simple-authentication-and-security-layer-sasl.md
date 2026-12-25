@@ -1,42 +1,23 @@
 ---
 term: Simple Authentication and Security Layer (SASL)
 slug: simple-authentication-and-security-layer-sasl
-manual_locked: false
 summary: 'An Internet specification [R2222, R4422] for adding authentication service
-  to connection-based protocols. (Compare: EAP, GSS-API.) Tutorial: To use SASL, a
-  protocol includes a command for authenticating a user to a server and for optionally
-  negotiating protection of subsequent protocol interactions.'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+  to connection-based protocols. Tutorial: To use SASL, a protocol includes a command
+  for authenticating a user to a server and for optionally negotiating protection
+  of subsequent protocol interactions.'
+summary_source: IETF RFC 4949
 aliases:
-- Simple Authentication and Security Layer
 - SASL
-related_terms:
-- extensible-authentication-protocol-eap
-- generic-security-service-application-program-interface-gss-api
-- authentication-service
-- server
-- gss
-- api
-- sasl
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> An Internet specification [R2222, R4422] for adding authentication service to connection-based protocols. (Compare: EAP, GSS-API.)
+### IETF RFC 4949 — IETF RFC 4949
+> (I) An Internet specification [R2222, R4422] for adding authentication service to connection-based protocols. (Compare: EAP, GSS-API.)
 >
 > Tutorial: To use SASL, a protocol includes a command for authenticating a user to a server and for optionally negotiating protection of subsequent protocol interactions. The command names a registered security mechanism. SASL mechanisms include Kerberos, GSS-API, S/KEY, and others. Some protocols that use SASL are IMAP4 and POP3.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [extensible-authentication-protocol-eap](extensible-authentication-protocol-eap.md)
-- [generic-security-service-application-program-interface-gss-api](generic-security-service-application-program-interface-gss-api.md)
-- [authentication-service](authentication-service.md)
-- [server](server.md)
-- [gss](gss.md)
-- [api](api.md)
-- [sasl](sasl.md)

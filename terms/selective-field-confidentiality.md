@@ -1,28 +1,23 @@
 ---
 term: selective-field confidentiality
 slug: selective-field-confidentiality
-manual_locked: false
 summary: 'A data confidentiality service that preserves confidentiality for one or
-  more parts (i.e., fields) of each packet. (See: selective-field integrity.) Tutorial:
-  Data confidentiality service usually is applied to entire SDUs, but some situations
-  might require protection of only part of each packet.'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+  more parts (i.e., fields) of each packet. Tutorial: Data confidentiality service
+  usually is applied to entire SDUs, but some situations might require protection
+  of only part of each packet.'
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- selective-field-integrity
-- data-confidentiality-service
-- confidentiality
-- packet
-review_status: sourced_draft
-review_reasons: []
+- data-confidentiality
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> A data confidentiality service that preserves confidentiality for one or more parts (i.e., fields) of each packet. (See: selective-field integrity.)
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A data confidentiality service that preserves confidentiality for one or more parts (i.e., fields) of each packet. (See: selective-field integrity.)
 >
 > Tutorial: Data confidentiality service usually is applied to entire SDUs, but some situations might require protection of only
 >
@@ -32,7 +27,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [selective-field-integrity](selective-field-integrity.md)
-- [data-confidentiality-service](data-confidentiality-service.md)
-- [confidentiality](confidentiality.md)
-- [packet](packet.md)
+- [data-confidentiality](data-confidentiality.md)

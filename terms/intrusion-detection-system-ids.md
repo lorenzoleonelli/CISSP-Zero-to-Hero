@@ -1,24 +1,16 @@
 ---
-term: intrusion detection system (IDS)
+term: Intrusion Detection System (IDS)
 slug: intrusion-detection-system-ids
-manual_locked: false
-summary: 'A process or subsystem, implemented in software or hardware, that automates
-  the tasks of (a) monitoring events that occur in a computer network and (b) analyzing
-  them for signs of security problems. [SP31] (See: intrusion detection.) 2. (N) A
-  security alarm system to detect unauthorized entry. [DC6/9].'
-summary_source: IETF RFC 4949
+summary: Software that looks for suspicious activity and alerts administrators.
+summary_source: NIST CSRC (NISTIR 7711)
 aliases:
-- intrusion detection system
 - IDS
-related_terms:
-- intrusion-detection
-- subsystem
-- hardware
-- computer-network
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
+- name: NIST CSRC
+  ref: NIST CSRC (NISTIR 7711)
+  url: https://csrc.nist.gov/glossary/term/ids
 - name: IETF RFC 4949
   ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
@@ -29,6 +21,10 @@ sources:
   ref: Huntress Cybersecurity 101
   url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 ---
+
+### NIST CSRC — NIST CSRC (NISTIR 7711)
+> Software that looks for suspicious activity and alerts administrators.
+> Link: https://csrc.nist.gov/glossary/term/ids
 
 ### IETF RFC 4949 — IETF RFC 4949
 > 1. (N) A process or subsystem, implemented in software or hardware, that automates the tasks of (a) monitoring events that occur in a computer network and (b) analyzing them for signs of security problems. [SP31] (See: intrusion detection.)
@@ -41,15 +37,9 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ### Huntress — Huntress Cybersecurity 101
-> "Intrusion Detection System (IDS) is a security tool that monitors network traffic or system activities for suspicious behavior and alerts administrators when potential threats are detected."
+> Intrusion Detection System (IDS) is a security tool that monitors network traffic or system activities for suspicious behavior and alerts administrators when potential threats are detected.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ### Huntress — Huntress Cybersecurity 101
-> "IDS is a security tool that detects the presence of cyber threats and notifies administrators. HIDS (Host-based Intrusion Detection) and NIDS (Network-based Intrusion Detection) can also be used, which are IDS tools used specifically for either the endpoints (host) or the network."
+> IDS is a security tool that detects the presence of cyber threats and notifies administrators. HIDS (Host-based Intrusion Detection) and NIDS (Network-based Intrusion Detection) can also be used, which are IDS tools used specifically for either the endpoints (host) or the network.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
-
-## Related Terms
-- [intrusion-detection](intrusion-detection.md)
-- [subsystem](subsystem.md)
-- [hardware](hardware.md)
-- [computer-network](computer-network.md)

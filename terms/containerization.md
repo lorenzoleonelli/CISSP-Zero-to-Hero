@@ -1,7 +1,6 @@
 ---
 term: Containerization
 slug: containerization
-manual_locked: false
 summary: Containerization is a method of virtualization. Instead of virtualizing all
   components of a physical machine like in the case of Virtual Machines (VMs), containers
   only virtualize applications and their dependencies.
@@ -10,8 +9,8 @@ aliases: []
 related_terms:
 - virtualization
 - virtual-machine-vm
-review_status: sourced_draft
-review_reasons: []
+- container
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -19,9 +18,10 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "Containerization is a method of virtualization. Instead of virtualizing all components of a physical machine like in the case of Virtual Machines (VMs), containers only virtualize applications and their dependencies."
+> Containerization is a method of virtualization. Instead of virtualizing all components of a physical machine like in the case of Virtual Machines (VMs), containers only virtualize applications and their dependencies.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
 - [virtualization](virtualization.md)
 - [virtual-machine-vm](virtual-machine-vm.md)
+- [container](container.md)

@@ -1,15 +1,12 @@
 ---
 term: Profile augmentations
 slug: profile-augmentations
-manual_locked: false
 summary: The properties or characteristics that are recommended, but not required,
   by this Profile for FCKMSs.
 summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
-related_terms:
-- profile
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-152)
@@ -17,8 +14,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
-> "The properties or characteristics that are recommended, but not required, by this Profile for FCKMSs."
+> The properties or characteristics that are recommended, but not required, by this Profile for FCKMSs.
 > Link: https://csrc.nist.gov/glossary/term/profile_augmentations
-
-## Related Terms
-- [profile](profile.md)

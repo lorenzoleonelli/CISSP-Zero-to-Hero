@@ -1,14 +1,11 @@
 ---
 term: package manifest
 slug: package-manifest
-manual_locked: false
 summary: A listing of the contents of a software package.
 summary_source: NIST CSRC (NISTIR 8011 Vol. 4)
 aliases: []
-related_terms:
-- package
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8011 Vol. 4)
@@ -16,8 +13,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 4)
-> "A listing of the contents of a software package."
+> A listing of the contents of a software package.
 > Link: https://csrc.nist.gov/glossary/term/package_manifest
-
-## Related Terms
-- [package](package.md)

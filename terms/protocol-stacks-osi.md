@@ -1,15 +1,12 @@
 ---
-term: Protocol Stacks (OSI)
+term: Protocol Stacks
 slug: protocol-stacks-osi
-manual_locked: false
 summary: A set of network protocol layers that work together.
 summary_source: SANS Glossary
 aliases:
-- Protocol Stacks
 - OSI
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -17,5 +14,5 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "A set of network protocol layers that work together."
+> A set of network protocol layers that work together.
 > Link: https://www.sans.org/security-resources/glossary-of-terms

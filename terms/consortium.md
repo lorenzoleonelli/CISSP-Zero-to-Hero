@@ -1,15 +1,13 @@
 ---
 term: Consortium
 slug: consortium
-manual_locked: false
 summary: A group of organizations or individuals with the objective of mutualizing
   resources for achieving a common goal (e.g., operating a consortium blockchain).
 summary_source: NIST CSRC (NISTIR 8301)
 aliases: []
 related_terms:
 - blockchain
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8301)
@@ -17,7 +15,7 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 8301)
-> "A group of organizations or individuals with the objective of mutualizing resources for achieving a common goal (e.g., operating a consortium blockchain)."
+> A group of organizations or individuals with the objective of mutualizing resources for achieving a common goal (e.g., operating a consortium blockchain).
 > Link: https://csrc.nist.gov/glossary/term/consortium
 
 ## Related Terms

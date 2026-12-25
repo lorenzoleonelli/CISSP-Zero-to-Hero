@@ -1,15 +1,13 @@
 ---
 term: Checklist Group
 slug: checklist-group
-manual_locked: false
 summary: Represents the grouping of checklists based on a common source material.
   Commonly used if an organization packages multiple sets of product guidance under
   the same name.
 summary_source: NIST CSRC (NIST SP 800-70 Rev. 4, NIST SP 800-70 Rev. 3)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-70 Rev. 4, NIST SP 800-70 Rev. 3)
@@ -17,5 +15,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-70 Rev. 4, NIST SP 800-70 Rev. 3)
-> "Represents the grouping of checklists based on a common source material. Commonly used if an organization packages multiple sets of product guidance under the same name."
+> Represents the grouping of checklists based on a common source material. Commonly used if an organization packages multiple sets of product guidance under the same name.
 > Link: https://csrc.nist.gov/glossary/term/checklist_group

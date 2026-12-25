@@ -1,20 +1,14 @@
 ---
 term: TEMPEST
 slug: tempest
-manual_locked: false
 summary: A name referring to the investigation, study, and control of unintentional
   compromising emanations from telecommunications and automated information systems
   equipment.
 summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
-- inspectable-space
-- soft-tempest
-- tempest-zone
-- investigation
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- information-system
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
@@ -25,7 +19,7 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "A name referring to the investigation, study, and control of unintentional compromising emanations from telecommunications and automated information systems equipment."
+> A name referring to the investigation, study, and control of unintentional compromising emanations from telecommunications and automated information systems equipment.
 > Link: https://csrc.nist.gov/glossary/term/tempest
 
 ### IETF RFC 4949 — IETF RFC 4949
@@ -39,7 +33,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [inspectable-space](inspectable-space.md)
-- [soft-tempest](soft-tempest.md)
-- [tempest-zone](tempest-zone.md)
-- [investigation](investigation.md)
+- [information-system](information-system.md)

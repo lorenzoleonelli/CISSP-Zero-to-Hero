@@ -1,7 +1,6 @@
 ---
 term: Wiper Attack
 slug: wiper-attack
-manual_locked: false
 summary: A wiper attack is a malicious cyber incident where attackers use specialized
   malware to permanently delete or corrupt data on targeted systems. Unlike ransomware
   that encrypts data for financial gain, wiper attacks aim to cause maximum destruction
@@ -12,9 +11,7 @@ related_terms:
 - cyber-incident
 - malware
 - ransomware
-- critical
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -22,11 +19,10 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "A wiper attack is a malicious cyber incident where attackers use specialized malware to permanently delete or corrupt data on targeted systems. Unlike ransomware that encrypts data for financial gain, wiper attacks aim to cause maximum destruction by making critical information completely unrecoverable."
+> A wiper attack is a malicious cyber incident where attackers use specialized malware to permanently delete or corrupt data on targeted systems. Unlike ransomware that encrypts data for financial gain, wiper attacks aim to cause maximum destruction by making critical information completely unrecoverable.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
 - [cyber-incident](cyber-incident.md)
 - [malware](malware.md)
 - [ransomware](ransomware.md)
-- [critical](critical.md)

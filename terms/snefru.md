@@ -1,33 +1,25 @@
 ---
 term: Snefru
 slug: snefru
-manual_locked: false
-summary: 'A public-domain, cryptographic hash function (a.k.a. "The Xerox Secure Hash
+summary: A public-domain, cryptographic hash function (a.k.a. "The Xerox Secure Hash
   Function") designed by Ralph C. Merkle at Xerox Corporation. Snefru can produce
-  either a 128-bit or 256-bit output (i.e., hash result). [Schn] (See: Khafre, Khufu.)'
-summary_source: IETF RFC 4949 (Normative / Defined term)
+  either a 128-bit or 256-bit output (i.e., hash result). [Schn]
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- khafre
-- khufu
-- domain
-- cryptographic-hash-function
-- hash-result
-review_status: sourced_draft
-review_reasons: []
+- cryptographic-hash
+- hash-function
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "A public-domain, cryptographic hash function (a.k.a. "The Xerox Secure Hash Function") designed by Ralph C. Merkle at Xerox Corporation. Snefru can produce either a 128-bit or 256-bit output (i.e., hash result). [Schn] (See: Khafre, Khufu.)"
+### IETF RFC 4949 — IETF RFC 4949
+> (N) A public-domain, cryptographic hash function (a.k.a. "The Xerox Secure Hash Function") designed by Ralph C. Merkle at Xerox Corporation. Snefru can produce either a 128-bit or 256-bit output (i.e., hash result). [Schn] (See: Khafre, Khufu.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [khafre](khafre.md)
-- [khufu](khufu.md)
-- [domain](domain.md)
-- [cryptographic-hash-function](cryptographic-hash-function.md)
-- [hash-result](hash-result.md)
+- [cryptographic-hash](cryptographic-hash.md)
+- [hash-function](hash-function.md)

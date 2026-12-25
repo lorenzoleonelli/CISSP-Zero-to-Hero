@@ -1,19 +1,21 @@
 ---
-term: Intrusion
+term: intrusion
 slug: intrusion
-manual_locked: false
-summary: An unauthorized act of bypassing the security mechanisms of a network or
-  information system.
-summary_source: CISA Glossary
+summary: A security event, or a combination of multiple security events, that constitutes
+  a security incident in which an intruder gains, or attempts to gain, access to a
+  system or system resource without having authorization to do so.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
-- ids
-- unauthorized-disclosure
-- information-system
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- security-incident
+review_status: sourced
 sources:
+- name: NIST CSRC
+  ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
+  url: https://csrc.nist.gov/glossary/term/penetration
+- name: NIST CSRC
+  ref: NIST CSRC (CNSSI 4009-2022)
+  url: https://csrc.nist.gov/glossary/term/penetration
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
@@ -22,8 +24,16 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
+### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
+> A security event, or a combination of multiple security events, that constitutes a security incident in which an intruder gains, or attempts to gain, access to a system or system resource without having authorization to do so.
+> Link: https://csrc.nist.gov/glossary/term/penetration
+
+### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
+> Unauthorized access to a Federal Government or critical infrastructure network, information system, or application.
+> Link: https://csrc.nist.gov/glossary/term/penetration
+
 ### CISA — CISA Glossary
-> "An unauthorized act of bypassing the security mechanisms of a network or information system."
+> An unauthorized act of bypassing the security mechanisms of a network or information system.
 > Link: https://www.cisa.gov/
 
 ### IETF RFC 4949 — IETF RFC 4949
@@ -40,6 +50,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [ids](ids.md)
-- [unauthorized-disclosure](unauthorized-disclosure.md)
-- [information-system](information-system.md)
+- [security-incident](security-incident.md)

@@ -1,15 +1,13 @@
 ---
 term: Key splitting (k of n)
 slug: key-splitting-k-of-n
-manual_locked: false
 summary: Splitting a key into n key splits so that for some k (where k < n), any k
   key splits of the key can be used to form the key, but having any k-1 key splits
   provides no knowledge of the key value.
 summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-152)
@@ -17,5 +15,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
-> "Splitting a key into n key splits so that for some k (where k < n), any k key splits of the key can be used to form the key, but having any k-1 key splits provides no knowledge of the key value."
+> Splitting a key into n key splits so that for some k (where k < n), any k key splits of the key can be used to form the key, but having any k-1 key splits provides no knowledge of the key value.
 > Link: https://csrc.nist.gov/glossary/term/key_splitting

@@ -1,20 +1,13 @@
 ---
 term: Decentralized Autonomous Organization
 slug: decentralized-autonomous-organization
-manual_locked: false
 summary: Designated Authorizing Official; A senior organization official that has
   been given the authorization to authorize the reliability of an issuer.
 summary_source: NIST CSRC (NIST SP 800-79-2)
 aliases:
 - DAO
-related_terms:
-- ao
-- authorization
-- authorize
-- reliability
-- issuer
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-79-2)
@@ -22,12 +15,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-79-2)
-> "Designated Authorizing Official; A senior organization official that has been given the authorization to authorize the reliability of an issuer."
+> Designated Authorizing Official; A senior organization official that has been given the authorization to authorize the reliability of an issuer.
 > Link: https://csrc.nist.gov/glossary/term/decentralized_autonomous_organization
-
-## Related Terms
-- [ao](ao.md)
-- [authorization](authorization.md)
-- [authorize](authorize.md)
-- [reliability](reliability.md)
-- [issuer](issuer.md)

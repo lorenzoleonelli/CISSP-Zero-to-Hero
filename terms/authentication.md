@@ -1,66 +1,60 @@
 ---
 term: Authentication
 slug: authentication
-manual_locked: false
-summary: Authentication is the process of confirming the correctness of the claimed
-  identity.
-summary_source: SANS Glossary
+summary: Verifying the identity of a user, process, or device, often as a prerequisite
+  to allowing access to resources in a system.
+summary_source: NIST CSRC (NIST SP 800-12 Rev. 1, NIST SP 800-128, NIST SP 800-171
+  Rev. 2, NIST SP 800-33, NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5, NIST SP 800-172,
+  NISTIR 7316, NIST SP 800-171 Rev. 1, NIST SP 800-27 Rev. A, NIST SP 800-172A, NIST
+  SP 800-171r3, NIST SP 800-172r3, NIST CSWP 50)
 aliases: []
-related_terms:
-- attribute
-- authenticate
-- credential
-- verification
-- authentication-exchange
-- authentication-information
-- data-origin-authentication
-- peer-entity-authentication
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
-- name: SANS
-  ref: SANS Glossary
-  url: https://www.sans.org/security-resources/glossary-of-terms
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: Huntress
-  ref: Huntress Cybersecurity 101
-  url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-12 Rev. 1, NIST SP 800-128, NIST SP 800-171 Rev. 2,
+    NIST SP 800-33, NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5, NIST SP 800-172,
+    NISTIR 7316, NIST SP 800-171 Rev. 1, NIST SP 800-27 Rev. A, NIST SP 800-172A,
+    NIST SP 800-171r3, NIST SP 800-172r3, NIST CSWP 50)
+  url: https://csrc.nist.gov/glossary/term/authenticate
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
+  url: https://csrc.nist.gov/glossary/term/authenticate
+- name: NIST CSRC
+  ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
+  url: https://csrc.nist.gov/glossary/term/authenticate
+- name: NIST CSRC
+  ref: NIST CSRC (CNSSI 4009-2015, NIST SP 800-82r3)
+  url: https://csrc.nist.gov/glossary/term/authenticate
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 1800-17c, NIST SP 800-63-3, NIST SP 1800-16B, NIST SP 1800-16C,
+    NIST SP 1800-16D)
+  url: https://csrc.nist.gov/glossary/term/authenticate
+- name: NIST CSRC
+  ref: NIST CSRC (NISTIR 8149, NIST SP 800-63-2)
+  url: https://csrc.nist.gov/glossary/term/authenticate
 ---
 
-### SANS — SANS Glossary
-> "Authentication is the process of confirming the correctness of the claimed identity."
-> Link: https://www.sans.org/security-resources/glossary-of-terms
+### NIST CSRC — NIST CSRC (NIST SP 800-12 Rev. 1, NIST SP 800-128, NIST SP 800-171 Rev. 2, NIST SP 800-33, NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5, NIST SP 800-172, NISTIR 7316, NIST SP 800-171 Rev. 1, NIST SP 800-27 Rev. A, NIST SP 800-172A, NIST SP 800-171r3, NIST SP 800-172r3, NIST CSWP 50)
+> Verifying the identity of a user, process, or device, often as a prerequisite to allowing access to resources in a system.
+> Link: https://csrc.nist.gov/glossary/term/authenticate
 
-### CISA — CISA Glossary
-> "Authentication in cybersecurity is the critical process of verifying the identity of a user, device, or system before granting access to resources. It acts as the first line of defense against unauthorized access by requiring proof - such as passwords, biometric scans, or tokens - ensuring that only legitimate users enter"
-> Link: https://www.cisa.gov/
+### NIST CSRC — NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
+> The process by which a claimant proves possession and control of one or more authenticators bound to a subscriber account to demonstrate that they are the subscriber associated with that account.
+> Link: https://csrc.nist.gov/glossary/term/authenticate
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> The process of verifying a claim that a system entity or system resource has a certain attribute value. (See: attribute, authenticate, authentication exchange, authentication information, credential, data origin authentication, peer entity authentication, "relationship between data integrity service and authentication services" under "data integrity service", simple authentication, strong authentication, verification, X.509.)
->
-> Tutorial: Security services frequently depend on authentication of the identity of users, but authentication may involve any type of attribute that is recognized by a system. A claim may be made by a subject about itself (e.g., at login, a user typically asserts its identity) or a claim may be made on behalf of a subject or object by some other system entity (e.g., a user may claim that a data object originates from a specific source, or that a data object is classified at a specific security level).
->
-> An authentication process consists of two basic steps:
-> - Identification step: Presenting the claimed attribute value (e.g., a user identifier) to the authentication subsystem.
-> - Verification step: Presenting or generating authentication information (e.g., a value signed with a private key) that acts as evidence to prove the binding between the attribute and that for which it is claimed. (See: verification.)
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
+### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
+> A security measure designed to protect a communications system against acceptance of fraudulent transmission or simulation by establishing the validity of a transmission, message, originator, or a means of verifying an individual's eligibility to receive specific categories of information.
+> Link: https://csrc.nist.gov/glossary/term/authenticate
 
-### Huntress — Huntress Cybersecurity 101
-> "Authentication is the process of verifying a user's or device's identity. Methods include passwords, biometrics (fingerprints, facial recognition), and security tokens."
-> Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
+### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-82r3)
+> Verifying the identity of a user, process, or device, often as a prerequisite to allowing access to resources in an information system.
+> Link: https://csrc.nist.gov/glossary/term/authenticate
 
-## Related Terms
-- [attribute](attribute.md)
-- [authenticate](authenticate.md)
-- [credential](credential.md)
-- [verification](verification.md)
-- [authentication-exchange](authentication-exchange.md)
-- [authentication-information](authentication-information.md)
-- [data-origin-authentication](data-origin-authentication.md)
-- [peer-entity-authentication](peer-entity-authentication.md)
+### NIST CSRC — NIST CSRC (NIST SP 1800-17c, NIST SP 800-63-3, NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D)
+> Verifying the identity of a user, process, or device, often as a prerequisite to allowing access to a system’s resources.
+> Link: https://csrc.nist.gov/glossary/term/authenticate
+
+### NIST CSRC — NIST CSRC (NISTIR 8149, NIST SP 800-63-2)
+> The process of establishing confidence in the identity of users or information systems.
+> Link: https://csrc.nist.gov/glossary/term/authenticate

@@ -1,20 +1,12 @@
 ---
 term: repudiation
 slug: repudiation
-manual_locked: false
-summary: 'Denial by a system entity that was involved in an association (especially
+summary: Denial by a system entity that was involved in an association (especially
   a communication association that transfers data) of having participated in the relationship.
-  (See: accountability, non-repudiation service.) 2.'
 summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- accountability
-- deception
-- non-repudiation-service
-- system-entity
-- association
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -32,10 +24,3 @@ sources:
 >
 > 3. (O) /OSIRM/ "Denial by one of the entities involved in a communication of having participated in all or part of the communication." [I7498-2]
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [accountability](accountability.md)
-- [deception](deception.md)
-- [non-repudiation-service](non-repudiation-service.md)
-- [system-entity](system-entity.md)
-- [association](association.md)

@@ -1,21 +1,14 @@
 ---
 term: security gateway
 slug: security-gateway
-manual_locked: false
-summary: 'An internetwork gateway that separates trusted (or relatively more trusted)
-  hosts on one side from untrusted (or less trusted) hosts on the other side. (See:
-  firewall and guard.) 2.'
+summary: An internetwork gateway that separates trusted (or relatively more trusted)
+  hosts on one side from untrusted (or less trusted) hosts on the other side.
 summary_source: IETF RFC 4949
-aliases: []
+aliases:
+- SEG
 related_terms:
-- firewall
-- guard
-- internetwork
 - gateway
-- trusted
-- untrusted
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -31,9 +24,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [firewall](firewall.md)
-- [guard](guard.md)
-- [internetwork](internetwork.md)
 - [gateway](gateway.md)
-- [trusted](trusted.md)
-- [untrusted](untrusted.md)

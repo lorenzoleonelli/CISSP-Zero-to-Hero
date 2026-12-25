@@ -1,14 +1,12 @@
 ---
 term: Network Mapping
 slug: network-mapping
-manual_locked: false
 summary: To compile an electronic inventory of the systems and the services on your
   network.
 summary_source: SANS Glossary
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -16,5 +14,5 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "To compile an electronic inventory of the systems and the services on your network."
+> To compile an electronic inventory of the systems and the services on your network.
 > Link: https://www.sans.org/security-resources/glossary-of-terms

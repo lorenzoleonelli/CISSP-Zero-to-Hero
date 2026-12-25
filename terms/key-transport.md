@@ -1,29 +1,24 @@
 ---
 term: key transport
 slug: key-transport
-manual_locked: false
-summary: A (pair-wise) key-establishment procedure whereby one party (i.e., the sender)
-  selects a value for the secret keying material and then securely distributes the
-  value to another party (i.e., the receiver). Contrast with key agreement.
-summary_source: NIST CSRC (NIST SP 800-227)
-aliases:
-- Key transport (automated)
-- automated
+summary: <p>A key-establishment procedure whereby one party (the sender) selects and
+  encrypts (or wraps) the keying material and then distributes it to another party
+  (the receiver).</p><p>When used in conjunction with a public- key (asymmetric) algorithm,
+  the key is encrypted using the public key of the receiver and…
+summary_source: NIST CSRC (CNSSI 4009-2015)
+aliases: []
 related_terms:
-- secret-keying-material
-- key-agreement
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- public-key
+review_status: sourced
 sources:
+- name: NIST CSRC
+  ref: NIST CSRC (CNSSI 4009-2015)
+  url: https://csrc.nist.gov/glossary/term/key_transport
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-227)
   url: https://csrc.nist.gov/glossary/term/key_transport
 - name: NIST CSRC
   ref: NIST CSRC (NIST IR 8547)
-  url: https://csrc.nist.gov/glossary/term/key_transport
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015)
   url: https://csrc.nist.gov/glossary/term/key_transport
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-133)
@@ -32,83 +27,33 @@ sources:
   ref: NIST CSRC (NIST SP 800-152)
   url: https://csrc.nist.gov/glossary/term/key_transport
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-56A Rev. 2, NIST SP 800-56B Rev. 2)
-  url: https://csrc.nist.gov/glossary/term/key_transport
-- name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-175B Rev. 1, NIST SP 800-56B Rev. 1)
   url: https://csrc.nist.gov/glossary/term/key_transport
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-57 Part 2)
-  url: https://csrc.nist.gov/glossary/term/key_transport
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-133 Rev.1, NIST SP 800-133 Rev. 2)
-  url: https://csrc.nist.gov/glossary/term/key_transport
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-57 Part 1 Rev. 4)
-  url: https://csrc.nist.gov/glossary/term/key_transport
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-57 Part 1 Rev. 5)
-  url: https://csrc.nist.gov/glossary/term/key_transport
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-57 Part 1 Rev. 3)
-  url: https://csrc.nist.gov/glossary/term/key_transport
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
-  url: https://csrc.nist.gov/glossary/term/key_transport_automated
 ---
 
+### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
+> <p>A key-establishment procedure whereby one party (the sender) selects and encrypts (or wraps) the keying material and then distributes it to another party (the receiver).</p><p>When used in conjunction with a public- key (asymmetric) algorithm, the key is encrypted using the public key of the receiver and subsequently decrypted using receiver's private key.</p><p>When used in conjunction with a symmetric algorithm, the key is encrypted with a key- wrapping key shared by the sending and receiving parties and decrypted using the same key.</p>
+> Link: https://csrc.nist.gov/glossary/term/key_transport
+
 ### NIST CSRC — NIST CSRC (NIST SP 800-227)
-> "A (pair-wise) key-establishment procedure whereby one party (i.e., the sender) selects a value for the secret keying material and then securely distributes the value to another party (i.e., the receiver). Contrast with key agreement."
+> A (pair-wise) key-establishment procedure whereby one party (i.e., the sender) selects a value for the secret keying material and then securely distributes the value to another party (i.e., the receiver). Contrast with key agreement.
 > Link: https://csrc.nist.gov/glossary/term/key_transport
 
 ### NIST CSRC — NIST CSRC (NIST IR 8547)
-> "A (pair-wise) key-establishment procedure whereby one party (the sender) selects a value for the secret keying material and then securely distributes that value to another party (the receiver). Contrast with key agreement."
-> Link: https://csrc.nist.gov/glossary/term/key_transport
-
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
-> "<p>A key-establishment procedure whereby one party (the sender) selects and encrypts (or wraps) the keying material and then distributes it to another party (the receiver).</p><p>When used in conjunction with a public- key (asymmetric) algorithm, the key is encrypted using the public key of the receiver and subsequently decrypted using receiver's private key.</p><p>When used in conjunction with a symmetric algorithm, the key is encrypted with a key- wrapping key shared by the sending and receiving parties and decrypted using the same key.</p>"
+> A (pair-wise) key-establishment procedure whereby one party (the sender) selects a value for the secret keying material and then securely distributes that value to another party (the receiver). Contrast with key agreement.
 > Link: https://csrc.nist.gov/glossary/term/key_transport
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-133)
-> "A key-establishment procedure whereby one party (the sender) selects a value for the secret keying material and then securely distributes that value to another party (the receiver) using an asymmetric algorithm."
+> A key-establishment procedure whereby one party (the sender) selects a value for the secret keying material and then securely distributes that value to another party (the receiver) using an asymmetric algorithm.
 > Link: https://csrc.nist.gov/glossary/term/key_transport
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
-> "A manual or automated key-establishment procedure whereby one entity (the sender) selects and distributes the key to another entity (the receiver)."
-> Link: https://csrc.nist.gov/glossary/term/key_transport
-
-### NIST CSRC — NIST CSRC (NIST SP 800-56A Rev. 2, NIST SP 800-56B Rev. 2)
-> "A (pair-wise) key-establishment procedure whereby one party (the sender) selects a value for the secret keying material and then securely distributes that value to another party (the receiver). Contrast with key agreement."
+> A manual or automated key-establishment procedure whereby one entity (the sender) selects and distributes the key to another entity (the receiver).
 > Link: https://csrc.nist.gov/glossary/term/key_transport
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-175B Rev. 1, NIST SP 800-56B Rev. 1)
-> "A key-establishment procedure whereby one party (the sender) selects a value for the secret keying material and then securely distributes that value to another party (the receiver). Contrast with key agreement."
+> A key-establishment procedure whereby one party (the sender) selects a value for the secret keying material and then securely distributes that value to another party (the receiver). Contrast with key agreement.
 > Link: https://csrc.nist.gov/glossary/term/key_transport
-
-### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 2)
-> "Secure transport of cryptographic keys from one cryptographic module to another module. When used in conjunction with a public key (asymmetric) algorithm, keying material is encrypted using a public key and subsequently decrypted using a private key. When used in conjunction with a symmetric algorithm, key transport is known as key wrapping."
-> Link: https://csrc.nist.gov/glossary/term/key_transport
-
-### NIST CSRC — NIST CSRC (NIST SP 800-133 Rev.1, NIST SP 800-133 Rev. 2)
-> "A key-establishment procedure whereby one party (the sender) selects a value for the secret keying material and then securely distributes that value to another party (the receiver)."
-> Link: https://csrc.nist.gov/glossary/term/key_transport
-
-### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 4)
-> "A key-establishment procedure whereby one party (the sender) selects and encrypts (or wraps) the keying material and then distributes the material to another party (the receiver). When used in conjunction with a public-key (asymmetric) algorithm, the keying material is encrypted using the public key of the receiver and subsequently decrypted using the private key of the receiver. When used in conjunction with a symmetric algorithm, the keying material is encrypted with a key-wrapping key shared by the two parties."
-> Link: https://csrc.nist.gov/glossary/term/key_transport
-
-### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 5)
-> "A key-establishment procedure whereby one party (the sender) selects and encrypts (or wraps) the key and then distributes it to another party (the receiver). When used in conjunction with a public-key (asymmetric) algorithm, the key is encrypted using the public key of the receiver and subsequently decrypted using the receiver’s private key. When used in conjunction with a symmetric algorithm, the key is encrypted with a key-wrapping key shared by the sending and receiving parties and decrypted using the same key."
-> Link: https://csrc.nist.gov/glossary/term/key_transport
-
-### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 3)
-> "A key-establishment procedure whereby one party (the sender) selects and encrypts the keying material and then distributes the material to another party (the receiver). When used in conjunction with a public-key (asymmetric) algorithm, the keying material is encrypted using the public key of the receiver and subsequently decrypted using the private key of the receiver. When used in conjunction with a symmetric algorithm, the keying material is encrypted with a key-encrypting key shared by the two parties."
-> Link: https://csrc.nist.gov/glossary/term/key_transport
-
-### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
-> "A key-establishment procedure whereby one entity (the sender) selects a value for secret keying material and then securely distributes that value to one or more other entities (the receivers). Contrast with Key agreement."
-> Link: https://csrc.nist.gov/glossary/term/key_transport_automated
 
 ## Related Terms
-- [secret-keying-material](secret-keying-material.md)
-- [key-agreement](key-agreement.md)
+- [public-key](public-key.md)

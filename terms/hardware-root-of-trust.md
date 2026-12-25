@@ -1,18 +1,12 @@
 ---
-term: Hardware root of trust
+term: Hardware Root of Trust
 slug: hardware-root-of-trust
-manual_locked: false
 summary: An inherently trusted combination of hardware and firmware that maintains
   the integrity of information.
 summary_source: NIST CSRC (NIST SP 1800-19B)
 aliases: []
-related_terms:
-- trusted
-- hardware
-- firmware
-- integrity
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 1800-19B)
@@ -20,11 +14,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 1800-19B)
-> "An inherently trusted combination of hardware and firmware that maintains the integrity of information."
+> An inherently trusted combination of hardware and firmware that maintains the integrity of information.
 > Link: https://csrc.nist.gov/glossary/term/hardware_root_of_trust
-
-## Related Terms
-- [trusted](trusted.md)
-- [hardware](hardware.md)
-- [firmware](firmware.md)
-- [integrity](integrity.md)

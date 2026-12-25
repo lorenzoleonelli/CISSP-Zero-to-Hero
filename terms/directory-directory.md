@@ -1,20 +1,13 @@
 ---
 term: directory, Directory
 slug: directory-directory
-manual_locked: false
-summary: '/not capitalized/ Refers generically to a database server or other system
-  that stores and provides access to values of descriptive or operational data items
-  that are associated with the components of a system. (Compare: repository.) 2. (N)
-  /capitalized/ Refers specifically to the X.500 Directory. (See: DN, X.500.)'
+summary: Refers generically to a database server or other system that stores and provides
+  access to values of descriptive or operational data items that are associated with
+  the components of a system.
 summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- repository
-- dn
-- server
-- other-system
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -26,9 +19,3 @@ sources:
 >
 > 2. (N) /capitalized/ Refers specifically to the X.500 Directory. (See: DN, X.500.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [repository](repository.md)
-- [dn](dn.md)
-- [server](server.md)
-- [other-system](other-system.md)

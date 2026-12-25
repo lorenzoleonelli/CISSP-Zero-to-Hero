@@ -1,25 +1,9 @@
 ---
 term: EKEYx(Y)
 slug: ekeyx-y
-manual_locked: false
-summary: Encrypt Y with the key KEYx
-summary_source: NIST CSRC (NIST SP 800-20)
-aliases:
-- EKEYx
-- Y
-related_terms:
-- encrypt
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-20)
-  url: https://csrc.nist.gov/glossary/term/ekeyy
+redirect_to: dkeyx-y
+summary: Decrypt Y with the key KEYx
+review_status: redirect
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-20)
-> "Encrypt Y with the key KEYx"
-> Link: https://csrc.nist.gov/glossary/term/ekeyy
-
-## Related Terms
-- [encrypt](encrypt.md)
+This term is covered in [Y](dkeyx-y.md).

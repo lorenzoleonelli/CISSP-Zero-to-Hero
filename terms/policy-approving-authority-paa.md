@@ -1,35 +1,26 @@
 ---
-term: policy approving authority (PAA)
+term: policy approving authority
 slug: policy-approving-authority-paa
-manual_locked: false
-summary: /MISSI/ The top-level signing authority of a MISSI certification hierarchy.
-  The term refers both to that authoritative office or role and to the person who
-  plays that role.
-summary_source: IETF RFC 4949 (Other / Non-security term)
+summary: The top-level signing authority of a MISSI certification hierarchy. The term
+  refers both to that authoritative office or role and to the person who plays that
+  role.
+summary_source: IETF RFC 4949
 aliases:
-- policy approving authority
 - PAA
 related_terms:
-- pma
-- root-registry
-- certification-hierarchy
-- missi
-review_status: sourced_draft
-review_reasons: []
+- certification
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Other / Non-security term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> /MISSI/ The top-level signing authority of a MISSI certification hierarchy. The term refers both to that authoritative office or role and to the person who plays that role. (See: policy management authority, root registry.)
+### IETF RFC 4949 — IETF RFC 4949
+> (O) /MISSI/ The top-level signing authority of a MISSI certification hierarchy. The term refers both to that authoritative office or role and to the person who plays that role. (See: policy management authority, root registry.)
 >
 > Tutorial: A MISSI PAA (a) registers MISSI PCAs and signs their X.509 public-key certificates, (b) issues CRLs but does not issue a CKL, and (c) may issue cross-certificates to other PAAs.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [pma](pma.md)
-- [root-registry](root-registry.md)
-- [certification-hierarchy](certification-hierarchy.md)
-- [missi](missi.md)
+- [certification](certification.md)

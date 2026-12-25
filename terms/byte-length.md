@@ -1,17 +1,13 @@
 ---
 term: Byte length
 slug: byte-length
-manual_locked: false
 summary: The number of consecutive (non-overlapping) bytes in a byte string. For example,
   0110010101000011 = 01100101 || 01000011 is two bytes long. The byte length of the
   empty string is zero.
 summary_source: NIST CSRC (NIST SP 800-56C Rev. 2)
 aliases: []
-related_terms:
-- byte-string
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-56C Rev. 2)
@@ -22,12 +18,9 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-56C Rev. 2)
-> "The number of consecutive (non-overlapping) bytes in a byte string. For example, 0110010101000011 = 01100101 || 01000011 is two bytes long. The byte length of the empty string is zero."
+> The number of consecutive (non-overlapping) bytes in a byte string. For example, 0110010101000011 = 01100101 || 01000011 is two bytes long. The byte length of the empty string is zero.
 > Link: https://csrc.nist.gov/glossary/term/byte_length
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2)
-> "A positive integer that expresses the number of bytes in a byte string."
+> A positive integer that expresses the number of bytes in a byte string.
 > Link: https://csrc.nist.gov/glossary/term/byte_length
-
-## Related Terms
-- [byte-string](byte-string.md)

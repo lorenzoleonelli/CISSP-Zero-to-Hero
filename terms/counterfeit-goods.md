@@ -1,0 +1,19 @@
+---
+term: Counterfeit (Goods)
+slug: counterfeit-goods
+summary: An unauthorized copy or substitute that has been identified, marked, and/or
+  altered by a source other than the item's legally authorized source and has been
+  misrepresented to be an authorized item of the legally authorized source.
+summary_source: NIST CSRC (NIST SP 800-161, NIST SP 800-53 Rev. 5)
+aliases: []
+related_terms: []
+review_status: sourced
+sources:
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-161, NIST SP 800-53 Rev. 5)
+  url: https://csrc.nist.gov/glossary/term/counterfeit
+---
+
+### NIST CSRC — NIST CSRC (NIST SP 800-161, NIST SP 800-53 Rev. 5)
+> An unauthorized copy or substitute that has been identified, marked, and/or altered by a source other than the item's legally authorized source and has been misrepresented to be an authorized item of the legally authorized source.
+> Link: https://csrc.nist.gov/glossary/term/counterfeit

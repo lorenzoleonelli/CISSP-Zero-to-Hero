@@ -1,14 +1,12 @@
 ---
 term: Defense Readiness Condition (Def Con)
 slug: defense-readiness-condition-def-con
-manual_locked: false
 summary: A five-level alert system used by the United States Armed Forces to signal
   the risk of military action.
 summary_source: CISA Glossary
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -16,5 +14,5 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "A five-level alert system used by the United States Armed Forces to signal the risk of military action."
+> A five-level alert system used by the United States Armed Forces to signal the risk of military action.
 > Link: https://www.cisa.gov/

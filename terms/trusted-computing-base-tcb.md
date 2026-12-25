@@ -1,37 +1,30 @@
 ---
-term: trusted computing base (TCB)
+term: Trusted Computing Base (TCB)
 slug: trusted-computing-base-tcb
-manual_locked: false
-summary: '"The totality of protection mechanisms within a computer system, including
-  hardware, firmware, and software, the combination of which is responsible for enforcing
-  a security policy." [NCS04] (See: "trusted" under "trust". Compare: TPM.)'
-summary_source: IETF RFC 4949 (Normative / Defined term)
+summary: Totality of protection mechanisms within a computer system, including hardware,
+  firmware, and software, the combination responsible for enforcing a security policy.
+summary_source: NIST CSRC (NIST SP 800-12 Rev. 1)
 aliases:
-- trusted computing base
 - TCB
 related_terms:
-- trusted-platform-module-tpm
-- computer-system
-- hardware
-- firmware
 - security-policy
-- trusted
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-12 Rev. 1)
+  url: https://csrc.nist.gov/glossary/term/tcb
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> ""The totality of protection mechanisms within a computer system, including hardware, firmware, and software, the combination of which is responsible for enforcing a security policy." [NCS04] (See: "trusted" under "trust". Compare: TPM.)"
+### NIST CSRC — NIST CSRC (NIST SP 800-12 Rev. 1)
+> Totality of protection mechanisms within a computer system, including hardware, firmware, and software, the combination responsible for enforcing a security policy.
+> Link: https://csrc.nist.gov/glossary/term/tcb
+
+### IETF RFC 4949 — IETF RFC 4949
+> (N) "The totality of protection mechanisms within a computer system, including hardware, firmware, and software, the combination of which is responsible for enforcing a security policy." [NCS04] (See: "trusted" under "trust". Compare: TPM.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [trusted-platform-module-tpm](trusted-platform-module-tpm.md)
-- [computer-system](computer-system.md)
-- [hardware](hardware.md)
-- [firmware](firmware.md)
 - [security-policy](security-policy.md)
-- [trusted](trusted.md)

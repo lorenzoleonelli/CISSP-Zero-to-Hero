@@ -1,15 +1,12 @@
 ---
-term: Station
+term: Station (STA)
 slug: station
-manual_locked: false
 summary: A client device in a wireless network.
 summary_source: NIST CSRC (NIST SP 800-48 Rev. 1)
 aliases:
 - STA
-related_terms:
-- client
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-48 Rev. 1)
@@ -17,8 +14,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-48 Rev. 1)
-> "A client device in a wireless network."
+> A client device in a wireless network.
 > Link: https://csrc.nist.gov/glossary/term/station
-
-## Related Terms
-- [client](client.md)

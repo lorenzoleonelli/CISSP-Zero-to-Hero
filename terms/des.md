@@ -1,16 +1,9 @@
 ---
 term: DES
 slug: des
-manual_locked: false
 redirect_to: data-encryption-standard-des
-summary: A widely-used method of data encryption using a private (secret) key. There
-  are 72,000,000,000,000,000 (72 quadrillion) or more possible encryption keys that
-  can be used. For each given message, the key is chosen at random from among this
-  enormous number of keys.
-summary_source: SANS Glossary
-aliases: []
-related_terms:
-- data-encryption-standard-des
+summary: The symmetric encryption algorithm defined by the Data Encryption Standard
+  (FIPS 46-2).
 review_status: redirect
 ---
 

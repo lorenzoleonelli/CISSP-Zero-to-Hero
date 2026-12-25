@@ -1,7 +1,6 @@
 ---
 term: Distributed network
 slug: distributed-network
-manual_locked: false
 summary: A network configuration where every participant can communicate with one
   another without going through a centralized point. Since there are multiple pathways
   for communication, the loss of any participant will not prevent communication. This
@@ -9,8 +8,7 @@ summary: A network configuration where every participant can communicate with on
 summary_source: NIST CSRC (NISTIR 8202)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8202)
@@ -18,5 +16,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
-> "A network configuration where every participant can communicate with one another without going through a centralized point. Since there are multiple pathways for communication, the loss of any participant will not prevent communication. This is also known as peer-to-peer network."
+> A network configuration where every participant can communicate with one another without going through a centralized point. Since there are multiple pathways for communication, the loss of any participant will not prevent communication. This is also known as peer-to-peer network.
 > Link: https://csrc.nist.gov/glossary/term/distributed_network

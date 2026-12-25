@@ -1,7 +1,6 @@
 ---
 term: trusted path
 slug: trusted-path
-manual_locked: false
 summary: A mechanism by which a user (through an input device) can communicate directly
   with the security functions of the information system with the necessary confidence
   to support the system security policy.
@@ -9,12 +8,9 @@ summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-18 Rev. 1, NIST SP 800-5
   Rev. 4)
 aliases: []
 related_terms:
-- security-functions
 - information-system
 - security-policy
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, NIST SP 800-18 Rev. 1, NIST SP 800-53 Rev. 4)
@@ -28,11 +24,11 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-18 Rev. 1, NIST SP 800-53 Rev. 4)
-> "A mechanism by which a user (through an input device) can communicate directly with the security functions of the information system with the necessary confidence to support the system security policy. This mechanism can only be activated by the user or the security functions of the information system and cannot be imitated by untrusted software."
+> A mechanism by which a user (through an input device) can communicate directly with the security functions of the information system with the necessary confidence to support the system security policy. This mechanism can only be activated by the user or the security functions of the information system and cannot be imitated by untrusted software.
 > Link: https://csrc.nist.gov/glossary/term/trusted_path
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 5)
-> "A mechanism by which a user (through an input device) can communicate directly with the security functions of the system with the necessary confidence to support the system security policy. This mechanism can only be activated by the user or the security functions of the system and cannot be imitated by untrusted software."
+> A mechanism by which a user (through an input device) can communicate directly with the security functions of the system with the necessary confidence to support the system security policy. This mechanism can only be activated by the user or the security functions of the system and cannot be imitated by untrusted software.
 > Link: https://csrc.nist.gov/glossary/term/trusted_path
 
 ### IETF RFC 4949 — IETF RFC 4949
@@ -42,6 +38,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [security-functions](security-functions.md)
 - [information-system](information-system.md)
 - [security-policy](security-policy.md)

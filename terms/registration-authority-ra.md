@@ -1,25 +1,24 @@
 ---
-term: Registration authority (RA)
+term: Registration Authority
 slug: registration-authority-ra
-manual_locked: false
-summary: A trusted entity that establishes and vouches for the identity and authorization
-  of a certificate applicant on behalf of some authority (e.g., a CA).
-summary_source: NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
+summary: An entity authorized by the certification authority system (CAS) to collect,
+  verify, and submit information provided by potential subscribers, which is to be
+  entered into public key certificates. The term RA refers to hardware, software,
+  and individuals that collectively perform this function.
+summary_source: NIST CSRC (NIST SP 1800-16D)
 aliases:
-- Registration authority
 - RA
 related_terms:
-- registration
-- ora
-- distinguished-name-dn
-- trusted
-- identity
-- authorization
-- certificate
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- certification
+- public-key
+review_status: sourced
 sources:
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 1800-16D)
+  url: https://csrc.nist.gov/glossary/term/ra
+- name: NIST CSRC
+  ref: NIST CSRC (NISTIR 5308)
+  url: https://csrc.nist.gov/glossary/term/ra
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
   url: https://csrc.nist.gov/glossary/term/registration_authority_ra
@@ -28,8 +27,16 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
+### NIST CSRC — NIST CSRC (NIST SP 1800-16D)
+> An entity authorized by the certification authority system (CAS) to collect, verify, and submit information provided by potential subscribers, which is to be entered into public key certificates. The term RA refers to hardware, software, and individuals that collectively perform this function.
+> Link: https://csrc.nist.gov/glossary/term/ra
+
+### NIST CSRC — NIST CSRC (NISTIR 5308)
+> An organization approved by ISO/IEC for performing registration.
+> Link: https://csrc.nist.gov/glossary/term/ra
+
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
-> "A trusted entity that establishes and vouches for the identity and authorization of a certificate applicant on behalf of some authority (e.g., a CA)."
+> A trusted entity that establishes and vouches for the identity and authorization of a certificate applicant on behalf of some authority (e.g., a CA).
 > Link: https://csrc.nist.gov/glossary/term/registration_authority_ra
 
 ### IETF RFC 4949 — IETF RFC 4949
@@ -50,10 +57,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [registration](registration.md)
-- [ora](ora.md)
-- [distinguished-name-dn](distinguished-name-dn.md)
-- [trusted](trusted.md)
-- [identity](identity.md)
-- [authorization](authorization.md)
-- [certificate](certificate.md)
+- [certification](certification.md)
+- [public-key](public-key.md)

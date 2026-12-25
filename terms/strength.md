@@ -1,19 +1,11 @@
 ---
 term: strength
 slug: strength
-manual_locked: false
-summary: '/cryptography/ A cryptographic mechanism''s level of resistance to attacks
-  [R3766]. (See: entropy, strong, work factor.) 2.'
+summary: A cryptographic mechanism's level of resistance to attacks [R3766].
 summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- entropy
-- strong
-- work-factor
-- cryptography
-- cryptographic-mechanism
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -28,10 +20,3 @@ sources:
 > - Medium: "... against straightforward or intentional breach ... by attackers possessing a moderate attack potential."
 > - High: "... against deliberately planned or organized breach ... by attackers possessing a high attack potential."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [entropy](entropy.md)
-- [strong](strong.md)
-- [work-factor](work-factor.md)
-- [cryptography](cryptography.md)
-- [cryptographic-mechanism](cryptographic-mechanism.md)

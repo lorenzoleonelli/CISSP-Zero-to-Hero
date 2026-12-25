@@ -1,17 +1,12 @@
 ---
 term: breadth
 slug: breadth
-manual_locked: false
 summary: An attribute associated with an assessment method that addresses the scope
   or coverage of the assessment objects included with the assessment.
 summary_source: NIST CSRC (NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5)
 aliases: []
-related_terms:
-- attribute
-- assessment-method
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5)
@@ -22,13 +17,9 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5)
-> "An attribute associated with an assessment method that addresses the scope or coverage of the assessment objects included with the assessment."
+> An attribute associated with an assessment method that addresses the scope or coverage of the assessment objects included with the assessment.
 > Link: https://csrc.nist.gov/glossary/term/breadth
 
 ### NIST CSRC — NIST CSRC (NISTIR 8212)
-> "The steps of the ISCM process covered by an ISCM assessment: Strategy only (ISCM Step 1), Through Design (ISCM Steps 1, 2), Through implementation (ISCM Steps 1-3), or Full (ISCM Steps 1-6)."
+> The steps of the ISCM process covered by an ISCM assessment: Strategy only (ISCM Step 1), Through Design (ISCM Steps 1, 2), Through implementation (ISCM Steps 1-3), or Full (ISCM Steps 1-6).
 > Link: https://csrc.nist.gov/glossary/term/breadth
-
-## Related Terms
-- [attribute](attribute.md)
-- [assessment-method](assessment-method.md)

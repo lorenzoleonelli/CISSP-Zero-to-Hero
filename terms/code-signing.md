@@ -1,36 +1,28 @@
 ---
-term: code signing
+term: Code Signing
 slug: code-signing
-manual_locked: false
-summary: A security mechanism that uses a digital signature to provide data integrity
-  and data origin authentication for software that is being distributed for use.
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary: 'A security mechanism that uses a digital signature to provide data integrity
+  and data origin authentication for software that is being distributed for use. Tutorial:
+  In some cases, the signature on a software module may imply some assertion that
+  the signer makes about the software.'
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- mobile-code
-- trusted-distribution
-- mechanism
 - digital-signature
 - data-integrity
-- data-origin-authentication
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> A security mechanism that uses a digital signature to provide data integrity and data origin authentication for software that is being distributed for use. (See: mobile code, trusted distribution.)
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A security mechanism that uses a digital signature to provide data integrity and data origin authentication for software that is being distributed for use. (See: mobile code, trusted distribution.)
 >
 > Tutorial: In some cases, the signature on a software module may imply some assertion that the signer makes about the software. For example, a signature may imply that the software has been designed, developed, or tested according to some criterion.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [mobile-code](mobile-code.md)
-- [trusted-distribution](trusted-distribution.md)
-- [mechanism](mechanism.md)
 - [digital-signature](digital-signature.md)
 - [data-integrity](data-integrity.md)
-- [data-origin-authentication](data-origin-authentication.md)

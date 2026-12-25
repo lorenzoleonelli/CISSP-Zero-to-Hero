@@ -1,7 +1,6 @@
 ---
 term: certification path
 slug: certification-path
-manual_locked: false
 summary: A linked sequence of one or more public-key certificates, or one or more
   public-key certificates and one attribute certificate, that enables a certificate
   user to verify the signature on the last certificate in the path, and thus enables
@@ -9,16 +8,8 @@ summary: A linked sequence of one or more public-key certificates, or one or mor
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- trust-anchor
-- certificate-validation
-- valid-certificate
-- attribute-certificate
-- certificate-user
-- verify
-- signature
-- certificate
-review_status: sourced_draft
-review_reasons: []
+- public-key
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -38,11 +29,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [trust-anchor](trust-anchor.md)
-- [certificate-validation](certificate-validation.md)
-- [valid-certificate](valid-certificate.md)
-- [attribute-certificate](attribute-certificate.md)
-- [certificate-user](certificate-user.md)
-- [verify](verify.md)
-- [signature](signature.md)
-- [certificate](certificate.md)
+- [public-key](public-key.md)

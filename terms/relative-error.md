@@ -1,14 +1,11 @@
 ---
 term: relative error
 slug: relative-error
-manual_locked: false
 summary: The absolute error divided by the unaltered query output.
 summary_source: NIST CSRC (NIST SP 800-226)
 aliases: []
-related_terms:
-- absolute-error
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-226)
@@ -16,8 +13,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-226)
-> "The absolute error divided by the unaltered query output."
+> The absolute error divided by the unaltered query output.
 > Link: https://csrc.nist.gov/glossary/term/relative_error
-
-## Related Terms
-- [absolute-error](absolute-error.md)

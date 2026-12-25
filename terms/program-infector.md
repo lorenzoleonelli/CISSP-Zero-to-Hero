@@ -1,15 +1,13 @@
 ---
 term: Program Infector
 slug: program-infector
-manual_locked: false
 summary: A program infector is a piece of malware that attaches itself to existing
   program files.
 summary_source: SANS Glossary
 aliases: []
 related_terms:
 - malware
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -17,7 +15,7 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "A program infector is a piece of malware that attaches itself to existing program files."
+> A program infector is a piece of malware that attaches itself to existing program files.
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms

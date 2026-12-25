@@ -1,7 +1,6 @@
 ---
 term: Command and Control Center
 slug: command-and-control-center
-manual_locked: false
 summary: A command and control (C2) center, or C2 server, in cybersecurity refers
   to the infrastructure used by cybercriminals to communicate and control compromised
   devices in targeted networks. Once malware infects a device, attackers use this
@@ -9,12 +8,9 @@ summary: A command and control (C2) center, or C2 server, in cybersecurity refer
 summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
-- command-and-control
-- server
-- cybersecurity
+- cybercriminals
 - malware
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -22,11 +18,9 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "A command and control (C2) center, or C2 server, in cybersecurity refers to the infrastructure used by cybercriminals to communicate and control compromised devices in targeted networks. Once malware infects a device, attackers use this server to issue commands, extract stolen data, and maintain control."
+> A command and control (C2) center, or C2 server, in cybersecurity refers to the infrastructure used by cybercriminals to communicate and control compromised devices in targeted networks. Once malware infects a device, attackers use this server to issue commands, extract stolen data, and maintain control.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [command-and-control](command-and-control.md)
-- [server](server.md)
-- [cybersecurity](cybersecurity.md)
+- [cybercriminals](cybercriminals.md)
 - [malware](malware.md)

@@ -1,14 +1,11 @@
 ---
 term: Competency
 slug: competency
-manual_locked: false
 summary: A mechanism for organizations to assess learners.
 summary_source: NIST CSRC (NIST SP 800-181 Rev. 1)
 aliases: []
 related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-181 Rev. 1)
@@ -25,17 +22,17 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-181 Rev. 1)
-> "A mechanism for organizations to assess learners."
+> A mechanism for organizations to assess learners.
 > Link: https://csrc.nist.gov/glossary/term/competency
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-50r1)
-> "An individual’s ability to complete a task or tasks within the context of a work role."
+> An individual’s ability to complete a task or tasks within the context of a work role.
 > Link: https://csrc.nist.gov/glossary/term/competency
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-50r1)
-> "A competency is a measurable pattern of knowledge, skills, abilities, behaviors, and other characteristics that an individual needs to perform work roles or occupational functions successfully. Competencies specify the “how” of performing job tasks, or what the person needs to do the job successfully."
+> A competency is a measurable pattern of knowledge, skills, abilities, behaviors, and other characteristics that an individual needs to perform work roles or occupational functions successfully. Competencies specify the “how” of performing job tasks, or what the person needs to do the job successfully.
 > Link: https://csrc.nist.gov/glossary/term/competency
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-181)
-> "defines a competency as the capability of applying or using knowledge, skills, abilities, behaviors, and personal characteristics to successfully perform critical work tasks, specific functions, or operate in a given role or position."
+> defines a competency as the capability of applying or using knowledge, skills, abilities, behaviors, and personal characteristics to successfully perform critical work tasks, specific functions, or operate in a given role or position.
 > Link: https://csrc.nist.gov/glossary/term/competency

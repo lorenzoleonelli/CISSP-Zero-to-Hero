@@ -1,13 +1,11 @@
 ---
 term: QAZ
 slug: qaz
-manual_locked: false
 summary: A network worm.
 summary_source: SANS Glossary
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -15,5 +13,5 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "A network worm."
+> A network worm.
 > Link: https://www.sans.org/security-resources/glossary-of-terms

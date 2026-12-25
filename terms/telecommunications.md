@@ -1,36 +1,33 @@
 ---
 term: telecommunications
 slug: telecommunications
-manual_locked: false
-summary: The term 'telecommunications' means the transmission, between or among points
-  specified by the user, of information of the user's choosing, without change in
-  the form or content of the information as sent and received.
-summary_source: NIST CSRC (NIST SP 800-59)
+summary: The preparation, transmission, communication, or related processing of information
+  (writing, images, sounds, or other data) by electrical, electromagnetic, electromechanical,
+  electro-optical, or electronic means.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-59)
+  ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
   url: https://csrc.nist.gov/glossary/term/telecommunications
 - name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
+  ref: NIST CSRC (NIST SP 800-59)
   url: https://csrc.nist.gov/glossary/term/telecommunications
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-60 Vol. 1 Rev. 1, NIST SP 800-60 Vol. 2 Rev. 1)
   url: https://csrc.nist.gov/glossary/term/telecommunications
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-59)
-> "The term 'telecommunications' means the transmission, between or among points specified by the user, of information of the user's choosing, without change in the form or content of the information as sent and received."
+### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
+> The preparation, transmission, communication, or related processing of information (writing, images, sounds, or other data) by electrical, electromagnetic, electromechanical, electro-optical, or electronic means.
 > Link: https://csrc.nist.gov/glossary/term/telecommunications
 
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "The preparation, transmission, communication, or related processing of information (writing, images, sounds, or other data) by electrical, electromagnetic, electromechanical, electro-optical, or electronic means."
+### NIST CSRC — NIST CSRC (NIST SP 800-59)
+> The term 'telecommunications' means the transmission, between or among points specified by the user, of information of the user's choosing, without change in the form or content of the information as sent and received.
 > Link: https://csrc.nist.gov/glossary/term/telecommunications
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-60 Vol. 1 Rev. 1, NIST SP 800-60 Vol. 2 Rev. 1)
-> "The transmission, between or among points specified by the user, of information of the user's choosing, without change in the form or content of the information as sent and received."
+> The transmission, between or among points specified by the user, of information of the user's choosing, without change in the form or content of the information as sent and received.
 > Link: https://csrc.nist.gov/glossary/term/telecommunications

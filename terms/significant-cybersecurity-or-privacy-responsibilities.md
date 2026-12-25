@@ -1,17 +1,14 @@
 ---
 term: significant cybersecurity or privacy responsibilities
 slug: significant-cybersecurity-or-privacy-responsibilities
-manual_locked: false
 summary: The preferred terminology herein for identifying those whose roles in the
   organization necessitate ongoing role-based training. These individuals have work-related
   responsibilities beyond those of all users and will need to participate in both
   general and specialized learning program activities.
 summary_source: NIST CSRC (NIST SP 800-50r1)
 aliases: []
-related_terms:
-- learning-program
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-50r1)
@@ -19,8 +16,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-50r1)
-> "The preferred terminology herein for identifying those whose roles in the organization necessitate ongoing role-based training. These individuals have work-related responsibilities beyond those of all users and will need to participate in both general and specialized learning program activities."
+> The preferred terminology herein for identifying those whose roles in the organization necessitate ongoing role-based training. These individuals have work-related responsibilities beyond those of all users and will need to participate in both general and specialized learning program activities.
 > Link: https://csrc.nist.gov/glossary/term/significant_cybersecurity_or_privacy_responsibilities
-
-## Related Terms
-- [learning-program](learning-program.md)

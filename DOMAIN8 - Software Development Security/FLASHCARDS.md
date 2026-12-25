@@ -6,23 +6,23 @@
 
 2. What is the core philosophy of DevSecOps?
 
-<details> <summary>Show answer</summary> DevSecOps integrates security practices, tools, and responsibilities into every phase of the DevOps pipeline, from planning to deployment. </details>
+<details> <summary>Show answer</summary> DevSecOps integrates security practices, tools, and responsibilities into every phase of the [DevOps](../terms/devops.md) pipeline, from planning to deployment. </details>
 
 3. What is [Threat Modeling](../terms/threat-modeling.md)?
 
-<details> <summary>Show answer</summary> A structured process used to identify potential security threats and vulnerabilities in an application's design phase, and then define countermeasures. </details>
+<details> <summary>Show answer</summary> A structured process used to identify potential security threats and vulnerabilities in an application's design phase, and then define [countermeasures](../terms/countermeasure.md). </details>
 
-4. What does the STRIDE model, used in [threat modeling](../terms/threat-modeling.md), stand for?
+4. What does the STRIDE model, used in threat modeling, stand for?
 
-<details> <summary>Show answer</summary> Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, and Elevation of Privilege. </details>
+<details> <summary>Show answer</summary> [Spoofing](../terms/spoofing.md), Tampering, Repudiation, Information Disclosure, [Denial of Service](../terms/denial-of-service.md), and Elevation of Privilege. </details>
 
 5. What is Input Validation?
 
-<details> <summary>Show answer</summary> The security practice of properly testing and sanitizing all user-supplied data before it is processed by an application to prevent injection attacks. </details>
+<details> <summary>Show answer</summary> The security practice of properly testing and sanitizing all user-supplied data before it is processed by an application to prevent [injection attacks](../terms/injection-attack.md). </details>
 
 6. What is the purpose of Output Encoding?
 
-<details> <summary>Show answer</summary> To convert special characters into a safe format before rendering them in a user's browser, primarily to prevent [Cross-Site Scripting (XSS)](../terms/cross-site-scripting-xss.md) attacks. </details>
+<details> <summary>Show answer</summary> To convert special characters into a safe format before rendering them in a user's browser, primarily to prevent [Cross-Site Scripting](../terms/cross-site-scripting-xss.md) (XSS) attacks. </details>
 
 7. What is a [SQL Injection](../terms/sql-injection.md) attack?
 
@@ -36,15 +36,15 @@
 
 <details> <summary>Show answer</summary> A [race condition](../terms/race-condition.md) vulnerability where an attacker manipulates the state of a resource (like a file) between the time the system checks it and the time it uses it. </details>
 
-10. What is Static [Application Security](../terms/application-security-appsec.md) Testing (SAST)?
+10. What is [Static Application Security Testing](../terms/static-application-security-testing-sast.md) (SAST)?
 
 <details> <summary>Show answer</summary> A "white-box" testing methodology that analyzes an application's source code, byte code, or binary code without executing it to find security vulnerabilities. </details>
 
-11. What is Dynamic [Application Security](../terms/application-security-appsec.md) Testing (DAST)?
+11. What is Dynamic [Application Security](../terms/application-security.md) Testing (DAST)?
 
 <details> <summary>Show answer</summary> A "black-box" testing methodology that tests a running application from the outside, probing its inputs and outputs to find vulnerabilities just as an attacker would. </details>
 
-12. What is [Fuzz Testing](../terms/fuzz-testing.md) (Fuzzing)?
+12. What is [Fuzz Testing](../terms/fuzz-testing.md) ([Fuzzing](../terms/fuzzing.md))?
 
 <details> <summary>Show answer</summary> A testing technique that involves providing invalid, unexpected, or random data (known as "fuzz") to an application's inputs to discover errors and security flaws. </details>
 
@@ -68,15 +68,15 @@
 
 <details> <summary>Show answer</summary> The primary risk is inheriting any unpatched vulnerabilities within the open-source components, which requires diligent tracking and vulnerability management. </details>
 
-18. What is Software Composition Analysis (SCA)?
+18. What is [Software Composition Analysis](../terms/software-composition-analysis-sca.md) (SCA)?
 
-<details> <summary>Show answer</summary> An [automated process](../terms/automated-process.md) that scans an application to identify all open-source components, their license types, and any known security vulnerabilities. </details>
+<details> <summary>Show answer</summary> An automated process that scans an application to identify all open-source components, their license types, and any known security vulnerabilities. </details>
 
-19. What is the primary security concern with Application Programming Interfaces (APIs)?
+19. What is the primary security concern with [Application Programming Interfaces](../terms/application-programming-interface-api.md) (APIs)?
 
 <details> <summary>Show answer</summary> Improper authorization and authentication, which can lead to attackers accessing or manipulating data they shouldn't be able to. </details>
 
-20. What is a [Maintenance Hook](../terms/maintenance-hook.md) or Backdoor?
+20. What is a [Maintenance Hook](../terms/maintenance-hook.md) or [Backdoor](../terms/backdoor.md)?
 
 <details> <summary>Show answer</summary> An unauthorized or undocumented entry point left in a program by a developer, which can be exploited by an attacker for [unauthorized access](../terms/unauthorized-access.md). </details>
 
@@ -84,11 +84,11 @@
 
 <details> <summary>Show answer</summary> The final phase of testing where the software is validated against the business requirements to determine if it meets the criteria for delivery. </details>
 
-22. What is the Principle of [Least Privilege](../terms/least-privilege.md) in secure coding?
+22. What is the [Principle of Least Privilege](../terms/principle-of-least-privilege-polp.md) in secure coding?
 
 <details> <summary>Show answer</summary> It dictates that a process or application should run with only the minimum access rights and permissions necessary to perform its specific task. </details>
 
-23. What is the difference between Fail-Secure and Fail-Open?
+23. What is the difference between [Fail-Secure](../terms/fail-secure.md) and Fail-Open?
 
 <details> <summary>Show answer</summary> A "Fail-Secure" system denies access or service upon failure (e.g., a firewall blocking all traffic). A "Fail-Open" system permits access upon failure (e.g., a door unlocking during a fire). </details>
 
@@ -112,17 +112,17 @@
 
 <details> <summary>Show answer</summary> A vulnerability where an attacker injects malicious scripts (usually JavaScript) into a trusted website, which then execute in a victim's browser. </details>
 
-29. What is a [Cross-Site Request Forgery (CSRF)](../terms/cross-site-request-forgery-csrf.md) attack?
+29. What is a [Cross-Site Request Forgery](../terms/cross-site-request-forgery-csrf.md) (CSRF) attack?
 
 <details> <summary>Show answer</summary> An attack that tricks a user's authenticated browser into sending an unintended command to a web application (e.g., changing a password, making a purchase). </details>
 
 30. What is the primary defense against CSRF attacks?
 
-<details> <summary>Show answer</summary> Using unique, unpredictable anti-CSRF tokens for each session or state-changing request, which the server validates before executing the action. </details>
+<details> <summary>Show answer</summary> Using unique, unpredictable [anti-CSRF](../terms/anti-cross-site-request-forgery-anti-csrf.md) tokens for each session or state-changing request, which the server validates before executing the action. </details>
 
 31. What is [Code Signing](../terms/code-signing.md)?
 
-<details> <summary>Show answer</summary> The process of using a digital signature to confirm the identity of the software publisher and guarantee that the code has not been tampered with since it was signed. </details>
+<details> <summary>Show answer</summary> The process of using a [digital signature](../terms/digital-signature.md) to confirm the identity of the software publisher and guarantee that the code has not been tampered with since it was signed. </details>
 
 32. What is [Software Assurance](../terms/software-assurance.md) (SA)?
 
@@ -132,29 +132,29 @@
 
 <details> <summary>Show answer</summary> A standardized, hardened configuration for an operating system or application that is applied to all new deployments to ensure a consistent and secure starting point. </details>
 
-34. What is [Infrastructure as Code (IaC)](../terms/infrastructure-as-code-iac.md)?
+34. What is [Infrastructure as Code](../terms/infrastructure-as-code-iac.md) (IaC)?
 
-<details> <summary>Show answer</summary> The process of managing and provisioning infrastructure (networks, VMs, load balancers) through machine-readable definition files (code), rather than manual configuration. </details>
+<details> <summary>Show answer</summary> The process of managing and [provisioning](../terms/provisioning.md) infrastructure (networks, VMs, load balancers) through machine-readable definition files (code), rather than manual configuration. </details>
 
 35. What is the security benefit of Infrastructure as Code (IaC)?
 
 <details> <summary>Show answer</summary> It allows security configurations to be defined, version-controlled, and automatically audited, ensuring consistent and repeatable application of security policies. </details>
 
-36. What is a Container (in software)?
+36. What is a [Container](../terms/container.md) (in software)?
 
 <details> <summary>Show answer</summary> A lightweight, standalone, executable package of software that includes everything needed to run it: code, runtime, system tools, and libraries (e.g., Docker). </details>
 
 37. What is a key security challenge with Containers?
 
-<details> <summary>Show answer</summary> Using base images that contain unpatched vulnerabilities, or misconfiguring [container runtime](../terms/container-runtime.md) permissions, which could allow an attacker to "escape" the container. </details>
+<details> <summary>Show answer</summary> Using base images that contain unpatched vulnerabilities, or misconfiguring container runtime permissions, which could allow an attacker to "escape" the container. </details>
 
 38. What is Code Obfuscation?
 
-<details> <summary>Show answer</summary> The process of making source code or machine code difficult for humans to read or reverse-engineer, often used to protect intellectual property. </details>
+<details> <summary>Show answer</summary> The process of making source code or machine code difficult for humans to read or [reverse-engineer](../terms/reverse-engineer.md), often used to protect intellectual property. </details>
 
 39. What is Normalization (in database security)?
 
-<details> <summary>Show answer</summary> The process of organizing data in a database to reduce redundancy and improve data integrity, which can also help prevent certain types of data modification anomalies. </details>
+<details> <summary>Show answer</summary> The process of organizing data in a database to reduce [redundancy](../terms/redundancy.md) and improve [data integrity](../terms/data-integrity.md), which can also help prevent certain types of data modification anomalies. </details>
 
 40. What is Regression Testing?
 
@@ -172,7 +172,7 @@
 
 <details> <summary>Show answer</summary> A structured process where a developer's code is manually examined by other developers to identify defects, security flaws, and deviations from coding standards. </details>
 
-44. What is the main goal of Configuration Management?
+44. What is the main goal of [Configuration Management](../terms/configuration-management.md)?
 
 <details> <summary>Show answer</summary> To establish and maintain consistency of a product's performance, functional, and physical attributes with its requirements, design, and operational information. </details>
 
@@ -186,11 +186,11 @@
 
 47. What is a "dead code" vulnerability?
 
-<details> <summary>Show answer</summary> Code that is never executed in an application. It serves no purpose but increases the attack surface and can contain vulnerabilities that are missed by testers. </details>
+<details> <summary>Show answer</summary> Code that is never executed in an application. It serves no purpose but increases the [attack surface](../terms/attack-surface.md) and can contain vulnerabilities that are missed by testers. </details>
 
 48. What is the purpose of Secure Session Management?
 
-<details> <summary>Show answer</summary> To securely handle the life cycle of a user's session, including generating strong session tokens, protecting them in transit (e.g., HTTPS), and invalidating them upon logout. </details>
+<details> <summary>Show answer</summary> To securely handle the life cycle of a user's session, including generating strong session tokens, protecting them in transit (e.g., [HTTPS](../terms/hypertext-transfer-protocol-secure-https.md)), and invalidating them upon logout. </details>
 
 49. What is the difference between Authentication and Authorization?
 

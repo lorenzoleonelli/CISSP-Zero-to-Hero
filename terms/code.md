@@ -1,18 +1,13 @@
 ---
 term: code
 slug: code
-manual_locked: false
 summary: System of communication in which arbitrary groups of letters, numbers, or
   symbols represent units of plain text of varying length.
 summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
-- encode
-- cryptography
-- plain-text
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- plaintext
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
@@ -26,11 +21,11 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "System of communication in which arbitrary groups of letters, numbers, or symbols represent units of plain text of varying length."
+> System of communication in which arbitrary groups of letters, numbers, or symbols represent units of plain text of varying length.
 > Link: https://csrc.nist.gov/glossary/term/code
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "Computer instructions and data definitions expressed in a programming language or in a form output by an assembler, compiler, or other translator."
+> Computer instructions and data definitions expressed in a programming language or in a form output by an assembler, compiler, or other translator.
 > Link: https://csrc.nist.gov/glossary/term/code
 
 ### IETF RFC 4949 — IETF RFC 4949
@@ -50,6 +45,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [encode](encode.md)
-- [cryptography](cryptography.md)
-- [plain-text](plain-text.md)
+- [plaintext](plaintext.md)

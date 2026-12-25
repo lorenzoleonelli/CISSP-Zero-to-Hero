@@ -1,7 +1,6 @@
 ---
 term: Capabilities Catalog
 slug: capabilities-catalog
-manual_locked: false
 summary: Comprehensive list of device cybersecurity capabilities derived from analysis
   of comprehensive list of source documents for the application or sector. For the
   federal sector, NIST SP 800-53 Rev. 5 provided the definition of controls used to
@@ -9,12 +8,8 @@ summary: Comprehensive list of device cybersecurity capabilities derived from an
 summary_source: NIST CSRC (NIST SP 800-213)
 aliases: []
 related_terms:
-- cybersecurity
-- federal-profile
 - national-institute-of-standards-and-technology-nist
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-213)
@@ -25,14 +20,12 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-213)
-> "Comprehensive list of device cybersecurity capabilities derived from analysis of comprehensive list of source documents for the application or sector. For the federal sector, NIST SP 800-53 Rev. 5 provided the definition of controls used to create the NIST-generated capabilities catalog used for the Federal profile."
+> Comprehensive list of device cybersecurity capabilities derived from analysis of comprehensive list of source documents for the application or sector. For the federal sector, NIST SP 800-53 Rev. 5 provided the definition of controls used to create the NIST-generated capabilities catalog used for the Federal profile.
 > Link: https://csrc.nist.gov/glossary/term/capabilities_catalog
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-213A)
-> "Comprehensive list of device cybersecurity capabilities derived from analysis of comprehensive list of source documents for the application or sector. For the federal sector, NIST SP 800-53 Rev. 5, <i>Security and Privacy Controls for Information Systems and Organizations</i>, provided the definition of controls used to generate the NIST generated capabilities catalog used for the federal profile.&nbsp;"
+> Comprehensive list of device cybersecurity capabilities derived from analysis of comprehensive list of source documents for the application or sector. For the federal sector, NIST SP 800-53 Rev. 5, <i>Security and Privacy Controls for Information Systems and Organizations</i>, provided the definition of controls used to generate the NIST generated capabilities catalog used for the federal profile.&nbsp;
 > Link: https://csrc.nist.gov/glossary/term/capabilities_catalog
 
 ## Related Terms
-- [cybersecurity](cybersecurity.md)
-- [federal-profile](federal-profile.md)
 - [national-institute-of-standards-and-technology-nist](national-institute-of-standards-and-technology-nist.md)

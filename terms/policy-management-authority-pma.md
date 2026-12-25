@@ -1,31 +1,25 @@
 ---
-term: policy management authority (PMA)
+term: policy management authority
 slug: policy-management-authority-pma
-manual_locked: false
-summary: /PKI/ A person, role, or organization within a PKI that is responsible for
-  (a) creating or approving the content of the certificate policies and CPSs that
-  are used in the PKI; (b) ensuring the administration of those policies; and (c)
-  approving any cross-certification or interoperability agreements with CAs external…
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary: A person, role, or organization within a PKI that is responsible for (a)
+  creating or approving the content of the certificate policies and CPSs that are
+  used in the PKI; (b) ensuring the administration of those policies; and (c) approving
+  any cross-certification or interoperability agreements with CAs external to the…
+summary_source: IETF RFC 4949
 aliases:
-- policy management authority
 - PMA
 related_terms:
-- principal-accrediting-authority-paa
-- certificate
-- cross-certification
-- interoperability
 - public-key-infrastructure-pki
-review_status: sourced_draft
-review_reasons: []
+- interoperability
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> /PKI/ A person, role, or organization within a PKI that is responsible for (a) creating or approving the content of the certificate policies and CPSs that are used in the PKI; (b) ensuring the administration of those policies; and (c) approving any cross-certification or interoperability agreements with CAs external to the PKI and any related policy mappings. The PMA may also be the accreditor for the PKI as a whole or for some of its
+### IETF RFC 4949 — IETF RFC 4949
+> (I) /PKI/ A person, role, or organization within a PKI that is responsible for (a) creating or approving the content of the certificate policies and CPSs that are used in the PKI; (b) ensuring the administration of those policies; and (c) approving any cross-certification or interoperability agreements with CAs external to the PKI and any related policy mappings. The PMA may also be the accreditor for the PKI as a whole or for some of its
 >
 > components or applications. [DoD9, PAG] (See: policy approving authority.)
 >
@@ -33,8 +27,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [principal-accrediting-authority-paa](principal-accrediting-authority-paa.md)
-- [certificate](certificate.md)
-- [cross-certification](cross-certification.md)
-- [interoperability](interoperability.md)
 - [public-key-infrastructure-pki](public-key-infrastructure-pki.md)
+- [interoperability](interoperability.md)

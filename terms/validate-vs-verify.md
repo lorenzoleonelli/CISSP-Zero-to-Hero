@@ -1,20 +1,14 @@
 ---
 term: validate vs. verify
 slug: validate-vs-verify
-manual_locked: false
 summary: 'Usage: To ensure consistency and align with ordinary English usage, IDOCs
-  SHOULD comply with the following two rules: Rule 1: Use "validate" when referring
+  SHOULD comply with the following two rules: - Rule 1: Use "validate" when referring
   to a process intended to establish the soundness or correctness of a construct (e.g.,
-  "certificate validation").'
+  "certificate validation"). - Rule 2: Use "verify" when referring to a…'
 summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- validate
-- verify
-- correctness
-- certificate-validation
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -34,9 +28,3 @@ sources:
 >
 > current time is within the certificate's validity period, and may need to validate a certification path involving additional certificates.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [validate](validate.md)
-- [verify](verify.md)
-- [correctness](correctness.md)
-- [certificate-validation](certificate-validation.md)

@@ -1,29 +1,21 @@
 ---
 term: data origin authentication service
 slug: data-origin-authentication-service
-manual_locked: false
 summary: 'A security service that verifies the identity of a system entity that is
-  claimed to be the original source of received data. (See: authentication, authentication
-  service.) Tutorial: This service is provided to any system entity that receives
-  or holds the data.'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+  claimed to be the original source of received data. Tutorial: This service is provided
+  to any system entity that receives or holds the data.'
+summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- authentication
-- authentication-service
-- security-service
-- identity
-- system-entity
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> A security service that verifies the identity of a system entity that is claimed to be the original source of received data. (See: authentication, authentication service.)
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A security service that verifies the identity of a system entity that is claimed to be the original source of received data. (See: authentication, authentication service.)
 >
 > Tutorial: This service is provided to any system entity that receives or holds the data. Unlike peer entity authentication service, this service is independent of any association between the originator and the recipient, and the data in question may have originated at any time in the past.
 >
@@ -31,10 +23,3 @@ sources:
 >
 > This service is usually bundled with connectionless data integrity service. (See: "relationship between data integrity service and authentication services" under "data integrity service".
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [authentication](authentication.md)
-- [authentication-service](authentication-service.md)
-- [security-service](security-service.md)
-- [identity](identity.md)
-- [system-entity](system-entity.md)

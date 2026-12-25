@@ -1,7 +1,6 @@
 ---
 term: Poison Reverse
 slug: poison-reverse
-manual_locked: false
 summary: Split horizon with poisoned reverse (more simply, poison reverse) does include
   such routes in updates, but sets their metrics to infinity. In effect, advertising
   the fact that there routes are not reachable.
@@ -9,8 +8,7 @@ summary_source: SANS Glossary
 aliases: []
 related_terms:
 - split-horizon
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -18,7 +16,7 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "Split horizon with poisoned reverse (more simply, poison reverse) does include such routes in updates, but sets their metrics to infinity. In effect, advertising the fact that there routes are not reachable."
+> Split horizon with poisoned reverse (more simply, poison reverse) does include such routes in updates, but sets their metrics to infinity. In effect, advertising the fact that there routes are not reachable.
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms

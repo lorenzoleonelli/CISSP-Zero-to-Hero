@@ -1,37 +1,27 @@
 ---
-term: Tunnel
+term: tunnel
 slug: tunnel
-manual_locked: false
-summary: A communication channel created in a computer network by encapsulating a
-  communication protocol's data packets in (on top of) a second protocol that normally
-  would be carried above, or at the same layer as, the first one.
-summary_source: SANS Glossary
+summary: 'A communication channel created in a computer network by encapsulating (i.e.,
+  layering) a communication protocol''s data packets in (i.e., above) a second protocol
+  that normally would be carried above, or at the same layer as, the first one. Tutorial:
+  Tunneling can involve almost any two IPS protocol layers.'
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- layer-2-tunneling-protocol-l2tp
-- tunnel-mode
-- virtual-private-network-vpn
-- covert-channel
-- channel
 - computer-network
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- ips-intrusion-prevention-system
+review_status: sourced
 sources:
-- name: SANS
-  ref: SANS Glossary
-  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: IETF RFC 4949
   ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: Huntress
   ref: Huntress Cybersecurity 101
   url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 ---
-
-### SANS — SANS Glossary
-> "A communication channel created in a computer network by encapsulating a communication protocol's data packets in (on top of) a second protocol that normally would be carried above, or at the same layer as, the first one. Most often, a tunnel is a logical point-to-point link - i.e., an OSI layer 2 connection - created by encapsulating the layer 2 protocol in a transport protocol (such as TCP), in a network or inter-network layer protocol (such as IP), or in another link layer protocol. Tunneling can move data between computers that use a protocol not supported by the network connecting them."
-> Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ### IETF RFC 4949 — IETF RFC 4949
 > 1. (I) A communication channel created in a computer network by encapsulating (i.e., layering) a communication protocol's data packets in (i.e., above) a second protocol that normally would be carried above, or at the same layer as, the first one. (See: L2TP, tunnel mode, VPN. Compare: covert channel.)
@@ -47,14 +37,14 @@ sources:
 > 2. (O) /SET/ The name of a SET private extension that indicates whether the CA or the payment gateway supports passing encrypted messages to the cardholder through the merchant. If so, the extension lists OIDs of symmetric encryption algorithms that are supported.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
+### SANS — SANS Glossary
+> A communication channel created in a computer network by encapsulating a communication protocol's data packets in (on top of) a second protocol that normally would be carried above, or at the same layer as, the first one. Most often, a tunnel is a logical point-to-point link - i.e., an OSI layer 2 connection - created by encapsulating the layer 2 protocol in a transport protocol (such as TCP), in a network or inter-network layer protocol (such as IP), or in another link layer protocol. Tunneling can move data between computers that use a protocol not supported by the network connecting them.
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ### Huntress — Huntress Cybersecurity 101
-> "In cybersecurity, a tunnel is a secure, encrypted connection that lets data be transmitted privately over an untrusted network."
+> In cybersecurity, a tunnel is a secure, encrypted connection that lets data be transmitted privately over an untrusted network.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [layer-2-tunneling-protocol-l2tp](layer-2-tunneling-protocol-l2tp.md)
-- [tunnel-mode](tunnel-mode.md)
-- [virtual-private-network-vpn](virtual-private-network-vpn.md)
-- [covert-channel](covert-channel.md)
-- [channel](channel.md)
 - [computer-network](computer-network.md)
+- [ips-intrusion-prevention-system](ips-intrusion-prevention-system.md)

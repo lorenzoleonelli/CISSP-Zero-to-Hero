@@ -1,7 +1,6 @@
 ---
 term: mission assurance
 slug: mission-assurance
-manual_locked: false
 summary: A process to protect or ensure the continued function and resilience of capabilities
   and assets—including personnel, equipment, facilities, networks, information and
   information systems, infrastructure, and supply chains—critical to the execution
@@ -10,29 +9,20 @@ summary_source: NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1)
 aliases: []
 related_terms:
 - resilience
-- critical
-- mission
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- information-system
+- supply-chain
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1)
   url: https://csrc.nist.gov/glossary/term/mission_assurance
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-160 Vol. 2)
-  url: https://csrc.nist.gov/glossary/term/mission_assurance
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1)
-> "A process to protect or ensure the continued function and resilience of capabilities and assets—including personnel, equipment, facilities, networks, information and information systems, infrastructure, and supply chains—critical to the execution of organizational mission-essential functions in any operating environment or condition."
-> Link: https://csrc.nist.gov/glossary/term/mission_assurance
-
-### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 2)
-> "A process to protect or ensure the continued function and resilience of capabilities and assets, including personnel, equipment, facilities, networks, information and information systems, infrastructure, and supply chains, critical to the execution of organizational mission-essential functions in any operating environment or condition."
+> A process to protect or ensure the continued function and resilience of capabilities and assets—including personnel, equipment, facilities, networks, information and information systems, infrastructure, and supply chains—critical to the execution of organizational mission-essential functions in any operating environment or condition.
 > Link: https://csrc.nist.gov/glossary/term/mission_assurance
 
 ## Related Terms
 - [resilience](resilience.md)
-- [critical](critical.md)
-- [mission](mission.md)
+- [information-system](information-system.md)
+- [supply-chain](supply-chain.md)

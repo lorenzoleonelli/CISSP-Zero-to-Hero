@@ -1,29 +1,22 @@
 ---
 term: datagram integrity service
 slug: datagram-integrity-service
-manual_locked: false
-summary: 'A data integrity service that preserves the integrity of data in a single,
-  independent, packet; i.e., the service applies to datagrams one-at-a-time. (See:
-  data integrity.'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary: A data integrity service that preserves the integrity of data in a single,
+  independent, packet; i.e., the service applies to datagrams one-at-a-time.
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
 - data-integrity
-- stream-integrity-service
-- selective-field-integrity
-- data-integrity-service
-- integrity
-- packet
-review_status: sourced_draft
-review_reasons: []
+- datagram
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> A data integrity service that preserves the integrity of data in a single, independent, packet; i.e., the service applies to datagrams one-at-a-time. (See: data integrity. Compare: stream integrity service.)
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A data integrity service that preserves the integrity of data in a single, independent, packet; i.e., the service applies to datagrams one-at-a-time. (See: data integrity. Compare: stream integrity service.)
 >
 > Tutorial: The ability to provide appropriate data integrity is important in many Internet security situations, and so there are different kinds of data integrity services suited to different applications. This service is the simplest kind; it is suitable for connectionless data transfers.
 >
@@ -32,8 +25,4 @@ sources:
 
 ## Related Terms
 - [data-integrity](data-integrity.md)
-- [stream-integrity-service](stream-integrity-service.md)
-- [selective-field-integrity](selective-field-integrity.md)
-- [data-integrity-service](data-integrity-service.md)
-- [integrity](integrity.md)
-- [packet](packet.md)
+- [datagram](datagram.md)

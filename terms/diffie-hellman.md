@@ -1,54 +1,38 @@
 ---
 term: Diffie-Hellman
 slug: diffie-hellman
-manual_locked: false
-summary: A key agreement algorithm published in 1976 by Whitfield Diffie and Martin
-  Hellman. Diffie-Hellman does key establishment, not encryption. However, the key
-  that it produces may be used for encryption, for further key management operations,
-  or for any other cryptography.
-summary_source: SANS Glossary
+summary: A method used to securely exchange or establish secret keys across an insecure
+  network. Ephemeral Diffie-Hellman is used to create temporary or single-use secret
+  keys.
+summary_source: NIST CSRC (NIST SP 800-113)
 aliases:
 - DH
 related_terms:
-- key-agreement
-- algorithm
-- dh
-- key-establishment
-- encryption
-- key-management
-- cryptography
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- secret-key
+review_status: sourced
 sources:
-- name: SANS
-  ref: SANS Glossary
-  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-113)
-  url: https://csrc.nist.gov/glossary/term/diffie_hellman
+  url: https://csrc.nist.gov/glossary/term/dh
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-56A Rev. 2)
   url: https://csrc.nist.gov/glossary/term/diffie_hellman
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-### SANS — SANS Glossary
-> "A key agreement algorithm published in 1976 by Whitfield Diffie and Martin Hellman. Diffie-Hellman does key establishment, not encryption. However, the key that it produces may be used for encryption, for further key management operations, or for any other cryptography."
-> Link: https://www.sans.org/security-resources/glossary-of-terms
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-113)
-> "A method used to securely exchange or establish secret keys across an insecure network. Ephemeral Diffie-Hellman is used to create temporary or single-use secret keys."
-> Link: https://csrc.nist.gov/glossary/term/diffie_hellman
+> A method used to securely exchange or establish secret keys across an insecure network. Ephemeral Diffie-Hellman is used to create temporary or single-use secret keys.
+> Link: https://csrc.nist.gov/glossary/term/dh
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-56A Rev. 2)
-> "The (non-cofactor) FFC Diffie-Hellman key-agreement primitive."
+> The (non-cofactor) FFC Diffie-Hellman key-agreement primitive.
 > Link: https://csrc.nist.gov/glossary/term/diffie_hellman
 
+### SANS — SANS Glossary
+> A key agreement algorithm published in 1976 by Whitfield Diffie and Martin Hellman. Diffie-Hellman does key establishment, not encryption. However, the key that it produces may be used for encryption, for further key management operations, or for any other cryptography.
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ## Related Terms
-- [key-agreement](key-agreement.md)
-- [algorithm](algorithm.md)
-- [dh](dh.md)
-- [key-establishment](key-establishment.md)
-- [encryption](encryption.md)
-- [key-management](key-management.md)
-- [cryptography](cryptography.md)
+- [secret-key](secret-key.md)

@@ -1,7 +1,6 @@
 ---
 term: Ransomware Recovery
 slug: ransomware-recovery
-manual_locked: false
 summary: Ransomware recovery is the coordinated effort to restore and secure your
   systems after a ransomware attack. It begins with figuring out how far the ransomware
   has spread, where it came from, and what damage has been done. Once your team understands
@@ -9,10 +8,8 @@ summary: Ransomware recovery is the coordinated effort to restore and secure you
 summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
-- restore
 - ransomware
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -20,9 +17,8 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "Ransomware recovery is the coordinated effort to restore and secure your systems after a ransomware attack. It begins with figuring out how far the ransomware has spread, where it came from, and what damage has been done. Once your team understands the full scope, you have to completely remove the ransomware itself. This usually involves deploying security tools to isolate and eliminate the malicious software from all affected devices and networks."
+> Ransomware recovery is the coordinated effort to restore and secure your systems after a ransomware attack. It begins with figuring out how far the ransomware has spread, where it came from, and what damage has been done. Once your team understands the full scope, you have to completely remove the ransomware itself. This usually involves deploying security tools to isolate and eliminate the malicious software from all affected devices and networks.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [restore](restore.md)
 - [ransomware](ransomware.md)

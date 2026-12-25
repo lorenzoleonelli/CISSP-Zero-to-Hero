@@ -1,32 +1,22 @@
 ---
-term: Integer Factorization Cryptography
+term: Integer Factorization Cryptography (IFC)
 slug: integer-factorization-cryptography
-manual_locked: false
 summary: Integer factorization cryptography
 summary_source: NIST CSRC (NIST SP 800-56C)
 aliases:
 - IFC
 related_terms:
-- ifc
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- cryptography
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-56C)
   url: https://csrc.nist.gov/glossary/term/integer_factorization_cryptography
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-56B Rev. 1)
-  url: https://csrc.nist.gov/glossary/term/integer_factorization_cryptography
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-56C)
-> "Integer factorization cryptography"
-> Link: https://csrc.nist.gov/glossary/term/integer_factorization_cryptography
-
-### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 1)
-> "Integer Factorization Cryptography."
+> Integer factorization cryptography
 > Link: https://csrc.nist.gov/glossary/term/integer_factorization_cryptography
 
 ## Related Terms
-- [ifc](ifc.md)
+- [cryptography](cryptography.md)

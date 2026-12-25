@@ -1,30 +1,20 @@
 ---
-term: protection profile
+term: Protection Profile
 slug: protection-profile
-manual_locked: false
-summary: '/Common Criteria/ An implementation-independent set of security requirements
-  for a category of targets of evaluation that meet specific consumer needs. [CCIB]
-  Example: [IDSAN]. (See: target of evaluation.'
-summary_source: IETF RFC 4949 (Normative / Defined term)
+summary: 'An implementation-independent set of security requirements for a category
+  of targets of evaluation that meet specific consumer needs. [CCIB] Example: [IDSAN].'
+summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- package
-- target-of-evaluation-toe
-- certificate-profile
-- cc
-- category
-- targets
-- evaluation
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> /Common Criteria/ An implementation-independent set of security requirements for a category of targets of evaluation that
+### IETF RFC 4949 — IETF RFC 4949
+> (N) /Common Criteria/ An implementation-independent set of security requirements for a category of targets of evaluation that
 >
 > meet specific consumer needs. [CCIB] Example: [IDSAN]. (See: target of evaluation. Compare: certificate profile, package.)
 >
@@ -32,12 +22,3 @@ sources:
 >
 > A PP is intended to be a reusable statement of product security needs, which are known to be useful and effective, for a set of information technology security products that could be built. A PP contains a set of security requirements, preferably taken from the catalogs in Parts 2 and 3 of the Common Criteria, and should include an EAL. A PP could be developed by user communities, product developers, or any other parties interested in defining a common set of requirements.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [package](package.md)
-- [target-of-evaluation-toe](target-of-evaluation-toe.md)
-- [certificate-profile](certificate-profile.md)
-- [cc](cc.md)
-- [category](category.md)
-- [targets](targets.md)
-- [evaluation](evaluation.md)

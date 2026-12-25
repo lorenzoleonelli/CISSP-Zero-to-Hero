@@ -1,15 +1,12 @@
 ---
 term: assessment plan
 slug: assessment-plan
-manual_locked: false
 summary: The objectives for the control assessments and a detailed roadmap of how
   to conduct such assessments.
 summary_source: NIST CSRC (NIST SP 800-37 Rev. 2)
 aliases: []
 related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-37 Rev. 2)
@@ -20,9 +17,9 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2)
-> "The objectives for the control assessments and a detailed roadmap of how to conduct such assessments."
+> The objectives for the control assessments and a detailed roadmap of how to conduct such assessments.
 > Link: https://csrc.nist.gov/glossary/term/assessment_plan
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5)
-> "The objectives for the security and privacy control assessments and a detailed roadmap of how to conduct such assessments."
+> The objectives for the security and privacy control assessments and a detailed roadmap of how to conduct such assessments.
 > Link: https://csrc.nist.gov/glossary/term/assessment_plan

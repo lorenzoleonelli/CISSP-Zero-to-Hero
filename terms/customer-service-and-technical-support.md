@@ -1,16 +1,13 @@
 ---
 term: Customer Service and Technical Support
 slug: customer-service-and-technical-support
-manual_locked: false
 summary: 'In the NICE Framework, cybersecurity work where a person: Addresses problems,
   installs, configures, troubleshoots, and provides maintenance and training in response
   to customer requirements or inquiries (e.g., tiered-level customer support).'
 summary_source: CISA Glossary
 aliases: []
-related_terms:
-- cybersecurity
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -18,8 +15,5 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "In the NICE Framework, cybersecurity work where a person: Addresses problems, installs, configures, troubleshoots, and provides maintenance and training in response to customer requirements or inquiries (e.g., tiered-level customer support)."
+> In the NICE Framework, cybersecurity work where a person: Addresses problems, installs, configures, troubleshoots, and provides maintenance and training in response to customer requirements or inquiries (e.g., tiered-level customer support).
 > Link: https://www.cisa.gov/
-
-## Related Terms
-- [cybersecurity](cybersecurity.md)

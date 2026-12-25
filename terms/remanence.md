@@ -1,28 +1,17 @@
 ---
 term: remanence
 slug: remanence
-manual_locked: false
-summary: 'Residual information that can be recovered from a storage medium after clearing.
-  (See: clear, magnetic remanence, purge.)'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary: Residual information that can be recovered from a storage medium after clearing.
+summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- clear
-- purge
-- magnetic-remanence
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "Residual information that can be recovered from a storage medium after clearing. (See: clear, magnetic remanence, purge.)"
+### IETF RFC 4949 — IETF RFC 4949
+> (I) Residual information that can be recovered from a storage medium after clearing. (See: clear, magnetic remanence, purge.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [clear](clear.md)
-- [purge](purge.md)
-- [magnetic-remanence](magnetic-remanence.md)

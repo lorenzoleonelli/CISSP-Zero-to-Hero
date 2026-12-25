@@ -1,16 +1,13 @@
 ---
 term: U.S. Coast Guard (USCG)
 slug: u-s-coast-guard-uscg
-manual_locked: false
 summary: A branch of the United States Armed Forces and one of the nation's uniformed
   services.
 summary_source: CISA Glossary
 aliases:
-- U.S. Coast Guard
 - USCG
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -18,5 +15,5 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "A branch of the United States Armed Forces and one of the nation's uniformed services."
+> A branch of the United States Armed Forces and one of the nation's uniformed services.
 > Link: https://www.cisa.gov/

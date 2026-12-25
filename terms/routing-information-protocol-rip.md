@@ -1,18 +1,15 @@
 ---
 term: Routing Information Protocol (RIP)
 slug: routing-information-protocol-rip
-manual_locked: false
 summary: Routing Information Protocol is a distance vector protocol used for interior
   gateway routing which uses hop count as the sole metric of a path's cost.
 summary_source: SANS Glossary
 aliases:
-- Routing Information Protocol
 - RIP
 related_terms:
 - distance-vector
 - gateway
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -20,7 +17,7 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "Routing Information Protocol is a distance vector protocol used for interior gateway routing which uses hop count as the sole metric of a path's cost."
+> Routing Information Protocol is a distance vector protocol used for interior gateway routing which uses hop count as the sole metric of a path's cost.
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms

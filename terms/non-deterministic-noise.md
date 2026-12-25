@@ -1,31 +1,17 @@
 ---
 term: non-deterministic noise
 slug: non-deterministic-noise
-manual_locked: false
 summary: A random value that cannot be predicted.
 summary_source: NIST CSRC (NIST SP 800-188)
 aliases: []
-related_terms:
-- random-value
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-188)
   url: https://csrc.nist.gov/glossary/term/non_deterministic_noise
-- name: NIST CSRC
-  ref: NIST CSRC (NISTIR 8053)
-  url: https://csrc.nist.gov/glossary/term/non_deterministic_noise
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-188)
-> "A random value that cannot be predicted."
+> A random value that cannot be predicted.
 > Link: https://csrc.nist.gov/glossary/term/non_deterministic_noise
-
-### NIST CSRC — NIST CSRC (NISTIR 8053)
-> "a random value that cannot be predicted"
-> Link: https://csrc.nist.gov/glossary/term/non_deterministic_noise
-
-## Related Terms
-- [random-value](random-value.md)

@@ -1,18 +1,14 @@
 ---
 term: untrusted process
 slug: untrusted-process
-manual_locked: false
 summary: 'A system component that is not able to affect the state of system security
   through incorrect or malicious operation. Example: A component that has its operations
-  confined by a security kernel. (See: trusted process.) 2.'
+  confined by a security kernel.'
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- trusted-process
-- sc
 - security-kernel
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -26,6 +22,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [trusted-process](trusted-process.md)
-- [sc](sc.md)
 - [security-kernel](security-kernel.md)

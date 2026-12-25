@@ -1,15 +1,12 @@
 ---
 term: <em>LCM(a, b)</em>
 slug: em-lcm-a-b-em
-manual_locked: false
 summary: Least Common Multiple of two positive integers a and b. For example, LCM(4,
   6) = 12.
 summary_source: NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
 aliases: []
-related_terms:
-- least-common-multiple
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
@@ -17,8 +14,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
-> "Least Common Multiple of two positive integers a and b. For example, LCM(4, 6) = 12."
+> Least Common Multiple of two positive integers a and b. For example, LCM(4, 6) = 12.
 > Link: https://csrc.nist.gov/glossary/term/lcma_b
-
-## Related Terms
-- [least-common-multiple](least-common-multiple.md)

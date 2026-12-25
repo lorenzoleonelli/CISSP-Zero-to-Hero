@@ -1,15 +1,13 @@
 ---
 term: What Is Debug Logging?
 slug: what-is-debug-logging
-manual_locked: false
 summary: Debug logging is the process of recording detailed information about how
   a software application runs, mainly to help developers and analysts identify and
   fix bugs.
 summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -17,5 +15,5 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "Debug logging is the process of recording detailed information about how a software application runs, mainly to help developers and analysts identify and fix bugs."
+> Debug logging is the process of recording detailed information about how a software application runs, mainly to help developers and analysts identify and fix bugs.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101

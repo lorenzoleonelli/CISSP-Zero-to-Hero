@@ -1,14 +1,13 @@
 ---
-term: Application Delivery Controller
+term: Application Delivery Controller (ADC)
 slug: application-delivery-controller
-manual_locked: false
 summary: An Application Delivery Controller (ADC) is a network device that manages
   and optimizes how applications are delivered to users across networks.
 summary_source: Huntress Cybersecurity 101
-aliases: []
+aliases:
+- ADC
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -16,5 +15,5 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "An Application Delivery Controller (ADC) is a network device that manages and optimizes how applications are delivered to users across networks."
+> An Application Delivery Controller (ADC) is a network device that manages and optimizes how applications are delivered to users across networks.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101

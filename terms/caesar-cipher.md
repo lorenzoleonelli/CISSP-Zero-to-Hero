@@ -1,27 +1,25 @@
 ---
-term: Caesar cipher
+term: Caesar Cipher
 slug: caesar-cipher
-manual_locked: false
-summary: 'A cipher that is defined for an alphabet of N characters, A(1), A(2),...,
+summary: 'A cipher that is defined for an alphabet of N characters, A(1), A(2), ...,
   A(N), and creates cipher text by replacing each plaintext character A(i) by A(i+K,
   mod N) for some 0<K<N+1. [Schn] Examples: (a) During the Gallic wars, Julius Caesar
   used a cipher with K=3.'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
 - cipher
-- cipher-text
+- ciphertext
 - plaintext
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> A cipher that is defined for an alphabet of N characters, A(1), A(2), ..., A(N), and creates cipher text by replacing each plaintext character A(i) by A(i+K, mod N) for some 0<K<N+1. [Schn]
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A cipher that is defined for an alphabet of N characters, A(1), A(2), ..., A(N), and creates cipher text by replacing each plaintext character A(i) by A(i+K, mod N) for some 0<K<N+1. [Schn]
 >
 > Examples: (a) During the Gallic wars, Julius Caesar used a cipher with K=3. In a Caesar cipher with K=3 for the English alphabet, A is replaced by D, B by E, C by F, ..., W by Z, X by A, Y by B, Z
 >
@@ -30,5 +28,5 @@ sources:
 
 ## Related Terms
 - [cipher](cipher.md)
-- [cipher-text](cipher-text.md)
+- [ciphertext](ciphertext.md)
 - [plaintext](plaintext.md)

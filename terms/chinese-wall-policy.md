@@ -1,24 +1,23 @@
 ---
 term: Chinese wall policy
 slug: chinese-wall-policy
-manual_locked: false
-summary: A security policy to prevent conflict of interest caused by an entity (e.g.,
-  a consultant) interacting with competing firms.
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary: 'A security policy to prevent conflict of interest caused by an entity (e.g.,
+  a consultant) interacting with competing firms. Tutorial: All information is categorized
+  into mutually exclusive conflict-of-interest classes I(1), I(2), ..., I(M), and
+  each firm F(1), F(2), ..., F(N) belongs to exactly one class.'
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- brewer-nash-model
 - security-policy
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> A security policy to prevent conflict of interest caused by an entity (e.g., a consultant) interacting with competing firms. (See: Brewer-Nash model.)
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A security policy to prevent conflict of interest caused by an entity (e.g., a consultant) interacting with competing firms. (See: Brewer-Nash model.)
 >
 > Tutorial: All information is categorized into mutually exclusive conflict-of-interest classes I(1), I(2), ..., I(M), and each firm F(1), F(2), ..., F(N) belongs to exactly one class. The policy states that if a consultant has access to class I(i) information from a firm in that class, then the consultant may not access information from another firm in that same class, but may access
 >
@@ -26,5 +25,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [brewer-nash-model](brewer-nash-model.md)
 - [security-policy](security-policy.md)

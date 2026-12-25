@@ -1,7 +1,6 @@
 ---
 term: <em>0xab</em>
 slug: em-0xab-em
-manual_locked: false
 summary: Hexadecimal notation that is used to define a byte (i.e., eight bits) of
   information, where a and b each specify four bits of information and have values
   from the range {0, 1, 2,…F}. For example, 0xc6 is used to represent 11000110, where
@@ -9,8 +8,7 @@ summary: Hexadecimal notation that is used to define a byte (i.e., eight bits) o
 summary_source: NIST CSRC (NIST SP 800-90A Rev. 1)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-90A Rev. 1)
@@ -18,5 +16,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-90A Rev. 1)
-> "Hexadecimal notation that is used to define a byte (i.e., eight bits) of information, where a and b each specify four bits of information and have values from the range {0, 1, 2,…F}. For example, 0xc6 is used to represent 11000110, where c is 1100, and 6 is 0110."
+> Hexadecimal notation that is used to define a byte (i.e., eight bits) of information, where a and b each specify four bits of  information and have values from the range {0, 1, 2,…F}. For example, 0xc6 is used to represent 11000110, where c is 1100, and 6 is 0110.
 > Link: https://csrc.nist.gov/glossary/term/0xab

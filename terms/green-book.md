@@ -1,26 +1,22 @@
 ---
 term: Green Book
 slug: green-book
-manual_locked: false
-summary: '/slang/ Synonym for "Defense Password Management Guideline" [CSC2]. Deprecated
-  Term: Except as an explanatory appositive, IDOCs SHOULD NOT use this term, regardless
+summary: 'Synonym for "Defense Password Management Guideline" [CSC2]. Deprecated Term:
+  Except as an explanatory appositive, IDOCs SHOULD NOT use this term, regardless
   of the associated definition. Instead, use the full proper name of the document
   or, in subsequent references, a conventional abbreviation.'
-summary_source: IETF RFC 4949 (Deprecated usage)
+summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- rainbow-series
-- password
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Deprecated usage)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
-> /slang/ Synonym for "Defense Password Management Guideline" [CSC2].
+### IETF RFC 4949 — IETF RFC 4949
+> (D) /slang/ Synonym for "Defense Password Management Guideline" [CSC2].
 >
 > Deprecated Term: Except as an explanatory appositive, IDOCs SHOULD NOT use this term, regardless of the associated definition. Instead, use the full proper name of the document or, in subsequent references, a conventional abbreviation. (See: Rainbow Series.)
 >
@@ -33,7 +29,3 @@ sources:
 > - "X/Open Compatibility Guide".
 > - A particular CD-ROM format developed by Phillips.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [rainbow-series](rainbow-series.md)
-- [password](password.md)

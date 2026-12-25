@@ -1,35 +1,23 @@
 ---
-term: Corruption
+term: corruption
 slug: corruption
-manual_locked: false
-summary: A threat action that undesirably alters system operation by adversely modifying
-  system functions or data.
-summary_source: SANS Glossary
+summary: A type of threat action that undesirably alters system operation by adversely
+  modifying system functions or data.
+summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- disruption
-- misuse
-- incapacitation
-- masquerade
-- threat-action
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
+- name: IETF RFC 4949
+  ref: IETF RFC 4949
+  url: https://datatracker.ietf.org/doc/html/rfc4949
 - name: SANS
   ref: SANS Glossary
   url: https://www.sans.org/security-resources/glossary-of-terms
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### SANS — SANS Glossary
-> "A threat action that undesirably alters system operation by adversely modifying system functions or data."
-> Link: https://www.sans.org/security-resources/glossary-of-terms
-
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> A type of threat action that undesirably alters system operation by adversely modifying system functions or data. (See: disruption.)
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A type of threat action that undesirably alters system operation by adversely modifying system functions or data. (See: disruption.)
 >
 > Usage: This type of threat action includes the following subtypes:
 > - "Tampering": /corruption/ Deliberately altering a system's logic, data, or control information to interrupt or prevent correct operation of system functions. (See: misuse, main entry for "tampering".)
@@ -39,9 +27,6 @@ sources:
 > - "Natural disaster": /corruption/ Any "act of God" (e.g., power surge caused by lightning) that alters system functions or data. [FP031 Section 2]
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
-## Related Terms
-- [disruption](disruption.md)
-- [misuse](misuse.md)
-- [incapacitation](incapacitation.md)
-- [masquerade](masquerade.md)
-- [threat-action](threat-action.md)
+### SANS — SANS Glossary
+> A threat action that undesirably alters system operation by adversely modifying system functions or data.
+> Link: https://www.sans.org/security-resources/glossary-of-terms

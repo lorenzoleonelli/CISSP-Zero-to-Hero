@@ -1,34 +1,25 @@
 ---
-term: Simple Security Property
+term: simple security property
 slug: simple-security-property
-manual_locked: false
 summary: In Simple Security Property a user cannot read data of a higher classification
   than their own.
 summary_source: SANS Glossary
 aliases: []
-related_terms:
-- bell-lapadula-model
-- classification
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
   url: https://www.sans.org/security-resources/glossary-of-terms
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
 ### SANS — SANS Glossary
-> "In Simple Security Property a user cannot read data of a higher classification than their own."
+> In Simple Security Property a user cannot read data of a higher classification than their own.
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "/formal model/ Property of a system whereby a subject has read access to an object only if the clearance of the subject dominates the classification of the object. See: Bell-LaPadula model."
+### IETF RFC 4949 — IETF RFC 4949
+> (N) /formal model/ Property of a system whereby a subject has read access to an object only if the clearance of the subject dominates the classification of the object. See: Bell-LaPadula model.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [bell-lapadula-model](bell-lapadula-model.md)
-- [classification](classification.md)

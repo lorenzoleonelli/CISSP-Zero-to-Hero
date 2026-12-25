@@ -1,52 +1,11 @@
 ---
 term: SAP
 slug: sap
-manual_locked: false
+redirect_to: special-access-program
 summary: A program established for a specific class of classified information that
   imposes safeguarding and access requirements that exceed those normally required
   for information at the same classification level.
-summary_source: NIST CSRC (NIST SP 800-53 Rev. 4)
-aliases:
-- Special Access Program
-- special access program (SAP)
-related_terms:
-- special-access-program
-- formal-access-approval
-- sci
-- collateral-information
-- classified
-- classification-level
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-53 Rev. 4)
-  url: https://csrc.nist.gov/glossary/term/sap
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Other / Non-security term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Other / Non-security term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
+review_status: redirect
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
-> "A program established for a specific class of classified information that imposes safeguarding and access requirements that exceed those normally required for information at the same classification level."
-> Link: https://csrc.nist.gov/glossary/term/sap
-
-### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> "See: special access program."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> "/U.S. Government/ "Sensitive program, [that is] approved in writing by a head of agency with [i.e., who has] original top secret classification authority, [and] that imposes need-to-know and access controls beyond those normally provided for access to Confidential, Secret, or Top Secret information. The level of controls is based on the criticality of the program and the assessed hostile intelligence threat. The program may be an acquisition program, an intelligence program, or an operations and support program." [C4009] (See: formal access approval, SCI. Compare: collateral information.)"
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [special-access-program](special-access-program.md)
-- [formal-access-approval](formal-access-approval.md)
-- [sci](sci.md)
-- [collateral-information](collateral-information.md)
-- [classified](classified.md)
-- [classification-level](classification-level.md)
+This term is covered in [Special Access Program (SAP)](special-access-program.md).

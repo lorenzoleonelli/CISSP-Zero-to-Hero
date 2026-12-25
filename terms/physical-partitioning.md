@@ -1,13 +1,12 @@
 ---
 term: Physical partitioning
 slug: physical-partitioning
-manual_locked: false
 summary: The hypervisor assigning separate physical resources to each guest OS.
 summary_source: NIST CSRC (NIST SP 800-125)
 aliases: []
-related_terms: []
-review_status: sourced_draft
-review_reasons: []
+related_terms:
+- hypervisor
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-125)
@@ -15,5 +14,8 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-125)
-> "The hypervisor assigning separate physical resources to each guest OS."
+> The hypervisor assigning separate physical resources to each guest OS.
 > Link: https://csrc.nist.gov/glossary/term/physical_partitioning
+
+## Related Terms
+- [hypervisor](hypervisor.md)

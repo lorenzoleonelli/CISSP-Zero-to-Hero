@@ -1,14 +1,11 @@
 ---
 term: attended
 slug: attended
-manual_locked: false
 summary: Under continuous positive control of personnel authorized for access or use.
 summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
-related_terms:
-- negative-control-security
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
@@ -16,8 +13,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "Under continuous positive control of personnel authorized for access or use."
+> Under continuous positive control of personnel authorized for access or use.
 > Link: https://csrc.nist.gov/glossary/term/attended
-
-## Related Terms
-- [negative-control-security](negative-control-security.md)

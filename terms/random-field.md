@@ -1,16 +1,12 @@
 ---
 term: Random Field
 slug: random-field
-manual_locked: false
 summary: In the RBG-based construction of IVs, either a direct random string or one
   of its successors.
 summary_source: NIST CSRC (NIST SP 800-38D)
 aliases: []
-related_terms:
-- direct-random-string
-- random-bit-generator-rbg
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-38D)
@@ -18,9 +14,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-38D)
-> "In the RBG-based construction of IVs, either a direct random string or one of its successors."
+> In the RBG-based construction of IVs, either a direct random string or one of its successors.
 > Link: https://csrc.nist.gov/glossary/term/random_field
-
-## Related Terms
-- [direct-random-string](direct-random-string.md)
-- [random-bit-generator-rbg](random-bit-generator-rbg.md)

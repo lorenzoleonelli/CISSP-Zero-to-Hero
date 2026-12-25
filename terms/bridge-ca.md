@@ -1,29 +1,24 @@
 ---
 term: bridge CA
 slug: bridge-ca
-manual_locked: false
 summary: 'A PKI consisting of only a CA that cross-certifies with CAs of some other
-  PKIs. (See: cross-certification. Compare: bridge.) Tutorial: A bridge CA functions
-  as a hub that enables a certificate user in any of the PKIs that attach to the bridge,
-  to validate certificates issued in the other attached PKIs.'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+  PKIs. Tutorial: A bridge CA functions as a hub that enables a certificate user in
+  any of the PKIs that attach to the bridge, to validate certificates issued in the
+  other attached PKIs.'
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- cross-certification
-- bridge
-- certificate-user
-- validate
 - public-key-infrastructure-pki
-review_status: sourced_draft
-review_reasons: []
+- certificate-authority-ca
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> A PKI consisting of only a CA that cross-certifies with CAs of some other PKIs. (See: cross-certification. Compare: bridge.)
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A PKI consisting of only a CA that cross-certifies with CAs of some other PKIs. (See: cross-certification. Compare: bridge.)
 >
 > Tutorial: A bridge CA functions as a hub that enables a certificate user in any of the PKIs that attach to the bridge, to validate certificates issued in the other attached PKIs.
 >
@@ -44,8 +39,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [cross-certification](cross-certification.md)
-- [bridge](bridge.md)
-- [certificate-user](certificate-user.md)
-- [validate](validate.md)
 - [public-key-infrastructure-pki](public-key-infrastructure-pki.md)
+- [certificate-authority-ca](certificate-authority-ca.md)

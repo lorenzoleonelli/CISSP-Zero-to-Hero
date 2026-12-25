@@ -1,7 +1,6 @@
 ---
 term: Confidentiality Mode
 slug: confidentiality-mode
-manual_locked: false
 summary: A mode that is used to encipher plaintext and decipher ciphertext. The confidentiality
   modes in this recommendation are the ECB, CBC, CFB, OFB, and CTR modes.
 summary_source: NIST CSRC (NIST SP 800-38A)
@@ -11,12 +10,10 @@ related_terms:
 - plaintext
 - decipher
 - ciphertext
-- confidentiality
-- ecb
-- cbc
-- cfb
-review_status: sourced_draft
-review_reasons: []
+- electronic-codebook-ecb
+- cipher-block-chaining-cbc
+- counter-mode-ctr
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-38A)
@@ -24,7 +21,7 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-38A)
-> "A mode that is used to encipher plaintext and decipher ciphertext. The confidentiality modes in this recommendation are the ECB, CBC, CFB, OFB, and CTR modes."
+> A mode that is used to encipher plaintext and decipher ciphertext. The confidentiality modes in this recommendation are the ECB, CBC, CFB, OFB, and CTR modes.
 > Link: https://csrc.nist.gov/glossary/term/confidentiality_mode
 
 ## Related Terms
@@ -32,7 +29,6 @@ sources:
 - [plaintext](plaintext.md)
 - [decipher](decipher.md)
 - [ciphertext](ciphertext.md)
-- [confidentiality](confidentiality.md)
-- [ecb](ecb.md)
-- [cbc](cbc.md)
-- [cfb](cfb.md)
+- [electronic-codebook-ecb](electronic-codebook-ecb.md)
+- [cipher-block-chaining-cbc](cipher-block-chaining-cbc.md)
+- [counter-mode-ctr](counter-mode-ctr.md)

@@ -1,15 +1,13 @@
 ---
-term: end-to-end security
+term: End-to-End Security
 slug: end-to-end-security
-manual_locked: false
 summary: Safeguarding information in an information system from point of origin to
   point of destination.
 summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
 - information-system
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
@@ -17,7 +15,7 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "Safeguarding information in an information system from point of origin to point of destination."
+> Safeguarding information in an information system from point of origin to point of destination.
 > Link: https://csrc.nist.gov/glossary/term/end_to_end_security
 
 ## Related Terms

@@ -1,15 +1,14 @@
 ---
 term: Cybersecuring
 slug: cybersecuring
-manual_locked: false
 summary: The process of hardening technologies, processes, and controls to protect
   systems, networks, programs, devices and data from cyber attacks.
 summary_source: CISA Glossary
 aliases: []
 related_terms:
 - hardening
-review_status: sourced_draft
-review_reasons: []
+- cyber-attack
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -17,8 +16,9 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "The process of hardening technologies, processes, and controls to protect systems, networks, programs, devices and data from cyber attacks."
+> The process of hardening technologies, processes, and controls to protect systems, networks, programs, devices and data from cyber attacks.
 > Link: https://www.cisa.gov/
 
 ## Related Terms
 - [hardening](hardening.md)
+- [cyber-attack](cyber-attack.md)

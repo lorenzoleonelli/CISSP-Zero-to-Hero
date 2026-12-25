@@ -1,28 +1,32 @@
 ---
-term: Encapsulation
+term: encapsulation
 slug: encapsulation
-manual_locked: false
-summary: The inclusion of one data structure within another structure so that the
-  first data structure is hidden for the time being.
-summary_source: SANS Glossary
+summary: The process of applying the Encaps algorithm of a KEM. This algorithm accepts
+  the encapsulation key as input, requires private randomness, and produces a shared
+  secret key and an associated ciphertext as output.
+summary_source: NIST CSRC (FIPS 203, NIST SP 800-227)
 aliases: []
-related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms:
+- shared-secret
+- ciphertext
+review_status: sourced
 sources:
-- name: SANS
-  ref: SANS Glossary
-  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: NIST CSRC
   ref: NIST CSRC (FIPS 203, NIST SP 800-227)
   url: https://csrc.nist.gov/glossary/term/encapsulation
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
+### NIST CSRC — NIST CSRC (FIPS 203, NIST SP 800-227)
+> The process of applying the Encaps algorithm of a KEM. This algorithm accepts the encapsulation key as input, requires private randomness, and produces a shared secret key and an associated ciphertext as output.
+> Link: https://csrc.nist.gov/glossary/term/encapsulation
+
 ### SANS — SANS Glossary
-> "The inclusion of one data structure within another structure so that the first data structure is hidden for the time being."
+> The inclusion of one data structure within another structure so that the first data structure is hidden for the time being.
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
-### NIST CSRC — NIST CSRC (FIPS 203, NIST SP 800-227)
-> "The process of applying the Encaps algorithm of a KEM. This algorithm accepts the encapsulation key as input, requires private randomness, and produces a shared secret key and an associated ciphertext as output."
-> Link: https://csrc.nist.gov/glossary/term/encapsulation
+## Related Terms
+- [shared-secret](shared-secret.md)
+- [ciphertext](ciphertext.md)

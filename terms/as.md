@@ -1,34 +1,10 @@
 ---
 term: AS
 slug: as
-manual_locked: false
+redirect_to: autonomous-system
 summary: An Autonomous System specifies a network, mostly an organization that can
   own or announce network addresses to the Internet.
-summary_source: NIST CSRC (NIST TN 2060)
-aliases:
-- Access Strum
-- Attestation Service
-- Authentication Server
-- Authorization Server
-- Autonomous System
-- Autonomous System (AS)
-related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST TN 2060)
-  url: https://csrc.nist.gov/glossary/term/as
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-54)
-  url: https://csrc.nist.gov/glossary/term/autonomous_system
+review_status: redirect
 ---
 
-### NIST CSRC — NIST CSRC (NIST TN 2060)
-> "An Autonomous System specifies a network, mostly an organization that can own or announce network addresses to the Internet."
-> Link: https://csrc.nist.gov/glossary/term/as
-
-### NIST CSRC — NIST CSRC (NIST SP 800-54)
-> "One or more routers under a single administration operating the same routing policy."
-> Link: https://csrc.nist.gov/glossary/term/autonomous_system
+This term is covered in [Autonomous System](autonomous-system.md).

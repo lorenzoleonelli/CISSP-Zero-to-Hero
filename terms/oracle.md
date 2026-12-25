@@ -1,15 +1,13 @@
 ---
 term: Oracle
 slug: oracle
-manual_locked: false
 summary: A source of data from outside a blockchain that serves as input for a smart
   contract.
 summary_source: NIST CSRC (NISTIR 8301)
 aliases: []
 related_terms:
 - blockchain
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8301)
@@ -17,7 +15,7 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 8301)
-> "A source of data from outside a blockchain that serves as input for a smart contract."
+> A source of data from outside a blockchain that serves as input for a smart contract.
 > Link: https://csrc.nist.gov/glossary/term/oracle
 
 ## Related Terms

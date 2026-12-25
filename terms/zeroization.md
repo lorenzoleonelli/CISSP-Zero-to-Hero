@@ -1,25 +1,23 @@
 ---
 term: zeroization
 slug: zeroization
-manual_locked: false
 summary: A method of erasing electronically stored data, cryptographic keys, and credentials
   service providers (CSPs) by altering or deleting the contents of the data storage
   to prevent recovery of the data.
 summary_source: NIST CSRC (CNSSI 4009-2015)
 aliases: []
 related_terms:
-- recovery
-review_status: sourced_draft
-review_reasons: []
+- cloud-service-provider-csp
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015)
-  url: https://csrc.nist.gov/glossary/term/zeroization
+  url: https://csrc.nist.gov/glossary/term/destroy
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
-> "A method of erasing electronically stored data, cryptographic keys, and credentials service providers (CSPs) by altering or deleting the contents of the data storage to prevent recovery of the data."
-> Link: https://csrc.nist.gov/glossary/term/zeroization
+> A method of erasing electronically stored data, cryptographic keys, and credentials service providers (CSPs) by altering or deleting the contents of the data storage to prevent recovery of the data.
+> Link: https://csrc.nist.gov/glossary/term/destroy
 
 ## Related Terms
-- [recovery](recovery.md)
+- [cloud-service-provider-csp](cloud-service-provider-csp.md)

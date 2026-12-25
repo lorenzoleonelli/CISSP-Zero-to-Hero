@@ -1,7 +1,6 @@
 ---
 term: Interoperability Test
 slug: interoperability-test
-manual_locked: false
 summary: Interoperability tests measure the performance associated with the use of
   standardized biometric data records in a multiple vendor environment. It involves
   the production of the templates by N enrollment products and authentication of these
@@ -10,10 +9,8 @@ summary_source: NIST CSRC (NIST SP 800-85B)
 aliases: []
 related_terms:
 - interoperability
-- biometric-data
-- authentication
-review_status: sourced_draft
-review_reasons: []
+- biometrics
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-85B)
@@ -21,10 +18,9 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-85B)
-> "Interoperability tests measure the performance associated with the use of standardized biometric data records in a multiple vendor environment. It involves the production of the templates by N enrollment products and authentication of these against images processed by M others."
+> Interoperability tests measure the performance associated with the use of standardized biometric data records in a multiple vendor environment. It involves the production of the templates by N enrollment products and authentication of these against images processed by M others.
 > Link: https://csrc.nist.gov/glossary/term/interoperability_test
 
 ## Related Terms
 - [interoperability](interoperability.md)
-- [biometric-data](biometric-data.md)
-- [authentication](authentication.md)
+- [biometrics](biometrics.md)

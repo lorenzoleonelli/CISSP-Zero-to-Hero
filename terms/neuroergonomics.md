@@ -1,15 +1,13 @@
 ---
 term: Neuroergonomics
 slug: neuroergonomics
-manual_locked: false
 summary: The emerging field that studies how the brain relates to performance in everyday
   settings and at work, integrating neuroscience and ergonomics to design safer and
   more efficient systems and understand brain-performance relationships.
 summary_source: CISA Glossary
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -17,5 +15,5 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "The emerging field that studies how the brain relates to performance in everyday settings and at work, integrating neuroscience and ergonomics to design safer and more efficient systems and understand brain-performance relationships."
+> The emerging field that studies how the brain relates to performance in everyday settings and at work, integrating neuroscience and ergonomics to design safer and more efficient systems and understand brain-performance relationships.
 > Link: https://www.cisa.gov/

@@ -1,35 +1,14 @@
 ---
 term: AT
 slug: at
-manual_locked: false
-summary: Systems engineering activities intended to prevent physical manipulation
-  or delay exploitation of critical program information in U.S. defense systems in
-  domestic and export configurations to impede countermeasure development, unintended
-  technology transfer, or alteration of a system due to reverse engineering.
-summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022, NIST SP 800-160v1r1)
-aliases:
-- anti-tamper
-- Anti-tampering
-- Awareness and Training
+summary: AT has 2 meanings.
 related_terms:
-- systems-engineering
-- critical
-- countermeasure
-- reverse-engineering
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022, NIST SP 800-160v1r1)
-  url: https://csrc.nist.gov/glossary/term/at
+- anti-tamper
+- awareness-and-training
+review_status: disambiguation
 ---
 
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022, NIST SP 800-160v1r1)
-> "Systems engineering activities intended to prevent physical manipulation or delay exploitation of critical program information in U.S. defense systems in domestic and export configurations to impede countermeasure development, unintended technology transfer, or alteration of a system due to reverse engineering."
-> Link: https://csrc.nist.gov/glossary/term/at
+**AT** can mean:
 
-## Related Terms
-- [systems-engineering](systems-engineering.md)
-- [critical](critical.md)
-- [countermeasure](countermeasure.md)
-- [reverse-engineering](reverse-engineering.md)
+- [anti-tamper](anti-tamper.md): Systems engineering activities intended to prevent physical manipulation or delay exploitation of critical program information in U.S. defense systems in…
+- [Awareness and Training](awareness-and-training.md): The program that makes people aware of security risks and teaches them what their role requires. It is also the NIST SP 800-53 control family AT.

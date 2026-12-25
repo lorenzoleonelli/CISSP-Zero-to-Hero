@@ -1,15 +1,12 @@
 ---
 term: architecture framework
 slug: architecture-framework
-manual_locked: false
 summary: Conventions, principles, and practices for the description of architectures
   established within a specific domain of application and/or community of stakeholders.
 summary_source: NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
 aliases: []
-related_terms:
-- domain
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
@@ -17,8 +14,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
-> "Conventions, principles, and practices for the description of architectures established within a specific domain of application and/or community of stakeholders."
+> Conventions, principles, and practices for the description of architectures established within a specific domain of application and/or community of stakeholders.
 > Link: https://csrc.nist.gov/glossary/term/architecture_framework
-
-## Related Terms
-- [domain](domain.md)

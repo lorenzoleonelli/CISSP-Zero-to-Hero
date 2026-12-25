@@ -1,18 +1,13 @@
 ---
 term: crypto, CRYPTO
 slug: crypto-crypto
-manual_locked: false
 summary: 'A prefix ("crypto-") that means "cryptographic". Usage: IDOCs MAY use this
   prefix when it is part of a term listed in this Glossary. Otherwise, IDOCs SHOULD
-  NOT use this prefix; instead, use the unabbreviated adjective, "cryptographic".
-  2.'
+  NOT use this prefix; instead, use the unabbreviated adjective, "cryptographic".'
 summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- security-label
-- security-marking
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -30,7 +25,3 @@ sources:
 >
 > 3. (O) /U.S. Government/ In upper case, "CRYPTO" is a marking or designator that identifies "COMSEC keying material used to secure or authenticate telecommunications carrying classified or sensitive U.S. Government or U.S. Government-derived information." [C4009] (See: security label, security marking.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [security-label](security-label.md)
-- [security-marking](security-marking.md)

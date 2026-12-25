@@ -1,15 +1,12 @@
 ---
 term: Data Loss
 slug: data-loss
-manual_locked: false
 summary: The result of unintentionally or accidentally deleting data, forgetting where
   it is stored, or exposure to an unauthorized party.
 summary_source: CISA Glossary
 aliases: []
-related_terms:
-- exposure
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -17,8 +14,5 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "The result of unintentionally or accidentally deleting data, forgetting where it is stored, or exposure to an unauthorized party."
+> The result of unintentionally or accidentally deleting data, forgetting where it is stored, or exposure to an unauthorized party.
 > Link: https://www.cisa.gov/
-
-## Related Terms
-- [exposure](exposure.md)

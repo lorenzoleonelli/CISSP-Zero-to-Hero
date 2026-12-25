@@ -1,66 +1,43 @@
 ---
 term: Algorithm
 slug: algorithm
-manual_locked: false
-summary: A finite set of step-by-step instructions for a problem-solving or computation
-  procedure, especially one that can be implemented by a computer.
-summary_source: SANS Glossary
-aliases:
-- Diffie Hellman (algorithm)
-- Diffie Hellman
-- Galois Counter Mode (algorithm)
-- Galois Counter Mode
-related_terms:
-- cryptographic-algorithm
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+summary: A clearly specified mathematical process for computation; a set of rules
+  that, if followed, will give a prescribed result.
+summary_source: NIST CSRC (NIST SP 800-107 Rev. 1, NIST SP 800-135 Rev. 1, NIST SP
+  800-56B Rev. 2, NIST SP 800-90A Rev. 1, NIST SP 800-90B, NIST SP 800-175B Rev. 1,
+  NIST SP 800-133 Rev. 2, NIST SP 800-56B Rev. 1)
+aliases: []
+related_terms: []
+review_status: sourced
 sources:
-- name: SANS
-  ref: SANS Glossary
-  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-107 Rev. 1, NIST SP 800-135 Rev. 1, NIST SP 800-56B
     Rev. 2, NIST SP 800-90A Rev. 1, NIST SP 800-90B, NIST SP 800-175B Rev. 1, NIST
     SP 800-133 Rev. 2, NIST SP 800-56B Rev. 1)
   url: https://csrc.nist.gov/glossary/term/algorithm
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-56A Rev. 2)
-  url: https://csrc.nist.gov/glossary/term/diffie_hellman_algorithm
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-38D)
-  url: https://csrc.nist.gov/glossary/term/galois_counter_mode_algorithm
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: Huntress
   ref: Huntress Cybersecurity 101
   url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 ---
 
-### SANS — SANS Glossary
-> "A finite set of step-by-step instructions for a problem-solving or computation procedure, especially one that can be implemented by a computer."
-> Link: https://www.sans.org/security-resources/glossary-of-terms
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-107 Rev. 1, NIST SP 800-135 Rev. 1, NIST SP 800-56B Rev. 2, NIST SP 800-90A Rev. 1, NIST SP 800-90B, NIST SP 800-175B Rev. 1, NIST SP 800-133 Rev. 2, NIST SP 800-56B Rev. 1)
-> "A clearly specified mathematical process for computation; a set of rules that, if followed, will give a prescribed result."
+> A clearly specified mathematical process for computation; a set of rules that, if followed, will give a prescribed result.
 > Link: https://csrc.nist.gov/glossary/term/algorithm
 
-### NIST CSRC — NIST CSRC (NIST SP 800-56A Rev. 2)
-> "The (non-cofactor) FFC Diffie-Hellman key-agreement primitive."
-> Link: https://csrc.nist.gov/glossary/term/diffie_hellman_algorithm
-
-### NIST CSRC — NIST CSRC (NIST SP 800-38D)
-> "Galois/Counter Mode"
-> Link: https://csrc.nist.gov/glossary/term/galois_counter_mode_algorithm
-
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "A finite set of step-by-step instructions for a problem- solving or computation procedure, especially one that can be implemented by a computer. (See: cryptographic algorithm.)"
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A finite set of step-by-step instructions for a problem- solving or computation procedure, especially one that can be implemented by a computer. (See: cryptographic algorithm.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
-### Huntress — Huntress Cybersecurity 101
-> "A set of rules or steps a computer follows to solve problems or perform tasks, often used in encryption and data processing."
-> Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
+### SANS — SANS Glossary
+> A finite set of step-by-step instructions for a problem-solving or computation procedure, especially one that can be implemented by a computer.
+> Link: https://www.sans.org/security-resources/glossary-of-terms
 
-## Related Terms
-- [cryptographic-algorithm](cryptographic-algorithm.md)
+### Huntress — Huntress Cybersecurity 101
+> A set of rules or steps a computer follows to solve problems or perform tasks, often used in encryption and data processing.
+> Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101

@@ -1,17 +1,15 @@
 ---
 term: Field Site
 slug: field-site
-manual_locked: false
 summary: A subsystem that is identified by physical, geographical, or logical segmentation
   within the ICS. A field site may contain RTUs, PLCs, actuators, sensors, HMIs, and
   associated communications.
 summary_source: NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3)
 aliases: []
 related_terms:
-- subsystem
-- ics
-review_status: sourced_draft
-review_reasons: []
+- industrial-control-system
+- programmable-logic-controller-plc
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3)
@@ -19,9 +17,9 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3)
-> "A subsystem that is identified by physical, geographical, or logical segmentation within the ICS. A field site may contain RTUs, PLCs, actuators, sensors, HMIs, and associated communications."
+> A subsystem that is identified by physical, geographical, or logical segmentation within the ICS. A field site may contain RTUs, PLCs, actuators, sensors, HMIs, and associated communications.
 > Link: https://csrc.nist.gov/glossary/term/field_site
 
 ## Related Terms
-- [subsystem](subsystem.md)
-- [ics](ics.md)
+- [industrial-control-system](industrial-control-system.md)
+- [programmable-logic-controller-plc](programmable-logic-controller-plc.md)

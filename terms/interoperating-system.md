@@ -1,14 +1,12 @@
 ---
 term: interoperating system
 slug: interoperating-system
-manual_locked: false
 summary: System that exchanges information with the system of interest and uses the
   information that has been exchanged.
 summary_source: NIST CSRC (NIST SP 800-160v1r1)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160v1r1)
@@ -16,5 +14,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
-> "System that exchanges information with the system of interest and uses the information that has been exchanged."
+> System that exchanges information with the system of interest and uses the information that has been exchanged.
 > Link: https://csrc.nist.gov/glossary/term/interoperating_system

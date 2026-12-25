@@ -1,93 +1,32 @@
 ---
-term: assessor
+term: Assessor
 slug: assessor
-manual_locked: false
 summary: The individual, group, or organization responsible for conducting a security
-  or privacy control assessment.
-summary_source: NIST CSRC (NIST SP 800-53A Rev. 5)
-aliases:
-- Privacy Control Assessor
-- risk assessor
-- security control assessor
-related_terms:
-- privacy-control-assessment
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+  or privacy assessment.
+summary_source: NIST CSRC (NIST SP 800-37 Rev. 2)
+aliases: []
+related_terms: []
+review_status: sourced
 sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-53A Rev. 5)
-  url: https://csrc.nist.gov/glossary/term/assessor
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015, NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1)
-  url: https://csrc.nist.gov/glossary/term/assessor
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-137, NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST
-    SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4)
-  url: https://csrc.nist.gov/glossary/term/assessor
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-137, NIST SP 800-37 Rev. 1, NIST SP 800-39, NIST SP
-    800-53 Rev. 4, NIST SP 800-171 Rev. 2, NIST SP 800-172, NIST SP 800-171 Rev. 1)
-  url: https://csrc.nist.gov/glossary/term/assessor
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-53A Rev. 4)
-  url: https://csrc.nist.gov/glossary/term/assessor
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-53A Rev. 4)
-  url: https://csrc.nist.gov/glossary/term/assessor
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-79-2)
-  url: https://csrc.nist.gov/glossary/term/assessor
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-37 Rev. 2)
   url: https://csrc.nist.gov/glossary/term/assessor
 - name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015, NIST SP 800-30 Rev. 1)
+  ref: NIST CSRC (NIST SP 800-53 Rev. 5)
   url: https://csrc.nist.gov/glossary/term/assessor
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-53 Rev. 5)
+  ref: NIST CSRC (NIST SP 800-79-2)
   url: https://csrc.nist.gov/glossary/term/assessor
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-53A Rev. 5)
-> "The individual, group, or organization responsible for conducting a security or privacy control assessment."
-> Link: https://csrc.nist.gov/glossary/term/assessor
-
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1)
-> "The individual, group, or organization responsible for conducting a risk assessment."
-> Link: https://csrc.nist.gov/glossary/term/assessor
-
-### NIST CSRC — NIST CSRC (NIST SP 800-137, NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4)
-> "The individual, group, or organization responsible for conducting a security control assessment."
-> Link: https://csrc.nist.gov/glossary/term/assessor
-
-### NIST CSRC — NIST CSRC (NIST SP 800-137, NIST SP 800-37 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-171 Rev. 2, NIST SP 800-172, NIST SP 800-171 Rev. 1)
-> "See Security Control Assessor."
-> Link: https://csrc.nist.gov/glossary/term/assessor
-
-### NIST CSRC — NIST CSRC (NIST SP 800-53A Rev. 4)
-> "See Security Control Assessor or Privacy Control Assessor."
-> Link: https://csrc.nist.gov/glossary/term/assessor
-
-### NIST CSRC — NIST CSRC (NIST SP 800-53A Rev. 4)
-> "The individual, group, or organization responsible for conducting a privacy control assessment."
-> Link: https://csrc.nist.gov/glossary/term/assessor
-
-### NIST CSRC — NIST CSRC (NIST SP 800-79-2)
-> "The individual responsible for conducting assessment activities under the guidance and direction of a Designated Authorizing Official. The Assessor is a 3rd party."
-> Link: https://csrc.nist.gov/glossary/term/assessor
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2)
-> "The individual, group, or organization responsible for conducting a security or privacy assessment."
-> Link: https://csrc.nist.gov/glossary/term/assessor
-
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-30 Rev. 1)
-> "See security control assessor or risk assessor."
+> The individual, group, or organization responsible for conducting a security or privacy assessment.
 > Link: https://csrc.nist.gov/glossary/term/assessor
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 5)
-> "The individual, group, or organization responsible for conducting a security or privacy control assessment."
+> The individual, group, or organization responsible for conducting a security or privacy control assessment.
 > Link: https://csrc.nist.gov/glossary/term/assessor
 
-## Related Terms
-- [privacy-control-assessment](privacy-control-assessment.md)
+### NIST CSRC — NIST CSRC (NIST SP 800-79-2)
+> The individual responsible for conducting assessment activities under the guidance and direction of a Designated Authorizing Official. The Assessor is a 3rd party.
+> Link: https://csrc.nist.gov/glossary/term/assessor

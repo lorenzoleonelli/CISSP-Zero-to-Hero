@@ -1,16 +1,13 @@
 ---
 term: Suricata
 slug: suricata
-manual_locked: false
 summary: Suricata is an open source detection engine that acts as an IDS (Intrusion
   Detection System).
 summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
-- detection
-- ids
-review_status: sourced_draft
-review_reasons: []
+- intrusion-detection-system-ids
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -18,9 +15,8 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "Suricata is an open source detection engine that acts as an IDS (Intrusion Detection System)."
+> Suricata is an open source detection engine that acts as an IDS (Intrusion Detection System).
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [detection](detection.md)
-- [ids](ids.md)
+- [intrusion-detection-system-ids](intrusion-detection-system-ids.md)

@@ -1,7 +1,6 @@
 ---
 term: Training
 slug: training
-manual_locked: false
 summary: Instruction or learning activity to enhance the employee’s capacity to perform
   specific job functions and tasks by focusing on skills, concepts, knowledge, and
   attitudes related to performing a job. It is designed to change what employees know
@@ -9,9 +8,7 @@ summary: Instruction or learning activity to enhance the employee’s capacity t
 summary_source: NIST CSRC (NIST SP 800-50r1)
 aliases: []
 related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-50r1)
@@ -31,21 +28,21 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-50r1)
-> "Instruction or learning activity to enhance the employee’s capacity to perform specific job functions and tasks by focusing on skills, concepts, knowledge, and attitudes related to performing a job. It is designed to change what employees know and how they work."
+> Instruction or learning activity to enhance the employee’s capacity to perform specific job functions and tasks by focusing on skills, concepts, knowledge, and attitudes related to performing a job. It is designed to change what employees know and how they work.
 > Link: https://csrc.nist.gov/glossary/term/training
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-50)
-> "The ‘Training’ level of the learning continuum strives to produce relevant and needed security skills and competencies by practitioners of functional specialties other than IT security (e.g., management, systems design and development, acquisition, auditing)."
+> The ‘Training’ level of the learning continuum strives to produce relevant and needed security skills and competencies by practitioners of functional specialties other than IT security (e.g., management, systems design and development, acquisition, auditing).
 > Link: https://csrc.nist.gov/glossary/term/training
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-16)
-> "teaching people the knowledge and skills that will enable them to perform theirjobs more effectively."
+> teaching people the knowledge and skills that will enable them to perform theirjobs more effectively.
 > Link: https://csrc.nist.gov/glossary/term/training
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-84)
-> "Informing personnel of their roles and responsibilities within a particular IT plan and teaching them skills related to those roles and responsibilities."
+> Informing personnel of their roles and responsibilities within a particular IT plan and teaching them skills related to those roles and responsibilities.
 > Link: https://csrc.nist.gov/glossary/term/training
 
 ### NIST CSRC — NIST CSRC (NISTIR 8259B)
-> "Teaching people the knowledge and relevant and needed cybersecurity skills and competencies that will enable them to understand how to use and configure the IoT devices to enable them to most securely use the IoT devices."
+> Teaching people the knowledge and relevant and needed cybersecurity skills and competencies that will enable them to understand how to use and configure the IoT devices to enable them to most securely use the IoT devices.
 > Link: https://csrc.nist.gov/glossary/term/training

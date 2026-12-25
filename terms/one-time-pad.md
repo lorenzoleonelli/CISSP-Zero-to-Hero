@@ -1,14 +1,11 @@
 ---
-term: one-time pad
+term: One-Time Pad
 slug: one-time-pad
-manual_locked: false
-summary: A manual encryption system in the form of a paper pad for one-time use. 2.
+summary: A manual encryption system in the form of a paper pad for one-time use.
 summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- encryption
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -22,6 +19,3 @@ sources:
 >
 > Tutorial: To ensure one-time use, the copy of the key used for encryption is destroyed after use, as is the copy used for decryption. This is the only encryption algorithm that is truly unbreakable, even given unlimited resources for cryptanalysis [Schn], but key management costs and synchronization problems make it impractical except in special situations.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [encryption](encryption.md)

@@ -1,7 +1,6 @@
 ---
 term: organizational certificate
 slug: organizational-certificate
-manual_locked: false
 summary: An X.509 public-key certificate in which the "subject" field contains the
   name of an institution or set (e.g., a business, government, school, labor union,
   club, ethnic group, nationality, system, or group of individuals playing the same
@@ -9,12 +8,8 @@ summary: An X.509 public-key certificate in which the "subject" field contains t
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- persona-certificate
-- role-certificate
-- x-509-public-key-certificate
-- subject
-review_status: sourced_draft
-review_reasons: []
+- public-key
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -33,7 +28,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [persona-certificate](persona-certificate.md)
-- [role-certificate](role-certificate.md)
-- [x-509-public-key-certificate](x-509-public-key-certificate.md)
-- [subject](subject.md)
+- [public-key](public-key.md)

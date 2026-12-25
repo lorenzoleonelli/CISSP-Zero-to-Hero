@@ -1,37 +1,20 @@
 ---
 term: uniform resource name (URN)
 slug: uniform-resource-name-urn
-manual_locked: false
-summary: 'A URI with the properties of a name. (See: Usage under "URI".'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary: A URI with the properties of a name.
+summary_source: IETF RFC 4949
 aliases:
-- uniform resource name
 - URN
-related_terms:
-- uniform-resource-locator-url
-- uniform-resource-identifier-uri
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> A URI with the properties of a name. (See: Usage under "URI". Compare: URL.)
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A URI with the properties of a name. (See: Usage under "URI". Compare: URL.)
 >
 > Tutorial: The term URN "has been used historically to refer to both URIs under the "urn" scheme (RFC 2141), which are required to remain globally unique and persistent even when the resource ceases to exist or becomes unavailable, and to any other URI with the properties of a name." (RFC 3986)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "See: uniform resource name."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [uniform-resource-locator-url](uniform-resource-locator-url.md)
-- [uniform-resource-identifier-uri](uniform-resource-identifier-uri.md)

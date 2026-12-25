@@ -1,21 +1,19 @@
 ---
 term: sensitivity
 slug: sensitivity
-manual_locked: false
-summary: A form of bias that results from failures in the heuristics humans use to
-  make decisions.
-summary_source: NIST CSRC (NIST SP 800-226)
+summary: A measure of the importance assigned to information by its owner, for the
+  purpose of denoting its need for protection.
+summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-12 Rev. 1, NIST SP 800-30
+  Rev. 1)
 aliases: []
 related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-226)
+  ref: NIST CSRC (CNSSI 4009-2015, NIST SP 800-12 Rev. 1, NIST SP 800-30 Rev. 1)
   url: https://csrc.nist.gov/glossary/term/sensitivity
 - name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015, NIST SP 800-12 Rev. 1, NIST SP 800-30 Rev. 1)
+  ref: NIST CSRC (NIST SP 800-226)
   url: https://csrc.nist.gov/glossary/term/sensitivity
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-16)
@@ -25,18 +23,18 @@ sources:
   url: https://csrc.nist.gov/glossary/term/sensitivity
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-226)
-> "A form of bias that results from failures in the heuristics humans use to make decisions."
+### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-12 Rev. 1, NIST SP 800-30 Rev. 1)
+> A measure of the importance assigned to information by its owner, for the purpose of denoting its need for protection.
 > Link: https://csrc.nist.gov/glossary/term/sensitivity
 
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-12 Rev. 1, NIST SP 800-30 Rev. 1)
-> "A measure of the importance assigned to information by its owner, for the purpose of denoting its need for protection."
+### NIST CSRC — NIST CSRC (NIST SP 800-226)
+> A form of bias that results from failures in the heuristics humans use to make decisions.
 > Link: https://csrc.nist.gov/glossary/term/sensitivity
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-16)
-> "the degree to which an IT system or application requires protection (to ensureconfidentiality, integrity, and availability) which is determined by an evaluation of the nature and criticality of the data processed, the relation of the system to the organization missions and the economic value of the system components."
+> the degree to which an IT system or application requires protection (to ensureconfidentiality, integrity, and availability) which is determined by an evaluation of the nature and criticality of the data processed, the relation of the system to the organization missions and the economic value of the system components.
 > Link: https://csrc.nist.gov/glossary/term/sensitivity
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-60 Vol. 1 Rev. 1, NIST SP 800-60 Vol. 2 Rev. 1)
-> "Used in this guideline to mean a measure of the importance assigned to information by its owner, for the purpose of denoting its need for protection."
+> Used in this guideline to mean a measure of the importance assigned to information by its owner, for the purpose of denoting its need for protection.
 > Link: https://csrc.nist.gov/glossary/term/sensitivity

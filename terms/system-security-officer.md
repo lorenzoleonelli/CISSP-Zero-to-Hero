@@ -1,15 +1,10 @@
 ---
 term: system security officer
 slug: system-security-officer
-manual_locked: false
-redirect_to: information-system-security-officer
+redirect_to: system-security-officer-sso
 summary: Individual with assigned responsibility for maintaining the appropriate operational
-  security posture for an information system or program.
-summary_source: NIST CSRC (NIST SP 800-37 Rev. 2)
-aliases: []
-related_terms:
-- information-system-security-officer
+  security posture for a system or program.
 review_status: redirect
 ---
 
-This term is covered in [information system security officer](information-system-security-officer.md).
+This term is covered in [System Security Officer](system-security-officer-sso.md).

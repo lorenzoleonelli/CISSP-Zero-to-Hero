@@ -1,17 +1,14 @@
 ---
 term: system-specific control
 slug: system-specific-control
-manual_locked: false
 summary: A security or privacy control for an information system that is implemented
   at the system level and is not inherited by any other information system.
 summary_source: NIST CSRC (NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5, NIST SP 800-53B,
   NIST SP 800-53A Rev. 5)
 aliases: []
 related_terms:
-- privacy-control
 - information-system
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5, NIST SP 800-53B, NIST
@@ -20,9 +17,8 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5, NIST SP 800-53B, NIST SP 800-53A Rev. 5)
-> "A security or privacy control for an information system that is implemented at the system level and is not inherited by any other information system."
+> A security or privacy control for an information system that is implemented at the system level and is not inherited by any other information system.
 > Link: https://csrc.nist.gov/glossary/term/system_specific_control
 
 ## Related Terms
-- [privacy-control](privacy-control.md)
 - [information-system](information-system.md)

@@ -1,16 +1,12 @@
 ---
-term: end cryptographic unit (ECU)
+term: end cryptographic unit
 slug: end-cryptographic-unit-ecu
-manual_locked: false
 summary: Final destination device into which a key is loaded for operational use.
-  2.
 summary_source: IETF RFC 4949
 aliases:
-- end cryptographic unit
 - ECU
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949

@@ -1,17 +1,13 @@
 ---
 term: MD Cyber Challenge and Conference (MDC3)
 slug: md-cyber-challenge-and-conference-mdc3
-manual_locked: false
 summary: An annual state cybersecurity competition and educational event that pits
   student and professional teams against real-world digital threats.
 summary_source: CISA Glossary
 aliases:
-- MD Cyber Challenge and Conference
 - MDC3
-related_terms:
-- cybersecurity
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -19,8 +15,5 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "An annual state cybersecurity competition and educational event that pits student and professional teams against real-world digital threats."
+> An annual state cybersecurity competition and educational event that pits student and professional teams against real-world digital threats.
 > Link: https://www.cisa.gov/
-
-## Related Terms
-- [cybersecurity](cybersecurity.md)

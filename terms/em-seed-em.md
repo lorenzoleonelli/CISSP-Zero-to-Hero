@@ -1,20 +1,14 @@
 ---
 term: <em>SEED</em>
 slug: em-seed-em
-manual_locked: false
 summary: An optional ECC domain parameter; an initialization value that is used during
   domain parameter generation that can also be used to provide assurance at a later
   time that the resulting domain parameters were generated using a canonical process.
 summary_source: NIST CSRC (NIST SP 800-56A Rev. 2)
 aliases: []
 related_terms:
-- domain-parameter
-- initialization-value-iv
-- domain
-- ecc
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- elliptic-curve-cryptography
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-56A Rev. 2)
@@ -31,23 +25,20 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-56A Rev. 2)
-> "An optional ECC domain parameter; an initialization value that is used during domain parameter generation that can also be used to provide assurance at a later time that the resulting domain parameters were generated using a canonical process."
+> An optional ECC domain parameter; an initialization value that is used during domain parameter generation that can also be used to provide assurance at a later time that the resulting domain parameters were generated using a canonical process.
 > Link: https://csrc.nist.gov/glossary/term/seed_symbol
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-56A Rev. 2)
-> "An FFC domain parameter; an initialization value that is used during domain parameter generation that can also be used to provide assurance at a later time that the resulting domain parameters were generated using a canonical process."
+> An FFC domain parameter; an initialization value that is used during domain parameter generation that can also be used to provide assurance at a later time that the resulting domain parameters were generated using a canonical process.
 > Link: https://csrc.nist.gov/glossary/term/seed_symbol
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-208)
-> "In XMSS, the public, random, unique identifier for the long-term key."
+> In XMSS, the public, random, unique identifier for the long-term key.
 > Link: https://csrc.nist.gov/glossary/term/seed_symbol
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-208)
-> "In LMS, a secret random value used for pseudorandom key generation."
+> In LMS, a secret random value used for pseudorandom key generation.
 > Link: https://csrc.nist.gov/glossary/term/seed_symbol
 
 ## Related Terms
-- [domain-parameter](domain-parameter.md)
-- [initialization-value-iv](initialization-value-iv.md)
-- [domain](domain.md)
-- [ecc](ecc.md)
+- [elliptic-curve-cryptography](elliptic-curve-cryptography.md)

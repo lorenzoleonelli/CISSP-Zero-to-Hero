@@ -1,56 +1,43 @@
 ---
 term: Exposure
 slug: exposure
-manual_locked: false
-summary: A threat action whereby sensitive data is directly released to an unauthorized
-  entity.
-summary_source: SANS Glossary
+summary: Extent to which an organization and/or stakeholder is subject to a risk.
+summary_source: NIST CSRC (NIST SP 800-161r1-upd1)
 aliases: []
-related_terms:
-- corruption
-- incapacitation
-- unauthorized-disclosure
-- threat-action
-- sensitive
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
-- name: SANS
-  ref: SANS Glossary
-  url: https://www.sans.org/security-resources/glossary-of-terms
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-161r1-upd1)
   url: https://csrc.nist.gov/glossary/term/exposure
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8286)
   url: https://csrc.nist.gov/glossary/term/exposure
+- name: CISA
+  ref: CISA Glossary
+  url: https://www.cisa.gov/
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-### SANS — SANS Glossary
-> "A threat action whereby sensitive data is directly released to an unauthorized entity."
-> Link: https://www.sans.org/security-resources/glossary-of-terms
-
-### CISA — CISA Glossary
-> "The condition of being vulnerable to potential threats due to weaknesses such as misconfigurations, unpatched systems, or publicly accessible sensitive data."
-> Link: https://www.cisa.gov/
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-161r1-upd1)
-> "Extent to which an organization and/or stakeholder is subject to a risk."
+> Extent to which an organization and/or stakeholder is subject to a risk.
 > Link: https://csrc.nist.gov/glossary/term/exposure
 
 ### NIST CSRC — NIST CSRC (NISTIR 8286)
-> "The combination of likelihood and impact levels for a risk."
+> The combination of likelihood and impact levels for a risk.
 > Link: https://csrc.nist.gov/glossary/term/exposure
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> A type of threat action whereby sensitive data is directly released to an unauthorized entity. (See: unauthorized disclosure.)
+### CISA — CISA Glossary
+> The condition of being vulnerable to potential threats due to weaknesses such as misconfigurations, unpatched systems, or publicly accessible sensitive data.
+> Link: https://www.cisa.gov/
+
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A type of threat action whereby sensitive data is directly released to an unauthorized entity. (See: unauthorized disclosure.)
 >
 > Usage: This type of threat action includes the following subtypes:
 > - "Deliberate Exposure": Intentional release of sensitive data to an unauthorized entity.
@@ -61,9 +48,6 @@ sources:
 > knowledge of sensitive data. (Compare: corruption, incapacitation.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
-## Related Terms
-- [corruption](corruption.md)
-- [incapacitation](incapacitation.md)
-- [unauthorized-disclosure](unauthorized-disclosure.md)
-- [threat-action](threat-action.md)
-- [sensitive](sensitive.md)
+### SANS — SANS Glossary
+> A threat action whereby sensitive data is directly released to an unauthorized entity.
+> Link: https://www.sans.org/security-resources/glossary-of-terms

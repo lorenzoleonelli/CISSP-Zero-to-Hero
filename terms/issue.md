@@ -1,34 +1,26 @@
 ---
 term: issue
 slug: issue
-manual_locked: false
-summary: /PKI/ Generate and sign a digital certificate (or a CRL) and, usually, distribute
+summary: Generate and sign a digital certificate (or a CRL) and, usually, distribute
   it and make it available to potential certificate users (or CRL users).
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- certificate-creation
 - digital-certificate
-- certificate
-- public-key-infrastructure-pki
 - certificate-revocation-list-crl
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> /PKI/ Generate and sign a digital certificate (or a CRL) and, usually, distribute it and make it available to potential certificate users (or CRL users). (See: certificate creation.)
+### IETF RFC 4949 — IETF RFC 4949
+> (I) /PKI/ Generate and sign a digital certificate (or a CRL) and, usually, distribute it and make it available to potential certificate users (or CRL users). (See: certificate creation.)
 >
 > Usage: The term "issuing" is usually understood to refer not only to creating a digital certificate (or a CRL) but also to making it available to potential users, such as by storing it in a repository or other directory or otherwise publishing it. However, the ABA [DSG] explicitly limits this term to the creation process and excludes any related publishing or distribution process.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [certificate-creation](certificate-creation.md)
 - [digital-certificate](digital-certificate.md)
-- [certificate](certificate.md)
-- [public-key-infrastructure-pki](public-key-infrastructure-pki.md)
 - [certificate-revocation-list-crl](certificate-revocation-list-crl.md)

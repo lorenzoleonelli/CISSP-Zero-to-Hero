@@ -1,18 +1,14 @@
 ---
 term: SOCKS Protocol
 slug: socks-protocol
-manual_locked: false
 summary: An Internet protocol to allow client applications to form a circuit-level
   gateway to a network firewall via a proxy service.
 summary_source: NIST CSRC (NIST SP 800-44 Version 2)
 aliases: []
 related_terms:
 - internet-protocol-ip
-- client
 - gateway
-- firewall
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-44 Version 2)
@@ -20,11 +16,9 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-44 Version 2)
-> "An Internet protocol to allow client applications to form a circuit-level gateway to a network firewall via a proxy service."
+> An Internet protocol to allow client applications to form a circuit-level gateway to a network firewall via a proxy service.
 > Link: https://csrc.nist.gov/glossary/term/socks_protocol
 
 ## Related Terms
 - [internet-protocol-ip](internet-protocol-ip.md)
-- [client](client.md)
 - [gateway](gateway.md)
-- [firewall](firewall.md)

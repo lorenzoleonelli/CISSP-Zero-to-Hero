@@ -1,34 +1,18 @@
 ---
 term: Natural Disaster
 slug: natural-disaster
-manual_locked: false
 summary: Any "act of God" (e.g., fire, flood, earthquake, lightning, or wind) that
   disables a system component.
 summary_source: SANS Glossary
 aliases: []
-related_terms:
-- incapacitation
-- sc
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
   url: https://www.sans.org/security-resources/glossary-of-terms
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
 ### SANS — SANS Glossary
-> "Any "act of God" (e.g., fire, flood, earthquake, lightning, or wind) that disables a system component."
+> Any "act of God" (e.g., fire, flood, earthquake, lightning, or wind) that disables a system component.
 > Link: https://www.sans.org/security-resources/glossary-of-terms
-
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "/threat action/ See: secondary definitions under "corruption" and "incapacitation"."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [incapacitation](incapacitation.md)
-- [sc](sc.md)

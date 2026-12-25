@@ -1,30 +1,25 @@
 ---
-term: Virtual machine monitor (VMM)
+term: Virtual Machine Monitor (VMM)
 slug: virtual-machine-monitor-vmm
-manual_locked: false
-summary: The virtualization component that manages the guest OSs on a host and controls
-  the flow of instructions between the guest OSs and the physical hardware.
-summary_source: 'via hypervisor: NIST CSRC (NIST SP 800-125)'
+summary: 'Another name for a hypervisor: the software layer that creates and runs
+  virtual machines and keeps them isolated from each other.'
+summary_source: theinfosecvault
 aliases:
-- Virtual machine monitor
 - VMM
 related_terms:
 - hypervisor
-- virtualization
-- hardware
-review_status: sourced_draft
-review_reasons: []
+- virtual-machine-vm
+review_status: verified
 sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-125)
-  url: https://csrc.nist.gov/glossary/term/virtual_machine_monitor
+- name: Personal
+  ref: theinfosecvault
+  url: https://theinfosecvault.com
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-125)
-> "See “hypervisor”."
-> Link: https://csrc.nist.gov/glossary/term/virtual_machine_monitor
+### Personal — theinfosecvault
+> Another name for a hypervisor: the software layer that creates and runs virtual machines and keeps them isolated from each other.
+> Link: https://theinfosecvault.com
 
 ## Related Terms
 - [hypervisor](hypervisor.md)
-- [virtualization](virtualization.md)
-- [hardware](hardware.md)
+- [virtual-machine-vm](virtual-machine-vm.md)

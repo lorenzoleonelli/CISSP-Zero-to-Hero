@@ -1,47 +1,19 @@
 ---
-term: principal accrediting authority (PAA)
+term: principal accrediting authority
 slug: principal-accrediting-authority-paa
-manual_locked: false
 summary: Senior official with authority and responsibility for all intelligence systems
   within an agency.
 summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases:
-- principal accrediting authority
 - PAA
-- policy approving authority (PAA)
-- policy approving authority
-related_terms:
-- pma
-- root-registry
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
   url: https://csrc.nist.gov/glossary/term/principal_accrediting_authority
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Other / Non-security term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Other / Non-security term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "Senior official with authority and responsibility for all intelligence systems within an agency."
+> Senior official with authority and responsibility for all intelligence systems within an agency.
 > Link: https://csrc.nist.gov/glossary/term/principal_accrediting_authority
-
-### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> "See: policy approving authority."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> /MISSI/ The top-level signing authority of a MISSI certification hierarchy. The term refers both to that authoritative office or role and to the person who plays that role. (See: policy management authority, root registry.)
->
-> Tutorial: A MISSI PAA (a) registers MISSI PCAs and signs their X.509 public-key certificates, (b) issues CRLs but does not issue a CKL, and (c) may issue cross-certificates to other PAAs.
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [pma](pma.md)
-- [root-registry](root-registry.md)

@@ -1,24 +1,10 @@
 ---
 term: BD
 slug: bd
-manual_locked: false
+redirect_to: becton-dickinson-and-company
 summary: A Blu-ray Disc(BD) hasthe same shape and size as a CD or DVD,but has a higher
   density and gives the option for data to be multi-layered.
-summary_source: NIST CSRC (NIST SP 800-88 Rev. 1)
-aliases: []
-related_terms:
-- digital-video-disc
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-88 Rev. 1)
-  url: https://csrc.nist.gov/glossary/term/bd
+review_status: redirect
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-88 Rev. 1)
-> "A Blu-ray Disc(BD) hasthe same shape and size as a CD or DVD,but has a higher density and gives the option for data to be multi-layered."
-> Link: https://csrc.nist.gov/glossary/term/bd
-
-## Related Terms
-- [digital-video-disc](digital-video-disc.md)
+This term is covered in [Becton, Dickinson and Company (BD)](becton-dickinson-and-company.md).

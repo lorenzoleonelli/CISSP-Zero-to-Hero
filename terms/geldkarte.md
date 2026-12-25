@@ -1,29 +1,23 @@
 ---
 term: GeldKarte
 slug: geldkarte
-manual_locked: false
-summary: 'A smartcard-based, electronic money system that is maintained by the German
+summary: A smartcard-based, electronic money system that is maintained by the German
   banking industry, incorporates cryptography, and can be used to make payments via
-  the Internet. (See: IOTP.)'
-summary_source: IETF RFC 4949 (Other / Non-security term)
+  the Internet.
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- internet-open-trading-protocol-iotp
-- smartcard
 - cryptography
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Other / Non-security term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> "A smartcard-based, electronic money system that is maintained by the German banking industry, incorporates cryptography, and can be used to make payments via the Internet. (See: IOTP.)"
+### IETF RFC 4949 — IETF RFC 4949
+> (O) A smartcard-based, electronic money system that is maintained by the German banking industry, incorporates cryptography, and can be used to make payments via the Internet. (See: IOTP.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [internet-open-trading-protocol-iotp](internet-open-trading-protocol-iotp.md)
-- [smartcard](smartcard.md)
 - [cryptography](cryptography.md)

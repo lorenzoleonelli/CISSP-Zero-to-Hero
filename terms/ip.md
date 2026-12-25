@@ -1,15 +1,16 @@
 ---
 term: IP
 slug: ip
-manual_locked: false
-redirect_to: internet-protocol-ip
-summary: The method or protocol by which data is sent from one computer to another
-  on the Internet.
-summary_source: SANS Glossary
-aliases: []
+summary: IP has 3 meanings.
 related_terms:
+- identity-provider-idp
+- intellectual-property
 - internet-protocol-ip
-review_status: redirect
+review_status: disambiguation
 ---
 
-This term is covered in [Internet Protocol (IP)](internet-protocol-ip.md).
+**IP** can mean:
+
+- [Identity Provider](identity-provider-idp.md): The party in a federation transaction that creates an assertion for the subscriber and transmits the assertion to the RP.
+- [Intellectual Property](intellectual-property.md): Useful artistic, technical, and/or industrial information, knowledge or ideas that convey ownership and control of tangible or virtual usage and/or…
+- [Internet Protocol](internet-protocol-ip.md): Standard protocol for transmission of data from source to destinations in packet-switched communications networks and interconnected systems of such networks.

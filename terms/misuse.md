@@ -1,22 +1,13 @@
 ---
 term: misuse
 slug: misuse
-manual_locked: false
 summary: 'The intentional use (by authorized users) of system resources for other
   than authorized purposes. Example: An authorized system administrator creates an
-  unauthorized account for a friend. (See: misuse detection.) 2.'
+  unauthorized account for a friend.'
 summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- usurpation
-- corruption
-- incapacitation
-- masquerade
-- authorization
-- misuse-detection
-- specialty-area-sa
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -33,12 +24,3 @@ sources:
 > - "Malicious logic": /misuse/ Any hardware, firmware, or software intentionally introduced into a system to perform or control execution of an unauthorized function or service. (See: corruption, incapacitation, main entry for "malicious logic", masquerade.)
 > - "Violation of authorizations": Action by an entity that exceeds the entity's system privileges by executing an unauthorized function. (See: authorization.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [usurpation](usurpation.md)
-- [corruption](corruption.md)
-- [incapacitation](incapacitation.md)
-- [masquerade](masquerade.md)
-- [authorization](authorization.md)
-- [misuse-detection](misuse-detection.md)
-- [specialty-area-sa](specialty-area-sa.md)

@@ -1,15 +1,12 @@
 ---
 term: Adversary-in-the-Middle (AiTM) Attack
 slug: adversary-in-the-middle-aitm-attack
-manual_locked: false
 summary: An AiTM is an attack where the attacker intercepts data from a sender to
   the recipient and then from the recipient back to the send.
 summary_source: Huntress Cybersecurity 101
 aliases: []
-related_terms:
-- attacker
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -17,8 +14,5 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "An AiTM is an attack where the attacker intercepts data from a sender to the recipient and then from the recipient back to the send. AITM enables attackers to not just harvest credentials, but steal live sessions, allowing them to bypass traditional phishing prevention controls such as MFA, EDR, and email content filtering. It was formerly known as a Main-in-the-Middle (MitM) attack."
+> An AiTM is an attack where the attacker intercepts data from a sender to the recipient and then from the recipient back to the send. AITM enables attackers to not just harvest credentials, but steal live sessions, allowing them to bypass traditional phishing prevention controls such as MFA, EDR, and email content filtering. It was formerly known as a Main-in-the-Middle (MitM) attack.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
-
-## Related Terms
-- [attacker](attacker.md)

@@ -1,22 +1,19 @@
 ---
 term: X.509 attribute certificate
 slug: x-509-attribute-certificate
-manual_locked: false
 summary: An attribute certificate in the version 1 (v1) format defined by X.509.
-summary_source: IETF RFC 4949 (Normative / Defined term)
+summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- attribute-certificate
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> An attribute certificate in the version 1 (v1) format defined by X.509. (The v1 designation for an X.509 attribute certificate is disjoint from the v1 designation for an X.509 public-key certificate, and from the v1 designation for an X.509 CRL.)
+### IETF RFC 4949 — IETF RFC 4949
+> (N) An attribute certificate in the version 1 (v1) format defined by X.509. (The v1 designation for an X.509 attribute certificate is disjoint from the v1 designation for an X.509 public-key certificate, and from the v1 designation for an X.509 CRL.)
 >
 > Tutorial: An X.509 attribute certificate has a "subject" field, but the attribute certificate is a separate data structure from that subject's public-key certificate. A subject may have multiple attribute certificates associated with each of its public-key certificates, and an attribute certificate may be issued by a different CA than the one that issued the associated public-key certificate.
 >
@@ -34,12 +31,12 @@ sources:
 >                            an integer assigned by the issuer.
 > 6. attCertValidityPeriod   Validity period; a pair of UTCTime
 >                            values: "not before" and "not after".
+> ```
+>
+> ```text
 > 7. attributes              Sequence of attributes describing the
 >                            subject.
 > 8. issuerUniqueId          Optional, when a DN is not sufficient.
 > 9. extensions              Optional.
 > ```
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [attribute-certificate](attribute-certificate.md)

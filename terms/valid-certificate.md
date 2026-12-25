@@ -1,19 +1,12 @@
 ---
 term: valid certificate
 slug: valid-certificate
-manual_locked: false
-summary: 'A digital certificate that can be validated successfully. (See: validate,
-  verify.) 2. (I) A digital certificate for which the binding of the data items can
-  be trusted.'
+summary: A digital certificate that can be validated successfully.
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- validate
-- verify
 - digital-certificate
-- trusted
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -27,7 +20,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [validate](validate.md)
-- [verify](verify.md)
 - [digital-certificate](digital-certificate.md)
-- [trusted](trusted.md)

@@ -1,7 +1,6 @@
 ---
 term: mobile code technologies
 slug: mobile-code-technologies
-manual_locked: false
 summary: Software technologies that provide the mechanisms for the production and
   use of mobile code (e.g., Java, JavaScript, ActiveX, VBScript).
 summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-18 Rev. 1, NIST SP 800-53
@@ -9,9 +8,7 @@ summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-18 Rev. 1, NIST SP 800-5
 aliases: []
 related_terms:
 - mobile-code
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, NIST SP 800-18 Rev. 1, NIST SP 800-53 Rev. 4)
@@ -22,11 +19,11 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-18 Rev. 1, NIST SP 800-53 Rev. 4)
-> "Software technologies that provide the mechanisms for the production and use of mobile code (e.g., Java, JavaScript, ActiveX, VBScript)."
+> Software technologies that provide the mechanisms for the production and use of mobile code (e.g., Java, JavaScript, ActiveX, VBScript).
 > Link: https://csrc.nist.gov/glossary/term/mobile_code_technologies
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 5)
-> "Software technologies that provide the mechanisms for the production and use of mobile code."
+> Software technologies that provide the mechanisms for the production and use of mobile code.
 > Link: https://csrc.nist.gov/glossary/term/mobile_code_technologies
 
 ## Related Terms

@@ -1,25 +1,18 @@
 ---
-term: designated approving authority (DAA)
+term: designated approving authority
 slug: designated-approving-authority-daa
-manual_locked: false
-summary: /U.S. Government/ Synonym for "accreditor".
-summary_source: IETF RFC 4949 (Other / Non-security term)
+summary: Synonym for "accreditor".
+summary_source: IETF RFC 4949
 aliases:
-- designated approving authority
 - DAA
-related_terms:
-- accreditor
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Other / Non-security term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> "/U.S. Government/ Synonym for "accreditor"."
+### IETF RFC 4949 — IETF RFC 4949
+> (O) /U.S. Government/ Synonym for "accreditor".
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [accreditor](accreditor.md)

@@ -1,7 +1,6 @@
 ---
 term: Trojaning
 slug: trojaning
-manual_locked: false
 summary: Refers to injecting a hidden backdoor or malicious behavior into a system
   - such as malware disguising itself as legitimate software or backdoor attacks embedded
   into machine learning and artificial intelligence models.
@@ -10,10 +9,10 @@ aliases: []
 related_terms:
 - backdoor
 - malware
+- backdoor-attack
 - machine-learning
-- ai
-review_status: sourced_draft
-review_reasons: []
+- artificial-intelligence
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -21,11 +20,12 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "Refers to injecting a hidden backdoor or malicious behavior into a system - such as malware disguising itself as legitimate software or backdoor attacks embedded into machine learning and artificial intelligence models."
+> Refers to injecting a hidden backdoor or malicious behavior into a system - such as malware disguising itself as legitimate software or backdoor attacks embedded into machine learning and artificial intelligence models.
 > Link: https://www.cisa.gov/
 
 ## Related Terms
 - [backdoor](backdoor.md)
 - [malware](malware.md)
+- [backdoor-attack](backdoor-attack.md)
 - [machine-learning](machine-learning.md)
-- [ai](ai.md)
+- [artificial-intelligence](artificial-intelligence.md)

@@ -1,17 +1,12 @@
 ---
 term: Host-Based Firewall
 slug: host-based-firewall
-manual_locked: false
 summary: A software-based firewall installed on a server to monitor and control its
   incoming and outgoing network traffic.
 summary_source: NIST CSRC (NIST SP 800-41 Rev. 1)
 aliases: []
-related_terms:
-- firewall
-- server
-- network-traffic
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-41 Rev. 1)
@@ -19,10 +14,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-41 Rev. 1)
-> "A software-based firewall installed on a server to monitor and control its incoming and outgoing network traffic."
+> A software-based firewall installed on a server to monitor and control its incoming and outgoing network traffic.
 > Link: https://csrc.nist.gov/glossary/term/host_based_firewall
-
-## Related Terms
-- [firewall](firewall.md)
-- [server](server.md)
-- [network-traffic](network-traffic.md)

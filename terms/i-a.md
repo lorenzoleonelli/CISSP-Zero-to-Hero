@@ -1,25 +1,10 @@
 ---
 term: I&A
 slug: i-a
-manual_locked: false
+redirect_to: identification-and-authentication
 summary: The process of establishing the identity of an entity interacting with a
   system.
-summary_source: NIST CSRC (NISTIR 7711)
-aliases:
-- Identification and Authentication
-related_terms:
-- identity
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NISTIR 7711)
-  url: https://csrc.nist.gov/glossary/term/ianda
+review_status: redirect
 ---
 
-### NIST CSRC — NIST CSRC (NISTIR 7711)
-> "The process of establishing the identity of an entity interacting with a system."
-> Link: https://csrc.nist.gov/glossary/term/ianda
-
-## Related Terms
-- [identity](identity.md)
+This term is covered in [Identification and Authentication (I&A)](identification-and-authentication.md).

@@ -1,20 +1,13 @@
 ---
 term: certificate validation
 slug: certificate-validation
-manual_locked: false
-summary: 'An act or process by which a certificate user establishes that the assertions
-  made by a digital certificate can be trusted. (See: valid certificate, validate
-  vs. verify.) 2.'
+summary: An act or process by which a certificate user establishes that the assertions
+  made by a digital certificate can be trusted.
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- valid-certificate
-- certificate-user
 - digital-certificate
-- trusted
-- validate-vs-verify
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -34,8 +27,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [valid-certificate](valid-certificate.md)
-- [certificate-user](certificate-user.md)
 - [digital-certificate](digital-certificate.md)
-- [trusted](trusted.md)
-- [validate-vs-verify](validate-vs-verify.md)

@@ -1,7 +1,6 @@
 ---
 term: Customer and Others in the IoT Product Ecosystem
 slug: customer-and-others-in-the-iot-product-ecosystem
-manual_locked: false
 summary: The person receiving a product or service and third-parties (e.g., other
   IoT product developers, independent researchers, media and consumer organizations)
   who have an interest in the IoT product, its components, data, use, assumptions,
@@ -9,9 +8,8 @@ summary: The person receiving a product or service and third-parties (e.g., othe
 summary_source: NIST CSRC (Cybersecurity Labeling for Consumer IoT Products)
 aliases: []
 related_terms:
-- iot-product
-review_status: sourced_draft
-review_reasons: []
+- internet-of-things-iot
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (Cybersecurity Labeling for Consumer IoT Products)
@@ -19,8 +17,8 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (Cybersecurity Labeling for Consumer IoT Products)
-> "The person receiving a product or service and third-parties (e.g., other IoT product developers, independent researchers, media and consumer organizations) who have an interest in the IoT product, its components, data, use, assumptions, risks, vulnerabilities, assessments, and/or mitigations."
+> The person receiving a product or service and third-parties (e.g., other IoT product developers, independent researchers, media and consumer organizations) who have an interest in the IoT product, its components, data, use, assumptions, risks, vulnerabilities, assessments, and/or mitigations.
 > Link: https://csrc.nist.gov/glossary/term/customer_others_in_iot_product_ecosystem
 
 ## Related Terms
-- [iot-product](iot-product.md)
+- [internet-of-things-iot](internet-of-things-iot.md)

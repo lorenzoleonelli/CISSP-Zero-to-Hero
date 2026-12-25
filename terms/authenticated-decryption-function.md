@@ -1,7 +1,6 @@
 ---
 term: authenticated-decryption function
 slug: authenticated-decryption-function
-manual_locked: false
 summary: A function that decrypts purported ciphertext into corresponding plaintext
   and verifies the authenticity and, therefore, the integrity of the data. The output
   is either the plaintext or an indication that the plaintext is not authentic.
@@ -10,10 +9,7 @@ aliases: []
 related_terms:
 - ciphertext
 - plaintext
-- authenticity
-- integrity
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-38F)
@@ -21,11 +17,9 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-38F)
-> "A function that decrypts purported ciphertext into corresponding plaintext and verifies the authenticity and, therefore, the integrity of the data. The output is either the plaintext or an indication that the plaintext is not authentic."
+> A function that decrypts purported ciphertext into corresponding plaintext and verifies the authenticity and, therefore, the integrity of the data. The output is either the plaintext or an indication that the plaintext is not authentic.
 > Link: https://csrc.nist.gov/glossary/term/authenticated_decryption_function
 
 ## Related Terms
 - [ciphertext](ciphertext.md)
 - [plaintext](plaintext.md)
-- [authenticity](authenticity.md)
-- [integrity](integrity.md)

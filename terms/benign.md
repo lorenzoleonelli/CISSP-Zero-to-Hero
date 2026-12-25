@@ -1,17 +1,12 @@
 ---
 term: benign
 slug: benign
-manual_locked: false
-summary: '/COMSEC/ "Condition of cryptographic data [such] that [the data] cannot
-  be compromised by human access [to the data]." [C4009] 2. (O) /COMPUSEC/ See: secondary
-  definition under "trust".'
+summary: '"Condition of cryptographic data [such] that [the data] cannot be compromised
+  by human access [to the data]." [C4009]'
 summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- administrative-incident-comsec
-- compusec
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -23,7 +18,3 @@ sources:
 >
 > 2. (O) /COMPUSEC/ See: secondary definition under "trust".
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [administrative-incident-comsec](administrative-incident-comsec.md)
-- [compusec](compusec.md)

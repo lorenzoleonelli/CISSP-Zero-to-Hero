@@ -1,23 +1,17 @@
 ---
 term: permanent storage
 slug: permanent-storage
-manual_locked: false
 summary: Non-volatile media that, once written into, can never be completely erased.
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- non-volatile-media
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "Non-volatile media that, once written into, can never be completely erased."
+### IETF RFC 4949 — IETF RFC 4949
+> (I) Non-volatile media that, once written into, can never be completely erased.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [non-volatile-media](non-volatile-media.md)

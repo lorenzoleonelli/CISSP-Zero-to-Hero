@@ -1,32 +1,25 @@
 ---
 term: high-impact system
 slug: high-impact-system
-manual_locked: false
 summary: An information system in which at least one security objective (i.e., confidentiality,
   integrity, or availability) is assigned a FIPS 199 potential impact value of high.
-summary_source: NIST CSRC (CNSSI 4009-2022)
+summary_source: NIST CSRC (FIPS 200, NIST SP 800-18 Rev. 1, NIST SP 800-37 Rev. 1,
+  NIST SP 800-60 Vol. 1 Rev. 1, NIST SP 800-60 Vol. 2 Rev. 1)
 aliases: []
 related_terms:
 - information-system
-- it-security-objective
-- confidentiality
-- integrity
-- availability
-- impact-level
-- federal-information-processing-standards-fips
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2022)
-  url: https://csrc.nist.gov/glossary/term/high_impact_system
 - name: NIST CSRC
   ref: NIST CSRC (FIPS 200, NIST SP 800-18 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP
     800-60 Vol. 1 Rev. 1, NIST SP 800-60 Vol. 2 Rev. 1)
   url: https://csrc.nist.gov/glossary/term/high_impact_system
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-137)
+  ref: NIST CSRC (NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5, NIST SP 800-53B, NIST
+    SP 800-53A Rev. 5)
+  url: https://csrc.nist.gov/glossary/term/high_impact_system
+- name: NIST CSRC
+  ref: NIST CSRC (CNSSI 4009-2022)
   url: https://csrc.nist.gov/glossary/term/high_impact_system
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-53 Rev. 4)
@@ -35,40 +28,34 @@ sources:
   ref: NIST CSRC (CNSSI 4009-2015)
   url: https://csrc.nist.gov/glossary/term/high_impact_system
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5, NIST SP 800-53B, NIST
-    SP 800-53A Rev. 5)
+  ref: NIST CSRC (NIST SP 800-137)
   url: https://csrc.nist.gov/glossary/term/high_impact_system
 ---
 
-### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
-> "An information system in which at least one security objective (i.e., confidentiality, integrity, or availability) is assigned a FIPS 199 potential impact value of high. Note: For National Security Systems, CNSSI No. 1253 assigns one impact value (low, moderate, or high) for each of the three security objectives (confidentiality, integrity, and availability), rather than using the FIPS 200 high water mark across security objectives."
-> Link: https://csrc.nist.gov/glossary/term/high_impact_system
-
 ### NIST CSRC — NIST CSRC (FIPS 200, NIST SP 800-18 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-60 Vol. 1 Rev. 1, NIST SP 800-60 Vol. 2 Rev. 1)
-> "An information system in which at least one security objective (i.e., confidentiality, integrity, or availability) is assigned a FIPS 199 potential impact value of high."
-> Link: https://csrc.nist.gov/glossary/term/high_impact_system
-
-### NIST CSRC — NIST CSRC (NIST SP 800-137)
-> "An information system in which at least one security objective (confidentiality, integrity, or availability) is assigned a FIPS 199 potential impact value of high."
-> Link: https://csrc.nist.gov/glossary/term/high_impact_system
-
-### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
-> "An information system in which at least one security objective (i.e., confidentiality, integrity, or availability) is assigned a FIPS Publication 199 potential impact value of high."
-> Link: https://csrc.nist.gov/glossary/term/high_impact_system
-
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
-> "An information system in which at least one security objective (i.e., confidentiality, integrity, or availability) is assigned a FIPS PUB 199 potential impact value of high. Note: For National Security Systems, CNSSI No. 1253 does not adopt this FIPS PUB 200 high water mark across security objectives."
+> An information system in which at least one security objective (i.e., confidentiality, integrity, or availability) is assigned a FIPS 199 potential impact value of high.
 > Link: https://csrc.nist.gov/glossary/term/high_impact_system
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5, NIST SP 800-53B, NIST SP 800-53A Rev. 5)
-> "A system in which at least one security objective (i.e., confidentiality, integrity, or availability) is assigned a FIPS Publication 199 potential impact value of high."
+> A system in which at least one security objective (i.e., confidentiality, integrity, or availability) is assigned a FIPS Publication 199 potential impact value of high.
+> Link: https://csrc.nist.gov/glossary/term/high_impact_system
+
+### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
+> An information system in which at least one security objective (i.e., confidentiality, integrity, or availability) is assigned a FIPS 199 potential impact value of high. Note: For National Security Systems, CNSSI No. 1253 assigns one impact value (low, moderate, or high) for each of the three security objectives (confidentiality, integrity, and availability), rather than using the FIPS 200 high water mark across security objectives.
+> Link: https://csrc.nist.gov/glossary/term/high_impact_system
+
+### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
+> An information system in which at least one security objective (i.e., confidentiality, integrity, or availability) is assigned a FIPS Publication 199 potential impact value of high.
+> Link: https://csrc.nist.gov/glossary/term/high_impact_system
+
+### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
+> An information system in which at least one security objective (i.e., confidentiality, integrity, or availability) is assigned a FIPS PUB 199 potential impact value of high. 
+> Note: For National Security Systems, CNSSI No. 1253 does not adopt this FIPS PUB 200 high water mark across security objectives.
+> Link: https://csrc.nist.gov/glossary/term/high_impact_system
+
+### NIST CSRC — NIST CSRC (NIST SP 800-137)
+> An information system in which at least one security objective (confidentiality, integrity, or availability) is assigned a FIPS 199 potential impact value of high.
 > Link: https://csrc.nist.gov/glossary/term/high_impact_system
 
 ## Related Terms
 - [information-system](information-system.md)
-- [it-security-objective](it-security-objective.md)
-- [confidentiality](confidentiality.md)
-- [integrity](integrity.md)
-- [availability](availability.md)
-- [impact-level](impact-level.md)
-- [federal-information-processing-standards-fips](federal-information-processing-standards-fips.md)

@@ -1,25 +1,21 @@
 ---
 term: CANEWARE
 slug: caneware
-manual_locked: false
 summary: An end-to-end encryption system for computer data networks that was developed
   by the U.S.
-summary_source: IETF RFC 4949 (Other / Non-security term)
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- blacker
-- internet-protocol-security-ipsec
 - end-to-end-encryption
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Other / Non-security term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> An end-to-end encryption system for computer data networks that was developed by the U.S. DoD in the 1980s to provide host- to-host data confidentiality service for datagrams in OSIRM Layer 3. [Roge] (Compare: BLACKER, IPsec.)
+### IETF RFC 4949 — IETF RFC 4949
+> (O) An end-to-end encryption system for computer data networks that was developed by the U.S. DoD in the 1980s to provide host- to-host data confidentiality service for datagrams in OSIRM Layer 3. [Roge] (Compare: BLACKER, IPsec.)
 >
 > Tutorial: Each user host connects to its own bump-in-the-wire encryption device called a CANEWARE Front End (CFE), through which the host connects to the subnetwork. CANEWARE uses symmetric encryption for CFE-to-CFE traffic, but also uses FIREFLY to establish those session keys. The public-key certificates issued by the FIREFLY system include credentials for mandatory access control. For discretionary access control, the system also includes one or more centralized CANEWARE Control Processors (CCPs) that connect to the subnetwork, maintain a database for discretionary access control authorizations, and communicate those authorizations to assigned sets of CFEs.
 >
@@ -27,6 +23,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [blacker](blacker.md)
-- [internet-protocol-security-ipsec](internet-protocol-security-ipsec.md)
 - [end-to-end-encryption](end-to-end-encryption.md)

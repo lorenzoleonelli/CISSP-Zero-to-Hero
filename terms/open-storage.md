@@ -1,25 +1,23 @@
 ---
 term: open storage
 slug: open-storage
-manual_locked: false
-summary: /U.S. Government/ "Storage of classified information within an accredited
-  facility, but not in General Services Administration approved secure containers,
-  while the facility is unoccupied by authorized personnel." [C4009]
-summary_source: IETF RFC 4949 (Normative / Defined term)
+summary: '"Storage of classified information within an accredited facility, but not
+  in General Services Administration approved secure containers, while the facility
+  is unoccupied by authorized personnel." [C4009]'
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- classified
-review_status: sourced_draft
-review_reasons: []
+- container
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "/U.S. Government/ "Storage of classified information within an accredited facility, but not in General Services Administration approved secure containers, while the facility is unoccupied by authorized personnel." [C4009]"
+### IETF RFC 4949 — IETF RFC 4949
+> (N) /U.S. Government/ "Storage of classified information within an accredited facility, but not in General Services Administration approved secure containers, while the facility is unoccupied by authorized personnel." [C4009]
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [classified](classified.md)
+- [container](container.md)

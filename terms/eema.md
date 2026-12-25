@@ -1,14 +1,11 @@
 ---
 term: EEMA
 slug: eema
-manual_locked: false
 summary: www.eema.org (pka European Electronic Messaging Association)
 summary_source: NIST CSRC (NISTIR 7427)
 aliases: []
-related_terms:
-- association
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 7427)
@@ -16,8 +13,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 7427)
-> "www.eema.org (pka European Electronic Messaging Association)"
+> www.eema.org (pka European Electronic Messaging Association)
 > Link: https://csrc.nist.gov/glossary/term/eema
-
-## Related Terms
-- [association](association.md)

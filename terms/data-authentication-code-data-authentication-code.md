@@ -1,21 +1,15 @@
 ---
 term: Data Authentication Code, data authentication code
 slug: data-authentication-code-data-authentication-code
-manual_locked: false
-summary: '/capitalized/ A specific U.S. Government standard [FP113] for a checksum
-  that is computed by the Data Authentication Algorithm. Usage: a.k.a. Message Authentication
-  Code [A9009].) (See: DAC.) 2. (D) /not capitalized/ Synonym for some kind of "checksum".'
+summary: 'A specific U.S. Government standard [FP113] for a checksum that is computed
+  by the Data Authentication Algorithm. Usage: a.k.a. Message Authentication Code
+  [A9009].)'
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- discretionary-access-control-dac
-- authentication-code
 - checksum
-- authentication
-- algorithm
-- mandatory-access-control-mac
-review_status: sourced_draft
-review_reasons: []
+- message-authentication
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -31,9 +25,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [discretionary-access-control-dac](discretionary-access-control-dac.md)
-- [authentication-code](authentication-code.md)
 - [checksum](checksum.md)
-- [authentication](authentication.md)
-- [algorithm](algorithm.md)
-- [mandatory-access-control-mac](mandatory-access-control-mac.md)
+- [message-authentication](message-authentication.md)

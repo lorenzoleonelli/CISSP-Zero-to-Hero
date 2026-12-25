@@ -1,15 +1,12 @@
 ---
 term: Benchmark
 slug: benchmark
-manual_locked: false
 summary: The root node of an XCCDF benchmark document; may also be the root node of
   an XCCDF results document (the results of evaluating the XCCDF benchmark document).
 summary_source: NIST CSRC (NISTIR 7275 Rev. 4)
 aliases: []
-related_terms:
-- extensible-configuration-checklist-description-format-xccdf
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 7275 Rev. 4)
@@ -17,8 +14,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 7275 Rev. 4)
-> "The root node of an XCCDF benchmark document; may also be the root node of an XCCDF results document (the results of evaluating the XCCDF benchmark document)."
+> The root node of an XCCDF benchmark document; may also be the root node of an XCCDF results document (the results of evaluating the XCCDF benchmark document).
 > Link: https://csrc.nist.gov/glossary/term/benchmark
-
-## Related Terms
-- [extensible-configuration-checklist-description-format-xccdf](extensible-configuration-checklist-description-format-xccdf.md)

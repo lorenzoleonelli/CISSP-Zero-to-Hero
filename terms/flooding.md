@@ -1,26 +1,13 @@
 ---
-term: Flooding
+term: flooding
 slug: flooding
-manual_locked: false
-summary: An attack that attempts to cause a failure in (especially, in the security
-  of) a computer system or other data processing entity by providing more input than
-  the entity can process properly.
-summary_source: SANS Glossary
+summary: An attack that attempts to cause a failure in a system by providing more
+  input than the system can process properly.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
-related_terms:
-- fairness
-- jamming
-- denial-of-service
-- failure
-- computer-system
-- data-processing
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
-- name: SANS
-  ref: SANS Glossary
-  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
   url: https://csrc.nist.gov/glossary/term/flooding
@@ -30,18 +17,17 @@ sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-### SANS — SANS Glossary
-> "An attack that attempts to cause a failure in (especially, in the security of) a computer system or other data processing entity by providing more input than the entity can process properly."
-> Link: https://www.sans.org/security-resources/glossary-of-terms
-
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "An attack that attempts to cause a failure in a system by providing more input than the system can process properly."
+> An attack that attempts to cause a failure in a system by providing more input than the system can process properly.
 > Link: https://csrc.nist.gov/glossary/term/flooding
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-48 Rev. 1)
-> "An attack in which an attacker sends large numbers of wireless messages at a high rate to prevent the wireless network from processing legitimate traffic."
+> An attack in which an attacker sends large numbers of wireless messages at a high rate to prevent the wireless network from processing legitimate traffic.
 > Link: https://csrc.nist.gov/glossary/term/flooding
 
 ### IETF RFC 4949 — IETF RFC 4949
@@ -52,10 +38,6 @@ sources:
 > 2. (I) The process of delivering data or control messages to every node of a network. (RFC 3753)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
-## Related Terms
-- [fairness](fairness.md)
-- [jamming](jamming.md)
-- [denial-of-service](denial-of-service.md)
-- [failure](failure.md)
-- [computer-system](computer-system.md)
-- [data-processing](data-processing.md)
+### SANS — SANS Glossary
+> An attack that attempts to cause a failure in (especially, in the security of) a computer system or other data processing entity by providing more input than the entity can process properly.
+> Link: https://www.sans.org/security-resources/glossary-of-terms

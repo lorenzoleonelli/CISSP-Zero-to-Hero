@@ -1,30 +1,23 @@
 ---
 term: stream integrity service
 slug: stream-integrity-service
-manual_locked: false
-summary: 'A data integrity service that preserves integrity for a sequence of data
+summary: A data integrity service that preserves integrity for a sequence of data
   packets, including both (a) bit-by-bit datagram integrity of each individual packet
   in the set and (b) packet-by- packet sequential integrity of the set as a whole.
-  (See: data integrity.'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
 - data-integrity
-- datagram-integrity-service
-- data-integrity-service
-- integrity
 - datagram
-- packet
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> A data integrity service that preserves integrity for a sequence of data packets, including both (a) bit-by-bit datagram integrity of each individual packet in the set and (b) packet-by- packet sequential integrity of the set as a whole. (See: data integrity. Compare: datagram integrity service.)
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A data integrity service that preserves integrity for a sequence of data packets, including both (a) bit-by-bit datagram integrity of each individual packet in the set and (b) packet-by- packet sequential integrity of the set as a whole. (See: data integrity. Compare: datagram integrity service.)
 >
 > Tutorial: Some internetwork applications need only datagram integrity, but others require that an entire stream of packets be protected against insertion, reordering, deletion, and delay:
 > - "Insertion": The destination receives an additional packet that was not sent by the source.
@@ -35,8 +28,4 @@ sources:
 
 ## Related Terms
 - [data-integrity](data-integrity.md)
-- [datagram-integrity-service](datagram-integrity-service.md)
-- [data-integrity-service](data-integrity-service.md)
-- [integrity](integrity.md)
 - [datagram](datagram.md)
-- [packet](packet.md)

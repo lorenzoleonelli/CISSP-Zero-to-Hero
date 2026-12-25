@@ -1,7 +1,6 @@
 ---
 term: Backdoored
 slug: backdoored
-manual_locked: false
 summary: Backdoored describes a system, device, or software compromised by a hidden
   mechanism that bypasses normal security, granting unauthorized access. These vulnerabilities
   can be implanted in software, hardware, or AI models to enable remote control, surveillance,
@@ -10,10 +9,9 @@ summary_source: CISA Glossary
 aliases: []
 related_terms:
 - unauthorized-access
-- hardware
+- artificial-intelligence
 - data-theft
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -21,10 +19,10 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "Backdoored describes a system, device, or software compromised by a hidden mechanism that bypasses normal security, granting unauthorized access. These vulnerabilities can be implanted in software, hardware, or AI models to enable remote control, surveillance, or data theft. It also refers to dishonest methods, or game strategies."
+> Backdoored describes a system, device, or software compromised by a hidden mechanism that bypasses normal security, granting unauthorized access. These vulnerabilities can be implanted in software, hardware, or AI models to enable remote control, surveillance, or data theft. It also refers to dishonest methods, or game strategies.
 > Link: https://www.cisa.gov/
 
 ## Related Terms
 - [unauthorized-access](unauthorized-access.md)
-- [hardware](hardware.md)
+- [artificial-intelligence](artificial-intelligence.md)
 - [data-theft](data-theft.md)

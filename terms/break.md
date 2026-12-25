@@ -1,37 +1,28 @@
 ---
 term: break
 slug: break
-manual_locked: false
-summary: /cryptography/ To successfully perform cryptanalysis and thus succeed in
-  decrypting data or performing some other cryptographic function, without initially
-  having knowledge of the key that the function requires.
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary: 'To successfully perform cryptanalysis and thus succeed in decrypting data
+  or performing some other cryptographic function, without initially having knowledge
+  of the key that the function requires. Usage: This term applies to encrypted data
+  or, more generally, to a cryptographic algorithm or cryptographic system.'
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- penetrate
-- strength
-- work-factor
-- cryptography
 - cryptanalysis
-- cryptographic-function
-review_status: sourced_draft
-review_reasons: []
+- cryptographic-algorithm
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> /cryptography/ To successfully perform cryptanalysis and thus succeed in decrypting data or performing some other cryptographic function, without initially having knowledge of the key that the function requires. (See: penetrate, strength, work factor.)
+### IETF RFC 4949 — IETF RFC 4949
+> (I) /cryptography/ To successfully perform cryptanalysis and thus succeed in decrypting data or performing some other cryptographic function, without initially having knowledge of the key that the function requires. (See: penetrate, strength, work factor.)
 >
 > Usage: This term applies to encrypted data or, more generally, to a cryptographic algorithm or cryptographic system. Also, while the most common use is to refer to completely breaking an algorithm, the term is also used when a method is found that substantially reduces the work factor.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [penetrate](penetrate.md)
-- [strength](strength.md)
-- [work-factor](work-factor.md)
-- [cryptography](cryptography.md)
 - [cryptanalysis](cryptanalysis.md)
-- [cryptographic-function](cryptographic-function.md)
+- [cryptographic-algorithm](cryptographic-algorithm.md)

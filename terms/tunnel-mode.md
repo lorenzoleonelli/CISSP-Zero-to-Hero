@@ -1,18 +1,11 @@
 ---
 term: Tunnel Mode
 slug: tunnel-mode
-manual_locked: false
 summary: IPsec mode that creates a new IP header for each protected packet.
 summary_source: NIST CSRC (NIST SP 800-77)
 aliases: []
-related_terms:
-- tunnel
-- transport-mode
-- header
-- packet
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-77)
@@ -21,26 +14,20 @@ sources:
   ref: NIST CSRC (NIST SP 800-77 Rev. 1)
   url: https://csrc.nist.gov/glossary/term/tunnel_mode
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-77)
-> "IPsec mode that creates a new IP header for each protected packet."
+> IPsec mode that creates a new IP header for each protected packet.
 > Link: https://csrc.nist.gov/glossary/term/tunnel_mode
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-77 Rev. 1)
-> "An IPsec mode that creates an additional outer IP header for each protected packet."
+> An IPsec mode that creates an additional outer IP header for each protected packet.
 > Link: https://csrc.nist.gov/glossary/term/tunnel_mode
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> One of two ways to apply the IPsec protocols (AH and ESP) to protect data packets; in this mode, the IPsec protocol encapsulates (i.e., the protection applies to) IP packets, rather than the packets of higher-layer protocols. (See: tunnel. Compare: transport mode.)
+### IETF RFC 4949 — IETF RFC 4949
+> (I) One of two ways to apply the IPsec protocols (AH and ESP) to protect data packets; in this mode, the IPsec protocol encapsulates (i.e., the protection applies to) IP packets, rather than the packets of higher-layer protocols. (See: tunnel. Compare: transport mode.)
 >
 > Tutorial: Each end of a tunnel-mode security association may be either a host or a security gateway. Whenever either end of an IPsec security association is a security gateway, the association is required to be in tunnel mode.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [tunnel](tunnel.md)
-- [transport-mode](transport-mode.md)
-- [header](header.md)
-- [packet](packet.md)

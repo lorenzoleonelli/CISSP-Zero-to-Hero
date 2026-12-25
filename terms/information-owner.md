@@ -1,7 +1,6 @@
 ---
 term: information owner
 slug: information-owner
-manual_locked: false
 summary: Official with statutory or operational authority for specified information
   and responsibility for establishing the controls for its generation, collection,
   processing, dissemination, and disposal.
@@ -11,9 +10,7 @@ summary_source: NIST CSRC (FIPS 200, NIST SP 800-137, NIST SP 800-18 Rev. 1, NIS
   Rev. 5, NIST SP 800-53A Rev. 5)
 aliases: []
 related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (FIPS 200, NIST SP 800-137, NIST SP 800-18 Rev. 1, NIST SP 800-37
@@ -30,13 +27,14 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (FIPS 200, NIST SP 800-137, NIST SP 800-18 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4, NIST SP 800-60 Vol. 1 Rev. 1, NIST SP 800-60 Vol. 2 Rev. 1, NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5)
-> "Official with statutory or operational authority for specified information and responsibility for establishing the controls for its generation, collection, processing, dissemination, and disposal."
+> Official with statutory or operational authority for specified information and responsibility for establishing the controls for its generation, collection, processing, dissemination, and disposal.
 > Link: https://csrc.nist.gov/glossary/term/information_owner
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-30 Rev. 1, NIST SP 800-39)
-> "Official with statutory or operational authority for specified information and responsibility for establishing the controls for its generation, classification, collection, processing, dissemination, and disposal."
+> Official with statutory or operational authority for specified information and responsibility for establishing the controls for its generation, classification, collection, processing, dissemination, and disposal.
 > Link: https://csrc.nist.gov/glossary/term/information_owner
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
-> "Official with statutory or operational authority for specified information and responsibility for establishing the controls for its generation, classification, collection, processing, dissemination, and disposal. See information steward. Note: Information steward is a related term, but it is not identical to information owner."
+> Official with statutory or operational authority for specified information and responsibility for establishing the controls for its generation, classification, collection, processing, dissemination, and disposal. See information steward. 
+> Note: Information steward is a related term, but it is not identical to information owner.
 > Link: https://csrc.nist.gov/glossary/term/information_owner

@@ -1,16 +1,13 @@
 ---
 term: Open Checklist Interactive Language (OCIL)
 slug: open-checklist-interactive-language-ocil
-manual_locked: false
 summary: SCAP language for expressing security checks that cannot be evaluated without
   some human interaction or feedback.
 summary_source: NIST CSRC (NIST SP 800-128)
 aliases:
-- Open Checklist Interactive Language
 - OCIL
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-128)
@@ -18,5 +15,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-128)
-> "SCAP language for expressing security checks that cannot be evaluated without some human interaction or feedback."
+> SCAP language for expressing security checks that cannot be evaluated without some human interaction or feedback.
 > Link: https://csrc.nist.gov/glossary/term/open_checklist_interactive_language

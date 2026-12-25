@@ -1,29 +1,18 @@
 ---
 term: audit service
 slug: audit-service
-manual_locked: false
-summary: 'A security service that records information needed to establish accountability
-  for system events and for the actions of system entities that cause them. (See:
-  security audit.)'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary: A security service that records information needed to establish accountability
+  for system events and for the actions of system entities that cause them.
+summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- security-audit
-- security-service
-- accountability
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "A security service that records information needed to establish accountability for system events and for the actions of system entities that cause them. (See: security audit.)"
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A security service that records information needed to establish accountability for system events and for the actions of system entities that cause them. (See: security audit.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [security-audit](security-audit.md)
-- [security-service](security-service.md)
-- [accountability](accountability.md)

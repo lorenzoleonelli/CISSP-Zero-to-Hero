@@ -1,40 +1,19 @@
 ---
-term: Asymmetric Cryptography
+term: asymmetric cryptography
 slug: asymmetric-cryptography
-manual_locked: false
-summary: Public-key cryptography; A modern branch of cryptography in which the algorithms
-  employ a pair of keys (a public key and a private key) and use a different component
-  of the pair for different steps of the algorithm.
-summary_source: SANS Glossary
-aliases:
-- public key cryptography (PKC)
+summary: Cryptography that uses two separate keys to exchange data — one to encrypt
+  or digitally sign the data and one to decrypt the data or verify the digital signature.
+  Also known as public-key cryptography.
+summary_source: NIST CSRC (FIPS 204)
+aliases: []
 related_terms:
-- public-key-cryptography-pkc
-- seal
-- key-pair
-- symmetric-cryptography
 - cryptography
-- public-key
-- private-key
-- algorithm
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- digital-signature
+- public-key-cryptography
+review_status: sourced
 sources:
-- name: SANS
-  ref: SANS Glossary
-  url: https://www.sans.org/security-resources/glossary-of-terms
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 - name: NIST CSRC
   ref: NIST CSRC (FIPS 204)
-  url: https://csrc.nist.gov/glossary/term/asymmetric_cryptography
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-  url: https://csrc.nist.gov/glossary/term/asymmetric_cryptography
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2015)
   url: https://csrc.nist.gov/glossary/term/asymmetric_cryptography
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-77)
@@ -42,41 +21,35 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-77 Rev. 1)
   url: https://csrc.nist.gov/glossary/term/asymmetric_cryptography
+- name: CISA
+  ref: CISA Glossary
+  url: https://www.cisa.gov/
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-### SANS — SANS Glossary
-> "Public-key cryptography; A modern branch of cryptography in which the algorithms employ a pair of keys (a public key and a private key) and use a different component of the pair for different steps of the algorithm."
-> Link: https://www.sans.org/security-resources/glossary-of-terms
-
-### CISA — CISA Glossary
-> "Asymmetric encryption (public-key cryptography) uses a pair of keys - a public key for encryption and a private key for decryption - to secure data exchange, enabling confidential communication without pre-sharing keys"
-> Link: https://www.cisa.gov/
-
 ### NIST CSRC — NIST CSRC (FIPS 204)
-> "Cryptography that uses two separate keys to exchange data — one to encrypt or digitally sign the data and one to decrypt the data or verify the digital signature. Also known as public-key cryptography."
-> Link: https://csrc.nist.gov/glossary/term/asymmetric_cryptography
-
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "Encryption system that uses a public-private key pair for encryption and/or digital signature."
-> Link: https://csrc.nist.gov/glossary/term/asymmetric_cryptography
-
-### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
-> "See public key cryptography (PKC)."
+> Cryptography that uses two separate keys to exchange data — one to encrypt or digitally sign the data and one to decrypt the data or verify the digital signature. Also known as public-key cryptography.
 > Link: https://csrc.nist.gov/glossary/term/asymmetric_cryptography
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-77)
-> "Cryptography that uses separate keys for encryption and decryption; also known as public key cryptography."
+> Cryptography that uses separate keys for encryption and decryption; also known as public key cryptography.
 > Link: https://csrc.nist.gov/glossary/term/asymmetric_cryptography
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-77 Rev. 1)
-> "Cryptography that uses two separate keys to exchange data, one to encrypt or digitally sign the data and one for decrypting the data or verifying the digital signature. Also known as public key cryptography."
+> Cryptography that uses two separate keys to exchange data, one to encrypt or digitally sign the data and one for decrypting the data or verifying the digital signature. Also known as public key cryptography.
 > Link: https://csrc.nist.gov/glossary/term/asymmetric_cryptography
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> A modern branch of cryptography (popularly known as "public- key cryptography") in which the algorithms use a pair of keys (a public key and a private key) and use a different component of the pair for each of two counterpart cryptographic operations (e.g.,
+### CISA — CISA Glossary
+> Asymmetric encryption (public-key cryptography) uses a pair of keys - a public key for encryption and a private key for decryption - to secure data exchange, enabling confidential communication without pre-sharing keys
+> Link: https://www.cisa.gov/
+
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A modern branch of cryptography (popularly known as "public- key cryptography") in which the algorithms use a pair of keys (a public key and a private key) and use a different component of the pair for each of two counterpart cryptographic operations (e.g.,
 >
 > encryption and decryption, or signature creation and signature verification). (See: key pair, symmetric cryptography.)
 >
@@ -88,12 +61,11 @@ sources:
 > - In an asymmetric key-agreement algorithm (e.g., "Diffie- Hellman-Merkle"), Alice and Bob each send their own public key to the other party. Then each uses their own private key and the other's public key to compute the new key value.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
+### SANS — SANS Glossary
+> Public-key cryptography; A modern branch of cryptography in which the algorithms employ a pair of keys (a public key and a private key) and use a different component of the pair for different steps of the algorithm.
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ## Related Terms
-- [public-key-cryptography-pkc](public-key-cryptography-pkc.md)
-- [seal](seal.md)
-- [key-pair](key-pair.md)
-- [symmetric-cryptography](symmetric-cryptography.md)
 - [cryptography](cryptography.md)
-- [public-key](public-key.md)
-- [private-key](private-key.md)
-- [algorithm](algorithm.md)
+- [digital-signature](digital-signature.md)
+- [public-key-cryptography](public-key-cryptography.md)

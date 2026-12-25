@@ -1,36 +1,28 @@
 ---
 term: Internet Layer
 slug: internet-layer
-manual_locked: false
-summary: 'The set of network communication protocols that are specified by the IETF,
-  and approved as Internet Standards by the IESG, within the oversight of the IAB.
-  (See: OSIRM Security Architecture.'
-summary_source: 'via Internet Protocol Suite (IPS): IETF RFC 4949 (Informational /
-  Cross-reference)'
+summary: The TCP/IP layer that addresses and routes packets between networks using
+  IP; ICMP also operates here. It corresponds to the OSI network layer.
+summary_source: theinfosecvault
 aliases: []
 related_terms:
-- internet-protocol-suite-ips
-- osirm-security-architecture
-- internet-engineering-task-force-ietf
-- iesg
-- iab
-- open-systems-interconnection-osi-reference-model-osirm
-review_status: sourced_draft
-review_reasons: []
+- transmission-control-protocol-internet-protocol-tcp-ip
+- internet-control-message-protocol-icmp
+- open-systems-interconnection-osi
+- network-layer
+review_status: verified
 sources:
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: Personal
+  ref: theinfosecvault
+  url: https://theinfosecvault.com
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "See: Internet Protocol Suite."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
+### Personal — theinfosecvault
+> The TCP/IP layer that addresses and routes packets between networks using IP; ICMP also operates here. It corresponds to the OSI network layer.
+> Link: https://theinfosecvault.com
 
 ## Related Terms
-- [internet-protocol-suite-ips](internet-protocol-suite-ips.md)
-- [osirm-security-architecture](osirm-security-architecture.md)
-- [internet-engineering-task-force-ietf](internet-engineering-task-force-ietf.md)
-- [iesg](iesg.md)
-- [iab](iab.md)
-- [open-systems-interconnection-osi-reference-model-osirm](open-systems-interconnection-osi-reference-model-osirm.md)
+- [transmission-control-protocol-internet-protocol-tcp-ip](transmission-control-protocol-internet-protocol-tcp-ip.md)
+- [internet-control-message-protocol-icmp](internet-control-message-protocol-icmp.md)
+- [open-systems-interconnection-osi](open-systems-interconnection-osi.md)
+- [network-layer](network-layer.md)

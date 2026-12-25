@@ -1,16 +1,13 @@
 ---
 term: Examination
 slug: examination
-manual_locked: false
 summary: A technical review that makes the evidence visible and suitable for analysis;
   as well as tests performed on the evidence to determine the presence or absence
   of specific data.
 summary_source: NIST CSRC (NIST SP 800-101 Rev. 1)
 aliases: []
 related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-101 Rev. 1)
@@ -24,13 +21,13 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1)
-> "A technical review that makes the evidence visible and suitable for analysis; as well as tests performed on the evidence to determine the presence or absence of specific data."
+> A technical review that makes the evidence visible and suitable for analysis; as well as tests performed on the evidence to determine the presence or absence of specific data.
 > Link: https://csrc.nist.gov/glossary/term/examination
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-72)
-> "A technical review that makes the evidence visible and suitable for analysis; tests performed on the evidence to determine the presence or absence of specific data."
+> A technical review that makes the evidence visible and suitable for analysis; tests performed on the evidence to determine the presence or absence of specific data.
 > Link: https://csrc.nist.gov/glossary/term/examination
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
-> "The second phase of the computer and network forensics process, which involves forensically processing large amounts of collected data using a combination of automated and manual methods to assess and extract data of particular interest, while preserving the integrity of the data."
+> The second phase of the computer and network forensics process, which involves forensically processing large amounts of collected data using a combination of automated and manual methods to assess and extract data of particular interest, while preserving the integrity of the data.
 > Link: https://csrc.nist.gov/glossary/term/examination

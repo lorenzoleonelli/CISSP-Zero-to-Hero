@@ -1,31 +1,17 @@
 ---
 term: Privacy Event
 slug: privacy-event
-manual_locked: false
 summary: The occurrence or potential occurrence of problematic data actions.
 summary_source: NIST CSRC (NIST SP 800-50r1)
 aliases: []
-related_terms:
-- data-actions
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-50r1)
   url: https://csrc.nist.gov/glossary/term/privacy_event
-- name: NIST CSRC
-  ref: NIST CSRC (NIST Privacy Framework Version 1.0)
-  url: https://csrc.nist.gov/glossary/term/privacy_event
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-50r1)
-> "The occurrence or potential occurrence of problematic data actions."
+> The occurrence or potential occurrence of problematic data actions.
 > Link: https://csrc.nist.gov/glossary/term/privacy_event
-
-### NIST CSRC — NIST CSRC (NIST Privacy Framework Version 1.0)
-> "The occurrence or potential occurrence of problematic data actions."
-> Link: https://csrc.nist.gov/glossary/term/privacy_event
-
-## Related Terms
-- [data-actions](data-actions.md)

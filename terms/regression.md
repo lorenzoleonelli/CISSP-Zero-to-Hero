@@ -1,15 +1,12 @@
 ---
 term: regression
 slug: regression
-manual_locked: false
 summary: A statistical technique used to predict the value of a variable based on
   the relationship between explanatory variables.
 summary_source: NIST CSRC (NIST SP 800-55v1)
 aliases: []
 related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-55v1)
@@ -20,9 +17,9 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-55v1)
-> "A statistical technique used to predict the value of a variable based on the relationship between explanatory variables."
+> A statistical technique used to predict the value of a variable based on the relationship between explanatory variables.
 > Link: https://csrc.nist.gov/glossary/term/regression
 
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
-> "A type of supervised machine learning model that is trained on data, including numerical labels (i.e., response variables). Types of regression algorithms include linear regression, polynomial regression, and various non-linear regression meth­ods."
+> A type of supervised machine learning model that is trained on data, including numerical labels (i.e., response variables). Types of regression algorithms include linear regression, polynomial regression, and various non-linear regression meth­ods.
 > Link: https://csrc.nist.gov/glossary/term/regression

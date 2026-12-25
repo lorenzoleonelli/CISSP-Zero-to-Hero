@@ -1,7 +1,6 @@
 ---
 term: Elevation Control in Endpoint Management
 slug: elevation-control-in-endpoint-management
-manual_locked: false
 summary: Elevation control is a cybersecurity practice that manages and restricts
   when users can access elevated privileges (like administrator rights) on computer
   systems.
@@ -9,10 +8,7 @@ summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - elevation-control
-- cybersecurity
-- administrator
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -20,10 +16,8 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "Elevation control is a cybersecurity practice that manages and restricts when users can access elevated privileges (like administrator rights) on computer systems. Rather than giving users permanent admin access, elevation control grants these higher-level permissions only when specific, approved applications need them."
+> Elevation control is a cybersecurity practice that manages and restricts when users can access elevated privileges (like administrator rights) on computer systems. Rather than giving users permanent admin access, elevation control grants these higher-level permissions only when specific, approved applications need them.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
 - [elevation-control](elevation-control.md)
-- [cybersecurity](cybersecurity.md)
-- [administrator](administrator.md)

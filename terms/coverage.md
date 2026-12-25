@@ -1,42 +1,28 @@
 ---
 term: coverage
 slug: coverage
-manual_locked: false
-summary: The surface area or space volume in which the signals are adequate to permit
-  the user to determine a position to a specified level of accuracy. Coverage is influenced
-  by system geometry, signal power levels, receiver sensitivity, atmospheric noise
-  conditions, and other factors that affect signal availability.
-summary_source: NIST CSRC (NIST IR 8323r1)
+summary: An attribute associated with an assessment method that addresses the scope
+  or breadth of the assessment objects included in the assessment (e.g., types of
+  objects to be assessed and the number of objects to be assessed by type).
+summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-137, NIST SP 800-53A Rev.
+  4, NIST SP 800-53A Rev. 5)
 aliases: []
-related_terms:
-- availability
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST IR 8323r1)
-  url: https://csrc.nist.gov/glossary/term/coverage
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, NIST SP 800-137, NIST SP 800-53A Rev. 4, NIST SP
     800-53A Rev. 5)
   url: https://csrc.nist.gov/glossary/term/coverage
 - name: NIST CSRC
-  ref: NIST CSRC (NISTIR 8323)
+  ref: NIST CSRC (NIST IR 8323r1)
   url: https://csrc.nist.gov/glossary/term/coverage
 ---
 
-### NIST CSRC — NIST CSRC (NIST IR 8323r1)
-> "The surface area or space volume in which the signals are adequate to permit the user to determine a position to a specified level of accuracy. Coverage is influenced by system geometry, signal power levels, receiver sensitivity, atmospheric noise conditions, and other factors that affect signal availability."
-> Link: https://csrc.nist.gov/glossary/term/coverage
-
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-137, NIST SP 800-53A Rev. 4, NIST SP 800-53A Rev. 5)
-> "An attribute associated with an assessment method that addresses the scope or breadth of the assessment objects included in the assessment (e.g., types of objects to be assessed and the number of objects to be assessed by type). The values for the coverage attribute, hierarchically from less coverage to more coverage, are basic, focused, and comprehensive."
+> An attribute associated with an assessment method that addresses the scope or breadth of the assessment objects included in the assessment (e.g., types of objects to be assessed and the number of objects to be assessed by type). The values for the coverage attribute, hierarchically from less coverage to more coverage, are basic, focused, and comprehensive.
 > Link: https://csrc.nist.gov/glossary/term/coverage
 
-### NIST CSRC — NIST CSRC (NISTIR 8323)
-> "The surface area or space volume in which the signals are adequate to permit the user to determine a position to a specified level of accuracy. Coverage is influenced by system geometry, signal power levels, receiver sensitivity, atmospheric noise conditions, and other factors that affect signal availability."
+### NIST CSRC — NIST CSRC (NIST IR 8323r1)
+> The surface area or space volume in which the signals are adequate to permit the user to determine a position to a specified level of accuracy. Coverage is influenced by system geometry, signal power levels, receiver sensitivity, atmospheric noise conditions, and other factors that affect signal availability.
 > Link: https://csrc.nist.gov/glossary/term/coverage
-
-## Related Terms
-- [availability](availability.md)

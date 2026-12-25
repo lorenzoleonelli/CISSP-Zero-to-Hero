@@ -1,16 +1,13 @@
 ---
 term: telemetry
 slug: telemetry
-manual_locked: false
 summary: The science of measuring a quantity or quantities, transmitting the results
   to a distant station, and interpreting, indicating, and/or recording the quantities
   measured.
 summary_source: NIST CSRC (NIST IR 8270)
 aliases: []
 related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST IR 8270)
@@ -21,9 +18,9 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST IR 8270)
-> "The science of measuring a quantity or quantities, transmitting the results to a distant station, and interpreting, indicating, and/or recording the quantities measured."
+> The science of measuring a quantity or quantities, transmitting the results to a distant station, and interpreting, indicating, and/or recording the quantities measured.
 > Link: https://csrc.nist.gov/glossary/term/telemetry
 
 ### Huntress — Huntress Cybersecurity 101
-> "In cybersecurity, telemetry is the lifeblood of all threat detection. It’s the continuous, raw data stream of everything happening across your digital systems—your endpoints, networks, and cloud applications."
+> In cybersecurity, telemetry is the lifeblood of all threat detection. It’s the continuous, raw data stream of everything happening across your digital systems—your endpoints, networks, and cloud applications.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101

@@ -1,16 +1,12 @@
 ---
 term: event‐level privacy
 slug: event-level-privacy
-manual_locked: false
 summary: A unit of privacy that defines neighboring databases as those that differ
   in one event, for example, a single transaction, or a single row.
 summary_source: NIST CSRC (NIST SP 800-226)
 aliases: []
-related_terms:
-- unit-of-privacy
-- transaction
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-226)
@@ -18,9 +14,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-226)
-> "A unit of privacy that defines neighboring databases as those that differ in one event, for example, a single transaction, or a single row."
+> A unit of privacy that defines neighboring databases as those that differ in one event, for example, a single transaction, or a single row.
 > Link: https://csrc.nist.gov/glossary/term/event_level_privacy
-
-## Related Terms
-- [unit-of-privacy](unit-of-privacy.md)
-- [transaction](transaction.md)

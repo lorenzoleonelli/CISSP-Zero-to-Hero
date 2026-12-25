@@ -1,19 +1,14 @@
 ---
-term: JSON Web Token
+term: JSON Web Token (JWT)
 slug: json-web-token
-manual_locked: false
 summary: A data exchange format made of a header, payload, and signature where the
   header and the payload take the form of JSON objects. They are encoded and concatenated
   with the aggregate being signed to generate a signature.
 summary_source: NIST CSRC (NISTIR 8301)
 aliases:
 - JWT
-related_terms:
-- header
-- payload
-- signature
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8301)
@@ -21,10 +16,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 8301)
-> "A data exchange format made of a header, payload, and signature where the header and the payload take the form of JSON objects. They are encoded and concatenated with the aggregate being signed to generate a signature."
+> A data exchange format made of a header, payload, and signature where the header and the payload take the form of JSON objects. They are encoded and concatenated with the aggregate being signed to generate a signature.
 > Link: https://csrc.nist.gov/glossary/term/json_web_token
-
-## Related Terms
-- [header](header.md)
-- [payload](payload.md)
-- [signature](signature.md)

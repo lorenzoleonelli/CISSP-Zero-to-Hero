@@ -1,28 +1,12 @@
 ---
 term: Hash Functions
 slug: hash-functions
-manual_locked: false
-summary: (cryptographic) hash functions are used to generate a one way "check sum"
-  for a larger text, which is not trivially reversed. The result of this hash function
-  can be used to validate if a larger file has been altered, without having to compare
-  the larger files to each other.
-summary_source: SANS Glossary
-aliases: []
-related_terms:
-- cryptographic-hash-function
-- validate
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: SANS
-  ref: SANS Glossary
-  url: https://www.sans.org/security-resources/glossary-of-terms
+redirect_to: hash-function
+summary: <p>A function that maps a bit string of arbitrary length to a fixed-length
+  bit string. Approved hash functions satisfy the following properties</p><p>1. One-way
+  — It is computationally infeasible to find any input that maps to any pre-specified
+  output.</p><p>2.
+review_status: redirect
 ---
 
-### SANS — SANS Glossary
-> "(cryptographic) hash functions are used to generate a one way "check sum" for a larger text, which is not trivially reversed. The result of this hash function can be used to validate if a larger file has been altered, without having to compare the larger files to each other. Frequently used hash functions are MD5 and SHA1."
-> Link: https://www.sans.org/security-resources/glossary-of-terms
-
-## Related Terms
-- [cryptographic-hash-function](cryptographic-hash-function.md)
-- [validate](validate.md)
+This term is covered in [Hash function](hash-function.md).

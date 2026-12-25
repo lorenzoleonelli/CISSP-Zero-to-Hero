@@ -1,34 +1,27 @@
 ---
 term: Star Property
 slug: star-property
-manual_locked: false
-summary: In Star Property, a user cannot write data to a lower classification level
-  without logging in at that lower classification level.
-summary_source: SANS Glossary
+summary: 'In Bell-LaPadula, the *-property (star property) is "no write down": a subject
+  may not write to an object at a lower classification than its own level, so information
+  cannot leak downward. Biba''s *-integrity property is the mirror image, no write
+  up.'
+summary_source: theinfosecvault
 aliases: []
-related_terms:
-- property
-- classification-level
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: verified
 sources:
+- name: Personal
+  ref: theinfosecvault
+  url: https://theinfosecvault.com
 - name: SANS
   ref: SANS Glossary
   url: https://www.sans.org/security-resources/glossary-of-terms
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
+### Personal — theinfosecvault
+> In Bell-LaPadula, the *-property (star property) is "no write down": a subject may not write to an object at a lower classification than its own level, so information cannot leak downward. Biba's *-integrity property is the mirror image, no write up.
+> Link: https://theinfosecvault.com
+
 ### SANS — SANS Glossary
-> "In Star Property, a user cannot write data to a lower classification level without logging in at that lower classification level."
+> In Star Property, a user cannot write data to a lower classification level without logging in at that lower classification level.
 > Link: https://www.sans.org/security-resources/glossary-of-terms
-
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "See: *-property."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [property](property.md)
-- [classification-level](classification-level.md)

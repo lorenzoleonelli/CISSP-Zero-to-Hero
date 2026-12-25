@@ -1,13 +1,11 @@
 ---
 term: Cyber Athlete
 slug: cyber-athlete
-manual_locked: false
 summary: A professional player of computer games
 summary_source: CISA Glossary
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -15,5 +13,5 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "A professional player of computer games"
+> A professional player of computer games
 > Link: https://www.cisa.gov/

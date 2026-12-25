@@ -1,15 +1,12 @@
 ---
 term: TCFB-P
 slug: tcfb-p
-manual_locked: false
 summary: TEA Cipher Feedback Mode of Operation - Pipelined
 summary_source: NIST CSRC (NIST SP 800-20)
 aliases: []
 related_terms:
-- cfb
-- mode-of-operation-mode
-review_status: sourced_draft
-review_reasons: []
+- cipher
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-20)
@@ -17,9 +14,8 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-20)
-> "TEA Cipher Feedback Mode of Operation - Pipelined"
+> TEA Cipher Feedback Mode of Operation - Pipelined
 > Link: https://csrc.nist.gov/glossary/term/tcfb_p
 
 ## Related Terms
-- [cfb](cfb.md)
-- [mode-of-operation-mode](mode-of-operation-mode.md)
+- [cipher](cipher.md)

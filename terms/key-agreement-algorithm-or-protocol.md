@@ -1,21 +1,15 @@
 ---
 term: key agreement (algorithm or protocol)
 slug: key-agreement-algorithm-or-protocol
-manual_locked: false
 summary: A key establishment method (especially one involving asymmetric cryptography)
   by which two or more entities, without prior arrangement except a public exchange
   of data (such as public keys), each can generate the same key value.
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- diffie-hellman-merkle
-- key-establishment
-- kea
-- mqv
-- key-transport
 - asymmetric-cryptography
-review_status: sourced_draft
-review_reasons: []
+- public-key
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -33,9 +27,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [diffie-hellman-merkle](diffie-hellman-merkle.md)
-- [key-establishment](key-establishment.md)
-- [kea](kea.md)
-- [mqv](mqv.md)
-- [key-transport](key-transport.md)
 - [asymmetric-cryptography](asymmetric-cryptography.md)
+- [public-key](public-key.md)

@@ -1,21 +1,17 @@
 ---
 term: Business Email Compromise (BEC)
 slug: business-email-compromise-bec
-manual_locked: false
 summary: Business email compromise (BEC) is a phishing scam where threat actors impersonate
   a trusted source to convince others to give them sensitive information or take specific
   action.
 summary_source: Huntress Cybersecurity 101
 aliases:
-- Business Email Compromise
 - BEC
 related_terms:
 - phishing
-- threat
-- trusted
+- threat-actor
 - sensitive-information
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -23,11 +19,10 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "Business email compromise (BEC) is a phishing scam where threat actors impersonate a trusted source to convince others to give them sensitive information or take specific action."
+> Business email compromise (BEC) is a phishing scam where threat actors impersonate a trusted source to convince others to give them sensitive information or take specific action.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
 - [phishing](phishing.md)
-- [threat](threat.md)
-- [trusted](trusted.md)
+- [threat-actor](threat-actor.md)
 - [sensitive-information](sensitive-information.md)

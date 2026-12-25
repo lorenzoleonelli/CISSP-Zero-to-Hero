@@ -1,14 +1,12 @@
 ---
 term: Ease-of-use
 slug: ease-of-use
-manual_locked: false
 summary: A metric of satisfaction in using a product as established by one or more
   individuals using the product.
 summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-152)
@@ -16,5 +14,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
-> "A metric of satisfaction in using a product as established by one or more individuals using the product."
+> A metric of satisfaction in using a product as established by one or more individuals using the product.
 > Link: https://csrc.nist.gov/glossary/term/ease_of_use

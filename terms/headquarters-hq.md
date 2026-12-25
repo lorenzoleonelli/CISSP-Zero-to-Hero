@@ -1,17 +1,14 @@
 ---
 term: Headquarters (HQ)
 slug: headquarters-hq
-manual_locked: false
 summary: The main center of operations, administrative hub, or home base from which
   an organization, corporation, government agency, or military unit is directed and
   managed.
 summary_source: CISA Glossary
 aliases:
-- Headquarters
 - HQ
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -19,5 +16,5 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "The main center of operations, administrative hub, or home base from which an organization, corporation, government agency, or military unit is directed and managed."
+> The main center of operations, administrative hub, or home base from which an organization, corporation, government agency, or military unit is directed and managed.
 > Link: https://www.cisa.gov/

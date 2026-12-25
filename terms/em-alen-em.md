@@ -1,15 +1,11 @@
 ---
 term: <em>Alen</em>
 slug: em-alen-em
-manual_locked: false
 summary: The bit length of the associated data.
 summary_source: NIST CSRC (NIST SP 800-38C)
 aliases: []
-related_terms:
-- bit-length
-- ad
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-38C)
@@ -17,9 +13,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-38C)
-> "The bit length of the associated data."
+> The bit length of the associated data.
 > Link: https://csrc.nist.gov/glossary/term/alen
-
-## Related Terms
-- [bit-length](bit-length.md)
-- [ad](ad.md)

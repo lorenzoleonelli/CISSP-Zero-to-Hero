@@ -1,34 +1,22 @@
 ---
 term: threat action
 slug: threat-action
-manual_locked: false
 summary: 'A realization of a threat, i.e., an occurrence in which system security
   is assaulted as the result of either an accidental event or an intentional act.
-  (See: attack, threat, threat consequence.) Tutorial: A complete security architecture
-  deals with both intentional acts (i.e., attacks) and accidental events [FP031].'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+  Tutorial: A complete security architecture deals with both intentional acts (i.e.,
+  attacks) and accidental events [FP031].'
+summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- attack
-- threat
-- threat-consequence
-- architecture
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> A realization of a threat, i.e., an occurrence in which system security is assaulted as the result of either an accidental event or an intentional act. (See: attack, threat, threat consequence.)
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A realization of a threat, i.e., an occurrence in which system security is assaulted as the result of either an accidental event or an intentional act. (See: attack, threat, threat consequence.)
 >
 > Tutorial: A complete security architecture deals with both intentional acts (i.e., attacks) and accidental events [FP031]. (See: various kinds of threat actions defined under the four kinds of "threat consequence".)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [attack](attack.md)
-- [threat](threat.md)
-- [threat-consequence](threat-consequence.md)
-- [architecture](architecture.md)

@@ -1,14 +1,12 @@
 ---
 term: Asymptotic Analysis
 slug: asymptotic-analysis
-manual_locked: false
 summary: A statistical technique that derives limiting approximations for functions
   of interest.
 summary_source: NIST CSRC (NIST SP 800-22 Rev. 1a)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-22 Rev. 1a)
@@ -16,5 +14,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
-> "A statistical technique that derives limiting approximations for functions of interest."
+> A statistical technique that derives limiting approximations for functions of interest.
 > Link: https://csrc.nist.gov/glossary/term/asymptotic_analysis

@@ -1,15 +1,12 @@
 ---
 term: C
 slug: c
-manual_locked: false
 summary: Ciphertext
 summary_source: NIST CSRC (NIST SP 800-20)
 aliases: []
 related_terms:
 - ciphertext
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-20)
@@ -29,23 +26,23 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-20)
-> "Ciphertext"
+> Ciphertext
 > Link: https://csrc.nist.gov/glossary/term/c
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-38C, NIST SP 800-38F)
-> "The ciphertext."
+> The ciphertext.
 > Link: https://csrc.nist.gov/glossary/term/c
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-208)
-> "In LMS, the n-byte randomizer used for randomized message hashing."
+> In LMS, the n-byte randomizer used for randomized message hashing.
 > Link: https://csrc.nist.gov/glossary/term/c
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2)
-> "Ciphertext (expressed as an integer)."
+> Ciphertext (expressed as an integer).
 > Link: https://csrc.nist.gov/glossary/term/lower_case_c
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 1)
-> "Ciphertext; an integer."
+> Ciphertext; an integer.
 > Link: https://csrc.nist.gov/glossary/term/lower_case_c
 
 ## Related Terms

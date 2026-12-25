@@ -1,7 +1,6 @@
 ---
 term: Education
 slug: education
-manual_locked: false
 summary: The ‘Education’ level integrates all of the security skills and competencies
   of the various functional specialties into a common body of knowledge, adds a multidisciplinary
   study of concepts, issues, and principles (technological and social), and strives
@@ -9,9 +8,7 @@ summary: The ‘Education’ level integrates all of the security skills and com
 summary_source: NIST CSRC (NIST SP 800-50)
 aliases: []
 related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-50)
@@ -22,9 +19,9 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-50)
-> "The ‘Education’ level integrates all of the security skills and competencies of the various functional specialties into a common body of knowledge, adds a multidisciplinary study of concepts, issues, and principles (technological and social), and strives to produce IT security specialists and professionals capable of vision and pro-active response."
+> The ‘Education’ level integrates all of the security skills and competencies of the various functional specialties into a common body of knowledge, adds a multidisciplinary study of concepts, issues, and principles (technological and social), and strives to produce IT security specialists and professionals capable of vision and pro-active response.
 > Link: https://csrc.nist.gov/glossary/term/education
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-16)
-> "IT security education focuses on developing the ability and vision to performcomplex, multi-disciplinary activities and the skills needed to further the IT security profession. Education activities include research and development to keep pace with changing technologies and threats."
+> IT security education focuses on developing the ability and vision to performcomplex, multi-disciplinary activities and the skills needed to further the IT security profession. Education activities include research and development to keep pace with changing technologies and threats.
 > Link: https://csrc.nist.gov/glossary/term/education

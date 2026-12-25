@@ -1,16 +1,13 @@
 ---
 term: Storage as a Service (STaaS)
 slug: storage-as-a-service-staas
-manual_locked: false
 summary: A practice of using public cloud storage resources to store your data.
 summary_source: CISA Glossary
 aliases:
-- Storage as a Service
 - STaaS
 related_terms:
 - public-cloud
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -18,7 +15,7 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "A practice of using public cloud storage resources to store your data."
+> A practice of using public cloud storage resources to store your data.
 > Link: https://www.cisa.gov/
 
 ## Related Terms

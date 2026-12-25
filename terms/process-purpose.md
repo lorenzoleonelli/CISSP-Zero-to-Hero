@@ -1,14 +1,12 @@
 ---
 term: process purpose
 slug: process-purpose
-manual_locked: false
 summary: High-level objective of performing the process and the likely outcomes of
   effective implementation of the process.
 summary_source: NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
@@ -16,5 +14,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
-> "High-level objective of performing the process and the likely outcomes of effective implementation of the process."
+> High-level objective of performing the process and the likely outcomes of effective implementation of the process.
 > Link: https://csrc.nist.gov/glossary/term/process_purpose

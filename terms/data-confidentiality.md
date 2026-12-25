@@ -1,20 +1,12 @@
 ---
-term: data confidentiality
+term: Data Confidentiality
 slug: data-confidentiality
-manual_locked: false
-summary: 'The property that data is not disclosed to system entities unless they have
-  been authorized to know the data. (See: Bell- LaPadula model, classification, data
-  confidentiality service, secret. Compare: privacy.) 2.'
+summary: The property that data is not disclosed to system entities unless they have
+  been authorized to know the data.
 summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- classification
-- secret
-- privacy
-- bell-lapadula-model
-- data-confidentiality-service
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -28,10 +20,3 @@ sources:
 >
 > Deprecated Definition: The phrase "made available" might be interpreted to mean that the data could be altered, and that would confuse this term with the concept of "data integrity".
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [classification](classification.md)
-- [secret](secret.md)
-- [privacy](privacy.md)
-- [bell-lapadula-model](bell-lapadula-model.md)
-- [data-confidentiality-service](data-confidentiality-service.md)

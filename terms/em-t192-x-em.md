@@ -1,15 +1,12 @@
 ---
 term: <em>T192(X)</em>
 slug: em-t192-x-em
-manual_locked: false
 summary: A truncation function that outputs the most significant (i.e., leftmost)
   192 bits of the input bit string X.
 summary_source: NIST CSRC (NIST SP 800-208)
 aliases: []
-related_terms:
-- bit-string
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-208)
@@ -17,8 +14,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-208)
-> "A truncation function that outputs the most significant (i.e., leftmost) 192 bits of the input bit string X."
+> A truncation function that outputs the most significant (i.e., leftmost) 192 bits of the input bit string X.
 > Link: https://csrc.nist.gov/glossary/term/t_192_x
-
-## Related Terms
-- [bit-string](bit-string.md)

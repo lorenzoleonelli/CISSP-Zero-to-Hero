@@ -1,16 +1,13 @@
 ---
 term: Backscatter Channel
 slug: backscatter-channel
-manual_locked: false
 summary: The type of back channel used by passive tags. Since passive tags do not
   have a local power source, they communicate by reflecting or backscattering electromagnetic
   signals received from a reader.
 summary_source: NIST CSRC (NIST SP 800-98)
 aliases: []
-related_terms:
-- reverse-channel
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-98)
@@ -18,8 +15,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-98)
-> "The type of back channel used by passive tags. Since passive tags do not have a local power source, they communicate by reflecting or backscattering electromagnetic signals received from a reader."
+> The type of back channel used by passive tags. Since passive tags do not have a local power source, they communicate by reflecting or backscattering electromagnetic signals received from a reader.
 > Link: https://csrc.nist.gov/glossary/term/backscatter_channel
-
-## Related Terms
-- [reverse-channel](reverse-channel.md)

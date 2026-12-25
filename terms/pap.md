@@ -1,15 +1,9 @@
 ---
 term: PAP
 slug: pap
-manual_locked: false
 redirect_to: password-authentication-protocol-pap
-summary: Password Authentication Protocol is a simple, weak authentication mechanism
-  where a user enters the password and it is then sent across the network, usually
-  in the clear.
-summary_source: SANS Glossary
-aliases: []
-related_terms:
-- password-authentication-protocol-pap
+summary: A simple authentication mechanism in PPP. In PAP, a user identifier and password
+  are transmitted in cleartext form. [R1334]
 review_status: redirect
 ---
 

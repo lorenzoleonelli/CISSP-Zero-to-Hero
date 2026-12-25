@@ -1,14 +1,10 @@
 ---
 term: AES
 slug: aes
-manual_locked: false
 redirect_to: advanced-encryption-standard-aes
-summary: An encryption standard being developed by NIST. Intended to specify an unclassified,
-  publicly-disclosed, symmetric encryption algorithm.
-summary_source: SANS Glossary
-aliases: []
-related_terms:
-- advanced-encryption-standard-aes
+summary: 'Advanced Encryption Standard: the symmetric block cipher NIST standardized
+  in FIPS 197 (2001) to replace DES. It encrypts 128-bit blocks with 128-, 192- or
+  256-bit keys, using 10, 12 or 14 rounds, and is based on the Rijndael algorithm.'
 review_status: redirect
 ---
 

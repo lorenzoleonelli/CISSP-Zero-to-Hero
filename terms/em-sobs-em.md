@@ -1,13 +1,11 @@
 ---
 term: <em>sobs</em>
 slug: em-sobs-em
-manual_locked: false
 summary: The observed value which is used as a statistic in the Frequency test.
 summary_source: NIST CSRC (NIST SP 800-22 Rev. 1a)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-22 Rev. 1a)
@@ -15,5 +13,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
-> "The observed value which is used as a statistic in the Frequency test."
+> The observed value which is used as a statistic in the Frequency test.
 > Link: https://csrc.nist.gov/glossary/term/sobs

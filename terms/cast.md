@@ -1,25 +1,23 @@
 ---
 term: CAST
 slug: cast
-manual_locked: false
 summary: A design procedure for symmetric encryption algorithms, and a resulting family
   of algorithms, invented by Carlisle Adams (C.A.) and Stafford Tavares (S.T.). [R2144,
   R2612]
-summary_source: IETF RFC 4949 (Normative / Defined term)
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- symmetric-encryption-algorithms
-review_status: sourced_draft
-review_reasons: []
+- symmetric-encryption-algorithm
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "A design procedure for symmetric encryption algorithms, and a resulting family of algorithms, invented by Carlisle Adams (C.A.) and Stafford Tavares (S.T.). [R2144, R2612]"
+### IETF RFC 4949 — IETF RFC 4949
+> (N) A design procedure for symmetric encryption algorithms, and a resulting family of algorithms, invented by Carlisle Adams (C.A.) and Stafford Tavares (S.T.). [R2144, R2612]
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [symmetric-encryption-algorithms](symmetric-encryption-algorithms.md)
+- [symmetric-encryption-algorithm](symmetric-encryption-algorithm.md)

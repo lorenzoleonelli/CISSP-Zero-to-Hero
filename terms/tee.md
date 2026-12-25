@@ -1,24 +1,9 @@
 ---
 term: TEE
 slug: tee
-manual_locked: false
+redirect_to: trusted-execution-environment
 summary: An area or enclave protected by a system processor.
-summary_source: NIST CSRC (NISTIR 8320)
-aliases:
-- Trusted Execution Environment
-related_terms:
-- enclave
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NISTIR 8320)
-  url: https://csrc.nist.gov/glossary/term/tee
+review_status: redirect
 ---
 
-### NIST CSRC — NIST CSRC (NISTIR 8320)
-> "An area or enclave protected by a system processor."
-> Link: https://csrc.nist.gov/glossary/term/tee
-
-## Related Terms
-- [enclave](enclave.md)
+This term is covered in [Trusted Execution Environment (TEE)](trusted-execution-environment.md).

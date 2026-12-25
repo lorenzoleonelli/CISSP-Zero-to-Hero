@@ -1,29 +1,12 @@
 ---
 term: APDU
 slug: apdu
-manual_locked: false
+redirect_to: application-protocol-data-unit
 summary: A part of the application layer in the Open Systems Interconnection Reference
   model that is used for communication between two separate device's applications.
   In the context of smart cards, an APDU is the communication unit between a smart
   card reader and a smart card.
-summary_source: NIST CSRC (NIST SP 800-157)
-aliases:
-- Application Protocol Data Unit
-related_terms:
-- application-layer
-- smart-card
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-157)
-  url: https://csrc.nist.gov/glossary/term/apdu
+review_status: redirect
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-157)
-> "A part of the application layer in the Open Systems Interconnection Reference model that is used for communication between two separate device's applications. In the context of smart cards, an APDU is the communication unit between a smart card reader and a smart card. The structure of the APDU is defined by [ISO 7816-4]."
-> Link: https://csrc.nist.gov/glossary/term/apdu
-
-## Related Terms
-- [application-layer](application-layer.md)
-- [smart-card](smart-card.md)
+This term is covered in [Application Protocol Data Unit (APDU)](application-protocol-data-unit.md).

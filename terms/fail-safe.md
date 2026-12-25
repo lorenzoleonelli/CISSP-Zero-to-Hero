@@ -1,7 +1,6 @@
 ---
-term: fail safe
+term: Fail-Safe
 slug: fail-safe
-manual_locked: false
 summary: A mode of termination of system functions that prevents damage See fail secure
   and fail soft for comparison. to specified system resources and system entities
   (i.e., specified data, property, and life) when a failure occurs or is detected
@@ -9,12 +8,9 @@ summary: A mode of termination of system functions that prevents damage See fail
 summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
-- failure-control
-- failure
-- security-compromise
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- fail-secure
+- fail-soft
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
@@ -26,7 +22,7 @@ sources:
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 > A mode of termination of system functions that prevents damage
-> See fail secure and fail soft for comparison. to specified system resources and system entities (i.e., specified data, property, and life) when a failure occurs or is detected in the system (but the failure still might cause a security compromise).
+> See fail secure and fail soft for comparison.  to specified system resources and system entities (i.e., specified data, property, and life) when a failure occurs or is detected in the system (but the failure still might cause a security compromise).
 > Link: https://csrc.nist.gov/glossary/term/fail_safe
 
 ### IETF RFC 4949 — IETF RFC 4949
@@ -38,6 +34,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [failure-control](failure-control.md)
-- [failure](failure.md)
-- [security-compromise](security-compromise.md)
+- [fail-secure](fail-secure.md)
+- [fail-soft](fail-soft.md)

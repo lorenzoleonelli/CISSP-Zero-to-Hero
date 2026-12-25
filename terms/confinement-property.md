@@ -1,35 +1,18 @@
 ---
 term: confinement property
 slug: confinement-property
-manual_locked: false
-summary: '/formal model/ Property of a system whereby a subject has write access to
-  an object only if the classification of the object dominates the clearance of the
-  subject. (See: *-property, Bell- LaPadula model.)'
-summary_source: IETF RFC 4949 (Normative / Defined term)
+summary: Property of a system whereby a subject has write access to an object only
+  if the classification of the object dominates the clearance of the subject.
+summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- property
-- bell-lapadula-model
-- formal-model
-- subject
-- classification
-- clearance
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "/formal model/ Property of a system whereby a subject has write access to an object only if the classification of the object dominates the clearance of the subject. (See: *-property, Bell- LaPadula model.)"
+### IETF RFC 4949 — IETF RFC 4949
+> (N) /formal model/ Property of a system whereby a subject has write access to an object only if the classification of the object dominates the clearance of the subject. (See: *-property, Bell- LaPadula model.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [property](property.md)
-- [bell-lapadula-model](bell-lapadula-model.md)
-- [formal-model](formal-model.md)
-- [subject](subject.md)
-- [classification](classification.md)
-- [clearance](clearance.md)

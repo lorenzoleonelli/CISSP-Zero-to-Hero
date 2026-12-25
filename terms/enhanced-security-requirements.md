@@ -1,15 +1,12 @@
 ---
 term: enhanced security requirements
 slug: enhanced-security-requirements
-manual_locked: false
 summary: Security requirements that are to be implemented in addition to the basic
   and derived security requirements in SP 800-171.
 summary_source: NIST CSRC (NIST SP 800-172A)
 aliases: []
 related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-172A)
@@ -23,13 +20,13 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-172A)
-> "Security requirements that are to be implemented in addition to the basic and derived security requirements in SP 800-171. The security requirements provide the foundation for a defense-in-depth protection strategy that includes three mutually supportive and reinforcing components: (1) penetration-resistant architecture, (2) damage-limiting operations, and (3) designing for cyber resiliency and survivability."
+> Security requirements that are to be implemented in addition to the basic and derived security requirements in SP 800-171. The security requirements provide the foundation for a defense-in-depth protection strategy that includes three mutually supportive and reinforcing components: (1) penetration-resistant architecture, (2) damage-limiting operations, and (3) designing for cyber resiliency and survivability.
 > Link: https://csrc.nist.gov/glossary/term/enhanced_security_requirements
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-172r3)
-> "Security requirements that can be implemented in addition to the requirements in NIST Special Publication 800-171. The additional security requirements provide the foundation for a defense-in-depth protection strategy that includes three mutually supportive and reinforcing components: (1) penetration-resistant architecture, (2) damage-limiting operations, and (3) cyber resiliency."
+> Security requirements that can be implemented in addition to the requirements in NIST Special Publication 800-171. The additional security requirements provide the foundation for a defense-in-depth protection strategy that includes three mutually supportive and reinforcing components: (1) penetration-resistant architecture, (2) damage-limiting operations, and (3) cyber resiliency.
 > Link: https://csrc.nist.gov/glossary/term/enhanced_security_requirements
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-172)
-> "Security requirements that are to be implemented in addition to the basic and derived security requirements in NIST Special Publication 800-171. The additional security requirements provide the foundation for a defense-in-depth protection strategy that includes three mutually supportive and reinforcing components: (1) penetration-resistant architecture, (2) damage-limiting operations, and (3) designing for cyber resiliency and survivability."
+> Security requirements that are to be implemented in addition to the basic and derived security requirements in NIST Special Publication 800-171. The additional security requirements provide the foundation for a defense-in-depth protection strategy that includes three mutually supportive and reinforcing components: (1) penetration-resistant architecture, (2) damage-limiting operations, and (3) designing for cyber resiliency and survivability.
 > Link: https://csrc.nist.gov/glossary/term/enhanced_security_requirements

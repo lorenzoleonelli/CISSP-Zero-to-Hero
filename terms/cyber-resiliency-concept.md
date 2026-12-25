@@ -1,35 +1,19 @@
 ---
 term: cyber resiliency concept
 slug: cyber-resiliency-concept
-manual_locked: false
 summary: A concept related to the problem domain and/or solution set for cyber resiliency.
   Cyber resiliency concepts are represented in cyber resiliency risk models as well
   as by cyber resiliency constructs.
 summary_source: NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1)
 aliases: []
-related_terms:
-- domain
-- cyber-resiliency
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1)
   url: https://csrc.nist.gov/glossary/term/cyber_resiliency_concept
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-160 Vol. 2)
-  url: https://csrc.nist.gov/glossary/term/cyber_resiliency_concept
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1)
-> "A concept related to the problem domain and/or solution set for cyber resiliency. Cyber resiliency concepts are represented in cyber resiliency risk models as well as by cyber resiliency constructs."
+> A concept related to the problem domain and/or solution set for cyber resiliency. Cyber resiliency concepts are represented in cyber resiliency risk models as well as by cyber resiliency constructs.
 > Link: https://csrc.nist.gov/glossary/term/cyber_resiliency_concept
-
-### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 2)
-> "A concept related to the problem domain and/or solution set for cyber resiliency. Cyber resiliency concepts are represented I ncyber resiliency risk models as well as by cyber resiliency constructs."
-> Link: https://csrc.nist.gov/glossary/term/cyber_resiliency_concept
-
-## Related Terms
-- [domain](domain.md)
-- [cyber-resiliency](cyber-resiliency.md)

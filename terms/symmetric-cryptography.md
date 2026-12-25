@@ -1,60 +1,45 @@
 ---
 term: Symmetric Cryptography
 slug: symmetric-cryptography
-manual_locked: false
-summary: A branch of cryptography involving algorithms that use the same key for two
-  different steps of the algorithm (such as encryption and decryption, or signature
-  creation and signature verification).
-summary_source: SANS Glossary
+summary: Cryptography that uses the same key for both encryption and decryption.
+summary_source: NIST CSRC (NIST SP 800-77)
 aliases: []
 related_terms:
-- asymmetric-cryptography
-- secret-key-cryptography
-- key-distribution
-- key-management
 - cryptography
-- algorithm
-- encryption
 - decryption
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
-- name: SANS
-  ref: SANS Glossary
-  url: https://www.sans.org/security-resources/glossary-of-terms
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-77)
   url: https://csrc.nist.gov/glossary/term/symmetric_cryptography
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-77 Rev. 1)
   url: https://csrc.nist.gov/glossary/term/symmetric_cryptography
+- name: CISA
+  ref: CISA Glossary
+  url: https://www.cisa.gov/
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-### SANS — SANS Glossary
-> "A branch of cryptography involving algorithms that use the same key for two different steps of the algorithm (such as encryption and decryption, or signature creation and signature verification). Symmetric cryptography is sometimes called "secret-key cryptography" (versus public-key cryptography) because the entities that share the key."
-> Link: https://www.sans.org/security-resources/glossary-of-terms
-
-### CISA — CISA Glossary
-> "A branch of cryptography in which a cryptographic system or algorithms use the same secret key (a shared secret key)."
-> Link: https://www.cisa.gov/
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-77)
-> "Cryptography that uses the same key for both encryption and decryption."
+> Cryptography that uses the same key for both encryption and decryption.
 > Link: https://csrc.nist.gov/glossary/term/symmetric_cryptography
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-77 Rev. 1)
-> "A cryptographic algorithm that uses the same secret key for its operation and, if applicable, for reversing the effects of the operation (e.g., an AES key for encryption and decryption)."
+> A cryptographic algorithm that uses the same secret key for its operation and, if applicable, for reversing the effects of the operation (e.g., an AES key for encryption and decryption).
 > Link: https://csrc.nist.gov/glossary/term/symmetric_cryptography
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> A branch of cryptography in which the algorithms use the same key for both of two counterpart cryptographic operations (e.g., encryption and decryption). (See: asymmetric cryptography. Compare: secret-key cryptography.)
+### CISA — CISA Glossary
+> A branch of cryptography in which a cryptographic system or algorithms use the same secret key (a shared secret key).
+> Link: https://www.cisa.gov/
+
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A branch of cryptography in which the algorithms use the same key for both of two counterpart cryptographic operations (e.g., encryption and decryption). (See: asymmetric cryptography. Compare: secret-key cryptography.)
 >
 > Tutorial: Symmetric cryptography has been used for thousands of years [Kahn]. A modern example is AES.
 >
@@ -63,12 +48,10 @@ sources:
 > and risk when the key is distributed to both Alice and Bob. (See: key distribution, key management.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
+### SANS — SANS Glossary
+> A branch of cryptography involving algorithms that use the same key for two different steps of the algorithm (such as encryption and decryption, or signature creation and signature verification). Symmetric cryptography is sometimes called "secret-key cryptography" (versus public-key cryptography) because the entities that share the key.
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ## Related Terms
-- [asymmetric-cryptography](asymmetric-cryptography.md)
-- [secret-key-cryptography](secret-key-cryptography.md)
-- [key-distribution](key-distribution.md)
-- [key-management](key-management.md)
 - [cryptography](cryptography.md)
-- [algorithm](algorithm.md)
-- [encryption](encryption.md)
 - [decryption](decryption.md)

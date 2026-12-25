@@ -1,18 +1,13 @@
 ---
 term: Device Cybersecurity Capability
 slug: device-cybersecurity-capability
-manual_locked: false
 summary: A cybersecurity feature or function provided by an IoT device through its
   own technical means (i.e., device hardware and software).
 summary_source: NIST CSRC (NISTIR 8259)
 aliases: []
 related_terms:
-- cybersecurity
-- iot-device
-- hardware
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- internet-of-things-iot
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8259)
@@ -23,14 +18,12 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 8259)
-> "A cybersecurity feature or function provided by an IoT device through its own technical means (i.e., device hardware and software)."
+> A cybersecurity feature or function provided by an IoT device through its own technical means (i.e., device hardware and software).
 > Link: https://csrc.nist.gov/glossary/term/device_cybersecurity_capability_core_baseline
 
 ### NIST CSRC — NIST CSRC (NISTIR 8259B, NIST SP 800-213)
-> "Cybersecurity features or functions that computing devices provide through their own technical means (i.e., device hardware and software)."
+> Cybersecurity features or functions that computing devices provide through their own technical means (i.e., device hardware and software).
 > Link: https://csrc.nist.gov/glossary/term/device_cybersecurity_capability_core_baseline
 
 ## Related Terms
-- [cybersecurity](cybersecurity.md)
-- [iot-device](iot-device.md)
-- [hardware](hardware.md)
+- [internet-of-things-iot](internet-of-things-iot.md)

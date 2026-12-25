@@ -1,15 +1,12 @@
 ---
 term: Spidering
 slug: spidering
-manual_locked: false
 summary: The process where hackers familiarize themselves with their targets in order
   to obtain credentials based on their activity.
 summary_source: CISA Glossary
 aliases: []
-related_terms:
-- targets
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -17,8 +14,5 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "The process where hackers familiarize themselves with their targets in order to obtain credentials based on their activity."
+> The process where hackers familiarize themselves with their targets in order to obtain credentials based on their activity.
 > Link: https://www.cisa.gov/
-
-## Related Terms
-- [targets](targets.md)

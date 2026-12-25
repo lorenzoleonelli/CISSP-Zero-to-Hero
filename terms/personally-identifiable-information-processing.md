@@ -1,7 +1,6 @@
 ---
 term: personally identifiable information processing
 slug: personally-identifiable-information-processing
-manual_locked: false
 summary: An operation or set of operations performed upon personally identifiable
   information that can include, but is not limited to, the collection, retention,
   logging, generation, transformation, use, disclosure, transfer, and disposal of
@@ -9,10 +8,8 @@ summary: An operation or set of operations performed upon personally identifiabl
 summary_source: NIST CSRC (NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5)
 aliases: []
 related_terms:
-- personal-identifying-information-personally-identifiable-information-pii
-- disclosure
-review_status: sourced_draft
-review_reasons: []
+- personally-identifiable-information-pii
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5)
@@ -20,9 +17,8 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5)
-> "An operation or set of operations performed upon personally identifiable information that can include, but is not limited to, the collection, retention, logging, generation, transformation, use, disclosure, transfer, and disposal of personally identifiable information."
+> An operation or set of operations performed upon personally identifiable information that can include, but is not limited to, the collection, retention, logging, generation, transformation, use, disclosure, transfer, and disposal of personally identifiable information.
 > Link: https://csrc.nist.gov/glossary/term/personally_identifiable_information_processing
 
 ## Related Terms
-- [personal-identifying-information-personally-identifiable-information-pii](personal-identifying-information-personally-identifiable-information-pii.md)
-- [disclosure](disclosure.md)
+- [personally-identifiable-information-pii](personally-identifiable-information-pii.md)

@@ -1,7 +1,6 @@
 ---
 term: Stateful Protocol Analysis
 slug: stateful-protocol-analysis
-manual_locked: false
 summary: A firewalling capability that improves upon standard stateful inspection
   by adding basic intrusion detection technology.
 summary_source: NIST CSRC (NIST SP 800-41 Rev. 1)
@@ -9,8 +8,7 @@ aliases: []
 related_terms:
 - stateful-inspection
 - intrusion-detection
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-41 Rev. 1)
@@ -18,7 +16,7 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-41 Rev. 1)
-> "A firewalling capability that improves upon standard stateful inspection by adding basic intrusion detection technology. This technology consists of an inspection engine that analyzes protocols at the application layer to compare vendor-developed profiles of benign protocol activity against observed events to identify deviations, allowing a firewall to allow or deny access based on how an application is running over a network."
+> A firewalling capability that improves upon standard stateful inspection by adding basic intrusion detection technology. This technology consists of an inspection engine that analyzes protocols at the application layer to compare vendor-developed profiles of benign protocol activity against observed events to identify deviations, allowing a firewall to allow or deny access based on how an application is running over a network.
 > Link: https://csrc.nist.gov/glossary/term/stateful_protocol_analysis
 
 ## Related Terms

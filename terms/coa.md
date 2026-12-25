@@ -1,28 +1,14 @@
 ---
 term: COA
 slug: coa
-manual_locked: false
-summary: The cryptographic key management system (CKMS) entity that provides overall
-  CKMS data synchronization and system security oversight for an organization or set
-  of organizations.
-summary_source: NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
-aliases:
-- Central Oversight Authority
+summary: COA has 2 meanings.
 related_terms:
-- ckms
-- synchronization
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
-  url: https://csrc.nist.gov/glossary/term/coa
+- central-oversight-authority
+- course-of-action
+review_status: disambiguation
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
-> "The cryptographic key management system (CKMS) entity that provides overall CKMS data synchronization and system security oversight for an organization or set of organizations."
-> Link: https://csrc.nist.gov/glossary/term/coa
+**COA** can mean:
 
-## Related Terms
-- [ckms](ckms.md)
-- [synchronization](synchronization.md)
+- [Central Oversight Authority](central-oversight-authority.md): The cryptographic key management system (CKMS) entity that provides overall CKMS data synchronization and system security oversight for an organization or set…
+- [Course of Action](course-of-action.md): A time-phased or situation-dependent combination of risk response measures.

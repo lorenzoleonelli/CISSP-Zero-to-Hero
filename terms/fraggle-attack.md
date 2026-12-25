@@ -1,24 +1,22 @@
 ---
 term: fraggle attack
 slug: fraggle-attack
-manual_locked: false
-summary: '/slang/ A synonym for "smurf attack". Deprecated Term: It is likely that
-  other cultures use different metaphors for this concept. Therefore, to avoid international
-  misunderstanding, IDOCs SHOULD NOT use this term.'
-summary_source: IETF RFC 4949 (Deprecated usage)
+summary: 'A synonym for "smurf attack". Deprecated Term: It is likely that other cultures
+  use different metaphors for this concept. Therefore, to avoid international misunderstanding,
+  IDOCs SHOULD NOT use this term.'
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
 - smurf-attack
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Deprecated usage)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
-> /slang/ A synonym for "smurf attack".
+### IETF RFC 4949 — IETF RFC 4949
+> (D) /slang/ A synonym for "smurf attack".
 >
 > Deprecated Term: It is likely that other cultures use different metaphors for this concept. Therefore, to avoid international misunderstanding, IDOCs SHOULD NOT use this term.
 >

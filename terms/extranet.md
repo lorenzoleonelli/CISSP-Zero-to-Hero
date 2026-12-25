@@ -1,38 +1,31 @@
 ---
 term: extranet
 slug: extranet
-manual_locked: false
 summary: A computer network that an organization uses for application data traffic
   between the organization and its business partners.
 summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
-- intranet
 - computer-network
-- data-traffic
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
   url: https://csrc.nist.gov/glossary/term/extranet
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "A computer network that an organization uses for application data traffic between the organization and its business partners."
+> A computer network that an organization uses for application data traffic between the organization and its business partners.
 > Link: https://csrc.nist.gov/glossary/term/extranet
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> A computer network that an organization uses for application data traffic between the organization and its business partners. (Compare: intranet.)
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A computer network that an organization uses for application data traffic between the organization and its business partners. (Compare: intranet.)
 >
 > Tutorial: An extranet can be implemented securely, either on the Internet or using Internet technology, by constructing the extranet as a VPN.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [intranet](intranet.md)
 - [computer-network](computer-network.md)
-- [data-traffic](data-traffic.md)

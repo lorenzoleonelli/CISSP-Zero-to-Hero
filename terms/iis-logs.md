@@ -1,7 +1,6 @@
 ---
 term: IIS Logs
 slug: iis-logs
-manual_locked: false
 summary: IIS logs are text files that log every request made to a web server running
   Internet Information Services (IIS). They record who did what, when, and how on
   your site.
@@ -9,8 +8,7 @@ summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - web-server
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -18,7 +16,7 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "IIS logs are text files that log every request made to a web server running Internet Information Services (IIS). They record who did what, when, and how on your site."
+> IIS logs are text files that log every request made to a web server running Internet Information Services (IIS). They record who did what, when, and how on your site.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms

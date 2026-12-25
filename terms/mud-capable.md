@@ -1,7 +1,6 @@
 ---
 term: MUD-Capable
 slug: mud-capable
-manual_locked: false
 summary: An Internet of Things (IoT) device that can emit a MUD uniform resource locator
   in compliance with the MUD specification.
 summary_source: NIST CSRC (NIST SP 1800-15B)
@@ -9,10 +8,7 @@ aliases: []
 related_terms:
 - internet-of-things-iot
 - uniform-resource-locator-url
-- manufacturer-usage-description-mud
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 1800-15B)
@@ -23,14 +19,13 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 1800-15B)
-> "An Internet of Things (IoT) device that can emit a MUD uniform resource locator in compliance with the MUD specification."
+> An Internet of Things (IoT) device that can emit a MUD uniform resource locator in compliance with the MUD specification.
 > Link: https://csrc.nist.gov/glossary/term/mud_capable
 
 ### NIST CSRC — NIST CSRC (NIST SP 1800-15C)
-> "An IoT device that is capable of emitting a MUD uniform resource locator (URL) in compliance with the MUD specification."
+> An IoT device that is capable of emitting a MUD uniform resource locator (URL) in compliance with the MUD specification.
 > Link: https://csrc.nist.gov/glossary/term/mud_capable
 
 ## Related Terms
 - [internet-of-things-iot](internet-of-things-iot.md)
 - [uniform-resource-locator-url](uniform-resource-locator-url.md)
-- [manufacturer-usage-description-mud](manufacturer-usage-description-mud.md)

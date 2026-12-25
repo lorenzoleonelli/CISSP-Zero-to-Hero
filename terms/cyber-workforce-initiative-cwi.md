@@ -1,17 +1,13 @@
 ---
-term: Cyber Workforce Initiative (CWI)
+term: Cyber Workforce Initiative
 slug: cyber-workforce-initiative-cwi
-manual_locked: false
 summary: Encompasses key U.S. federal and state-level programs designed to standardize,
   train, and expand the national cybersecurity talent pipeline.
 summary_source: CISA Glossary
 aliases:
-- Cyber Workforce Initiative
 - CWI
-related_terms:
-- cybersecurity
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -19,8 +15,5 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "Encompasses key U.S. federal and state-level programs designed to standardize, train, and expand the national cybersecurity talent pipeline."
+> Encompasses key U.S. federal and state-level programs designed to standardize, train, and expand the national cybersecurity talent pipeline.
 > Link: https://www.cisa.gov/
-
-## Related Terms
-- [cybersecurity](cybersecurity.md)

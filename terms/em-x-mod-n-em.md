@@ -1,15 +1,12 @@
 ---
 term: <em>x mod n</em>
 slug: em-x-mod-n-em
-manual_locked: false
 summary: The unique remainder r, 0£ r £ (n – 1), when integer x is divided by positive
   integer n. For example, 23 mod 7 = 2.
 summary_source: NIST CSRC (NIST SP 800-106)
 aliases: []
 related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-106)
@@ -20,9 +17,9 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-106)
-> "The unique remainder r, 0£ r £ (n – 1), when integer x is divided by positive integer n. For example, 23 mod 7 = 2."
+> The unique remainder r, 0£ r £ (n – 1), when integer x is divided by positive integer n. For example, 23 mod 7 = 2.
 > Link: https://csrc.nist.gov/glossary/term/x_mod_n
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
-> "The modular reduction of the (arbitrary) integer x by the positive integer n (the modulus). For the purposes of this Recommendation, y = x mod n is the unique integer satisfying the following two conditions: 1) 0 £ y < n, and 2) x - y is divisible by n."
+> The modular reduction of the (arbitrary) integer x by the positive integer n (the modulus). For the purposes of this Recommendation, y = x mod n is the unique integer satisfying the following two conditions: 1) 0 £ y < n, and 2) x - y is divisible by n.
 > Link: https://csrc.nist.gov/glossary/term/x_mod_n

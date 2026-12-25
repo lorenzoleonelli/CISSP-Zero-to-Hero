@@ -1,22 +1,18 @@
 ---
 term: Remote Access Trojan (RAT)
 slug: remote-access-trojan-rat
-manual_locked: false
 summary: A Remote Access Trojan (RAT) is a type of malware that gives a threat actor
   complete, unauthorized control over an infected computer. It creates a "backdoor"
   into the system, allowing the attacker to operate it remotely as if they were sitting
   right in front of it.
 summary_source: Huntress Cybersecurity 101
 aliases:
-- Remote Access Trojan
 - RAT
 related_terms:
 - malware
-- actor
+- threat-actor
 - backdoor
-- attacker
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -24,11 +20,10 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "A Remote Access Trojan (RAT) is a type of malware that gives a threat actor complete, unauthorized control over an infected computer. It creates a "backdoor" into the system, allowing the attacker to operate it remotely as if they were sitting right in front of it."
+> A Remote Access Trojan (RAT) is a type of malware that gives a threat actor complete, unauthorized control over an infected computer. It creates a "backdoor" into the system, allowing the attacker to operate it remotely as if they were sitting right in front of it.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
 - [malware](malware.md)
-- [actor](actor.md)
+- [threat-actor](threat-actor.md)
 - [backdoor](backdoor.md)
-- [attacker](attacker.md)

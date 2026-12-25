@@ -1,16 +1,12 @@
 ---
 term: Full Tunneling
 slug: full-tunneling
-manual_locked: false
 summary: A method that causes all network traffic to go through the tunnel to the
   organization.
 summary_source: NIST CSRC (NIST SP 800-113)
 aliases: []
-related_terms:
-- network-traffic
-- tunnel
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-113)
@@ -18,9 +14,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-113)
-> "A method that causes all network traffic to go through the tunnel to the organization."
+> A method that causes all network traffic to go through the tunnel to the organization.
 > Link: https://csrc.nist.gov/glossary/term/full_tunneling
-
-## Related Terms
-- [network-traffic](network-traffic.md)
-- [tunnel](tunnel.md)

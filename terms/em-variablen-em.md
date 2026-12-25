@@ -1,13 +1,11 @@
 ---
 term: <em>VARIABLEn</em>
 slug: em-variablen-em
-manual_locked: false
 summary: Block of data representing the value of VARIABLE for the nth iteration
 summary_source: NIST CSRC (NIST SP 800-20)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-20)
@@ -15,5 +13,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-20)
-> "Block of data representing the value of VARIABLE for the nth iteration"
+> Block of data representing the value of VARIABLE for the nth iteration
 > Link: https://csrc.nist.gov/glossary/term/variablen

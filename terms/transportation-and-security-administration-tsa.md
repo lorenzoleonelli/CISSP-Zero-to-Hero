@@ -1,18 +1,14 @@
 ---
-term: Transportation and Security Administration (TSA)
+term: Transportation and Security Administration
 slug: transportation-and-security-administration-tsa
-manual_locked: false
 summary: A federal agency within the U.S. Department of Homeland Security (DHS) responsible
   for securing the nation's transportation systems.
 summary_source: CISA Glossary
 aliases:
-- Transportation and Security Administration
 - TSA
 related_terms:
-- federal-agency
 - department-of-homeland-security-dhs
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -20,9 +16,8 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "A federal agency within the U.S. Department of Homeland Security (DHS) responsible for securing the nation's transportation systems."
+> A federal agency within the U.S. Department of Homeland Security (DHS) responsible for securing the nation's transportation systems.
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [federal-agency](federal-agency.md)
 - [department-of-homeland-security-dhs](department-of-homeland-security-dhs.md)

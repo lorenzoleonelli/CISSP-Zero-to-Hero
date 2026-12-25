@@ -1,15 +1,11 @@
 ---
 term: efficient (cryptographic) algorithm
 slug: efficient-cryptographic-algorithm
-manual_locked: false
 summary: An algorithm whose running time is practical for the relevant security strength.
 summary_source: NIST CSRC (NIST SP 800-227)
 aliases: []
-related_terms:
-- algorithm
-- strength
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-227)
@@ -17,9 +13,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-227)
-> "An algorithm whose running time is practical for the relevant security strength."
+> An algorithm whose running time is practical for the relevant security strength.
 > Link: https://csrc.nist.gov/glossary/term/efficient_algorithm
-
-## Related Terms
-- [algorithm](algorithm.md)
-- [strength](strength.md)

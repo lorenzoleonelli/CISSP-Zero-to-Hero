@@ -1,22 +1,21 @@
 ---
 term: compression
 slug: compression
-manual_locked: false
 summary: A process that encodes information in a way that minimizes the number of
   resulting code symbols and thus reduces storage space or transmission time.
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary_source: IETF RFC 4949
 aliases: []
-related_terms: []
-review_status: sourced_draft
-review_reasons: []
+related_terms:
+- encode
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> A process that encodes information in a way that minimizes the number of resulting code symbols and thus reduces storage space or transmission time.
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A process that encodes information in a way that minimizes the number of resulting code symbols and thus reduces storage space or transmission time.
 >
 > Tutorial: A data compression algorithm may be "lossless", i.e., retain all information that was encoded in the data, so that decompression can recover all the information; or an algorithm may be "lossy". Text usually needs to be compressed losslessly, but images are often compressed with lossy schemes.
 >
@@ -24,3 +23,6 @@ sources:
 >
 > Lossless compression schemes cannot effectively reduce the number of bits in cipher text produced by a strong encryption algorithm, because the cipher text is essentially a pseudorandom bit string that does not contain patterns susceptible to reencoding. Therefore, protocols that offer both encryption and compression services (e.g., SSL) need to perform the compression operation before the encryption operation.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
+
+## Related Terms
+- [encode](encode.md)

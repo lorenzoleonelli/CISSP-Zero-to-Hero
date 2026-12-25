@@ -1,15 +1,13 @@
 ---
 term: Medium Access Control
 slug: medium-access-control
-manual_locked: false
 summary: Message Authentication Code.
 summary_source: NIST CSRC (NIST SP 800-108, NIST SP 800-56C)
 aliases:
 - MAC
 related_terms:
-- mandatory-access-control-mac
-review_status: sourced_draft
-review_reasons: []
+- message-authentication
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-108, NIST SP 800-56C)
@@ -17,8 +15,8 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-108, NIST SP 800-56C)
-> "Message Authentication Code."
+> Message Authentication Code.
 > Link: https://csrc.nist.gov/glossary/term/medium_access_control
 
 ## Related Terms
-- [mandatory-access-control-mac](mandatory-access-control-mac.md)
+- [message-authentication](message-authentication.md)

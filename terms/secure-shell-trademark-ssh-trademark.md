@@ -1,22 +1,19 @@
 ---
 term: Secure Shell(trademark) (SSH(trademark))
 slug: secure-shell-trademark-ssh-trademark
-manual_locked: false
 summary: Refers to a protocol for secure remote login and other secure network services.
-summary_source: IETF RFC 4949 (Normative / Defined term)
+summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- network-services
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> Refers to a protocol for secure remote login and other secure network services.
+### IETF RFC 4949 — IETF RFC 4949
+> (N) Refers to a protocol for secure remote login and other secure network services.
 >
 > Usage: On the Web site of SSH Communication Security Corporation, at http://www.ssh.com/legal_notice.html, it says, "SSH [and] the SSH logo ... are either trademarks or registered trademarks of SSH." This Glossary seeks to make readers aware of this trademark claim but takes no position on its validity.
 >
@@ -25,6 +22,3 @@ sources:
 > - User authentication protocol: Authenticates the client-side user to the server. It runs over the transport layer protocol.
 > - Connection protocol: Multiplexes the encrypted tunnel into several logical channels. It runs over the user authentication protocol.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [network-services](network-services.md)

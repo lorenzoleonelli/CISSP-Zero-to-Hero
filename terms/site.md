@@ -1,25 +1,19 @@
 ---
 term: site
 slug: site
-manual_locked: false
-summary: 'A facility -- i.e., a physical space, room, or building together with its
+summary: A facility -- i.e., a physical space, room, or building together with its
   physical, personnel, administrative, and other safeguards -- in which system functions
-  are performed. (See: node.)'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+  are performed.
+summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- node
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "A facility -- i.e., a physical space, room, or building together with its physical, personnel, administrative, and other safeguards -- in which system functions are performed. (See: node.)"
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A facility -- i.e., a physical space, room, or building together with its physical, personnel, administrative, and other safeguards -- in which system functions are performed. (See: node.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [node](node.md)

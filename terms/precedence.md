@@ -1,18 +1,12 @@
 ---
 term: precedence
 slug: precedence
-manual_locked: false
-summary: /information system/ A ranking assigned to events or data objects that determines
-  the relative order in which they are processed. 2.
+summary: A ranking assigned to events or data objects that determines the relative
+  order in which they are processed.
 summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- availability
-- critical
-- preemption
-- information-system
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -26,9 +20,3 @@ sources:
 >
 > Example: The "Precedence" subfield of the "Type of Service" field of the IPv4 header supports the following designations (in descending order of importance): 111 Network Control, 110 Internetwork Control, 101 CRITIC/ECP (Critical Intelligence Communication/Emergency Command Precedence), 100 Flash Override, 011 Flash, 010 Immediate, 001 Priority, and 000 Routine. These designations were adopted from U.S. DoD systems that existed before ARPANET.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [availability](availability.md)
-- [critical](critical.md)
-- [preemption](preemption.md)
-- [information-system](information-system.md)

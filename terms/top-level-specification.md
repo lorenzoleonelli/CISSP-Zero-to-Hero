@@ -1,27 +1,23 @@
 ---
 term: top-level specification
 slug: top-level-specification
-manual_locked: false
 summary: '"A non-procedural description of system behavior at the most abstract level;
   typically a functional specification that omits all implementation details." [NCS04]
-  (See: formal top-level specification, Tutorial under "security policy".) Tutorial:
-  A top-level specification is at a level of abstraction below "security…'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+  Tutorial: A top-level specification is at a level of abstraction below "security
+  model" and above "security architecture" (see: Tutorial under "security…'
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- formal-top-level-specification
-- correctness-proof
-- security-policy
-review_status: sourced_draft
-review_reasons: []
+- security-model
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "A non-procedural description of system behavior at the most abstract level; typically a functional specification that omits all implementation details." [NCS04] (See: formal top-level specification, Tutorial under "security policy".)
+### IETF RFC 4949 — IETF RFC 4949
+> (I) "A non-procedural description of system behavior at the most abstract level; typically a functional specification that omits all implementation details." [NCS04] (See: formal top-level specification, Tutorial under "security policy".)
 >
 > Tutorial: A top-level specification is at a level of abstraction below "security model" and above "security architecture" (see: Tutorial under "security policy").
 >
@@ -31,6 +27,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [formal-top-level-specification](formal-top-level-specification.md)
-- [correctness-proof](correctness-proof.md)
-- [security-policy](security-policy.md)
+- [security-model](security-model.md)

@@ -1,21 +1,13 @@
 ---
-term: strong authentication
+term: Strong Authentication
 slug: strong-authentication
-manual_locked: false
-summary: 'An authentication process that uses a cryptographic security mechanism --
+summary: An authentication process that uses a cryptographic security mechanism --
   particularly public-key certificates -- to verify the identity claimed for an entity.
-  (Compare: simple authentication.) 2. (O) "Authentication by means of cryptographically
-  derived credentials." [X509]'
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- simple-authentication
-- authentication
-- mechanism
-- verify
-- identity
-review_status: sourced_draft
-review_reasons: []
+- public-key
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -29,8 +21,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [simple-authentication](simple-authentication.md)
-- [authentication](authentication.md)
-- [mechanism](mechanism.md)
-- [verify](verify.md)
-- [identity](identity.md)
+- [public-key](public-key.md)

@@ -1,30 +1,26 @@
 ---
-term: smurf attack
+term: Smurf Attack
 slug: smurf-attack
-manual_locked: false
-summary: '/slang/ A denial-of-service attack that uses IP broadcast addressing to
-  send ICMP ping packets with the intent of flooding a system. (See: fraggle attack,
-  ICMP flood.) Deprecated Term: It is likely that other cultures use different metaphors
-  for this concept.'
-summary_source: IETF RFC 4949 (Deprecated usage)
+summary: 'A denial-of-service attack that uses IP broadcast addressing to send ICMP
+  ping packets with the intent of flooding a system. Deprecated Term: It is likely
+  that other cultures use different metaphors for this concept. Therefore, to avoid
+  international misunderstanding, IDOCs SHOULD NOT use this term.'
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- fraggle-attack
-- icmp-flood
+- denial-of-service
 - broadcast
-- intent
-- flooding
 - internet-control-message-protocol-icmp
-review_status: sourced_draft
-review_reasons: []
+- flooding
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Deprecated usage)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
-> /slang/ A denial-of-service attack that uses IP broadcast addressing to send ICMP ping packets with the intent of flooding a system. (See: fraggle attack, ICMP flood.)
+### IETF RFC 4949 — IETF RFC 4949
+> (D) /slang/ A denial-of-service attack that uses IP broadcast addressing to send ICMP ping packets with the intent of flooding a system. (See: fraggle attack, ICMP flood.)
 >
 > Deprecated Term: It is likely that other cultures use different metaphors for this concept. Therefore, to avoid international misunderstanding, IDOCs SHOULD NOT use this term.
 >
@@ -34,9 +30,7 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [fraggle-attack](fraggle-attack.md)
-- [icmp-flood](icmp-flood.md)
+- [denial-of-service](denial-of-service.md)
 - [broadcast](broadcast.md)
-- [intent](intent.md)
-- [flooding](flooding.md)
 - [internet-control-message-protocol-icmp](internet-control-message-protocol-icmp.md)
+- [flooding](flooding.md)

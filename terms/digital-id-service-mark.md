@@ -1,29 +1,25 @@
 ---
 term: Digital ID(service mark)
 slug: digital-id-service-mark
-manual_locked: false
 summary: 'Synonym for "digital certificate". Deprecated Term: IDOCs SHOULD NOT use
   this term. It is a service mark of a commercial firm, and it unnecessarily duplicates
-  the meaning of a better-established term. (See: credential.)'
-summary_source: IETF RFC 4949 (Deprecated usage)
+  the meaning of a better-established term.'
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- credential
 - digital-certificate
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Deprecated usage)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
-> Synonym for "digital certificate".
+### IETF RFC 4949 — IETF RFC 4949
+> (D) Synonym for "digital certificate".
 >
 > Deprecated Term: IDOCs SHOULD NOT use this term. It is a service mark of a commercial firm, and it unnecessarily duplicates the meaning of a better-established term. (See: credential.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [credential](credential.md)
 - [digital-certificate](digital-certificate.md)

@@ -1,18 +1,13 @@
 ---
 term: interchangeable
 slug: interchangeable
-manual_locked: false
 summary: The ability to combine signals from multiple PNT data sources into a single
   PNT solution, as well as the ability to provide a solution from an alternative source
   when a primary source is not available.
 summary_source: NIST CSRC (NISTIR 8323, NIST IR 8323r1)
 aliases: []
-related_terms:
-- pnt-data
-- pnt-solution
-- availability
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8323, NIST IR 8323r1)
@@ -20,10 +15,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 8323, NIST IR 8323r1)
-> "The ability to combine signals from multiple PNT data sources into a single PNT solution, as well as the ability to provide a solution from an alternative source when a primary source is not available."
+> The ability to combine signals from multiple PNT data sources into a single PNT solution, as well as the ability to provide a solution from an alternative source when a primary source is not available.
 > Link: https://csrc.nist.gov/glossary/term/interchangeable
-
-## Related Terms
-- [pnt-data](pnt-data.md)
-- [pnt-solution](pnt-solution.md)
-- [availability](availability.md)

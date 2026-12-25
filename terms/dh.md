@@ -1,36 +1,16 @@
 ---
 term: DH
 slug: dh
-manual_locked: false
-summary: A method used to securely exchange or establish secret keys across an insecure
-  network. Ephemeral Diffie-Hellman is used to create temporary or single-use secret
-  keys.
-summary_source: NIST CSRC (NIST SP 800-113)
-aliases:
-- Diffie-Hellman
+summary: DH has 3 meanings.
 related_terms:
-- secret
-- ephemeral
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-113)
-  url: https://csrc.nist.gov/glossary/term/dh
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-56A Rev. 2)
-  url: https://csrc.nist.gov/glossary/term/dh
+- diffie-hellman
+- diffie-hellman-algorithm
+- diffie-hellman-key-exchange
+review_status: disambiguation
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-113)
-> "A method used to securely exchange or establish secret keys across an insecure network. Ephemeral Diffie-Hellman is used to create temporary or single-use secret keys."
-> Link: https://csrc.nist.gov/glossary/term/dh
+**DH** can mean:
 
-### NIST CSRC — NIST CSRC (NIST SP 800-56A Rev. 2)
-> "The (non-cofactor) FFC Diffie-Hellman key-agreement primitive."
-> Link: https://csrc.nist.gov/glossary/term/dh
-
-## Related Terms
-- [secret](secret.md)
-- [ephemeral](ephemeral.md)
+- [Diffie-Hellman](diffie-hellman.md): A method used to securely exchange or establish secret keys across an insecure network.
+- [Diffie Hellman (algorithm)](diffie-hellman-algorithm.md): The (non-cofactor) FFC Diffie-Hellman key-agreement primitive.
+- [Diffie-Hellman Key Exchange](diffie-hellman-key-exchange.md): A method that lets two parties derive a shared secret over an untrusted channel without ever sending the secret.

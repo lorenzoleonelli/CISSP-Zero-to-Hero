@@ -1,7 +1,6 @@
 ---
 term: SNMP - Simple Network Management Protocol
 slug: snmp-simple-network-management-protocol
-manual_locked: false
 summary: SNMP, Simple Network Management Protocol is a standard protocol used for
   monitoring and managing devices on an IP network, though it requires careful configuration
   to avoid being exploited by attackers.
@@ -9,8 +8,7 @@ summary_source: Huntress Cybersecurity 101
 aliases: []
 related_terms:
 - simple-network-management-protocol-snmp
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -18,7 +16,7 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "SNMP, Simple Network Management Protocol is a standard protocol used for monitoring and managing devices on an IP network, though it requires careful configuration to avoid being exploited by attackers."
+> SNMP, Simple Network Management Protocol is a standard protocol used for monitoring and managing devices on an IP network, though it requires careful configuration to avoid being exploited by attackers.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms

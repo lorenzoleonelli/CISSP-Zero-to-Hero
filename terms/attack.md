@@ -1,46 +1,40 @@
 ---
-term: Attack
+term: attack
 slug: attack
-manual_locked: false
-summary: An attempt to gain unauthorized access to system services, resources, or
-  information, or an attempt to compromise system integrity. The intentional act of
-  attempting to bypass one or more security services or controls of an information
-  system.
-summary_source: CISA Glossary
-aliases:
-- Double spend (attack)
-- Double spend
+summary: Any kind of malicious activity that attempts to collect, disrupt, deny, degrade,
+  or destroy information system resources or the information itself.
+summary_source: NIST CSRC (CNSSI 4009-2015, NIST IR 8401, NIST IR 8323r1, NIST IR
+  8441)
+aliases: []
 related_terms:
-- penetration
-- violation
-- vulnerability
-- wiretapping
-- blind-attack
-- distributed-attack
-- reflector-attack
-- reflection-attack
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- information-system
+review_status: sourced
 sources:
+- name: NIST CSRC
+  ref: NIST CSRC (CNSSI 4009-2015, NIST IR 8401, NIST IR 8323r1, NIST IR 8441)
+  url: https://csrc.nist.gov/glossary/term/cyber_attack
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-82r3)
+  url: https://csrc.nist.gov/glossary/term/cyber_attack
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
-- name: NIST CSRC
-  ref: NIST CSRC (NISTIR 8202)
-  url: https://csrc.nist.gov/glossary/term/double_spend_attack
 - name: IETF RFC 4949
   ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### CISA — CISA Glossary
-> "An attempt to gain unauthorized access to system services, resources, or information, or an attempt to compromise system integrity. The intentional act of attempting to bypass one or more security services or controls of an information system."
-> Link: https://www.cisa.gov/
+### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST IR 8401, NIST IR 8323r1, NIST IR 8441)
+> Any kind of malicious activity that attempts to collect, disrupt, deny, degrade, or destroy information system resources or the information itself.
+> Link: https://csrc.nist.gov/glossary/term/cyber_attack
 
-### NIST CSRC — NIST CSRC (NISTIR 8202)
-> "An attack where a blockchain network user attempts to explicitly double spend a digital asset."
-> Link: https://csrc.nist.gov/glossary/term/double_spend_attack
+### NIST CSRC — NIST CSRC (NIST SP 800-82r3)
+> An attempt to gain unauthorized access to system services, resources, or information, or an attempt to compromise system integrity, availability, or confidentiality.
+> Link: https://csrc.nist.gov/glossary/term/cyber_attack
+
+### CISA — CISA Glossary
+> An attempt to gain unauthorized access to system services, resources, or information, or an attempt to compromise system integrity. The intentional act of attempting to bypass one or more security services or controls of an information system.
+> Link: https://www.cisa.gov/
 
 ### IETF RFC 4949 — IETF RFC 4949
 > 1. (I) An intentional act by which an entity attempts to evade security services and violate the security policy of a system. That is, an actual assault on system security that derives from an intelligent threat. (See: penetration, violation, vulnerability.)
@@ -78,11 +72,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [penetration](penetration.md)
-- [violation](violation.md)
-- [vulnerability](vulnerability.md)
-- [wiretapping](wiretapping.md)
-- [blind-attack](blind-attack.md)
-- [distributed-attack](distributed-attack.md)
-- [reflector-attack](reflector-attack.md)
-- [reflection-attack](reflection-attack.md)
+- [information-system](information-system.md)

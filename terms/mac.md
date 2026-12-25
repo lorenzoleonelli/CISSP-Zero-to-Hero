@@ -1,16 +1,22 @@
 ---
 term: MAC
 slug: mac
-manual_locked: false
-redirect_to: mandatory-access-control-mac
-summary: Mandatory Access Control controls is where the system controls access to
-  resources based on classification levels assigned to both the objects and the users.
-  These controls cannot be changed by anyone.
-summary_source: SANS Glossary
-aliases: []
+summary: MAC has 6 meanings.
 related_terms:
 - mandatory-access-control-mac
-review_status: redirect
+- media-access-control-mac
+- media-access-control-address
+- medium-access-control
+- message-authentication-code-mac
+- modification-access-and-creation
+review_status: disambiguation
 ---
 
-This term is covered in [Mandatory Access Control (MAC)](mandatory-access-control-mac.md).
+**MAC** can mean:
+
+- [Mandatory Access Control](mandatory-access-control-mac.md): An access control policy that is uniformly enforced across all subjects and objects within the boundary of an information system.
+- [Media Access Control](media-access-control-mac.md): Message Authentication Code.
+- [Media Access Control Address](media-access-control-address.md): A hardware address that uniquely identifies each component of an IEEE 802-based network.
+- [Medium Access Control](medium-access-control.md): Message Authentication Code.
+- [Message Authentication Code](message-authentication-code-mac.md): A cryptographic checksum on data that uses a symmetric key to detect both accidental and intentional modifications of the data.
+- [Modification, Access, and Creation](modification-access-and-creation.md): Message Authentication Code.

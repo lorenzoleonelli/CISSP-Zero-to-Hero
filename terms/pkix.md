@@ -1,19 +1,15 @@
 ---
 term: PKIX
 slug: pkix
-manual_locked: false
-summary: 1a. (I) A contraction of "Public-Key Infrastructure (X.509)", the name of
-  the IETF working group that is specifying an architecture [R3280] and set of protocols
-  [R4210] to provide X.509-based PKI services for the Internet. 1b. (I) A collective
-  name for that Internet PKI architecture and associated set of protocols.
+summary: A contraction of "Public-Key Infrastructure (X.509)", the name of the IETF
+  working group that is specifying an architecture [R3280] and set of protocols [R4210]
+  to provide X.509-based PKI services for the Internet.
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
 - public-key-infrastructure-pki
-- architecture
 - internet-engineering-task-force-ietf
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -30,5 +26,4 @@ sources:
 
 ## Related Terms
 - [public-key-infrastructure-pki](public-key-infrastructure-pki.md)
-- [architecture](architecture.md)
 - [internet-engineering-task-force-ietf](internet-engineering-task-force-ietf.md)

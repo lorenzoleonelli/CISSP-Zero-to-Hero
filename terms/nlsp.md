@@ -1,19 +1,10 @@
 ---
 term: NLSP
 slug: nlsp
-manual_locked: false
-summary: Reference entry for NLSP.
-summary_source: ''
-aliases: []
-related_terms: []
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
+redirect_to: network-layer-security-protocol-nlsp
+summary: An OSI protocol (IS0 11577) for end-to-end encryption services at the top
+  of OSIRM Layer 3. NLSP is derived from SP3 but is more complex.
+review_status: redirect
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "See: Network Layer Security Protocol"
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
+This term is covered in [Network Layer Security Protocol (NLSP)](network-layer-security-protocol-nlsp.md).

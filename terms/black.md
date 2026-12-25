@@ -1,23 +1,15 @@
 ---
 term: BLACK
 slug: black
-manual_locked: false
 summary: 'Designation for data that consists only of cipher text, and for information
   system equipment items or facilities that handle only cipher text. Example: "BLACK
-  key". (See: BCR, color change, RED/BLACK separation. Compare: RED.) 2. (O) /U.S.'
+  key".'
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- bcr
-- color-change
-- red-black-separation
-- red
-- cipher-text
+- ciphertext
 - information-system
-- handle
-- black-key
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -35,11 +27,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [bcr](bcr.md)
-- [color-change](color-change.md)
-- [red-black-separation](red-black-separation.md)
-- [red](red.md)
-- [cipher-text](cipher-text.md)
+- [ciphertext](ciphertext.md)
 - [information-system](information-system.md)
-- [handle](handle.md)
-- [black-key](black-key.md)

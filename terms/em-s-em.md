@@ -1,15 +1,11 @@
 ---
-term: <em>s</em>
+term: <em>S</em>
 slug: em-s-em
-manual_locked: false
 summary: The standard deviation of a random variable =Öò(x-m)2f ( x )dx.
 summary_source: NIST CSRC (NIST SP 800-22 Rev. 1a)
 aliases: []
-related_terms:
-- random-variable
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-22 Rev. 1a)
@@ -29,38 +25,28 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-22 Rev. 1a)
   url: https://csrc.nist.gov/glossary/term/s_uppercase
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
-  url: https://csrc.nist.gov/glossary/term/s_uppercase
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
-> "The standard deviation of a random variable =Öò(x-m)2f ( x )dx."
+> The standard deviation of a random variable =Öò(x-m)2f ( x )dx.
 > Link: https://csrc.nist.gov/glossary/term/s
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-38A)
-> "The number of bits in a data segment."
+> The number of bits in a data segment.
 > Link: https://csrc.nist.gov/glossary/term/s
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
-> "Security strength in bits."
+> Security strength in bits.
 > Link: https://csrc.nist.gov/glossary/term/s
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-56C)
-> "Salt used during randomness extraction."
+> Salt used during randomness extraction.
 > Link: https://csrc.nist.gov/glossary/term/s
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-106)
-> "The desired security strength for a digital signature."
+> The desired security strength for a digital signature.
 > Link: https://csrc.nist.gov/glossary/term/s_uppercase
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
-> "The summation symbol."
+> The summation symbol.
 > Link: https://csrc.nist.gov/glossary/term/s_uppercase
-
-### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
-> "String of bytes."
-> Link: https://csrc.nist.gov/glossary/term/s_uppercase
-
-## Related Terms
-- [random-variable](random-variable.md)

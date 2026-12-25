@@ -1,35 +1,26 @@
 ---
 term: SSO-PIN ORA (SORA)
 slug: sso-pin-ora-sora
-manual_locked: false
-summary: /MISSI/ A MISSI organizational RA that operates in a mode in which the ORA
-  performs all card management functions and, therefore, requires knowledge of the
-  SSO PIN for FORTEZZA PC cards issued to end users.
-summary_source: IETF RFC 4949 (Other / Non-security term)
+summary: A MISSI organizational RA that operates in a mode in which the ORA performs
+  all card management functions and, therefore, requires knowledge of the SSO PIN
+  for FORTEZZA PC cards issued to end users.
+summary_source: IETF RFC 4949
 aliases:
-- SSO-PIN ORA
 - SORA
 related_terms:
-- missi
-- ora
-- system-security-officer-sso
+- single-sign-on
 - personal-identification-number-pin
-- fortezza-trademark
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Other / Non-security term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> "/MISSI/ A MISSI organizational RA that operates in a mode in which the ORA performs all card management functions and, therefore, requires knowledge of the SSO PIN for FORTEZZA PC cards issued to end users."
+### IETF RFC 4949 — IETF RFC 4949
+> (O) /MISSI/ A MISSI organizational RA that operates in a mode in which the ORA performs all card management functions and, therefore, requires knowledge of the SSO PIN for FORTEZZA PC cards issued to end users.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [missi](missi.md)
-- [ora](ora.md)
-- [system-security-officer-sso](system-security-officer-sso.md)
+- [single-sign-on](single-sign-on.md)
 - [personal-identification-number-pin](personal-identification-number-pin.md)
-- [fortezza-trademark](fortezza-trademark.md)

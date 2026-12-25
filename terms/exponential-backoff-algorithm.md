@@ -1,7 +1,6 @@
 ---
 term: Exponential Backoff Algorithm
 slug: exponential-backoff-algorithm
-manual_locked: false
 summary: An exponential backoff algorithm is used to adjust TCP timeout values on
   the fly so that network devices don't continue to timeout sending data over saturated
   links.
@@ -9,8 +8,7 @@ summary_source: SANS Glossary
 aliases: []
 related_terms:
 - transmission-control-protocol-tcp
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -18,7 +16,7 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "An exponential backoff algorithm is used to adjust TCP timeout values on the fly so that network devices don't continue to timeout sending data over saturated links."
+> An exponential backoff algorithm is used to adjust TCP timeout values on the fly so that network devices don't continue to timeout sending data over saturated links.
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms

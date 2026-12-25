@@ -1,18 +1,16 @@
 ---
-term: Defense Discovery Metadata Standard (DDMS)
+term: Defense Discovery Metadata Standard
 slug: defense-discovery-metadata-standard-ddms
-manual_locked: false
 summary: Defines discovery metadata elements for resources posted to community and
   organizational shared spaces throughout the DoD enterprise. Specifically DDMS defines
   a set of information fields that are to be used to describe any data or service
   asset that is made known to the enterprise.
 summary_source: NIST CSRC (NIST SP 800-95)
 aliases:
-- Defense Discovery Metadata Standard
 - DDMS
-related_terms: []
-review_status: sourced_draft
-review_reasons: []
+related_terms:
+- department-of-defense-dod
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-95)
@@ -20,5 +18,8 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-95)
-> "Defines discovery metadata elements for resources posted to community and organizational shared spaces throughout the DoD enterprise. Specifically DDMS defines a set of information fields that are to be used to describe any data or service asset that is made known to the enterprise."
+> Defines discovery metadata elements for resources posted to community and organizational shared spaces throughout the DoD enterprise. Specifically DDMS defines a set of information fields that are to be used to describe any data or service asset that is made known to the enterprise.
 > Link: https://csrc.nist.gov/glossary/term/defense_discovery_metadata_standard
+
+## Related Terms
+- [department-of-defense-dod](department-of-defense-dod.md)

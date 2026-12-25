@@ -1,36 +1,33 @@
 ---
-term: asset identification
+term: Asset Identification
 slug: asset-identification
-manual_locked: false
 summary: SCAP constructs to uniquely identify assets (components) based on known identifiers
   and/or known information about the assets.
-summary_source: NIST CSRC (NIST SP 800-128, NIST SP 800-128)
+summary_source: NIST CSRC (NIST SP 800-128)
 aliases:
 - AI
 related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-128, NIST SP 800-128)
-  url: https://csrc.nist.gov/glossary/term/asset_identification
+  ref: NIST CSRC (NIST SP 800-128)
+  url: https://csrc.nist.gov/glossary/term/ai
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 7693)
-  url: https://csrc.nist.gov/glossary/term/asset_identification
+  url: https://csrc.nist.gov/glossary/term/ai
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 7694)
-  url: https://csrc.nist.gov/glossary/term/asset_identification
+  url: https://csrc.nist.gov/glossary/term/ai
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-128, NIST SP 800-128)
-> "SCAP constructs to uniquely identify assets (components) based on known identifiers and/or known information about the assets."
-> Link: https://csrc.nist.gov/glossary/term/asset_identification
+### NIST CSRC — NIST CSRC (NIST SP 800-128)
+> SCAP constructs to uniquely identify assets (components) based on known identifiers and/or known information about the assets.
+> Link: https://csrc.nist.gov/glossary/term/ai
 
 ### NIST CSRC — NIST CSRC (NISTIR 7693)
-> "The use of attributes and methods to uniquely identify an asset."
-> Link: https://csrc.nist.gov/glossary/term/asset_identification
+> The use of attributes and methods to uniquely identify an asset.
+> Link: https://csrc.nist.gov/glossary/term/ai
 
 ### NIST CSRC — NIST CSRC (NISTIR 7694)
-> "The attributes and methods necessary for uniquely identifying a given asset. A full explanation of asset identification is provided in [NISTIR 7693]."
-> Link: https://csrc.nist.gov/glossary/term/asset_identification
+> The attributes and methods necessary for uniquely identifying a given asset. A full explanation of asset identification is provided in [NISTIR 7693].
+> Link: https://csrc.nist.gov/glossary/term/ai

@@ -1,29 +1,25 @@
 ---
 term: Extensible Markup Language (XML)
 slug: extensible-markup-language-xml
-manual_locked: false
-summary: A version of Standard Generalized Markup Language (ISO 8879) that separately
-  represents a document's content and its structure. XML was designed by W3C for use
-  on the World Wide Web.
-summary_source: IETF RFC 4949 (Normative / Defined term)
+summary: a flexible text format designed to describe data for electronic publishing.
+summary_source: NIST CSRC (NISTIR 7250, NISTIR 7387)
 aliases:
-- Extensible Markup Language
 - XML
-related_terms:
-- information-security-officer
-- w3c
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
+- name: NIST CSRC
+  ref: NIST CSRC (NISTIR 7250, NISTIR 7387)
+  url: https://csrc.nist.gov/glossary/term/xml
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "A version of Standard Generalized Markup Language (ISO 8879) that separately represents a document's content and its structure. XML was designed by W3C for use on the World Wide Web."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
+### NIST CSRC — NIST CSRC (NISTIR 7250, NISTIR 7387)
+> a flexible text format designed to describe data for electronic publishing.
+> Link: https://csrc.nist.gov/glossary/term/xml
 
-## Related Terms
-- [information-security-officer](information-security-officer.md)
-- [w3c](w3c.md)
+### IETF RFC 4949 — IETF RFC 4949
+> (N) A version of Standard Generalized Markup Language (ISO 8879) that separately represents a document's content and its structure. XML was designed by W3C for use on the World Wide Web.
+> Link: https://datatracker.ietf.org/doc/html/rfc4949

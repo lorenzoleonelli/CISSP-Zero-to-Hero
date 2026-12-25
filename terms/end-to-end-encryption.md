@@ -1,30 +1,26 @@
 ---
 term: end-to-end encryption
 slug: end-to-end-encryption
-manual_locked: false
-summary: 'Continuous protection of data that flows between two points in a network,
+summary: Continuous protection of data that flows between two points in a network,
   effected by encrypting data when it leaves its source, keeping it encrypted while
   it passes through any intermediate computers (such as routers), and decrypting it
-  only when it arrives at the intended final destination. (See: wiretapping.'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+  only when it arrives at the intended final destination.
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- wiretapping
-- link-encryption
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- router
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 - name: Huntress
   ref: Huntress Cybersecurity 101
   url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> Continuous protection of data that flows between two points in a network, effected by encrypting data when it leaves its source, keeping it encrypted while it passes through any intermediate computers (such as routers), and decrypting it only when it arrives at the intended final destination. (See: wiretapping. Compare: link encryption.)
+### IETF RFC 4949 — IETF RFC 4949
+> (I) Continuous protection of data that flows between two points in a network, effected by encrypting data when it leaves its source, keeping it encrypted while it passes through any intermediate computers (such as routers), and decrypting it only when it arrives at the intended final destination. (See: wiretapping. Compare: link encryption.)
 >
 > Examples: A few are BLACKER, CANEWARE, IPLI, IPsec, PLI, SDNS, SILS, SSH, SSL, TLS.
 >
@@ -32,9 +28,8 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ### Huntress — Huntress Cybersecurity 101
-> "End-to-end encryption is a method of securing communication by ensuring that only the sender and the intended recipient can read the messages or access the data being exchanged."
+> End-to-end encryption is a method of securing communication by ensuring that only the sender and the intended recipient can read the messages or access the data being exchanged.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [wiretapping](wiretapping.md)
-- [link-encryption](link-encryption.md)
+- [router](router.md)

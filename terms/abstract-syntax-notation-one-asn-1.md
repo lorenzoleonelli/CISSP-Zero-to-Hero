@@ -1,32 +1,22 @@
 ---
 term: Abstract Syntax Notation One (ASN.1)
 slug: abstract-syntax-notation-one-asn-1
-manual_locked: false
-summary: 'A standard for describing data objects. [Larm, X680] (See: CMS.) Usage:
-  IDOCs SHOULD use the term "ASN.1" narrowly to describe the notation or language
-  called "Abstract Syntax Notation One".'
-summary_source: IETF RFC 4949 (Normative / Defined term)
+summary: 'A standard for describing data objects. [Larm, X680] Usage: IDOCs SHOULD
+  use the term "ASN.1" narrowly to describe the notation or language called "Abstract
+  Syntax Notation One".'
+summary_source: IETF RFC 4949
 aliases:
-- Abstract Syntax Notation One
 - ASN.1
-related_terms:
-- cms
-- basic-encoding-rules-ber
-- autonomous-system-number-asn
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> A standard for describing data objects. [Larm, X680] (See: CMS.)
+### IETF RFC 4949 — IETF RFC 4949
+> (N) A standard for describing data objects. [Larm, X680] (See: CMS.)
 >
 > Usage: IDOCs SHOULD use the term "ASN.1" narrowly to describe the notation or language called "Abstract Syntax Notation One". IDOCs MAY use the term more broadly to encompass the notation, its
 >
@@ -36,12 +26,3 @@ sources:
 >
 > In ASN.1, formal names are written without spaces, and separate words in a name are indicated by capitalizing the first letter of each word except the first word. For example, the name of a CRL is "certificateRevocationList".
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "See: Abstract Syntax Notation One."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [cms](cms.md)
-- [basic-encoding-rules-ber](basic-encoding-rules-ber.md)
-- [autonomous-system-number-asn](autonomous-system-number-asn.md)

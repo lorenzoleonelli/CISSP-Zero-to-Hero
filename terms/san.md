@@ -1,33 +1,10 @@
 ---
 term: SAN
 slug: san
-manual_locked: false
-summary: A field in an X.509 certificate that identifies one or more fully qualified
-  domain names, IP addresses, email addresses, URIs, or UPNs to be associated with
-  the public key contained in a certificate.
-summary_source: NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D)
-aliases:
-- Storage Area Network
-- Subject Alternative Name
-related_terms:
-- x-509-certificate
-- domain
-- public-key
-- certificate
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D)
-  url: https://csrc.nist.gov/glossary/term/san
+redirect_to: storage-area-network-san
+summary: A dedicated network that gives servers block-level access to shared storage,
+  using technologies such as Fibre Channel or iSCSI.
+review_status: redirect
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D)
-> "A field in an X.509 certificate that identifies one or more fully qualified domain names, IP addresses, email addresses, URIs, or UPNs to be associated with the public key contained in a certificate."
-> Link: https://csrc.nist.gov/glossary/term/san
-
-## Related Terms
-- [x-509-certificate](x-509-certificate.md)
-- [domain](domain.md)
-- [public-key](public-key.md)
-- [certificate](certificate.md)
+This term is covered in [Storage Area Network (SAN)](storage-area-network-san.md).

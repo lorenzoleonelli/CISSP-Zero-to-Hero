@@ -1,31 +1,19 @@
 ---
 term: system entity
 slug: system-entity
-manual_locked: false
 summary: 'An active part of a system -- a person, a set of persons (e.g., some kind
   of organization), an automated process, or a set of processes (see: subsystem) --
-  that has a specific set of capabilities. (Compare: subject, user.)'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+  that has a specific set of capabilities.'
+summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- subject
-- user
-- automated-process
-- subsystem
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "An active part of a system -- a person, a set of persons (e.g., some kind of organization), an automated process, or a set of processes (see: subsystem) -- that has a specific set of capabilities. (Compare: subject, user.)"
+### IETF RFC 4949 — IETF RFC 4949
+> (I) An active part of a system -- a person, a set of persons (e.g., some kind of organization), an automated process, or a set of processes (see: subsystem) -- that has a specific set of capabilities. (Compare: subject, user.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [subject](subject.md)
-- [user](user.md)
-- [automated-process](automated-process.md)
-- [subsystem](subsystem.md)

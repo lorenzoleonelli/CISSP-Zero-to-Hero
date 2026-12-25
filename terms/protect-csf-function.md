@@ -1,26 +1,23 @@
 ---
 term: protect (CSF function)
 slug: protect-csf-function
-manual_locked: false
 summary: Develop and implement the appropriate safeguards to ensure delivery of critical
   infrastructure services.
-summary_source: NIST CSRC (NIST SP 800-37 Rev. 2, NIST Cybersecurity Framework Version
-  1.1)
+summary_source: NIST CSRC (NIST SP 800-37 Rev. 2)
 aliases:
 - PR
 related_terms:
-- ci
-review_status: sourced_draft
-review_reasons: []
+- critical-infrastructure
+review_status: sourced
 sources:
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-37 Rev. 2, NIST Cybersecurity Framework Version 1.1)
-  url: https://csrc.nist.gov/glossary/term/protect_csf
+  ref: NIST CSRC (NIST SP 800-37 Rev. 2)
+  url: https://csrc.nist.gov/glossary/term/pr
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2, NIST Cybersecurity Framework Version 1.1)
-> "Develop and implement the appropriate safeguards to ensure delivery of critical infrastructure services."
-> Link: https://csrc.nist.gov/glossary/term/protect_csf
+### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2)
+> Develop and implement the appropriate safeguards to ensure delivery of critical infrastructure services.
+> Link: https://csrc.nist.gov/glossary/term/pr
 
 ## Related Terms
-- [ci](ci.md)
+- [critical-infrastructure](critical-infrastructure.md)

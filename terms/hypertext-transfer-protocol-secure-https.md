@@ -1,17 +1,15 @@
 ---
 term: Hypertext Transfer Protocol Secure (HTTPS)
 slug: hypertext-transfer-protocol-secure-https
-manual_locked: false
 summary: HTTP transmitted over TLS.
 summary_source: NIST CSRC (NIST SP 1800-21C)
 aliases:
-- Hypertext Transfer Protocol Secure
 - HTTPS
+- Hyper Text Transfer Protocol Secure
 related_terms:
 - hypertext-transfer-protocol-http
 - transport-layer-security-tls
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 1800-21C)
@@ -19,7 +17,7 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 1800-21C)
-> "HTTP transmitted over TLS."
+> HTTP transmitted over TLS.
 > Link: https://csrc.nist.gov/glossary/term/hypertext_transfer_protocol_secure
 
 ## Related Terms

@@ -1,16 +1,13 @@
 ---
 term: Multi-Signature
 slug: multi-signature
-manual_locked: false
 summary: A cryptographic signature scheme where the process of signing information
   (e.g., a transaction) is distributed among multiple private keys.
 summary_source: NIST CSRC (NISTIR 8301)
 aliases: []
 related_terms:
-- signature
-- transaction
-review_status: sourced_draft
-review_reasons: []
+- private-key
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8301)
@@ -18,9 +15,8 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 8301)
-> "A cryptographic signature scheme where the process of signing information (e.g., a transaction) is distributed among multiple private keys."
+> A cryptographic signature scheme where the process of signing information (e.g., a transaction) is distributed among multiple private keys.
 > Link: https://csrc.nist.gov/glossary/term/multi_signature
 
 ## Related Terms
-- [signature](signature.md)
-- [transaction](transaction.md)
+- [private-key](private-key.md)

@@ -1,19 +1,12 @@
 ---
 term: Adversary
 slug: adversary
-manual_locked: false
 summary: An individual, group, organization, or government that conducts or has the
   intent to conduct detrimental activities.
 summary_source: CISA Glossary
 aliases: []
-related_terms:
-- cracker
-- intruder
-- hacker
-- intent
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -24,7 +17,7 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "An individual, group, organization, or government that conducts or has the intent to conduct detrimental activities."
+> An individual, group, organization, or government that conducts or has the intent to conduct detrimental activities.
 > Link: https://www.cisa.gov/
 
 ### IETF RFC 4949 — IETF RFC 4949
@@ -32,9 +25,3 @@ sources:
 >
 > 2. (I) An entity that is a threat to a system.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [cracker](cracker.md)
-- [intruder](intruder.md)
-- [hacker](hacker.md)
-- [intent](intent.md)

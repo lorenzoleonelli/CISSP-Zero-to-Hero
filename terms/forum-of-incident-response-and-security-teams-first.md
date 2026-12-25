@@ -1,32 +1,24 @@
 ---
-term: Forum of Incident Response and Security Teams (FIRST)
+term: Forum of Incident Response and Security Teams
 slug: forum-of-incident-response-and-security-teams-first
-manual_locked: false
 summary: 'An international consortium of CSIRTs (e.g., CIAC) that work together to
-  handle computer security incidents and promote preventive activities. (See: CSIRT,
-  security incident.) Tutorial: FIRST was founded in 1990 and, as of July 2004, had
-  more than 100 members spanning the globe.'
-summary_source: IETF RFC 4949 (Normative / Defined term)
+  handle computer security incidents and promote preventive activities. Tutorial:
+  FIRST was founded in 1990 and, as of July 2004, had more than 100 members spanning
+  the globe.'
+summary_source: IETF RFC 4949
 aliases:
-- Forum of Incident Response and Security Teams
 - FIRST
 related_terms:
-- computer-security-incident-response-team-csirt
-- security-incident
-- handle
-- compusec
-- ciac
-- first
-review_status: sourced_draft
-review_reasons: []
+- computer-security-incident
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> An international consortium of CSIRTs (e.g., CIAC) that work together to handle computer security incidents and promote preventive activities. (See: CSIRT, security incident.)
+### IETF RFC 4949 — IETF RFC 4949
+> (N) An international consortium of CSIRTs (e.g., CIAC) that work together to handle computer security incidents and promote preventive activities. (See: CSIRT, security incident.)
 >
 > Tutorial: FIRST was founded in 1990 and, as of July 2004, had more than 100 members spanning the globe. Its mission includes:
 > - Provide members with technical information, tools, methods, assistance, and guidance.
@@ -37,9 +29,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [computer-security-incident-response-team-csirt](computer-security-incident-response-team-csirt.md)
-- [security-incident](security-incident.md)
-- [handle](handle.md)
-- [compusec](compusec.md)
-- [ciac](ciac.md)
-- [first](first.md)
+- [computer-security-incident](computer-security-incident.md)

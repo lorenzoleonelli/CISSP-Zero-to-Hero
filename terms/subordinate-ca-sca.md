@@ -1,24 +1,14 @@
 ---
-term: subordinate CA (SCA)
+term: subordinate CA
 slug: subordinate-ca-sca
-manual_locked: false
-summary: 'A CA whose public-key certificate is issued by another (superior) CA. (See:
-  certification hierarchy. Compare: cross- certification.) 2. (O) /MISSI/ The fourth-highest
-  (i.e., bottom) level of a MISSI certification hierarchy; a MISSI CA whose public-key
-  certificate is signed by a MISSI CA rather than by a MISSI PCA.'
+summary: A CA whose public-key certificate is issued by another (superior) CA.
 summary_source: IETF RFC 4949
 aliases:
-- subordinate CA
 - SCA
 related_terms:
-- certification-hierarchy
-- cross-certification
-- certificate
-- certification
-- missi
-- pca
-review_status: sourced_draft
-review_reasons: []
+- certificate-authority-ca
+- public-key
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -32,9 +22,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [certification-hierarchy](certification-hierarchy.md)
-- [cross-certification](cross-certification.md)
-- [certificate](certificate.md)
-- [certification](certification.md)
-- [missi](missi.md)
-- [pca](pca.md)
+- [certificate-authority-ca](certificate-authority-ca.md)
+- [public-key](public-key.md)

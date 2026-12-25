@@ -1,21 +1,10 @@
 ---
 term: Inside(r) Threat
 slug: inside-r-threat
-manual_locked: false
-summary: A person or group of persons within an organization who pose a potential
-  risk through violating security policies.
-summary_source: CISA Glossary
-aliases: []
-related_terms: []
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
+redirect_to: insider-threat
+summary: The threat that an insider will use her/his authorized access, wittingly
+  or unwittingly, to do harm to the security of the United States.
+review_status: redirect
 ---
 
-### CISA — CISA Glossary
-> A person or group of persons within an organization who pose a potential risk through violating security policies.
-> One or more individuals with the access and/or inside knowledge of a company, organization, or enterprise that would allow them to exploit the vulnerabilities of that entity's security, systems, services, products, or facilities with the intent to cause harm.
-> Link: https://www.cisa.gov/
+This term is covered in [insider threat](insider-threat.md).

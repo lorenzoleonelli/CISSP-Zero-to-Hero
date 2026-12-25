@@ -1,25 +1,20 @@
 ---
-term: no-lone zone
+term: no-lone zone (NLZ)
 slug: no-lone-zone
-manual_locked: false
-summary: 'A room or other space or area to which no person may have unaccompanied
-  access and that, when occupied, is required to be occupied by two or more appropriately
-  authorized persons. [C4009] (See: dual control.)'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
-aliases: []
-related_terms:
-- dual-control
-review_status: sourced_draft
-review_reasons: []
+summary: A room or other space or area to which no person may have unaccompanied access
+  and that, when occupied, is required to be occupied by two or more appropriately
+  authorized persons. [C4009]
+summary_source: IETF RFC 4949
+aliases:
+- NLZ
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "A room or other space or area to which no person may have unaccompanied access and that, when occupied, is required to be occupied by two or more appropriately authorized persons. [C4009] (See: dual control.)"
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A room or other space or area to which no person may have unaccompanied access and that, when occupied, is required to be occupied by two or more appropriately authorized persons. [C4009] (See: dual control.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [dual-control](dual-control.md)

@@ -1,56 +1,56 @@
 ---
 term: Password
 slug: password
-manual_locked: false
-summary: A string of characters (letters, numbers, and other symbols) used to authenticate
-  an identity or to verify access authorization.
-summary_source: CISA Glossary
+summary: A type of authenticator consisting of a character string that is intended
+  to be memorized or memorable by the subscriber to permit the claimant to demonstrate
+  something they know as part of an authentication process. Passwords were referred
+  to as memorized secrets in the initial release of SP 800-63B.
+summary_source: NIST CSRC (NIST SP 800-63-4)
 aliases: []
-related_terms:
-- challenge-response
-- authentication-information
-- pin
-- simple-authentication
-- one-time-password
-- strong-authentication
-- authenticate
-- identity
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: IETF RFC 4949
-  ref: IETF RFC 4949
-  url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-63-4)
+  url: https://csrc.nist.gov/glossary/term/memorized_secret
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-12 Rev. 1, NIST SP 800-82 Rev. 2)
+  url: https://csrc.nist.gov/glossary/term/memorized_secret
+- name: NIST CSRC
+  ref: NIST CSRC (CNSSI 4009-2015)
+  url: https://csrc.nist.gov/glossary/term/memorized_secret
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-63-2)
+  url: https://csrc.nist.gov/glossary/term/memorized_secret
+- name: NIST CSRC
+  ref: NIST CSRC (NIST IR 8459)
+  url: https://csrc.nist.gov/glossary/term/memorized_secret
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NISTIR 7621 Rev. 1, NIST SP 800-57
+    Part 1 Rev. 3)
+  url: https://csrc.nist.gov/glossary/term/memorized_secret
 ---
 
-### CISA — CISA Glossary
-> "A string of characters (letters, numbers, and other symbols) used to authenticate an identity or to verify access authorization."
-> Link: https://www.cisa.gov/
+### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
+> A type of authenticator consisting of a character string that is intended to be memorized or memorable by the subscriber to permit the claimant to demonstrate something they know as part of an authentication process. Passwords were referred to as memorized secrets in the initial release of SP 800-63B.
+> Link: https://csrc.nist.gov/glossary/term/memorized_secret
 
-### IETF RFC 4949 — IETF RFC 4949
-> 1a. (I) A secret data value, usually a character string, that is presented to a system by a user to authenticate the user's identity. (See: authentication information, challenge-response, PIN, simple authentication.)
->
-> 1b. (O) "A character string used to authenticate an identity." [CSC2]
->
-> 1c. (O) "A string of characters (letters, numbers, and other symbols) used to authenticate an identity or to verify access authorization." [FP140]
->
-> 1d. (O) "A secret that a claimant memorizes and uses to authenticate his or her identity. Passwords are typically character strings." [SP63]
->
-> Tutorial: A password is usually paired with a user identifier that is explicit in the authentication process, although in some cases the identifier may be implicit. A password is usually verified by matching it to a stored value held by the access control system for that identifier.
->
-> Using a password as authentication information is based on assuming that the password is known only by the system entity for which the identity is being authenticated. Therefore, in a network environment where wiretapping is possible, simple authentication that relies on transmission of static (i.e., repetitively used) passwords in cleartext form is inadequate. (See: one-time password, strong authentication.)
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
+### NIST CSRC — NIST CSRC (NIST SP 800-12 Rev. 1, NIST SP 800-82 Rev. 2)
+> A string of characters (letters, numbers, and other symbols) used to authenticate an identity or to verify access authorization.
+> Link: https://csrc.nist.gov/glossary/term/memorized_secret
 
-## Related Terms
-- [challenge-response](challenge-response.md)
-- [authentication-information](authentication-information.md)
-- [pin](pin.md)
-- [simple-authentication](simple-authentication.md)
-- [one-time-password](one-time-password.md)
-- [strong-authentication](strong-authentication.md)
-- [authenticate](authenticate.md)
-- [identity](identity.md)
+### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
+> A protected/private string of letters, numbers, and/or special characters used to authenticate an identity or to authorize access to data.
+> Link: https://csrc.nist.gov/glossary/term/memorized_secret
+
+### NIST CSRC — NIST CSRC (NIST SP 800-63-2)
+> A secret that a Claimant memorizes and uses to authenticate his or her identity. Passwords are typically character strings.
+> Link: https://csrc.nist.gov/glossary/term/memorized_secret
+
+### NIST CSRC — NIST CSRC (NIST IR 8459)
+> A string of characters (letters, numbers, and other symbols) that is used to authenticate an identity, to verify access authorization, or to derive cryptographic keys.
+> Link: https://csrc.nist.gov/glossary/term/memorized_secret
+
+### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 1 Rev. 4, NISTIR 7621 Rev. 1, NIST SP 800-57 Part 1 Rev. 3)
+> A string of characters (letters, numbers and other symbols) that are used to authenticate an identity, to verify access authorization or to derive cryptographic keys.
+> Link: https://csrc.nist.gov/glossary/term/memorized_secret

@@ -1,14 +1,11 @@
 ---
 term: loc-RIB
 slug: loc-rib
-manual_locked: false
 summary: Routes selected from the adj-RIB-In table.
 summary_source: NIST CSRC (NIST SP 800-54)
 aliases: []
-related_terms:
-- adj-rib-in
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-54)
@@ -16,8 +13,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-54)
-> "Routes selected from the adj-RIB-In table."
+> Routes selected from the adj-RIB-In table.
 > Link: https://csrc.nist.gov/glossary/term/loc_rib
-
-## Related Terms
-- [adj-rib-in](adj-rib-in.md)

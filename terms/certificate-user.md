@@ -1,19 +1,16 @@
 ---
 term: certificate user
 slug: certificate-user
-manual_locked: false
 summary: 'A system entity that depends on the validity of information (such as another
-  entity''s public key value) provided by a digital certificate. (See: relying party.'
+  entity''s public key value) provided by a digital certificate. Usage: The depending
+  entity may be a human being or an organization, or a device or process controlled
+  by a human or organization.'
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- user
-- relying-party
-- system-entity
 - public-key
 - digital-certificate
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -33,8 +30,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [user](user.md)
-- [relying-party](relying-party.md)
-- [system-entity](system-entity.md)
 - [public-key](public-key.md)
 - [digital-certificate](digital-certificate.md)

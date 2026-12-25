@@ -1,24 +1,15 @@
 ---
 term: Capability
 slug: capability
-manual_locked: false
-summary: The means to accomplish a mission, function, or objective.
-summary_source: CISA Glossary
-aliases:
-- Capability, Security
+summary: A combination of mutually reinforcing controls implemented by technical means,
+  physical means, and procedural means. Such controls are typically selected to achieve
+  a common information security or privacy purpose.
+summary_source: NIST CSRC (NIST SP 800-37 Rev. 2)
+aliases: []
 related_terms:
-- capability-security
-- mission
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- information-security
+review_status: sourced
 sources:
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: NIST CSRC
-  ref: NIST CSRC (NIST IR 8355)
-  url: https://csrc.nist.gov/glossary/term/capability
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-37 Rev. 2)
   url: https://csrc.nist.gov/glossary/term/capability
@@ -26,51 +17,42 @@ sources:
   ref: NIST CSRC (NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5)
   url: https://csrc.nist.gov/glossary/term/capability
 - name: NIST CSRC
+  ref: NIST CSRC (NIST IR 8355)
+  url: https://csrc.nist.gov/glossary/term/capability
+- name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-53B)
-  url: https://csrc.nist.gov/glossary/term/capability
-- name: NIST CSRC
-  ref: NIST CSRC (NISTIR 8011 Vol. 1)
-  url: https://csrc.nist.gov/glossary/term/capability
-- name: NIST CSRC
-  ref: NIST CSRC (NISTIR 8011 Vol. 1)
   url: https://csrc.nist.gov/glossary/term/capability
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8228)
   url: https://csrc.nist.gov/glossary/term/capability
+- name: CISA
+  ref: CISA Glossary
+  url: https://www.cisa.gov/
 ---
 
-### CISA — CISA Glossary
-> "The means to accomplish a mission, function, or objective."
-> Link: https://www.cisa.gov/
-
-### NIST CSRC — NIST CSRC (NIST IR 8355)
-> "A person’s potential to accomplish something."
-> Link: https://csrc.nist.gov/glossary/term/capability
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-37 Rev. 2)
-> "A combination of mutually reinforcing controls implemented by technical means, physical means, and procedural means. Such controls are typically selected to achieve a common information security or privacy purpose."
+> A combination of mutually reinforcing controls implemented by technical means, physical means, and procedural means. Such controls are typically selected to achieve a common information security or privacy purpose.
 > Link: https://csrc.nist.gov/glossary/term/capability
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5)
-> "A combination of mutually reinforcing security and/or privacy controls implemented by technical, physical, and procedural means. Such controls are typically selected to achieve a common information security- or privacy-related purpose."
+> A combination of mutually reinforcing security and/or privacy controls implemented by technical, physical, and procedural means. Such controls are typically selected to achieve a common information security- or privacy-related purpose.
+> Link: https://csrc.nist.gov/glossary/term/capability
+
+### NIST CSRC — NIST CSRC (NIST IR 8355)
+> A person’s potential to accomplish something.
 > Link: https://csrc.nist.gov/glossary/term/capability
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-53B)
-> "A combination of mutually reinforcing security and/or privacy controls implemented by technical means, physical means, and procedural means. Such controls are typically selected to achieve a common information security- or privacy-related purpose."
-> Link: https://csrc.nist.gov/glossary/term/capability
-
-### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
-> "See Capability, Security."
-> Link: https://csrc.nist.gov/glossary/term/capability
-
-### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
-> "A set of mutually reinforcing security controls implemented by technical, physical, and procedural means. Such controls are typically selected to achieve a common information security-related purpose."
+> A combination of mutually reinforcing security and/or privacy controls implemented by technical means, physical means, and procedural means. Such controls are typically selected to achieve a common information security- or privacy-related purpose.
 > Link: https://csrc.nist.gov/glossary/term/capability
 
 ### NIST CSRC — NIST CSRC (NISTIR 8228)
-> "A feature or function."
+> A feature or function.
 > Link: https://csrc.nist.gov/glossary/term/capability
 
+### CISA — CISA Glossary
+> The means to accomplish a mission, function, or objective.
+> Link: https://www.cisa.gov/
+
 ## Related Terms
-- [capability-security](capability-security.md)
-- [mission](mission.md)
+- [information-security](information-security.md)

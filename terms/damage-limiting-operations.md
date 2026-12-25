@@ -1,7 +1,6 @@
 ---
-term: damage-limiting operations
+term: damage-limiting operations (DLO)
 slug: damage-limiting-operations
-manual_locked: false
 summary: Procedural and operational measures that use system capabilities to maximize
   the ability of an organization to detect successful system compromises by an adversary
   and to limit the effects of such compromises (both detected and undetected).
@@ -10,8 +9,7 @@ aliases:
 - DLO
 related_terms:
 - adversary
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-172, NIST SP 800-172A, NIST SP 800-172r3)
@@ -19,7 +17,7 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-172, NIST SP 800-172A, NIST SP 800-172r3)
-> "Procedural and operational measures that use system capabilities to maximize the ability of an organization to detect successful system compromises by an adversary and to limit the effects of such compromises (both detected and undetected)."
+> Procedural and operational measures that use system capabilities to maximize the ability of an organization to detect successful system compromises by an adversary and to limit the effects of such compromises (both detected and undetected).
 > Link: https://csrc.nist.gov/glossary/term/damage_limiting_operations
 
 ## Related Terms

@@ -1,20 +1,13 @@
 ---
 term: Phishing as a Service (PhaaS)
 slug: phishing-as-a-service-phaas
-manual_locked: false
 summary: A subscription-based cybercrime model where developers build, host, and maintain
   phishing infrastructure and rent it out to low-skill attackers ("affiliates").
 summary_source: CISA Glossary
-aliases:
-- Phishing as a Service
-- PhaaS
-- Phishing-as-a-Service (PhaaS)
-- Phishing-as-a-Service
+aliases: []
 related_terms:
 - phishing
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -25,11 +18,11 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "A subscription-based cybercrime model where developers build, host, and maintain phishing infrastructure and rent it out to low-skill attackers ("affiliates")."
+> A subscription-based cybercrime model where developers build, host, and maintain phishing infrastructure and rent it out to low-skill attackers ("affiliates").
 > Link: https://www.cisa.gov/
 
 ### Huntress — Huntress Cybersecurity 101
-> "Phishing-as-a-Service (PhaaS) is a cybercrime business model in which attackers sell or lease ready-made phishing tools, such as email templates, fake websites, and infrastructure, to other criminals, enabling them to launch phishing campaigns with little to no technical expertise. By lowering the barrier to entry, PhaaS significantly increases the scale and sophistication of phishing attacks."
+> Phishing-as-a-Service (PhaaS) is a cybercrime business model in which attackers sell or lease ready-made phishing tools, such as email templates, fake websites, and infrastructure, to other criminals, enabling them to launch phishing campaigns with little to no technical expertise. By lowering the barrier to entry, PhaaS significantly increases the scale and sophistication of phishing attacks.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms

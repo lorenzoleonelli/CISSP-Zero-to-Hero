@@ -1,15 +1,11 @@
 ---
 term: Cybersecurity Risk
 slug: cybersecurity-risk
-manual_locked: false
 summary: An effect of uncertainty on or within information and technology.
 summary_source: NIST CSRC (NIST CSWP 50)
 aliases: []
-related_terms:
-- uncertainty
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST CSWP 50)
@@ -20,12 +16,9 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST CSWP 50)
-> "An effect of uncertainty on or within information and technology. Cybersecurity risks relate to the loss of confidentiality, integrity, or availability of information, data, or information (or control) systems and reflect the potential adverse impacts to organizational operations (i.e., mission, functions, image, or reputation) and assets, individuals, other organizations, and the Nation."
+> An effect of uncertainty on or within information and technology. Cybersecurity risks relate to the loss of confidentiality, integrity, or availability of information, data, or information (or control) systems and reflect the potential adverse impacts to organizational operations (i.e., mission, functions, image, or reputation) and assets, individuals, other organizations, and the Nation.
 > Link: https://csrc.nist.gov/glossary/term/cybersecurity_risk
 
 ### NIST CSRC — NIST CSRC (NISTIR 8286)
-> "An effect of uncertainty on or within information and technology. Cybersecurity risks relate to the loss of confidentiality, integrity, or availability of information, data, or information (or control) systems and reflect the potential adverse impacts to organizational operations (i.e., mission, functions, image, or reputation) and assets, individuals, other organizations, and the Nation. (Definition based on ISO Guide 73 [6] and NIST SP 800-60 Vol. 1 Rev. 1 [7])"
+> An effect of uncertainty on or within information and technology. Cybersecurity risks relate to the loss of confidentiality, integrity, or availability of information, data, or information (or control) systems and reflect the potential adverse impacts to organizational operations (i.e., mission, functions, image, or reputation) and assets, individuals, other organizations, and the Nation. (Definition based on ISO Guide 73 [6] and NIST SP 800-60 Vol. 1 Rev. 1 [7])
 > Link: https://csrc.nist.gov/glossary/term/cybersecurity_risk
-
-## Related Terms
-- [uncertainty](uncertainty.md)

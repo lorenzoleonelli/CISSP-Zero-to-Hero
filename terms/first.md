@@ -1,51 +1,12 @@
 ---
 term: FIRST
 slug: first
-manual_locked: false
+redirect_to: forum-of-incident-response-and-security-teams-first
 summary: 'An international consortium of CSIRTs (e.g., CIAC) that work together to
-  handle computer security incidents and promote preventive activities. (See: CSIRT,
-  security incident.) Tutorial: FIRST was founded in 1990 and, as of July 2004, had
-  more than 100 members spanning the globe.'
-summary_source: IETF RFC 4949 (Normative / Defined term)
-aliases:
-- Forum of Incident Response and Security Teams (FIRST)
-- Forum of Incident Response and Security Teams
-related_terms:
-- computer-security-incident-response-team-csirt
-- security-incident
-- handle
-- compusec
-- ciac
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
-sources:
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
+  handle computer security incidents and promote preventive activities. Tutorial:
+  FIRST was founded in 1990 and, as of July 2004, had more than 100 members spanning
+  the globe.'
+review_status: redirect
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "See: Forum of Incident Response and Security Teams."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> An international consortium of CSIRTs (e.g., CIAC) that work together to handle computer security incidents and promote preventive activities. (See: CSIRT, security incident.)
->
-> Tutorial: FIRST was founded in 1990 and, as of July 2004, had more than 100 members spanning the globe. Its mission includes:
-> - Provide members with technical information, tools, methods, assistance, and guidance.
-> - Coordinate proactive liaison activities and analytical support.
-> - Encourage development of quality products and services.
-> - Improve national and international information security for governments, private industry, academia, and the individual.
-> - Enhance the image and status of the CSIRT community.
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [computer-security-incident-response-team-csirt](computer-security-incident-response-team-csirt.md)
-- [security-incident](security-incident.md)
-- [handle](handle.md)
-- [compusec](compusec.md)
-- [ciac](ciac.md)
+This term is covered in [Forum of Incident Response and Security Teams](forum-of-incident-response-and-security-teams-first.md).

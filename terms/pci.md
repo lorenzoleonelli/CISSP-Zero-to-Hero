@@ -1,29 +1,10 @@
 ---
 term: PCI
 slug: pci
-manual_locked: false
-summary: Reference entry for PCI.
-summary_source: ''
-aliases:
-- protocol control information (PCI)
-- protocol control information
-related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
-sources:
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
+redirect_to: payment-card-industry-pci
+summary: The organizations that issue, accept and process payment cards. Its Security
+  Standards Council maintains PCI DSS.
+review_status: redirect
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "See: "protocol control information" under "protocol data unit"."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "See: secondary definition under "protocol data unit"."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
+This term is covered in [Payment Card Industry (PCI)](payment-card-industry-pci.md).

@@ -1,16 +1,12 @@
 ---
 term: Security Development Operations (SecDevOps)
 slug: security-development-operations-secdevops
-manual_locked: false
 summary: A software development approach that places security as the primary, foundational
   requirement before writing any code or building infrastructure.
 summary_source: CISA Glossary
-aliases:
-- Security Development Operations
-- SecDevOps
+aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -18,5 +14,5 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "A software development approach that places security as the primary, foundational requirement before writing any code or building infrastructure."
+> A software development approach that places security as the primary, foundational requirement before writing any code or building infrastructure.
 > Link: https://www.cisa.gov/

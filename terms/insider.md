@@ -1,18 +1,12 @@
 ---
 term: insider
 slug: insider
-manual_locked: false
 summary: Any person with authorized access to any United States Government resource
   to include personnel, facilities, information, equipment, networks, or systems.
 summary_source: NIST CSRC (CNSSI 4009-2015)
 aliases: []
-related_terms:
-- outsider
-- authorized-user
-- unauthorized-user
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015)
@@ -21,11 +15,11 @@ sources:
   ref: NIST CSRC (NIST SP 800-53 Rev. 4)
   url: https://csrc.nist.gov/glossary/term/insider
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 1800-25B, NIST SP 1800-26B, NIST
-    SP 800-82r3)
+  ref: NIST CSRC (NIST SP 800-53 Rev. 5)
   url: https://csrc.nist.gov/glossary/term/insider
 - name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-53 Rev. 5)
+  ref: NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 1800-25B, NIST SP 1800-26B, NIST
+    SP 800-82r3)
   url: https://csrc.nist.gov/glossary/term/insider
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 7621 Rev. 1)
@@ -36,23 +30,23 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
-> "Any person with authorized access to any United States Government resource to include personnel, facilities, information, equipment, networks, or systems."
+> Any person with authorized access to any United States Government resource to include personnel, facilities, information, equipment, networks, or systems.
 > Link: https://csrc.nist.gov/glossary/term/insider
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
-> "Any person with authorized access to any U.S. Government resource, to include personnel, facilities, information, equipment, networks, or systems."
-> Link: https://csrc.nist.gov/glossary/term/insider
-
-### NIST CSRC — NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 1800-25B, NIST SP 1800-26B, NIST SP 800-82r3)
-> "An entity inside the security perimeter that is authorized to access system resources but uses them in a way not approved by those who granted the authorization."
+> Any person with authorized access to any U.S. Government resource, to include personnel, facilities, information, equipment, networks, or systems.
 > Link: https://csrc.nist.gov/glossary/term/insider
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 5)
-> "Any person with authorized access to any organizational resource, to include personnel, facilities, information, equipment, networks, or systems."
+> Any person with authorized access to any organizational resource, to include personnel, facilities, information, equipment, networks, or systems.
+> Link: https://csrc.nist.gov/glossary/term/insider
+
+### NIST CSRC — NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 1800-25B, NIST SP 1800-26B, NIST SP 800-82r3)
+> An entity inside the security perimeter that is authorized to access system resources but uses them in a way not approved by those who granted the authorization.
 > Link: https://csrc.nist.gov/glossary/term/insider
 
 ### NIST CSRC — NIST CSRC (NISTIR 7621 Rev. 1)
-> "Any person with authorized access to business resources, including personnel, facilities, information, equipment, networks, or systems."
+> Any person with authorized access to business resources, including personnel, facilities, information, equipment, networks, or systems.
 > Link: https://csrc.nist.gov/glossary/term/insider
 
 ### IETF RFC 4949 — IETF RFC 4949
@@ -66,8 +60,3 @@ sources:
 >
 > 3. (O) A person with an organizational status that causes the system or members of the organization to view access requests as being authorized. Example: In this sense, a purchasing agent is an insider but a vendor is not. [NRC98]
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [outsider](outsider.md)
-- [authorized-user](authorized-user.md)
-- [unauthorized-user](unauthorized-user.md)

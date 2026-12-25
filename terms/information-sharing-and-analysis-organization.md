@@ -1,7 +1,6 @@
 ---
-term: Information Sharing and Analysis Organization
+term: Information Sharing and Analysis Organization (ISAO)
 slug: information-sharing-and-analysis-organization
-manual_locked: false
 summary: An ISAO is any entity or collaboration created or employed by public- or
   private sector organizations, for purposes of gathering and analyzing critical cyber
   and related information in order to better understand security problems and interdependencies
@@ -9,11 +8,9 @@ summary: An ISAO is any entity or collaboration created or employed by public- o
 summary_source: NIST CSRC (NIST SP 800-150)
 aliases:
 - ISAO
-related_terms:
-- critical
-- availability
-review_status: sourced_draft
-review_reasons: []
+- Information Sharing and Analysis Organizations
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-150)
@@ -21,9 +18,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-150)
-> "An ISAO is any entity or collaboration created or employed by public- or private sector organizations, for purposes of gathering and analyzing critical cyber and related information in order to better understand security problems and interdependencies related to cyber systems, so as to ensure their availability, integrity, and reliability."
+> An ISAO is any entity or collaboration created or employed by public- or private sector organizations, for purposes of gathering and analyzing critical cyber and related information in order to better understand security problems and interdependencies related to cyber systems, so as to ensure their availability, integrity, and reliability.
 > Link: https://csrc.nist.gov/glossary/term/information_sharing_and_analysis_organization
-
-## Related Terms
-- [critical](critical.md)
-- [availability](availability.md)

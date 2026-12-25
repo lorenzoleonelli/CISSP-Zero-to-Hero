@@ -1,7 +1,6 @@
 ---
 term: cyber resiliency
 slug: cyber-resiliency
-manual_locked: false
 summary: The ability to anticipate, withstand, recover from, and adapt to adverse
   conditions, stresses, attacks, or compromises on systems that use or are enabled
   by cyber resources.
@@ -9,9 +8,7 @@ summary_source: NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1, NIST SP 800-172A, NIST
   50)
 aliases: []
 related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1, NIST SP 800-172A, NIST CSWP 50)
@@ -22,9 +19,9 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 2 Rev. 1, NIST SP 800-172A, NIST CSWP 50)
-> "The ability to anticipate, withstand, recover from, and adapt to adverse conditions, stresses, attacks, or compromises on systems that use or are enabled by cyber resources. Cyber resiliency is intended to enable mission or business objectives that depend on cyber resources to be achieved in a contested cyber environment."
+> The ability to anticipate, withstand, recover from, and adapt to adverse conditions, stresses, attacks, or compromises on systems that use or are enabled by cyber resources. Cyber resiliency is intended to enable mission or business objectives that depend on cyber resources to be achieved in a contested cyber environment.
 > Link: https://csrc.nist.gov/glossary/term/cyber_resiliency
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 2, NIST SP 800-172, NIST SP 800-172r3)
-> "The ability to anticipate, withstand, recover from, and adapt to adverse conditions, stresses, attacks, or compromises on systems that use or are enabled by cyber resources."
+> The ability to anticipate, withstand, recover from, and adapt to adverse conditions, stresses, attacks, or compromises on systems that use or are enabled by cyber resources.
 > Link: https://csrc.nist.gov/glossary/term/cyber_resiliency

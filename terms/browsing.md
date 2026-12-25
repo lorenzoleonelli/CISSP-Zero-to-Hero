@@ -1,7 +1,6 @@
 ---
 term: browsing
 slug: browsing
-manual_locked: false
 summary: Act of searching through information system storage or active content to
   locate or acquire information, without necessarily knowing the existence or format
   of information being sought.
@@ -10,8 +9,7 @@ aliases: []
 related_terms:
 - information-system
 - active-content
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
@@ -19,7 +17,7 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "Act of searching through information system storage or active content to locate or acquire information, without necessarily knowing the existence or format of information being sought."
+> Act of searching through information system storage or active content to locate or acquire information, without necessarily knowing the existence or format of information being sought.
 > Link: https://csrc.nist.gov/glossary/term/browsing
 
 ## Related Terms

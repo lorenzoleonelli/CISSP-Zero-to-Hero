@@ -1,7 +1,6 @@
 ---
 term: Bluejacking
 slug: bluejacking
-manual_locked: false
 summary: Bluejacking is the practice of sending unsolicited, anonymous messages to
   Bluetooth-enabled devices (phones, laptops) within a range of about 10 - 30 feet.
   Primarily used as a harmless prank or annoyance, it exploits the Object Exchange
@@ -9,9 +8,7 @@ summary: Bluejacking is the practice of sending unsolicited, anonymous messages 
 summary_source: CISA Glossary
 aliases: []
 related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -22,9 +19,9 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "Bluejacking is the practice of sending unsolicited, anonymous messages to Bluetooth-enabled devices (phones, laptops) within a range of about 10 - 30 feet. Primarily used as a harmless prank or annoyance, it exploits the Object Exchange (OBEX) protocol to send vCard contact files containing text messages. While typically non-malicious, it can feel invasive"
+> Bluejacking is the practice of sending unsolicited, anonymous messages to Bluetooth-enabled devices (phones, laptops) within a range of about 10 - 30 feet. Primarily used as a harmless prank or annoyance, it exploits the Object Exchange (OBEX) protocol to send vCard contact files containing text messages. While typically non-malicious, it can feel invasive
 > Link: https://www.cisa.gov/
 
 ### Huntress — Huntress Cybersecurity 101
-> "Bluejacking is a type of Bluetooth prank where someone sends unsolicited messages to nearby devices with Bluetooth enabled. It does not involve taking control of the device or accessing its data."
+> Bluejacking is a type of Bluetooth prank where someone sends unsolicited messages to nearby devices with Bluetooth enabled. It does not involve taking control of the device or accessing its data.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101

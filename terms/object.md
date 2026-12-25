@@ -1,37 +1,55 @@
 ---
 term: Object
 slug: object
-manual_locked: false
-summary: A passive information system-related entity containing or receiving information.
-summary_source: CISA Glossary
+summary: Passive system-related entity, including bits, bytes, words, fields, devices,
+  files, records, programs, tables, processes, programs, segments, directories, processors,
+  and domains that contain or receive information. Access to an object (by a subject)
+  implies access to the information it contains.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
-related_terms:
-- bell-lapadula-model
-- object-reuse
-- trusted-system
-- information-system
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: NIST CSRC
+  ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
+  url: https://csrc.nist.gov/glossary/term/resource
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-53 Rev. 5)
+  url: https://csrc.nist.gov/glossary/term/resource
+- name: NIST CSRC
+  ref: NIST CSRC (NISTIR 6192)
+  url: https://csrc.nist.gov/glossary/term/object_assessment
+- name: NIST CSRC
+  ref: NIST CSRC (NISTIR 7316)
+  url: https://csrc.nist.gov/glossary/term/object_assessment
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-162)
+  url: https://csrc.nist.gov/glossary/term/resource
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-33, NIST SP 800-27 Rev. A)
+  url: https://csrc.nist.gov/glossary/term/resource
 ---
 
-### CISA — CISA Glossary
-> "A passive information system-related entity containing or receiving information."
-> Link: https://www.cisa.gov/
+### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
+> Passive system-related entity, including bits, bytes, words, fields, devices, files, records, programs, tables, processes, programs, segments, directories, processors, and domains that contain or receive information. Access to an object (by a subject) implies access to the information it contains. Note: Sometimes referred to as "resource."
+> Link: https://csrc.nist.gov/glossary/term/resource
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "/formal model/ Trusted-system modeling usage: A system component that contains or receives information. (See: Bell- LaPadula model, object reuse, trusted system.)"
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
+### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 5)
+> Passive system-related entity, including devices, files, records, tables, processes, programs, and domains that contain or receive information. Access to an object (by a subject) implies access to the information it contains. See subject.
+> Link: https://csrc.nist.gov/glossary/term/resource
 
-## Related Terms
-- [bell-lapadula-model](bell-lapadula-model.md)
-- [object-reuse](object-reuse.md)
-- [trusted-system](trusted-system.md)
-- [information-system](information-system.md)
+### NIST CSRC — NIST CSRC (NISTIR 6192)
+> the set of passive entities within the system, protected from unauthorized use.
+> Link: https://csrc.nist.gov/glossary/term/object_assessment
+
+### NIST CSRC — NIST CSRC (NISTIR 7316)
+> A passive entity that contains or receives information.
+> Link: https://csrc.nist.gov/glossary/term/object_assessment
+
+### NIST CSRC — NIST CSRC (NIST SP 800-162)
+> An entity to be protected from unauthorized use.
+> Link: https://csrc.nist.gov/glossary/term/resource
+
+### NIST CSRC — NIST CSRC (NIST SP 800-33, NIST SP 800-27 Rev. A)
+> A passive entity that contains or receives information. Note that access to an object potentially implies access to the information it contains.
+> Link: https://csrc.nist.gov/glossary/term/resource

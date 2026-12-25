@@ -1,16 +1,12 @@
 ---
 term: CSF Category
 slug: csf-category
-manual_locked: false
 summary: A group of related cybersecurity outcomes that collectively comprise a CSF
   Function.
 summary_source: NIST CSRC (NIST Cybersecurity Framework 2.0)
 aliases: []
-related_terms:
-- cybersecurity
-- csf-function
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST Cybersecurity Framework 2.0)
@@ -18,9 +14,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST Cybersecurity Framework 2.0)
-> "A group of related cybersecurity outcomes that collectively comprise a CSF Function."
+> A group of related cybersecurity outcomes that collectively comprise a CSF Function.
 > Link: https://csrc.nist.gov/glossary/term/csf_category
-
-## Related Terms
-- [cybersecurity](cybersecurity.md)
-- [csf-function](csf-function.md)

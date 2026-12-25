@@ -1,40 +1,29 @@
 ---
-term: Web of Trust
+term: web of trust
 slug: web-of-trust
-manual_locked: false
 summary: A web of trust is the trust that naturally evolves as a user starts to trust
   other's signatures, and the signatures that they trust.
 summary_source: SANS Glossary
 aliases: []
-related_terms:
-- trust-anchor
-- hierarchical-pki
-- mesh-pki
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
   url: https://www.sans.org/security-resources/glossary-of-terms
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Deprecated usage)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
 ### SANS — SANS Glossary
-> "A web of trust is the trust that naturally evolves as a user starts to trust other's signatures, and the signatures that they trust."
+> A web of trust is the trust that naturally evolves as a user starts to trust other's signatures, and the signatures that they trust.
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
-### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
-> /PGP/ A PKI architecture in which each certificate user defines their own trust anchor(s) by depending on personal relationships. (See: trust anchor. Compare: hierarchical PKI, mesh PKI.)
+### IETF RFC 4949 — IETF RFC 4949
+> (D) /PGP/ A PKI architecture in which each certificate user defines their own trust anchor(s) by depending on personal relationships. (See: trust anchor. Compare: hierarchical PKI, mesh PKI.)
 >
 > Deprecated Usage: IDOCs SHOULD NOT use this term except with reference to PGP. This term mixes concepts in potentially misleading ways; e.g., this architecture does not depend on World Wide Web technology. Instead of this term, IDOCs MAY use "trust- file PKI". (See: web, Web).
 >
 > Tutorial: This type of architecture does not usually include public repositories of certificates. Instead, each certificate user builds their own, private repository of trusted public keys by making personal judgments about being able to trust certain people to be holding properly certified keys of other people. It is this set of person-to-person relationships from which the architecture gets its name.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [trust-anchor](trust-anchor.md)
-- [hierarchical-pki](hierarchical-pki.md)
-- [mesh-pki](mesh-pki.md)

@@ -1,15 +1,14 @@
 ---
 term: URI
 slug: uri
-manual_locked: false
-redirect_to: uniform-resource-identifier-uri
-summary: The generic term for all types of names and addresses that refer to objects
-  on the World Wide Web.
-summary_source: SANS Glossary
-aliases: []
+summary: URI has 2 meanings.
 related_terms:
 - uniform-resource-identifier-uri
-review_status: redirect
+- universal-resource-identifier
+review_status: disambiguation
 ---
 
-This term is covered in [Uniform Resource Identifier (URI)](uniform-resource-identifier-uri.md).
+**URI** can mean:
+
+- [Uniform Resource Identifier](uniform-resource-identifier-uri.md): A uniform resource identifier, or URI, is a short string containing a name or address which refers to an object in the "web."
+- [Universal Resource Identifier](universal-resource-identifier.md): A uniform resource identifier, or URI, is a short string containing a name or address which refers to an object in the "web."

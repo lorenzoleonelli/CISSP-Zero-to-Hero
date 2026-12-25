@@ -1,31 +1,19 @@
 ---
 term: Pseudorandom
 slug: pseudorandom
-manual_locked: false
 summary: A process or data produced by a process is said to be pseudorandom when the
   outcome is deterministic yet also effectively random as long as the internal action
   of the process is hidden from observation.
 summary_source: NIST CSRC (FIPS 186-5)
 aliases: []
-related_terms:
-- compression
-- random
-- random-number-generator
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (FIPS 186-5)
   url: https://csrc.nist.gov/glossary/term/pseudorandom
 - name: NIST CSRC
   ref: NIST CSRC (FIPS 203)
-  url: https://csrc.nist.gov/glossary/term/pseudorandom
-- name: NIST CSRC
-  ref: NIST CSRC (FIPS 204)
-  url: https://csrc.nist.gov/glossary/term/pseudorandom
-- name: NIST CSRC
-  ref: NIST CSRC (FIPS 205)
   url: https://csrc.nist.gov/glossary/term/pseudorandom
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-227)
@@ -37,43 +25,30 @@ sources:
   ref: NIST CSRC (NIST SP 800-90B)
   url: https://csrc.nist.gov/glossary/term/pseudorandom
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
 ### NIST CSRC — NIST CSRC (FIPS 186-5)
-> "A process or data produced by a process is said to be pseudorandom when the outcome is deterministic yet also effectively random as long as the internal action of the process is hidden from observation. For cryptographic purposes, “effectively random” means “computationally indistinguishable from random within the limits of the intended security strength.”"
+> A process or data produced by a process is said to be pseudorandom when the outcome is deterministic yet also effectively random as long as the internal action of the process is hidden from observation. For cryptographic purposes, “effectively random” means “computationally indistinguishable from random within the limits of the intended security strength.”
 > Link: https://csrc.nist.gov/glossary/term/pseudorandom
 
 ### NIST CSRC — NIST CSRC (FIPS 203)
-> "A process (or data produced by a process) is said to be pseudorandom when the outcome is deterministic yet also appears random as long as the internal action of the process is hidden from observation. For cryptographic purposes, “effectively random” means “computationally indistinguishable from random within the limits of the intended security strength.”"
-> Link: https://csrc.nist.gov/glossary/term/pseudorandom
-
-### NIST CSRC — NIST CSRC (FIPS 204)
-> "A process or data produced by a process is said to be pseudorandom when the outcome is deterministic yet also effectively random as long as the internal action of the process is hidden from observation. For cryptographic purposes, “effectively random” means “computationally indistinguishable from random within the limits of the intended security strength.”"
-> Link: https://csrc.nist.gov/glossary/term/pseudorandom
-
-### NIST CSRC — NIST CSRC (FIPS 205)
-> "A process or data produced by a process is said to be pseudorandom when the outcome is deterministic yet also effectively random as long as the internal action of the process is hidden from observation. For cryptographic purposes, “effectively random” means “computation­ally indistinguishable from random within the limits of the intended security strength.”"
+> A process (or data produced by a process) is said to be pseudorandom when the outcome is deterministic yet also appears random as long as the internal action of the process is hidden from observation. For cryptographic purposes, “effectively random” means “computationally indistinguishable from random within the limits of the intended security strength.”
 > Link: https://csrc.nist.gov/glossary/term/pseudorandom
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-227)
-> "A process (or data produced by a process) whose outcome is deterministic yet also appears effectively random if the internal action of the process is hidden from observation. For cryptographic purposes, “effectively random” means “computationally indistinguishable from random within the limits of the intended security strength.”"
+> A process (or data produced by a process) whose outcome is deterministic yet also appears effectively random if the internal action of the process is hidden from observation. For cryptographic purposes, “effectively random” means “computationally indistinguishable from random within the limits of the intended security strength.”
 > Link: https://csrc.nist.gov/glossary/term/pseudorandom
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-90A Rev. 1)
-> "A process (or data produced by a process) is said to be pseudorandom when the outcome is deterministic, yet also effectively random, as long as the internal action of the process is hidden from observation. For cryptographic purposes, “effectively” means “within the limits of the intended cryptographic strength.”"
+> A process (or data produced by a process) is said to be pseudorandom when the outcome is deterministic, yet also effectively random, as long as the internal action of the process is hidden from observation. For cryptographic purposes, “effectively” means “within the limits of the intended cryptographic strength.”
 > Link: https://csrc.nist.gov/glossary/term/pseudorandom
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-90B)
-> "A deterministic process (or data produced by such a process) whose output values are effectively indistinguishable from those of a random process as long as the internal states and internal actions of the process are unknown. For cryptographic purposes, “effectively indistinguishable” means “not within the computational limits established by the intended security strength.”"
+> A deterministic process (or data produced by such a process) whose output values are effectively indistinguishable from those of a random process as long as the internal states and internal actions of the process are unknown. For cryptographic purposes, “effectively indistinguishable” means “not within the computational limits established by the intended security strength.”
 > Link: https://csrc.nist.gov/glossary/term/pseudorandom
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "A sequence of values that appears to be random (i.e., unpredictable) but is actually generated by a deterministic algorithm. (See: compression, random, random number generator.)"
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A sequence of values that appears to be random (i.e., unpredictable) but is actually generated by a deterministic algorithm. (See: compression, random, random number generator.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [compression](compression.md)
-- [random](random.md)
-- [random-number-generator](random-number-generator.md)

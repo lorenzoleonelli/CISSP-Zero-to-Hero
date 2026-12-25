@@ -1,7 +1,6 @@
 ---
-term: verification and validation
+term: Verification and Validation
 slug: verification-and-validation
-manual_locked: false
 summary: The process of determining whether the requirements for a system or component
   are complete and correct, the products of each development phase fulfill the requirements
   or conditions imposed by the previous phase, and the final system or component complies
@@ -9,14 +8,13 @@ summary: The process of determining whether the requirements for a system or com
 summary_source: NIST CSRC (NIST SP 800-160 Vol. 1)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160 Vol. 1)
-  url: https://csrc.nist.gov/glossary/term/verification_and_validation
+  url: https://csrc.nist.gov/glossary/term/v_v
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1)
-> "The process of determining whether the requirements for a system or component are complete and correct, the products of each development phase fulfill the requirements or conditions imposed by the previous phase, and the final system or component complies with specified requirements."
-> Link: https://csrc.nist.gov/glossary/term/verification_and_validation
+> The process of determining whether the requirements for a system or component are complete and correct, the products of each development phase fulfill the requirements or conditions imposed by the previous phase, and the final system or component complies with specified requirements.
+> Link: https://csrc.nist.gov/glossary/term/v_v

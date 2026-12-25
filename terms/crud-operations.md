@@ -1,17 +1,13 @@
 ---
 term: CRUD Operations
 slug: crud-operations
-manual_locked: false
 summary: CRUD stands for Create, Read, Update, Delete. These four operations are the
   backbone of most data-driven applications, from social networks and e-commerce platforms
   to healthcare systems and enterprise software.
 summary_source: Huntress Cybersecurity 101
 aliases: []
-related_terms:
-- update
-- e-commerce
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -19,9 +15,5 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "CRUD stands for Create, Read, Update, Delete. These four operations are the backbone of most data-driven applications, from social networks and e-commerce platforms to healthcare systems and enterprise software."
+> CRUD stands for Create, Read, Update, Delete. These four operations are the backbone of most data-driven applications, from social networks and e-commerce platforms to healthcare systems and enterprise software.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
-
-## Related Terms
-- [update](update.md)
-- [e-commerce](e-commerce.md)

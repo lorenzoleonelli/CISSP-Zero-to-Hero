@@ -1,16 +1,13 @@
 ---
 term: metaattribute
 slug: metaattribute
-manual_locked: false
 summary: Information about attributes necessary to implement metapolicy and digital
   policy processing within an access control mechanism.
 summary_source: NIST CSRC (NIST SP 800-162)
 aliases: []
 related_terms:
-- dp
 - access-control-mechanism
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-162)
@@ -18,9 +15,8 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-162)
-> "Information about attributes necessary to implement metapolicy and digital policy processing within an access control mechanism."
+> Information about attributes necessary to implement metapolicy and digital policy processing within an access control mechanism.
 > Link: https://csrc.nist.gov/glossary/term/metaattribute
 
 ## Related Terms
-- [dp](dp.md)
 - [access-control-mechanism](access-control-mechanism.md)

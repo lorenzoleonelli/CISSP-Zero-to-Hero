@@ -1,13 +1,11 @@
 ---
 term: Symbolic Links
 slug: symbolic-links
-manual_locked: false
 summary: Special files which point at another file.
 summary_source: SANS Glossary
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -15,5 +13,5 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "Special files which point at another file."
+> Special files which point at another file.
 > Link: https://www.sans.org/security-resources/glossary-of-terms

@@ -1,26 +1,24 @@
 ---
 term: certificate creation
 slug: certificate-creation
-manual_locked: false
-summary: 'The act or process by which a CA sets the values of a digital certificate''s
-  data fields and signs it. (See: issue.)'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary: The act or process by which a CA sets the values of a digital certificate's
+  data fields and signs it.
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- issue
+- certificate-authority-ca
 - digital-certificate
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "The act or process by which a CA sets the values of a digital certificate's data fields and signs it. (See: issue.)"
+### IETF RFC 4949 — IETF RFC 4949
+> (I) The act or process by which a CA sets the values of a digital certificate's data fields and signs it. (See: issue.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [issue](issue.md)
+- [certificate-authority-ca](certificate-authority-ca.md)
 - [digital-certificate](digital-certificate.md)

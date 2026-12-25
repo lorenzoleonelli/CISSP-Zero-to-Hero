@@ -1,15 +1,11 @@
 ---
 term: ICB
 slug: icb
-manual_locked: false
 summary: Initial Counter Block
 summary_source: NIST CSRC (NIST SP 800-38D)
 aliases: []
-related_terms:
-- counter
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-38D)
@@ -20,12 +16,9 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-38D)
-> "Initial Counter Block"
+> Initial Counter Block
 > Link: https://csrc.nist.gov/glossary/term/icb
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-38D)
-> "The initial counter block"
+> The initial counter block
 > Link: https://csrc.nist.gov/glossary/term/icb
-
-## Related Terms
-- [counter](counter.md)

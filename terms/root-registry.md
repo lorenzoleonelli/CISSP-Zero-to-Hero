@@ -1,25 +1,17 @@
 ---
 term: root registry
 slug: root-registry
-manual_locked: false
-summary: /MISSI/ A name previously used for a MISSI PAA.
-summary_source: IETF RFC 4949 (Other / Non-security term)
+summary: A name previously used for a MISSI PAA.
+summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- missi
-- principal-accrediting-authority-paa
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Other / Non-security term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> "/MISSI/ A name previously used for a MISSI PAA."
+### IETF RFC 4949 — IETF RFC 4949
+> (O) /MISSI/ A name previously used for a MISSI PAA.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [missi](missi.md)
-- [principal-accrediting-authority-paa](principal-accrediting-authority-paa.md)

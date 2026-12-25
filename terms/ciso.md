@@ -1,46 +1,10 @@
 ---
 term: CISO
 slug: ciso
-manual_locked: false
-summary: A Chief Information Security Officer (CISO) is a senior executive responsible
-  for designing and implementing an organization's cybersecurity strategy. The role
-  goes beyond technical expertise; it demands strategic thinking, leadership, and
-  the ability to bridge the gap between security concerns and business objectives.
-summary_source: Huntress Cybersecurity 101
-aliases:
-- Chief Information Security Officer
-- Computer Information Security Officer
-related_terms:
-- chief-information-security-officer
-- cybersecurity
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-137, NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST
-    SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4)
-  url: https://csrc.nist.gov/glossary/term/ciso
-- name: NIST CSRC
-  ref: NIST CSRC (NISTIR 8170)
-  url: https://csrc.nist.gov/glossary/term/ciso
-- name: Huntress
-  ref: Huntress Cybersecurity 101
-  url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
+redirect_to: chief-information-security-officer
+summary: 'The senior executive responsible for the information security program: strategy,
+  policy, risk and reporting to leadership.'
+review_status: redirect
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-137, NIST SP 800-30 Rev. 1, NIST SP 800-37 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4)
-> "See Senior Agency Information Security Officer."
-> Link: https://csrc.nist.gov/glossary/term/ciso
-
-### NIST CSRC — NIST CSRC (NISTIR 8170)
-> "See Senior Agency Information Security Officer"
-> Link: https://csrc.nist.gov/glossary/term/ciso
-
-### Huntress — Huntress Cybersecurity 101
-> "A Chief Information Security Officer (CISO) is a senior executive responsible for designing and implementing an organization's cybersecurity strategy. The role goes beyond technical expertise; it demands strategic thinking, leadership, and the ability to bridge the gap between security concerns and business objectives."
-> Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
-
-## Related Terms
-- [chief-information-security-officer](chief-information-security-officer.md)
-- [cybersecurity](cybersecurity.md)
+This term is covered in [Chief Information Security Officer (CISO)](chief-information-security-officer.md).

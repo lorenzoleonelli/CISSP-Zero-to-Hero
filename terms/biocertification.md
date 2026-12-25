@@ -1,18 +1,14 @@
 ---
 term: Biocertification
 slug: biocertification
-manual_locked: false
 summary: Biocertification refers to the use of biometric data for authentication and
   access control to improve cybersecurity
 summary_source: CISA Glossary
 aliases: []
 related_terms:
-- biometric-data
-- authentication
-- ac
-- cybersecurity
-review_status: sourced_draft
-review_reasons: []
+- biometrics
+- access-control
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -20,11 +16,9 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "Biocertification refers to the use of biometric data for authentication and access control to improve cybersecurity"
+> Biocertification refers to the use of biometric data for authentication and access control to improve cybersecurity
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [biometric-data](biometric-data.md)
-- [authentication](authentication.md)
-- [ac](ac.md)
-- [cybersecurity](cybersecurity.md)
+- [biometrics](biometrics.md)
+- [access-control](access-control.md)

@@ -1,15 +1,13 @@
 ---
 term: Forward Lookup
 slug: forward-lookup
-manual_locked: false
 summary: Forward lookup uses an Internet domain name to find an IP address
 summary_source: SANS Glossary
 aliases: []
 related_terms:
 - domain-name
 - ip-address
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -17,7 +15,7 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "Forward lookup uses an Internet domain name to find an IP address"
+> Forward lookup uses an Internet domain name to find an IP address
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms

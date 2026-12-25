@@ -1,18 +1,13 @@
 ---
 term: Attribute Reference
 slug: attribute-reference
-manual_locked: false
 summary: A statement asserting a property of an entity without necessarily containing
   identity information, independent of format. For example, for the attribute "birthday,"
   a reference could be "older than 18" or "born in December."
 summary_source: NIST CSRC (CNSSI 4009-2022)
 aliases: []
-related_terms:
-- identity
-- attribute
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2022)
@@ -23,13 +18,9 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
-> "A statement asserting a property of an entity without necessarily containing identity information, independent of format. For example, for the attribute "birthday," a reference could be "older than 18" or "born in December.""
+> A statement asserting a property of an entity without necessarily containing identity information, independent of format. For example, for the attribute "birthday," a reference could be "older than 18" or "born in December."
 > Link: https://csrc.nist.gov/glossary/term/attribute_reference
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-3, NIST Privacy Framework Version 1.0)
-> "A statement asserting a property of a subscriber without necessarily containing identity information, independent of format. For example, for the attribute “birthday,” a reference could be “older than 18” or “born in December.”"
+> A statement asserting a property of a subscriber without necessarily containing identity information, independent of format. For example, for the attribute “birthday,” a reference could be “older than 18” or “born in December.”
 > Link: https://csrc.nist.gov/glossary/term/attribute_reference
-
-## Related Terms
-- [identity](identity.md)
-- [attribute](attribute.md)

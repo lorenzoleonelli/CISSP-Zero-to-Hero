@@ -1,19 +1,13 @@
 ---
-term: Cryptographic Ignition Key
+term: cryptographic ignition key (CIK)
 slug: cryptographic-ignition-key
-manual_locked: false
 summary: A device or electronic key used to unlock the secure mode of cryptographic
   equipment.
 summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases:
 - CIK
-- cryptographic ignition key (CIK)
-related_terms:
-- dongle
-- fill-device
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
@@ -24,7 +18,7 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "A device or electronic key used to unlock the secure mode of cryptographic equipment."
+> A device or electronic key used to unlock the secure mode of cryptographic equipment.
 > Link: https://csrc.nist.gov/glossary/term/cryptographic_ignition_key
 
 ### IETF RFC 4949 — IETF RFC 4949
@@ -34,7 +28,3 @@ sources:
 >
 > 2. (O) "Device or electronic key used to unlock the secure mode of cryptographic equipment." [C4009] Usage: Abbreviated as "crypto- ignition key".
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [dongle](dongle.md)
-- [fill-device](fill-device.md)

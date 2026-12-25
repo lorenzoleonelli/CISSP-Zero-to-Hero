@@ -1,15 +1,12 @@
 ---
 term: error
 slug: error
-manual_locked: false
 summary: The difference between desired and actual performance or behavior of a system
   or system element.
 summary_source: NIST CSRC (NIST SP 800-160v1r1)
 aliases: []
-related_terms:
-- system-element
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160v1r1)
@@ -17,8 +14,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
-> "The difference between desired and actual performance or behavior of a system or system element."
+> The difference between desired and actual performance or behavior of a system or system element.
 > Link: https://csrc.nist.gov/glossary/term/error
-
-## Related Terms
-- [system-element](system-element.md)

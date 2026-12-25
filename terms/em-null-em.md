@@ -1,31 +1,17 @@
 ---
 term: <em>Null</em>
 slug: em-null-em
-manual_locked: false
 summary: The empty bit string
 summary_source: NIST CSRC (NIST SP 800-56A Rev. 2)
 aliases: []
-related_terms:
-- bit-string
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-56A Rev. 2)
   url: https://csrc.nist.gov/glossary/term/null_symbol
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
-  url: https://csrc.nist.gov/glossary/term/null_symbol
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-56A Rev. 2)
-> "The empty bit string"
+> The empty bit string
 > Link: https://csrc.nist.gov/glossary/term/null_symbol
-
-### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
-> "The empty bit string."
-> Link: https://csrc.nist.gov/glossary/term/null_symbol
-
-## Related Terms
-- [bit-string](bit-string.md)

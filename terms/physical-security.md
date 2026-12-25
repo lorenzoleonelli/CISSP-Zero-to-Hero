@@ -1,27 +1,20 @@
 ---
-term: physical security
+term: Physical Security
 slug: physical-security
-manual_locked: false
 summary: 'Tangible means of preventing unauthorized physical access to a system. Examples:
   Fences, walls, and other barriers; locks, safes, and vaults; dogs and armed guards;
-  sensors and alarm bells. [FP031, R1455] (See: security architecture.)'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
-aliases: []
-related_terms:
-- security-architecture
-- architecture
-review_status: sourced_draft
-review_reasons: []
+  sensors and alarm bells. [FP031, R1455]'
+summary_source: IETF RFC 4949
+aliases:
+- PS
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "Tangible means of preventing unauthorized physical access to a system. Examples: Fences, walls, and other barriers; locks, safes, and vaults; dogs and armed guards; sensors and alarm bells. [FP031, R1455] (See: security architecture.)"
+### IETF RFC 4949 — IETF RFC 4949
+> (I) Tangible means of preventing unauthorized physical access to a system. Examples: Fences, walls, and other barriers; locks, safes, and vaults; dogs and armed guards; sensors and alarm bells. [FP031, R1455] (See: security architecture.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [security-architecture](security-architecture.md)
-- [architecture](architecture.md)

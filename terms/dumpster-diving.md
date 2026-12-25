@@ -1,14 +1,12 @@
 ---
 term: Dumpster Diving
 slug: dumpster-diving
-manual_locked: false
 summary: Dumpster Diving is obtaining passwords and corporate directories by searching
   through discarded media.
 summary_source: SANS Glossary
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -16,5 +14,5 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "Dumpster Diving is obtaining passwords and corporate directories by searching through discarded media."
+> Dumpster Diving is obtaining passwords and corporate directories by searching through discarded media.
 > Link: https://www.sans.org/security-resources/glossary-of-terms

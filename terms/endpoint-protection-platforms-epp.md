@@ -1,28 +1,11 @@
 ---
 term: Endpoint Protection Platforms (EPP)
 slug: endpoint-protection-platforms-epp
-manual_locked: false
-summary: Security technologies such as antivirus, data encryption, and data loss prevention
-  that work together to detect and prevent security threats.
-summary_source: Huntress Cybersecurity 101
-aliases:
-- Endpoint Protection Platforms
-- EPP
-related_terms:
-- data-encryption
-- data-loss-prevention
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: Huntress
-  ref: Huntress Cybersecurity 101
-  url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
+redirect_to: end-point-protection-platform
+summary: Safeguards implemented through software to protect end-user machines such
+  as workstations and laptops against attack (e.g., antivirus, antispyware, antiadware,
+  personal firewalls, host-based intrusion detection and prevention systems, etc.).
+review_status: redirect
 ---
 
-### Huntress — Huntress Cybersecurity 101
-> "Security technologies such as antivirus, data encryption, and data loss prevention that work together to detect and prevent security threats."
-> Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
-
-## Related Terms
-- [data-encryption](data-encryption.md)
-- [data-loss-prevention](data-loss-prevention.md)
+This term is covered in [End-point Protection Platform](end-point-protection-platform.md).

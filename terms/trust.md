@@ -1,84 +1,52 @@
 ---
 term: Trust
 slug: trust
-manual_locked: false
-summary: Trust determine which permissions and what actions other systems or users
-  can perform on remote machines.
-summary_source: SANS Glossary
-aliases:
-- Capability, Trust Management
-related_terms:
-- capability-trust-management
-- assurance
-- trust-level
-- trusted-system
-- trustworthy-system
-- trusted-process
-- malicious-logic
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+summary: The willingness to take actions expecting beneficial outcomes, based on assertions
+  by other parties.
+summary_source: NIST CSRC (NIST SP 800-95)
+aliases: []
+related_terms: []
+review_status: sourced
 sources:
-- name: SANS
-  ref: SANS Glossary
-  url: https://www.sans.org/security-resources/glossary-of-terms
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-95)
+  url: https://csrc.nist.gov/glossary/term/capability_trust_management
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-161, NISTIR 7622, NIST SP 800-161r1-upd1, NISTIR 8320B)
+  url: https://csrc.nist.gov/glossary/term/capability_trust_management
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-152)
+  url: https://csrc.nist.gov/glossary/term/capability_trust_management
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160v1r1)
   url: https://csrc.nist.gov/glossary/term/trust
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-95)
-  url: https://csrc.nist.gov/glossary/term/trust
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-161, NISTIR 7622, NIST SP 800-161r1-upd1, NISTIR 8320B)
-  url: https://csrc.nist.gov/glossary/term/trust
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-152)
-  url: https://csrc.nist.gov/glossary/term/trust
-- name: NIST CSRC
-  ref: NIST CSRC (NISTIR 8011 Vol. 1)
-  url: https://csrc.nist.gov/glossary/term/trust
-- name: NIST CSRC
-  ref: NIST CSRC (NISTIR 8011 Vol. 1)
-  url: https://csrc.nist.gov/glossary/term/trust
-- name: NIST CSRC
-  ref: NIST CSRC (NISTIR 8320A)
-  url: https://csrc.nist.gov/glossary/term/trust
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: IETF RFC 4949
   ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### SANS — SANS Glossary
-> "Trust determine which permissions and what actions other systems or users can perform on remote machines."
-> Link: https://www.sans.org/security-resources/glossary-of-terms
-
-### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
-> "A belief that an entity meets certain expectations and therefore, can be relied upon."
-> Link: https://csrc.nist.gov/glossary/term/trust
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-95)
-> "The willingness to take actions expecting beneficial outcomes, based on assertions by other parties."
-> Link: https://csrc.nist.gov/glossary/term/trust
+> The willingness to take actions expecting beneficial outcomes, based on assertions by other parties.
+> Link: https://csrc.nist.gov/glossary/term/capability_trust_management
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-161, NISTIR 7622, NIST SP 800-161r1-upd1, NISTIR 8320B)
-> "The confidence one element has in another, that the second element will behave as expected."
-> Link: https://csrc.nist.gov/glossary/term/trust
+> The confidence one element has in another, that the second element will behave as expected.
+> Link: https://csrc.nist.gov/glossary/term/capability_trust_management
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
-> "A characteristic of an entity that indicates its ability to perform certain functions or services correctly, fairly and impartially, along with assurance that the entity and its identifier are genuine."
+> A characteristic of an entity that indicates its ability to perform certain functions or services correctly, fairly and impartially, along with assurance that the entity and its identifier are genuine.
+> Link: https://csrc.nist.gov/glossary/term/capability_trust_management
+
+### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
+> A belief that an entity meets certain expectations and therefore, can be relied upon.
 > Link: https://csrc.nist.gov/glossary/term/trust
 
-### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
-> "An ISCM capability that ensures that untrustworthy persons are prevented from being trusted with network access (to prevent insider attacks)."
-> Link: https://csrc.nist.gov/glossary/term/trust
-
-### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
-> "See Capability, Trust Management."
-> Link: https://csrc.nist.gov/glossary/term/trust
-
-### NIST CSRC — NIST CSRC (NISTIR 8320A)
-> "The confidence one element has in another that the second element will behave as expected."
-> Link: https://csrc.nist.gov/glossary/term/trust
+### SANS — SANS Glossary
+> Trust determine which permissions and what actions other systems or users can perform on remote machines.
+> Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ### IETF RFC 4949 — IETF RFC 4949
 > 1. (I) /information system/ A feeling of certainty (sometimes based on inconclusive evidence) either (a) that the system will not fail or (b) that the system meets its specifications (i.e., the system does what it claims to do and does not perform unwanted functions). (See: trust level, trusted system, trustworthy system. Compare: assurance.)
@@ -92,12 +60,3 @@ sources:
 >
 > Tutorial: "Generally, an entity is said to 'trust' a second entity when the first entity makes the assumption that the second entity will behave exactly as the first entity expects. This trust may apply only for some specific function. The key role of trust in [X.509] is to describe the relationship between an entity [i.e., a certificate user] and a [CA]; an entity shall be certain that it can trust the CA to create only valid and reliable certificates." [X509]
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [capability-trust-management](capability-trust-management.md)
-- [assurance](assurance.md)
-- [trust-level](trust-level.md)
-- [trusted-system](trusted-system.md)
-- [trustworthy-system](trustworthy-system.md)
-- [trusted-process](trusted-process.md)
-- [malicious-logic](malicious-logic.md)

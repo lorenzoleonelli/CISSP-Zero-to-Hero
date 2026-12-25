@@ -1,36 +1,32 @@
 ---
-term: Evaluation Assurance Level
+term: Evaluation Assurance Level (EAL)
 slug: evaluation-assurance-level
-manual_locked: false
 summary: 'Set of assurance requirements that represent a point on the Common Criteria
   predefined assurance scale. Rationale: NIAP has switched to a “protection profile”
   program to secure devices.'
 summary_source: NIST CSRC (CNSSI 4009-2015)
 aliases:
 - EAL
-- evaluation assurance level (EAL)
 related_terms:
-- cc
+- common-criteria
 - protection-profile
-- national-information-assurance-partnership-niap
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015)
   url: https://csrc.nist.gov/glossary/term/evaluation_assurance_level
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
-> "Set of assurance requirements that represent a point on the Common Criteria predefined assurance scale. Rationale: NIAP has switched to a “protection profile” program to secure devices."
+> Set of assurance requirements that represent a point on the Common Criteria predefined assurance scale. 
+> Rationale: NIAP has switched to a “protection profile” program to secure devices.
 > Link: https://csrc.nist.gov/glossary/term/evaluation_assurance_level
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> A predefined package of assurance components that represents a point on the Common Criteria's scale for rating confidence in the security of information technology products and systems.
+### IETF RFC 4949 — IETF RFC 4949
+> (N) A predefined package of assurance components that represents a point on the Common Criteria's scale for rating confidence in the security of information technology products and systems.
 >
 > Tutorial: The Common Criteria defines a scale of seven, hierarchically ordered EALs for rating a TOE. From highest to lowest, they are as follows:
 > - EAL7. Formally verified design and tested.
@@ -47,6 +43,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [cc](cc.md)
+- [common-criteria](common-criteria.md)
 - [protection-profile](protection-profile.md)
-- [national-information-assurance-partnership-niap](national-information-assurance-partnership-niap.md)

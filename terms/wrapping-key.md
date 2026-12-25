@@ -1,29 +1,21 @@
 ---
 term: wrapping key
 slug: wrapping-key
-manual_locked: false
-summary: 'Synonym for "KEK". (See: encrypt. Compare: seal, shroud.)'
-summary_source: IETF RFC 4949 (Normative / Defined term)
+summary: Synonym for "KEK".
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- encrypt
-- seal
-- shroud
-- kek
-review_status: sourced_draft
-review_reasons: []
+- key-encryption-key-kek
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "Synonym for "KEK". (See: encrypt. Compare: seal, shroud.)"
+### IETF RFC 4949 — IETF RFC 4949
+> (N) Synonym for "KEK". (See: encrypt. Compare: seal, shroud.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [encrypt](encrypt.md)
-- [seal](seal.md)
-- [shroud](shroud.md)
-- [kek](kek.md)
+- [key-encryption-key-kek](key-encryption-key-kek.md)

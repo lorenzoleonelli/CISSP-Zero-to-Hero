@@ -1,15 +1,13 @@
 ---
 term: Simple t-way combination coverage
 slug: simple-t-way-combination-coverage
-manual_locked: false
 summary: For a given test set for n variables, simple t-way combination coverage is
   the proportion of t-way combinations of n variables for which all variable-values
   configurations are fully covered.
 summary_source: NIST CSRC (NISTIR 7878)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 7878)
@@ -17,5 +15,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 7878)
-> "For a given test set for n variables, simple t-way combination coverage is the proportion of t-way combinations of n variables for which all variable-values configurations are fully covered."
+> For a given test set for n variables, simple t-way combination coverage is the proportion of t-way combinations of n variables for which all variable-values configurations are fully covered.
 > Link: https://csrc.nist.gov/glossary/term/simple_t_way_combination_coverage

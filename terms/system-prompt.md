@@ -1,15 +1,13 @@
 ---
 term: system prompt
 slug: system-prompt
-manual_locked: false
 summary: Application-specific instructions provided in-context to a GenAI system by
   the model developer or application designer. System prompts are typically prepended
   to other input, and may be higher-trust than other forms of input.
 summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST AI 100-2e2025)
@@ -17,5 +15,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
-> "Application-specific instructions provided in-context to a GenAI system by the model developer or application designer. System prompts are typically prepended to other input, and may be higher-trust than other forms of input."
+> Application-specific instructions provided in-context to a GenAI system by the model developer or application designer. System prompts are typically prepended to other input, and may be higher-trust than other forms of input.
 > Link: https://csrc.nist.gov/glossary/term/system_prompt

@@ -1,14 +1,11 @@
 ---
 term: page check
 slug: page-check
-manual_locked: false
 summary: The verification of the presence of each required page in a physical publication.
 summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
-related_terms:
-- verification
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
@@ -16,8 +13,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
-> "The verification of the presence of each required page in a physical publication."
+> The verification of the presence of each required page in a physical publication.
 > Link: https://csrc.nist.gov/glossary/term/page_check
-
-## Related Terms
-- [verification](verification.md)

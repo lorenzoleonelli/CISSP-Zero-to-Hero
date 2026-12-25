@@ -1,18 +1,12 @@
 ---
 term: hash result
 slug: hash-result
-manual_locked: false
-summary: 'The output of a hash function. (See: hash code, hash value. Compare: hash
-  value.) 2.'
+summary: The output of a hash function.
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- hash-code
-- hash-value
-- cryptographic-hash-function
-- hash-digest
-review_status: sourced_draft
-review_reasons: []
+- hash-function
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -28,7 +22,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [hash-code](hash-code.md)
-- [hash-value](hash-value.md)
-- [cryptographic-hash-function](cryptographic-hash-function.md)
-- [hash-digest](hash-digest.md)
+- [hash-function](hash-function.md)

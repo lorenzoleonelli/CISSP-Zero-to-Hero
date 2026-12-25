@@ -1,24 +1,15 @@
 ---
 term: credential
 slug: credential
-manual_locked: false
-summary: '/authentication/ "identifier credential": A data object that is a portable
-  representation of the association between an identifier and a unit of authentication
-  information, and that can be presented for use in verifying an identity claimed
-  by an entity that attempts to access a system.'
+summary: '"identifier credential": A data object that is a portable representation
+  of the association between an identifier and a unit of authentication information,
+  and that can be presented for use in verifying an identity claimed by an entity
+  that attempts to access a system. Example: X.509 public-key certificate.'
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- ticket
-- anonymous-credential
-- capability-token
-- authentication
-- identifier-credential
-- association
-- identifier
-- authentication-information
-review_status: sourced_draft
-review_reasons: []
+- public-key
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -49,11 +40,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [ticket](ticket.md)
-- [anonymous-credential](anonymous-credential.md)
-- [capability-token](capability-token.md)
-- [authentication](authentication.md)
-- [identifier-credential](identifier-credential.md)
-- [association](association.md)
-- [identifier](identifier.md)
-- [authentication-information](authentication-information.md)
+- [public-key](public-key.md)

@@ -1,14 +1,12 @@
 ---
 term: Key wrapping algorithm
 slug: key-wrapping-algorithm
-manual_locked: false
 summary: A cryptographic algorithm approved for use in wrapping keys.
 summary_source: NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
 aliases: []
 related_terms:
 - cryptographic-algorithm
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
@@ -16,7 +14,7 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
-> "A cryptographic algorithm approved for use in wrapping keys."
+> A cryptographic algorithm approved for use in wrapping keys.
 > Link: https://csrc.nist.gov/glossary/term/key_wrapping_algorithm
 
 ## Related Terms

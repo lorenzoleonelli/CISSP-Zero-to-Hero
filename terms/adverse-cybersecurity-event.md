@@ -1,15 +1,11 @@
 ---
 term: adverse cybersecurity event
 slug: adverse-cybersecurity-event
-manual_locked: false
 summary: Any event with a potentially negative impact on cybersecurity.
 summary_source: NIST CSRC (NIST SP 800-61r3)
 aliases: []
-related_terms:
-- impact
-- cybersecurity
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-61r3)
@@ -17,9 +13,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-61r3)
-> "Any event with a potentially negative impact on cybersecurity."
+> Any event with a potentially negative impact on cybersecurity.
 > Link: https://csrc.nist.gov/glossary/term/adverse_cybersecurity_event
-
-## Related Terms
-- [impact](impact.md)
-- [cybersecurity](cybersecurity.md)

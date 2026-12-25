@@ -1,7 +1,6 @@
 ---
 term: Zero Day
 slug: zero-day
-manual_locked: false
 summary: The "Day Zero" or "Zero Day" is the day a new vulnerability is made known.
   In some cases, a "zero day" exploit is referred to an exploit for which no patch
   is available yet. ("day one" - day at which the patch is made available).
@@ -9,10 +8,7 @@ summary_source: SANS Glossary
 aliases: []
 related_terms:
 - day-zero
-- vulnerability
-- exploit
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -20,10 +16,8 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "The "Day Zero" or "Zero Day" is the day a new vulnerability is made known. In some cases, a "zero day" exploit is referred to an exploit for which no patch is available yet. ("day one" - day at which the patch is made available)."
+> The "Day Zero" or "Zero Day" is the day a new vulnerability is made known. In some cases, a "zero day" exploit is referred to an exploit for which no patch is available yet. ("day one" - day at which the patch is made available).
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms
 - [day-zero](day-zero.md)
-- [vulnerability](vulnerability.md)
-- [exploit](exploit.md)

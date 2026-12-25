@@ -1,28 +1,22 @@
 ---
 term: trust chain
 slug: trust-chain
-manual_locked: false
-summary: 'Synonym for "certification path". (See: trust anchor, trusted certificate.)
-  Deprecated Term: IDOCs SHOULD NOT use this term, because it unnecessarily duplicates
-  the meaning of the internationally standardized term. Also, the term mixes concepts
-  in a potentially misleading way.'
-summary_source: IETF RFC 4949 (Deprecated usage)
+summary: 'Synonym for "certification path". Deprecated Term: IDOCs SHOULD NOT use
+  this term, because it unnecessarily duplicates the meaning of the internationally
+  standardized term. Also, the term mixes concepts in a potentially misleading way.'
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- trust-anchor
-- trusted-certificate
-- certification-path
-- ta
-review_status: sourced_draft
-review_reasons: []
+- certification
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Deprecated usage)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
-> Synonym for "certification path". (See: trust anchor, trusted certificate.)
+### IETF RFC 4949 — IETF RFC 4949
+> (D) Synonym for "certification path". (See: trust anchor, trusted certificate.)
 >
 > Deprecated Term: IDOCs SHOULD NOT use this term, because it unnecessarily duplicates the meaning of the internationally standardized term.
 >
@@ -30,7 +24,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [trust-anchor](trust-anchor.md)
-- [trusted-certificate](trusted-certificate.md)
-- [certification-path](certification-path.md)
-- [ta](ta.md)
+- [certification](certification.md)

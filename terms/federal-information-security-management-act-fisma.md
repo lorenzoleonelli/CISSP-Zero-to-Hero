@@ -1,20 +1,17 @@
 ---
-term: Federal Information Security Management Act (FISMA)
+term: Federal Information Security Management Act
 slug: federal-information-security-management-act-fisma
-manual_locked: false
 summary: FISMA is a U.S. federal law enacted in 2002 that requires federal agencies
   to implement information security programs to protect their data and information
   systems. It sets standards for how agencies should assess, manage, and mitigate
   cybersecurity risks.
 summary_source: Huntress Cybersecurity 101
 aliases:
-- Federal Information Security Management Act
 - FISMA
 related_terms:
 - information-security
-- cybersecurity
-review_status: sourced_draft
-review_reasons: []
+- information-system
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -22,9 +19,9 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "FISMA is a U.S. federal law enacted in 2002 that requires federal agencies to implement information security programs to protect their data and information systems. It sets standards for how agencies should assess, manage, and mitigate cybersecurity risks."
+> FISMA is a U.S. federal law enacted in 2002 that requires federal agencies to implement information security programs to protect their data and information systems. It sets standards for how agencies should assess, manage, and mitigate cybersecurity risks.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
 - [information-security](information-security.md)
-- [cybersecurity](cybersecurity.md)
+- [information-system](information-system.md)

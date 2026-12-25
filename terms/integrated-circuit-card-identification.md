@@ -1,25 +1,18 @@
 ---
 term: Integrated Circuit Card Identification
 slug: integrated-circuit-card-identification
-manual_locked: false
 summary: a unique and immutable identifier maintained within the SIM.
 summary_source: NIST CSRC (NISTIR 7250, NISTIR 7387)
-aliases: []
-related_terms:
-- identifier
-- sim
-review_status: sourced_draft
-review_reasons: []
+aliases:
+- ICCID
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 7250, NISTIR 7387)
-  url: https://csrc.nist.gov/glossary/term/integrated_circuit_card_identification
+  url: https://csrc.nist.gov/glossary/term/iccid
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 7250, NISTIR 7387)
-> "a unique and immutable identifier maintained within the SIM."
-> Link: https://csrc.nist.gov/glossary/term/integrated_circuit_card_identification
-
-## Related Terms
-- [identifier](identifier.md)
-- [sim](sim.md)
+> a unique and immutable identifier maintained within the SIM.
+> Link: https://csrc.nist.gov/glossary/term/iccid

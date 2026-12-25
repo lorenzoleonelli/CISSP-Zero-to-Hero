@@ -1,20 +1,14 @@
 ---
 term: security assurance
 slug: security-assurance
-manual_locked: false
-summary: 'An attribute of an information system that provides grounds for having confidence
-  that the system operates such that the system''s security policy is enforced. (Compare:
-  trust.) 2. (I) A procedure that ensures a system is developed and operated as intended
-  by the system''s security policy. 3.'
+summary: An attribute of an information system that provides grounds for having confidence
+  that the system operates such that the system's security policy is enforced.
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- trust
-- attribute
 - information-system
 - security-policy
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -36,7 +30,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [trust](trust.md)
-- [attribute](attribute.md)
 - [information-system](information-system.md)
 - [security-policy](security-policy.md)

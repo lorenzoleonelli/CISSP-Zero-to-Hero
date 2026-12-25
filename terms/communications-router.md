@@ -1,18 +1,16 @@
 ---
 term: Communications Router
 slug: communications-router
-manual_locked: false
 summary: A communications device that transfers messages between two networks. Common
   uses for routers include connecting a LAN to a WAN, and connecting MTUs and RTUs
   to a long-distance network medium for SCADA communication.
 summary_source: NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3)
 aliases: []
 related_terms:
-- lan
-- wan
-- scada
-review_status: sourced_draft
-review_reasons: []
+- router
+- lan-local-area-network
+- supervisory-control-and-data-acquisition
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3)
@@ -20,10 +18,10 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-82 Rev. 2, NIST SP 800-82r3)
-> "A communications device that transfers messages between two networks. Common uses for routers include connecting a LAN to a WAN, and connecting MTUs and RTUs to a long-distance network medium for SCADA communication."
+> A communications device that transfers messages between two networks. Common uses for routers include connecting a LAN to a WAN, and connecting MTUs and RTUs to a long-distance network medium for SCADA communication.
 > Link: https://csrc.nist.gov/glossary/term/communications_router
 
 ## Related Terms
-- [lan](lan.md)
-- [wan](wan.md)
-- [scada](scada.md)
+- [router](router.md)
+- [lan-local-area-network](lan-local-area-network.md)
+- [supervisory-control-and-data-acquisition](supervisory-control-and-data-acquisition.md)

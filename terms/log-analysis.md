@@ -1,14 +1,12 @@
 ---
 term: Log Analysis
 slug: log-analysis
-manual_locked: false
 summary: Studying log entries to identify events of interest or suppress log entries
   for insignificant events.
 summary_source: NIST CSRC (NIST SP 800-92)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-92)
@@ -16,5 +14,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-92)
-> "Studying log entries to identify events of interest or suppress log entries for insignificant events."
+> Studying log entries to identify events of interest or suppress log entries for insignificant events.
 > Link: https://csrc.nist.gov/glossary/term/log_analysis

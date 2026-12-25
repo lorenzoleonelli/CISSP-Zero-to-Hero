@@ -1,29 +1,15 @@
 ---
 term: Pharming
 slug: pharming
-manual_locked: false
-summary: This is a more sophisticated form of MITM attack. A user’s session is redirected
-  to a masquerading website. This can be achieved by corrupting a DNS server on the
-  Internet and pointing a URL to the masquerading website’s IP.
-summary_source: SANS Glossary
+summary: An attack in which an attacker causes the subscriber to be redirected to
+  a fraudulent website, typically a fraudulent verifier/RP in the context of authentication.
+summary_source: NIST CSRC (NIST SP 800-63-4)
 aliases: []
-related_terms:
-- session
-- server
-- domain-name-system-dns
-- uniform-resource-locator-url
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
-- name: SANS
-  ref: SANS Glossary
-  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-63-4)
-  url: https://csrc.nist.gov/glossary/term/pharming
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-44 Version 2)
   url: https://csrc.nist.gov/glossary/term/pharming
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-63-3)
@@ -31,30 +17,30 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-63-2)
   url: https://csrc.nist.gov/glossary/term/pharming
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-44 Version 2)
+  url: https://csrc.nist.gov/glossary/term/pharming
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-### SANS — SANS Glossary
-> "This is a more sophisticated form of MITM attack. A user’s session is redirected to a masquerading website. This can be achieved by corrupting a DNS server on the Internet and pointing a URL to the masquerading website’s IP. Almost all users use a URL like www.worldbank.com instead of the real IP (192.86.99.140) of the website. Changing the pointers on a DNS server, the URL can be redirected to send traffic to the IP of the pseudo website. At the pseudo website, transactions can be mimicked and information like login credentials can be gathered. With this the attacker can access the real www.worldbank.com site and conduct transactions using the credentials of a valid user on that website."
-> Link: https://www.sans.org/security-resources/glossary-of-terms
-
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
-> "An attack in which an attacker causes the subscriber to be redirected to a fraudulent website, typically a fraudulent verifier/RP in the context of authentication. This could cause the subscriber to reveal sensitive information (e.g., a password) to the attacker, download harmful software, or contribute to a fraudulent act. This may be accomplished by corrupting an infrastructure service (e.g., the DNS) or the subscriber’s endpoint."
-> Link: https://csrc.nist.gov/glossary/term/pharming
-
-### NIST CSRC — NIST CSRC (NIST SP 800-44 Version 2)
-> "Using technical means to redirect users into accessing a fake Web site masquerading as a legitimate one and divulging personal information."
+> An attack in which an attacker causes the subscriber to be redirected to a fraudulent website, typically a fraudulent verifier/RP in the context of authentication. This could cause the subscriber to reveal sensitive information (e.g., a password) to the attacker, download harmful software, or contribute to a fraudulent act. This may be accomplished by corrupting an infrastructure service (e.g., the DNS) or the subscriber’s endpoint.
 > Link: https://csrc.nist.gov/glossary/term/pharming
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-3)
-> "An attack in which an attacker corrupts an infrastructure service such as DNS (Domain Name System) causing the subscriber to be misdirected to a forged verifier/RP, which could cause the subscriber to reveal sensitive information, download harmful software, or contribute to a fraudulent act."
+> An attack in which an attacker corrupts an infrastructure service such as DNS (Domain Name System) causing the subscriber to be misdirected to a forged verifier/RP, which could cause the subscriber to reveal sensitive information, download harmful software, or contribute to a fraudulent act.
 > Link: https://csrc.nist.gov/glossary/term/pharming
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-2)
-> "An attack in which an Attacker corrupts an infrastructure service such as DNS (Domain Name Service) causing the Subscriber to be misdirected to a forged Verifier/RP, which could cause the Subscriber to reveal sensitive information, download harmful software or contribute to a fraudulent act."
+> An attack in which an Attacker corrupts an infrastructure service such as DNS (Domain Name Service) causing the Subscriber to be misdirected to a forged Verifier/RP, which could cause the Subscriber to reveal sensitive information, download harmful software or contribute to a fraudulent act.
 > Link: https://csrc.nist.gov/glossary/term/pharming
 
-## Related Terms
-- [session](session.md)
-- [server](server.md)
-- [domain-name-system-dns](domain-name-system-dns.md)
-- [uniform-resource-locator-url](uniform-resource-locator-url.md)
+### NIST CSRC — NIST CSRC (NIST SP 800-44 Version 2)
+> Using technical means to redirect users into accessing a fake Web site masquerading as a legitimate one and divulging personal information.
+> Link: https://csrc.nist.gov/glossary/term/pharming
+
+### SANS — SANS Glossary
+> This is a more sophisticated form of MITM attack. A user’s session is redirected to a masquerading website. This can be achieved by corrupting a DNS server on the Internet and pointing a URL to the masquerading website’s IP. Almost all users use a URL like www.worldbank.com instead of the real IP (192.86.99.140) of the website. Changing the pointers on a DNS server, the URL can be redirected to send traffic to the IP of the pseudo website. At the pseudo website, transactions can be mimicked and information like login credentials can be gathered. With this the attacker can access the real www.worldbank.com site and conduct transactions using the credentials of a valid user on that website.
+> Link: https://www.sans.org/security-resources/glossary-of-terms

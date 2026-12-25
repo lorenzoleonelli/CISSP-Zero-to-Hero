@@ -1,19 +1,13 @@
 ---
 term: Work Factor
 slug: work-factor
-manual_locked: false
 summary: An estimate of the effort or time needed by a potential adversary, with specified
   expertise and resources, to overcome a protective measure.
 summary_source: CISA Glossary
 aliases: []
 related_terms:
-- impossible
-- strength
-- brute-force
 - adversary
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -24,7 +18,7 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "An estimate of the effort or time needed by a potential adversary, with specified expertise and resources, to overcome a protective measure."
+> An estimate of the effort or time needed by a potential adversary, with specified expertise and resources, to overcome a protective measure.
 > Link: https://www.cisa.gov/
 
 ### IETF RFC 4949 — IETF RFC 4949
@@ -34,7 +28,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [impossible](impossible.md)
-- [strength](strength.md)
-- [brute-force](brute-force.md)
 - [adversary](adversary.md)

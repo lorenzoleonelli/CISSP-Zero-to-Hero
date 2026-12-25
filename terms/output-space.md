@@ -1,14 +1,12 @@
 ---
 term: Output space
 slug: output-space
-manual_locked: false
 summary: The set of all possible distinct bitstrings that may be obtained as samples
   from a digitized noise source.
 summary_source: NIST CSRC (NIST SP 800-90B)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-90B)
@@ -16,5 +14,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-90B)
-> "The set of all possible distinct bitstrings that may be obtained as samples from a digitized noise source."
+> The set of all possible distinct bitstrings that may be obtained as samples from a digitized noise source.
 > Link: https://csrc.nist.gov/glossary/term/output_space

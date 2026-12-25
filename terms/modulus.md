@@ -1,31 +1,24 @@
 ---
 term: modulus
 slug: modulus
-manual_locked: false
-summary: 'The defining constant in modular arithmetic, and usually a part of the public
-  key in asymmetric cryptography that is based on modular arithmetic. (See: Diffie-Hellman-Merkle,
-  RSA.)'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary: The defining constant in modular arithmetic, and usually a part of the public
+  key in asymmetric cryptography that is based on modular arithmetic.
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- diffie-hellman-merkle
-- rivest-shamir-adleman-rsa
 - public-key
 - asymmetric-cryptography
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "The defining constant in modular arithmetic, and usually a part of the public key in asymmetric cryptography that is based on modular arithmetic. (See: Diffie-Hellman-Merkle, RSA.)"
+### IETF RFC 4949 — IETF RFC 4949
+> (I) The defining constant in modular arithmetic, and usually a part of the public key in asymmetric cryptography that is based on modular arithmetic. (See: Diffie-Hellman-Merkle, RSA.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [diffie-hellman-merkle](diffie-hellman-merkle.md)
-- [rivest-shamir-adleman-rsa](rivest-shamir-adleman-rsa.md)
 - [public-key](public-key.md)
 - [asymmetric-cryptography](asymmetric-cryptography.md)

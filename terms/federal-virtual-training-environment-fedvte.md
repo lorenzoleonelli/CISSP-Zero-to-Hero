@@ -1,18 +1,15 @@
 ---
 term: Federal Virtual Training Environment (FedVTE)
 slug: federal-virtual-training-environment-fedvte
-manual_locked: false
 summary: A U.S. government-provided online cybersecurity training platform that offered
   free courses to federal employees, veterans, and other eligible users to enhance
   cybersecurity skills. It is the predecessor to the new CISA Learning platform.
 summary_source: CISA Glossary
 aliases:
-- Federal Virtual Training Environment
 - FedVTE
 related_terms:
-- cybersecurity
-review_status: sourced_draft
-review_reasons: []
+- cybersecurity-and-infrastructure-security-agency-cisa
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -20,8 +17,8 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "A U.S. government-provided online cybersecurity training platform that offered free courses to federal employees, veterans, and other eligible users to enhance cybersecurity skills. It is the predecessor to the new CISA Learning platform."
+> A U.S. government-provided online cybersecurity training platform that offered free courses to federal employees, veterans, and other eligible users to enhance cybersecurity skills. It is the predecessor to the new CISA Learning platform.
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [cybersecurity](cybersecurity.md)
+- [cybersecurity-and-infrastructure-security-agency-cisa](cybersecurity-and-infrastructure-security-agency-cisa.md)

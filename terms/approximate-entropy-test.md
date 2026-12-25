@@ -1,15 +1,13 @@
 ---
 term: Approximate Entropy Test
 slug: approximate-entropy-test
-manual_locked: false
 summary: The purpose of the test is to compare the frequency of overlapping blocks
   of two consecutive/adjacent lengths (m and m+1) against the expected result for
   a normally distributed sequence.
 summary_source: NIST CSRC (NISTIR 6390, NISTIR 6483)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 6390, NISTIR 6483)
@@ -17,5 +15,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 6390, NISTIR 6483)
-> "The purpose of the test is to compare the frequency of overlapping blocks of two consecutive/adjacent lengths (m and m+1) against the expected result for a normally distributed sequence."
+> The purpose of the test is to compare the frequency of overlapping blocks of two consecutive/adjacent lengths (m and m+1) against the expected result for a normally distributed sequence.
 > Link: https://csrc.nist.gov/glossary/term/approximate_entropy_test

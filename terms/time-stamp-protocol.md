@@ -1,29 +1,23 @@
 ---
 term: Time-Stamp Protocol
 slug: time-stamp-protocol
-manual_locked: false
 summary: 'An Internet protocol (RFC 3161) that specifies how a client requests and
   receives a time stamp from a server for a data object held by the client. Tutorial:
   The protocol describes the format of (a) a request sent to a time-stamp authority
   and (b) the response that is returned containing a time stamp.'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
 - internet-protocol-ip
-- client
-- time-stamp
-- server
-- request-for-comment-rfc
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> An Internet protocol (RFC 3161) that specifies how a client requests and receives a time stamp from a server for a data object held by the client.
+### IETF RFC 4949 — IETF RFC 4949
+> (I) An Internet protocol (RFC 3161) that specifies how a client requests and receives a time stamp from a server for a data object held by the client.
 >
 > Tutorial: The protocol describes the format of (a) a request sent to a time-stamp authority and (b) the response that is returned containing a time stamp. The authority creates the stamp by
 >
@@ -32,7 +26,3 @@ sources:
 
 ## Related Terms
 - [internet-protocol-ip](internet-protocol-ip.md)
-- [client](client.md)
-- [time-stamp](time-stamp.md)
-- [server](server.md)
-- [request-for-comment-rfc](request-for-comment-rfc.md)

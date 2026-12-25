@@ -1,17 +1,14 @@
 ---
 term: Footprinting
 slug: footprinting
-manual_locked: false
 summary: The process of gathering information about a target system, network, or organization,
   often as a preliminary step in a cyberattack. It can include collecting domain data,
   IP ranges, employee details, and technology stacks.
 summary_source: CISA Glossary
 aliases: []
 related_terms:
-- cyberattack
-- domain
-review_status: sourced_draft
-review_reasons: []
+- cyber-attack
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -19,9 +16,8 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "The process of gathering information about a target system, network, or organization, often as a preliminary step in a cyberattack. It can include collecting domain data, IP ranges, employee details, and technology stacks."
+> The process of gathering information about a target system, network, or organization, often as a preliminary step in a cyberattack. It can include collecting domain data, IP ranges, employee details, and technology stacks.
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [cyberattack](cyberattack.md)
-- [domain](domain.md)
+- [cyber-attack](cyber-attack.md)

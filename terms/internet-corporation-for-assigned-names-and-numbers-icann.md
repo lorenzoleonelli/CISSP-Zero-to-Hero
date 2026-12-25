@@ -1,30 +1,25 @@
 ---
 term: Internet Corporation for Assigned Names and Numbers (ICANN)
 slug: internet-corporation-for-assigned-names-and-numbers-icann
-manual_locked: false
 summary: The non-profit, private corporation that has assumed responsibility for the
   IP address space allocation, protocol parameter assignment, DNS management, and
   root server system management functions formerly performed under U.S. Government
   contract by IANA and other entities.
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary_source: IETF RFC 4949
 aliases:
-- Internet Corporation for Assigned Names and Numbers
 - ICANN
 related_terms:
 - ip-address
-- server
 - domain-name-system-dns
-- iana
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> The non-profit, private corporation that has assumed responsibility for the IP address space allocation, protocol parameter assignment, DNS management, and root server system management functions formerly performed under U.S. Government contract by IANA and other entities.
+### IETF RFC 4949 — IETF RFC 4949
+> (I) The non-profit, private corporation that has assumed responsibility for the IP address space allocation, protocol parameter assignment, DNS management, and root server system management functions formerly performed under U.S. Government contract by IANA and other entities.
 >
 > Tutorial: The IPS, as defined by the IETF and the IESG, contains numerous parameters, such as Internet addresses, domain names, autonomous system numbers, protocol numbers, port numbers, management information base OIDs, including private enterprise numbers, and many others. The Internet community requires that the values used in these parameter fields be assigned uniquely. ICANN makes those assignments as requested and maintains a registry of the current values.
 >
@@ -33,6 +28,4 @@ sources:
 
 ## Related Terms
 - [ip-address](ip-address.md)
-- [server](server.md)
 - [domain-name-system-dns](domain-name-system-dns.md)
-- [iana](iana.md)

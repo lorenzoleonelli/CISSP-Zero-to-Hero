@@ -1,18 +1,13 @@
 ---
-term: confidentiality, integrity, availability
+term: Confidentiality, Integrity, Availability (CIA)
 slug: confidentiality-integrity-availability
-manual_locked: false
 summary: C = Confidentiality assurance, I = Integrity assurance, A = Availability
   assurance
 summary_source: NIST CSRC (NISTIR 7609)
 aliases:
 - CIA
-related_terms:
-- confidentiality
-- integrity
-- availability
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 7609)
@@ -20,10 +15,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 7609)
-> "C = Confidentiality assurance, I = Integrity assurance, A = Availability assurance"
+> C = Confidentiality assurance, I = Integrity assurance, A = Availability assurance
 > Link: https://csrc.nist.gov/glossary/term/confidentiality_integrity_availability
-
-## Related Terms
-- [confidentiality](confidentiality.md)
-- [integrity](integrity.md)
-- [availability](availability.md)

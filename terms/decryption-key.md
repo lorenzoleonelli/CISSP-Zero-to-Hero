@@ -1,35 +1,38 @@
 ---
 term: decryption key
 slug: decryption-key
-manual_locked: false
-summary: A cryptographic key that is used with a PKE in order to decrypt ciphertexts
-  into plaintexts. The decryption key must be kept private and must be destroyed after
-  it is no longer needed.
-summary_source: NIST CSRC (FIPS 203)
+summary: The cryptographic key used to decrypt the encrypted payload. In asymmetric
+  cryptography, the decryption key refers to the private key of the cryptographic
+  key pair. In symmetric cryptography, the decryption key is the symmetric key.
+summary_source: NIST CSRC (NIST SP 800-63-4)
 aliases: []
 related_terms:
-- cryptographic-key
-- decrypt
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- asymmetric-cryptography
+- decryption
+- private-key
+- symmetric-cryptography
+- symmetric-key
+review_status: sourced
 sources:
-- name: NIST CSRC
-  ref: NIST CSRC (FIPS 203)
-  url: https://csrc.nist.gov/glossary/term/decryption_key
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-63-4)
   url: https://csrc.nist.gov/glossary/term/decryption_key
+- name: NIST CSRC
+  ref: NIST CSRC (FIPS 203)
+  url: https://csrc.nist.gov/glossary/term/decryption_key
 ---
 
-### NIST CSRC — NIST CSRC (FIPS 203)
-> "A cryptographic key that is used with a PKE in order to decrypt ciphertexts into plaintexts. The decryption key must be kept private and must be destroyed after it is no longer needed."
+### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
+> The cryptographic key used to decrypt the encrypted payload. In asymmetric cryptography, the decryption key refers to the private key of the cryptographic key pair. In symmetric cryptography, the decryption key is the symmetric key.
 > Link: https://csrc.nist.gov/glossary/term/decryption_key
 
-### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
-> "The cryptographic key used to decrypt the encrypted payload. In asymmetric cryptography, the decryption key refers to the private key of the cryptographic key pair. In symmetric cryptography, the decryption key is the symmetric key."
+### NIST CSRC — NIST CSRC (FIPS 203)
+> A cryptographic key that is used with a PKE in order to decrypt ciphertexts into plaintexts. The decryption key must be kept private and must be destroyed after it is no longer needed.
 > Link: https://csrc.nist.gov/glossary/term/decryption_key
 
 ## Related Terms
-- [cryptographic-key](cryptographic-key.md)
-- [decrypt](decrypt.md)
+- [asymmetric-cryptography](asymmetric-cryptography.md)
+- [decryption](decryption.md)
+- [private-key](private-key.md)
+- [symmetric-cryptography](symmetric-cryptography.md)
+- [symmetric-key](symmetric-key.md)

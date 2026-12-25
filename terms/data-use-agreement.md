@@ -1,15 +1,13 @@
 ---
-term: data use agreement
+term: data use agreement (DUA)
 slug: data-use-agreement
-manual_locked: false
 summary: executed agreement between a data provider and a data recipient that specifies
   the terms under which the data can be used.
 summary_source: NIST CSRC (NISTIR 8053)
 aliases:
 - DUA
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8053)
@@ -17,5 +15,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 8053)
-> "executed agreement between a data provider and a data recipient that specifies the terms under which the data can be used."
+> executed agreement between a data provider and a data recipient that specifies the terms under which the data can be used.
 > Link: https://csrc.nist.gov/glossary/term/data_use_agreement

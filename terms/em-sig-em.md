@@ -1,33 +1,28 @@
 ---
-term: <em>sig</em>
+term: <em>sig’</em>
 slug: em-sig-em
-manual_locked: false
-summary: A digital signature of a randomized message.
+summary: The received digital signature of a randomized message.
 summary_source: NIST CSRC (NIST SP 800-106)
 aliases: []
 related_terms:
 - digital-signature
-- randomized-message
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-106)
-  url: https://csrc.nist.gov/glossary/term/sig
+  url: https://csrc.nist.gov/glossary/term/sig_received
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-106)
-  url: https://csrc.nist.gov/glossary/term/sig_received
+  url: https://csrc.nist.gov/glossary/term/sig
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-106)
-> "A digital signature of a randomized message."
-> Link: https://csrc.nist.gov/glossary/term/sig
+> The received digital signature of a randomized message.
+> Link: https://csrc.nist.gov/glossary/term/sig_received
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-106)
-> "The received digital signature of a randomized message."
-> Link: https://csrc.nist.gov/glossary/term/sig_received
+> A digital signature of a randomized message.
+> Link: https://csrc.nist.gov/glossary/term/sig
 
 ## Related Terms
 - [digital-signature](digital-signature.md)
-- [randomized-message](randomized-message.md)

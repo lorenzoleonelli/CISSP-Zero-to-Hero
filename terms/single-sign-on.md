@@ -1,20 +1,19 @@
 ---
-term: Single Sign-On
+term: Single Sign-On (SSO)
 slug: single-sign-on
-manual_locked: false
-summary: An authentication process by which one account and its authenticators are
-  used to access multiple applications in a seamless manner, generally implemented
-  with a federation protocol.
-summary_source: NIST CSRC (NIST SP 800-63-4)
-aliases: []
+summary: One authentication gives a user access to multiple applications without signing
+  in to each one. It is convenient and reduces password fatigue, but one stolen credential
+  opens every connected system, so it is usually combined with multi-factor authentication.
+summary_source: theinfosecvault
+aliases:
+- SSO
 related_terms:
-- kerberos
-- authentication
-- federation-protocol
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- multi-factor-authentication
+review_status: verified
 sources:
+- name: Personal
+  ref: theinfosecvault
+  url: https://theinfosecvault.com
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-63-4)
   url: https://csrc.nist.gov/glossary/term/single_sign_on
@@ -23,8 +22,12 @@ sources:
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
+### Personal — theinfosecvault
+> One authentication gives a user access to multiple applications without signing in to each one. It is convenient and reduces password fatigue, but one stolen credential opens every connected system, so it is usually combined with multi-factor authentication.
+> Link: https://theinfosecvault.com
+
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-4)
-> "An authentication process by which one account and its authenticators are used to access multiple applications in a seamless manner, generally implemented with a federation protocol."
+> An authentication process by which one account and its authenticators are used to access multiple applications in a seamless manner, generally implemented with a federation protocol.
 > Link: https://csrc.nist.gov/glossary/term/single_sign_on
 
 ### IETF RFC 4949 — IETF RFC 4949
@@ -36,6 +39,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [kerberos](kerberos.md)
-- [authentication](authentication.md)
-- [federation-protocol](federation-protocol.md)
+- [multi-factor-authentication](multi-factor-authentication.md)

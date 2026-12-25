@@ -1,15 +1,12 @@
 ---
 term: Relationship Property
 slug: relationship-property
-manual_locked: false
 summary: Indicates whether the supporting concept is necessary for achieving the supported
   concept within a supportive relationship mapping.
 summary_source: NIST CSRC (NIST IR 8278Ar1)
 aliases: []
-related_terms:
-- supportive-relationship-mapping
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST IR 8278Ar1)
@@ -17,8 +14,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST IR 8278Ar1)
-> "Indicates whether the supporting concept is necessary for achieving the supported concept within a supportive relationship mapping."
+> Indicates whether the supporting concept is necessary for achieving the supported concept within a supportive relationship mapping.
 > Link: https://csrc.nist.gov/glossary/term/relationship_property
-
-## Related Terms
-- [supportive-relationship-mapping](supportive-relationship-mapping.md)

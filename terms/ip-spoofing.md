@@ -1,14 +1,12 @@
 ---
 term: IP Spoofing
 slug: ip-spoofing
-manual_locked: false
 summary: The technique of supplying a false IP address.
 summary_source: SANS Glossary
 aliases: []
 related_terms:
 - ip-address
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -16,7 +14,7 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "The technique of supplying a false IP address."
+> The technique of supplying a false IP address.
 > Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ## Related Terms

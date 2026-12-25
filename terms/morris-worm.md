@@ -1,36 +1,25 @@
 ---
 term: Morris Worm
 slug: morris-worm
-manual_locked: false
-summary: A worm program written by Robert T. Morris, Jr. that flooded the ARPANET
-  in November, 1988, causing problems for thousands of hosts.
-summary_source: SANS Glossary
+summary: A worm program that flooded the ARPANET in November 1988, causing problems
+  for thousands of hosts. [R1135]
+summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- community-risk
-- worm
-- arpanet
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
+- name: IETF RFC 4949
+  ref: IETF RFC 4949
+  url: https://datatracker.ietf.org/doc/html/rfc4949
 - name: SANS
   ref: SANS Glossary
   url: https://www.sans.org/security-resources/glossary-of-terms
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### SANS — SANS Glossary
-> "A worm program written by Robert T. Morris, Jr. that flooded the ARPANET in November, 1988, causing problems for thousands of hosts."
-> Link: https://www.sans.org/security-resources/glossary-of-terms
-
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "A worm program that flooded the ARPANET in November 1988, causing problems for thousands of hosts. [R1135] (See: community risk, worm)"
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A worm program that flooded the ARPANET in November 1988, causing problems for thousands of hosts. [R1135] (See: community risk, worm)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
-## Related Terms
-- [community-risk](community-risk.md)
-- [worm](worm.md)
-- [arpanet](arpanet.md)
+### SANS — SANS Glossary
+> A worm program written by Robert T. Morris, Jr. that flooded the ARPANET in November, 1988, causing problems for thousands of hosts.
+> Link: https://www.sans.org/security-resources/glossary-of-terms

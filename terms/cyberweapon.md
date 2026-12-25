@@ -1,7 +1,6 @@
 ---
 term: Cyberweapon
 slug: cyberweapon
-manual_locked: false
 summary: At its core, a cyberweapon is a software-based tool or malicious code designed
   to disrupt, damage, or gain unauthorized access to information systems, networks,
   or physical infrastructure.
@@ -10,8 +9,8 @@ aliases: []
 related_terms:
 - malicious-code
 - unauthorized-access
-review_status: sourced_draft
-review_reasons: []
+- information-system
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -19,9 +18,10 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "At its core, a cyberweapon is a software-based tool or malicious code designed to disrupt, damage, or gain unauthorized access to information systems, networks, or physical infrastructure."
+> At its core, a cyberweapon is a software-based tool or malicious code designed to disrupt, damage, or gain unauthorized access to information systems, networks, or physical infrastructure.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
 - [malicious-code](malicious-code.md)
 - [unauthorized-access](unauthorized-access.md)
+- [information-system](information-system.md)

@@ -1,34 +1,24 @@
 ---
 term: Remote Authentication Dial-In User Service (RADIUS)
 slug: remote-authentication-dial-in-user-service-radius
-manual_locked: false
 summary: An Internet protocol [R2865] for carrying dial-in users' authentication information
   and configuration information between a shared, centralized authentication server
   (the RADIUS server) and a network access server (the RADIUS client) that needs to
   authenticate the users of its network access ports.
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary_source: IETF RFC 4949
 aliases:
-- Remote Authentication Dial-In User Service
 - RADIUS
 related_terms:
-- tacacs
 - internet-protocol-ip
-- authentication-information
-- as
-- server
-- network-access
-- client
-- authenticate
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> An Internet protocol [R2865] for carrying dial-in users' authentication information and configuration information between a shared, centralized authentication server (the RADIUS server) and a network access server (the RADIUS client) that needs to authenticate the users of its network access ports. (See: TACACS.)
+### IETF RFC 4949 — IETF RFC 4949
+> (I) An Internet protocol [R2865] for carrying dial-in users' authentication information and configuration information between a shared, centralized authentication server (the RADIUS server) and a network access server (the RADIUS client) that needs to authenticate the users of its network access ports. (See: TACACS.)
 >
 > User presents authentication and possibly other information to the RADIUS client (e.g., health information regarding the user device).
 >
@@ -36,11 +26,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [tacacs](tacacs.md)
 - [internet-protocol-ip](internet-protocol-ip.md)
-- [authentication-information](authentication-information.md)
-- [as](as.md)
-- [server](server.md)
-- [network-access](network-access.md)
-- [client](client.md)
-- [authenticate](authenticate.md)

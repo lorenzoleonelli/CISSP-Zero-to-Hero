@@ -1,40 +1,22 @@
 ---
 term: Authentication Tag
 slug: authentication-tag
-manual_locked: false
 summary: A cryptographic checksum on data that is designed to reveal both accidental
   errors and the intentional modification of the data.
 summary_source: NIST CSRC (NIST IR 8459)
-aliases:
-- Tag
+aliases: []
 related_terms:
-- cryptographic-checksum
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- checksum
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST IR 8459)
   url: https://csrc.nist.gov/glossary/term/authentication_tag
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-38D)
-  url: https://csrc.nist.gov/glossary/term/authentication_tag
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-98)
-  url: https://csrc.nist.gov/glossary/term/authentication_tag
 ---
 
 ### NIST CSRC — NIST CSRC (NIST IR 8459)
-> "A cryptographic checksum on data that is designed to reveal both accidental errors and the intentional modification of the data."
-> Link: https://csrc.nist.gov/glossary/term/authentication_tag
-
-### NIST CSRC — NIST CSRC (NIST SP 800-38D)
-> "A cryptographic checksum on data that is designed to reveal both accidental errors and the intentional modification of the data."
-> Link: https://csrc.nist.gov/glossary/term/authentication_tag
-
-### NIST CSRC — NIST CSRC (NIST SP 800-98)
-> "An electronic device that communicates with RFID readers. A tag can function as a beacon or it can be used to convey information such as an identifier."
+> A cryptographic checksum on data that is designed to reveal both accidental errors and the intentional modification of the data.
 > Link: https://csrc.nist.gov/glossary/term/authentication_tag
 
 ## Related Terms
-- [cryptographic-checksum](cryptographic-checksum.md)
+- [checksum](checksum.md)

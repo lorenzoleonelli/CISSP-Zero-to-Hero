@@ -1,15 +1,12 @@
 ---
 term: Signed data
 slug: signed-data
-manual_locked: false
 summary: The data or message upon which a digital signature has been computed.
 summary_source: NIST CSRC (FIPS 204, FIPS 205)
 aliases: []
 related_terms:
 - digital-signature
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (FIPS 204, FIPS 205)
@@ -20,11 +17,11 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (FIPS 204, FIPS 205)
-> "The data or message upon which a digital signature has been computed."
+> The data or message upon which a digital signature has been computed.
 > Link: https://csrc.nist.gov/glossary/term/signed_data
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-89, FIPS 186-5)
-> "The data or message upon which a digital signature has been computed. Also, see Message."
+> The data or message upon which a digital signature has been computed. Also, see Message.
 > Link: https://csrc.nist.gov/glossary/term/signed_data
 
 ## Related Terms

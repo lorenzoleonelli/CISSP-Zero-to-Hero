@@ -1,25 +1,19 @@
 ---
-term: Behavioral Anomaly Detection
+term: Behavioral Anomaly Detection (BAD)
 slug: behavioral-anomaly-detection
-manual_locked: false
 summary: A mechanism providing a multifaceted approach to detecting cybersecurity
   attacks.
 summary_source: NIST CSRC (NIST SP 1800-10B)
 aliases:
 - BAD
-related_terms:
-- cybersecurity
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 1800-10B)
-  url: https://csrc.nist.gov/glossary/term/behavioral_anomaly_detection
+  url: https://csrc.nist.gov/glossary/term/bad
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 1800-10B)
-> "A mechanism providing a multifaceted approach to detecting cybersecurity attacks."
-> Link: https://csrc.nist.gov/glossary/term/behavioral_anomaly_detection
-
-## Related Terms
-- [cybersecurity](cybersecurity.md)
+> A mechanism providing a multifaceted approach to detecting cybersecurity attacks.
+> Link: https://csrc.nist.gov/glossary/term/bad

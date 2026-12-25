@@ -1,14 +1,12 @@
 ---
 term: Trojanize
 slug: trojanize
-manual_locked: false
 summary: To convert into a Trojan
 summary_source: CISA Glossary
 aliases: []
 related_terms:
 - trojan
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -16,7 +14,7 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "To convert into a Trojan"
+> To convert into a Trojan
 > Link: https://www.cisa.gov/
 
 ## Related Terms

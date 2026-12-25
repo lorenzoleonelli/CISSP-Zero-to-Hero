@@ -1,24 +1,22 @@
 ---
 term: need to know, need-to-know
 slug: need-to-know-need-to-know
-manual_locked: false
 summary: 'The necessity for access to, knowledge of, or possession of specific information
   required to carry out official duties. Usage: The compound "need-to-know" is commonly
   used as either an adjective or a noun.'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
 - possession
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> The necessity for access to, knowledge of, or possession of specific information required to carry out official duties.
+### IETF RFC 4949 — IETF RFC 4949
+> (I) The necessity for access to, knowledge of, or possession of specific information required to carry out official duties.
 >
 > Usage: The compound "need-to-know" is commonly used as either an adjective or a noun.
 >

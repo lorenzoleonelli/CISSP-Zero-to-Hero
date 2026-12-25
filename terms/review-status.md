@@ -1,7 +1,6 @@
 ---
 term: Review Status
 slug: review-status
-manual_locked: false
 summary: 'The status of the checklist within the internal NCP review process. Possible
   status options are: Candidate, Final, Archived, or Under Review. A status of "Final"
   signifies that NCP has reviewed the checklist and has accepted it for publication
@@ -9,9 +8,7 @@ summary: 'The status of the checklist within the internal NCP review process. Po
 summary_source: NIST CSRC (NIST SP 800-70 Rev. 4)
 aliases: []
 related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-70 Rev. 4)
@@ -22,9 +19,9 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-70 Rev. 4)
-> "The status of the checklist within the internal NCP review process. Possible status options are: Candidate, Final, Archived, or Under Review. A status of "Final" signifies that NCP has reviewed the checklist and has accepted it for publication within the program."
+> The status of the checklist within the internal NCP review process. Possible status options are: Candidate, Final, Archived, or Under Review. A status of "Final" signifies that NCP has reviewed the checklist and has accepted it for publication within the program.
 > Link: https://csrc.nist.gov/glossary/term/review_status
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-70 Rev. 3)
-> "The status of the checklist within the internal NCP review process, a status of "Final" signifies that NCP has reviewed the checklist and has accepted it for publication within the program. Possible status options are: Candidate, Final, Archived, or Under Review."
+> The status of the checklist within the internal NCP review process, a status of "Final" signifies that NCP has reviewed the checklist and has accepted it for publication within the program. Possible status options are: Candidate, Final, Archived, or Under Review.
 > Link: https://csrc.nist.gov/glossary/term/review_status

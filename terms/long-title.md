@@ -1,28 +1,17 @@
 ---
 term: long title
 slug: long-title
-manual_locked: false
-summary: '/U.S. Government/ "Descriptive title of [an item of COMSEC material]." [C4009]
-  (Compare: short title.)'
-summary_source: IETF RFC 4949 (Other / Non-security term)
+summary: '"Descriptive title of [an item of COMSEC material]." [C4009]'
+summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- short-title
-- comsec-material
-- administrative-incident-comsec
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Other / Non-security term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> "/U.S. Government/ "Descriptive title of [an item of COMSEC material]." [C4009] (Compare: short title.)"
+### IETF RFC 4949 — IETF RFC 4949
+> (O) /U.S. Government/ "Descriptive title of [an item of COMSEC material]." [C4009] (Compare: short title.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [short-title](short-title.md)
-- [comsec-material](comsec-material.md)
-- [administrative-incident-comsec](administrative-incident-comsec.md)

@@ -1,19 +1,19 @@
 ---
-term: risk avoidance
+term: Risk Avoidance
 slug: risk-avoidance
-manual_locked: false
-summary: Reference entry for risk avoidance.
-summary_source: ''
+summary: A risk response that removes a risk by not starting, or by stopping, the
+  activity that creates it, for example by not collecting a type of sensitive data
+  at all. The other responses are mitigation, transfer (sharing) and acceptance.
+summary_source: theinfosecvault
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: verified
 sources:
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: Personal
+  ref: theinfosecvault
+  url: https://theinfosecvault.com
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "See: secondary definition under "risk"."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
+### Personal — theinfosecvault
+> A risk response that removes a risk by not starting, or by stopping, the activity that creates it, for example by not collecting a type of sensitive data at all. The other responses are mitigation, transfer (sharing) and acceptance.
+> Link: https://theinfosecvault.com

@@ -1,14 +1,12 @@
 ---
 term: UpSkill
 slug: upskill
-manual_locked: false
 summary: To provide someone, such as an employee, with more advanced skills through
   additional education and training.
 summary_source: CISA Glossary
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -16,5 +14,5 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "To provide someone, such as an employee, with more advanced skills through additional education and training."
+> To provide someone, such as an employee, with more advanced skills through additional education and training.
 > Link: https://www.cisa.gov/

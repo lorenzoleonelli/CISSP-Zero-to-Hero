@@ -1,23 +1,16 @@
 ---
 term: privileged account
 slug: privileged-account
-manual_locked: false
 summary: An information system account with approved authorizations of a privileged
   user.
 summary_source: NIST CSRC (CNSSI 4009-2015)
 aliases: []
 related_terms:
 - information-system
-- privileged-user
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015)
-  url: https://csrc.nist.gov/glossary/term/privileged_account
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-171 Rev. 2, NIST SP 800-172, NIST SP 800-171 Rev. 1)
   url: https://csrc.nist.gov/glossary/term/privileged_account
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-53 Rev. 4)
@@ -25,24 +18,26 @@ sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-53 Rev. 5, NIST SP 800-171r3)
   url: https://csrc.nist.gov/glossary/term/privileged_account
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-171 Rev. 2, NIST SP 800-172, NIST SP 800-171 Rev. 1)
+  url: https://csrc.nist.gov/glossary/term/privileged_account
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
-> "An information system account with approved authorizations of a privileged user."
-> Link: https://csrc.nist.gov/glossary/term/privileged_account
-
-### NIST CSRC — NIST CSRC (NIST SP 800-171 Rev. 2, NIST SP 800-172, NIST SP 800-171 Rev. 1)
-> "A system account with authorizations of a privileged user."
+> An information system account with approved authorizations of a privileged user.
 > Link: https://csrc.nist.gov/glossary/term/privileged_account
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 4)
-> "An information system account with authorizations of a privileged user."
+> An information system account with authorizations of a privileged user.
 > Link: https://csrc.nist.gov/glossary/term/privileged_account
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 5, NIST SP 800-171r3)
-> "A system account with the authorizations of a privileged user."
+> A system account with the authorizations of a privileged user.
+> Link: https://csrc.nist.gov/glossary/term/privileged_account
+
+### NIST CSRC — NIST CSRC (NIST SP 800-171 Rev. 2, NIST SP 800-172, NIST SP 800-171 Rev. 1)
+> A system account with authorizations of a privileged user.
 > Link: https://csrc.nist.gov/glossary/term/privileged_account
 
 ## Related Terms
 - [information-system](information-system.md)
-- [privileged-user](privileged-user.md)

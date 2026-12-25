@@ -1,36 +1,23 @@
 ---
 term: Internet Security Association and Key Management Protocol (ISAKMP)
 slug: internet-security-association-and-key-management-protocol-isakmp
-manual_locked: false
 summary: An Internet IPsec protocol [R2408] to negotiate, establish, modify, and delete
   security associations, and to exchange key generation and authentication data, independent
   of the details of any specific key generation technique, key establishment protocol,
   encryption algorithm, or authentication mechanism.
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary_source: IETF RFC 4949
 aliases:
-- Internet Security Association and Key Management Protocol
 - ISAKMP
-related_terms:
-- key-management-protocol
-- key-generation
-- authentication
-- key-establishment
-- encryption
-- algorithm
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> An Internet IPsec protocol [R2408] to negotiate, establish, modify, and delete security associations, and to exchange key generation and authentication data, independent of the details of any specific key generation technique, key establishment protocol, encryption algorithm, or authentication mechanism.
+### IETF RFC 4949 — IETF RFC 4949
+> (I) An Internet IPsec protocol [R2408] to negotiate, establish, modify, and delete security associations, and to exchange key generation and authentication data, independent of the details of any specific key generation technique, key establishment protocol, encryption algorithm, or authentication mechanism.
 >
 > Tutorial: ISAKMP supports negotiation of security associations for protocols at all IPS layers. By centralizing management of security associations, ISAKMP reduces duplicated functionality within each protocol. ISAKMP can also reduce connection setup time, by negotiating a whole stack of services at once. Strong authentication is required on ISAKMP exchanges, and a digital signature algorithm based on asymmetric cryptography is used within ISAKMP's authentication component.
 >
@@ -38,15 +25,3 @@ sources:
 > - "Phase 1 negotiation". A phase 1 negotiation establishes a security association to be used by ISAKMP to protect its own protocol operations.
 > - "Phase 2 negotiation". A phase 2 negotiation (which is protected by a security association that was established by a phase 1 negotiation) establishes a security association to be used to protect the operations of a protocol other than ISAKMP, such as ESP.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "See: Internet Security Association and Key Management Protocol."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [key-management-protocol](key-management-protocol.md)
-- [key-generation](key-generation.md)
-- [authentication](authentication.md)
-- [key-establishment](key-establishment.md)
-- [encryption](encryption.md)
-- [algorithm](algorithm.md)

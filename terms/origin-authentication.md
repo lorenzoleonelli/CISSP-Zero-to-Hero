@@ -1,32 +1,21 @@
 ---
 term: origin authentication
 slug: origin-authentication
-manual_locked: false
-summary: 'Synonym for "data origin authentication". (See: authentication, data origin
-  authentication.) Deprecated Term: IDOCs SHOULD NOT use this term; it suggests careless
-  use of the internationally standardized term "data origin authentication" and also
-  could be confused with "peer entity authentication."'
-summary_source: IETF RFC 4949 (Deprecated usage)
+summary: 'Synonym for "data origin authentication". Deprecated Term: IDOCs SHOULD
+  NOT use this term; it suggests careless use of the internationally standardized
+  term "data origin authentication" and also could be confused with "peer entity authentication."'
+summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- authentication
-- data-origin-authentication
-- peer-entity-authentication
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Deprecated usage)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
-> Synonym for "data origin authentication". (See: authentication, data origin authentication.)
+### IETF RFC 4949 — IETF RFC 4949
+> (D) Synonym for "data origin authentication". (See: authentication, data origin authentication.)
 >
 > Deprecated Term: IDOCs SHOULD NOT use this term; it suggests careless use of the internationally standardized term "data origin authentication" and also could be confused with "peer entity authentication."
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [authentication](authentication.md)
-- [data-origin-authentication](data-origin-authentication.md)
-- [peer-entity-authentication](peer-entity-authentication.md)

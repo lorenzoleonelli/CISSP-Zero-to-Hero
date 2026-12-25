@@ -1,28 +1,17 @@
 ---
 term: Event Correlation
 slug: event-correlation
-manual_locked: false
 summary: Finding relationships between two or more log entries.
 summary_source: NIST CSRC (NIST SP 800-92)
-aliases:
-- Correlation
+aliases: []
 related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-92)
-  url: https://csrc.nist.gov/glossary/term/event_correlation
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-92)
-  url: https://csrc.nist.gov/glossary/term/event_correlation
+  url: https://csrc.nist.gov/glossary/term/correlation
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-92)
-> "See “Event Correlation”."
-> Link: https://csrc.nist.gov/glossary/term/event_correlation
-
-### NIST CSRC — NIST CSRC (NIST SP 800-92)
-> "Finding relationships between two or more log entries."
-> Link: https://csrc.nist.gov/glossary/term/event_correlation
+> Finding relationships between two or more log entries.
+> Link: https://csrc.nist.gov/glossary/term/correlation

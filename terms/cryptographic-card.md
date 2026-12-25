@@ -1,25 +1,21 @@
 ---
 term: cryptographic card
 slug: cryptographic-card
-manual_locked: false
 summary: A cryptographic token in the form of a smart card or a PC card.
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- cryptographic-token
 - smart-card
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "A cryptographic token in the form of a smart card or a PC card."
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A cryptographic token in the form of a smart card or a PC card.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [cryptographic-token](cryptographic-token.md)
 - [smart-card](smart-card.md)

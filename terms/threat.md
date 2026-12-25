@@ -1,78 +1,67 @@
 ---
 term: Threat
 slug: threat
-manual_locked: false
-summary: A potential for violation of security, which exists when there is a circumstance,
-  capability, action, or event that could breach security and cause harm.
-summary_source: SANS Glossary
+summary: Any circumstance or event with the potential to adversely impact organizational
+  operations (including mission, functions, image, or reputation), organizational
+  assets, individuals, other organizations, or the Nation through an information system
+  via unauthorized access, destruction, disclosure, modification of…
+summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-128, NIST SP 800-137, NIST
+  SP 800-161, NIST SP 800-37 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP
+  800-53A Rev. 4, NISTIR 7621 Rev. 1, NISTIR 7622, NISTIR 8170)
 aliases: []
 related_terms:
-- attack
-- vulnerability
-- dangling-threat
-- threat-action
-- threat-agent
-- threat-consequence
-- sensitive-information
-- violation
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- information-system
+- unauthorized-access
+review_status: sourced
 sources:
-- name: SANS
-  ref: SANS Glossary
-  url: https://www.sans.org/security-resources/glossary-of-terms
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: IETF RFC 4949
-  ref: IETF RFC 4949
-  url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: NIST CSRC
+  ref: NIST CSRC (CNSSI 4009-2015, NIST SP 800-128, NIST SP 800-137, NIST SP 800-161,
+    NIST SP 800-37 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A
+    Rev. 4, NISTIR 7621 Rev. 1, NISTIR 7622, NISTIR 8170)
+  url: https://csrc.nist.gov/glossary/term/cyber_threat
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-128, NIST SP 800-171 Rev. 2, NIST SP 800-37 Rev. 2,
+    NIST SP 800-53 Rev. 5, NIST SP 800-172, NIST SP 800-171 Rev. 1, NIST SP 800-53A
+    Rev. 5, NIST SP 800-172A, NIST SP 800-161r1-upd1, NIST SP 800-171r3, NIST SP 800-172r3)
+  url: https://csrc.nist.gov/glossary/term/cyber_threat
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-150, NIST SP 800-30 Rev. 1, NIST SP 1800-21B)
+  url: https://csrc.nist.gov/glossary/term/cyber_threat
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-12 Rev. 1)
+  url: https://csrc.nist.gov/glossary/term/cyber_threat
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-61 Rev. 2)
+  url: https://csrc.nist.gov/glossary/term/cyber_threat
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 1800-30B)
+  url: https://csrc.nist.gov/glossary/term/cyber_threat
 ---
 
-### SANS — SANS Glossary
-> "A potential for violation of security, which exists when there is a circumstance, capability, action, or event that could breach security and cause harm."
-> Link: https://www.sans.org/security-resources/glossary-of-terms
+### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-128, NIST SP 800-137, NIST SP 800-161, NIST SP 800-37 Rev. 1, NIST SP 800-39, NIST SP 800-53 Rev. 4, NIST SP 800-53A Rev. 4, NISTIR 7621 Rev. 1, NISTIR 7622, NISTIR 8170)
+> Any circumstance or event with the potential to adversely impact organizational operations (including mission, functions, image, or reputation), organizational assets, individuals, other organizations, or the Nation through an information system via unauthorized access, destruction, disclosure, modification of information, and/or denial of service.
+> Link: https://csrc.nist.gov/glossary/term/cyber_threat
 
-### CISA — CISA Glossary
-> A circumstance or event that has or indicates the potential to exploit vulnerabilities and to adversely impact (create adverse consequences for) organizational operations, organizational assets (including information and information systems), individuals, other organizations, or society.
-> Includes an individual or group of individuals, entity such as an organization or a nation), action, or occurrence.
-> Link: https://www.cisa.gov/
+### NIST CSRC — NIST CSRC (NIST SP 800-128, NIST SP 800-171 Rev. 2, NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5, NIST SP 800-172, NIST SP 800-171 Rev. 1, NIST SP 800-53A Rev. 5, NIST SP 800-172A, NIST SP 800-161r1-upd1, NIST SP 800-171r3, NIST SP 800-172r3)
+> Any circumstance or event with the potential to adversely impact organizational operations, organizational assets, individuals, other organizations, or the Nation through a system via unauthorized access, destruction, disclosure, modification of information, and/or denial of service.
+> Link: https://csrc.nist.gov/glossary/term/cyber_threat
 
-### IETF RFC 4949 — IETF RFC 4949
-> 1a. (I) A potential for violation of security, which exists when there is an entity, circumstance, capability, action, or event
->
-> that could cause harm. (See: dangling threat, INFOCON level, threat action, threat agent, threat consequence. Compare: attack, vulnerability.)
->
-> 1b. (N) Any circumstance or event with the potential to adversely affect a system through unauthorized access, destruction, disclosure, or modification of data, or denial of service. [C4009] (See: sensitive information.)
->
-> Usage: (a) Frequently misused with the meaning of either "threat action" or "vulnerability". (b) In some contexts, "threat" is used more narrowly to refer only to intelligent threats; for example, see definition 2 below. (c) In some contexts, "threat" is used more broadly to cover both definition 1 and other concepts, such as in definition 3 below.
->
-> Tutorial: A threat is a possible danger that might exploit a vulnerability. Thus, a threat may be intentional or not:
-> - "Intentional threat": A possibility of an attack by an intelligent entity (e.g., an individual cracker or a criminal organization).
-> - "Accidental threat": A possibility of human error or omission, unintended equipment malfunction, or natural disaster (e.g., fire, flood, earthquake, windstorm, and other causes listed in [FP031]).
->
-> The Common Criteria characterizes a threat in terms of (a) a threat agent, (b) a presumed method of attack, (c) any vulnerabilities that are the foundation for the attack, and (d) the system resource that is attacked. That characterization agrees with the definitions in this Glossary (see: diagram under "attack").
->
-> 2. (O) The technical and operational ability of a hostile entity to detect, exploit, or subvert a friendly system and the demonstrated, presumed, or inferred intent of that entity to conduct such activity.
->
-> Tutorial: To be likely to launch an attack, an adversary must have (a) a motive to attack, (b) a method or technical ability to make the attack, and (c) an opportunity to appropriately access the targeted system.
->
-> 3. (D) "An indication of an impending undesirable event." [Park]
->
-> Deprecated Definition: IDOCs SHOULD NOT use this term with definition 3 because the definition is ambiguous; the definition was intended to include the following three meanings:
->
-> - "Potential threat": A possible security violation; i.e., the same as definition 1.
-> - "Active threat": An expression of intent to violate security. (Context usually distinguishes this meaning from the previous one.)
-> - "Accomplished threat" or "actualized threat": That is, a threat action. Deprecated Usage: IDOCs SHOULD NOT use the term "threat" with this meaning; instead, use "threat action".
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
+### NIST CSRC — NIST CSRC (NIST SP 800-150, NIST SP 800-30 Rev. 1, NIST SP 1800-21B)
+> Any circumstance or event with the potential to adversely impact organizational operations (including mission, functions, image, or reputation), organizational assets, individuals, other organizations, or the Nation through an information system via unauthorized access, destruction, disclosure, or modification of information, and/or denial of service.
+> Link: https://csrc.nist.gov/glossary/term/cyber_threat
+
+### NIST CSRC — NIST CSRC (NIST SP 800-12 Rev. 1)
+> Any circumstance or event with the potential to adversely impact organizational operations (including mission, functions, image, or reputation), organizational assets, individuals, other organizations, or the Nation through a system via unauthorized access, destruction, disclosure, modification of information, and/or denial of service.
+> Link: https://csrc.nist.gov/glossary/term/cyber_threat
+
+### NIST CSRC — NIST CSRC (NIST SP 800-61 Rev. 2)
+> The potential source of an adverse event.
+> Link: https://csrc.nist.gov/glossary/term/cyber_threat
+
+### NIST CSRC — NIST CSRC (NIST SP 1800-30B)
+> Any circumstance or event with the potential to adversely impact organizational operations and assets, individuals, other organizations, or the Nation through an information system via unauthorized access, destruction, disclosure, or modification of information, and/or denial of service.
+> Link: https://csrc.nist.gov/glossary/term/cyber_threat
 
 ## Related Terms
-- [attack](attack.md)
-- [vulnerability](vulnerability.md)
-- [dangling-threat](dangling-threat.md)
-- [threat-action](threat-action.md)
-- [threat-agent](threat-agent.md)
-- [threat-consequence](threat-consequence.md)
-- [sensitive-information](sensitive-information.md)
-- [violation](violation.md)
+- [information-system](information-system.md)
+- [unauthorized-access](unauthorized-access.md)

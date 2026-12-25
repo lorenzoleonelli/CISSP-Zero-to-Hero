@@ -1,23 +1,15 @@
 ---
 term: Message Authentication Code (MAC), message authentication code
 slug: message-authentication-code-mac-message-authentication-code
-manual_locked: false
-summary: '/capitalized/ A specific ANSI standard for a checksum that is computed with
-  a keyed hash that is based on DES. [A9009] Usage: a.k.a. Data Authentication Code,
-  which is a U.S. Government standard. [FP113] (See: MAC.) 2. (D) /not capitalized/
-  Synonym for "error detection code".'
+summary: 'A specific ANSI standard for a checksum that is computed with a keyed hash
+  that is based on DES. [A9009] Usage: a.k.a. Data Authentication Code, which is a
+  U.S. Government standard. [FP113]'
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- mandatory-access-control-mac
-- authentication-code
 - checksum
-- keyed-hash
-- error-detection-code
-- american-national-standards-institute-ansi
 - data-encryption-standard-des
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -35,10 +27,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [mandatory-access-control-mac](mandatory-access-control-mac.md)
-- [authentication-code](authentication-code.md)
 - [checksum](checksum.md)
-- [keyed-hash](keyed-hash.md)
-- [error-detection-code](error-detection-code.md)
-- [american-national-standards-institute-ansi](american-national-standards-institute-ansi.md)
 - [data-encryption-standard-des](data-encryption-standard-des.md)

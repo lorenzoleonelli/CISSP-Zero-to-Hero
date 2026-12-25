@@ -1,31 +1,12 @@
 ---
 term: technique
 slug: technique
-manual_locked: false
+redirect_to: cyber-resiliency-technique
 summary: A set or class of technologies and processes intented to acheive one or more
   objectives by providing capabilities to anticipate, withstand, recover from, and
   adapt to adverse conditions, stresses, attacks, or compromises on systems that include
   cyber resources.
-summary_source: NIST CSRC (NIST SP 800-160 Vol. 2)
-aliases:
-- cyber resiliency technique
-related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-160 Vol. 2)
-  url: https://csrc.nist.gov/glossary/term/technique
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-160 Vol. 2, NIST SP 800-160 Vol. 2 Rev. 1)
-  url: https://csrc.nist.gov/glossary/term/technique
+review_status: redirect
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 2)
-> "A set or class of technologies and processes intented to acheive one or more objectives by providing capabilities to anticipate, withstand, recover from, and adapt to adverse conditions, stresses, attacks, or compromises on systems that include cyber resources. The definition or statement of a technique describes the capabilities it provides and/or the intended consequences of using technologies to process it includes."
-> Link: https://csrc.nist.gov/glossary/term/technique
-
-### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 2, NIST SP 800-160 Vol. 2 Rev. 1)
-> "See cyber resiliency technique."
-> Link: https://csrc.nist.gov/glossary/term/technique
+This term is covered in [cyber resiliency technique](cyber-resiliency-technique.md).

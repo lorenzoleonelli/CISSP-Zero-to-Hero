@@ -1,19 +1,13 @@
 ---
 term: OLIR Template
 slug: olir-template
-manual_locked: false
 summary: A spreadsheet that contains the fields necessary for creating a well-formed
   OLIR for submission to the OLIR Program. It serves as the starting point for the
   Developer.
 summary_source: NIST CSRC (NIST IR 8278Ar1)
 aliases: []
-related_terms:
-- well-formed
-- olir-program
-- olir
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST IR 8278Ar1)
@@ -27,18 +21,13 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST IR 8278Ar1)
-> "A spreadsheet that contains the fields necessary for creating a well-formed OLIR for submission to the OLIR Program. It serves as the starting point for the Developer."
+> A spreadsheet that contains the fields necessary for creating a well-formed OLIR for submission to the OLIR Program. It serves as the starting point for the Developer.
 > Link: https://csrc.nist.gov/glossary/term/olir_template
 
 ### NIST CSRC — NIST CSRC (NISTIR 8204)
-> "A spreadsheet that contains the fields necessary for creating a well- formed Informative Reference for submission to the OLIR Program. It is available on the Cybersecurity Framework website and serves as the starting point for the Developer."
+> A spreadsheet that contains the fields necessary for creating a well- formed Informative Reference for submission to the OLIR Program. It is available on the Cybersecurity Framework website and serves as the starting point for the Developer.
 > Link: https://csrc.nist.gov/glossary/term/olir_template
 
 ### NIST CSRC — NIST CSRC (NISTIR 8278A)
-> "A spreadsheet that contains the fields necessary for creating a well-formed Informative Reference for submission to the OLIR Program. It serves as the starting point for the Developer."
+> A spreadsheet that contains the fields necessary for creating a well-formed Informative Reference for submission to the OLIR Program. It serves as the starting point for the Developer.
 > Link: https://csrc.nist.gov/glossary/term/olir_template
-
-## Related Terms
-- [well-formed](well-formed.md)
-- [olir-program](olir-program.md)
-- [olir](olir.md)

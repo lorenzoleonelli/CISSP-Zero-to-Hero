@@ -1,15 +1,13 @@
 ---
 term: Similarity function
 slug: similarity-function
-manual_locked: false
 summary: compares two similarity digests and outputs a score. The recommended approach
   is to assign a score s in the 0 ≤ s ≤ 1 range, where 0 indicates no similarity and
   1 indicates high similarity.
 summary_source: NIST CSRC (NIST SP 800-168)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-168)

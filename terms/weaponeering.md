@@ -1,16 +1,14 @@
 ---
 term: Weaponeering
 slug: weaponeering
-manual_locked: false
-summary: A term borrowed from military doctrine that refers to the process of analyzing
+summary: 'A term borrowed from military doctrine that refers to the process of analyzing
   target vulnerabilities and matching them with specific cyber capabilities (weapons)
-  to achieve a desired effect or objective.
+  to achieve a desired effect or objective.Application to Cyber: In the cyber domain,
+  the principles are analogous:<ul><li>Target Analysis: Identifying and…'
 summary_source: CISA Glossary
 aliases: []
-related_terms:
-- doctrine
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -18,15 +16,5 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> A term borrowed from military doctrine that refers to the process of analyzing target vulnerabilities and matching them with specific cyber capabilities (weapons) to achieve a desired effect or objective.
-> Application to Cyber: In the cyber domain, the principles are analogous:
-> <ul>
-> <li>Target Analysis: Identifying and characterizing critical systems, networks, or data (targets) and their vulnerabilities.</li>
-> <li>Capability Matching: Selecting or developing the most appropriate cyber "weapon" (e.g., malware, exploit, or a specific technique) to exploit those vulnerabilities.</li>
-> <li>Effect Estimation: Predicting the intended outcome (e.g., disruption, denial, degradation, destruction, or manipulation of data/systems) and assessing potential unintended consequences or "collateral damage".</li>
-> <li>Planning: Integrating the selected cyber capabilities into a broader operational plan to achieve strategic or tactical objectives.</li>
-> </ul>
+> A term borrowed from military doctrine that refers to the process of analyzing target vulnerabilities and matching them with specific cyber capabilities (weapons) to achieve a desired effect or objective.Application to Cyber: In the cyber domain, the principles are analogous:<ul><li>Target Analysis: Identifying and characterizing critical systems, networks, or data (targets) and their vulnerabilities.</li><li>Capability Matching: Selecting or developing the most appropriate cyber "weapon" (e.g., malware, exploit, or a specific technique) to exploit those vulnerabilities.</li><li>Effect Estimation: Predicting the intended outcome (e.g., disruption, denial, degradation, destruction, or manipulation of data/systems) and assessing potential unintended consequences or "collateral damage".</li><li>Planning: Integrating the selected cyber capabilities into a broader operational plan to achieve strategic or tactical objectives.</li></ul>
 > Link: https://www.cisa.gov/
-
-## Related Terms
-- [doctrine](doctrine.md)

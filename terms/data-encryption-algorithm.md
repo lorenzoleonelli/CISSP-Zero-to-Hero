@@ -1,21 +1,13 @@
 ---
-term: Data Encryption Algorithm
+term: Data Encryption Algorithm (DEA)
 slug: data-encryption-algorithm
-manual_locked: false
 summary: The algorithm specified in FIPS PUB 46-3, Data Encryption Algorithm (DEA).
 summary_source: NIST CSRC (NIST SP 800-20)
 aliases:
 - DEA
-- Data Encryption Algorithm (DEA)
 related_terms:
-- advanced-encryption-standard-aes
-- symmetric-cryptography
-- algorithm
-- fips-pub
-- federal-information-processing-standards-fips
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- data-encryption
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-20)
@@ -30,35 +22,31 @@ sources:
   ref: NIST CSRC (NIST SP 800-67 Rev. 2)
   url: https://csrc.nist.gov/glossary/term/data_encryption_algorithm
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-20)
-> "The algorithm specified in FIPS PUB 46-3, Data Encryption Algorithm (DEA)."
+> The algorithm specified in FIPS PUB 46-3, Data Encryption Algorithm (DEA).
 > Link: https://csrc.nist.gov/glossary/term/data_encryption_algorithm
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-20)
-> "The Data Encryption Algorithm specified in FIPS 46-3"
+> The Data Encryption Algorithm specified in FIPS 46-3
 > Link: https://csrc.nist.gov/glossary/term/data_encryption_algorithm
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-67 Rev. 2, NIST SP 800-67 Rev. 1)
-> "The DEA cryptographic engine that is used by the Triple Data Encryption Algorithm (TDEA)."
+> The DEA cryptographic engine that is used by the Triple Data Encryption Algorithm (TDEA).
 > Link: https://csrc.nist.gov/glossary/term/data_encryption_algorithm
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-67 Rev. 2)
-> "Data Encryption Algorithm, previously specified in FIPS 46 (now withdrawn)."
+> Data Encryption Algorithm, previously specified in FIPS 46 (now withdrawn).
 > Link: https://csrc.nist.gov/glossary/term/data_encryption_algorithm
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> A symmetric block cipher, defined in the U.S. Government's DES. DEA uses a 64-bit key, of which 56 bits are independently chosen and 8 are parity bits, and maps a 64-bit block into another 64-bit block. [FP046] (See: AES, symmetric cryptography.)
+### IETF RFC 4949 — IETF RFC 4949
+> (N) A symmetric block cipher, defined in the U.S. Government's DES. DEA uses a 64-bit key, of which 56 bits are independently chosen and 8 are parity bits, and maps a 64-bit block into another 64-bit block. [FP046] (See: AES, symmetric cryptography.)
 >
 > Usage: This algorithm is usually referred to as "DES". The algorithm has also been adopted in standards outside the Government (e.g., [A3092]).
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [advanced-encryption-standard-aes](advanced-encryption-standard-aes.md)
-- [symmetric-cryptography](symmetric-cryptography.md)
-- [algorithm](algorithm.md)
-- [fips-pub](fips-pub.md)
-- [federal-information-processing-standards-fips](federal-information-processing-standards-fips.md)
+- [data-encryption](data-encryption.md)

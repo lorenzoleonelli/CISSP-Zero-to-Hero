@@ -1,15 +1,13 @@
 ---
 term: Internal Security Testing
 slug: internal-security-testing
-manual_locked: false
 summary: Security testing conducted from inside the organization’s security perimeter.
 summary_source: NIST CSRC (NIST SP 800-115)
 aliases: []
 related_terms:
 - security-testing
 - security-perimeter
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-115)
@@ -17,7 +15,7 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-115)
-> "Security testing conducted from inside the organization’s security perimeter."
+> Security testing conducted from inside the organization’s security perimeter.
 > Link: https://csrc.nist.gov/glossary/term/internal_security_testing
 
 ## Related Terms

@@ -1,25 +1,17 @@
 ---
 term: authorize
 slug: authorize
-manual_locked: false
 summary: Grant an authorization to a system entity.
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- authorization
-- system-entity
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "Grant an authorization to a system entity."
+### IETF RFC 4949 — IETF RFC 4949
+> (I) Grant an authorization to a system entity.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [authorization](authorization.md)
-- [system-entity](system-entity.md)

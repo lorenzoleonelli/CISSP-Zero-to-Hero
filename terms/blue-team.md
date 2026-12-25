@@ -1,46 +1,44 @@
 ---
 term: Blue Team
 slug: blue-team
-manual_locked: false
-summary: The people who perform defensive cybersecurity tasks, including placing and
-  configuring firewalls, implementing patching programs, enforcing strong authentication,
-  ensuring physical security measures are adequate and a long list of similar undertakings.
-summary_source: SANS Glossary
+summary: A group that defends an enterprise's information systems when mock attackers
+  (i.e., the Red Team) attack, typically as part of an operational exercise conducted
+  according to rules established and monitored by a neutral group (i.e., the White
+  Team).
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- cybersecurity
-- patching
-- strong-authentication
-- physical-security
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- information-system
+- red-team
+- operational-exercise
+- white-team
+review_status: sourced
 sources:
-- name: SANS
-  ref: SANS Glossary
-  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: Huntress
   ref: Huntress Cybersecurity 101
   url: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 ---
 
-### SANS — SANS Glossary
-> "The people who perform defensive cybersecurity tasks, including placing and configuring firewalls, implementing patching programs, enforcing strong authentication, ensuring physical security measures are adequate and a long list of similar undertakings."
-> Link: https://www.sans.org/security-resources/glossary-of-terms
-
 ### CISA — CISA Glossary
-> "A group that defends an enterprise's information systems when mock attackers (i.e., the Red Team) attack, typically as part of an operational exercise conducted according to rules established and monitored by a neutral group (i.e., the White Team). Also, a group that conducts operational vulnerability evaluations and recommends mitigation techniques to customers who need an independent technical review of their cybersecurity posture."
+> A group that defends an enterprise's information systems when mock attackers (i.e., the Red Team) attack, typically as part of an operational exercise conducted according to rules established and monitored by a neutral group (i.e., the White Team). Also, a group that conducts operational vulnerability evaluations and recommends mitigation techniques to customers who need an independent technical review of their cybersecurity posture.
 > Link: https://www.cisa.gov/
 
+### SANS — SANS Glossary
+> The people who perform defensive cybersecurity tasks, including placing and configuring firewalls, implementing patching programs, enforcing strong authentication, ensuring physical security measures are adequate and a long list of similar undertakings.
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ### Huntress — Huntress Cybersecurity 101
-> "Blue Team is a group of cybersecurity professionals responsible for defending an organization's systems and data by proactively identifying vulnerabilities and neutralizing potential threats."
+> Blue Team is a group of cybersecurity professionals responsible for defending an organization's systems and data by proactively identifying vulnerabilities and neutralizing potential threats.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
 
 ## Related Terms
-- [cybersecurity](cybersecurity.md)
-- [patching](patching.md)
-- [strong-authentication](strong-authentication.md)
-- [physical-security](physical-security.md)
+- [information-system](information-system.md)
+- [red-team](red-team.md)
+- [operational-exercise](operational-exercise.md)
+- [white-team](white-team.md)

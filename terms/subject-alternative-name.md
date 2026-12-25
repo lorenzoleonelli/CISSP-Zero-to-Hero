@@ -1,7 +1,6 @@
 ---
 term: Subject Alternative Name
 slug: subject-alternative-name
-manual_locked: false
 summary: A field in an X.509 certificate that identifies one or more fully qualified
   domain names, IP addresses, email addresses, URIs, or UPNs to be associated with
   the public key contained in a certificate.
@@ -9,24 +8,19 @@ summary_source: NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D)
 aliases:
 - SAN
 related_terms:
-- x-509-certificate
-- domain
+- fully-qualified-domain-name
 - public-key
-- certificate
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D)
-  url: https://csrc.nist.gov/glossary/term/subject_alternative_name
+  url: https://csrc.nist.gov/glossary/term/san
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 1800-16B, NIST SP 1800-16C, NIST SP 1800-16D)
-> "A field in an X.509 certificate that identifies one or more fully qualified domain names, IP addresses, email addresses, URIs, or UPNs to be associated with the public key contained in a certificate."
-> Link: https://csrc.nist.gov/glossary/term/subject_alternative_name
+> A field in an X.509 certificate that identifies one or more fully qualified domain names, IP addresses, email addresses, URIs, or UPNs to be associated with the public key contained in a certificate.
+> Link: https://csrc.nist.gov/glossary/term/san
 
 ## Related Terms
-- [x-509-certificate](x-509-certificate.md)
-- [domain](domain.md)
+- [fully-qualified-domain-name](fully-qualified-domain-name.md)
 - [public-key](public-key.md)
-- [certificate](certificate.md)

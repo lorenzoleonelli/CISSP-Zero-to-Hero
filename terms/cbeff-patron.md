@@ -1,15 +1,13 @@
 ---
 term: CBEFF Patron
 slug: cbeff-patron
-manual_locked: false
 summary: An organization that has defined a standard or specification incorporating
   biometric data objects that is CBEFF compliant
 summary_source: NIST CSRC (NISTIR 6529-A)
 aliases: []
 related_terms:
-- biometric-data
-review_status: sourced_draft
-review_reasons: []
+- biometrics
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 6529-A)
@@ -17,8 +15,8 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 6529-A)
-> "An organization that has defined a standard or specification incorporating biometric data objects that is CBEFF compliant"
+> An organization that has defined a standard or specification incorporating biometric data objects that is CBEFF compliant
 > Link: https://csrc.nist.gov/glossary/term/cbeff_patron
 
 ## Related Terms
-- [biometric-data](biometric-data.md)
+- [biometrics](biometrics.md)

@@ -1,33 +1,19 @@
 ---
 term: duty
 slug: duty
-manual_locked: false
-summary: 'An attribute of a role that obligates an entity playing the role to perform
+summary: An attribute of a role that obligates an entity playing the role to perform
   one or more tasks, which usually are essential for the functioning of the system.
-  [Sand] (Compare authorization, privilege. See: role, billet.)'
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
+  [Sand]
+summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- role
-- billet
-- attribute
-- authorization
-- privilege
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "An attribute of a role that obligates an entity playing the role to perform one or more tasks, which usually are essential for the functioning of the system. [Sand] (Compare authorization, privilege. See: role, billet.)"
+### IETF RFC 4949 — IETF RFC 4949
+> (I) An attribute of a role that obligates an entity playing the role to perform one or more tasks, which usually are essential for the functioning of the system. [Sand] (Compare authorization, privilege. See: role, billet.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [role](role.md)
-- [billet](billet.md)
-- [attribute](attribute.md)
-- [authorization](authorization.md)
-- [privilege](privilege.md)

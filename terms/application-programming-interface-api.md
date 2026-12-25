@@ -1,27 +1,21 @@
 ---
 term: Application Programming Interface (API)
 slug: application-programming-interface-api
-manual_locked: false
-summary: A system access point or library function that has a well-defined syntax
-  and is accessible from application programs or user code to provide well-defined
-  functionality.
-summary_source: NIST CSRC (NIST SP 1800-16C, NIST SP 1800-21C, NISTIR 5153)
+summary: A defined way for one piece of software to request data or functions from
+  another. Because it exposes functionality directly, it needs authentication, authorization,
+  input validation and rate limiting.
+summary_source: theinfosecvault
 aliases:
-- Application Programming Interface
 - API
-related_terms:
-- access-point-ap
-review_status: sourced_draft
-review_reasons: []
+- Applications Programming Interface
+related_terms: []
+review_status: verified
 sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 1800-16C, NIST SP 1800-21C, NISTIR 5153)
-  url: https://csrc.nist.gov/glossary/term/application_programming_interface
+- name: Personal
+  ref: theinfosecvault
+  url: https://theinfosecvault.com
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 1800-16C, NIST SP 1800-21C, NISTIR 5153)
-> "A system access point or library function that has a well-defined syntax and is accessible from application programs or user code to provide well-defined functionality."
-> Link: https://csrc.nist.gov/glossary/term/application_programming_interface
-
-## Related Terms
-- [access-point-ap](access-point-ap.md)
+### Personal — theinfosecvault
+> A defined way for one piece of software to request data or functions from another. Because it exposes functionality directly, it needs authentication, authorization, input validation and rate limiting.
+> Link: https://theinfosecvault.com

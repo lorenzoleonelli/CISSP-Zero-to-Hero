@@ -1,16 +1,15 @@
 ---
 term: Universal Resource Locator
 slug: universal-resource-locator
-manual_locked: false
 summary: A uniform resource locator, or URL, is a short string containing an address
   which refers to an object in the "web." URLs are a subset of URIs.
 summary_source: NIST CSRC (NIST SP 800-15)
 aliases:
 - URL
+- Universal Resource Locators
 related_terms:
 - uniform-resource-locator-url
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-15)
@@ -18,7 +17,7 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-15)
-> "A uniform resource locator, or URL, is a short string containing an address which refers to an object in the "web." URLs are a subset of URIs."
+> A uniform resource locator, or URL, is a short string containing an address which refers to an object in the "web." URLs are a subset of URIs.
 > Link: https://csrc.nist.gov/glossary/term/universal_resource_locator
 
 ## Related Terms

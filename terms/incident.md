@@ -1,46 +1,62 @@
 ---
 term: Incident
 slug: incident
-manual_locked: false
-summary: An incident as an adverse network event in an information system or network
-  or the threat of the occurrence of such an event.
-summary_source: SANS Glossary
+summary: An occurrence that actually or imminently jeopardizes, without lawful authority,
+  the integrity, confidentiality, or availability of information or an information
+  system; or constitutes a violation or imminent threat of violation of law, security
+  policies, security procedures, or acceptable use policies.
+summary_source: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
 aliases: []
 related_terms:
-- security-incident
-- computer-security-incident
 - information-system
-- threat
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
-- name: SANS
-  ref: SANS Glossary
-  url: https://www.sans.org/security-resources/glossary-of-terms
-- name: CISA
-  ref: CISA Glossary
-  url: https://www.cisa.gov/
-- name: IETF RFC 4949
-  ref: IETF RFC 4949
-  url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: NIST CSRC
+  ref: NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
+  url: https://csrc.nist.gov/glossary/term/computer_security_incident
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-171 Rev. 2, NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev.
+    5, NIST SP 800-172, NIST SP 800-172A, NIST SP 800-171r3)
+  url: https://csrc.nist.gov/glossary/term/computer_security_incident
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-12 Rev. 1, NIST SP 800-128, NIST SP 800-137, NIST SP
+    800-53 Rev. 4, NISTIR 8183, NISTIR 8183A Vol. 1, NISTIR 8183A Vol. 2, NISTIR 8183A
+    Vol. 3, NISTIR 8183 Rev. 1)
+  url: https://csrc.nist.gov/glossary/term/security_incident
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-61 Rev. 2)
+  url: https://csrc.nist.gov/glossary/term/security_incident
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-128)
+  url: https://csrc.nist.gov/glossary/term/computer_security_incident
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-171 Rev. 1)
+  url: https://csrc.nist.gov/glossary/term/computer_security_incident
 ---
 
-### SANS — SANS Glossary
-> "An incident as an adverse network event in an information system or network or the threat of the occurrence of such an event."
-> Link: https://www.sans.org/security-resources/glossary-of-terms
+### NIST CSRC — NIST CSRC (CNSSI 4009-2015, CNSSI 4009-2022)
+> An occurrence that actually or imminently jeopardizes, without lawful authority, the integrity, confidentiality, or availability of information or an information system; or constitutes a violation or imminent threat of violation of law, security policies, security procedures, or acceptable use policies.
+> Link: https://csrc.nist.gov/glossary/term/computer_security_incident
 
-### CISA — CISA Glossary
-> An occurrence that actually or potentially results in adverse consequences to (adverse effects on) (poses a threat to) an information system or the information that the system processes, stores, or transmits and that may require a response action to mitigate the consequences.
-> An occurrence that constitutes a violation or imminent threat of violation of security policies, security procedures, or acceptable use policies.
-> Link: https://www.cisa.gov/
+### NIST CSRC — NIST CSRC (NIST SP 800-171 Rev. 2, NIST SP 800-37 Rev. 2, NIST SP 800-53 Rev. 5, NIST SP 800-172, NIST SP 800-172A, NIST SP 800-171r3)
+> An occurrence that actually or imminently jeopardizes, without lawful authority, the confidentiality, integrity, or availability of information or an information system; or constitutes a violation or imminent threat of violation of law, security policies, security procedures, or acceptable use policies.
+> Link: https://csrc.nist.gov/glossary/term/computer_security_incident
 
-### IETF RFC 4949 — IETF RFC 4949
-> "See: security incident."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
+### NIST CSRC — NIST CSRC (NIST SP 800-12 Rev. 1, NIST SP 800-128, NIST SP 800-137, NIST SP 800-53 Rev. 4, NISTIR 8183, NISTIR 8183A Vol. 1, NISTIR 8183A Vol. 2, NISTIR 8183A Vol. 3, NISTIR 8183 Rev. 1)
+> An occurrence that actually or potentially jeopardizes the confidentiality, integrity, or availability of an information system or the information the system processes, stores, or transmits or that constitutes a violation or imminent threat of violation of security policies, security procedures, or acceptable use policies.
+> Link: https://csrc.nist.gov/glossary/term/security_incident
+
+### NIST CSRC — NIST CSRC (NIST SP 800-61 Rev. 2)
+> A violation or imminent threat of violation of computer security policies, acceptable use policies, or standard security practices.
+> Link: https://csrc.nist.gov/glossary/term/security_incident
+
+### NIST CSRC — NIST CSRC (NIST SP 800-128)
+> An occurrence that actually or potentially jeopardizes, without lawful authority, the confidentiality, integrity, or availability of information or an information system; or constitutes a violation or imminent threat of violation of security policies, security procedures, or acceptable use policies.
+> Link: https://csrc.nist.gov/glossary/term/computer_security_incident
+
+### NIST CSRC — NIST CSRC (NIST SP 800-171 Rev. 1)
+> An occurrence that actually or potentially jeopardizes the confidentiality, integrity, or availability of a system or the information the system processes, stores, or transmits or that constitutes a violation or imminent threat of violation of security policies, security procedures, or acceptable use policies.
+> Link: https://csrc.nist.gov/glossary/term/computer_security_incident
 
 ## Related Terms
-- [security-incident](security-incident.md)
-- [computer-security-incident](computer-security-incident.md)
 - [information-system](information-system.md)
-- [threat](threat.md)

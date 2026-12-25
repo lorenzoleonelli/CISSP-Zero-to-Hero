@@ -1,14 +1,12 @@
 ---
 term: Airdrop
 slug: airdrop
-manual_locked: false
 summary: A distribution of digital tokens to a list of blockchain addresses.
 summary_source: NIST CSRC (NISTIR 8301)
 aliases: []
 related_terms:
 - blockchain
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8301)
@@ -16,7 +14,7 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 8301)
-> "A distribution of digital tokens to a list of blockchain addresses."
+> A distribution of digital tokens to a list of blockchain addresses.
 > Link: https://csrc.nist.gov/glossary/term/airdrop
 
 ## Related Terms

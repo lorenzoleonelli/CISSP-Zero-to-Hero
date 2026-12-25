@@ -1,17 +1,12 @@
 ---
 term: judgment
 slug: judgment
-manual_locked: false
 summary: The association of one of the preconfigured evaluation choices with an element
   from the context of a specific organizational level.
 summary_source: NIST CSRC (NIST SP 800-137A)
 aliases: []
-related_terms:
-- association
-- evaluation
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-137A)
@@ -22,13 +17,9 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-137A)
-> "The association of one of the preconfigured evaluation choices with an element from the context of a specific organizational level."
+> The association of one of the preconfigured evaluation choices with an element from the context of a specific organizational level.
 > Link: https://csrc.nist.gov/glossary/term/judgment
 
 ### NIST CSRC — NIST CSRC (NISTIR 8212)
-> "The association of an evaluation choice with an element, from the context of a specific risk management level."
+> The association of an evaluation choice with an element, from the context of a specific risk management level.
 > Link: https://csrc.nist.gov/glossary/term/judgment
-
-## Related Terms
-- [association](association.md)
-- [evaluation](evaluation.md)

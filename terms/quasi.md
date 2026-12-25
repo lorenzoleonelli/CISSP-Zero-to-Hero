@@ -1,25 +1,11 @@
 ---
 term: Quasi
 slug: quasi
-manual_locked: false
-summary: A bit string representation of the octet length of P.
-summary_source: NIST CSRC (NIST SP 800-38C)
-aliases: []
-related_terms:
-- bit-string
-- octet-length
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-38C)
-  url: https://csrc.nist.gov/glossary/term/quasi
+redirect_to: em-q-em
+summary: When used as an FFC domain parameter, <i>q</i> is the (odd) prime number
+  equal to the order of the multiplicative subgroup of <i>GF</i>(<i>p</i>)* generated
+  by <i>g</i>. Note that <i>q</i> is a divisor of <i>p</i> – 1.
+review_status: redirect
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-38C)
-> "A bit string representation of the octet length of P."
-> Link: https://csrc.nist.gov/glossary/term/quasi
-
-## Related Terms
-- [bit-string](bit-string.md)
-- [octet-length](octet-length.md)
+This term is covered in [<em>Q</em>](em-q-em.md).

@@ -1,18 +1,14 @@
 ---
-term: Department of Agriculture (USDA)
+term: Department of Agriculture
 slug: department-of-agriculture-usda
-manual_locked: false
 summary: A cabinet-level executive department of the U.S. federal government responsible
   for developing and executing laws and policies on farming, agriculture, forestry,
   rural development, nutrition, and food safety.
 summary_source: CISA Glossary
 aliases:
-- Department of Agriculture
 - USDA
-related_terms:
-- safety
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -20,8 +16,5 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "A cabinet-level executive department of the U.S. federal government responsible for developing and executing laws and policies on farming, agriculture, forestry, rural development, nutrition, and food safety."
+> A cabinet-level executive department of the U.S. federal government responsible for developing and executing laws and policies on farming, agriculture, forestry, rural development, nutrition, and food safety.
 > Link: https://www.cisa.gov/
-
-## Related Terms
-- [safety](safety.md)

@@ -1,24 +1,16 @@
 ---
 term: RED
 slug: red
-manual_locked: false
 summary: 'Designation for data that consists only of clear text, and for information
   system equipment items and facilities that handle clear text. Example: "RED key".
-  (See: BCR, color change, RED/BLACK separation. Compare: BLACK.) Derivation: From
-  the practice of marking equipment with colors to prevent operational errors. 2.'
+  Derivation: From the practice of marking equipment with colors to prevent operational
+  errors.'
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- bcr
-- color-change
-- red-black-separation
-- black
 - clear-text
 - information-system
-- handle
-- marking
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -36,11 +28,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [bcr](bcr.md)
-- [color-change](color-change.md)
-- [red-black-separation](red-black-separation.md)
-- [black](black.md)
 - [clear-text](clear-text.md)
 - [information-system](information-system.md)
-- [handle](handle.md)
-- [marking](marking.md)

@@ -1,41 +1,14 @@
 ---
 term: PS
 slug: ps
-manual_locked: false
-summary: The discipline of assessing the conduct, integrity, judgment, loyalty, reliability,
-  and stability of individuals for duties and responsibilities requiring trustworthiness.
-summary_source: NIST CSRC (NIST SP 800-171 Rev. 2, NIST SP 800-172, NIST SP 800-172A,
-  NIST SP 800-171r3, NIST SP 800-172r3)
-aliases:
-- personnel security
-- Physical Security
-- Protected Storage
+summary: PS has 2 meanings.
 related_terms:
-- integrity
-- reliability
-- backup-system
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-171 Rev. 2, NIST SP 800-172, NIST SP 800-172A, NIST
-    SP 800-171r3, NIST SP 800-172r3)
-  url: https://csrc.nist.gov/glossary/term/ps
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-53 Rev. 5)
-  url: https://csrc.nist.gov/glossary/term/ps
+- personnel-security
+- physical-security
+review_status: disambiguation
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-171 Rev. 2, NIST SP 800-172, NIST SP 800-172A, NIST SP 800-171r3, NIST SP 800-172r3)
-> "The discipline of assessing the conduct, integrity, judgment, loyalty, reliability, and stability of individuals for duties and responsibilities requiring trustworthiness."
-> Link: https://csrc.nist.gov/glossary/term/ps
+**PS** can mean:
 
-### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 5)
-> "The discipline of assessing the conduct, integrity, judgment, loyalty, reliability, and stability of individuals for duties and responsibilities that require trustworthiness."
-> Link: https://csrc.nist.gov/glossary/term/ps
-
-## Related Terms
-- [integrity](integrity.md)
-- [reliability](reliability.md)
-- [backup-system](backup-system.md)
+- [personnel security](personnel-security.md): The discipline of assessing the conduct, integrity, judgment, loyalty, reliability, and stability of individuals for duties and responsibilities that require…
+- [Physical Security](physical-security.md): Tangible means of preventing unauthorized physical access to a system.

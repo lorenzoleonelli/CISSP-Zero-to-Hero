@@ -1,15 +1,13 @@
 ---
-term: Security Features Users Guide
+term: security features users guide (SFUG)
 slug: security-features-users-guide
-manual_locked: false
 summary: Guide or manual explaining how the security mechanisms in a specific system
   work.
 summary_source: NIST CSRC (CNSSI 4009-2015)
 aliases:
 - SFUG
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015)
@@ -17,5 +15,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015)
-> "Guide or manual explaining how the security mechanisms in a specific system work."
+> Guide or manual explaining how the security mechanisms in a specific system work.
 > Link: https://csrc.nist.gov/glossary/term/security_features_users_guide

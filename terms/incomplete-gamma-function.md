@@ -1,19 +1,9 @@
 ---
 term: Incomplete Gamma Function
 slug: incomplete-gamma-function
-manual_locked: false
-summary: Reference entry for Incomplete Gamma Function.
-summary_source: ''
-aliases: []
-related_terms: []
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-22 Rev. 1a)
-  url: https://csrc.nist.gov/glossary/term/incomplete_gamma_function
+redirect_to: igamc
+summary: The incomplete gamma function Q(a,x) is defined in Section 5.5.3.
+review_status: redirect
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
-> "See the definition for igamc."
-> Link: https://csrc.nist.gov/glossary/term/incomplete_gamma_function
+This term is covered in [igamc](igamc.md).

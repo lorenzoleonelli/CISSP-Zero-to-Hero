@@ -1,31 +1,11 @@
 ---
 term: EE
 slug: ee
-manual_locked: false
-summary: 'Abbreviation of "end entity" and other terms. Deprecated Abbreviation: IDOCs
-  SHOULD NOT use this abbreviation; there could be confusion among "end entity", "end-to-end
-  encryption", "escrowed encryption standard", and other terms.'
-summary_source: IETF RFC 4949 (Deprecated usage)
-aliases: []
-related_terms:
-- end-entity
-- end-to-end-encryption
-- ees
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Deprecated usage)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
+redirect_to: end-entity
+summary: A system entity that is the subject of a public-key certificate and that
+  is using, or is permitted and able to use, the matching private key only for purposes
+  other than signing a digital certificate; i.e., an entity that is not a CA.
+review_status: redirect
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
-> Abbreviation of "end entity" and other terms.
->
-> Deprecated Abbreviation: IDOCs SHOULD NOT use this abbreviation; there could be confusion among "end entity", "end-to-end encryption", "escrowed encryption standard", and other terms.
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [end-entity](end-entity.md)
-- [end-to-end-encryption](end-to-end-encryption.md)
-- [ees](ees.md)
+This term is covered in [end entity (EE)](end-entity.md).

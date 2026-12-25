@@ -1,15 +1,12 @@
 ---
 term: aspect
 slug: aspect
-manual_locked: false
 summary: The parts, features, and characteristics used to describe, consider, interpret,
   or assess something.
 summary_source: NIST CSRC (NIST SP 800-160v1r1)
 aliases: []
 related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160v1r1)
@@ -20,9 +17,9 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
-> "The parts, features, and characteristics used to describe, consider, interpret, or assess something."
+> The parts, features, and characteristics used to describe, consider, interpret, or assess something.
 > Link: https://csrc.nist.gov/glossary/term/aspect
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-137A)
-> "The subject or topic of an assessment element that is associated with a portion of the ISCM program under assessment."
+> The subject or topic of an assessment element that is associated with a portion of the ISCM program under assessment.
 > Link: https://csrc.nist.gov/glossary/term/aspect

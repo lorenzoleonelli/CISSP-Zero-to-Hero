@@ -1,14 +1,12 @@
 ---
 term: Reconnaissance
 slug: reconnaissance
-manual_locked: false
 summary: Reconnaissance is the phase of an attack where an attackers finds new systems,
   maps out networks, and probes for specific, exploitable vulnerabilities.
 summary_source: SANS Glossary
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -16,5 +14,5 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "Reconnaissance is the phase of an attack where an attackers finds new systems, maps out networks, and probes for specific, exploitable vulnerabilities."
+> Reconnaissance is the phase of an attack where an attackers finds new systems, maps out networks, and probes for specific, exploitable vulnerabilities.
 > Link: https://www.sans.org/security-resources/glossary-of-terms

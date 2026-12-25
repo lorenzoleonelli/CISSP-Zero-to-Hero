@@ -1,7 +1,6 @@
 ---
 term: Managed Devices
 slug: managed-devices
-manual_locked: false
 summary: Personal computers, laptops, mobile devices, virtual machines, and infrastructure
   components require management agents, allowing information technology staff to discover,
   maintain, and control them. Those with broken or missing agents cannot be seen or
@@ -11,9 +10,7 @@ aliases: []
 related_terms:
 - virtual-machine-vm
 - information-technology
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 1800-15B)
@@ -24,11 +21,11 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 1800-15B)
-> "Personal computers, laptops, mobile devices, virtual machines, and infrastructure components require management agents, allowing information technology staff to discover, maintain, and control them. Those with broken or missing agents cannot be seen or managed by agent-based security products."
+> Personal computers, laptops, mobile devices, virtual machines, and infrastructure components require management agents, allowing information technology staff to discover, maintain, and control them. Those with broken or missing agents cannot be seen or managed by agent-based security products.
 > Link: https://csrc.nist.gov/glossary/term/managed_devices
 
 ### NIST CSRC — NIST CSRC (NIST SP 1800-15C)
-> "Personal computers, laptops, mobile devices, virtual machines, and infrastructure components require management agents, allowing information technology staff to discover, maintain, and control these devices. Those with broken or missing agents cannot be seen or managed by agent-based security products."
+> Personal computers, laptops, mobile devices, virtual machines, and infrastructure components require management agents, allowing information technology staff to discover, maintain, and control these devices. Those with broken or missing agents cannot be seen or managed by agent-based security products.
 > Link: https://csrc.nist.gov/glossary/term/managed_devices
 
 ## Related Terms

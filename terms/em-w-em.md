@@ -1,15 +1,11 @@
 ---
 term: <em>w</em>
 slug: em-w-em
-manual_locked: false
 summary: The length of a key-derivation key in bits.
 summary_source: NIST CSRC (NIST SP 800-108r1)
 aliases: []
-related_terms:
-- kdk
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-108r1)
@@ -26,20 +22,17 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-108r1)
-> "The length of a key-derivation key in bits."
+> The length of a key-derivation key in bits.
 > Link: https://csrc.nist.gov/glossary/term/w
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-108)
-> "An integer that denotes the length of a key derivation key in bits."
+> An integer that denotes the length of a key derivation key in bits.
 > Link: https://csrc.nist.gov/glossary/term/w
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-208)
-> "In XMSS, the length of a Winternitz chain. A single Winternitz chain uses log2(w) bits from the hash or checksum."
+> In XMSS, the length of a Winternitz chain. A single Winternitz chain uses log2(w) bits from the hash or checksum.
 > Link: https://csrc.nist.gov/glossary/term/w
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-208)
-> "In LMS, the number of bits from the hash or checksum used in a single Winternitz chain. The length of a Winternitz chain is 2w. (Note that using a Winternitz parameter of w = 4 in LMS would be comparable to using a parameter of w = 16 in XMSS.)"
+> In LMS, the number of bits from the hash or checksum used in a single Winternitz chain. The length of a Winternitz chain is 2w. (Note that using a Winternitz parameter of w = 4 in LMS would be comparable to using a parameter of w = 16 in XMSS.)
 > Link: https://csrc.nist.gov/glossary/term/w
-
-## Related Terms
-- [kdk](kdk.md)

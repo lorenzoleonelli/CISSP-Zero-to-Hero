@@ -1,7 +1,6 @@
 ---
 term: Transforming Application
 slug: transforming-application
-manual_locked: false
 summary: An application that transforms a CBEFF Basic Data Structure from one Patron
   Format into another Patron Format. This can include processing of the content of
   the BDB, but need not. CBEFF defines rules for migrat­ ing the values in Standard
@@ -9,10 +8,8 @@ summary: An application that transforms a CBEFF Basic Data Structure from one Pa
 summary_source: NIST CSRC (NISTIR 6529-A)
 aliases: []
 related_terms:
-- biometric
-- header
-review_status: sourced_draft
-review_reasons: []
+- biometrics
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 6529-A)
@@ -20,9 +17,8 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 6529-A)
-> "An application that transforms a CBEFF Basic Data Structure from one Patron Format into another Patron Format. This can include processing of the content of the BDB, but need not. CBEFF defines rules for migrat­ ing the values in Standard Biometric Header fields."
+> An application that transforms a CBEFF Basic Data Structure from one Patron Format into another Patron Format. This can include processing of the content of the BDB, but need not. CBEFF defines rules for migrat­ ing the values in Standard Biometric Header fields.
 > Link: https://csrc.nist.gov/glossary/term/transforming_application
 
 ## Related Terms
-- [biometric](biometric.md)
-- [header](header.md)
+- [biometrics](biometrics.md)

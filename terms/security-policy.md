@@ -1,42 +1,30 @@
 ---
 term: Security Policy
 slug: security-policy
-manual_locked: false
-summary: A set of rules and practices that specify or regulate how a system or organization
-  provides security services to protect sensitive and critical system resources.
-summary_source: SANS Glossary
+summary: A rule or set of rules that govern the acceptable use of an organization's
+  information and services to a level of acceptable risk and the means for protecting
+  the organization's information assets.A rule or set of rules applied to an information
+  system to provide security services.
+summary_source: CISA Glossary
 aliases: []
 related_terms:
-- certificate-policy
-- identity-based-security-policy
-- policy-rule
-- rule-based-security-policy
-- rules-of-behavior
-- security-architecture
-- security-doctrine
-- security-mechanism
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- acceptable-risk
+- information-system
+review_status: sourced
 sources:
-- name: SANS
-  ref: SANS Glossary
-  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
 - name: IETF RFC 4949
   ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-### SANS — SANS Glossary
-> "A set of rules and practices that specify or regulate how a system or organization provides security services to protect sensitive and critical system resources."
-> Link: https://www.sans.org/security-resources/glossary-of-terms
-
 ### CISA — CISA Glossary
-> A rule or set of rules that govern the acceptable use of an organization's information and services to a level of acceptable risk and the means for protecting the organization's information assets.
-> A rule or set of rules applied to an information system to provide security services.
+> A rule or set of rules that govern the acceptable use of an organization's information and services to a level of acceptable risk and the means for protecting the organization's information assets.A rule or set of rules applied to an information system to provide security services.
 > Link: https://www.cisa.gov/
 
 ### IETF RFC 4949 — IETF RFC 4949
@@ -78,12 +66,10 @@ sources:
 > - Platform devices view: The perspective of an as-built description of the system in operation. Specifies exactly how to build or assemble the system, and also specifies procedures for operating the system.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
+### SANS — SANS Glossary
+> A set of rules and practices that specify or regulate how a system or organization provides security services to protect sensitive and critical system resources.
+> Link: https://www.sans.org/security-resources/glossary-of-terms
+
 ## Related Terms
-- [certificate-policy](certificate-policy.md)
-- [identity-based-security-policy](identity-based-security-policy.md)
-- [policy-rule](policy-rule.md)
-- [rule-based-security-policy](rule-based-security-policy.md)
-- [rules-of-behavior](rules-of-behavior.md)
-- [security-architecture](security-architecture.md)
-- [security-doctrine](security-doctrine.md)
-- [security-mechanism](security-mechanism.md)
+- [acceptable-risk](acceptable-risk.md)
+- [information-system](information-system.md)

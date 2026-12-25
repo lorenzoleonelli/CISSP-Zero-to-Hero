@@ -1,23 +1,16 @@
 ---
 term: certification hierarchy
 slug: certification-hierarchy
-manual_locked: false
 summary: 'A tree-structured (loop-free) topology of relationships between CAs and
-  the entities to whom the CAs issue public-key certificates. (See: hierarchical PKI,
-  hierarchy management.) Tutorial: In this structure, one CA is the top CA, the highest
-  level of the hierarchy.'
+  the entities to whom the CAs issue public-key certificates. Tutorial: In this structure,
+  one CA is the top CA, the highest level of the hierarchy.'
 summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- root
-- hierarchical-pki
-- hierarchy-management
-- top-ca
-- end-entity
 - topology
-- public-key-infrastructure-pki
-review_status: sourced_draft
-review_reasons: []
+- public-key
+- certificate-authority-ca
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -49,10 +42,6 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [root](root.md)
-- [hierarchical-pki](hierarchical-pki.md)
-- [hierarchy-management](hierarchy-management.md)
-- [top-ca](top-ca.md)
-- [end-entity](end-entity.md)
 - [topology](topology.md)
-- [public-key-infrastructure-pki](public-key-infrastructure-pki.md)
+- [public-key](public-key.md)
+- [certificate-authority-ca](certificate-authority-ca.md)

@@ -1,15 +1,12 @@
 ---
 term: Analysis
 slug: analysis
-manual_locked: false
 summary: The examination of acquired data for its significance and probative value
   to the case.
 summary_source: NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72)
 aliases: []
 related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72)
@@ -20,9 +17,9 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-101 Rev. 1, NIST SP 800-72)
-> "The examination of acquired data for its significance and probative value to the case."
+> The examination of acquired data for its significance and probative value to the case.
 > Link: https://csrc.nist.gov/glossary/term/analysis
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-86)
-> "The third phase of the computer and network forensic process, which involves using legally justifiable methods and techniques, to derive useful information that addresses the questions that were the impetus for performing the collection and examination."
+> The third phase of the computer and network forensic process, which involves using legally justifiable methods and techniques, to derive useful information that addresses the questions that were the impetus for performing the collection and examination.
 > Link: https://csrc.nist.gov/glossary/term/analysis

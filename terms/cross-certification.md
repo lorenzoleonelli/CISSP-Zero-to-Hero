@@ -1,36 +1,29 @@
 ---
 term: Cross-certification
 slug: cross-certification
-manual_locked: false
 summary: A process whereby two CAs establish a trust relationship between them by
   each CA signing a certificate containing the public key of the other CA.
 summary_source: NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
 aliases: []
 related_terms:
-- bridge-ca
-- intermediate-ca
-- subject-ca
-- trust-relationship
-- certificate
+- certificate-authority-ca
 - public-key
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
   url: https://csrc.nist.gov/glossary/term/cross_certification
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-57 Part 2 Rev.1)
-> "A process whereby two CAs establish a trust relationship between them by each CA signing a certificate containing the public key of the other CA."
+> A process whereby two CAs establish a trust relationship between them by each CA signing a certificate containing the public key of the other CA.
 > Link: https://csrc.nist.gov/glossary/term/cross_certification
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> The act or process by which a CA in one PKI issues a public- key certificate to a CA in another PKI. [X509] (See: bridge CA.)
+### IETF RFC 4949 — IETF RFC 4949
+> (I) The act or process by which a CA in one PKI issues a public- key certificate to a CA in another PKI. [X509] (See: bridge CA.)
 >
 > Tutorial: X.509 says that a CA (say, CA1) may issue a "cross- certificate" in which the subject is another CA (say, CA2). X.509 calls CA2 the "subject CA" and calls CA1 an "intermediate CA", but
 >
@@ -44,9 +37,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [bridge-ca](bridge-ca.md)
-- [intermediate-ca](intermediate-ca.md)
-- [subject-ca](subject-ca.md)
-- [trust-relationship](trust-relationship.md)
-- [certificate](certificate.md)
+- [certificate-authority-ca](certificate-authority-ca.md)
 - [public-key](public-key.md)

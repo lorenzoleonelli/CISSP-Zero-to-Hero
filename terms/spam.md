@@ -1,35 +1,31 @@
 ---
 term: Spam
 slug: spam
-manual_locked: false
-summary: Electronic junk mail or junk newsgroup postings.
-summary_source: SANS Glossary
+summary: The abuse of electronic messaging systems to indiscriminately send unsolicited
+  bulk messages.
+summary_source: CISA Glossary
 aliases: []
-related_terms:
-- metadata
-- flooding
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
-- name: SANS
-  ref: SANS Glossary
-  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: CISA
   ref: CISA Glossary
   url: https://www.cisa.gov/
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 - name: IETF RFC 4949
   ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### SANS — SANS Glossary
-> "Electronic junk mail or junk newsgroup postings."
-> Link: https://www.sans.org/security-resources/glossary-of-terms
-
 ### CISA — CISA Glossary
-> "The abuse of electronic messaging systems to indiscriminately send unsolicited bulk messages."
+> The abuse of electronic messaging systems to indiscriminately send unsolicited bulk messages.
 > Link: https://www.cisa.gov/
+
+### SANS — SANS Glossary
+> Electronic junk mail or junk newsgroup postings.
+> Link: https://www.sans.org/security-resources/glossary-of-terms
 
 ### IETF RFC 4949 — IETF RFC 4949
 > 1a. (I) /slang verb/ To indiscriminately send unsolicited, unwanted, irrelevant, or inappropriate messages, especially commercial advertising in mass quantities.
@@ -42,7 +38,3 @@ sources:
 >
 > drowning out other conversation. This lyric became a metaphor for the unsolicited advertising messages that threaten to overwhelm other discourse on the Internet.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [metadata](metadata.md)
-- [flooding](flooding.md)

@@ -1,16 +1,13 @@
 ---
 term: Machine-Readable
 slug: machine-readable
-manual_locked: false
 summary: When used with respect to data, means data in a format that can be easily
   processed by a computer without human intervention while ensuring no semantic meaning
   is lost.
 summary_source: NIST CSRC (NIST SP 800-18r2)
 aliases: []
 related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-18r2)
@@ -21,9 +18,9 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-18r2)
-> "When used with respect to data, means data in a format that can be easily processed by a computer without human intervention while ensuring no semantic meaning is lost."
+> When used with respect to data, means data in a format that can be easily processed by a computer without human intervention while ensuring no semantic meaning is lost.
 > Link: https://csrc.nist.gov/glossary/term/machine_readable
 
 ### NIST CSRC — NIST CSRC (NISTIR 7511 Rev. 4)
-> "Product output that is in a structured format, typically XML, which can be consumed by another program using consistent processing logic."
+> Product output that is in a structured format, typically XML, which can be consumed by another program using consistent processing logic.
 > Link: https://csrc.nist.gov/glossary/term/machine_readable

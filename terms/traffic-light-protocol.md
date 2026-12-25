@@ -1,16 +1,14 @@
 ---
-term: Traffic Light Protocol
+term: Traffic Light Protocol (TLP)
 slug: traffic-light-protocol
-manual_locked: false
 summary: A set of designations employing four colors (RED, AMBER, GREEN, and WHITE)
   used to ensure that sensitive information is shared with the correct audience.
 summary_source: CISA Glossary
-aliases: []
+aliases:
+- TLP
 related_terms:
 - sensitive-information
-- red
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -18,9 +16,8 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "A set of designations employing four colors (RED, AMBER, GREEN, and WHITE) used to ensure that sensitive information is shared with the correct audience."
+> A set of designations employing four colors (RED, AMBER, GREEN, and WHITE) used to ensure that sensitive information is shared with the correct audience.
 > Link: https://www.cisa.gov/
 
 ## Related Terms
 - [sensitive-information](sensitive-information.md)
-- [red](red.md)

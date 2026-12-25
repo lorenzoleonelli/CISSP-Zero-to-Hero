@@ -1,7 +1,6 @@
 ---
 term: Extended Validation Certificate
 slug: extended-validation-certificate
-manual_locked: false
 summary: A certificate used for HTTPS websites and software that includes identity
   information that has been subjected to an identity verification process standardized
   by the CA Browser Forum in its Baseline Requirements that verifies that the identified
@@ -9,14 +8,9 @@ summary: A certificate used for HTTPS websites and software that includes identi
 summary_source: NIST CSRC (NIST SP 1800-16B)
 aliases: []
 related_terms:
-- certificate
-- identity
-- identity-verification
-- browser
-- https
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- hypertext-transfer-protocol-secure-https
+- certificate-authority-ca
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 1800-16B)
@@ -27,16 +21,13 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 1800-16B)
-> "A certificate used for HTTPS websites and software that includes identity information that has been subjected to an identity verification process standardized by the CA Browser Forum in its Baseline Requirements that verifies that the identified owner of the website for which the certificate has been issued has exclusive rights to use the domain; exists legally, operationally, and physically; and has authorized the issuance of the certificate."
+> A certificate used for HTTPS websites and software that includes identity information that has been subjected to an identity verification process standardized by the CA Browser Forum in its Baseline Requirements that verifies that the identified owner of the website for which the certificate has been issued has exclusive rights to use the domain; exists legally, operationally, and physically; and has authorized the issuance of the certificate.
 > Link: https://csrc.nist.gov/glossary/term/extended_validation_certificate
 
 ### NIST CSRC — NIST CSRC (NIST SP 1800-16C)
-> "A certificate used for https websites and software that includes identity information, subjected to an identity verification process standardized by the CA Browser Forum in its Baseline Requirements which verifies the identified owner of the website for which the certificate has been issued has exclusive rights to use the domain; exists legally, operationally, and physically; and has authorized issuance of the certificate."
+> A certificate used for https websites and software that includes identity information, subjected to an identity verification process standardized by the CA Browser Forum in its Baseline Requirements which verifies the identified owner of the website for which the certificate has been issued has exclusive rights to use the domain; exists legally, operationally, and physically; and has authorized issuance of the certificate.
 > Link: https://csrc.nist.gov/glossary/term/extended_validation_certificate
 
 ## Related Terms
-- [certificate](certificate.md)
-- [identity](identity.md)
-- [identity-verification](identity-verification.md)
-- [browser](browser.md)
-- [https](https.md)
+- [hypertext-transfer-protocol-secure-https](hypertext-transfer-protocol-secure-https.md)
+- [certificate-authority-ca](certificate-authority-ca.md)

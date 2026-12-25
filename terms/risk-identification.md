@@ -1,13 +1,11 @@
 ---
-term: risk identification
+term: Risk Identification
 slug: risk-identification
-manual_locked: false
 summary: Process of finding, recognizing, and describing risks.
 summary_source: NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
@@ -15,5 +13,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
-> "Process of finding, recognizing, and describing risks."
+> Process of finding, recognizing, and describing risks.
 > Link: https://csrc.nist.gov/glossary/term/risk_identification

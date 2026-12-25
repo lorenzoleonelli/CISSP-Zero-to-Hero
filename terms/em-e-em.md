@@ -1,34 +1,31 @@
 ---
-term: <em>e</em>
+term: <em>E[ ]</em>
 slug: em-e-em
-manual_locked: false
-summary: The original input string of zero and one bits to be tested.
+summary: The expected value of a random variable.
 summary_source: NIST CSRC (NIST SP 800-22 Rev. 1a)
 aliases: []
 related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-22 Rev. 1a)
+  url: https://csrc.nist.gov/glossary/term/expected_value_of_random_value
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-22 Rev. 1a)
   url: https://csrc.nist.gov/glossary/term/e
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
   url: https://csrc.nist.gov/glossary/term/e
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-22 Rev. 1a)
-  url: https://csrc.nist.gov/glossary/term/expected_value_of_random_value
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
-> "The original input string of zero and one bits to be tested."
+> The expected value of a random variable.
+> Link: https://csrc.nist.gov/glossary/term/expected_value_of_random_value
+
+### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
+> The original input string of zero and one bits to be tested.
 > Link: https://csrc.nist.gov/glossary/term/e
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-56B Rev. 2, NIST SP 800-56B Rev. 1)
-> "RSA public exponent; a positive integer."
+> RSA public exponent; a positive integer.
 > Link: https://csrc.nist.gov/glossary/term/e
-
-### NIST CSRC — NIST CSRC (NIST SP 800-22 Rev. 1a)
-> "The expected value of a random variable."
-> Link: https://csrc.nist.gov/glossary/term/expected_value_of_random_value

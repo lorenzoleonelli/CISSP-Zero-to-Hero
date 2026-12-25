@@ -1,17 +1,14 @@
 ---
 term: Operate & Maintain
 slug: operate-maintain
-manual_locked: false
 summary: A NICE Framework category consisting of specialty areas responsible for providing
   the support, administration, and maintenance necessary to ensure effective and efficient
   IT system performance and security.
 summary_source: CISA Glossary
 aliases: []
 related_terms:
-- category
-- it-system
-review_status: sourced_draft
-review_reasons: []
+- specialty-area-sa
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -19,9 +16,8 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "A NICE Framework category consisting of specialty areas responsible for providing the support, administration, and maintenance necessary to ensure effective and efficient IT system performance and security."
+> A NICE Framework category consisting of specialty areas responsible for providing the support, administration, and maintenance necessary to ensure effective and efficient IT system performance and security.
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [category](category.md)
-- [it-system](it-system.md)
+- [specialty-area-sa](specialty-area-sa.md)

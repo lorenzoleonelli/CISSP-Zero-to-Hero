@@ -1,40 +1,19 @@
 ---
 term: Agency Dashboard
 slug: agency-dashboard
-manual_locked: false
 summary: 'An organizational-level dashboard that: a) collects data from a collection
   system; and b) shows detailed assessment object-level data and assessment object-level
   defects to organizationally authorized personnel.'
 summary_source: NIST CSRC (NISTIR 8011 Vol. 1)
-aliases:
-- Dashboard
-related_terms:
-- dashboard
-- collection-system
-- detailed-assessment
-- assessment-object
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+aliases: []
+related_terms: []
+review_status: sourced
 sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NISTIR 8011 Vol. 1)
-  url: https://csrc.nist.gov/glossary/term/agency_dashboard
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8011 Vol. 1)
   url: https://csrc.nist.gov/glossary/term/agency_dashboard
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
-> "An organizational-level dashboard that: a) collects data from a collection system; and b) shows detailed assessment object-level data and assessment object-level defects to organizationally authorized personnel."
+> An organizational-level dashboard that: a) collects data from a collection system; and b) shows detailed assessment object-level data and assessment object-level defects to organizationally authorized personnel.
 > Link: https://csrc.nist.gov/glossary/term/agency_dashboard
-
-### NIST CSRC — NIST CSRC (NISTIR 8011 Vol. 1)
-> "See Agency Dashboard and Federal Dashboard."
-> Link: https://csrc.nist.gov/glossary/term/agency_dashboard
-
-## Related Terms
-- [dashboard](dashboard.md)
-- [collection-system](collection-system.md)
-- [detailed-assessment](detailed-assessment.md)
-- [assessment-object](assessment-object.md)

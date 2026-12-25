@@ -1,14 +1,11 @@
 ---
 term: <em>ICV1</em>
 slug: em-icv1-em
-manual_locked: false
 summary: The 64-bit default ICV for KW:0xA6A6A6A6A6A6A6A6.
 summary_source: NIST CSRC (NIST SP 800-38F)
 aliases: []
-related_terms:
-- icv
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-38F)
@@ -16,8 +13,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-38F)
-> "The 64-bit default ICV for KW:0xA6A6A6A6A6A6A6A6."
+> The 64-bit default ICV for KW:0xA6A6A6A6A6A6A6A6.
 > Link: https://csrc.nist.gov/glossary/term/icv1
-
-## Related Terms
-- [icv](icv.md)

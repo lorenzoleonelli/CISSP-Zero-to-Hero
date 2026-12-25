@@ -1,17 +1,14 @@
 ---
 term: Decompiler
 slug: decompiler
-manual_locked: false
 summary: At its core, a decompiler is a tool that takes machine-readable code (compiled
   code) and converts it back into human-readable, high-level code. It reverses the
   process of compilation. While compilers transform human-friendly code into machine-readable
   code that a computer can run, decompilers go the other way around.
 summary_source: Huntress Cybersecurity 101
 aliases: []
-related_terms:
-- machine-readable
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: Huntress
   ref: Huntress Cybersecurity 101
@@ -19,8 +16,5 @@ sources:
 ---
 
 ### Huntress — Huntress Cybersecurity 101
-> "At its core, a decompiler is a tool that takes machine-readable code (compiled code) and converts it back into human-readable, high-level code. It reverses the process of compilation. While compilers transform human-friendly code into machine-readable code that a computer can run, decompilers go the other way around."
+> At its core, a decompiler is a tool that takes machine-readable code (compiled code) and converts it back into human-readable, high-level code. It reverses the process of compilation. While compilers transform human-friendly code into machine-readable code that a computer can run, decompilers go the other way around.
 > Link: https://www.huntress.com/cybersecurity-education/cybersecurity-101
-
-## Related Terms
-- [machine-readable](machine-readable.md)

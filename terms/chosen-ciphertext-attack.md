@@ -1,29 +1,28 @@
 ---
-term: chosen-ciphertext attack
+term: Chosen Ciphertext Attack (CCA)
 slug: chosen-ciphertext-attack
-manual_locked: false
 summary: A cryptanalysis technique in which the analyst tries to determine the key
   from knowledge of plain text that corresponds to cipher text selected (i.e., dictated)
   by the analyst.
-summary_source: IETF RFC 4949 (Informational / Cross-reference)
-aliases: []
+summary_source: IETF RFC 4949
+aliases:
+- CCA
 related_terms:
 - cryptanalysis
-- plain-text
-- cipher-text
-review_status: sourced_draft
-review_reasons: []
+- plaintext
+- ciphertext
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> "A cryptanalysis technique in which the analyst tries to determine the key from knowledge of plain text that corresponds to cipher text selected (i.e., dictated) by the analyst."
+### IETF RFC 4949 — IETF RFC 4949
+> (I) A cryptanalysis technique in which the analyst tries to determine the key from knowledge of plain text that corresponds to cipher text selected (i.e., dictated) by the analyst.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
 - [cryptanalysis](cryptanalysis.md)
-- [plain-text](plain-text.md)
-- [cipher-text](cipher-text.md)
+- [plaintext](plaintext.md)
+- [ciphertext](ciphertext.md)

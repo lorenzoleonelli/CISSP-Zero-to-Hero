@@ -1,40 +1,27 @@
 ---
-term: Information Technology Security Evaluation Criteria (ITSEC)
+term: Information Technology Security Evaluation Criteria
 slug: information-technology-security-evaluation-criteria-itsec
-manual_locked: false
 summary: A Standard [ITSEC] jointly developed by France, Germany, the Netherlands,
   and the United Kingdom for use in the European Union; accommodates a wider range
   of security assurance and functionality combinations than the TCSEC. Superseded
   by the Common Criteria.
-summary_source: IETF RFC 4949 (Normative / Defined term)
+summary_source: IETF RFC 4949
 aliases:
-- Information Technology Security Evaluation Criteria
 - ITSEC
 related_terms:
-- assurance
-- cc
-- tcsec
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+- trusted-computer-system-evaluation-criteria-tcsec
+- common-criteria
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
-  url: https://datatracker.ietf.org/doc/html/rfc4949
-- name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "A Standard [ITSEC] jointly developed by France, Germany, the Netherlands, and the United Kingdom for use in the European Union; accommodates a wider range of security assurance and functionality combinations than the TCSEC. Superseded by the Common Criteria."
-> Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> "See: Information Technology System Evaluation Criteria."
+### IETF RFC 4949 — IETF RFC 4949
+> (N) A Standard [ITSEC] jointly developed by France, Germany, the Netherlands, and the United Kingdom for use in the European Union; accommodates a wider range of security assurance and functionality combinations than the TCSEC. Superseded by the Common Criteria.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [assurance](assurance.md)
-- [cc](cc.md)
-- [tcsec](tcsec.md)
+- [trusted-computer-system-evaluation-criteria-tcsec](trusted-computer-system-evaluation-criteria-tcsec.md)
+- [common-criteria](common-criteria.md)

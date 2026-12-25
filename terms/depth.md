@@ -1,7 +1,6 @@
 ---
 term: depth
 slug: depth
-manual_locked: false
 summary: An attribute associated with an assessment method that addresses the rigor
   and level of detail associated with the application of the method. The values for
   the depth attribute, hierarchically from less depth to more depth, are basic, focused,
@@ -9,12 +8,8 @@ summary: An attribute associated with an assessment method that addresses the ri
 summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-137, NIST SP 800-53A Rev.
   4)
 aliases: []
-related_terms:
-- attribute
-- assessment-method
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, NIST SP 800-137, NIST SP 800-53A Rev. 4)
@@ -28,17 +23,13 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-137, NIST SP 800-53A Rev. 4)
-> "An attribute associated with an assessment method that addresses the rigor and level of detail associated with the application of the method. The values for the depth attribute, hierarchically from less depth to more depth, are basic, focused, and comprehensive."
+> An attribute associated with an assessment method that addresses the rigor and level of detail associated with the application of the method. The values for the depth attribute, hierarchically from less depth to more depth, are basic, focused, and comprehensive.
 > Link: https://csrc.nist.gov/glossary/term/depth
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 5, NIST SP 800-53A Rev. 5)
-> "An attribute associated with an assessment method that addresses the rigor and level of detail associated with the application of the method."
+> An attribute associated with an assessment method that addresses the rigor and level of detail associated with the application of the method.
 > Link: https://csrc.nist.gov/glossary/term/depth
 
 ### NIST CSRC — NIST CSRC (NISTIR 8212)
-> "The amount of detail covered by an assessment: basic (both critical and non-critical elements) or detailed (all elements)."
+> The amount of detail covered by an assessment: basic (both critical and non-critical elements) or detailed (all elements).
 > Link: https://csrc.nist.gov/glossary/term/depth
-
-## Related Terms
-- [attribute](attribute.md)
-- [assessment-method](assessment-method.md)

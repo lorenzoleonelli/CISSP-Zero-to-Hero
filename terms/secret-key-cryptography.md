@@ -1,27 +1,24 @@
 ---
 term: secret-key cryptography
 slug: secret-key-cryptography
-manual_locked: false
 summary: 'Synonym for "symmetric cryptography". Deprecated Term: IDOCs SHOULD NOT
   use this term; it could be confused with "asymmetric cryptography", in which the
   private key is kept secret.'
-summary_source: IETF RFC 4949 (Deprecated usage)
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
 - symmetric-cryptography
 - asymmetric-cryptography
 - private-key
-- secret
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Deprecated usage)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Deprecated usage)
-> Synonym for "symmetric cryptography".
+### IETF RFC 4949 — IETF RFC 4949
+> (D) Synonym for "symmetric cryptography".
 >
 > Deprecated Term: IDOCs SHOULD NOT use this term; it could be confused with "asymmetric cryptography", in which the private key is kept secret.
 >
@@ -32,4 +29,3 @@ sources:
 - [symmetric-cryptography](symmetric-cryptography.md)
 - [asymmetric-cryptography](asymmetric-cryptography.md)
 - [private-key](private-key.md)
-- [secret](secret.md)

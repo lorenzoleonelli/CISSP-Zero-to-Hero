@@ -1,29 +1,24 @@
 ---
 term: information operations condition (INFOCON)
 slug: information-operations-condition-infocon
-manual_locked: false
-summary: '/U.S. DoD/ A comprehensive defense posture and response based on the status
-  of information systems, military operations, and intelligence assessments of adversary
-  capabilities and intent. (See: threat) Derivation: From DEFCON, i.e., defense condition.
-  Tutorial: The U.S.'
-summary_source: IETF RFC 4949 (Other / Non-security term)
+summary: 'A comprehensive defense posture and response based on the status of information
+  systems, military operations, and intelligence assessments of adversary capabilities
+  and intent. Derivation: From DEFCON, i.e., defense condition. Tutorial: The U.S.'
+summary_source: IETF RFC 4949
 aliases:
-- information operations condition
 - INFOCON
 related_terms:
+- information-system
 - adversary
-- intent
-- threat
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Other / Non-security term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Other / Non-security term)
-> /U.S. DoD/ A comprehensive defense posture and response based on the status of information systems, military operations, and intelligence assessments of adversary capabilities and intent. (See: threat)
+### IETF RFC 4949 — IETF RFC 4949
+> (O) /U.S. DoD/ A comprehensive defense posture and response based on the status of information systems, military operations, and intelligence assessments of adversary capabilities and intent. (See: threat)
 >
 > Derivation: From DEFCON, i.e., defense condition.
 >
@@ -31,6 +26,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
+- [information-system](information-system.md)
 - [adversary](adversary.md)
-- [intent](intent.md)
-- [threat](threat.md)

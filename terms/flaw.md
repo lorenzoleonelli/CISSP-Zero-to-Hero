@@ -1,16 +1,11 @@
 ---
 term: flaw
 slug: flaw
-manual_locked: false
 summary: Imperfection or defect.
 summary_source: NIST CSRC (NIST SP 800-160v1r1)
 aliases: []
-related_terms:
-- vulnerability
-- brain-damaged
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160v1r1)
@@ -21,7 +16,7 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
-> "Imperfection or defect."
+> Imperfection or defect.
 > Link: https://csrc.nist.gov/glossary/term/flaw
 
 ### IETF RFC 4949 — IETF RFC 4949
@@ -31,7 +26,3 @@ sources:
 >
 > Deprecated Definition: IDOCs SHOULD NOT use this term with definition 2; not every flaw is a vulnerability.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [vulnerability](vulnerability.md)
-- [brain-damaged](brain-damaged.md)

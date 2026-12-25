@@ -1,23 +1,22 @@
 ---
-term: end entity
+term: end entity (EE)
 slug: end-entity
-manual_locked: false
 summary: A system entity that is the subject of a public-key certificate and that
   is using, or is permitted and able to use, the matching private key only for purposes
-  other than signing a digital certificate; i.e., an entity that is not a CA. 2.
+  other than signing a digital certificate; i.e., an entity that is not a CA.
 summary_source: IETF RFC 4949
-aliases: []
+aliases:
+- EE
 related_terms:
-- cps
-- certificate-profile
-- system-entity
-- subject
-- certificate
+- public-key
 - private-key
 - digital-certificate
-review_status: sourced_draft
-review_reasons: []
+- certificate-authority-ca
+review_status: sourced
 sources:
+- name: IETF RFC 4949
+  ref: IETF RFC 4949
+  url: https://datatracker.ietf.org/doc/html/rfc4949
 - name: IETF RFC 4949
   ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
@@ -37,11 +36,14 @@ sources:
 > Tutorial: Whether a subject can play both CA and non-CA roles, with either the same or different certificates, is a matter of policy. (See: CPS.) A v3 X.509 public-key certificate may have a "basicConstraints" extension containing a "cA" value that specifically "indicates whether or not the public key may be used to verify certificate signatures". (See: certificate profile.)
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
+### IETF RFC 4949 — IETF RFC 4949
+> (D) Abbreviation of "end entity" and other terms.
+>
+> Deprecated Abbreviation: IDOCs SHOULD NOT use this abbreviation; there could be confusion among "end entity", "end-to-end encryption", "escrowed encryption standard", and other terms.
+> Link: https://datatracker.ietf.org/doc/html/rfc4949
+
 ## Related Terms
-- [cps](cps.md)
-- [certificate-profile](certificate-profile.md)
-- [system-entity](system-entity.md)
-- [subject](subject.md)
-- [certificate](certificate.md)
+- [public-key](public-key.md)
 - [private-key](private-key.md)
 - [digital-certificate](digital-certificate.md)
+- [certificate-authority-ca](certificate-authority-ca.md)

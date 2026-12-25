@@ -1,26 +1,23 @@
 ---
 term: package
 slug: package
-manual_locked: false
-summary: '/Common Criteria/ A reusable set of either functional or assurance components,
-  combined in a single unit to satisfy a set of identified security objectives. (Compare:
-  protection profile.) Example: The seven EALs defined in Part 3 of the Common Criteria
-  are predefined assurance packages.'
-summary_source: IETF RFC 4949 (Normative / Defined term)
+summary: 'A reusable set of either functional or assurance components, combined in
+  a single unit to satisfy a set of identified security objectives. Example: The seven
+  EALs defined in Part 3 of the Common Criteria are predefined assurance packages.'
+summary_source: IETF RFC 4949
 aliases: []
 related_terms:
-- protection-profile
-- cc
-review_status: sourced_draft
-review_reasons: []
+- evaluation-assurance-level
+- common-criteria
+review_status: sourced
 sources:
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Normative / Defined term)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### IETF RFC 4949 — IETF RFC 4949 (Normative / Defined term)
-> /Common Criteria/ A reusable set of either functional or assurance components, combined in a single unit to satisfy a set of identified security objectives. (Compare: protection profile.)
+### IETF RFC 4949 — IETF RFC 4949
+> (N) /Common Criteria/ A reusable set of either functional or assurance components, combined in a single unit to satisfy a set of identified security objectives. (Compare: protection profile.)
 >
 > Example: The seven EALs defined in Part 3 of the Common Criteria are predefined assurance packages.
 >
@@ -28,5 +25,5 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [protection-profile](protection-profile.md)
-- [cc](cc.md)
+- [evaluation-assurance-level](evaluation-assurance-level.md)
+- [common-criteria](common-criteria.md)

@@ -1,13 +1,12 @@
 ---
 term: Logical partitioning
 slug: logical-partitioning
-manual_locked: false
 summary: The hypervisor allowing multiple guest OSs to share the same physical resources.
 summary_source: NIST CSRC (NIST SP 800-125)
 aliases: []
-related_terms: []
-review_status: sourced_draft
-review_reasons: []
+related_terms:
+- hypervisor
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-125)
@@ -15,5 +14,8 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-125)
-> "The hypervisor allowing multiple guest OSs to share the same physical resources."
+> The hypervisor allowing multiple guest OSs to share the same physical resources.
 > Link: https://csrc.nist.gov/glossary/term/logical_partitioning
+
+## Related Terms
+- [hypervisor](hypervisor.md)

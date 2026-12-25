@@ -1,16 +1,13 @@
 ---
 term: Byzantine fault tolerant proof of stake consensus model
 slug: byzantine-fault-tolerant-proof-of-stake-consensus-model
-manual_locked: false
 summary: A proof of stake consensus model where the blockchain decides the next block
   by allowing all staked members to “vote” on which submitted block to include next.
 summary_source: NIST CSRC (NISTIR 8202)
 aliases: []
 related_terms:
-- proof-of-stake-consensus-model
 - blockchain
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8202)
@@ -18,9 +15,8 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
-> "A proof of stake consensus model where the blockchain decides the next block by allowing all staked members to “vote” on which submitted block to include next."
+> A proof of stake consensus model where the blockchain decides the next block by allowing all staked members to “vote” on which submitted block to include next.
 > Link: https://csrc.nist.gov/glossary/term/byzantine_fault_tolerant_proof_of_stake_consensus_model
 
 ## Related Terms
-- [proof-of-stake-consensus-model](proof-of-stake-consensus-model.md)
 - [blockchain](blockchain.md)

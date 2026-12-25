@@ -1,13 +1,11 @@
 ---
 term: Multi-Cast
 slug: multi-cast
-manual_locked: false
 summary: Broadcasting from one host to a given set of hosts.
 summary_source: SANS Glossary
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -15,5 +13,5 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "Broadcasting from one host to a given set of hosts."
+> Broadcasting from one host to a given set of hosts.
 > Link: https://www.sans.org/security-resources/glossary-of-terms

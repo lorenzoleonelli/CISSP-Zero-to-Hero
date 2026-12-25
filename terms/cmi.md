@@ -1,24 +1,9 @@
 ---
 term: CMI
 slug: cmi
-manual_locked: false
+redirect_to: cryptographic-modernization-initiative-cmi
 summary: A DoD initiative to modernize the NSA-certified cryptographic product inventory.
-summary_source: NIST CSRC (CNSSI 4009-2022)
-aliases:
-- cryptographic modernization initiative
-related_terms:
-- national-security-agency-nsa
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (CNSSI 4009-2022)
-  url: https://csrc.nist.gov/glossary/term/cmi
+review_status: redirect
 ---
 
-### NIST CSRC — NIST CSRC (CNSSI 4009-2022)
-> "A DoD initiative to modernize the NSA-certified cryptographic product inventory."
-> Link: https://csrc.nist.gov/glossary/term/cmi
-
-## Related Terms
-- [national-security-agency-nsa](national-security-agency-nsa.md)
+This term is covered in [cryptographic modernization initiative (CMI)](cryptographic-modernization-initiative-cmi.md).

@@ -1,25 +1,14 @@
 ---
 term: FCKMS
 slug: fckms
-manual_locked: false
-summary: Federal Cryptographic Key Management System. A CKMS that conforms to the
-  requirements of SP 800-152.
-summary_source: NIST CSRC (NIST SP 800-152)
-aliases:
-- Federal Cryptographic Key Management System
+summary: FCKMS has 2 meanings.
 related_terms:
-- ckms
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-152)
-  url: https://csrc.nist.gov/glossary/term/fckms
+- compromised
+- federal-cryptographic-key-management-system
+review_status: disambiguation
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-152)
-> "Federal Cryptographic Key Management System. A CKMS that conforms to the requirements of SP 800-152."
-> Link: https://csrc.nist.gov/glossary/term/fckms
+**FCKMS** can mean:
 
-## Related Terms
-- [ckms](ckms.md)
+- [compromised](compromised.md): An FCKMS whose data have been subjected to unauthorized access, modification, or disclosure while contained within the FCKMS.
+- [Federal Cryptographic Key Management System](federal-cryptographic-key-management-system.md): Federal Cryptographic Key Management System. A CKMS that conforms to the requirements of SP 800-152.

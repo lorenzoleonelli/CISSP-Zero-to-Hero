@@ -1,19 +1,14 @@
 ---
 term: Rekey
 slug: rekey
-manual_locked: false
 summary: A procedure in which a new cryptographic key is generated in a manner that
   is independent of the (old) cryptographic key that it will replace. Contrast with
   Key update.
 summary_source: NIST CSRC (NIST SP 800-133)
-aliases: []
-related_terms:
-- certificate-rekey
-- cryptographic-key
-- key-update
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+aliases:
+- Re-key
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-133)
@@ -25,29 +20,24 @@ sources:
   ref: NIST CSRC (NIST SP 1800-16C)
   url: https://csrc.nist.gov/glossary/term/rekey
 - name: IETF RFC 4949
-  ref: IETF RFC 4949 (Informational / Cross-reference)
+  ref: IETF RFC 4949
   url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-133)
-> "A procedure in which a new cryptographic key is generated in a manner that is independent of the (old) cryptographic key that it will replace. Contrast with Key update."
+> A procedure in which a new cryptographic key is generated in a manner that is independent of the (old) cryptographic key that it will replace. Contrast with Key update.
 > Link: https://csrc.nist.gov/glossary/term/rekey
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-133 Rev.1, NIST SP 800-133 Rev. 2)
-> "A procedure in which a new cryptographic key is generated in a manner that is independent of the (old) cryptographic key that it will replace."
+> A procedure in which a new cryptographic key is generated in a manner that is independent of the (old) cryptographic key that it will replace.
 > Link: https://csrc.nist.gov/glossary/term/rekey
 
 ### NIST CSRC — NIST CSRC (NIST SP 1800-16C)
-> "To change the value of a cryptographic key that is being used in a cryptographic system application; this normally entails issuing a new certificate on the new public key. NIST SP 800-32 under Re-key (a certificate)"
+> To change the value of a cryptographic key that is being used in a cryptographic system application; this normally entails issuing a new certificate on the new public key. NIST SP 800-32 under Re-key (a certificate)
 > Link: https://csrc.nist.gov/glossary/term/rekey
 
-### IETF RFC 4949 — IETF RFC 4949 (Informational / Cross-reference)
-> Change the value of a cryptographic key that is being used in an application of a cryptographic system. (See: certificate rekey.)
+### IETF RFC 4949 — IETF RFC 4949
+> (I) Change the value of a cryptographic key that is being used in an application of a cryptographic system. (See: certificate rekey.)
 >
 > Tutorial: Rekey is required at the end of a cryptoperiod or key lifetime.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [certificate-rekey](certificate-rekey.md)
-- [cryptographic-key](cryptographic-key.md)
-- [key-update](key-update.md)

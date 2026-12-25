@@ -1,16 +1,13 @@
 ---
 term: FCKMS architecture
 slug: fckms-architecture
-manual_locked: false
 summary: The structure of an operational FCKMS, including descriptions and diagrams
   of the types and locations of all its facilities, FCKMS modules, devices, support
   utilities, and communications.
 summary_source: NIST CSRC (NIST SP 800-152)
 aliases: []
-related_terms:
-- fckms
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-152)
@@ -18,8 +15,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-152)
-> "The structure of an operational FCKMS, including descriptions and diagrams of the types and locations of all its facilities, FCKMS modules, devices, support utilities, and communications."
+> The structure of an operational FCKMS, including descriptions and diagrams of the types and locations of all its facilities, FCKMS modules, devices, support utilities, and communications.
 > Link: https://csrc.nist.gov/glossary/term/fckms_architecture
-
-## Related Terms
-- [fckms](fckms.md)

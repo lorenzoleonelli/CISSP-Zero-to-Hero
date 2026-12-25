@@ -1,18 +1,13 @@
 ---
 term: leap of faith
 slug: leap-of-faith
-manual_locked: false
-summary: /general security/ Operating a system as though it began operation in a secure
-  state, even though it cannot be proven that such a state was established (i.e.,
-  even though a security compromise might have occurred at or before the time when
-  operation began). 2.
+summary: Operating a system as though it began operation in a secure state, even though
+  it cannot be proven that such a state was established (i.e., even though a security
+  compromise might have occurred at or before the time when operation began).
 summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- secure-state
-- security-compromise
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -30,7 +25,3 @@ sources:
 >
 > exchanges or else one of the legitimate parties will be able to detect the attack.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [secure-state](secure-state.md)
-- [security-compromise](security-compromise.md)

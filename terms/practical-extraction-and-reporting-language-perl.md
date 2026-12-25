@@ -1,16 +1,12 @@
 ---
 term: Practical Extraction and Reporting Language (Perl)
 slug: practical-extraction-and-reporting-language-perl
-manual_locked: false
 summary: A script programming language that is similar in syntax to the C language
   and that includes a number of popular Unix facilities such as sed, awk, and tr.
 summary_source: SANS Glossary
-aliases:
-- Practical Extraction and Reporting Language
-- Perl
+aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: SANS
   ref: SANS Glossary
@@ -18,5 +14,5 @@ sources:
 ---
 
 ### SANS — SANS Glossary
-> "A script programming language that is similar in syntax to the C language and that includes a number of popular Unix facilities such as sed, awk, and tr."
+> A script programming language that is similar in syntax to the C language and that includes a number of popular Unix facilities such as sed, awk, and tr.
 > Link: https://www.sans.org/security-resources/glossary-of-terms

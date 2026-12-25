@@ -1,18 +1,14 @@
 ---
 term: computer security (COMPUSEC)
 slug: computer-security-compusec
-manual_locked: false
 summary: Measures to implement and assure security services in a computer system,
   particularly those that assure access control service.
 summary_source: IETF RFC 4949
 aliases:
-- computer security
 - COMPUSEC
 related_terms:
-- computer-system
 - access-control-service
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: IETF RFC 4949
   ref: IETF RFC 4949
@@ -28,5 +24,4 @@ sources:
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [computer-system](computer-system.md)
 - [access-control-service](access-control-service.md)

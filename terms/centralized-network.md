@@ -1,7 +1,6 @@
 ---
 term: Centralized network
 slug: centralized-network
-manual_locked: false
 summary: A network configuration where participants must communicate with a central
   authority to communicate with one another. Since all participants must go through
   a single centralized source, the loss of that source would prevent all participants
@@ -9,8 +8,7 @@ summary: A network configuration where participants must communicate with a cent
 summary_source: NIST CSRC (NISTIR 8202)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NISTIR 8202)
@@ -18,5 +16,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NISTIR 8202)
-> "A network configuration where participants must communicate with a central authority to communicate with one another. Since all participants must go through a single centralized source, the loss of that source would prevent all participants from communicating."
+> A network configuration where participants must communicate with a central authority to communicate with one another. Since all participants must go through a single centralized source, the loss of that source would prevent all participants from communicating.
 > Link: https://csrc.nist.gov/glossary/term/centralized_network

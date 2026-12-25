@@ -1,14 +1,12 @@
 ---
 term: retirement
 slug: retirement
-manual_locked: false
 summary: Withdrawal of active support by the operation and maintenance organization,
   partial or total replacement by a new system, or installation of an upgraded system.
 summary_source: NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
 aliases: []
 related_terms: []
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
@@ -16,5 +14,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
-> "Withdrawal of active support by the operation and maintenance organization, partial or total replacement by a new system, or installation of an upgraded system."
+> Withdrawal of active support by the operation and maintenance organization, partial or total replacement by a new system, or installation of an upgraded system.
 > Link: https://csrc.nist.gov/glossary/term/retirement

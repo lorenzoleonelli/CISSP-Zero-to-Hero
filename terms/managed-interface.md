@@ -1,17 +1,13 @@
 ---
 term: managed interface
 slug: managed-interface
-manual_locked: false
 summary: An interface within an information system that provides boundary protection
   capability using automated mechanisms or devices.
 summary_source: NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4)
 aliases: []
 related_terms:
 - information-system
-- boundary-protection
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4)
@@ -22,13 +18,12 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (CNSSI 4009-2015, NIST SP 800-53 Rev. 4)
-> "An interface within an information system that provides boundary protection capability using automated mechanisms or devices."
+> An interface within an information system that provides boundary protection capability using automated mechanisms or devices.
 > Link: https://csrc.nist.gov/glossary/term/managed_interface
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-53 Rev. 5)
-> "An interface within a system that provides boundary protection capabilities using automated mechanisms or devices."
+> An interface within a system that provides boundary protection capabilities using automated mechanisms or devices.
 > Link: https://csrc.nist.gov/glossary/term/managed_interface
 
 ## Related Terms
 - [information-system](information-system.md)
-- [boundary-protection](boundary-protection.md)

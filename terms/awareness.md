@@ -1,17 +1,12 @@
 ---
 term: Awareness
 slug: awareness
-manual_locked: false
 summary: The ability of the user to recognize and avoid behaviors that could compromise
   cybersecurity and to act wisely and cautiously to increase cybersecurity.
 summary_source: NIST CSRC (NIST SP 800-50r1)
 aliases: []
-related_terms:
-- compromise
-- cybersecurity
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-50r1)
@@ -25,17 +20,15 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-50r1)
-> "The ability of the user to recognize and avoid behaviors that could compromise cybersecurity and to act wisely and cautiously to increase cybersecurity."
+> The ability of the user to recognize and avoid behaviors that could compromise cybersecurity and to act wisely and cautiously to increase cybersecurity.
 > Link: https://csrc.nist.gov/glossary/term/awareness
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-50)
-> "Awareness is not training. The purpose of awareness presentations is simply to focus attention on security. Awareness presentations are intended to allow individuals to recognize IT security concerns and respond accordingly. In awareness activities, the learner is the recipient of information, whereas the learner in a training environment has a more active role. Awareness relies on reaching broad audiences with attractive packaging techniques. Training is more formal, having a goal of building knowledge and skills to facilitate the job performance."
+> Awareness is not training. The purpose of awareness presentations is simply to focus attention on security. Awareness presentations are intended to allow individuals to recognize IT security concerns and respond accordingly.
+>
+> In awareness activities, the learner is the recipient of information, whereas the learner in a training environment has a more active role. Awareness relies on reaching broad audiences with attractive packaging techniques. Training is more formal, having a goal of building knowledge and skills to facilitate the job performance.
 > Link: https://csrc.nist.gov/glossary/term/awareness
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-16)
-> "a learning process that sets the stage for training by changing individual andorganizational attitudes to realize the importance of security and the adverse consequences of its failure."
+> a learning process that sets the stage for training by changing individual andorganizational attitudes to realize the importance of security and the adverse consequences of its failure.
 > Link: https://csrc.nist.gov/glossary/term/awareness
-
-## Related Terms
-- [compromise](compromise.md)
-- [cybersecurity](cybersecurity.md)

@@ -1,26 +1,14 @@
 ---
 term: DVD-R
 slug: dvd-r
-manual_locked: false
-summary: A write-once (read only) DVD for both movies and data endorsed by the DVD
-  Forum.
-summary_source: NIST CSRC (NIST SP 800-88 Rev. 1)
-aliases:
-- Digital Versatile Disc-Recordable
-- DVD-Recordable
+summary: DVD-R has 2 meanings.
 related_terms:
-- digital-video-disc
-review_status: sourced_draft
-review_reasons: []
-sources:
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-88 Rev. 1)
-  url: https://csrc.nist.gov/glossary/term/dvd_r
+- digital-versatile-disc-recordable
+- dvd-recordable
+review_status: disambiguation
 ---
 
-### NIST CSRC — NIST CSRC (NIST SP 800-88 Rev. 1)
-> "A write-once (read only) DVD for both movies and data endorsed by the DVD Forum."
-> Link: https://csrc.nist.gov/glossary/term/dvd_r
+**DVD-R** can mean:
 
-## Related Terms
-- [digital-video-disc](digital-video-disc.md)
+- [Digital Versatile Disc-Recordable](digital-versatile-disc-recordable.md): A write-once (read only) DVD for both movies and data endorsed by the DVD Forum.
+- [DVD-Recordable](dvd-recordable.md): A write-once (read only) DVD for both movies and data endorsed by the DVD Forum.

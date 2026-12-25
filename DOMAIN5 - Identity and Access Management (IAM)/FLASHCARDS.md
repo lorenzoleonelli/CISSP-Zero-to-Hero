@@ -4,33 +4,33 @@
 
 <details> <summary>Show answer</summary> IAM ensures that only authorized users have access to systems and data while enforcing security policies and compliance requirements. </details>
 
-2. The three main components of access control.
+2. The three main components of [access control](../terms/access-control.md).
 
 <details> <summary>Show answer</summary> Identification, authentication, and authorization. </details>
 
-3. What [Just-In-Time (JIT)](../terms/just-in-time-jit.md) access provisioning means.
+3. What [Just-In-Time](../terms/just-in-time-jit.md) (JIT) access [provisioning](../terms/provisioning.md) means.
 
 <details> <summary>Show answer</summary> A security approach where users receive access to systems only when needed, reducing the risk of [unauthorized access](../terms/unauthorized-access.md). </details>
 
 4. The concept of step-up authentication.
 
-<details> <summary>Show answer</summary> A [security mechanism](../terms/security-mechanism.md) that prompts users for additional authentication when accessing high-risk systems or performing sensitive actions. </details>
+<details> <summary>Show answer</summary> A security mechanism that prompts users for additional authentication when accessing high-risk systems or performing sensitive actions. </details>
 
-5. How [Identity as a Service (IDaaS)](../terms/identity-as-a-service-idaas.md) improves authentication security.
+5. How [Identity as a Service](../terms/identity-as-a-service-idaas.md) (IDaaS) improves authentication security.
 
-<details> <summary>Show answer</summary> It provides cloud-based identity management, integrating SSO, MFA, and identity governance for secure access control. </details>
+<details> <summary>Show answer</summary> It provides [cloud-based](../terms/cloud-based.md) identity management, integrating [SSO](../terms/single-sign-on.md), [MFA](../terms/multi-factor-authentication.md), and identity governance for secure access control. </details>
 
 6. The definition of [password spraying](../terms/password-spraying.md).
 
-<details> <summary>Show answer</summary> A type of brute-force attack where attackers try common passwords across many accounts to avoid detection. </details>
+<details> <summary>Show answer</summary> A type of [brute-force attack](../terms/brute-force-attack.md) where attackers try common passwords across many accounts to avoid detection. </details>
 
 7. What [credential stuffing](../terms/credential-stuffing.md) is.
 
-<details> <summary>Show answer</summary> An attack where stolen username-password combinations are used to gain [unauthorized access](../terms/unauthorized-access.md) to multiple accounts. </details>
+<details> <summary>Show answer</summary> An attack where stolen username-password combinations are used to gain unauthorized access to multiple accounts. </details>
 
 8. The main security concern with shared accounts.
 
-<details> <summary>Show answer</summary> Lack of accountability since multiple users access the same credentials, making auditing difficult. </details>
+<details> <summary>Show answer</summary> Lack of accountability since multiple users access the same credentials, making [auditing](../terms/auditing.md) difficult. </details>
 
 9. The role of an Identity Broker.
 
@@ -40,7 +40,7 @@
 
 <details> <summary>Show answer</summary> A periodic review of user permissions to ensure access remains appropriate based on roles and business needs. </details>
 
-11. What directory synchronization in IAM is.
+11. What directory [synchronization](../terms/synchronization.md) in IAM is.
 
 <details> <summary>Show answer</summary> The process of ensuring consistency between an on-premise and cloud-based identity store. </details>
 
@@ -50,7 +50,7 @@
 
 13. How a session timeout improves security.
 
-<details> <summary>Show answer</summary> It automatically logs users out after a period of inactivity, preventing [unauthorized access](../terms/unauthorized-access.md). </details>
+<details> <summary>Show answer</summary> It automatically logs users out after a period of inactivity, preventing unauthorized access. </details>
 
 14. What an identity repository is.
 
@@ -58,15 +58,15 @@
 
 15. The main purpose of Role Mining in IAM.
 
-<details> <summary>Show answer</summary> Analyzing user access patterns to identify appropriate role-based access control (RBAC) policies. </details>
+<details> <summary>Show answer</summary> Analyzing user access patterns to identify appropriate [role-based access control](../terms/role-based-access-control.md) (RBAC) policies. </details>
 
-16. The principle of [Identity Federation](../terms/identity-federation.md).
+16. The principle of Identity Federation.
 
 <details> <summary>Show answer</summary> It allows users to authenticate once and access multiple services across different organizations using the same identity. </details>
 
 17. What a privileged identity is.
 
-<details> <summary>Show answer</summary> A user or system account with elevated permissions that require strict monitoring and [security controls](../terms/security-controls.md). </details>
+<details> <summary>Show answer</summary> A user or system account with elevated permissions that require strict monitoring and [security controls](../terms/security-control.md). </details>
 
 18. What an orphan account is.
 
@@ -122,15 +122,15 @@
 
 31. The concept of time-based access control.
 
-<details> <summary>Show answer</summary> A [security mechanism](../terms/security-mechanism.md) that grants or restricts access based on predefined time periods. </details>
+<details> <summary>Show answer</summary> A security mechanism that grants or restricts access based on predefined time periods. </details>
 
-32. The definition of [biometric authentication](../terms/biometric-authentication.md).
+32. The definition of [biometric](../terms/biometrics.md) authentication.
 
 <details> <summary>Show answer</summary> A method of verifying identity based on unique biological characteristics such as fingerprints, iris scans, or facial recognition. </details>
 
 33. What an identity [assurance level](../terms/assurance-level.md) (IAL) represents.
 
-<details> <summary>Show answer</summary> A measure of confidence in the claimed identity of a user, often used in authentication frameworks like NIST 800-63. </details>
+<details> <summary>Show answer</summary> A measure of confidence in the claimed identity of a user, often used in authentication frameworks like [NIST](../terms/national-institute-of-standards-and-technology-nist.md) 800-63. </details>
 
 34. The concept of step-down authentication.
 
@@ -138,23 +138,23 @@
 
 35. The meaning of delegated authentication.
 
-<details> <summary>Show answer</summary> A process where one system or service relies on another [trusted system](../terms/trusted-system.md) to authenticate users. </details>
+<details> <summary>Show answer</summary> A process where one system or service relies on another trusted system to authenticate users. </details>
 
 36. What Just Enough Administration (JEA) is.
 
-<details> <summary>Show answer</summary> A security principle that grants users only the minimum privileges needed for a specific task, reducing attack surfaces. </details>
+<details> <summary>Show answer</summary> A security principle that grants users only the minimum privileges needed for a specific task, reducing [attack surfaces](../terms/attack-surface.md). </details>
 
 37. The concept of policy-based access control (PBAC).
 
 <details> <summary>Show answer</summary> An [access control model](../terms/access-control-model.md) where permissions are granted based on dynamic policies rather than static roles or attributes. </details>
 
-38. The meaning of a [trust framework](../terms/trust-framework.md) in IAM.
+38. The meaning of a trust framework in IAM.
 
-<details> <summary>Show answer</summary> A set of agreed-upon standards and policies that enable interoperability between different identity providers and relying parties. </details>
+<details> <summary>Show answer</summary> A set of agreed-upon standards and policies that enable [interoperability](../terms/interoperability.md) between different [identity providers](../terms/identity-provider-idp.md) and relying parties. </details>
 
-39. What an adaptive [access control system](../terms/access-control-system.md) does.
+39. What an adaptive access control system does.
 
-<details> <summary>Show answer</summary> A [security mechanism](../terms/security-mechanism.md) that dynamically adjusts access permissions based on real-time risk assessments. </details>
+<details> <summary>Show answer</summary> A security mechanism that dynamically adjusts access permissions based on real-time risk assessments. </details>
 
 40. The concept of [zero trust](../terms/zero-trust.md) identity management.
 

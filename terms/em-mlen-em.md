@@ -1,14 +1,11 @@
 ---
 term: <em>Mlen</em>
 slug: em-mlen-em
-manual_locked: false
 summary: The bit length of the message.
 summary_source: NIST CSRC (NIST SP 800-38B)
 aliases: []
-related_terms:
-- bit-length
-review_status: sourced_draft
-review_reasons: []
+related_terms: []
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-38B)
@@ -16,8 +13,5 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-38B)
-> "The bit length of the message."
+> The bit length of the message.
 > Link: https://csrc.nist.gov/glossary/term/mlen
-
-## Related Terms
-- [bit-length](bit-length.md)

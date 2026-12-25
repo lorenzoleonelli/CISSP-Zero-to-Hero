@@ -1,7 +1,6 @@
 ---
 term: All Source Intelligence
 slug: all-source-intelligence
-manual_locked: false
 summary: 'In the NICE Framework, cybersecurity work where a person: Analyzes threat
   information from multiple sources, disciplines, and agencies across the Intelligence
   Community. Synthesizes and places intelligence information in context; draws insights
@@ -9,11 +8,8 @@ summary: 'In the NICE Framework, cybersecurity work where a person: Analyzes thr
 summary_source: CISA Glossary
 aliases: []
 related_terms:
-- cybersecurity
-- threat-information
 - intelligence-community-ic
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -21,10 +17,8 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "In the NICE Framework, cybersecurity work where a person: Analyzes threat information from multiple sources, disciplines, and agencies across the Intelligence Community. Synthesizes and places intelligence information in context; draws insights about the possible implications."
+> In the NICE Framework, cybersecurity work where a person: Analyzes threat information from multiple sources, disciplines, and agencies across the Intelligence Community. Synthesizes and places intelligence information in context; draws insights about the possible implications.
 > Link: https://www.cisa.gov/
 
 ## Related Terms
-- [cybersecurity](cybersecurity.md)
-- [threat-information](threat-information.md)
 - [intelligence-community-ic](intelligence-community-ic.md)

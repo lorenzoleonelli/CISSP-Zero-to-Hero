@@ -1,7 +1,6 @@
 ---
 term: Security Automation
 slug: security-automation
-manual_locked: false
 summary: The use of information technology in place of manual processes for cyber
   incident response and management.
 summary_source: CISA Glossary
@@ -9,8 +8,7 @@ aliases: []
 related_terms:
 - information-technology
 - cyber-incident
-review_status: sourced_draft
-review_reasons: []
+review_status: sourced
 sources:
 - name: CISA
   ref: CISA Glossary
@@ -18,7 +16,7 @@ sources:
 ---
 
 ### CISA — CISA Glossary
-> "The use of information technology in place of manual processes for cyber incident response and management."
+> The use of information technology in place of manual processes for cyber incident response and management.
 > Link: https://www.cisa.gov/
 
 ## Related Terms

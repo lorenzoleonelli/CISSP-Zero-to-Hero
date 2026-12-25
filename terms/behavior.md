@@ -1,14 +1,11 @@
 ---
 term: behavior
 slug: behavior
-manual_locked: false
 summary: The way that an entity functions as an action, reaction, or interaction.
 summary_source: NIST CSRC (NIST SP 800-160v1r1)
 aliases: []
 related_terms: []
-review_status: needs_review
-review_reasons:
-- multiple_source_definitions
+review_status: sourced
 sources:
 - name: NIST CSRC
   ref: NIST CSRC (NIST SP 800-160v1r1)
@@ -19,9 +16,9 @@ sources:
 ---
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
-> "The way that an entity functions as an action, reaction, or interaction."
+> The way that an entity functions as an action, reaction, or interaction.
 > Link: https://csrc.nist.gov/glossary/term/behavior
 
 ### NIST CSRC — NIST CSRC (NIST SP 800-160v1r1)
-> "How a system element, system, or system of systems acts, reacts, and interacts."
+> How a system element, system, or system of systems acts, reacts, and interacts.
 > Link: https://csrc.nist.gov/glossary/term/behavior
