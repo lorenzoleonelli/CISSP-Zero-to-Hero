@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "SUMMARY.md",
+                "file": "DOMAIN6 - Security Assessment and Testing/6.5 Conduct or facilitate security audits.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "SUMMARY"
+              "title": "6.5 Conduct or facilitate security audits"
             }
           }
         ]
@@ -175,7 +175,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "SUMMARY.md",
+                "file": "DOMAIN6 - Security Assessment and Testing/6.5 Conduct or facilitate security audits.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -206,16 +206,17 @@
   },
   "active": "33aa46571113e0c5",
   "lastOpenFiles": [
-    "DOMAIN6 - Security Assessment and Testing/6.5 Conduct or facilitate security audits.md",
-    "DOMAIN6 - Security Assessment and Testing/6.6 Red Teaming and Continuous Security Testing for AI Systems.md",
     "DOMAIN6 - Security Assessment and Testing/6.4 Analyze test output and generate report.md",
     "DOMAIN6 - Security Assessment and Testing/6.3 Collect security process data (e.g., technical and administrative).md",
-    "terms/mean-time-to-respond-mttr.md",
     "DOMAIN6 - Security Assessment and Testing/6.2 Conduct security controls testing.md",
+    "terms/indirect-prompt-injection.md",
     "DOMAIN6 - Security Assessment and Testing/6.1 Design and validate assessment, test, and audit strategy.md",
+    "SUMMARY.md",
+    "DOMAIN6 - Security Assessment and Testing/6.5 Conduct or facilitate security audits.md",
+    "DOMAIN6 - Security Assessment and Testing/6.6 Red Teaming and Continuous Security Testing for AI Systems.md",
+    "terms/mean-time-to-respond-mttr.md",
     "DOMAIN5 - Identity and Access Management (IAM)/5.1 Manage Physical and logical access to assets.md",
     "DOMAIN5 - Identity and Access Management (IAM)/5.L.1 Hunt the Forgotten Accounts.md",
-    "SUMMARY.md",
     "DOMAIN5 - Identity and Access Management (IAM)/5.D.2 Recap of NIST Special Publication (SP) 800-63B-4, Digital Identity Guidelines - Authentication and Authenticator Management.md",
     "DOMAIN4 - Communication and Network Security/4.L.2 Understanding NetFlow, SNMP, and Syslog.md",
     "DOMAIN4 - Communication and Network Security/4.L.1 First Steps with Wireshark.md",
@@ -231,7 +232,6 @@
     "terms/core-attributes.md",
     "terms/strong-authentication.md",
     "DOMAIN2 - Asset Security/2.6 Determine data security controls and compliance requirements.md",
-    "DOMAIN2 - Asset Security/2.5 Ensure appropriate asset retention.md",
     "scripts/output/backups/20261224_094229/manifest.json",
     "scripts/output/backups/20261224_094229/blobs",
     "scripts/output/backups/20261224_094229",
