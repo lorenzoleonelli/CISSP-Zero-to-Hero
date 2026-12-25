@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "https://github.com/lorenzoleonelli/CISSP-Zero-to-Hero",
-  "generated_at": "2026-12-25T17:14:57+00:00",
+  "generated_at": "2026-12-25T17:17:31+00:00",
   "totals": {
     "domains": 8,
     "objectives": 62,
@@ -25,7 +25,7 @@
           "id": "1.1",
           "file": "DOMAIN1 - Security Governance and Risk Management/1.1 Understand, adhere to, and promote professional ethics.md",
           "title": "Understand, adhere to, and promote professional ethics",
-          "hash": "c25eaac8a8ef",
+          "hash": "47ba260e03b0",
           "words": 1193,
           "subtopics": [
             {
@@ -56,7 +56,7 @@
               "videos": [
                 "B23F9fzYL5M"
               ],
-              "hash": "8b6891643dd5",
+              "hash": "df7768309eb3",
               "numbered": true
             },
             {
@@ -79,7 +79,7 @@
               "videos": [
                 "9Yc9nGvytSg"
               ],
-              "hash": "96c5ecc9dc5a",
+              "hash": "3ddf15fad6b3",
               "numbered": true
             },
             {
@@ -109,7 +109,7 @@
               "videos": [
                 "VCOkKSDXxrI"
               ],
-              "hash": "2af8a82286fc",
+              "hash": "ad4c84dbe4c5",
               "numbered": true
             }
           ],
@@ -129,7 +129,7 @@
           "id": "1.2",
           "file": "DOMAIN1 - Security Governance and Risk Management/1.2 Understand and apply security concepts.md",
           "title": "Understand and apply security concepts",
-          "hash": "fff9804e39e8",
+          "hash": "52a284534145",
           "words": 810,
           "subtopics": [
             {
@@ -197,7 +197,7 @@
               "videos": [
                 "uH8vszQDk2s"
               ],
-              "hash": "5f7aabc25316",
+              "hash": "9bbc927d30af",
               "numbered": true
             }
           ],
@@ -227,7 +227,7 @@
           "id": "1.3",
           "file": "DOMAIN1 - Security Governance and Risk Management/1.3 Evaluate, apply, and sustain security governance principles.md",
           "title": "Evaluate, apply, and sustain security governance principles",
-          "hash": "38dfe11d8967",
+          "hash": "b8e8328b7948",
           "words": 1692,
           "subtopics": [
             {
@@ -260,7 +260,7 @@
               "videos": [
                 "KQ6W2K79J7Q"
               ],
-              "hash": "e31feef5e714",
+              "hash": "0f36e01c7efc",
               "numbered": true
             },
             {
@@ -289,7 +289,7 @@
               "videos": [
                 "uouNFOegZXo"
               ],
-              "hash": "7af6eec3d4c9",
+              "hash": "b344e9435c45",
               "numbered": true
             },
             {
@@ -336,7 +336,7 @@
               "videos": [
                 "zRGMsibvbVY"
               ],
-              "hash": "ecd6c61ccccf",
+              "hash": "21f351662e3c",
               "numbered": true
             },
             {
@@ -377,7 +377,7 @@
               "videos": [
                 "3v1QMaz0lBQ"
               ],
-              "hash": "9c3877c28b33",
+              "hash": "1f8bc378deb4",
               "numbered": true
             },
             {
@@ -408,7 +408,7 @@
               "videos": [
                 "iN8yHTXpiq4"
               ],
-              "hash": "07d381085dd4",
+              "hash": "3afeb6d807f2",
               "numbered": true
             },
             {
@@ -437,7 +437,7 @@
               "videos": [
                 "YYpAwsO3mjQ"
               ],
-              "hash": "1e5717812932",
+              "hash": "c7f19ea898df",
               "numbered": true
             }
           ],
@@ -478,7 +478,7 @@
           "id": "1.4",
           "file": "DOMAIN1 - Security Governance and Risk Management/1.4 Understand legal,regulatory,compliance issues that pertain to infosec in a holistic context.md",
           "title": "Understand legal,regulatory,compliance issues that pertain to infosec in a holistic context",
-          "hash": "76c1992378e9",
+          "hash": "2342a6b0fe47",
           "words": 2540,
           "subtopics": [
             {
@@ -518,7 +518,7 @@
               "videos": [
                 "uZ3_35RfZYY"
               ],
-              "hash": "dc0fd2e3edb2",
+              "hash": "887392b8bfa8",
               "numbered": true
             },
             {
@@ -557,7 +557,7 @@
               "videos": [
                 "804ycFCkFJU"
               ],
-              "hash": "6c902ab6582d",
+              "hash": "1af1721d5f7a",
               "numbered": true
             },
             {
@@ -585,7 +585,7 @@
               "videos": [
                 "_gmleZZA8po"
               ],
-              "hash": "737b59dcbf09",
+              "hash": "3a604d2267de",
               "numbered": true
             },
             {
@@ -615,7 +615,7 @@
               "videos": [
                 "Vp6-SMogu5w"
               ],
-              "hash": "47f5bafe759e",
+              "hash": "ae07b9ff8230",
               "numbered": true
             },
             {
@@ -664,7 +664,7 @@
               "videos": [
                 "U7WIDa2mI8g"
               ],
-              "hash": "01cc6bc03eeb",
+              "hash": "a4e9327d8736",
               "numbered": true
             },
             {
@@ -701,7 +701,7 @@
               "videos": [
                 "ilhKo42U8Lc"
               ],
-              "hash": "02ddf9adf627",
+              "hash": "6e076728cbbd",
               "numbered": true
             }
           ],
@@ -740,7 +740,7 @@
           "id": "1.5",
           "file": "DOMAIN1 - Security Governance and Risk Management/1.5 Understand requirements for investigation types (i.e., administrative, criminal, civil, regulatory, industry standards).md",
           "title": "Understand requirements for investigation types (i.e., administrative, criminal, civil, regulatory, industry standards)",
-          "hash": "a8005a5536e5",
+          "hash": "5d52134f4543",
           "words": 405,
           "subtopics": [],
           "term_links": [
@@ -757,7 +757,7 @@
           "id": "1.6",
           "file": "DOMAIN1 - Security Governance and Risk Management/1.6 Develop, document, and implement security policy, standards, procedures, and guidelines.md",
           "title": "Develop, document, and implement security policy, standards, procedures, and guidelines",
-          "hash": "fe052c4e5c9b",
+          "hash": "4e337f4310a5",
           "words": 347,
           "subtopics": [],
           "term_links": [
@@ -771,7 +771,7 @@
           "id": "1.7",
           "file": "DOMAIN1 - Security Governance and Risk Management/1.7 Identify, analyze, assess, prioritize, and implement Business Continuity (BC) requirements.md",
           "title": "Identify, analyze, assess, prioritize, and implement Business Continuity (BC) requirements",
-          "hash": "2303a922e40c",
+          "hash": "55c7fb6ea3f6",
           "words": 930,
           "subtopics": [
             {
@@ -809,7 +809,7 @@
               "videos": [
                 "OvZT_0mzdks"
               ],
-              "hash": "013e7405c258",
+              "hash": "abd3a8aa6b14",
               "numbered": true
             },
             {
@@ -848,7 +848,7 @@
               "videos": [
                 "otMJ8vcMx5Y"
               ],
-              "hash": "d1085c6abe86",
+              "hash": "e546d10c6a5f",
               "numbered": true
             },
             {
@@ -869,7 +869,7 @@
               "videos": [
                 "r9ntCL1wOIE"
               ],
-              "hash": "2d6e4cb1ef0a",
+              "hash": "a621cf0ac463",
               "numbered": true
             }
           ],
@@ -895,7 +895,7 @@
           "id": "1.8",
           "file": "DOMAIN1 - Security Governance and Risk Management/1.8 Contribute to and enforce personnel security policies and procedures.md",
           "title": "Contribute to and enforce personnel security policies and procedures",
-          "hash": "c8ba741e6d0f",
+          "hash": "b9307abeaf28",
           "words": 1365,
           "subtopics": [
             {
@@ -918,7 +918,7 @@
               "videos": [
                 "EY848guFls0"
               ],
-              "hash": "25c984318a5e",
+              "hash": "0ada4f18ca4f",
               "numbered": true
             },
             {
@@ -940,7 +940,7 @@
               "videos": [
                 "_45PRcjPaWY"
               ],
-              "hash": "94107f20cd80",
+              "hash": "2db5a1d038fe",
               "numbered": true
             },
             {
@@ -973,7 +973,7 @@
               "videos": [
                 "Whq-q98nV3k"
               ],
-              "hash": "f4a636c1a9c6",
+              "hash": "9bc712468400",
               "numbered": true
             },
             {
@@ -999,7 +999,7 @@
               "videos": [
                 "OX8MNH7JLqg"
               ],
-              "hash": "3b19e143827d",
+              "hash": "8bcc55353910",
               "numbered": true
             },
             {
@@ -1029,7 +1029,7 @@
               "videos": [
                 "e_bcEhUIWBc"
               ],
-              "hash": "6e23684c0fc0",
+              "hash": "fc8837de283e",
               "numbered": true
             }
           ],
@@ -1056,7 +1056,7 @@
           "id": "1.9",
           "file": "DOMAIN1 - Security Governance and Risk Management/1.9 Understand and apply risk management concepts.md",
           "title": "Understand and apply risk management concepts",
-          "hash": "f3cfcd994399",
+          "hash": "08328ef43d6d",
           "words": 3021,
           "subtopics": [
             {
@@ -1091,7 +1091,7 @@
               "videos": [
                 "M0W29CyNEKs"
               ],
-              "hash": "330acf4b65b1",
+              "hash": "4c4f6c074edd",
               "numbered": true
             },
             {
@@ -1118,7 +1118,7 @@
               "videos": [
                 "FYnZQ8sMHcw"
               ],
-              "hash": "4f831768200d",
+              "hash": "b51b39b96a26",
               "numbered": true
             },
             {
@@ -1150,7 +1150,7 @@
               "videos": [
                 "BOB8yMWKvI4"
               ],
-              "hash": "838ac93ecfa0",
+              "hash": "dc3f1bd3131f",
               "numbered": true
             },
             {
@@ -1201,7 +1201,7 @@
               "videos": [
                 "oksMKWZluHU"
               ],
-              "hash": "509252fc6d99",
+              "hash": "5e1814cf6f9b",
               "numbered": true
             },
             {
@@ -1225,7 +1225,7 @@
               "videos": [
                 "63OWeeqbh1o"
               ],
-              "hash": "0ea32f934f85",
+              "hash": "305bde2787ff",
               "numbered": true
             },
             {
@@ -1250,7 +1250,7 @@
               "videos": [
                 "0hu65FmCBe0"
               ],
-              "hash": "92f6af8696ce",
+              "hash": "eee1460895dc",
               "numbered": true
             },
             {
@@ -1272,7 +1272,7 @@
               "videos": [
                 "qbAvCydPiKk"
               ],
-              "hash": "5af62f339be0",
+              "hash": "4fc26f90bed9",
               "numbered": true
             },
             {
@@ -1296,7 +1296,7 @@
               "videos": [
                 "wiXbHZ3kpBU"
               ],
-              "hash": "131267a2d34d",
+              "hash": "faafa82f921c",
               "numbered": true
             },
             {
@@ -1428,7 +1428,7 @@
                 "risk-analysis"
               ],
               "videos": [],
-              "hash": "aeefbb566c24",
+              "hash": "6bf76e98890e",
               "numbered": false
             }
           ],
@@ -1481,7 +1481,7 @@
           "id": "1.10",
           "file": "DOMAIN1 - Security Governance and Risk Management/1.10 Understand and apply threat modeling concepts and methodologies.md",
           "title": "Understand and apply threat modeling concepts and methodologies",
-          "hash": "92115f0168ba",
+          "hash": "3e1306a7f40e",
           "words": 549,
           "subtopics": [],
           "term_links": [
@@ -1503,7 +1503,7 @@
           "id": "1.11",
           "file": "DOMAIN1 - Security Governance and Risk Management/1.11 Apply supply chain risk management (SCRM) concepts.md",
           "title": "Apply supply chain risk management (SCRM) concepts",
-          "hash": "fd1231110edd",
+          "hash": "ab57d80839ee",
           "words": 2943,
           "subtopics": [
             {
@@ -1540,7 +1540,7 @@
               "videos": [
                 "c4v7TxKa7l4"
               ],
-              "hash": "d8077a40f014",
+              "hash": "44198fedfce8",
               "numbered": true
             },
             {
@@ -1590,7 +1590,7 @@
               "videos": [
                 "eMGygo1wzg8"
               ],
-              "hash": "ec2861e13f7e",
+              "hash": "173dc1330132",
               "numbered": true
             }
           ],
@@ -1634,7 +1634,7 @@
           "id": "1.12",
           "file": "DOMAIN1 - Security Governance and Risk Management/1.12 Establish and maintain a security awareness, education, and training program.md",
           "title": "Establish and maintain a security awareness, education, and training program",
-          "hash": "10a579eff696",
+          "hash": "ca00062d5452",
           "words": 2323,
           "subtopics": [
             {
@@ -1677,7 +1677,7 @@
               "videos": [
                 "B8l1BqpSSvA"
               ],
-              "hash": "e178bbd6c5a3",
+              "hash": "7ea691ca7442",
               "numbered": true
             },
             {
@@ -1701,7 +1701,7 @@
               "videos": [
                 "NzmAkjr6770"
               ],
-              "hash": "64e83433e85c",
+              "hash": "9d40dfd0ca7a",
               "numbered": true
             },
             {
@@ -1721,7 +1721,7 @@
               "videos": [
                 "5PhqI5e2z7c"
               ],
-              "hash": "11cc144f50cd",
+              "hash": "6a938a1ab25d",
               "numbered": true
             }
           ],
@@ -1995,7 +1995,7 @@
           "id": "2.1",
           "file": "DOMAIN2 - Asset Security/2.1 Identify and classify information and assets.md",
           "title": "Identify and classify information and assets",
-          "hash": "fc65944e83a9",
+          "hash": "55028374202b",
           "words": 3989,
           "subtopics": [
             {
@@ -2063,7 +2063,7 @@
               "videos": [
                 "dAFXzc6cQRs"
               ],
-              "hash": "d8e973debe43",
+              "hash": "d12860727722",
               "numbered": true
             },
             {
@@ -2096,7 +2096,7 @@
               "videos": [
                 "xHP2qUJEkBo"
               ],
-              "hash": "573c4be6536c",
+              "hash": "5323b20ff98b",
               "numbered": true
             }
           ],
@@ -2139,7 +2139,7 @@
           "id": "2.2",
           "file": "DOMAIN2 - Asset Security/2.2 Establish information and asset handling requirements.md",
           "title": "Establish information and asset handling requirements",
-          "hash": "2c82002fa6ed",
+          "hash": "aeb181a4d690",
           "words": 3882,
           "subtopics": [
             {
@@ -2166,7 +2166,7 @@
               "videos": [
                 "49CJjY3hTH4"
               ],
-              "hash": "87369955bd70",
+              "hash": "16cf7c2ea40b",
               "numbered": true
             },
             {
@@ -2217,7 +2217,7 @@
               "videos": [
                 "amHbhVsskhA"
               ],
-              "hash": "17de4003ff83",
+              "hash": "52bffe402552",
               "numbered": true
             },
             {
@@ -2283,7 +2283,7 @@
               "videos": [
                 "LPU3fcPNcVc"
               ],
-              "hash": "10ee9fd9d65c",
+              "hash": "18d290f65e67",
               "numbered": true
             }
           ],
@@ -2341,7 +2341,7 @@
           "id": "2.3",
           "file": "DOMAIN2 - Asset Security/2.3 Provision information and assets securely.md",
           "title": "Provision information and assets securely",
-          "hash": "91d623486dae",
+          "hash": "76d430a55977",
           "words": 4304,
           "subtopics": [
             {
@@ -2376,7 +2376,7 @@
               "videos": [
                 "mmETrA0I4Ak"
               ],
-              "hash": "db61c0b293ed",
+              "hash": "53b8a638b86f",
               "numbered": true
             },
             {
@@ -2415,7 +2415,7 @@
               "videos": [
                 "GnHOqOCqqXs"
               ],
-              "hash": "d18f05a4cfe2",
+              "hash": "93bd0a8d3570",
               "numbered": true
             },
             {
@@ -2444,7 +2444,7 @@
               "videos": [
                 "AtH_qLPEppk"
               ],
-              "hash": "79ce57c0dd0e",
+              "hash": "4d78d5fe7fac",
               "numbered": true
             }
           ],
@@ -2481,7 +2481,7 @@
           "id": "2.4",
           "file": "DOMAIN2 - Asset Security/2.4 Manage Data Lifecycle.md",
           "title": "Manage Data Lifecycle",
-          "hash": "100353a857fc",
+          "hash": "a7faae0a0d55",
           "words": 9434,
           "subtopics": [
             {
@@ -2546,7 +2546,7 @@
               "videos": [
                 "Kwq0NSpy4yw"
               ],
-              "hash": "48ca50545c2c",
+              "hash": "33034cb0c79e",
               "numbered": true
             },
             {
@@ -2569,7 +2569,7 @@
               "videos": [
                 "is6OZ2aJTFU"
               ],
-              "hash": "24804cc09769",
+              "hash": "060049d34c1f",
               "numbered": true
             },
             {
@@ -2597,7 +2597,7 @@
               "videos": [
                 "Wg0heaSGPYU"
               ],
-              "hash": "39191ff183ad",
+              "hash": "fea86b4ed54b",
               "numbered": true
             },
             {
@@ -2663,7 +2663,7 @@
               "videos": [
                 "fqK9uWs2sUs"
               ],
-              "hash": "98787024c995",
+              "hash": "7011ded8b79c",
               "numbered": true
             },
             {
@@ -2696,7 +2696,7 @@
               "videos": [
                 "B-YE7i62WGU"
               ],
-              "hash": "2b32fac30325",
+              "hash": "8213d8684024",
               "numbered": true
             },
             {
@@ -2726,7 +2726,7 @@
               "videos": [
                 "v92eIuqvpRA"
               ],
-              "hash": "d73877d27865",
+              "hash": "ffe9dd87f5bc",
               "numbered": true
             }
           ],
@@ -2795,7 +2795,7 @@
           "id": "2.5",
           "file": "DOMAIN2 - Asset Security/2.5 Ensure appropriate asset retention.md",
           "title": "Ensure appropriate asset retention",
-          "hash": "bda3596fb17a",
+          "hash": "775a515d932b",
           "words": 1379,
           "subtopics": [
             {
@@ -2860,7 +2860,7 @@
                 "security-incident"
               ],
               "videos": [],
-              "hash": "871a21c471d1",
+              "hash": "a12eb536212c",
               "numbered": true
             }
           ],
@@ -2883,7 +2883,7 @@
           "id": "2.6",
           "file": "DOMAIN2 - Asset Security/2.6 Determine data security controls and compliance requirements.md",
           "title": "Determine data security controls and compliance requirements",
-          "hash": "0bed4297c59f",
+          "hash": "037537c1fbb0",
           "words": 6326,
           "subtopics": [
             {
@@ -2943,7 +2943,7 @@
               "videos": [
                 "9aB7wC30I-M"
               ],
-              "hash": "376af7608dd5",
+              "hash": "f2088533de03",
               "numbered": true
             },
             {
@@ -2973,7 +2973,7 @@
               "videos": [
                 "KodSCC7w5no"
               ],
-              "hash": "0aed3c394921",
+              "hash": "dfc42d5cbacf",
               "numbered": true
             },
             {
@@ -3016,7 +3016,7 @@
               "videos": [
                 "zjabE3El-4o"
               ],
-              "hash": "1dbd841976a0",
+              "hash": "21205237cb91",
               "numbered": true
             },
             {
@@ -3188,7 +3188,7 @@
           "type": "deep_dive",
           "file": "DOMAIN2 - Asset Security/2.D.3 Digital Rights Management.md",
           "title": "Digital Rights Management",
-          "hash": "b843c95abc10",
+          "hash": "513920396b59",
           "words": 602,
           "term_links": [
             "access-control",
@@ -3224,7 +3224,7 @@
           "type": "lab",
           "file": "DOMAIN2 - Asset Security/2.L.2 Privacy Engineering.md",
           "title": "Privacy Engineering",
-          "hash": "4e3280e2c71e",
+          "hash": "6cdaa4b0c5c3",
           "words": 1422,
           "term_links": [
             "ciphertext",
@@ -3361,7 +3361,7 @@
           "id": "3.1",
           "file": "DOMAIN3 - Security Architecture and Engineering/3.1 Research, implement, and manage engineering processes using secure design principles.md",
           "title": "Research, implement, and manage engineering processes using secure design principles",
-          "hash": "6fdde0882ee0",
+          "hash": "ab70b49bd5c5",
           "words": 2793,
           "subtopics": [
             {
@@ -3401,7 +3401,7 @@
               "videos": [
                 "B0c37MksfG0"
               ],
-              "hash": "fcd0a498b8b6",
+              "hash": "43aeba4b3e58",
               "numbered": true
             },
             {
@@ -3446,7 +3446,7 @@
               "videos": [
                 "KN8aa3zbMjI"
               ],
-              "hash": "80457508d66f",
+              "hash": "2b1ffe3f2621",
               "numbered": true
             },
             {
@@ -3473,7 +3473,7 @@
               "videos": [
                 "IQD11A0SjSc"
               ],
-              "hash": "63f4c3b07e9e",
+              "hash": "cb91108ab6ca",
               "numbered": true
             },
             {
@@ -3498,7 +3498,7 @@
               "videos": [
                 "Eelu95oZMGw"
               ],
-              "hash": "da200b36c739",
+              "hash": "f2d58fd79d6e",
               "numbered": true
             },
             {
@@ -3523,7 +3523,7 @@
               "videos": [
                 "cqk3sQ9bEv8"
               ],
-              "hash": "26831bc9520b",
+              "hash": "67fb025db273",
               "numbered": true
             },
             {
@@ -3553,7 +3553,7 @@
               "videos": [
                 "5ulYSXK129I"
               ],
-              "hash": "9c7f9836dac3",
+              "hash": "f0b6ae65530b",
               "numbered": true
             },
             {
@@ -3577,7 +3577,7 @@
               "videos": [
                 "7oLBQPetyI8"
               ],
-              "hash": "a55865a7bc6b",
+              "hash": "cca9e924cf05",
               "numbered": true
             },
             {
@@ -3601,7 +3601,7 @@
                 "economy-of-mechanism"
               ],
               "videos": [],
-              "hash": "4cc74a49a258",
+              "hash": "db06bf052fcc",
               "numbered": true
             },
             {
@@ -3631,7 +3631,7 @@
                 "zero-trust"
               ],
               "videos": [],
-              "hash": "7aaeb6f34543",
+              "hash": "19d92bb78779",
               "numbered": true
             },
             {
@@ -3658,7 +3658,7 @@
                 "general-data-protection-regulation-gdpr"
               ],
               "videos": [],
-              "hash": "d2072883507a",
+              "hash": "6525275e2f2a",
               "numbered": true
             },
             {
@@ -3680,7 +3680,7 @@
                 "virtual-machine-vm"
               ],
               "videos": [],
-              "hash": "c35590b13a8f",
+              "hash": "d85888091be6",
               "numbered": true
             },
             {
@@ -3702,7 +3702,7 @@
                 "zero-trust-network-access-ztna"
               ],
               "videos": [],
-              "hash": "09744210141f",
+              "hash": "e1c004db1e6c",
               "numbered": true
             },
             {
@@ -3720,7 +3720,7 @@
               ],
               "term_links": [],
               "videos": [],
-              "hash": "5831f5556b75",
+              "hash": "01c7fe39ca9f",
               "numbered": true
             },
             {
@@ -3737,7 +3737,7 @@
               ],
               "term_links": [],
               "videos": [],
-              "hash": "29c98aeaba09",
+              "hash": "4c99d4623b3c",
               "numbered": true
             },
             {
@@ -3762,7 +3762,7 @@
                 "split-knowledge"
               ],
               "videos": [],
-              "hash": "349f55a1ce15",
+              "hash": "ce586f8a27cb",
               "numbered": true
             }
           ],
@@ -3829,7 +3829,7 @@
           "id": "3.2",
           "file": "DOMAIN3 - Security Architecture and Engineering/3.2 Understand the fundamental concepts of security models (e.g. Biba, Star Model, Bell Lapadula).md",
           "title": "Understand the fundamental concepts of security models (e.g. Biba, Star Model, Bell Lapadula)",
-          "hash": "f824e1ac67df",
+          "hash": "45c1d55353a7",
           "words": 2243,
           "subtopics": [
             {
@@ -3912,7 +3912,7 @@
                 "trusted-computing-base-tcb"
               ],
               "videos": [],
-              "hash": "819e15e69a8d",
+              "hash": "63f9558fbf15",
               "numbered": true
             }
           ],
@@ -3943,7 +3943,7 @@
           "id": "3.3",
           "file": "DOMAIN3 - Security Architecture and Engineering/3.3 Select Controls based upon system security requirements.md",
           "title": "Select Controls based upon system security requirements",
-          "hash": "90e181c4ea04",
+          "hash": "b6295edf85f1",
           "words": 774,
           "subtopics": [],
           "term_links": [
@@ -3968,7 +3968,7 @@
           "id": "3.4",
           "file": "DOMAIN3 - Security Architecture and Engineering/3.4 Understand Security Capabilities of Information Systems (e.g., memory protection, Trusted Platform Module, ...).md",
           "title": "Understand Security Capabilities of Information Systems (e.g., memory protection, Trusted Platform Module, ...)",
-          "hash": "aa18bab728b5",
+          "hash": "a90acbb73f29",
           "words": 714,
           "subtopics": [],
           "term_links": [
@@ -3999,7 +3999,7 @@
           "id": "3.5",
           "file": "DOMAIN3 - Security Architecture and Engineering/3.5 Assess and mitigate the vulnerabilities of security architectures, designs and solution elements.md",
           "title": "Assess and mitigate the vulnerabilities of security architectures, designs and solution elements",
-          "hash": "ddcca4c429d8",
+          "hash": "b88ed24d9246",
           "words": 4007,
           "subtopics": [
             {
@@ -4034,7 +4034,7 @@
                 "separation-of-duties"
               ],
               "videos": [],
-              "hash": "db042e48905e",
+              "hash": "bbe9b942e18c",
               "numbered": true
             },
             {
@@ -4057,7 +4057,7 @@
                 "transport-layer-security-tls"
               ],
               "videos": [],
-              "hash": "5f0d8bd3db9b",
+              "hash": "faebc6b370f8",
               "numbered": true
             },
             {
@@ -4078,7 +4078,7 @@
                 "uninterruptible-power-supply"
               ],
               "videos": [],
-              "hash": "1d43eeafae87",
+              "hash": "80f204a36198",
               "numbered": true
             },
             {
@@ -4107,7 +4107,7 @@
                 "sql-injection"
               ],
               "videos": [],
-              "hash": "c39ff6a3f34d",
+              "hash": "98c31de28a4d",
               "numbered": true
             },
             {
@@ -4147,7 +4147,7 @@
                 "wired-equivalent-privacy-wep"
               ],
               "videos": [],
-              "hash": "731a45f0a432",
+              "hash": "8f84631a6130",
               "numbered": true
             },
             {
@@ -4180,7 +4180,7 @@
                 "vulnerability-scanning"
               ],
               "videos": [],
-              "hash": "3ed2aca8bab1",
+              "hash": "32d00b8cdbc7",
               "numbered": true
             },
             {
@@ -4211,7 +4211,7 @@
                 "virtual-machine-vm"
               ],
               "videos": [],
-              "hash": "02d44669473b",
+              "hash": "2a32188a8dd7",
               "numbered": true
             },
             {
@@ -4240,7 +4240,7 @@
                 "spoofing"
               ],
               "videos": [],
-              "hash": "2127e47b171e",
+              "hash": "85228db276a2",
               "numbered": true
             },
             {
@@ -4266,7 +4266,7 @@
                 "router"
               ],
               "videos": [],
-              "hash": "6b0ef4a37fd1",
+              "hash": "e0e3fe8ad172",
               "numbered": true
             },
             {
@@ -4300,7 +4300,7 @@
                 "resource-exhaustion"
               ],
               "videos": [],
-              "hash": "7754fe828f57",
+              "hash": "6ea5a907680a",
               "numbered": true
             },
             {
@@ -4321,7 +4321,7 @@
                 "supply-chain"
               ],
               "videos": [],
-              "hash": "ec9ec42c3b54",
+              "hash": "d843fe7552bf",
               "numbered": true
             },
             {
@@ -4342,7 +4342,7 @@
                 "artificial-intelligence"
               ],
               "videos": [],
-              "hash": "86940e6cd296",
+              "hash": "723644371831",
               "numbered": true
             },
             {
@@ -4363,7 +4363,7 @@
                 "tamper"
               ],
               "videos": [],
-              "hash": "020b02047f2d",
+              "hash": "c4306acb455d",
               "numbered": true
             },
             {
@@ -4393,7 +4393,7 @@
                 "virtualization"
               ],
               "videos": [],
-              "hash": "69d75f351b8a",
+              "hash": "e85402eb303c",
               "numbered": true
             },
             {
@@ -4412,7 +4412,7 @@
                 "software-bill-of-materials"
               ],
               "videos": [],
-              "hash": "0a1dd9b4f29a",
+              "hash": "9a70f297616d",
               "numbered": true
             },
             {
@@ -4433,7 +4433,7 @@
                 "autonomous-system"
               ],
               "videos": [],
-              "hash": "5d5b1c3600cb",
+              "hash": "94ebec4df33f",
               "numbered": true
             },
             {
@@ -4459,7 +4459,7 @@
                 "symmetric-key"
               ],
               "videos": [],
-              "hash": "97e10656db38",
+              "hash": "cfc0f3c5ec7d",
               "numbered": true
             }
           ],
@@ -4551,7 +4551,7 @@
           "id": "3.6",
           "file": "DOMAIN3 - Security Architecture and Engineering/3.6 Select and determine cryptographic solutions.md",
           "title": "Select and determine cryptographic solutions",
-          "hash": "d89e6888de83",
+          "hash": "fa4f3a667f6f",
           "words": 2631,
           "subtopics": [
             {
@@ -4639,7 +4639,7 @@
                 "trusted-platform-module-tpm"
               ],
               "videos": [],
-              "hash": "6279ed7dba3a",
+              "hash": "0cc77f2040ac",
               "numbered": true
             },
             {
@@ -4723,7 +4723,7 @@
                 "transport-layer-security-tls"
               ],
               "videos": [],
-              "hash": "00add3cfc5f7",
+              "hash": "8b516bebcfd5",
               "numbered": true
             },
             {
@@ -4754,7 +4754,7 @@
                 "chain-of-trust"
               ],
               "videos": [],
-              "hash": "5bbda38718cc",
+              "hash": "764d1d00c323",
               "numbered": true
             },
             {
@@ -4788,7 +4788,7 @@
                 "split-knowledge"
               ],
               "videos": [],
-              "hash": "2038e1e661d0",
+              "hash": "68fa12373c9a",
               "numbered": true
             },
             {
@@ -4816,7 +4816,7 @@
                 "code-signing"
               ],
               "videos": [],
-              "hash": "ee3e8796ad7b",
+              "hash": "048ad22a2842",
               "numbered": true
             }
           ],
@@ -4883,7 +4883,7 @@
           "id": "3.7",
           "file": "DOMAIN3 - Security Architecture and Engineering/3.7 Understand methods of cryptanalytic attacks.md",
           "title": "Understand methods of cryptanalytic attacks",
-          "hash": "3fcee21081cb",
+          "hash": "7d75705e4204",
           "words": 1839,
           "subtopics": [
             {
@@ -4911,7 +4911,7 @@
                 "triple-des"
               ],
               "videos": [],
-              "hash": "d9ab98d5760f",
+              "hash": "9d07494c753e",
               "numbered": true
             },
             {
@@ -4930,7 +4930,7 @@
                 "cipher"
               ],
               "videos": [],
-              "hash": "42104fcc989d",
+              "hash": "d01090b1fd51",
               "numbered": true
             },
             {
@@ -4951,7 +4951,7 @@
                 "cryptanalysis"
               ],
               "videos": [],
-              "hash": "8a336ed6f16e",
+              "hash": "a8d1a40e4950",
               "numbered": true
             },
             {
@@ -4967,7 +4967,7 @@
               ],
               "term_links": [],
               "videos": [],
-              "hash": "b3865809d230",
+              "hash": "5e12ee13d2bc",
               "numbered": true
             },
             {
@@ -4986,7 +4986,7 @@
                 "decryption"
               ],
               "videos": [],
-              "hash": "cd7702534019",
+              "hash": "8c303e812e10",
               "numbered": true
             },
             {
@@ -5006,7 +5006,7 @@
                 "patching"
               ],
               "videos": [],
-              "hash": "e975b1cb550b",
+              "hash": "6b63731fee82",
               "numbered": true
             },
             {
@@ -5026,7 +5026,7 @@
                 "tamper"
               ],
               "videos": [],
-              "hash": "706537d43c7c",
+              "hash": "3498761156d4",
               "numbered": true
             },
             {
@@ -5042,7 +5042,7 @@
               ],
               "term_links": [],
               "videos": [],
-              "hash": "3374e2586a89",
+              "hash": "31d7b6baa94c",
               "numbered": true
             },
             {
@@ -5058,7 +5058,7 @@
               ],
               "term_links": [],
               "videos": [],
-              "hash": "48a5ed7c0076",
+              "hash": "fcc621c8726b",
               "numbered": true
             },
             {
@@ -5079,7 +5079,7 @@
                 "transport-layer-security-tls"
               ],
               "videos": [],
-              "hash": "ce7ee8680e97",
+              "hash": "07ff4c2d7038",
               "numbered": true
             },
             {
@@ -5101,7 +5101,7 @@
                 "pass-the-hash-pth"
               ],
               "videos": [],
-              "hash": "009e1bc9977f",
+              "hash": "574b6833935a",
               "numbered": true
             },
             {
@@ -5128,7 +5128,7 @@
                 "domain-controller"
               ],
               "videos": [],
-              "hash": "68750db1a483",
+              "hash": "597aca1ed5c3",
               "numbered": true
             },
             {
@@ -5153,7 +5153,7 @@
                 "symmetric-key"
               ],
               "videos": [],
-              "hash": "32e07e37ed62",
+              "hash": "9d4f6389beb9",
               "numbered": true
             },
             {
@@ -5176,7 +5176,7 @@
                 "zero-day"
               ],
               "videos": [],
-              "hash": "065ae6b270a0",
+              "hash": "0fb1463e73d9",
               "numbered": true
             },
             {
@@ -5204,7 +5204,7 @@
                 "reconnaissance"
               ],
               "videos": [],
-              "hash": "08a0144e29fb",
+              "hash": "574ad6ef1cd4",
               "numbered": true
             }
           ],
@@ -5255,7 +5255,7 @@
           "id": "3.8",
           "file": "DOMAIN3 - Security Architecture and Engineering/3.8 Apply security principles to site and facility design.md",
           "title": "Apply security principles to site and facility design",
-          "hash": "cdfe597d10d5",
+          "hash": "1ec5d0f7a0fd",
           "words": 467,
           "subtopics": [],
           "term_links": [
@@ -5270,7 +5270,7 @@
           "id": "3.9",
           "file": "DOMAIN3 - Security Architecture and Engineering/3.9 Design site and facility security controls.md",
           "title": "Design site and facility security controls",
-          "hash": "db381f82ebc5",
+          "hash": "0a7427b1b404",
           "words": 1453,
           "subtopics": [
             {
@@ -5287,7 +5287,7 @@
               ],
               "term_links": [],
               "videos": [],
-              "hash": "5fe42a96ba37",
+              "hash": "5546a935473b",
               "numbered": true
             },
             {
@@ -5314,7 +5314,7 @@
                 "uninterruptible-power-supply"
               ],
               "videos": [],
-              "hash": "5817bfc383d2",
+              "hash": "3b167e9d7ed4",
               "numbered": true
             },
             {
@@ -5332,7 +5332,7 @@
               ],
               "term_links": [],
               "videos": [],
-              "hash": "97796e30cfa8",
+              "hash": "afe9e8fbf11d",
               "numbered": true
             },
             {
@@ -5353,7 +5353,7 @@
                 "chain-of-custody"
               ],
               "videos": [],
-              "hash": "17768a41938d",
+              "hash": "422efa4e30bb",
               "numbered": true
             },
             {
@@ -5375,7 +5375,7 @@
               ],
               "term_links": [],
               "videos": [],
-              "hash": "dfbd0c6ac350",
+              "hash": "157e65608af6",
               "numbered": true
             },
             {
@@ -5395,7 +5395,7 @@
               ],
               "term_links": [],
               "videos": [],
-              "hash": "37bf58c37e3a",
+              "hash": "bca63c825cf7",
               "numbered": true
             },
             {
@@ -5414,7 +5414,7 @@
                 "disaster-recovery-plan"
               ],
               "videos": [],
-              "hash": "688150839595",
+              "hash": "f29a7e5d0553",
               "numbered": true
             },
             {
@@ -5447,7 +5447,7 @@
               ],
               "term_links": [],
               "videos": [],
-              "hash": "7b1b03a5986e",
+              "hash": "1638188f53a2",
               "numbered": true
             },
             {
@@ -5480,7 +5480,7 @@
                 "electromagnetic-interference"
               ],
               "videos": [],
-              "hash": "161b8738f3aa",
+              "hash": "3c3f5ec91c64",
               "numbered": true
             }
           ],
@@ -5500,7 +5500,7 @@
           "id": "3.10",
           "file": "DOMAIN3 - Security Architecture and Engineering/3.10 Manage the information system lifecycle.md",
           "title": "Manage the information system lifecycle",
-          "hash": "25012c4f6665",
+          "hash": "2dcc91e933c8",
           "words": 855,
           "subtopics": [
             {
@@ -5514,7 +5514,7 @@
               "key_terms": [],
               "term_links": [],
               "videos": [],
-              "hash": "6f2d0a3ee57a",
+              "hash": "dcdef2c6b3e3",
               "numbered": true
             },
             {
@@ -5533,7 +5533,7 @@
                 "resilience"
               ],
               "videos": [],
-              "hash": "271aa7a0ad48",
+              "hash": "cf055d699d6e",
               "numbered": true
             },
             {
@@ -5549,7 +5549,7 @@
               ],
               "term_links": [],
               "videos": [],
-              "hash": "5c7008130a5d",
+              "hash": "cef854654ebc",
               "numbered": true
             },
             {
@@ -5565,7 +5565,7 @@
                 "separation-of-duties"
               ],
               "videos": [],
-              "hash": "7dfab13a6c04",
+              "hash": "97ee79807a00",
               "numbered": true
             },
             {
@@ -5579,7 +5579,7 @@
               "key_terms": [],
               "term_links": [],
               "videos": [],
-              "hash": "98bbc7db23b3",
+              "hash": "2e4b97af9fe0",
               "numbered": true
             },
             {
@@ -5598,7 +5598,7 @@
               ],
               "term_links": [],
               "videos": [],
-              "hash": "3f1114659edf",
+              "hash": "d888d641d019",
               "numbered": true
             },
             {
@@ -5614,7 +5614,7 @@
                 "penetration-test"
               ],
               "videos": [],
-              "hash": "8d5ee5c6d915",
+              "hash": "ea94abf301bc",
               "numbered": true
             },
             {
@@ -5632,7 +5632,7 @@
                 "authorization-to-operate-ato"
               ],
               "videos": [],
-              "hash": "cfc277d834c0",
+              "hash": "0c012b901e52",
               "numbered": true
             },
             {
@@ -5648,7 +5648,7 @@
                 "incident-handling"
               ],
               "videos": [],
-              "hash": "a9ebccb278bd",
+              "hash": "fd3daf1b00a1",
               "numbered": true
             },
             {
@@ -5667,7 +5667,7 @@
                 "domain-name-system-dns"
               ],
               "videos": [],
-              "hash": "54ecbcfcb02a",
+              "hash": "c38840e50d79",
               "numbered": true
             }
           ],
@@ -5693,7 +5693,7 @@
           "type": "deep_dive",
           "file": "DOMAIN3 - Security Architecture and Engineering/3.D.1 System Design Basics.md",
           "title": "System Design Basics",
-          "hash": "3e058cf813c1",
+          "hash": "a2dc3ff08155",
           "words": 1260,
           "term_links": [
             "decode",
@@ -5711,7 +5711,7 @@
           "type": "deep_dive",
           "file": "DOMAIN3 - Security Architecture and Engineering/3.D.2 Understanding How Common IoT Sensors Work.md",
           "title": "Understanding How Common IoT Sensors Work",
-          "hash": "bef6111cc86f",
+          "hash": "4e38b6564a35",
           "words": 858,
           "term_links": [
             "internet-of-things-iot"
@@ -5722,8 +5722,8 @@
           "type": "deep_dive",
           "file": "DOMAIN3 - Security Architecture and Engineering/3.D.3 IP Surveillance Cameras — Technical Overview.md",
           "title": "IP Surveillance Cameras — Technical Overview",
-          "hash": "b93fbb694452",
-          "words": 1085,
+          "hash": "070d3fc1d7df",
+          "words": 1082,
           "term_links": [
             "access-control",
             "access-point-ap",
@@ -5748,7 +5748,7 @@
           "type": "lab",
           "file": "DOMAIN3 - Security Architecture and Engineering/3.L.1 Windows CLI for Security Beginners.md",
           "title": "Windows CLI for Security Beginners",
-          "hash": "bff98a235a5c",
+          "hash": "a422c4c51e6a",
           "words": 1443,
           "term_links": [
             "address-resolution-protocol-arp",
@@ -5993,7 +5993,7 @@
           "id": "4.1",
           "file": "DOMAIN4 - Communication and Network Security/4.1 Apply secure design principles in network architectures.md",
           "title": "Apply secure design principles in network architectures",
-          "hash": "a8d6cc0b278c",
+          "hash": "d90581ec3978",
           "words": 7608,
           "subtopics": [
             {
@@ -6130,7 +6130,7 @@
                 "wiretapping"
               ],
               "videos": [],
-              "hash": "be549e428b71",
+              "hash": "4cdf86a70022",
               "numbered": true
             },
             {
@@ -6200,7 +6200,7 @@
                 "unicast"
               ],
               "videos": [],
-              "hash": "b8263522fa66",
+              "hash": "1f73c8e6fb42",
               "numbered": true
             },
             {
@@ -6287,7 +6287,7 @@
                 "web-server"
               ],
               "videos": [],
-              "hash": "f06c29e3b21e",
+              "hash": "1bef6d1ad856",
               "numbered": true
             },
             {
@@ -6317,7 +6317,7 @@
                 "trunking"
               ],
               "videos": [],
-              "hash": "b6cdde1915af",
+              "hash": "e1c2fddf4566",
               "numbered": true
             },
             {
@@ -6355,7 +6355,7 @@
                 "vishing"
               ],
               "videos": [],
-              "hash": "b677da6f44b8",
+              "hash": "d90595dea06d",
               "numbered": true
             },
             {
@@ -6394,7 +6394,7 @@
                 "topology"
               ],
               "videos": [],
-              "hash": "a253d4ec6543",
+              "hash": "9f21b616f973",
               "numbered": true
             },
             {
@@ -6424,7 +6424,7 @@
               ],
               "term_links": [],
               "videos": [],
-              "hash": "4490f67fc728",
+              "hash": "0d9f42d36c49",
               "numbered": true
             },
             {
@@ -6449,7 +6449,7 @@
                 "virtual-machine-vm"
               ],
               "videos": [],
-              "hash": "11ee201e0320",
+              "hash": "dbdc00e52198",
               "numbered": true
             },
             {
@@ -6473,7 +6473,7 @@
                 "physical-security"
               ],
               "videos": [],
-              "hash": "8cb8e310d852",
+              "hash": "0a371eccc921",
               "numbered": true
             },
             {
@@ -6495,7 +6495,7 @@
               ],
               "term_links": [],
               "videos": [],
-              "hash": "53e2f6d7ad42",
+              "hash": "bf21b3d7abae",
               "numbered": true
             },
             {
@@ -6528,7 +6528,7 @@
                 "zero-trust"
               ],
               "videos": [],
-              "hash": "2862fdf07c2d",
+              "hash": "c974b53eff86",
               "numbered": true
             },
             {
@@ -6556,7 +6556,7 @@
                 "service-level-agreement-sla"
               ],
               "videos": [],
-              "hash": "ac199bf9e7bc",
+              "hash": "ecdb95ed60a7",
               "numbered": true
             },
             {
@@ -6634,7 +6634,7 @@
                 "wired-equivalent-privacy-wep"
               ],
               "videos": [],
-              "hash": "56100da7473f",
+              "hash": "5b5bbc25da6f",
               "numbered": true
             },
             {
@@ -6658,7 +6658,7 @@
                 "short-message-service-sms"
               ],
               "videos": [],
-              "hash": "d6635472f114",
+              "hash": "a82427a30c13",
               "numbered": true
             },
             {
@@ -6682,7 +6682,7 @@
                 "high-availability"
               ],
               "videos": [],
-              "hash": "854007a96254",
+              "hash": "4ec370083467",
               "numbered": true
             },
             {
@@ -6719,7 +6719,7 @@
                 "virtualization"
               ],
               "videos": [],
-              "hash": "04918c1969b1",
+              "hash": "64f1d712d2ff",
               "numbered": true
             },
             {
@@ -6749,7 +6749,7 @@
                 "public-cloud"
               ],
               "videos": [],
-              "hash": "34f55a1920e1",
+              "hash": "f56a98ecca44",
               "numbered": true
             },
             {
@@ -6780,7 +6780,7 @@
                 "packet-capture-pcap"
               ],
               "videos": [],
-              "hash": "b5c3583d3ec2",
+              "hash": "aeac39c3332c",
               "numbered": true
             },
             {
@@ -6805,7 +6805,7 @@
                 "strong-authentication"
               ],
               "videos": [],
-              "hash": "fa3c5e501fc5",
+              "hash": "998e02665bcc",
               "numbered": true
             }
           ],
@@ -6977,7 +6977,7 @@
           "id": "4.2",
           "file": "DOMAIN4 - Communication and Network Security/4.2 Secure Network Component.md",
           "title": "Secure Network Component",
-          "hash": "4827cc4c6455",
+          "hash": "a74e1db5f16b",
           "words": 1816,
           "subtopics": [
             {
@@ -7061,7 +7061,7 @@
                 "web-server"
               ],
               "videos": [],
-              "hash": "89657bf03b56",
+              "hash": "d46e71f9d070",
               "numbered": true
             },
             {
@@ -7100,7 +7100,7 @@
                 "wiretapping"
               ],
               "videos": [],
-              "hash": "cfea821808e7",
+              "hash": "2bb3f8e32e1b",
               "numbered": true
             },
             {
@@ -7141,7 +7141,7 @@
                 "virtual-machine-vm"
               ],
               "videos": [],
-              "hash": "67b5404100d1",
+              "hash": "ce17178f482c",
               "numbered": true
             },
             {
@@ -7187,7 +7187,7 @@
                 "ransomware"
               ],
               "videos": [],
-              "hash": "40e03943c94b",
+              "hash": "97a26e422f0f",
               "numbered": true
             }
           ],
@@ -7244,7 +7244,7 @@
           "id": "4.3",
           "file": "DOMAIN4 - Communication and Network Security/4.3 Implement secure communication channels according to design.md",
           "title": "Implement secure communication channels according to design",
-          "hash": "c6da11644544",
+          "hash": "917e77182be5",
           "words": 1435,
           "subtopics": [
             {
@@ -7291,7 +7291,7 @@
                 "vishing"
               ],
               "videos": [],
-              "hash": "fc7e28c4e578",
+              "hash": "46511561ffdc",
               "numbered": true
             },
             {
@@ -7353,7 +7353,7 @@
                 "zero-trust-network-access-ztna"
               ],
               "videos": [],
-              "hash": "5b0dacd91450",
+              "hash": "c4c49aa500c6",
               "numbered": true
             },
             {
@@ -7383,7 +7383,7 @@
                 "resilience"
               ],
               "videos": [],
-              "hash": "0acf30581dff",
+              "hash": "31a525df3fce",
               "numbered": true
             },
             {
@@ -7416,7 +7416,7 @@
                 "service-level-agreement-sla"
               ],
               "videos": [],
-              "hash": "e21a09520355",
+              "hash": "c4404d686e70",
               "numbered": true
             }
           ],
@@ -7477,7 +7477,7 @@
           "type": "deep_dive",
           "file": "DOMAIN4 - Communication and Network Security/4.D.1 IPv4 Addressing and Subnetting.md",
           "title": "IPv4 Addressing and Subnetting",
-          "hash": "6903ffdbf1bd",
+          "hash": "c1608849df6f",
           "words": 478,
           "term_links": [
             "broadcast",
@@ -7494,7 +7494,7 @@
           "type": "deep_dive",
           "file": "DOMAIN4 - Communication and Network Security/4.D.2 DNS.md",
           "title": "DNS",
-          "hash": "8d818800ca82",
+          "hash": "7324882c8d47",
           "words": 588,
           "term_links": [
             "application-layer",
@@ -7517,7 +7517,7 @@
           "type": "lab",
           "file": "DOMAIN4 - Communication and Network Security/4.L.1 First Steps with Wireshark.md",
           "title": "First Steps with Wireshark",
-          "hash": "698f44b0c669",
+          "hash": "a27de67bd3af",
           "words": 855,
           "term_links": [
             "address-resolution-protocol-arp",
@@ -7555,7 +7555,7 @@
           "type": "lab",
           "file": "DOMAIN4 - Communication and Network Security/4.L.2 Understanding NetFlow, SNMP, and Syslog.md",
           "title": "Understanding NetFlow, SNMP, and Syslog",
-          "hash": "f50510c79254",
+          "hash": "60cda3665354",
           "words": 805,
           "term_links": [
             "anomaly-detection",
@@ -7584,7 +7584,7 @@
           "type": "lab",
           "file": "DOMAIN4 - Communication and Network Security/4.L.3 Locking Down RDP - Expert-Level Setup, Ports, Authentication & Monitoring.md",
           "title": "Locking Down RDP - Expert-Level Setup, Ports, Authentication & Monitoring",
-          "hash": "90c923d49d7a",
+          "hash": "ccccf04f3650",
           "words": 711,
           "term_links": [
             "active-directory",
@@ -7820,7 +7820,7 @@
           "id": "5.1",
           "file": "DOMAIN5 - Identity and Access Management (IAM)/5.1 Manage Physical and logical access to assets.md",
           "title": "Manage Physical and logical access to assets",
-          "hash": "d45b5c759c51",
+          "hash": "5f6c54506f8a",
           "words": 5946,
           "subtopics": [
             {
@@ -7908,7 +7908,7 @@
                 "web-server"
               ],
               "videos": [],
-              "hash": "e40dd1aca42f",
+              "hash": "ec75490bde16",
               "numbered": true
             },
             {
@@ -8141,7 +8141,7 @@
           "id": "5.2",
           "file": "DOMAIN5 - Identity and Access Management (IAM)/5.2 Design identification and authentication strategy (e.g. people, devices and services).md",
           "title": "Design identification and authentication strategy (e.g. people, devices and services)",
-          "hash": "26d6474accde",
+          "hash": "eacab7750535",
           "words": 10972,
           "subtopics": [
             {
@@ -8192,7 +8192,7 @@
                 "unauthorized-access"
               ],
               "videos": [],
-              "hash": "8b703679da40",
+              "hash": "b2d6965135ea",
               "numbered": true
             },
             {
@@ -8259,7 +8259,7 @@
                 "two-factor-authentication"
               ],
               "videos": [],
-              "hash": "30b73af40761",
+              "hash": "e82f65b6e62d",
               "numbered": true
             },
             {
@@ -8292,7 +8292,7 @@
                 "virtual-private-network-vpn"
               ],
               "videos": [],
-              "hash": "59b2f85f458e",
+              "hash": "64c80ccc80ac",
               "numbered": true
             },
             {
@@ -8317,7 +8317,7 @@
                 "provisioning"
               ],
               "videos": [],
-              "hash": "5b0d560b9a4b",
+              "hash": "42d393900c53",
               "numbered": true
             },
             {
@@ -8340,7 +8340,7 @@
                 "relying-party"
               ],
               "videos": [],
-              "hash": "8140994cd379",
+              "hash": "78362f4fabdc",
               "numbered": true
             },
             {
@@ -8369,7 +8369,7 @@
                 "synchronization"
               ],
               "videos": [],
-              "hash": "6462a2162178",
+              "hash": "e367fc721c0d",
               "numbered": true
             },
             {
@@ -8408,7 +8408,7 @@
                 "redundancy"
               ],
               "videos": [],
-              "hash": "638984c4db54",
+              "hash": "34e3cf6bff49",
               "numbered": true
             },
             {
@@ -8434,7 +8434,7 @@
                 "risk-management"
               ],
               "videos": [],
-              "hash": "7c88e1110161",
+              "hash": "e06e0ac4aa67",
               "numbered": true
             },
             {
@@ -8532,7 +8532,7 @@
           "id": "5.3",
           "file": "DOMAIN5 - Identity and Access Management (IAM)/5.3 Federated identity with a third-party service.md",
           "title": "Federated identity with a third-party service",
-          "hash": "ecb12bfa158f",
+          "hash": "16f881f1681c",
           "words": 1104,
           "subtopics": [
             {
@@ -8627,7 +8627,7 @@
                 "synchronization"
               ],
               "videos": [],
-              "hash": "239b985e37e4",
+              "hash": "0da9483636d5",
               "numbered": true
             }
           ],
@@ -8655,7 +8655,7 @@
           "id": "5.4",
           "file": "DOMAIN5 - Identity and Access Management (IAM)/5.4 Implement and manage authorization mechanisms.md",
           "title": "Implement and manage authorization mechanisms",
-          "hash": "456ead2f88ab",
+          "hash": "e1b258db3108",
           "words": 1369,
           "subtopics": [
             {
@@ -8816,7 +8816,7 @@
                 "zero-trust"
               ],
               "videos": [],
-              "hash": "f8738dd1d66a",
+              "hash": "d79d299b4eb9",
               "numbered": true
             }
           ],
@@ -8843,7 +8843,7 @@
           "id": "5.5",
           "file": "DOMAIN5 - Identity and Access Management (IAM)/5.5 Manage the identity and access provisioning lifecycle.md",
           "title": "Manage the identity and access provisioning lifecycle",
-          "hash": "4d8d95cf34ac",
+          "hash": "8939fbaf8b50",
           "words": 1677,
           "subtopics": [
             {
@@ -8976,7 +8976,7 @@
               ],
               "term_links": [],
               "videos": [],
-              "hash": "75295bd850b3",
+              "hash": "976c4ded8c4e",
               "numbered": true
             }
           ],
@@ -8999,7 +8999,7 @@
           "id": "5.6",
           "file": "DOMAIN5 - Identity and Access Management (IAM)/5.6 Implement authentication and authorization systems.md",
           "title": "Implement authentication and authorization systems",
-          "hash": "6c79a92b4abc",
+          "hash": "8a67fd367b50",
           "words": 1399,
           "subtopics": [],
           "term_links": [
@@ -9035,7 +9035,7 @@
           "type": "deep_dive",
           "file": "DOMAIN5 - Identity and Access Management (IAM)/5.D.1 FIDO and FIDO2 - Revolutionizing Authentication.md",
           "title": "FIDO and FIDO2 - Revolutionizing Authentication",
-          "hash": "2d487221729d",
+          "hash": "b511a4f10e20",
           "words": 926,
           "term_links": [
             "application-programming-interface-api",
@@ -9065,7 +9065,7 @@
           "type": "lab",
           "file": "DOMAIN5 - Identity and Access Management (IAM)/5.L.1 Hunt the Forgotten Accounts.md",
           "title": "Hunt the Forgotten Accounts",
-          "hash": "6dacbafe40d7",
+          "hash": "d474fb31dbe3",
           "words": 815,
           "term_links": [
             "auditing",
@@ -9217,7 +9217,7 @@
           "id": "6.1",
           "file": "DOMAIN6 - Security Assessment and Testing/6.1 Design and validate assessment, test, and audit strategy.md",
           "title": "Design and validate assessment, test, and audit strategy",
-          "hash": "408710290b3f",
+          "hash": "3bf3e38e56d3",
           "words": 1795,
           "subtopics": [
             {
@@ -9335,7 +9335,7 @@
                 "synchronization"
               ],
               "videos": [],
-              "hash": "6db98ff7c3f0",
+              "hash": "efb013250986",
               "numbered": true
             }
           ],
@@ -9362,7 +9362,7 @@
           "id": "6.2",
           "file": "DOMAIN6 - Security Assessment and Testing/6.2 Conduct security controls testing.md",
           "title": "Conduct security controls testing",
-          "hash": "128590a70517",
+          "hash": "95850afc3888",
           "words": 2768,
           "subtopics": [
             {
@@ -9629,7 +9629,7 @@
                 "purple-team"
               ],
               "videos": [],
-              "hash": "b448d4e3b3d3",
+              "hash": "401f06d431c1",
               "numbered": true
             }
           ],
@@ -9677,7 +9677,7 @@
           "id": "6.3",
           "file": "DOMAIN6 - Security Assessment and Testing/6.3 Collect security process data (e.g., technical and administrative).md",
           "title": "Collect security process data (e.g., technical and administrative)",
-          "hash": "33b04b025f21",
+          "hash": "f26c3f951126",
           "words": 1839,
           "subtopics": [
             {
@@ -9823,7 +9823,7 @@
                 "recovery-time-objective"
               ],
               "videos": [],
-              "hash": "6820381690c6",
+              "hash": "ec049b10bc71",
               "numbered": true
             }
           ],
@@ -9855,7 +9855,7 @@
           "id": "6.4",
           "file": "DOMAIN6 - Security Assessment and Testing/6.4 Analyze test output and generate report.md",
           "title": "Analyze test output and generate report",
-          "hash": "6b32ee991647",
+          "hash": "926b056e5521",
           "words": 1261,
           "subtopics": [
             {
@@ -9942,7 +9942,7 @@
               ],
               "term_links": [],
               "videos": [],
-              "hash": "e370ba023ecc",
+              "hash": "262fb58ecbdf",
               "numbered": true
             }
           ],
@@ -9958,7 +9958,7 @@
           "id": "6.5",
           "file": "DOMAIN6 - Security Assessment and Testing/6.5 Conduct or facilitate security audits.md",
           "title": "Conduct or facilitate security audits",
-          "hash": "d2ff5d8d3f6d",
+          "hash": "b4c7acf81e3a",
           "words": 1497,
           "subtopics": [
             {
@@ -10074,7 +10074,7 @@
                 "software-as-a-service-saas"
               ],
               "videos": [],
-              "hash": "7d516b0bac76",
+              "hash": "08193e299ad1",
               "numbered": true
             }
           ],
@@ -10105,7 +10105,7 @@
           "type": "deep_dive",
           "file": "DOMAIN6 - Security Assessment and Testing/6.D.1 ISO 19011 - The Unsung Hero of InfoSec Audits.md",
           "title": "ISO 19011 - The Unsung Hero of InfoSec Audits",
-          "hash": "ed9796b07341",
+          "hash": "da277cdaa55f",
           "words": 280,
           "term_links": [
             "auditing",
@@ -10120,7 +10120,7 @@
           "type": "deep_dive",
           "file": "DOMAIN6 - Security Assessment and Testing/6.D.2 The Hidden Diary of Hackers - Understanding CVEs.md",
           "title": "The Hidden Diary of Hackers - Understanding CVEs",
-          "hash": "bc5be3bb2022",
+          "hash": "0bb0ad5a166a",
           "words": 474,
           "term_links": [
             "buffer-overflow",
@@ -10250,7 +10250,7 @@
           "id": "7.1",
           "file": "DOMAIN7 - Security Operations/7.1 Understand and comply with investigations.md",
           "title": "Understand and comply with investigations",
-          "hash": "ec84fc5f9a19",
+          "hash": "fdba41b64797",
           "words": 1490,
           "subtopics": [
             {
@@ -10280,7 +10280,7 @@
                 "security-operations"
               ],
               "videos": [],
-              "hash": "f26f71cebda6",
+              "hash": "d5aa59b3d08f",
               "numbered": true
             },
             {
@@ -10320,7 +10320,7 @@
                 "write-blocker"
               ],
               "videos": [],
-              "hash": "ce0358c7af72",
+              "hash": "c94cd8fc6814",
               "numbered": true
             },
             {
@@ -10337,7 +10337,7 @@
               ],
               "term_links": [],
               "videos": [],
-              "hash": "d33428a9d10d",
+              "hash": "7bb4cf3fe150",
               "numbered": true
             },
             {
@@ -10369,7 +10369,7 @@
                 "honeypot"
               ],
               "videos": [],
-              "hash": "42cd1c0989db",
+              "hash": "691622597178",
               "numbered": true
             },
             {
@@ -10401,7 +10401,7 @@
                 "volatile-memory"
               ],
               "videos": [],
-              "hash": "02915aa9b330",
+              "hash": "e1193b1296fa",
               "numbered": true
             },
             {
@@ -10433,7 +10433,7 @@
                 "synchronization"
               ],
               "videos": [],
-              "hash": "26470f4fe866",
+              "hash": "cecefa9aa0f4",
               "numbered": true
             }
           ],
@@ -10466,7 +10466,7 @@
           "id": "7.2",
           "file": "DOMAIN7 - Security Operations/7.2 Conduct logging and monitoring activities.md",
           "title": "Conduct logging and monitoring activities",
-          "hash": "6255e51dab2d",
+          "hash": "7e8e2f55e7c4",
           "words": 2432,
           "subtopics": [
             {
@@ -10495,7 +10495,7 @@
                 "zero-day"
               ],
               "videos": [],
-              "hash": "b8d71d2528da",
+              "hash": "e395d751d882",
               "numbered": true
             },
             {
@@ -10519,7 +10519,7 @@
                 "virtual-private-network-vpn"
               ],
               "videos": [],
-              "hash": "79e09fd1ec39",
+              "hash": "2b924f252273",
               "numbered": true
             },
             {
@@ -10543,7 +10543,7 @@
                 "security-orchestration-automation-and-response-soar"
               ],
               "videos": [],
-              "hash": "87438303b2d8",
+              "hash": "74d7c67f1bab",
               "numbered": true
             },
             {
@@ -10577,7 +10577,7 @@
                 "user-datagram-protocol-udp"
               ],
               "videos": [],
-              "hash": "bfa68eb357e4",
+              "hash": "4e3716b3ef8e",
               "numbered": true
             },
             {
@@ -10608,7 +10608,7 @@
                 "steganography"
               ],
               "videos": [],
-              "hash": "eb3a70fdeb01",
+              "hash": "8fd990730b1c",
               "numbered": true
             },
             {
@@ -10629,7 +10629,7 @@
                 "separation-of-duties"
               ],
               "videos": [],
-              "hash": "75aebaa734ec",
+              "hash": "4fa74da2957d",
               "numbered": true
             },
             {
@@ -10665,7 +10665,7 @@
                 "threat-intelligence"
               ],
               "videos": [],
-              "hash": "8437180520fe",
+              "hash": "f5e88a464a3a",
               "numbered": true
             },
             {
@@ -10688,7 +10688,7 @@
                 "user-and-entity-behavior-analytics-ueba"
               ],
               "videos": [],
-              "hash": "8a5ca27df53c",
+              "hash": "e747eebf4a7d",
               "numbered": true
             }
           ],
@@ -10733,7 +10733,7 @@
           "id": "7.3",
           "file": "DOMAIN7 - Security Operations/7.3 Perform Configuration Management (CM) (e.g., provisioning, baselining, automation).md",
           "title": "Perform Configuration Management (CM) (e.g., provisioning, baselining, automation)",
-          "hash": "1514e37f883b",
+          "hash": "63312a316777",
           "words": 589,
           "subtopics": [],
           "term_links": [
@@ -10750,7 +10750,7 @@
           "id": "7.4",
           "file": "DOMAIN7 - Security Operations/7.4 Apply foundational security operations concepts.md",
           "title": "Apply foundational security operations concepts",
-          "hash": "d75933aa6375",
+          "hash": "4ca397cd3ed2",
           "words": 784,
           "subtopics": [
             {
@@ -10776,7 +10776,7 @@
                 "least-privilege"
               ],
               "videos": [],
-              "hash": "65a3adec3614",
+              "hash": "d0f84a28ad7a",
               "numbered": true
             },
             {
@@ -10801,7 +10801,7 @@
                 "split-knowledge"
               ],
               "videos": [],
-              "hash": "f1626e14a798",
+              "hash": "e80d6ffb0013",
               "numbered": true
             },
             {
@@ -10829,7 +10829,7 @@
                 "multi-factor-authentication"
               ],
               "videos": [],
-              "hash": "6fef14891d2b",
+              "hash": "748a1daaeed5",
               "numbered": true
             },
             {
@@ -10849,7 +10849,7 @@
               ],
               "term_links": [],
               "videos": [],
-              "hash": "8d9822788617",
+              "hash": "4e49f6cd5622",
               "numbered": true
             }
           ],
@@ -10868,7 +10868,7 @@
           "id": "7.5",
           "file": "DOMAIN7 - Security Operations/7.5 Apply resource protection.md",
           "title": "Apply resource protection",
-          "hash": "2550cb7e8f42",
+          "hash": "b12cc061bfb4",
           "words": 767,
           "subtopics": [
             {
@@ -10897,7 +10897,7 @@
                 "data-loss-prevention"
               ],
               "videos": [],
-              "hash": "c59c0f61eaa0",
+              "hash": "ccd28d776cba",
               "numbered": true
             },
             {
@@ -10925,7 +10925,7 @@
                 "sanitization"
               ],
               "videos": [],
-              "hash": "b5d2cbf45d5c",
+              "hash": "5b342be9b2af",
               "numbered": true
             },
             {
@@ -10953,7 +10953,7 @@
                 "virtual-private-network-vpn"
               ],
               "videos": [],
-              "hash": "c02e9de73249",
+              "hash": "501138d944b2",
               "numbered": true
             }
           ],
@@ -10974,7 +10974,7 @@
           "id": "7.6",
           "file": "DOMAIN7 - Security Operations/7.6 Conduct incident management.md",
           "title": "Conduct incident management",
-          "hash": "3b0a16179bcf",
+          "hash": "a9e55e937649",
           "words": 889,
           "subtopics": [
             {
@@ -11011,7 +11011,7 @@
                 "security-information-and-event-management-siem"
               ],
               "videos": [],
-              "hash": "50cad93ba6b0",
+              "hash": "bc8dc592ba35",
               "numbered": true
             },
             {
@@ -11031,7 +11031,7 @@
                 "incident-response-plan"
               ],
               "videos": [],
-              "hash": "8b04070e22d4",
+              "hash": "c68112044d5b",
               "numbered": true
             },
             {
@@ -11056,7 +11056,7 @@
                 "ransomware"
               ],
               "videos": [],
-              "hash": "82f3e4e1eef1",
+              "hash": "1dfbdfa618bb",
               "numbered": true
             },
             {
@@ -11075,7 +11075,7 @@
                 "general-data-protection-regulation-gdpr"
               ],
               "videos": [],
-              "hash": "83cf7c6cbde3",
+              "hash": "59e1a178e0ba",
               "numbered": true
             },
             {
@@ -11099,7 +11099,7 @@
                 "malware"
               ],
               "videos": [],
-              "hash": "d70114dca5f8",
+              "hash": "1b3572c5a8a6",
               "numbered": true
             },
             {
@@ -11120,7 +11120,7 @@
                 "root-cause-analysis"
               ],
               "videos": [],
-              "hash": "2e52db73a54a",
+              "hash": "1e5931b3103d",
               "numbered": true
             },
             {
@@ -11140,7 +11140,7 @@
                 "mean-time-to-respond-mttr"
               ],
               "videos": [],
-              "hash": "b7acf0b1bc8d",
+              "hash": "672addddccf9",
               "numbered": true
             }
           ],
@@ -11169,7 +11169,7 @@
           "id": "7.7",
           "file": "DOMAIN7 - Security Operations/7.7 Operate and maintain detection and preventative measures.md",
           "title": "Operate and maintain detection and preventative measures",
-          "hash": "7bf849598b6c",
+          "hash": "0aedf91defbc",
           "words": 1322,
           "subtopics": [
             {
@@ -11202,7 +11202,7 @@
                 "web-application-firewall-waf"
               ],
               "videos": [],
-              "hash": "832c64d1dfb0",
+              "hash": "d9ee5489a377",
               "numbered": true
             },
             {
@@ -11228,7 +11228,7 @@
                 "intrusion-detection-system-ids"
               ],
               "videos": [],
-              "hash": "566118aaed00",
+              "hash": "3bdc9bf7a049",
               "numbered": true
             },
             {
@@ -11249,7 +11249,7 @@
                 "malware"
               ],
               "videos": [],
-              "hash": "730e4888b174",
+              "hash": "3695970317d9",
               "numbered": true
             },
             {
@@ -11281,7 +11281,7 @@
                 "service-level-agreement-sla"
               ],
               "videos": [],
-              "hash": "66ad7a8d4068",
+              "hash": "4669d5f8cc71",
               "numbered": true
             },
             {
@@ -11307,7 +11307,7 @@
                 "virtual-machine-vm"
               ],
               "videos": [],
-              "hash": "8f5eb2754f4a",
+              "hash": "9bd2db975d5c",
               "numbered": true
             },
             {
@@ -11333,7 +11333,7 @@
                 "honeypot"
               ],
               "videos": [],
-              "hash": "4b3296d635b9",
+              "hash": "9ed4a530ba09",
               "numbered": true
             },
             {
@@ -11381,7 +11381,7 @@
                 "trojan"
               ],
               "videos": [],
-              "hash": "f1bf185759ad",
+              "hash": "b20d9a320cc0",
               "numbered": true
             },
             {
@@ -11408,7 +11408,7 @@
                 "security-orchestration-automation-and-response-soar"
               ],
               "videos": [],
-              "hash": "690c5206a837",
+              "hash": "edab204813f5",
               "numbered": true
             }
           ],
@@ -11468,7 +11468,7 @@
           "id": "7.8",
           "file": "DOMAIN7 - Security Operations/7.8 Implement and support patch and vulnerability management.md",
           "title": "Implement and support patch and vulnerability management",
-          "hash": "afddee3b20c1",
+          "hash": "926aa0bacc28",
           "words": 1402,
           "subtopics": [
             {
@@ -11520,7 +11520,7 @@
                 "zero-day-vulnerabilities"
               ],
               "videos": [],
-              "hash": "9c670df12321",
+              "hash": "5798f919b624",
               "numbered": false
             }
           ],
@@ -11561,7 +11561,7 @@
           "id": "7.9",
           "file": "DOMAIN7 - Security Operations/7.9 Understand and participate in change management processes.md",
           "title": "Understand and participate in change management processes",
-          "hash": "32c0c377d084",
+          "hash": "6f0a23756000",
           "words": 1247,
           "subtopics": [],
           "term_links": [
@@ -11586,7 +11586,7 @@
           "id": "7.10",
           "file": "DOMAIN7 - Security Operations/7.10 Implement Recovery Strategies.md",
           "title": "Implement Recovery Strategies",
-          "hash": "6421d2221efe",
+          "hash": "d3801cd3eb4a",
           "words": 3575,
           "subtopics": [
             {
@@ -11634,7 +11634,7 @@
                 "security-control"
               ],
               "videos": [],
-              "hash": "483f6ceda052",
+              "hash": "c8b8d4763cca",
               "numbered": true
             },
             {
@@ -11665,7 +11665,7 @@
                 "synchronization"
               ],
               "videos": [],
-              "hash": "0af3312de28b",
+              "hash": "1998a916f795",
               "numbered": true
             },
             {
@@ -11697,7 +11697,7 @@
                 "virtual-private-network-vpn"
               ],
               "videos": [],
-              "hash": "c4d1d5f2b9e1",
+              "hash": "63b585935479",
               "numbered": true
             },
             {
@@ -11736,7 +11736,7 @@
                 "uninterruptible-power-supply"
               ],
               "videos": [],
-              "hash": "e4472d5812cb",
+              "hash": "395b02bc6e4e",
               "numbered": true
             }
           ],
@@ -11789,7 +11789,7 @@
           "id": "7.11",
           "file": "DOMAIN7 - Security Operations/7.11 Implement Disaster Recovery (DR) Processes.md",
           "title": "Implement Disaster Recovery (DR) Processes",
-          "hash": "927dac15a4aa",
+          "hash": "ebef6c5ed51b",
           "words": 2060,
           "subtopics": [
             {
@@ -11917,7 +11917,7 @@
                 "tabletop-exercise"
               ],
               "videos": [],
-              "hash": "eaa0e7121316",
+              "hash": "9dd424f7c93e",
               "numbered": true
             },
             {
@@ -11950,7 +11950,7 @@
                 "redundancy"
               ],
               "videos": [],
-              "hash": "76f99d6ade16",
+              "hash": "16c856d1d11b",
               "numbered": true
             }
           ],
@@ -11981,7 +11981,7 @@
           "id": "7.12",
           "file": "DOMAIN7 - Security Operations/7.12 Test Disaster Recovery Plan (DRP).md",
           "title": "Test Disaster Recovery Plan (DRP)",
-          "hash": "cf23e833dd11",
+          "hash": "f2797aa9c92b",
           "words": 3126,
           "subtopics": [
             {
@@ -12011,7 +12011,7 @@
                 "tabletop-exercise"
               ],
               "videos": [],
-              "hash": "173b03802d2f",
+              "hash": "fc09351e2e70",
               "numbered": true
             },
             {
@@ -12028,7 +12028,7 @@
               ],
               "term_links": [],
               "videos": [],
-              "hash": "9cbf1556d9ad",
+              "hash": "ec2a7445effd",
               "numbered": true
             },
             {
@@ -12044,7 +12044,7 @@
               ],
               "term_links": [],
               "videos": [],
-              "hash": "0e8ea16e22a7",
+              "hash": "3cb28a8828c1",
               "numbered": true
             },
             {
@@ -12065,7 +12065,7 @@
                 "security-control"
               ],
               "videos": [],
-              "hash": "0dc65d3c38d2",
+              "hash": "01989242d122",
               "numbered": true
             },
             {
@@ -12084,7 +12084,7 @@
                 "resilience"
               ],
               "videos": [],
-              "hash": "53e01bab7230",
+              "hash": "446a09f19649",
               "numbered": true
             },
             {
@@ -12102,7 +12102,7 @@
               ],
               "term_links": [],
               "videos": [],
-              "hash": "3c8398dce4c0",
+              "hash": "76c7962b2385",
               "numbered": true
             }
           ],
@@ -12126,7 +12126,7 @@
           "id": "7.13",
           "file": "DOMAIN7 - Security Operations/7.13 Participate in Business Continuity Planning and exercises.md",
           "title": "Participate in Business Continuity Planning and exercises",
-          "hash": "90e6311f0402",
+          "hash": "ca7e8b92b28f",
           "words": 434,
           "subtopics": [
             {
@@ -12165,7 +12165,7 @@
                 "ransomware"
               ],
               "videos": [],
-              "hash": "d32204e86144",
+              "hash": "f1efed0abb08",
               "numbered": false
             }
           ],
@@ -12184,7 +12184,7 @@
           "id": "7.14",
           "file": "DOMAIN7 - Security Operations/7.14 Implement and manage physical security.md",
           "title": "Implement and manage physical security",
-          "hash": "d18d6afad447",
+          "hash": "908983dd022a",
           "words": 543,
           "subtopics": [
             {
@@ -12214,7 +12214,7 @@
                 "intrusion-detection"
               ],
               "videos": [],
-              "hash": "66f5701692fc",
+              "hash": "8727e716b93c",
               "numbered": true
             },
             {
@@ -12251,7 +12251,7 @@
                 "personal-identification-number-pin"
               ],
               "videos": [],
-              "hash": "54a2bedfa420",
+              "hash": "572d35e2cd7c",
               "numbered": true
             }
           ],
@@ -12270,7 +12270,7 @@
           "id": "7.15",
           "file": "DOMAIN7 - Security Operations/7.15 Address personnel safety and security concerns.md",
           "title": "Address personnel safety and security concerns",
-          "hash": "96fe2c4cd8da",
+          "hash": "7cb352426067",
           "words": 667,
           "subtopics": [
             {
@@ -12292,7 +12292,7 @@
                 "virtual-private-network-vpn"
               ],
               "videos": [],
-              "hash": "1df808029d4a",
+              "hash": "aec1c2d49077",
               "numbered": true
             },
             {
@@ -12331,7 +12331,7 @@
                 "vishing"
               ],
               "videos": [],
-              "hash": "e3d67b7cd5c3",
+              "hash": "611b2501e6f3",
               "numbered": true
             },
             {
@@ -12355,7 +12355,7 @@
               ],
               "term_links": [],
               "videos": [],
-              "hash": "4c181d5ebb2d",
+              "hash": "ced991cf482b",
               "numbered": true
             },
             {
@@ -12377,7 +12377,7 @@
                 "personal-identification-number-pin"
               ],
               "videos": [],
-              "hash": "5d527151a8ea",
+              "hash": "a900921097d0",
               "numbered": true
             }
           ],
@@ -12406,7 +12406,7 @@
           "type": "deep_dive",
           "file": "DOMAIN7 - Security Operations/7.D.1 Incident Response Models.md",
           "title": "Incident Response Models",
-          "hash": "2e2eacf61ba9",
+          "hash": "d3aab0c832b3",
           "words": 259,
           "term_links": [
             "artificial-intelligence",
@@ -12571,7 +12571,7 @@
           "id": "8.1",
           "file": "DOMAIN8 - Software Development Security/8.1 Understand and integrate security in the Software Development Life Cycle (SDLC).md",
           "title": "Understand and integrate security in the Software Development Life Cycle (SDLC)",
-          "hash": "294f41ec801a",
+          "hash": "2411c6cadb05",
           "words": 2975,
           "subtopics": [
             {
@@ -12635,7 +12635,7 @@
                 "threat-modeling"
               ],
               "videos": [],
-              "hash": "d7ac610a6340",
+              "hash": "6a45600d90d3",
               "numbered": true
             },
             {
@@ -12675,7 +12675,7 @@
                 "threat-assessment"
               ],
               "videos": [],
-              "hash": "d233d681ad81",
+              "hash": "9027e12a8edb",
               "numbered": true
             },
             {
@@ -12704,7 +12704,7 @@
                 "web-application-firewall-waf"
               ],
               "videos": [],
-              "hash": "6c75dc2f673f",
+              "hash": "935a9c8c49c6",
               "numbered": true
             },
             {
@@ -12732,7 +12732,7 @@
                 "separation-of-duties"
               ],
               "videos": [],
-              "hash": "97cef8f50875",
+              "hash": "6f635835eed4",
               "numbered": true
             },
             {
@@ -12749,7 +12749,7 @@
               ],
               "term_links": [],
               "videos": [],
-              "hash": "f727915ea618",
+              "hash": "a596c28eb74f",
               "numbered": true
             },
             {
@@ -12791,7 +12791,7 @@
                 "tamper"
               ],
               "videos": [],
-              "hash": "cfb675805c2a",
+              "hash": "b358d398fdcd",
               "numbered": true
             },
             {
@@ -12809,7 +12809,7 @@
               ],
               "term_links": [],
               "videos": [],
-              "hash": "f012a7c7ae91",
+              "hash": "7b0e48e1e057",
               "numbered": true
             }
           ],
@@ -12848,7 +12848,7 @@
           "id": "8.2",
           "file": "DOMAIN8 - Software Development Security/8.2 Identify and apply security controls in software development ecosystems.md",
           "title": "Identify and apply security controls in software development ecosystems",
-          "hash": "9447628a952e",
+          "hash": "577ba34da4b7",
           "words": 3103,
           "subtopics": [
             {
@@ -12916,7 +12916,7 @@
                 "virtual-machine-vm"
               ],
               "videos": [],
-              "hash": "c470bf92e0f9",
+              "hash": "125615873471",
               "numbered": true
             },
             {
@@ -12956,7 +12956,7 @@
                 "typosquatting"
               ],
               "videos": [],
-              "hash": "a9f22a91b837",
+              "hash": "bc299f08f439",
               "numbered": true
             },
             {
@@ -12985,7 +12985,7 @@
                 "static-application-security-testing-sast"
               ],
               "videos": [],
-              "hash": "daa155ac1b31",
+              "hash": "cb89c5f9618d",
               "numbered": true
             },
             {
@@ -13012,7 +13012,7 @@
                 "supply-chain"
               ],
               "videos": [],
-              "hash": "b6e082c845b6",
+              "hash": "56f6077ab573",
               "numbered": true
             },
             {
@@ -13062,7 +13062,7 @@
                 "web-application-firewall-waf"
               ],
               "videos": [],
-              "hash": "9211ca089a9a",
+              "hash": "79f3565a8dc3",
               "numbered": true
             },
             {
@@ -13089,7 +13089,7 @@
                 "separation-of-duties"
               ],
               "videos": [],
-              "hash": "87b40a21e742",
+              "hash": "d41aa10219bd",
               "numbered": true
             },
             {
@@ -13115,7 +13115,7 @@
                 "configuration-management"
               ],
               "videos": [],
-              "hash": "d23cb1a3fbbe",
+              "hash": "31896f9cd365",
               "numbered": true
             },
             {
@@ -13138,7 +13138,7 @@
                 "unauthorized-access"
               ],
               "videos": [],
-              "hash": "385d9ec11678",
+              "hash": "4530b13cad2a",
               "numbered": true
             },
             {
@@ -13171,7 +13171,7 @@
                 "penetration-testing"
               ],
               "videos": [],
-              "hash": "5b913702434b",
+              "hash": "37e10635fafb",
               "numbered": true
             }
           ],
@@ -13230,7 +13230,7 @@
           "id": "8.3",
           "file": "DOMAIN8 - Software Development Security/8.3 Assess the effectiveness of software security.md",
           "title": "Assess the effectiveness of software security",
-          "hash": "8f4eac667b24",
+          "hash": "26dabab346f2",
           "words": 1056,
           "subtopics": [
             {
@@ -13265,7 +13265,7 @@
                 "separation-of-duties"
               ],
               "videos": [],
-              "hash": "00b10cd7313e",
+              "hash": "5c8a29a87f30",
               "numbered": true
             },
             {
@@ -13316,7 +13316,7 @@
                 "spoofing"
               ],
               "videos": [],
-              "hash": "5ef9c1c91370",
+              "hash": "075fdbe2d7da",
               "numbered": true
             }
           ],
@@ -13342,7 +13342,7 @@
           "id": "8.4",
           "file": "DOMAIN8 - Software Development Security/8.4 Assess security impact of acquired software.md",
           "title": "Assess security impact of acquired software",
-          "hash": "52ab347fe8b0",
+          "hash": "5ab76b8a80b0",
           "words": 1837,
           "subtopics": [
             {
@@ -13386,7 +13386,7 @@
                 "web-application-firewall-waf"
               ],
               "videos": [],
-              "hash": "497aa36be6d9",
+              "hash": "6b34f0381b4e",
               "numbered": true
             },
             {
@@ -13423,7 +13423,7 @@
                 "software-composition-analysis-sca"
               ],
               "videos": [],
-              "hash": "26ca4f88d355",
+              "hash": "aa73e884641b",
               "numbered": true
             },
             {
@@ -13451,7 +13451,7 @@
                 "application-programming-interface-api"
               ],
               "videos": [],
-              "hash": "4086233ab48d",
+              "hash": "91dcf5b28951",
               "numbered": true
             },
             {
@@ -13481,7 +13481,7 @@
                 "service-level-agreement-sla"
               ],
               "videos": [],
-              "hash": "fe148bb1d4c2",
+              "hash": "60e965cbad7e",
               "numbered": true
             },
             {
@@ -13517,7 +13517,7 @@
                 "virtualization"
               ],
               "videos": [],
-              "hash": "b1991b2aa191",
+              "hash": "f3fdde3cb3e2",
               "numbered": true
             }
           ],
@@ -13552,7 +13552,7 @@
           "id": "8.5",
           "file": "DOMAIN8 - Software Development Security/8.5 Define and apply secure coding guidelines and standards.md",
           "title": "Define and apply secure coding guidelines and standards",
-          "hash": "493bc79d7558",
+          "hash": "1ce3da955842",
           "words": 1992,
           "subtopics": [
             {
@@ -13627,7 +13627,7 @@
                 "trojan-horse"
               ],
               "videos": [],
-              "hash": "42e695293ce1",
+              "hash": "265ab6ad0e9a",
               "numbered": true
             },
             {
@@ -13671,7 +13671,7 @@
                 "transport-layer-security-tls"
               ],
               "videos": [],
-              "hash": "66b6817ac075",
+              "hash": "fdec9786cebf",
               "numbered": true
             },
             {
@@ -13727,7 +13727,7 @@
                 "uniform-resource-locator-url"
               ],
               "videos": [],
-              "hash": "faf106655dda",
+              "hash": "1541f3cf8db2",
               "numbered": true
             },
             {
@@ -13757,7 +13757,7 @@
                 "virtual-machine-vm"
               ],
               "videos": [],
-              "hash": "413b58325dba",
+              "hash": "5cc38f623dae",
               "numbered": true
             }
           ],
@@ -13822,8 +13822,8 @@
           "type": "deep_dive",
           "file": "DOMAIN8 - Software Development Security/8.D.1 Databases Basics.md",
           "title": "Databases Basics",
-          "hash": "1d8b79d3c297",
-          "words": 2157,
+          "hash": "141855e43bdb",
+          "words": 2097,
           "term_links": [
             "access-control",
             "audit-log",
