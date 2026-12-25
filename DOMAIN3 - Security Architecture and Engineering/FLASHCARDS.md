@@ -24,9 +24,9 @@
 
 <details> <summary>Show answer</summary> [Biba Model](../terms/biba-model.md) </details>
 
-7. A [security model](../terms/security-model.md) that integrates confidentiality and integrity rules for secure information flow.
+7. The Bell-LaPadula rule that stops a subject from writing information to a lower security level.
 
-<details> <summary>Show answer</summary> Star Model </details>
+<details> <summary>Show answer</summary> Star (\*) property: no write down </details>
 
 8. Techniques that prevent [unauthorized access](../terms/unauthorized-access.md) to memory regions to protect against exploits like buffer overflows.
 

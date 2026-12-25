@@ -299,7 +299,7 @@ Domain 3 tests your understanding of how mathematical models dictate system arch
 &lt;br&gt;
 [[Proceed to Day 2-&gt;Day2]]
 &lt;/span&gt;</tw-passagedata><tw-passagedata pid="10" name="Day2" tags="" position="500,200" size="100,100">&lt;span class=&quot;badge&quot;&gt;DAY 02
-The Project Q team has achieved a terrifying breakthrough: their prototype quantum chip successfully executed Shor&#39;s Algorithm, factoring massive prime numbers in seconds. 
+The Project Q team has achieved a terrifying breakthrough: their prototype quantum chip successfully executed Shor&#39;s Algorithm, factoring massive numbers into their prime factors in seconds. 
 The Chief Technology Officer panics. Site Omega&#39;s entire internal communications backbone relies on RSA-4096 for secure key exchange. The CTO realizes that if they can break RSA, foreign adversaries with similar quantum tech can break it too.
 He demands you completely redesign the cryptography architecture by tomorrow morning. What is the mathematically and architecturally correct move?
 &lt;div class=&quot;decision-card&quot;&gt;&lt;strong&gt;A. Double the key size to RSA-8192, as exponential key increases will mathematically outpace quantum computing speed.&lt;/strong&gt;
@@ -363,7 +363,7 @@ SHA-512 is a one-way hashing algorithm used for integrity, not an encryption alg
 &lt;br&gt;
 [[Review the Architecture Lesson-&gt;Debrief2]]
 &lt;/span&gt;</tw-passagedata><tw-passagedata pid="15" name="Debrief2" tags="" position="800,200" size="100,100">&lt;span class=&quot;badge&quot;&gt;DAY 02 DEBRIEF  QUANTUM THREATS
-The most critical threat quantum computing poses is against Asymmetric Cryptography (RSA, ECC, Diffie-Hellman), which relies on math problems that are easy to compute but extremely hard to reverse (like factoring huge primes). Quantum computers bypass this using Shor&#39;s Algorithm.
+The most critical threat quantum computing poses is against Asymmetric Cryptography (RSA, ECC, Diffie-Hellman), which relies on math problems that are easy to compute but extremely hard to reverse (like factoring a huge number into its two prime factors). Quantum computers bypass this using Shor&#39;s Algorithm.
 Symmetric Cryptography (AES) is largely safe against Shor&#39;s. A different quantum algorithm (Grover&#39;s) can attack symmetric keys, but simply doubling the key size (AES-128 to AES-256) entirely mitigates the threat.
 For key exchange, systems must migrate to Post-Quantum Cryptography (PQC) standards approved by NIST, predominantly focusing on Lattice-based or Hash-based signatures.
 &lt;br&gt;
