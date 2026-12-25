@@ -5,8 +5,7 @@ summary: A direct prompting attack intended to circumvent restrictions placed on
   outputs, such as circumventing refusal behaviour to enable misuse.
 summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
-related_terms:
-- behaviour
+related_terms: []
 review_status: sourced
 sources:
 - name: NIST CSRC
@@ -17,6 +16,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > A direct prompting attack intended to circumvent restrictions placed on model outputs, such as circumventing refusal behaviour to enable misuse.
 > Link: https://csrc.nist.gov/glossary/term/jailbreak
-
-## Related Terms
-- [behaviour](behaviour.md)

@@ -6,8 +6,7 @@ summary: 'The necessity for access to, knowledge of, or possession of specific i
   used as either an adjective or a noun.'
 summary_source: IETF RFC 4949
 aliases: []
-related_terms:
-- possession
+related_terms: []
 review_status: sourced
 sources:
 - name: IETF RFC 4949
@@ -22,6 +21,3 @@ sources:
 >
 > Tutorial: The need-to-know criterion is used in security procedures that require a custodian of sensitive information, prior to disclosing the information to someone else, to establish that the intended recipient has proper authorization to access the information.
 > Link: https://datatracker.ietf.org/doc/html/rfc4949
-
-## Related Terms
-- [possession](possession.md)

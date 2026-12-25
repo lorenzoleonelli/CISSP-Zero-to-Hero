@@ -7,8 +7,7 @@ summary: An entity that confirms the claimant’s identity by verifying the clai
   the subscriber account and check that the subscriber account is active.
 summary_source: NIST CSRC (NIST SP 800-63-4, NIST SP 800-63A-4)
 aliases: []
-related_terms:
-- possession
+related_terms: []
 review_status: sourced
 sources:
 - name: NIST CSRC
@@ -54,6 +53,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-121 Rev. 2, NIST SP 800-121 Rev. 1)
 > The Bluetooth device that validates the identity of the claimant during the Bluetooth connection process.
 > Link: https://csrc.nist.gov/glossary/term/verifier
-
-## Related Terms
-- [possession](possession.md)

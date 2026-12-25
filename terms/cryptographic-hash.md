@@ -1,21 +1,23 @@
 ---
-term: cryptographic hash
+term: Cryptographic Hash
 slug: cryptographic-hash
-manual_locked: true
 summary: The fixed-length output of a cryptographic hash function. The function is
   one-way and collision resistant, and a small change to the input changes the hash
   completely, so it is used to verify integrity.
-summary_source: theinfosecvault (written 2026-12-25)
+summary_source: theinfosecvault
 aliases: []
-related_terms: []
-review_status: sourced_draft
-review_reasons: []
+related_terms:
+- collision
+review_status: verified
 sources:
-- name: theinfosecvault
-  ref: CISSP Zero to Hero glossary
+- name: Personal
+  ref: theinfosecvault
   url: https://theinfosecvault.com
 ---
 
-### Definition
+### Personal — theinfosecvault
+> The fixed-length output of a cryptographic hash function. The function is one-way and collision resistant, and a small change to the input changes the hash completely, so it is used to verify integrity.
+> Link: https://theinfosecvault.com
 
-The fixed-length output of a cryptographic hash function. The function is one-way and collision resistant, and a small change to the input changes the hash completely, so it is used to verify integrity.
+## Related Terms
+- [collision](collision.md)

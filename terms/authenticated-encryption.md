@@ -1,34 +1,31 @@
 ---
-term: Authenticated Encryption
+term: Authenticated Encryption (AE)
 slug: authenticated-encryption
-manual_locked: true
 summary: Encryption that provides confidentiality, integrity and authenticity together,
   so tampering is detected on decryption. AES-GCM and ChaCha20-Poly1305 are common
   examples.
-summary_source: theinfosecvault (written 2026-12-25)
+summary_source: theinfosecvault
 aliases:
 - AE
 related_terms:
-- plaintext
-- ciphertext
-- authentication-tag
-- galois-counter-mode
-- aad
-review_status: sourced_draft
-review_reasons: []
+- decryption
+review_status: verified
 sources:
-- name: theinfosecvault
-  ref: CISSP Zero to Hero glossary
+- name: Personal
+  ref: theinfosecvault
   url: https://theinfosecvault.com
+- name: NIST CSRC
+  ref: NIST CSRC (NIST SP 800-38D)
+  url: https://csrc.nist.gov/glossary/term/ae
 ---
 
-### Definition
+### Personal — theinfosecvault
+> Encryption that provides confidentiality, integrity and authenticity together, so tampering is detected on decryption. AES-GCM and ChaCha20-Poly1305 are common examples.
+> Link: https://theinfosecvault.com
 
-Encryption that provides confidentiality, integrity and authenticity together, so tampering is detected on decryption. AES-GCM and ChaCha20-Poly1305 are common examples.
+### NIST CSRC — NIST CSRC (NIST SP 800-38D)
+> The function of GCM in which the plaintext is encrypted into the ciphertext, and an authentication tag is generated on the AAD and the ciphertext.
+> Link: https://csrc.nist.gov/glossary/term/ae
 
 ## Related Terms
-- [plaintext](plaintext.md)
-- [ciphertext](ciphertext.md)
-- [authentication-tag](authentication-tag.md)
-- [galois-counter-mode](galois-counter-mode.md)
-- [aad](aad.md)
+- [decryption](decryption.md)

@@ -5,8 +5,7 @@ summary: The conditions that can cause a loss of assets (e.g., threats, attacks,
   hazards, disruptions, and exposures).
 summary_source: NIST CSRC (NIST SP 800-160v1r1)
 aliases: []
-related_terms:
-- hazard
+related_terms: []
 review_status: sourced
 sources:
 - name: NIST CSRC
@@ -24,6 +23,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 2, NIST SP 800-160 Vol. 2 Rev. 1)
 > Adverse conditions, stresses, attacks, or compromises.
 > Link: https://csrc.nist.gov/glossary/term/adversity
-
-## Related Terms
-- [hazard](hazard.md)

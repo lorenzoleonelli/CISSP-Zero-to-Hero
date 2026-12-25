@@ -10,7 +10,6 @@ aliases: []
 related_terms:
 - shared-secret
 - session-key
-- possession
 review_status: sourced
 sources:
 - name: NIST CSRC
@@ -25,4 +24,3 @@ sources:
 ## Related Terms
 - [shared-secret](shared-secret.md)
 - [session-key](session-key.md)
-- [possession](possession.md)

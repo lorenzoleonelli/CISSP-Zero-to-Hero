@@ -8,8 +8,7 @@ summary_source: NIST CSRC (FIPS 201-3)
 aliases:
 - DPC
 - Derived PIV Credentials
-related_terms:
-- possession
+related_terms: []
 review_status: sourced
 sources:
 - name: NIST CSRC
@@ -41,6 +40,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 1800-12b)
 > An X.509 Derived PIV Authentication certificate with associated public and private key that is issued in accordance with the requirements specified in this document where the PIV Authentication certificate on the applicant’s PIV Card serves as the original credential. The Derived PIV Credential (DPC) is an additional common identity credential under Homeland Security Presidential Directive-12 and Federal Information Processing Standards (FIPS) 201 that is issued by a federal department or agency and is used with mobile devices.
 > Link: https://csrc.nist.gov/glossary/term/derived_piv_credential
-
-## Related Terms
-- [possession](possession.md)

@@ -5,8 +5,7 @@ summary: Fine-tuning to remove model refusal behaviour or other model-level safe
   interventions.
 summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
-related_terms:
-- behaviour
+related_terms: []
 review_status: sourced
 sources:
 - name: NIST CSRC
@@ -17,6 +16,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST AI 100-2e2025)
 > Fine-tuning to remove model refusal behaviour or other model-level safety interventions.
 > Link: https://csrc.nist.gov/glossary/term/fine_tuning_circumvention
-
-## Related Terms
-- [behaviour](behaviour.md)

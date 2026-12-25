@@ -9,7 +9,6 @@ summary_source: IETF RFC 4949
 aliases: []
 related_terms:
 - security-policy
-- possession
 review_status: sourced
 sources:
 - name: IETF RFC 4949
@@ -23,4 +22,3 @@ sources:
 
 ## Related Terms
 - [security-policy](security-policy.md)
-- [possession](possession.md)

@@ -1,33 +1,32 @@
 ---
-term: data recovery
+term: Data Recovery
 slug: data-recovery
-manual_locked: true
 summary: 'Restoring data that has been lost, deleted, corrupted or damaged, from backups
   or directly from the storage media. It is why deleting a file or quick-formatting
   a drive is not sanitization: the data can often be recovered.'
-summary_source: theinfosecvault (written 2026-12-25)
+summary_source: theinfosecvault
 aliases: []
 related_terms:
-- recovery
-- cryptanalysis
-- cipher-text
-- plain-text
-- system-integrity
-review_status: sourced_draft
-review_reasons: []
+- sanitization
+review_status: verified
 sources:
-- name: theinfosecvault
-  ref: CISSP Zero to Hero glossary
+- name: Personal
+  ref: theinfosecvault
   url: https://theinfosecvault.com
+- name: IETF RFC 4949
+  ref: IETF RFC 4949
+  url: https://datatracker.ietf.org/doc/html/rfc4949
 ---
 
-### Definition
+### Personal — theinfosecvault
+> Restoring data that has been lost, deleted, corrupted or damaged, from backups or directly from the storage media. It is why deleting a file or quick-formatting a drive is not sanitization: the data can often be recovered.
+> Link: https://theinfosecvault.com
 
-Restoring data that has been lost, deleted, corrupted or damaged, from backups or directly from the storage media. It is why deleting a file or quick-formatting a drive is not sanitization: the data can often be recovered.
+### IETF RFC 4949 — IETF RFC 4949
+> 1. (I) /cryptanalysis/ A process for learning, from some cipher text, the plain text that was previously encrypted to produce the cipher text. (See: recovery.)
+>
+> 2. (I) /system integrity/ The process of restoring information following damage or destruction.
+> Link: https://datatracker.ietf.org/doc/html/rfc4949
 
 ## Related Terms
-- [recovery](recovery.md)
-- [cryptanalysis](cryptanalysis.md)
-- [cipher-text](cipher-text.md)
-- [plain-text](plain-text.md)
-- [system-integrity](system-integrity.md)
+- [sanitization](sanitization.md)

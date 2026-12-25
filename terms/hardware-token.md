@@ -6,7 +6,6 @@ summary: A physical device that proves possession during authentication, for exa
 summary_source: theinfosecvault
 aliases: []
 related_terms:
-- possession
 - one-time-password
 - private-key
 review_status: verified
@@ -21,6 +20,5 @@ sources:
 > Link: https://theinfosecvault.com
 
 ## Related Terms
-- [possession](possession.md)
 - [one-time-password](one-time-password.md)
 - [private-key](private-key.md)

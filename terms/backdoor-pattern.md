@@ -8,7 +8,6 @@ summary: A transformation or insertion applied to a data sample that triggers an
 summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
-- behaviour
 - backdoor
 - adversary
 review_status: sourced
@@ -23,6 +22,5 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/backdoor_pattern
 
 ## Related Terms
-- [behaviour](behaviour.md)
 - [backdoor](backdoor.md)
 - [adversary](adversary.md)

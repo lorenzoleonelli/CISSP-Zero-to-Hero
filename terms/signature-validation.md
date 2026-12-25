@@ -9,7 +9,6 @@ related_terms:
 - digital-signature
 - public-key
 - private-key
-- possession
 review_status: sourced
 sources:
 - name: NIST CSRC
@@ -39,4 +38,3 @@ sources:
 - [digital-signature](digital-signature.md)
 - [public-key](public-key.md)
 - [private-key](private-key.md)
-- [possession](possession.md)

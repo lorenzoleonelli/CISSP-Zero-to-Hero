@@ -7,8 +7,7 @@ summary: A defined sequence of messages between a claimant and a verifier that d
   with the intended verifier.
 summary_source: NIST CSRC (NIST SP 800-63-4)
 aliases: []
-related_terms:
-- possession
+related_terms: []
 review_status: sourced
 sources:
 - name: NIST CSRC
@@ -40,6 +39,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-63-2)
 > A defined sequence of messages between a Claimant and a Verifier that demonstrates that the Claimant has possession and control of a valid token to establish his/her identity, and optionally, demonstrates to the Claimant that he or she is communicating with the intended Verifier.
 > Link: https://csrc.nist.gov/glossary/term/authentication_protocol
-
-## Related Terms
-- [possession](possession.md)

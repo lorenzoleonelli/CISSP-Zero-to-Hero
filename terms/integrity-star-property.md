@@ -1,25 +1,27 @@
 ---
 term: Integrity Star Property
 slug: integrity-star-property
-manual_locked: true
 summary: 'The Biba rule "no write up" (the *-integrity property): a subject may not
   write data to an object at a higher integrity level than its own, so it cannot corrupt
   more trusted data.'
-summary_source: theinfosecvault (written 2026-12-25)
-aliases: []
-related_terms:
-- integrity
-review_status: sourced_draft
-review_reasons: []
+summary_source: theinfosecvault
+aliases:
+- star integrity property
+related_terms: []
+review_status: verified
 sources:
-- name: theinfosecvault
-  ref: CISSP Zero to Hero glossary
+- name: Personal
+  ref: theinfosecvault
   url: https://theinfosecvault.com
+- name: SANS
+  ref: SANS Glossary
+  url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-### Definition
+### Personal — theinfosecvault
+> The Biba rule "no write up" (the *-integrity property): a subject may not write data to an object at a higher integrity level than its own, so it cannot corrupt more trusted data.
+> Link: https://theinfosecvault.com
 
-The Biba rule "no write up" (the *-integrity property): a subject may not write data to an object at a higher integrity level than its own, so it cannot corrupt more trusted data.
-
-## Related Terms
-- [integrity](integrity.md)
+### SANS — SANS Glossary
+> In Integrity Star Property a user cannot read data of a lower integrity level then their own.
+> Link: https://www.sans.org/security-resources/glossary-of-terms

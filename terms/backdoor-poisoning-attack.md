@@ -6,7 +6,6 @@ summary: A poisoning attack that causes a model to perform an adversary-selected
 summary_source: NIST CSRC (NIST AI 100-2e2025)
 aliases: []
 related_terms:
-- behaviour
 - backdoor
 review_status: sourced
 sources:
@@ -20,5 +19,4 @@ sources:
 > Link: https://csrc.nist.gov/glossary/term/backdoor_poisoning_attack
 
 ## Related Terms
-- [behaviour](behaviour.md)
 - [backdoor](backdoor.md)

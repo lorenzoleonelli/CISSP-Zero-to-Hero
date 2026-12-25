@@ -5,8 +5,7 @@ summary: Individual or organization having a right, share, claim, or interest in
   system or in its possession of characteristics that meet their needs and expectations.
 summary_source: NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
 aliases: []
-related_terms:
-- possession
+related_terms: []
 review_status: sourced
 sources:
 - name: NIST CSRC
@@ -17,6 +16,3 @@ sources:
 ### NIST CSRC — NIST CSRC (NIST SP 800-160 Vol. 1, NIST SP 800-160v1r1)
 > Individual or organization having a right, share, claim, or interest in a system or in its possession of characteristics that meet their needs and expectations.
 > Link: https://csrc.nist.gov/glossary/term/stakeholder
-
-## Related Terms
-- [possession](possession.md)
