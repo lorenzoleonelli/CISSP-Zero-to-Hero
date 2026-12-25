@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DOMAIN6 - Security Assessment and Testing/6.5 Conduct or facilitate security audits.md",
+                "file": "DOMAIN5 - Identity and Access Management (IAM)/5.1 Manage Physical and logical access to assets.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "6.5 Conduct or facilitate security audits"
+              "title": "5.1 Manage Physical and logical access to assets"
             }
           }
         ]
@@ -175,7 +175,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "DOMAIN6 - Security Assessment and Testing/6.5 Conduct or facilitate security audits.md",
+                "file": "DOMAIN5 - Identity and Access Management (IAM)/5.1 Manage Physical and logical access to assets.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -206,13 +206,13 @@
   },
   "active": "33aa46571113e0c5",
   "lastOpenFiles": [
+    "DOMAIN6 - Security Assessment and Testing/6.5 Conduct or facilitate security audits.md",
     "DOMAIN6 - Security Assessment and Testing/6.4 Analyze test output and generate report.md",
     "DOMAIN6 - Security Assessment and Testing/6.3 Collect security process data (e.g., technical and administrative).md",
     "DOMAIN6 - Security Assessment and Testing/6.2 Conduct security controls testing.md",
     "terms/indirect-prompt-injection.md",
     "DOMAIN6 - Security Assessment and Testing/6.1 Design and validate assessment, test, and audit strategy.md",
     "SUMMARY.md",
-    "DOMAIN6 - Security Assessment and Testing/6.5 Conduct or facilitate security audits.md",
     "DOMAIN6 - Security Assessment and Testing/6.6 Red Teaming and Continuous Security Testing for AI Systems.md",
     "terms/mean-time-to-respond-mttr.md",
     "DOMAIN5 - Identity and Access Management (IAM)/5.1 Manage Physical and logical access to assets.md",
