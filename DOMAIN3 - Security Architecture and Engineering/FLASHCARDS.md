@@ -208,7 +208,7 @@ Cryptographic Life Cycle
 
 </details>
 
-27. An encryption method that uses a public-private key pair, providing stronger security for [key exchange](../terms/key-exchange-ke.md) and authentication.
+27. An encryption method that uses a public-private key pair, which solves key distribution and enables digital signatures.
 
 <details> <summary>Show answer</summary>
 
@@ -248,7 +248,7 @@ Cryptographic Life Cycle
 
 </details>
 
-32. An attack where an [adversary](../terms/adversary.md) attempts to decrypt data without knowing the [plaintext](../terms/plaintext.md) or encryption key.
+32. An attack where the attacker has only ciphertext, with no known plaintext and no key.
 
 <details> <summary>Show answer</summary>
 
