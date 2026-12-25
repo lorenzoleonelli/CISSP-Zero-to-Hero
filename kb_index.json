@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "source": "https://github.com/lorenzoleonelli/CISSP-Zero-to-Hero",
-  "generated_at": "2026-12-25T17:00:52+00:00",
+  "generated_at": "2026-12-25T17:01:43+00:00",
   "totals": {
     "domains": 8,
     "objectives": 62,
     "subtopics": 326,
-    "words": 139980,
+    "words": 139984,
     "flashcards": 359,
     "kb_questions": 421,
     "terms": 6310
@@ -3391,7 +3391,7 @@
           "id": "3.1",
           "file": "DOMAIN3 - Security Architecture and Engineering/3.1 Research, implement, and manage engineering processes using secure design principles.md",
           "title": "Research, implement, and manage engineering processes using secure design principles",
-          "hash": "f1925ffab62f",
+          "hash": "6fdde0882ee0",
           "words": 2793,
           "subtopics": [
             {
@@ -4581,7 +4581,7 @@
           "id": "3.6",
           "file": "DOMAIN3 - Security Architecture and Engineering/3.6 Select and determine cryptographic solutions.md",
           "title": "Select and determine cryptographic solutions",
-          "hash": "b6d457a24114",
+          "hash": "d89e6888de83",
           "words": 2631,
           "subtopics": [
             {
@@ -4913,7 +4913,7 @@
           "id": "3.7",
           "file": "DOMAIN3 - Security Architecture and Engineering/3.7 Understand methods of cryptanalytic attacks.md",
           "title": "Understand methods of cryptanalytic attacks",
-          "hash": "df73a1fcb05e",
+          "hash": "3fcee21081cb",
           "words": 1839,
           "subtopics": [
             {
@@ -7839,7 +7839,7 @@
       "folder": "DOMAIN5 - Identity and Access Management (IAM)",
       "objective_count": 6,
       "subtopic_count": 36,
-      "word_count": 22463,
+      "word_count": 22467,
       "flashcard_count": 40,
       "objectives": [
         {
@@ -8558,13 +8558,13 @@
           "id": "5.3",
           "file": "DOMAIN5 - Identity and Access Management (IAM)/5.3 Federated identity with a third-party service.md",
           "title": "Federated identity with a third-party service",
-          "hash": "23e863c09aad",
-          "words": 1100,
+          "hash": "ecb12bfa158f",
+          "words": 1104,
           "subtopics": [
             {
               "id": "5.3.0",
               "title": "Preface",
-              "words": 354,
+              "words": 358,
               "sections": [],
               "has_open_questions": false,
               "key_terms": [
@@ -8589,7 +8589,7 @@
                 "single-sign-on"
               ],
               "videos": [],
-              "hash": "a3c683124f6a",
+              "hash": "d12363cb9c2f",
               "numbered": true
             },
             {
