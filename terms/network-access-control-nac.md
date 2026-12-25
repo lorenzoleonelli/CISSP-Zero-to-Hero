@@ -1,32 +1,28 @@
 ---
 term: Network Access Control (NAC)
 slug: network-access-control-nac
+manual_locked: true
 summary: Technology that checks the identity of a user or device, and often the device's
   health (patches, anti-malware, configuration), before and after letting it onto
   the network. Non-compliant devices can be blocked or quarantined. IEEE 802.1X is
   a common building block.
-summary_source: theinfosecvault
+summary_source: theinfosecvault (written 2026-12-25)
 aliases:
+- Network Access Control
 - NAC
 related_terms:
-- institute-of-electrical-and-electronics-engineers-ieee
-review_status: verified
+- client
+review_status: sourced_draft
+review_reasons: []
 sources:
-- name: Personal
-  ref: theinfosecvault
+- name: theinfosecvault
+  ref: CISSP Zero to Hero glossary
   url: https://theinfosecvault.com
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-41 Rev. 1)
-  url: https://csrc.nist.gov/glossary/term/network_access_control
 ---
 
-### Personal — theinfosecvault
-> Technology that checks the identity of a user or device, and often the device's health (patches, anti-malware, configuration), before and after letting it onto the network. Non-compliant devices can be blocked or quarantined. IEEE 802.1X is a common building block.
-> Link: https://theinfosecvault.com
+### Definition
 
-### NIST CSRC — NIST CSRC (NIST SP 800-41 Rev. 1)
-> A feature provided by some firewalls that allows access based on a user’s credentials and the results of health checks performed on the telework client device.
-> Link: https://csrc.nist.gov/glossary/term/network_access_control
+Technology that checks the identity of a user or device, and often the device's health (patches, anti-malware, configuration), before and after letting it onto the network. Non-compliant devices can be blocked or quarantined. IEEE 802.1X is a common building block.
 
 ## Related Terms
-- [institute-of-electrical-and-electronics-engineers-ieee](institute-of-electrical-and-electronics-engineers-ieee.md)
+- [client](client.md)

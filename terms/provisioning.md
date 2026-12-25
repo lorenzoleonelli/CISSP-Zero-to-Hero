@@ -1,26 +1,31 @@
 ---
-term: Provisioning
+term: provisioning
 slug: provisioning
+manual_locked: true
 summary: Creating accounts and giving a user or system the access, equipment and configuration
   it needs, typically when someone joins or changes role. Deprovisioning removes them
   when they are no longer needed.
-summary_source: theinfosecvault
+summary_source: theinfosecvault (written 2026-12-25)
 aliases: []
-related_terms: []
-review_status: verified
+related_terms:
+- network-onboarding-component
+- onboarding-credentials
+- iot-device
+- network-layer-onboarding
+review_status: sourced_draft
+review_reasons: []
 sources:
-- name: Personal
-  ref: theinfosecvault
+- name: theinfosecvault
+  ref: CISSP Zero to Hero glossary
   url: https://theinfosecvault.com
-- name: NIST CSRC
-  ref: NIST CSRC (NIST IR 8350)
-  url: https://csrc.nist.gov/glossary/term/provisioning
 ---
 
-### Personal — theinfosecvault
-> Creating accounts and giving a user or system the access, equipment and configuration it needs, typically when someone joins or changes role. Deprovisioning removes them when they are no longer needed.
-> Link: https://theinfosecvault.com
+### Definition
 
-### NIST CSRC — NIST CSRC (NIST IR 8350)
-> The process of the network onboarding component providing onboarding credentials to an IoT device [in the context of network-layer onboarding].
-> Link: https://csrc.nist.gov/glossary/term/provisioning
+Creating accounts and giving a user or system the access, equipment and configuration it needs, typically when someone joins or changes role. Deprovisioning removes them when they are no longer needed.
+
+## Related Terms
+- [network-onboarding-component](network-onboarding-component.md)
+- [onboarding-credentials](onboarding-credentials.md)
+- [iot-device](iot-device.md)
+- [network-layer-onboarding](network-layer-onboarding.md)

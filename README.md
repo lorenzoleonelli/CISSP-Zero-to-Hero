@@ -26,12 +26,24 @@ While this repository serves as your comprehensive study guide and core knowledg
 
 ---
 
+## 🧭 How to study with this KB
+
+1. Take one domain at a time, in the order of the [study roadmap](SUMMARY.md).
+2. Read each lesson and answer its Open Questions before opening the answers.
+3. Use the domain flashcards for recall.
+4. Close the domain with its one-page summary (**N.R.1**) and check you can define each key term.
+5. Test yourself on [TheInfoSecVault.com](https://www.theinfosecvault.com) and go back to the lessons you got wrong.
+6. Use the [exam outline](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline) as your checklist. Items marked **optional** can wait.
+
+---
+
 ## 🛠️ Content Structure
-To provide a comprehensive learning experience, each domain is divided into four distinct tracks:
+To provide a comprehensive learning experience, each domain is divided into these tracks:
 
 * **1.X | Standard Theory:** Core knowledge and conceptual deep-dives.
 * **1.L | Laboratories:** Practical activities and hands-on scenarios.
 * **1.D | Documents:** Templates, policies, and architectural artifacts.
+* **1.R | Recaps:** One-page domain summaries with key terms.
 * **1.Q | Questions:** Cross-domain logic training and exam simulation.
 * **1.S | Scenarios:** Learn through interactive live scenarios.
 

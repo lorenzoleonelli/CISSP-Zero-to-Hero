@@ -1,32 +1,21 @@
 ---
 term: Data Custodian
 slug: data-custodian
+manual_locked: true
 summary: The role, usually in IT operations, responsible for the day-to-day care and
   protection of data, such as backups, access controls and integrity checks, following
   the rules set by the data owner. The owner remains accountable.
-summary_source: theinfosecvault
+summary_source: theinfosecvault (written 2026-12-25)
 aliases: []
-related_terms:
-- access-control
-- data-owner
-review_status: verified
+related_terms: []
+review_status: sourced_draft
+review_reasons: []
 sources:
-- name: Personal
-  ref: theinfosecvault
+- name: theinfosecvault
+  ref: CISSP Zero to Hero glossary
   url: https://theinfosecvault.com
-- name: SANS
-  ref: SANS Glossary
-  url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-### Personal — theinfosecvault
-> The role, usually in IT operations, responsible for the day-to-day care and protection of data, such as backups, access controls and integrity checks, following the rules set by the data owner. The owner remains accountable.
-> Link: https://theinfosecvault.com
+### Definition
 
-### SANS — SANS Glossary
-> A Data Custodian is the entity currently using or manipulating the data, and therefore, temporarily taking responsibility for the data.
-> Link: https://www.sans.org/security-resources/glossary-of-terms
-
-## Related Terms
-- [access-control](access-control.md)
-- [data-owner](data-owner.md)
+The role, usually in IT operations, responsible for the day-to-day care and protection of data, such as backups, access controls and integrity checks, following the rules set by the data owner. The owner remains accountable.

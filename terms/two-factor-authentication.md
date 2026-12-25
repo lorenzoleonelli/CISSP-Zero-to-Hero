@@ -1,31 +1,28 @@
 ---
-term: Two-Factor Authentication (2FA)
+term: Two-Factor Authentication
 slug: two-factor-authentication
+manual_locked: true
 summary: Authentication that uses two different factor types out of something you
   know, something you have and something you are. Two items of the same type, such
   as a password and a PIN, do not count.
-summary_source: theinfosecvault
+summary_source: theinfosecvault (written 2026-12-25)
 aliases:
 - 2FA
 related_terms:
-- personal-identification-number-pin
-review_status: verified
+- possession
+- memorized-secret
+review_status: sourced_draft
+review_reasons: []
 sources:
-- name: Personal
-  ref: theinfosecvault
+- name: theinfosecvault
+  ref: CISSP Zero to Hero glossary
   url: https://theinfosecvault.com
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-175A)
-  url: https://csrc.nist.gov/glossary/term/two_factor_authentication
 ---
 
-### Personal — theinfosecvault
-> Authentication that uses two different factor types out of something you know, something you have and something you are. Two items of the same type, such as a password and a PIN, do not count.
-> Link: https://theinfosecvault.com
+### Definition
 
-### NIST CSRC — NIST CSRC (NIST SP 800-175A)
-> Proof of the possession of a physical or software token in combination with some memorized secret knowledge.
-> Link: https://csrc.nist.gov/glossary/term/two_factor_authentication
+Authentication that uses two different factor types out of something you know, something you have and something you are. Two items of the same type, such as a password and a PIN, do not count.
 
 ## Related Terms
-- [personal-identification-number-pin](personal-identification-number-pin.md)
+- [possession](possession.md)
+- [memorized-secret](memorized-secret.md)

@@ -1,33 +1,22 @@
 ---
-term: Galois/Counter Mode (GCM)
+term: Galois/Counter Mode
 slug: galois-counter-mode
+manual_locked: true
 summary: 'Galois/Counter Mode (GCM): a block cipher mode that combines counter-mode
   encryption with Galois-field authentication, providing confidentiality and integrity
   together, as in AES-GCM. A nonce must never be reused with the same key.'
-summary_source: theinfosecvault
+summary_source: theinfosecvault (written 2026-12-25)
 aliases:
 - GCM
-related_terms:
-- block-cipher
-- counter-mode-ctr
-review_status: verified
+related_terms: []
+review_status: sourced_draft
+review_reasons: []
 sources:
-- name: Personal
-  ref: theinfosecvault
+- name: theinfosecvault
+  ref: CISSP Zero to Hero glossary
   url: https://theinfosecvault.com
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-38D)
-  url: https://csrc.nist.gov/glossary/term/galois_counter_mode
 ---
 
-### Personal — theinfosecvault
-> Galois/Counter Mode (GCM): a block cipher mode that combines counter-mode encryption with Galois-field authentication, providing confidentiality and integrity together, as in AES-GCM. A nonce must never be reused with the same key.
-> Link: https://theinfosecvault.com
+### Definition
 
-### NIST CSRC — NIST CSRC (NIST SP 800-38D)
-> Galois/Counter Mode
-> Link: https://csrc.nist.gov/glossary/term/galois_counter_mode
-
-## Related Terms
-- [block-cipher](block-cipher.md)
-- [counter-mode-ctr](counter-mode-ctr.md)
+Galois/Counter Mode (GCM): a block cipher mode that combines counter-mode encryption with Galois-field authentication, providing confidentiality and integrity together, as in AES-GCM. A nonce must never be reused with the same key.

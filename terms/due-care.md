@@ -1,30 +1,25 @@
 ---
 term: Due Care
 slug: due-care
+manual_locked: true
 summary: 'Acting as a reasonable and prudent person would to protect the organization:
   putting appropriate safeguards in place and keeping them working. Often summarized
   as "doing the right thing". Compare due diligence.'
-summary_source: theinfosecvault
+summary_source: theinfosecvault (written 2026-12-25)
 aliases: []
 related_terms:
-- due-diligence
-review_status: verified
+- best-practice
+review_status: sourced_draft
+review_reasons: []
 sources:
-- name: Personal
-  ref: theinfosecvault
+- name: theinfosecvault
+  ref: CISSP Zero to Hero glossary
   url: https://theinfosecvault.com
-- name: SANS
-  ref: SANS Glossary
-  url: https://www.sans.org/security-resources/glossary-of-terms
 ---
 
-### Personal — theinfosecvault
-> Acting as a reasonable and prudent person would to protect the organization: putting appropriate safeguards in place and keeping them working. Often summarized as "doing the right thing". Compare due diligence.
-> Link: https://theinfosecvault.com
+### Definition
 
-### SANS — SANS Glossary
-> Due care ensures that a minimal level of protection is in place in accordance with the best practice in the industry.
-> Link: https://www.sans.org/security-resources/glossary-of-terms
+Acting as a reasonable and prudent person would to protect the organization: putting appropriate safeguards in place and keeping them working. Often summarized as "doing the right thing". Compare due diligence.
 
 ## Related Terms
-- [due-diligence](due-diligence.md)
+- [best-practice](best-practice.md)

@@ -24,6 +24,8 @@
 
 - [1.12 Establish and maintain a security awareness, education, and training program](DOMAIN1%20-%20Security%20Governance%20and%20Risk%20Management/1.12%20Establish%20and%20maintain%20a%20security%20awareness,%20education,%20and%20training%20program.md)
 
+- [1.R.1 Domain 1 Summary](DOMAIN1%20-%20Security%20Governance%20and%20Risk%20Management/1.R.1%20Domain%201%20Summary.md)
+
 - [1.D.1 How Service Owners, Legal Teams, CISOs, and Privacy Officers Can Collaborate Effectively Without Getting Stuck](DOMAIN1%20-%20Security%20Governance%20and%20Risk%20Management/1.D.1%20How%20Service%20Owners,%20Legal%20Teams,%20CISOs,%20and%20Privacy%20Officers%20Can%20Collaborate%20Effectively%20Without%20Getting%20Stuck.md)
 
 - [1.D.2 Understanding Patents, Copyrights, and Trademarks (Without Falling Asleep)](DOMAIN1%20-%20Security%20Governance%20and%20Risk%20Management/1.D.2%20Understanding%20Patents,%20Copyrights,%20and%20Trademarks%20(Without%20Falling%20Asleep).md)
@@ -58,6 +60,8 @@
 - [2.5 Ensure appropriate asset retention](DOMAIN2%20-%20Asset%20Security/2.5%20Ensure%20appropriate%20asset%20retention.md)
 
 - [2.6 Determine data security controls and compliance requirements](DOMAIN2%20-%20Asset%20Security/2.6%20Determine%20data%20security%20controls%20and%20compliance%20requirements.md)
+
+- [2.R.1 Domain 2 Summary](DOMAIN2%20-%20Asset%20Security/2.R.1%20Domain%202%20Summary.md)
 
 - [2.D.1 Mastering Configuration Management](DOMAIN2%20-%20Asset%20Security/2.D.1%20Mastering%20Configuration%20Management.md)
 
@@ -97,6 +101,8 @@
 
 - [3.10 Manage the information system lifecycle](DOMAIN3%20-%20Security%20Architecture%20and%20Engineering/3.10%20Manage%20the%20information%20system%20lifecycle.md)
 
+- [3.R.1 Domain 3 Summary](DOMAIN3%20-%20Security%20Architecture%20and%20Engineering/3.R.1%20Domain%203%20Summary.md)
+
 - [3.D.1 System Design Basics](DOMAIN3%20-%20Security%20Architecture%20and%20Engineering/3.D.1%20System%20Design%20Basics.md)
 
 - [3.D.2 Understanding How Common IoT Sensors Work](DOMAIN3%20-%20Security%20Architecture%20and%20Engineering/3.D.2%20Understanding%20How%20Common%20IoT%20Sensors%20Work.md)
@@ -118,6 +124,8 @@
 - [4.2 Secure Network Component](DOMAIN4%20-%20Communication%20and%20Network%20Security/4.2%20Secure%20Network%20Component.md)
 
 - [4.3 Implement secure communication channels according to design](DOMAIN4%20-%20Communication%20and%20Network%20Security/4.3%20Implement%20secure%20communication%20channels%20according%20to%20design.md)
+
+- [4.R.1 Domain 4 Summary](DOMAIN4%20-%20Communication%20and%20Network%20Security/4.R.1%20Domain%204%20Summary.md)
 
 - [4.D.1 IPv4 Addressing and Subnetting](DOMAIN4%20-%20Communication%20and%20Network%20Security/4.D.1%20IPv4%20Addressing%20and%20Subnetting.md)
 
@@ -149,6 +157,8 @@
 
 - [5.6 Implement authentication and authorization systems](DOMAIN5%20-%20Identity%20and%20Access%20Management%20(IAM)/5.6%20Implement%20authentication%20and%20authorization%20systems.md)
 
+- [5.R.1 Domain 5 Summary](DOMAIN5%20-%20Identity%20and%20Access%20Management%20(IAM)/5.R.1%20Domain%205%20Summary.md)
+
 - [5.D.1 FIDO and FIDO2 - Revolutionizing Authentication](DOMAIN5%20-%20Identity%20and%20Access%20Management%20(IAM)/5.D.1%20FIDO%20and%20FIDO2%20-%20Revolutionizing%20Authentication.md)
 
 - [5.L.1 Hunt the Forgotten Accounts](DOMAIN5%20-%20Identity%20and%20Access%20Management%20(IAM)/5.L.1%20Hunt%20the%20Forgotten%20Accounts.md)
@@ -170,6 +180,8 @@
 - [6.4 Analyze test output and generate report](DOMAIN6%20-%20Security%20Assessment%20and%20Testing/6.4%20Analyze%20test%20output%20and%20generate%20report.md)
 
 - [6.5 Conduct or facilitate security audits](DOMAIN6%20-%20Security%20Assessment%20and%20Testing/6.5%20Conduct%20or%20facilitate%20security%20audits.md)
+
+- [6.R.1 Domain 6 Summary](DOMAIN6%20-%20Security%20Assessment%20and%20Testing/6.R.1%20Domain%206%20Summary.md)
 
 - [6.D.1 ISO 19011 - The Unsung Hero of InfoSec Audits](DOMAIN6%20-%20Security%20Assessment%20and%20Testing/6.D.1%20ISO%2019011%20-%20The%20Unsung%20Hero%20of%20InfoSec%20Audits.md)
 
@@ -213,6 +225,8 @@
 
 - [7.15 Address personnel safety and security concerns](DOMAIN7%20-%20Security%20Operations/7.15%20Address%20personnel%20safety%20and%20security%20concerns.md)
 
+- [7.R.1 Domain 7 Summary](DOMAIN7%20-%20Security%20Operations/7.R.1%20Domain%207%20Summary.md)
+
 - [7.Q.1 Easy Questions](DOMAIN7%20-%20Security%20Operations/7.Q.1%20Easy%20Questions.md)
 
 - [FLASHCARDS](DOMAIN7%20-%20Security%20Operations/FLASHCARDS.md)
@@ -230,6 +244,8 @@
 - [8.4 Assess security impact of acquired software](DOMAIN8%20-%20Software%20Development%20Security/8.4%20Assess%20security%20impact%20of%20acquired%20software.md)
 
 - [8.5 Define and apply secure coding guidelines and standards](DOMAIN8%20-%20Software%20Development%20Security/8.5%20Define%20and%20apply%20secure%20coding%20guidelines%20and%20standards.md)
+
+- [8.R.1 Domain 8 Summary](DOMAIN8%20-%20Software%20Development%20Security/8.R.1%20Domain%208%20Summary.md)
 
 - [8.D.1 Databases Basics](DOMAIN8%20-%20Software%20Development%20Security/8.D.1%20Databases%20Basics.md)
 

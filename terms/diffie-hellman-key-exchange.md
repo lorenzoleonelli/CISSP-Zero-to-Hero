@@ -1,33 +1,27 @@
 ---
-term: Diffie-Hellman Key Exchange
+term: Diffie-Hellman key exchange
 slug: diffie-hellman-key-exchange
+manual_locked: true
 summary: A method that lets two parties derive a shared secret over an untrusted channel
   without ever sending the secret. By itself it does not authenticate the parties,
   so it needs authentication to resist man-in-the-middle attacks.
-summary_source: theinfosecvault
-aliases:
-- DH
+summary_source: theinfosecvault (written 2026-12-25)
+aliases: []
 related_terms:
-- shared-secret
-- man-in-the-middle-attack-mitm
-review_status: verified
+- dh
+- ffc
+review_status: sourced_draft
+review_reasons: []
 sources:
-- name: Personal
-  ref: theinfosecvault
+- name: theinfosecvault
+  ref: CISSP Zero to Hero glossary
   url: https://theinfosecvault.com
-- name: NIST CSRC
-  ref: NIST CSRC (NIST SP 800-56A Rev. 2)
-  url: https://csrc.nist.gov/glossary/term/diffie_hellman_key_exchange
 ---
 
-### Personal — theinfosecvault
-> A method that lets two parties derive a shared secret over an untrusted channel without ever sending the secret. By itself it does not authenticate the parties, so it needs authentication to resist man-in-the-middle attacks.
-> Link: https://theinfosecvault.com
+### Definition
 
-### NIST CSRC — NIST CSRC (NIST SP 800-56A Rev. 2)
-> The (non-cofactor) FFC Diffie-Hellman key-agreement primitive.
-> Link: https://csrc.nist.gov/glossary/term/diffie_hellman_key_exchange
+A method that lets two parties derive a shared secret over an untrusted channel without ever sending the secret. By itself it does not authenticate the parties, so it needs authentication to resist man-in-the-middle attacks.
 
 ## Related Terms
-- [shared-secret](shared-secret.md)
-- [man-in-the-middle-attack-mitm](man-in-the-middle-attack-mitm.md)
+- [dh](dh.md)
+- [ffc](ffc.md)
