@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "https://github.com/lorenzoleonelli/CISSP-Zero-to-Hero",
-  "generated_at": "2026-12-25T17:17:31+00:00",
+  "generated_at": "2026-12-25T17:18:30+00:00",
   "totals": {
     "domains": 8,
     "objectives": 62,
@@ -1869,7 +1869,7 @@
           "type": "questions",
           "file": "DOMAIN1 - Security Governance and Risk Management/1.Q.1 Easy Questions.md",
           "title": "Easy Questions",
-          "hash": "60c5b2658a03",
+          "hash": "8acfbf13d95d",
           "words": 7331,
           "term_links": [
             "attack-vector",
@@ -3241,7 +3241,7 @@
           "type": "questions",
           "file": "DOMAIN2 - Asset Security/2.Q.1 Easy Questions.md",
           "title": "Easy Questions",
-          "hash": "405e7a9b2d09",
+          "hash": "7d0112ae64fc",
           "words": 9048,
           "term_links": [
             "access-control",
@@ -5769,7 +5769,7 @@
           "type": "questions",
           "file": "DOMAIN3 - Security Architecture and Engineering/3.Q.1 Easy Questions.md",
           "title": "Easy Questions",
-          "hash": "7d69aadd6c59",
+          "hash": "843372f5585d",
           "words": 10501,
           "term_links": [
             "access-control",
@@ -7618,7 +7618,7 @@
           "type": "questions",
           "file": "DOMAIN4 - Communication and Network Security/4.Q.1 Easy Questions.md",
           "title": "Easy Questions",
-          "hash": "35e2b98f2a09",
+          "hash": "2d2c28ae0dd5",
           "words": 8884,
           "term_links": [
             "access-point-ap",
@@ -9077,7 +9077,7 @@
           "type": "questions",
           "file": "DOMAIN5 - Identity and Access Management (IAM)/5.Q.1 Easy Questions.md",
           "title": "Easy Questions",
-          "hash": "6c5a1301ecdc",
+          "hash": "9f3e7632d7da",
           "words": 8567,
           "term_links": [
             "access-control",
@@ -10137,7 +10137,7 @@
           "type": "questions",
           "file": "DOMAIN6 - Security Assessment and Testing/6.Q.1 Easy Questions.md",
           "title": "Easy Questions",
-          "hash": "260d55f1265c",
+          "hash": "1325c096d1d4",
           "words": 8497,
           "term_links": [
             "access-control",
@@ -12421,7 +12421,7 @@
           "type": "questions",
           "file": "DOMAIN7 - Security Operations/7.Q.1 Easy Questions.md",
           "title": "Easy Questions",
-          "hash": "f6702f491274",
+          "hash": "54d4b79bd0e5",
           "words": 8589,
           "term_links": [
             "access-control",
@@ -13841,7 +13841,7 @@
           "type": "questions",
           "file": "DOMAIN8 - Software Development Security/8.Q.1 Easy Questions.md",
           "title": "Easy Questions",
-          "hash": "35dafb39626a",
+          "hash": "0c6a9274cef7",
           "words": 8721,
           "term_links": [
             "access-control",
