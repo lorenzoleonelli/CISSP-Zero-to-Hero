@@ -40,7 +40,7 @@ Firewall
 
 </details>
 
-6. A security mechanism that detects and prevents unauthorized access to or from a private network using a set of predefined rules.
+6. An inline system that inspects traffic for attack patterns or anomalies and blocks them as they happen.
 
 <details> <summary>Show answer</summary>
 
@@ -88,7 +88,7 @@ IPsec
 
 </details>
 
-12. A virtual network overlay that creates isolated networks over shared infrastructure, enabling better segmentation and traffic control.
+12. A logical grouping of switch ports that forms a separate layer 2 broadcast domain on shared hardware.
 
 <details> <summary>Show answer</summary>
 
@@ -136,7 +136,7 @@ Switch
 
 </details>
 
-18. An interface for devices to join a wired network using physical ports, often operating at Layer 2 of the OSI model.
+18. A layer 1 device that repeats every signal it receives to all its ports, so any connected device can capture the traffic.
 
 <details> <summary>Show answer</summary>
 
@@ -264,7 +264,7 @@ Detective control
 
 </details>
 
-34. A wireless encryption protocol developed to address weaknesses in [WEP](../terms/wired-equivalent-privacy-wep.md), using TKIP and later [AES](../terms/advanced-encryption-standard-aes.md).
+34. The interim wireless security standard that replaced WEP, using TKIP (WPA2 then brought AES).
 
 <details> <summary>Show answer</summary>
 
@@ -376,7 +376,7 @@ Spanning Tree Protocol (STP)
 
 </details>
 
-48. A standard for wireless LANs that defines how devices communicate over 2.4 GHz and 5 GHz frequencies.
+48. A standard for wireless LANs that defines how devices communicate over the 2.4, 5 and 6 GHz bands.
 
 <details> <summary>Show answer</summary>
 
