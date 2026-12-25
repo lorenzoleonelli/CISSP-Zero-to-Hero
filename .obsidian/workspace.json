@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DOMAIN7 - Security Operations/7.12 Test Disaster Recovery Plan (DRP).md",
+                "file": "DOMAIN8 - Software Development Security/8.1 Understand and integrate security in the Software Development Life Cycle (SDLC).md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "7.12 Test Disaster Recovery Plan (DRP)"
+              "title": "8.1 Understand and integrate security in the Software Development Life Cycle (SDLC)"
             }
           }
         ]
@@ -175,7 +175,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "DOMAIN7 - Security Operations/7.12 Test Disaster Recovery Plan (DRP).md",
+                "file": "DOMAIN8 - Software Development Security/8.1 Understand and integrate security in the Software Development Life Cycle (SDLC).md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -206,32 +206,32 @@
   },
   "active": "33aa46571113e0c5",
   "lastOpenFiles": [
+    "terms/acceptable.md",
+    "terms/abstraction.md",
+    "terms/abstract-syntax-notation-one-asn-1.md",
+    "terms/absolute-error.md",
+    "terms/abbreviated-dialing-numbers.md",
+    "terms/abac.md",
+    "terms/aba-guidelines.md",
+    "DOMAIN8 - Software Development Security/8.5 Define and apply secure coding guidelines and standards.md",
+    "DOMAIN8 - Software Development Security/8.4 Assess security impact of acquired software.md",
+    "DOMAIN8 - Software Development Security/8.3 Assess the effectiveness of software security.md",
+    "DOMAIN8 - Software Development Security/8.2 Identify and apply security controls in software development ecosystems.md",
+    "DOMAIN8 - Software Development Security/8.1 Understand and integrate security in the Software Development Life Cycle (SDLC).md",
+    "DOMAIN7 - Security Operations/7.L.1Find a Brute-Force Attack in Windows Event Logs.md",
+    "DOMAIN7 - Security Operations/7.D.1 Incident Response Models.md",
+    "DOMAIN7 - Security Operations/7.15 Address personnel safety and security concerns.md",
+    "DOMAIN7 - Security Operations/7.14 Implement and manage physical security.md",
+    "DOMAIN7 - Security Operations/7.13 Participate in Business Continuity Planning and exercises.md",
+    "DOMAIN7 - Security Operations/7.12 Test Disaster Recovery Plan (DRP).md",
     "DOMAIN7 - Security Operations/7.11 Implement Disaster Recovery (DR) Processes.md",
     "DOMAIN7 - Security Operations/7.10 Implement Recovery Strategies.md",
-    "DOMAIN7 - Security Operations/7.12 Test Disaster Recovery Plan (DRP).md",
     "DOMAIN7 - Security Operations/7.8 Implement and support patch and vulnerability management.md",
     "DOMAIN7 - Security Operations/7.5 Apply resource protection.md",
     "DOMAIN7 - Security Operations/7.3 Perform Configuration Management (CM) (e.g., provisioning, baselining, automation).md",
     "DOMAIN7 - Security Operations/7.6 Conduct incident management.md",
     "DOMAIN7 - Security Operations/7.2 Conduct logging and monitoring activities.md",
     "DOMAIN7 - Security Operations/7.4 Apply foundational security operations concepts.md",
-    "DOMAIN7 - Security Operations/7.L.1Find a Brute-Force Attack in Windows Event Logs.md",
-    "DOMAIN7 - Security Operations/7.D.1 Incident Response Models.md",
-    "DOMAIN6 - Security Assessment and Testing/6.D.2 The Hidden Diary of Hackers - Understanding CVEs.md",
-    "DOMAIN6 - Security Assessment and Testing/6.D.1 ISO 19011 - The Unsung Hero of InfoSec Audits.md",
-    "DOMAIN5 - Identity and Access Management (IAM)/5.L.1 Hunt the Forgotten Accounts.md",
-    "DOMAIN5 - Identity and Access Management (IAM)/5.D.1 FIDO and FIDO2 - Revolutionizing Authentication.md",
-    "DOMAIN4 - Communication and Network Security/4.Q.1 Easy Questions.md",
-    "DOMAIN4 - Communication and Network Security/4.L.3 Locking Down RDP - Expert-Level Setup, Ports, Authentication & Monitoring.md",
-    "DOMAIN4 - Communication and Network Security/4.L.2 Understanding NetFlow, SNMP, and Syslog.md",
-    "DOMAIN4 - Communication and Network Security/4.L.1 First Steps with Wireshark.md",
-    "DOMAIN4 - Communication and Network Security/4.D.2 DNS.md",
-    "DOMAIN4 - Communication and Network Security/4.D.1 IPv4 Addressing and Subnetting.md",
-    "DOMAIN3 - Security Architecture and Engineering/3.Q.1 Easy Questions.md",
-    "DOMAIN3 - Security Architecture and Engineering/3.L.1 Windows CLI for Security Beginners.md",
-    "DOMAIN2 - Asset Security/2.L.1 Media Sanitization, Crypto-Shredding & Legal Hold Lab.md",
-    "DOMAIN3 - Security Architecture and Engineering/3.D.2 Understanding How Common IoT Sensors Work.md",
-    "DOMAIN3 - Security Architecture and Engineering/3.D.1 System Design Basics.md",
     "scripts/output/backups/20261224_094229/manifest.json",
     "scripts/output/backups/20261224_094229/blobs",
     "scripts/output/backups/20261224_094229",
