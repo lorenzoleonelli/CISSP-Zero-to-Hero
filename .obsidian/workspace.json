@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DOMAIN6 - Security Assessment and Testing/6.2 Conduct security controls testing.md",
+                "file": "DOMAIN6 - Security Assessment and Testing/6.3 Collect security process data (e.g., technical and administrative).md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "6.2 Conduct security controls testing"
+              "title": "6.3 Collect security process data (e.g., technical and administrative)"
             }
           }
         ]
@@ -175,7 +175,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "DOMAIN6 - Security Assessment and Testing/6.2 Conduct security controls testing.md",
+                "file": "DOMAIN6 - Security Assessment and Testing/6.3 Collect security process data (e.g., technical and administrative).md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -206,8 +206,9 @@
   },
   "active": "33aa46571113e0c5",
   "lastOpenFiles": [
-    "DOMAIN6 - Security Assessment and Testing/6.1 Design and validate assessment, test, and audit strategy.md",
     "DOMAIN6 - Security Assessment and Testing/6.2 Conduct security controls testing.md",
+    "DOMAIN6 - Security Assessment and Testing/6.1 Design and validate assessment, test, and audit strategy.md",
+    "DOMAIN6 - Security Assessment and Testing/6.3 Collect security process data (e.g., technical and administrative).md",
     "DOMAIN5 - Identity and Access Management (IAM)/5.1 Manage Physical and logical access to assets.md",
     "DOMAIN5 - Identity and Access Management (IAM)/5.L.1 Hunt the Forgotten Accounts.md",
     "SUMMARY.md",
@@ -231,7 +232,6 @@
     "DOMAIN2 - Asset Security/2.3 Provision information and assets securely.md",
     "DOMAIN2 - Asset Security/2.2 Establish information and asset handling requirements.md",
     "DOMAIN2 - Asset Security/2.1 Identify and classify information and assets.md",
-    "DOMAIN3 - Security Architecture and Engineering/3.1 Research, implement, and manage engineering processes using secure design principles.md",
     "scripts/output/backups/20261224_094229/manifest.json",
     "scripts/output/backups/20261224_094229/blobs",
     "scripts/output/backups/20261224_094229",
