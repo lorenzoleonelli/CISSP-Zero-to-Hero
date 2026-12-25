@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DOMAIN7 - Security Operations/7.2 Conduct logging and monitoring activities.md",
+                "file": "DOMAIN7 - Security Operations/7.D.1 Incident Response Models.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "7.2 Conduct logging and monitoring activities"
+              "title": "7.D.1 Incident Response Models"
             }
           }
         ]
@@ -175,7 +175,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "DOMAIN7 - Security Operations/7.2 Conduct logging and monitoring activities.md",
+                "file": "DOMAIN7 - Security Operations/7.D.1 Incident Response Models.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -206,8 +206,10 @@
   },
   "active": "33aa46571113e0c5",
   "lastOpenFiles": [
-    "DOMAIN7 - Security Operations/7.1 Understand and comply with investigations.md",
+    "DOMAIN7 - Security Operations/7.3 Perform Configuration Management (CM) (e.g., provisioning, baselining, automation).md",
+    "DOMAIN7 - Security Operations/7.D.1 Incident Response Models.md",
     "DOMAIN7 - Security Operations/7.2 Conduct logging and monitoring activities.md",
+    "DOMAIN7 - Security Operations/7.1 Understand and comply with investigations.md",
     "DOMAIN6 - Security Assessment and Testing/6.D.2 The Hidden Diary of Hackers - Understanding CVEs.md",
     "DOMAIN6 - Security Assessment and Testing/6.D.1 ISO 19011 - The Unsung Hero of InfoSec Audits.md",
     "DOMAIN5 - Identity and Access Management (IAM)/5.1 Manage Physical and logical access to assets.md",
@@ -230,8 +232,6 @@
     "DOMAIN5 - Identity and Access Management (IAM)/5.D.1 FIDO and FIDO2 - Revolutionizing Authentication.md",
     "DOMAIN5 - Identity and Access Management (IAM)/5.5 Manage the identity and access provisioning lifecycle.md",
     "DOMAIN5 - Identity and Access Management (IAM)/5.4 Implement and manage authorization mechanisms.md",
-    "DOMAIN5 - Identity and Access Management (IAM)/5.3 Federated identity with a third-party service.md",
-    "README.md",
     "scripts/output/backups/20261224_094229/manifest.json",
     "scripts/output/backups/20261224_094229/blobs",
     "scripts/output/backups/20261224_094229",
