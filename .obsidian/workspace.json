@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DOMAIN7 - Security Operations/7.3 Perform Configuration Management (CM) (e.g., provisioning, baselining, automation).md",
+                "file": "DOMAIN7 - Security Operations/7.10 Implement Recovery Strategies.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "7.3 Perform Configuration Management (CM) (e.g., provisioning, baselining, automation)"
+              "title": "7.10 Implement Recovery Strategies"
             }
           }
         ]
@@ -58,7 +58,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "\"our previous scenario\"",
+                "query": "GDPR",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -93,8 +93,7 @@
               "title": "2.1 Identify and classify information and assets"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -176,7 +175,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "DOMAIN7 - Security Operations/7.3 Perform Configuration Management (CM) (e.g., provisioning, baselining, automation).md",
+                "file": "DOMAIN7 - Security Operations/7.10 Implement Recovery Strategies.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -207,9 +206,13 @@
   },
   "active": "33aa46571113e0c5",
   "lastOpenFiles": [
-    "DOMAIN7 - Security Operations/7.6 Conduct incident management.md",
+    "DOMAIN7 - Security Operations/7.11 Implement Disaster Recovery (DR) Processes.md",
+    "DOMAIN7 - Security Operations/7.12 Test Disaster Recovery Plan (DRP).md",
+    "DOMAIN7 - Security Operations/7.10 Implement Recovery Strategies.md",
+    "DOMAIN7 - Security Operations/7.8 Implement and support patch and vulnerability management.md",
     "DOMAIN7 - Security Operations/7.5 Apply resource protection.md",
     "DOMAIN7 - Security Operations/7.3 Perform Configuration Management (CM) (e.g., provisioning, baselining, automation).md",
+    "DOMAIN7 - Security Operations/7.6 Conduct incident management.md",
     "DOMAIN7 - Security Operations/7.2 Conduct logging and monitoring activities.md",
     "DOMAIN7 - Security Operations/7.4 Apply foundational security operations concepts.md",
     "DOMAIN7 - Security Operations/7.L.1Find a Brute-Force Attack in Windows Event Logs.md",
@@ -229,10 +232,6 @@
     "DOMAIN2 - Asset Security/2.L.1 Media Sanitization, Crypto-Shredding & Legal Hold Lab.md",
     "DOMAIN3 - Security Architecture and Engineering/3.D.2 Understanding How Common IoT Sensors Work.md",
     "DOMAIN3 - Security Architecture and Engineering/3.D.1 System Design Basics.md",
-    "DOMAIN7 - Security Operations/7.1 Understand and comply with investigations.md",
-    "DOMAIN5 - Identity and Access Management (IAM)/5.1 Manage Physical and logical access to assets.md",
-    "DOMAIN5 - Identity and Access Management (IAM)/5.2 Design identification and authentication strategy (e.g. people, devices and services).md",
-    "DOMAIN5 - Identity and Access Management (IAM)/5.6 Implement authentication and authorization systems.md",
     "scripts/output/backups/20261224_094229/manifest.json",
     "scripts/output/backups/20261224_094229/blobs",
     "scripts/output/backups/20261224_094229",
