@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DOMAIN1 - Security Governance and Risk Management/1.5 Understand requirements for investigation types (i.e., administrative, criminal, civil, regulatory, industry standards).md",
+                "file": "DOMAIN1 - Security Governance and Risk Management/1.6 Develop, document, and implement security policy, standards, procedures, and guidelines.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "1.5 Understand requirements for investigation types (i.e., administrative, criminal, civil, regulatory, industry standards)"
+              "title": "1.6 Develop, document, and implement security policy, standards, procedures, and guidelines"
             }
           }
         ]
@@ -175,7 +175,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "DOMAIN1 - Security Governance and Risk Management/1.5 Understand requirements for investigation types (i.e., administrative, criminal, civil, regulatory, industry standards).md",
+                "file": "DOMAIN1 - Security Governance and Risk Management/1.6 Develop, document, and implement security policy, standards, procedures, and guidelines.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -206,7 +206,9 @@
   },
   "active": "33aa46571113e0c5",
   "lastOpenFiles": [
+    "DOMAIN1 - Security Governance and Risk Management/1.5 Understand requirements for investigation types (i.e., administrative, criminal, civil, regulatory, industry standards).md",
     "DOMAIN1 - Security Governance and Risk Management/1.4 Understand legal,regulatory,compliance issues that pertain to infosec in a holistic context.md",
+    "DOMAIN1 - Security Governance and Risk Management/1.6 Develop, document, and implement security policy, standards, procedures, and guidelines.md",
     "DOMAIN1 - Security Governance and Risk Management/1.3 Evaluate, apply, and sustain security governance principles.md",
     "DOMAIN1 - Security Governance and Risk Management/1.1 Understand, adhere to, and promote professional ethics.md",
     "DOMAIN1 - Security Governance and Risk Management/1.2 Understand and apply security concepts.md",
@@ -234,12 +236,10 @@
     "DOMAIN1 - Security Governance and Risk Management/sedneaI1L",
     "scripts/output/backups/20261225_181439.zip",
     "DOMAIN1 - Security Governance and Risk Management/1.7 Identify, analyze, assess, prioritize, and implement Business Continuity (BC) requirements.md",
-    "DOMAIN1 - Security Governance and Risk Management/1.6 Develop, document, and implement security policy, standards, procedures, and guidelines.md",
     "DOMAIN2 - Asset Security/2.6 Determine data security controls and compliance requirements.md",
     "DOMAIN2 - Asset Security/2.D.2 Mobile wallets (e.g., Apple Pay, Google Pay) - tokenization in action.md",
     "DOMAIN2 - Asset Security/2.D.1 Mastering Configuration Management.md",
     "DOMAIN2 - Asset Security/2.D.3 Digital Rights Management.md",
-    "DOMAIN3 - Security Architecture and Engineering/3.R.1 Domain 3 Summary.md",
     "scripts/output/backups/20261225_175948.zip",
     "scripts/output/never_link.before-review.txt",
     "Images/SIEM.jpg",
