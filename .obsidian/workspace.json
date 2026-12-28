@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DOMAIN1 - Security Governance and Risk Management/1.1 Understand, adhere to, and promote professional ethics.md",
+                "file": "DOMAIN1 - Security Governance and Risk Management/1.3 Evaluate, apply, and sustain security governance principles.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "1.1 Understand, adhere to, and promote professional ethics"
+              "title": "1.3 Evaluate, apply, and sustain security governance principles"
             }
           }
         ]
@@ -175,7 +175,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "DOMAIN1 - Security Governance and Risk Management/1.1 Understand, adhere to, and promote professional ethics.md",
+                "file": "DOMAIN1 - Security Governance and Risk Management/1.3 Evaluate, apply, and sustain security governance principles.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -206,11 +206,11 @@
   },
   "active": "33aa46571113e0c5",
   "lastOpenFiles": [
-    "Excalidraw/Drawing 2026-12-28 19.01.51.excalidraw.md",
+    "DOMAIN1 - Security Governance and Risk Management/1.2 Understand and apply security concepts.md",
     "DOMAIN1 - Security Governance and Risk Management/1.1 Understand, adhere to, and promote professional ethics.md",
+    "Excalidraw/Drawing 2026-12-28 19.01.51.excalidraw.md",
     "Excalidraw",
     "DOMAIN1 - Security Governance and Risk Management/1.3 Evaluate, apply, and sustain security governance principles.md",
-    "DOMAIN1 - Security Governance and Risk Management/1.2 Understand and apply security concepts.md",
     "DOMAIN2 - Asset Security/2.1 Identify and classify information and assets.md",
     "DOMAIN4 - Communication and Network Security/4.1 Apply secure design principles in network architectures.md",
     "DOMAIN2 - Asset Security/2.3 Provision information and assets securely.md",
