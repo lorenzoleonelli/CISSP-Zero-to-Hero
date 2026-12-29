@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DOMAIN7 - Security Operations/7.4 Apply foundational security operations concepts.md",
+                "file": "DOMAIN7 - Security Operations/7.5 Apply resource protection.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "7.4 Apply foundational security operations concepts"
+              "title": "7.5 Apply resource protection"
             }
           }
         ]
@@ -175,7 +175,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "DOMAIN7 - Security Operations/7.4 Apply foundational security operations concepts.md",
+                "file": "DOMAIN7 - Security Operations/7.5 Apply resource protection.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -206,9 +206,9 @@
   },
   "active": "33aa46571113e0c5",
   "lastOpenFiles": [
+    "DOMAIN7 - Security Operations/7.4 Apply foundational security operations concepts.md",
     "Pasted image 20261228203933.png",
     "Excalidraw/Drawing 2026-12-28 19.01.51.excalidraw.md",
-    "DOMAIN7 - Security Operations/7.4 Apply foundational security operations concepts.md",
     "DOMAIN7 - Security Operations/7.3 Perform Configuration Management (CM) (e.g., provisioning, baselining, automation).md",
     "DOMAIN7 - Security Operations/7.2 Conduct logging and monitoring activities.md",
     "DOMAIN7 - Security Operations/7.1 Understand and comply with investigations.md",
