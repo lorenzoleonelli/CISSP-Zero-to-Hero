@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DOMAIN7 - Security Operations/7.1 Understand and comply with investigations.md",
+                "file": "DOMAIN7 - Security Operations/7.3 Perform Configuration Management (CM) (e.g., provisioning, baselining, automation).md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "7.1 Understand and comply with investigations"
+              "title": "7.3 Perform Configuration Management (CM) (e.g., provisioning, baselining, automation)"
             }
           }
         ]
@@ -175,7 +175,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "DOMAIN7 - Security Operations/7.1 Understand and comply with investigations.md",
+                "file": "DOMAIN7 - Security Operations/7.3 Perform Configuration Management (CM) (e.g., provisioning, baselining, automation).md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -206,6 +206,8 @@
   },
   "active": "33aa46571113e0c5",
   "lastOpenFiles": [
+    "DOMAIN7 - Security Operations/7.2 Conduct logging and monitoring activities.md",
+    "DOMAIN7 - Security Operations/7.1 Understand and comply with investigations.md",
     "DOMAIN6 - Security Assessment and Testing/6.1 Design and validate assessment, test, and audit strategy.md",
     "DOMAIN5 - Identity and Access Management (IAM)/5.D.1 FIDO and FIDO2 - Revolutionizing Authentication.md",
     "DOMAIN5 - Identity and Access Management (IAM)/5.6 Implement authentication and authorization systems.md",
@@ -230,8 +232,6 @@
     "DOMAIN1 - Security Governance and Risk Management/1.11 Apply supply chain risk management (SCRM) concepts.md",
     "DOMAIN1 - Security Governance and Risk Management/1.10 Understand and apply threat modeling concepts and methodologies.md",
     "DOMAIN1 - Security Governance and Risk Management/1.9 Understand and apply risk management concepts.md",
-    "DOMAIN1 - Security Governance and Risk Management/1.3 Evaluate, apply, and sustain security governance principles.md",
-    "DOMAIN1 - Security Governance and Risk Management/1.2 Understand and apply security concepts.md",
     "Pasted image 20261228203933.png",
     "Excalidraw",
     "scripts/output/backups/20261225_184652.zip",
