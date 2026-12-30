@@ -37,18 +37,6 @@ While this repository serves as your comprehensive study guide and core knowledg
 
 ---
 
-## 🛠️ Content Structure
-To provide a comprehensive learning experience, each domain is divided into these tracks:
-
-* **1.X | Standard Theory:** Core knowledge and conceptual deep-dives.
-* **1.L | Laboratories:** Practical activities and hands-on scenarios.
-* **1.D | Documents:** Templates, policies, and architectural artifacts.
-* **1.R | Recaps:** One-page domain summaries with key terms.
-* **1.Q | Questions:** Cross-domain logic training and exam simulation.
-* **1.S | Scenarios:** Learn through interactive live scenarios.
-
----
-
 **Join the Journey:**
 
  - [View Study Roadmap](SUMMARY.md)

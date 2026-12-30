@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "SUMMARY.md",
+                "file": "README.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "SUMMARY"
+              "title": "README"
             }
           }
         ]
@@ -175,7 +175,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "SUMMARY.md",
+                "file": "README.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -206,6 +206,7 @@
   },
   "active": "33aa46571113e0c5",
   "lastOpenFiles": [
+    "SUMMARY.md",
     "DOMAIN1 - Security Governance and Risk Management/1.5 Understand requirements for investigation types (i.e., administrative, criminal, civil, regulatory, industry standards).md",
     "DOMAIN2 - Asset Security/FLASHCARDS.md",
     "DOMAIN2 - Asset Security/2.Q.1 Easy Questions.md",
@@ -232,7 +233,6 @@
     "DOMAIN2 - Asset Security/2.5 Ensure appropriate asset retention.md",
     "DOMAIN2 - Asset Security/2.3 Provision information and assets securely.md",
     "DOMAIN2 - Asset Security/2.4 Manage Data Lifecycle.md",
-    "DOMAIN2 - Asset Security/2.2 Establish information and asset handling requirements.md",
     "DOMAIN2 - Asset Security",
     "DOMAIN8 - Software Development Security",
     "DOMAIN7 - Security Operations",
