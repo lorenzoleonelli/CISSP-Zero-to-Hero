@@ -24,7 +24,7 @@ Firewall
 
 </details>
 
-4. A process that disguises IP addresses in a network by replacing them with a single [IP address](../terms/ip-address.md), often used to enable multiple devices to share one public address.
+4. A process that rewrites the [IP address](../terms/ip-address.md) in packets as they cross a router or firewall, for example translating private addresses into public ones.
 
 <details> <summary>Show answer</summary>
 
@@ -96,7 +96,7 @@ Virtual [LAN](../terms/lan-local-area-network.md) ([VLAN](../terms/virtual-local
 
 </details>
 
-13. A method of mapping internal private IP addresses to external public addresses, enabling communication over the internet.
+13. A method that lets many internal private IP addresses share one public address by telling connections apart with port numbers.
 
 <details> <summary>Show answer</summary>
 
@@ -104,7 +104,7 @@ Port Address Translation (PAT)
 
 </details>
 
-14. A type of [denial-of-service](../terms/denial-of-service.md) attack where a large number of requests are sent to a server to overwhelm and crash it.
+14. A type of [denial-of-service](../terms/denial-of-service.md) attack where a large number of requests from many compromised sources are sent to a server to overwhelm and crash it.
 
 <details> <summary>Show answer</summary>
 
@@ -168,7 +168,7 @@ Traceroute
 
 </details>
 
-22. A set of specifications for creating private network connections across public infrastructure using encryption and tunneling.
+22. A protocol that carries private traffic across public infrastructure by wrapping one protocol inside another.
 
 <details> <summary>Show answer</summary>
 
@@ -184,7 +184,7 @@ Tunneling protocol
 
 </details>
 
-24.A method for dividing a network into segments to isolate devices and reduce the [attack surface](../terms/attack-surface.md).
+24. A method for dividing a network into segments to isolate devices and reduce the [attack surface](../terms/attack-surface.md).
 
 <details> <summary>Show answer</summary>
 

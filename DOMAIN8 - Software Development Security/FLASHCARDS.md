@@ -36,7 +36,7 @@ A structured process used to identify potential security threats and vulnerabili
 
 <details> <summary>Show answer</summary>
 
-The security practice of properly testing and sanitizing all user-supplied data before it is processed by an application to prevent [injection attacks](../terms/injection-attack.md).
+The security practice of properly testing and sanitizing all user-supplied data before it is processed by an application to prevent injection attacks.
 
 </details>
 

@@ -316,7 +316,7 @@ Wiring Closets
 
 <details> <summary>Show answer</summary>
 
-Fire Suppression
+Fire Protection
 
 </details>
 

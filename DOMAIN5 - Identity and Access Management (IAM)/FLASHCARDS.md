@@ -172,7 +172,7 @@ The gradual accumulation of unnecessary privileges over time, increasing securit
 
 <details> <summary>Show answer</summary>
 
-It acts as a hardened, controlled [access point](../terms/access-point-ap.md) between secure and untrusted networks.
+It acts as a hardened, controlled access point between secure and untrusted networks.
 
 </details>
 
@@ -220,7 +220,7 @@ A feature that logs users out of all linked applications when they sign out of o
 
 <details> <summary>Show answer</summary>
 
-A [security audit](../terms/security-audit.md) to verify that users have appropriate access rights.
+A periodic review, confirmed by the manager or owner, to verify that users have appropriate access rights.
 
 </details>
 
@@ -260,7 +260,7 @@ A method of verifying identity based on unique biological characteristics such a
 
 <details> <summary>Show answer</summary>
 
-A measure of confidence in the claimed identity of a user, often used in authentication frameworks like [NIST](../terms/national-institute-of-standards-and-technology-nist.md) 800-63.
+A measure of confidence that identity proofing established who the person really is, as defined in [NIST](../terms/national-institute-of-standards-and-technology-nist.md) SP 800-63.
 
 </details>
 
@@ -284,7 +284,7 @@ A process where one system or service relies on another trusted system to authen
 
 <details> <summary>Show answer</summary>
 
-A security principle that grants users only the minimum privileges needed for a specific task, reducing [attack surfaces](../terms/attack-surface.md).
+A Windows PowerShell feature that lets users run only the administrative tasks they need, without full administrator rights, reducing [attack surfaces](../terms/attack-surface.md).
 
 </details>
 
@@ -292,7 +292,7 @@ A security principle that grants users only the minimum privileges needed for a 
 
 <details> <summary>Show answer</summary>
 
-An [access control model](../terms/access-control-model.md) where permissions are granted based on dynamic policies rather than static roles or attributes.
+An [access control model](../terms/access-control-model.md) where permissions are granted by centrally managed policies, which can combine roles, attributes and context.
 
 </details>
 

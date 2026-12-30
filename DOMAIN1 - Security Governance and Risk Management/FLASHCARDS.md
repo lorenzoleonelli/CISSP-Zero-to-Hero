@@ -1,6 +1,6 @@
 # Flashcards ##
 
-1. Controls that serve as mechanisms to revert a system to its original state before an unwanted activity occurred, thereby restoring normal operations and mitigating the impact of the incident
+1. Controls that fix the problem and limit damage once an unwanted activity has occurred, mitigating the impact of the incident
 
 <details> <summary>Show answer</summary>
 
@@ -12,7 +12,7 @@ Corrective controls
 
 <details> <summary>Show answer</summary>
 
-Identification, authentication, authorization, accounting
+Identification, authentication, authorization, accountability
 
 </details>
 
@@ -28,7 +28,7 @@ Deterrent controls
 
 <details> <summary>Show answer</summary>
 
-Preventative, detective, corrective, deterrent, compensating
+Preventative, detective, corrective, deterrent, recovery, directive, compensating
 
 </details>
 
@@ -108,7 +108,7 @@ Authorization
 
 <details> <summary>Show answer</summary>
 
-Accounting
+Accountability (called accounting in the older AAA term)
 
 </details>
 

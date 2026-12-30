@@ -388,7 +388,7 @@ Sensitivity
 
 <details> <summary>Show answer</summary>
 
-Shredding
+Shredding or disintegration
 
 </details>
 
@@ -452,7 +452,7 @@ Sensitive government information that does not meet national security classifica
 
 <details> <summary>Show answer</summary>
 
-SSDs store data using electrical charges in NAND flash rather than magnetic fields. Use **Cryptographic Erasure (Crypto-Shredding)**, NVMe/vendor **Block Erase**, or **physical disintegration/shredding** instead.
+SSDs store data using electrical charges in NAND flash rather than magnetic fields. Use **Cryptographic Erasure (Crypto-Shredding)**, NVMe/vendor **Block Erase**, or **physical destruction** (such as disintegration or incineration) instead.
 
 </details>
 
@@ -476,7 +476,7 @@ The **Legal Hold always overrides** the retention schedule; automated deletion m
 
 <details> <summary>Show answer</summary>
 
-Information governance $\rightarrow$ Identification $\rightarrow$ Preservation $\rightarrow$ Collection $\rightarrow$ Processing $\rightarrow$ Review $\rightarrow$ Analysis $\rightarrow$ Production $\rightarrow$ Presentation.
+Information governance → Identification → Preservation → Collection → Processing → Review → Analysis → Production → Presentation.
 
 </details>
 
@@ -508,7 +508,7 @@ The unused space remaining inside an allocated disk cluster after a file is writ
 
 <details> <summary>Show answer</summary>
 
-Tokenization replaces the real card number (FPAN) with a mathematically unrelated random token (DPAN) mapped in a secure Token Vault, removing downstream merchant systems from cardholder data scope.
+Tokenization replaces the card number (PAN) with a token that has no mathematical relationship to it, mapped in a secure token vault, so systems that hold only tokens can be taken out of PCI DSS scope. Encrypted card data can be reversed with the key and generally stays in scope.
 
 </details>
 
@@ -532,7 +532,7 @@ Tokenization replaces the real card number (FPAN) with a mathematically unrelate
 
 <details> <summary>Show answer</summary>
 
-**Scoping** removes non-applicable controls from a baseline with documented justification; **Tailoring** customizes applicable controls (adjusting parameters or adding compensating controls) to fit the environment.
+**Scoping** removes non-applicable controls from a baseline with documented justification; **Tailoring** adjusts the baseline to fit the environment (setting parameters, adding compensating or extra controls) and includes scoping.
 
 </details>
 
