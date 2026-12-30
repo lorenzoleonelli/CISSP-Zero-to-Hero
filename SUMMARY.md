@@ -24,25 +24,7 @@
 
 - [1.12 Establish and maintain a security awareness, education, and training program](DOMAIN1%20-%20Security%20Governance%20and%20Risk%20Management/1.12%20Establish%20and%20maintain%20a%20security%20awareness,%20education,%20and%20training%20program.md)
 
-- [1.R.1 Domain 1 Summary](DOMAIN1%20-%20Security%20Governance%20and%20Risk%20Management/1.R.1%20Domain%201%20Summary.md)
-
-- [1.D.1 How Service Owners, Legal Teams, CISOs, and Privacy Officers Can Collaborate Effectively Without Getting Stuck](DOMAIN1%20-%20Security%20Governance%20and%20Risk%20Management/1.D.1%20How%20Service%20Owners,%20Legal%20Teams,%20CISOs,%20and%20Privacy%20Officers%20Can%20Collaborate%20Effectively%20Without%20Getting%20Stuck.md)
-
-- [1.D.2 Understanding Patents, Copyrights, and Trademarks (Without Falling Asleep)](DOMAIN1%20-%20Security%20Governance%20and%20Risk%20Management/1.D.2%20Understanding%20Patents,%20Copyrights,%20and%20Trademarks%20(Without%20Falling%20Asleep).md)
-
-- [1.D.3 Acceptable Use Policy (AUP)](DOMAIN1%20-%20Security%20Governance%20and%20Risk%20Management/1.D.3%20Acceptable%20Use%20Policy%20(AUP).md)
-
-- [1.D.4 Non-Disclosure Agreement (NDA)](DOMAIN1%20-%20Security%20Governance%20and%20Risk%20Management/1.D.4%20Non-Disclosure%20Agreement%20(NDA).md)
-
-- [1.D.5 Service Level Agreement (SLA)](DOMAIN1%20-%20Security%20Governance%20and%20Risk%20Management/1.D.5%20Service%20Level%20Agreement%20(SLA).md)
-
-- [1.L.1 Github as a learning tool](DOMAIN1%20-%20Security%20Governance%20and%20Risk%20Management/1.L.1%20Github%20as%20a%20learning%20tool.md)
-
-- [1.L.2 Risk Matrix and Risk Register](DOMAIN1%20-%20Security%20Governance%20and%20Risk%20Management/1.L.2%20Risk%20Matrix%20and%20Risk%20Register.md)
-
 - [1.Q.1 Easy Questions](DOMAIN1%20-%20Security%20Governance%20and%20Risk%20Management/1.Q.1%20Easy%20Questions.md)
-
-- [1.S.1 Scenario 1](DOMAIN1%20-%20Security%20Governance%20and%20Risk%20Management/1.S.1%20Scenario%201.html)
 
 - [FLASHCARDS](DOMAIN1%20-%20Security%20Governance%20and%20Risk%20Management/FLASHCARDS.md)
 
@@ -60,18 +42,6 @@
 - [2.5 Ensure appropriate asset retention](DOMAIN2%20-%20Asset%20Security/2.5%20Ensure%20appropriate%20asset%20retention.md)
 
 - [2.6 Determine data security controls and compliance requirements](DOMAIN2%20-%20Asset%20Security/2.6%20Determine%20data%20security%20controls%20and%20compliance%20requirements.md)
-
-- [2.R.1 Domain 2 Summary](DOMAIN2%20-%20Asset%20Security/2.R.1%20Domain%202%20Summary.md)
-
-- [2.D.1 Mastering Configuration Management](DOMAIN2%20-%20Asset%20Security/2.D.1%20Mastering%20Configuration%20Management.md)
-
-- [2.D.2 Mobile wallets (e.g., Apple Pay, Google Pay) - tokenization in action](DOMAIN2%20-%20Asset%20Security/2.D.2%20Mobile%20wallets%20(e.g.,%20Apple%20Pay,%20Google%20Pay)%20-%20tokenization%20in%20action.md)
-
-- [2.D.3 Digital Rights Management](DOMAIN2%20-%20Asset%20Security/2.D.3%20Digital%20Rights%20Management.md)
-
-- [2.L.1 Media Sanitization, Crypto-Shredding & Legal Hold Lab](DOMAIN2%20-%20Asset%20Security/2.L.1%20Media%20Sanitization,%20Crypto-Shredding%20&%20Legal%20Hold%20Lab.md)
-
-- [2.L.2 Privacy Engineering](DOMAIN2%20-%20Asset%20Security/2.L.2%20Privacy%20Engineering.md)
 
 - [2.Q.1 Easy Questions](DOMAIN2%20-%20Asset%20Security/2.Q.1%20Easy%20Questions.md)
 
@@ -101,16 +71,6 @@
 
 - [3.10 Manage the information system lifecycle](DOMAIN3%20-%20Security%20Architecture%20and%20Engineering/3.10%20Manage%20the%20information%20system%20lifecycle.md)
 
-- [3.R.1 Domain 3 Summary](DOMAIN3%20-%20Security%20Architecture%20and%20Engineering/3.R.1%20Domain%203%20Summary.md)
-
-- [3.D.1 System Design Basics](DOMAIN3%20-%20Security%20Architecture%20and%20Engineering/3.D.1%20System%20Design%20Basics.md)
-
-- [3.D.2 Understanding How Common IoT Sensors Work](DOMAIN3%20-%20Security%20Architecture%20and%20Engineering/3.D.2%20Understanding%20How%20Common%20IoT%20Sensors%20Work.md)
-
-- [3.D.3 IP Surveillance Cameras — Technical Overview](DOMAIN3%20-%20Security%20Architecture%20and%20Engineering/3.D.3%20IP%20Surveillance%20Cameras%20—%20Technical%20Overview.md)
-
-- [3.L.1 Windows CLI for Security Beginners](DOMAIN3%20-%20Security%20Architecture%20and%20Engineering/3.L.1%20Windows%20CLI%20for%20Security%20Beginners.md)
-
 - [3.Q.1 Easy Questions](DOMAIN3%20-%20Security%20Architecture%20and%20Engineering/3.Q.1%20Easy%20Questions.md)
 
 - [FLASHCARDS](DOMAIN3%20-%20Security%20Architecture%20and%20Engineering/FLASHCARDS.md)
@@ -124,18 +84,6 @@
 - [4.2 Secure Network Component](DOMAIN4%20-%20Communication%20and%20Network%20Security/4.2%20Secure%20Network%20Component.md)
 
 - [4.3 Implement secure communication channels according to design](DOMAIN4%20-%20Communication%20and%20Network%20Security/4.3%20Implement%20secure%20communication%20channels%20according%20to%20design.md)
-
-- [4.R.1 Domain 4 Summary](DOMAIN4%20-%20Communication%20and%20Network%20Security/4.R.1%20Domain%204%20Summary.md)
-
-- [4.D.1 IPv4 Addressing and Subnetting](DOMAIN4%20-%20Communication%20and%20Network%20Security/4.D.1%20IPv4%20Addressing%20and%20Subnetting.md)
-
-- [4.D.2 DNS](DOMAIN4%20-%20Communication%20and%20Network%20Security/4.D.2%20DNS.md)
-
-- [4.L.1 First Steps with Wireshark](DOMAIN4%20-%20Communication%20and%20Network%20Security/4.L.1%20First%20Steps%20with%20Wireshark.md)
-
-- [4.L.2 Understanding NetFlow, SNMP, and Syslog](DOMAIN4%20-%20Communication%20and%20Network%20Security/4.L.2%20Understanding%20NetFlow,%20SNMP,%20and%20Syslog.md)
-
-- [4.L.3 Locking Down RDP - Expert-Level Setup, Ports, Authentication & Monitoring](DOMAIN4%20-%20Communication%20and%20Network%20Security/4.L.3%20Locking%20Down%20RDP%20-%20Expert-Level%20Setup,%20Ports,%20Authentication%20&%20Monitoring.md)
 
 - [4.Q.1 Easy Questions](DOMAIN4%20-%20Communication%20and%20Network%20Security/4.Q.1%20Easy%20Questions.md)
 
@@ -157,12 +105,6 @@
 
 - [5.6 Implement authentication and authorization systems](DOMAIN5%20-%20Identity%20and%20Access%20Management%20(IAM)/5.6%20Implement%20authentication%20and%20authorization%20systems.md)
 
-- [5.R.1 Domain 5 Summary](DOMAIN5%20-%20Identity%20and%20Access%20Management%20(IAM)/5.R.1%20Domain%205%20Summary.md)
-
-- [5.D.1 FIDO and FIDO2 - Revolutionizing Authentication](DOMAIN5%20-%20Identity%20and%20Access%20Management%20(IAM)/5.D.1%20FIDO%20and%20FIDO2%20-%20Revolutionizing%20Authentication.md)
-
-- [5.L.1 Hunt the Forgotten Accounts](DOMAIN5%20-%20Identity%20and%20Access%20Management%20(IAM)/5.L.1%20Hunt%20the%20Forgotten%20Accounts.md)
-
 - [5.Q.1 Easy Questions](DOMAIN5%20-%20Identity%20and%20Access%20Management%20(IAM)/5.Q.1%20Easy%20Questions.md)
 
 - [FLASHCARDS](DOMAIN5%20-%20Identity%20and%20Access%20Management%20(IAM)/FLASHCARDS.md)
@@ -180,12 +122,6 @@
 - [6.4 Analyze test output and generate report](DOMAIN6%20-%20Security%20Assessment%20and%20Testing/6.4%20Analyze%20test%20output%20and%20generate%20report.md)
 
 - [6.5 Conduct or facilitate security audits](DOMAIN6%20-%20Security%20Assessment%20and%20Testing/6.5%20Conduct%20or%20facilitate%20security%20audits.md)
-
-- [6.R.1 Domain 6 Summary](DOMAIN6%20-%20Security%20Assessment%20and%20Testing/6.R.1%20Domain%206%20Summary.md)
-
-- [6.D.1 ISO 19011 - The Unsung Hero of InfoSec Audits](DOMAIN6%20-%20Security%20Assessment%20and%20Testing/6.D.1%20ISO%2019011%20-%20The%20Unsung%20Hero%20of%20InfoSec%20Audits.md)
-
-- [6.D.2 The Hidden Diary of Hackers - Understanding CVEs](DOMAIN6%20-%20Security%20Assessment%20and%20Testing/6.D.2%20The%20Hidden%20Diary%20of%20Hackers%20-%20Understanding%20CVEs.md)
 
 - [6.Q.1 Easy Questions](DOMAIN6%20-%20Security%20Assessment%20and%20Testing/6.Q.1%20Easy%20Questions.md)
 
@@ -225,8 +161,6 @@
 
 - [7.15 Address personnel safety and security concerns](DOMAIN7%20-%20Security%20Operations/7.15%20Address%20personnel%20safety%20and%20security%20concerns.md)
 
-- [7.R.1 Domain 7 Summary](DOMAIN7%20-%20Security%20Operations/7.R.1%20Domain%207%20Summary.md)
-
 - [7.Q.1 Easy Questions](DOMAIN7%20-%20Security%20Operations/7.Q.1%20Easy%20Questions.md)
 
 - [FLASHCARDS](DOMAIN7%20-%20Security%20Operations/FLASHCARDS.md)
@@ -244,10 +178,6 @@
 - [8.4 Assess security impact of acquired software](DOMAIN8%20-%20Software%20Development%20Security/8.4%20Assess%20security%20impact%20of%20acquired%20software.md)
 
 - [8.5 Define and apply secure coding guidelines and standards](DOMAIN8%20-%20Software%20Development%20Security/8.5%20Define%20and%20apply%20secure%20coding%20guidelines%20and%20standards.md)
-
-- [8.R.1 Domain 8 Summary](DOMAIN8%20-%20Software%20Development%20Security/8.R.1%20Domain%208%20Summary.md)
-
-- [8.D.1 Databases Basics](DOMAIN8%20-%20Software%20Development%20Security/8.D.1%20Databases%20Basics.md)
 
 - [8.Q.1 Easy Questions](DOMAIN8%20-%20Software%20Development%20Security/8.Q.1%20Easy%20Questions.md)
 
