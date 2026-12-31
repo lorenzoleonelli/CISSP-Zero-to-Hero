@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DOMAIN3 - Security Architecture and Engineering/3.7 Understand methods of cryptanalytic attacks.md",
+                "file": "DOMAIN3 - Security Architecture and Engineering/3.8 Apply security principles to site and facility design.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "3.7 Understand methods of cryptanalytic attacks"
+              "title": "3.8 Apply security principles to site and facility design"
             }
           }
         ]
@@ -175,7 +175,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "DOMAIN3 - Security Architecture and Engineering/3.7 Understand methods of cryptanalytic attacks.md",
+                "file": "DOMAIN3 - Security Architecture and Engineering/3.8 Apply security principles to site and facility design.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -206,8 +206,10 @@
   },
   "active": "33aa46571113e0c5",
   "lastOpenFiles": [
-    "DOMAIN3 - Security Architecture and Engineering/3.6 Select and determine cryptographic solutions.md",
     "DOMAIN3 - Security Architecture and Engineering/3.7 Understand methods of cryptanalytic attacks.md",
+    "DOMAIN3 - Security Architecture and Engineering/3.9 Design site and facility security controls.md",
+    "DOMAIN3 - Security Architecture and Engineering/3.8 Apply security principles to site and facility design.md",
+    "DOMAIN3 - Security Architecture and Engineering/3.6 Select and determine cryptographic solutions.md",
     "DOMAIN3 - Security Architecture and Engineering/3.5 Assess and mitigate the vulnerabilities of security architectures, designs and solution elements.md",
     "SUMMARY.md",
     "DOMAIN1 - Security Governance and Risk Management/1.9 Understand and apply risk management concepts.md",
@@ -223,8 +225,6 @@
     "DOMAIN1 - Security Governance and Risk Management/1.3 Evaluate, apply, and sustain security governance principles.md",
     "DOMAIN1 - Security Governance and Risk Management/1.2 Understand and apply security concepts.md",
     "DOMAIN1 - Security Governance and Risk Management/1.1 Understand, adhere to, and promote professional ethics.md",
-    "DOMAIN3 - Security Architecture and Engineering/3.8 Apply security principles to site and facility design.md",
-    "DOMAIN3 - Security Architecture and Engineering/3.9 Design site and facility security controls.md",
     "DOMAIN3 - Security Architecture and Engineering/3.2 Understand the fundamental concepts of security models (e.g. Biba, Star Model, Bell Lapadula).md",
     "DOMAIN3 - Security Architecture and Engineering/3.4 Understand Security Capabilities of Information Systems (e.g., memory protection, Trusted Platform Module, ...).md",
     "DOMAIN3 - Security Architecture and Engineering/3.3 Select Controls based upon system security requirements.md",
